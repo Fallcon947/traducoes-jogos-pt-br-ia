@@ -133,7 +133,7 @@ public class Situacao {
     public string Cartao(Jogo j) {
         switch (Estado) {
             case Compatibilidade.SemPacote:
-                return "Tradução em desenvolvimento\nv" + Traducao + " · " + (Instalada != null ? "jogo instalado: " + Instalada : "ainda fora deste pacote");
+                return "Tradução em desenvolvimento\n" + (Traducao != "?" ? "v" + Traducao + " · " : "") + (Instalada != null ? "jogo instalado: " + Instalada : "ainda sem pacote");
             case Compatibilidade.SemPasta: return "Pasta do jogo não encontrada\nclique para escolher";
             case Compatibilidade.Desconhecida: return "Versão do jogo não identificada\ntradução v" + Traducao + " feita para " + (Feita ?? "?");
             case Compatibilidade.Compativel:
@@ -175,6 +175,7 @@ public class Situacao {
 // Textos da tela, iguais para todos os jogos (só mudam nome, plataforma e versões).
 public static class Textos {
     public static string Subtitulo(Jogo j, Situacao s) {
+        if (s.Pacote == null && s.Traducao == "?") return "Tradução PT-BR em desenvolvimento · cliente " + j.Plataforma;
         return "Tradução PT-BR v" + s.Traducao + " · cliente " + j.Plataforma + " · última versão do jogo traduzida: " + (s.Feita ?? "?");
     }
     public static string Detalhes(Jogo j, Situacao s) {
