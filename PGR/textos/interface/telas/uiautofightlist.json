@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/d5b58729b1049bf0.uab": {
+    "_nome": "assets/product/ui/prefab/uiautofightlist.prefab",
+    "-7923403843517879362": {"m_Text": ["Recycle", "Reciclar"]},
+    "-7316833166309631718": {"m_Text": ["In Battle", "Na batalha"]},
+    "-2050579815540572325": {"m_Text": ["Recycle", "Reciclar"]},
+    "459697669995058499": {"m_Text": ["Claim", "Resgatar"]},
+    "1599645881447514123": {"m_Text": ["7-14 (Easy)", "7-14 (Fácil)"]},
+    "2844306260081541978": {"m_Text": ["Auto Battle Preview", "Visualização automática da batalha"]},
+    "7767871245941075623": {"m_Text": ["Main Story", "História principal"]}
+  }
+}

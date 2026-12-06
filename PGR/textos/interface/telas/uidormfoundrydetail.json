@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/4f4f83ec3d9d4b63.uab": {
+    "_nome": "assets/product/ui/prefab/uidormfoundrydetail.prefab",
+    "-7905873895063955183": {"m_Text": ["Reward", "Recompensa"]},
+    "-6910378598831646298": {"m_Text": ["Mood", "Humor"]},
+    "-4790727463080597715": {"m_Text": ["Kuroro Help", "Ajuda Kuroro"]},
+    "-4057269304638886246": {"m_Text": ["Complete the work immediately. Kuroro can be extremely noisy when working. Anyone who ever tries to slack off will be annoyed to death.", "Conclua o trabalho imediatamente. Kuroro pode ser extremamente barulhento durante o trabalho. Qualquer um que tentar relaxar ficará extremamente irritado."]},
+    "-1626905123293175171": {"m_Text": ["Cancel", "Cancelar"]},
+    "807287851579352598": {"m_Text": ["Owned", "Em posse"]},
+    "2184006907169015764": {"m_Text": ["Extra Reward", "Recompensa Extra"]},
+    "2506356447594444082": {"m_Text": ["Cost", "Custo"]},
+    "3466294151512315556": {"m_Text": ["Cancel", "Cancelar"]},
+    "8141077838824752346": {"m_Text": ["Instantly Complete", "Concluído Instantaneamente"]},
+    "9123889666210362520": {"m_Text": ["Instantly Complete", "Concluído Instantaneamente"]}
+  }
+}

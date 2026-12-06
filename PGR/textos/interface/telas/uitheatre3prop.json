@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/4f435b6f5e254f2a.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3prop.prefab",
+    "-8147649090525178813": {"m_Text": ["Increase the entire team's Signal Orb skills <color=#34aff8><size=26>to +5</size></color> Increase the entire team's Signal Orb Skills <color=#34aff8><size=26>to +5</size></color>", "Aumente as Orbe de Sinal habilidades <color=#34aff8><size=26> de toda a equipe para +5</size></color> Aumente as Orbe de Sinal habilidades de toda a equipe <color=#34aff8><size=26>to +5</size></color>"]},
+    "-8077593206629683947": {"m_Text": ["Class Set", "Conjunto de classes"]},
+    "-7256027876456018649": {"m_Text": ["Artifact", "Artefato"]},
+    "-7125094596200755741": {"m_Text": ["Back", "Voltar"]},
+    "-7067186738525228671": {"m_Text": ["Destroy after 10 battles", "Destruir após 10 batalhas"]},
+    "-6104762792743271672": {"m_Text": ["Back", "Voltar"]},
+    "-3071404433508736022": {"m_Text": ["Main", "Início"]},
+    "-2752442090649131205": {"m_Text": ["Unlock Requirements", "Requisitos para desbloquear"]},
+    "-2721941480585845224": {"m_Text": ["Back", "Voltar"]},
+    "-2626681370657700118": {"m_Text": ["Main", "Início"]},
+    "1491593318489922099": {"m_Text": ["Main", "Início"]},
+    "2186197438504451087": {"m_Text": ["Stats Info", "Informações estatísticas"]},
+    "2366383839246258431": {"m_Text": ["Effects", "Efeitos"]},
+    "3316194548742201821": {"m_Text": ["Acquirement", "Obtenção"]},
+    "5527315201143087828": {"m_Text": ["Main", "Início"]},
+    "5749176649294602858": {"m_Text": ["Back", "Voltar"]},
+    "5760464737877145211": {"m_Text": ["Artifact Name", "Nome do artefato"]},
+    "6129673283102470083": {"m_Text": ["Back", "Voltar"]},
+    "6411415358381213658": {"m_Text": ["Main", "Início"]},
+    "7492897285878963596": {"m_Text": ["Details", "Detalhes"]},
+    "7827950823759159822": {"m_Text": ["Back", "Voltar"]},
+    "8563707966430780076": {"m_Text": ["Main", "Início"]},
+    "8767145284853370933": {"m_Text": ["Not yet obtained", "Ainda não obtido"]}
+  }
+}

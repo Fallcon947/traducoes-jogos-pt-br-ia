@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/a1b8e2163c20a0ac.uab": {
+    "_nome": "assets/product/ui/prefab/uiphotograph2set.prefab",
+    "-9078835196154032608": {"m_Text": ["Location Settings", "Configurações de localização"]},
+    "-8551516562197941773": {"m_Text": ["Star", "Estrela"]},
+    "-6365486822695460635": {"m_Text": ["Star", "Estrela"]},
+    "-5660536706135927331": {"m_Text": ["Display Commandant UID", "Exibir UID do Comandante"]},
+    "-5414635606642560546": {"m_Text": ["Cancel", "Cancelar"]},
+    "-4824147154225993586": {"m_Text": ["Game Logo", "Logo do jogo"]},
+    "-4173420073494160303": {"m_Text": ["Commandant Card Info", "Info do cartão de Comandante"]},
+    "-4172565126142357831": {"m_Text": ["Cancel", "Cancelar"]},
+    "-3998487604438814874": {"m_Text": ["Cancel", "Cancelar"]},
+    "-3539294790345654972": {"m_Text": ["Display Commandant UID", "Exibir UID do Comandante"]},
+    "-1732424505659498884": {"m_Text": ["Star", "Estrela"]},
+    "-1295684917091569836": {"m_Text": ["Star", "Estrela"]},
+    "-1078788365828459128": {"m_Text": ["Commandant Card", "Cartão de Comandante"]},
+    "-945379651405230451": {"m_Text": ["Star", "Estrela"]},
+    "591669965465846319": {"m_Text": ["Star", "Estrela"]},
+    "1475403712073690754": {"m_Text": ["Location Settings", "Configurações de localização"]},
+    "1887978264475298153": {"m_Text": ["Confirm", "Confirmar"]},
+    "2902776645616751852": {"m_Text": ["Star", "Estrela"]},
+    "3391871323281605686": {"m_Text": ["Confirm", "Confirmar"]},
+    "3972678340536247331": {"m_Text": ["Game Logo", "Logo do jogo"]},
+    "4256271978282281477": {"m_Text": ["Confirm", "Confirmar"]},
+    "4525218853191772241": {"m_Text": ["Confirm", "Confirmar"]},
+    "4561191441633847303": {"m_Text": ["Commandant Card", "Cartão de Comandante"]},
+    "4653641015023359092": {"m_Text": ["Display Commandant Level", "Exibir nível do Comandante"]},
+    "4732889238071326165": {"m_Text": ["Star", "Estrela"]},
+    "6830508901648621472": {"m_Text": ["Cancel", "Cancelar"]},
+    "7214930630751680683": {"m_Text": ["Commandant Card Info", "Info do cartão de Comandante"]},
+    "9073206669549239638": {"m_Text": ["Display Commandant Level", "Exibir nível do Comandante"]}
+  }
+}

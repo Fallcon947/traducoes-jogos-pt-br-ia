@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/7ab9d88b028b1bb8.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggeraccumulatorcontext.prefab",
+    "-7834947843569401501": {"m_Text": ["Target", "Alvo"]},
+    "-7518723059285632633": {"m_Text": ["Mark", "Marca"]},
+    "-6928003294969044356": {"m_Text": ["DMG INFO\n", "Dano INFORMAÇÕES\n"]},
+    "-1985477647111489047": {"m_Text": ["Filtering Damage Context ID\n", "ID do contexto de dano de filtragem\n"]},
+    "-1846969411077847245": {"m_Text": ["Clear", "Limpar"]},
+    "-696936632065288619": {"m_Text": ["Charge Type", "Tipo de cobrança"]},
+    "3322605556865432795": {"m_Text": ["Source", "Fonte"]},
+    "6560609275644654347": {"m_Text": ["Details", "Detalhes"]},
+    "8228624776700978254": {"m_Text": ["Charge Gauge Context", "Contexto do medidor de cobrança"]},
+    "8463744700796307448": {"m_Text": ["Details", "Detalhes"]},
+    "9221914027668440828": {"m_Text": ["Damage context detailed information.", "Informações detalhadas sobre o contexto do dano."]}
+  }
+}

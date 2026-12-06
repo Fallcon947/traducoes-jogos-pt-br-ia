@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/0151744faa7f41d9.uab": {
+    "_nome": "assets/product/ui/prefab/uisucceedbosspopupskill.prefab",
+    "-8618570210008452710": {"m_Text": ["Ally members gain bonus based on current HP (the bonus cannot be obtained repeatedly)\nHP>80%: 100% Extra DMG Bonus, Super Armor, 30% Extra DMG Reduction\nHP>50%: 50% Extra DMG Bonus\nHP>20%: 20% Extra DMG Bonus", "Membros aliados ganham bônus com base no PV atual (o bônus não pode ser obtido repetidamente)\nPV>80%: 100% Extra Dano Bônus, Super Armadura, 30% Extra Dano Redução\nPV>50%: 50% Extra Dano Bônus\nPV>20%: 20% Extra Dano Bônus"]},
+    "-8546998914636497814": {"m_Text": ["New", "Novo"]},
+    "-8470178427906701188": {"m_Text": ["Skill", "Habilidade"]},
+    "-8346130787532312162": {"m_Text": ["New", "Novo"]},
+    "-8295086606261765072": {"m_Text": ["Cancel", "Cancelar"]},
+    "-7936401459244167897": {"m_Text": ["Cancel", "Cancelar"]},
+    "-7481887548519503117": {"m_Text": ["Affix", "Afixo"]},
+    "-6875107746345029337": {"m_Text": ["Placeholder text", null]},
+    "-4620345440802135922": {"m_Text": ["Current", "Atual"]},
+    "-4412262054240473153": {"m_Text": ["Stationed characters cannot be deployed in this stage", "Personagens estacionados não podem ser implantados neste estágio"]},
+    "-4061272016394135298": {"m_Text": ["Save", "Salvar"]},
+    "-2720831184797467070": {"m_Text": ["Affix", "Afixo"]},
+    "777414754472336831": {"m_Text": ["Stage Info", "Informações do palco"]},
+    "1823347922180922812": {"m_Text": ["Skill", "Habilidade"]},
+    "2155615673509110518": {"m_Text": ["Save", "Salvar"]},
+    "4184367552124168036": {"m_Text": ["Placeholder Full Attack increases by 8%, Lightning Attack increases by 5%", "Ataque Total aumenta em 8%, Ataque de Raio aumenta em 5%"]},
+    "7321806344414048027": {"m_Text": ["Current", "Atual"]},
+    "7664846889017809042": {"m_Text": ["Affix", "Afixo"]},
+    "8159619265368868680": {"m_Text": ["Skill", "Habilidade"]},
+    "8629727465150129675": {"m_Text": ["Placeholder text", null]}
+  }
+}

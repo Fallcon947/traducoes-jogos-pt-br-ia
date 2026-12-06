@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/7c83e497008294a2.uab": {
+    "_nome": "assets/product/ui/prefab/uipartnercompose.prefab",
+    "-8584767950976641366": {"m_Text": ["Combine", "Combinar"]},
+    "-6046643682493976688": {"m_Text": ["Active", "Ativa"]},
+    "-5211248035891167980": {"m_Text": ["Combine", "Combinar"]},
+    "-2288453720296589337": {"m_Text": ["Acquirement", "Obtenção"]},
+    "-1456279617235728731": {"m_Text": ["Acquirement", "Obtenção"]},
+    "3529122707166973874": {"m_Text": ["Passive", "Passiva"]},
+    "4062524346105274309": {"m_Text": ["Active", "Ativa"]},
+    "8388653722407751989": {"m_Text": ["Passive", "Passiva"]}
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/e02c818c24a1834f.uab": {
+    "_nome": "assets/product/ui/prefab/uiregressiongiftshop.prefab",
+    "-8908254026424878618": {"m_Text": ["Sold Out", "Esgotado"]},
+    "-7084534617502343629": {"m_Text": ["Main", "Principal"]},
+    "-5503831088952887188": {"m_Text": ["Back", "Voltar"]},
+    "-5223518499102907785": {"m_Text": ["No Supplies Exchangeable", "Sem suprimentos para trocar"]},
+    "-3941771748599379881": {"m_Text": ["Main", "Principal"]},
+    "-3519262569369046357": {"m_Text": ["30% Off", "30% de desconto"]},
+    "-2199678417252439648": {"m_Text": ["Back", "Voltar"]},
+    "326110634611424801": {"m_Text": ["Remaining Time", "Tempo Restante"]},
+    "1831690102037609812": {"m_Text": ["Main", "Principal"]},
+    "3155662162104495452": {"m_Text": ["Back", "Voltar"]},
+    "3460098646089784357": {"m_Text": ["Back", "Voltar"]},
+    "4160254814243135551": {"m_Text": ["Back", "Voltar"]},
+    "4751625618345260367": {"m_Text": ["Back", "Voltar"]},
+    "5029067794255375104": {"m_Text": ["Main", "Principal"]},
+    "5507469861191435672": {"m_Text": ["Cold Brew Peach Teabag", "Saquinho de Chá de Pêssego Infusão a Frio"]},
+    "6205555614423749335": {"m_Text": ["Main", "Principal"]},
+    "6273282672851523287": {"m_Text": ["Main", "Principal"]},
+    "6944491877135887633": {"m_Text": ["Limited: 0/10", "Limitado: 0/10"]},
+    "7810478626289289337": {"m_Text": ["Event Info", "Info. do Evento"]}
+  }
+}

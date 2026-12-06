@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/0ff754cbb450016e.uab": {
+    "_nome": "assets/product/ui/prefab/uilottokareninapassport.prefab",
+    "-3169787852640281381": {"m_Text": ["Use Now", "Usar agora"]},
+    "3491314939043714014": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "3925634919422807295": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "5219745899942547006": {"m_Text": ["Use Now", "Usar agora"]},
+    "7344348027134698105": {"m_Text": ["Use Now", "Usar agora"]},
+    "8535341471601911733": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]}
+  }
+}

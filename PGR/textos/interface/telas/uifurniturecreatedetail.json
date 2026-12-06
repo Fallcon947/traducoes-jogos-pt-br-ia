@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/b2668497be36aa12.uab": {
+    "_nome": "assets/product/ui/prefab/uifurniturecreatedetail.prefab",
+    "-6501551438279659412": {"m_Text": ["Tips", "Dicas"]},
+    "-5285272339733668549": {"m_Text": ["Too many Decors in the warehouse. Unable to manufacture.\nPlease recycle some of the Decors first.", "Muitas decorações no armazém. Não foi possível fabricar.\nPor favor, recicle algumas das decorações primeiro."]},
+    "-4320878778544263644": {"m_Text": ["Recycle", "Reciclar"]},
+    "1127688800281825576": {"m_Text": ["Recycle", "Reciclar"]}
+  }
+}

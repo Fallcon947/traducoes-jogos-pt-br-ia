@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/e25ef5bc613886ef.uab": {
+    "_nome": "assets/product/ui/prefab/uisamecolorgamegiveup.prefab",
+    "-8322405375395849509": {"m_Text": ["Remaining moves: <color=#0F70BC><size=40>5</size></color>", "Movimentos restantes: <color=#0F70BC><size=40>5</size></color>"]},
+    "-7929426826501061630": {"m_Text": ["Abandon Current Game", "Abandonar o jogo atual"]},
+    "-6544046644771574963": {"m_Text": ["Abandon the current game?", "Abandonar o jogo atual?"]},
+    "-1682627169821203932": {"m_Text": ["Restart", "Reiniciar"]},
+    "1493757365928633850": {"m_Text": ["Tips", "Dicas"]},
+    "3432162150306149407": {"m_Text": [" Damage Points: <color=#0F70BC><size=40>50000</size></color>", " Pontos de dano: <color=#0F70BC><size=40>50000</size></color>"]},
+    "6260401692070787606": {"m_Text": ["Abandon Current Game", "Abandonar o jogo atual"]},
+    "6289729988224084609": {"m_Text": ["Restart", "Reiniciar"]}
+  }
+}

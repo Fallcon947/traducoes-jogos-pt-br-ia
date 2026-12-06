@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/109149504bf1e7ea.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildinformation.prefab",
+    "-8843785259863445814": {"m_Text": ["Confirm", "Confirmar"]},
+    "-8806521168119932544": {"m_Text": ["Command Bureau Notice", "Aviso do Gabinete de Comando"]},
+    "-8443788015358298420": {"m_Text": ["Enter new announcement", "Insira novo anúncio"]},
+    "-7599046806961147063": {"m_Text": ["Confirm", "Confirmar"]},
+    "-4562423284870468423": {"m_Text": ["Cancel", "Cancelar"]},
+    "-995207728707468576": {"m_Text": ["(1-100 Characters)", "(1-100 caracteres)"]},
+    "920729345603534657": {"m_Text": ["Enter Signature", "Insira a assinatura"]},
+    "1058748233054205836": {"m_Text": ["Confirm", "Confirmar"]},
+    "3656680988165136407": {"m_Text": ["Cancel", "Cancelar"]},
+    "7721935208008944595": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

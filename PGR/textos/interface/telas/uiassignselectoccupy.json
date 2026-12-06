@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/0f62b6c1d54ecace.uab": {
+    "_nome": "assets/product/ui/prefab/uiassignselectoccupy.prefab",
+    "-8466748784820528703": {"m_Text": ["Cancel", "Cancelar"]},
+    "-3951050389271397236": {"m_Text": ["Common 01", "Comum 01"]},
+    "-3581605726374386275": {"m_Text": ["Dismiss", "Dispensar"]},
+    "-2445182701689989293": {"m_Text": ["No Omniframes linked", "Nenhum Omniframe vinculado"]},
+    "-962472312858261350": {"m_Text": ["Cancel", "Cancelar"]},
+    "494367758060770850": {"m_Text": ["Confirm", "Confirmar"]},
+    "1588276070357868746": {"m_Text": ["Version", "Versão"]},
+    "1672300771745612155": {"m_Text": ["Requirements not met", "Requisitos não atendidos"]},
+    "1902654732993389785": {"m_Text": ["Select Members", "Selecionar Membros"]},
+    "2025164282945659599": {"m_Text": ["Ace", "Ás"]},
+    "2389874571705265629": {"m_Text": ["Dismiss", "Dispensar"]},
+    "3313463211675298228": {"m_Text": ["Confirm", "Confirmar"]},
+    "3314997513133948390": {"m_Text": ["Battle Power", "Poder de combate"]},
+    "3370182616954865438": {"m_Text": ["Luminance", "Luminância"]},
+    "3603415542774964005": {"m_Text": ["Select Members", "Selecionar Membros"]},
+    "6137053321994739432": {"m_Text": ["Cancel", "Cancelar"]},
+    "6172295413026871953": {"m_Text": ["Confirm", "Confirmar"]},
+    "7780978679603432849": {"m_Text": ["No eligible Omniframes.", "Nenhum Omniframe qualificado."]},
+    "8009054551895608952": {"m_Text": ["Level", "Nível"]}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/c233ec9af7dbda27.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3endtips.prefab",
+    "-8893407038640252133": {"m_Text": ["Place", "Local"]},
+    "-5195652464717480204": {"m_Text": ["Cancel", "Cancelar"]},
+    "-716742239434632784": {"m_Text": ["Place [Kuriko] in empty grid?", "Colocar [Kuriko] na grade vazia?"]},
+    "4106567688709492256": {"m_Text": ["Do not show again today", "Não mostrar novamente hoje"]},
+    "5343223152994878208": {"m_Text": ["Cancel", "Cancelar"]},
+    "5611774053951828559": {"m_Text": ["Tips", "Dicas"]},
+    "6692867417561869210": {"m_Text": ["Place", "Local"]}
+  }
+}

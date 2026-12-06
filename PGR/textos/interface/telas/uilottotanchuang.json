@@ -1,0 +1,21 @@
+{
+  "prefab:resource/matrix/bff883645f82d34b.uab": {
+    "_nome": "assets/product/ui/prefab/uilottotanchuang.prefab",
+    "-8244210353980894944": {"m_Text": ["Exchange", "Trocar"]},
+    "-7299884254618073710": {"m_Text": ["COST.", "CUSTO."]},
+    "-7005720626201826402": {"m_Text": ["Remaining exchange attempts: ", "Tentativas de troca restantes: "]},
+    "-3890022348372085486": {"m_Text": ["Select how you want to redeem", "Selecione como deseja resgatar"]},
+    "-2488954076907195615": {"m_Text": ["Redeem Coating Voucher", "Resgatar voucher de revestimento"]},
+    "179086855001442998": {"m_Text": ["Exchange", "Trocar"]},
+    "2234933178580290871": {"m_Text": ["Current: ", "Atual: "]},
+    "2614140858006115395": {"m_Text": ["Exchange", "Trocar"]},
+    "2698022312280712178": {"m_Text": ["Exchange", "Trocar"]},
+    "2829123059462969352": {"m_Text": ["Current: ", "Atual: "]},
+    "3189026630319976010": {"m_Text": ["MAX", "MÁX."]},
+    "3369096393059482554": {"m_Text": ["Redeem", "Trocar"]},
+    "4093495066777507820": {"m_Text": ["67.2% off", "67,2% de desconto"]},
+    "5719971539674810613": {"m_Text": ["COST.", "CUSTO."]},
+    "5991150528404056845": {"m_Text": ["Exchange", "Trocar"]},
+    "6101477957559067423": {"m_Text": ["67.2% off", "67,2% de desconto"]}
+  }
+}

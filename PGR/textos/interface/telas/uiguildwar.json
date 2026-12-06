@@ -1,0 +1,52 @@
+{
+  "prefab:resource/matrix/36171a6072c1730c.uab": {
+    "_nome": "assets/product/ui/componentprefab/uiguildwar/upcharacterskill.prefab",
+    "-5675398783493664562": {"m_Text": ["Enhanced Special Attack (3/3)", "Ataque Especial aprimorado (3/3)"]},
+    "-1186657442308910319": {"m_Text": ["Inactive", "Inativo"]},
+    "-1182202635945679561": {"m_Text": ["Upon deploying a new character, restores 3 Signal Orbs. The cooldown of this effect is calculated for each character independently, with a 10s cooldown.", "Ao mobilizar um novo personagem, restaura 3 Orbes de Sinal. O tempo de recarga deste efeito é calculado para cada personagem de forma independente, com 10s de recarga."]},
+    "4401554530038428016": {"m_Text": ["Activated", "Ativado"]},
+    "5171816854191004203": {"m_Text": ["Skill Description", "Descrição da habilidade"]},
+    "8060094262102044274": {"m_Text": ["Special Attack Bonus", "Bônus de Ataque Especial"]}
+  },
+  "prefab:resource/matrix/68e4c61bdfd05eba.uab": {
+    "_nome": "assets/product/ui/componentprefab/uiguildwar/guildwarsettleboss.prefab",
+    "-7686172516067288036": {"m_Text": ["Highest", "Maior"]},
+    "-7230473428329744462": {"m_Text": ["Points Obtained", "Pontos obtidos"]},
+    "-6264503954702920841": {"m_Text": ["New Record!", "Novo recorde!"]},
+    "-6180511548836880676": {"m_Text": ["Highest", "Maior"]},
+    "-5931120195631286753": {"m_Text": ["Damage Dealt", "Dano causado"]},
+    "-4520270803789889823": {"m_Text": ["New Record!", "Novo recorde!"]},
+    "-4452807925034651772": {"m_Text": ["Confirm", "Confirmar"]},
+    "-2535828726606993928": {"m_Text": ["Confirm", "Confirmar"]},
+    "-977890744946859393": {"m_Text": ["Battle Info", "Info da batalha"]},
+    "-747630852499303636": {"m_Text": ["Remaining HP", "Restante PV"]},
+    "680222868928682496": {"m_Text": ["Highest", "Maior"]},
+    "832882316527435400": {"m_Text": ["Rebuilding Time", "Tempo de reconstrução"]},
+    "1881827372916939227": {"m_Text": ["Battle Info", "Info da batalha"]},
+    "2073763823250215942": {"m_Text": ["Confirm", "Confirmar"]},
+    "3773715977078544885": {"m_Text": ["New Record!", "Novo recorde!"]},
+    "4250640942903945645": {"m_Text": ["Leave Battle", "Sair da batalha"]},
+    "4376933973444739013": {"m_Text": ["Battle Info", "Info da batalha"]},
+    "5228451652814478498": {"m_Text": ["Battle Info", "Info da batalha"]},
+    "5405102882149861675": {"m_Text": ["Highest Points", "Maior pontuação"]},
+    "6394132362022729387": {"m_Text": ["New Record!", "Novo recorde!"]},
+    "7117673040724903823": {"m_Text": ["Leave Battle", "Sair da batalha"]},
+    "8184207894890523652": {"m_Text": ["Remaining HP", "Restante PV"]},
+    "8940470620102175198": {"m_Text": ["Confirm", "Confirmar"]}
+  },
+  "prefab:resource/matrix/d73ac696b53c00a2.uab": {
+    "_nome": "assets/product/ui/componentprefab/uiguildwar/guildwarselect.prefab",
+    "-8802751338299105420": {"m_Text": ["Difficulty available after 00:05:59", "Dificuldade disponível após 00:05:59"]},
+    "-8231377567339515833": {"m_Text": ["Recommended Activity: 99999", "Atividade recomendada: 99999"]},
+    "-8080043100628757669": {"m_Text": ["Guild Expedition", "Expedição da Guilda"]},
+    "-7602364373275015999": {"m_Text": ["Clear the previous difficulty to unlock", "Conclua a dificuldade anterior para desbloquear"]},
+    "-7572598892216158926": {"m_Text": ["Difficulty II", "Dificuldade II"]},
+    "-3033996467349695912": {"m_Text": ["Environment Affix", "Afixo de ambiente"]},
+    "-2910399798020723228": {"m_Text": ["Last Round's Report", "Relatório da última rodada"]},
+    "-2875838557427657805": {"m_Text": ["Current Round: <size=36><color=#34AFF9>8 d 23 h</color></size>", "Rodada atual: <size=36><color=#34AFF9>8 d 23 h</color></size>"]},
+    "-1220371106928357126": {"m_Text": ["Last Round's Report", "Relatório da última rodada"]},
+    "-151708383716904960": {"m_Text": ["Last Round's Activity: 888888", "Atividade da última rodada: 888888"]},
+    "2524406277049344845": {"m_Text": ["Available in the next season", "Disponível na próxima temporada"]},
+    "5362443321908831529": {"m_Text": ["Difficulty Selection", "Seleção de dificuldade"]}
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "prefab:resource/matrix/10b40ebbef1f6cc0.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panellocationtip.prefab",
+    "-7943091580165349641": {"m_Text": ["Challenge failed...", "Desafio fracassado..."]},
+    "-4580308462774541243": {"m_Text": ["Amphitheatre", "Anfiteatro"]},
+    "-714883518827644221": {"m_Text": ["Completed", "Concluído"]},
+    "5578943724969996302": {"m_Text": ["Round 1", "Rodada 1"]},
+    "9140104596839637186": {"m_Text": ["Sub Heading", "Subtítulo"]}
+  },
+  "prefab:resource/matrix/24398cd4d2620ef9.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/bosstip.prefab",
+    "-7621371613759158771": {"m_Text": ["Complete Event: ", "Concluir evento: "]},
+    "-3173662276827521748": {"m_Text": ["Wave", "Onda"]},
+    "-1618992614684531146": {"m_Text": ["Record", "Recorde"]},
+    "1883131813095746796": {"m_Text": ["Wave No. DMG", "Dano da onda nº"]},
+    "3754456160384100379": {"m_Text": ["Danger approaching\n", "Perigo se aproximando\n"]},
+    "8161999747061621319": {"m_Text": ["Current", "Atual"]}
+  },
+  "prefab:resource/matrix/2da9559e9e6a48fa.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelcentertip.prefab",
+    "7068161870631034040": {"m_Text": ["Eliminate all enemies within the time limit.", "Elimine todos os inimigos dentro do limite de tempo."]}
+  },
+  "prefab:resource/matrix/4a71118dbb2654b3.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelsoloreformtip.prefab",
+    "-3901121756895987730": {"m_Text": ["Before casting Signature Move, summon 10 additional", "Antes de usar o Movimento de Assinatura, invoque 10 adicionais"]},
+    "5060604016235509681": {"m_Text": ["Mission Description", "Descrição da missão"]},
+    "5689659679094953498": {"m_Text": ["Completed", "Concluído"]}
+  },
+  "prefab:resource/matrix/54414dc41746922f.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/paneldamage.prefab",
+    "-8379817965808084507": {"m_Text": ["You will be locked and killed in the <color=#FF0000>Red Zone</color>\nYou can bounce back bullets and kill the enemy in the <color=#EEEE00>Yellow Zone</color>", "Você será travado e morto na <color=#FF0000>Zona Vermelha</color>\nVocê pode rebater projéteis e matar o inimigo na <color=#EEEE00>Zona Amarela</color>"]},
+    "-6323038733901517249": {"m_Text": ["Battle", "Batalha"]},
+    "-5505999943880275151": {"m_Text": ["Training Dummy\nAttack", "Boneco de treino\nAtaque"]},
+    "-4771593098273108058": {"m_Text": ["Return to Details", "Voltar aos detalhes"]},
+    "-3584125963592343786": {"m_Text": ["Set up traps to prepare for the next wave of attack", "Monte armadilhas para se preparar para a próxima onda de ataque"]},
+    "-3274612739488235915": {"m_Text": ["Stage Control", "Controle da fase"]},
+    "-2094409844020563151": {"m_Text": ["Auto\nRecover Orb", "Recuperar\nOrbe auto"]},
+    "-1406897685633550620": {"m_Text": ["Stage Control", "Controle da fase"]},
+    "-637429928837523186": {"m_Text": ["Target", "Alvo"]},
+    "-534865331171430236": {"m_Text": ["Auto\nRecover Energy", "Recuperar\nEnergia auto"]},
+    "704892121234945923": {"m_Text": ["Mission Goal", "Objetivo da Missão"]},
+    "1000846176967102630": {"m_Text": ["Remaining Building Resources:", "Recursos de construção restantes:"]},
+    "1394455154914040791": {"m_Text": ["Use Lucia", "Usar Lucia"]},
+    "1825552733009018057": {"m_Text": ["Auto\nRecover Energy", "Recuperar\nEnergia auto"]},
+    "2137171918623588385": {"m_Text": ["Preparation Phase", "Fase de Preparação"]},
+    "2414198769823833386": {"m_Text": ["Training Dummy\nAttack", "Boneco de treino\nAtaque"]},
+    "3341152729585142394": {"m_Text": ["Battle", "Batalha"]},
+    "4224351874589652124": {"m_Text": ["Skill Details", "Detalhes da habilidade"]},
+    "4562449896354745033": {"m_Text": ["Return to Details", "Voltar aos detalhes"]},
+    "4627923396661101858": {"m_Text": ["Auto\nRecover Orb", "Recuperar\nOrbe auto"]},
+    "6117445012208480996": {"m_Text": ["Any 3-Ping + Any Red Orb ", "Qualquer Ping 3 + qualquer Orbe Vermelho "]},
+    "7163244968548289139": {"m_Text": ["Build defense facilities to prepare for the next wave of attack", "Construa instalações de defesa para se preparar para a próxima onda de ataque"]},
+    "7232504230920910759": {"m_Text": ["Trigger [Lotus - Dual Blades] twice, max eighteen characters.", "Ative [Lotus - Dual Blades] duas vezes, máx. de dezoito caracteres."]},
+    "8170223137446560359": {"m_Text": ["Refer to how the Custom Button follows the NPC skeleton and the Custom Button link.", "Consulte como o Botão Personalizado segue o esqueleto do NPC e o link do Botão Personalizado."]},
+    "8690356482965135281": {"m_Text": ["Skill Details", "Detalhes da habilidade"]},
+    "9021025261383455659": {"m_Text": ["Stage Control", "Controle da fase"]}
+  },
+  "prefab:resource/matrix/5d525abfdbd9aea7.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelbattletutorial.prefab",
+    "-9098937786200155931": {"m_Text": ["Next", "Próximo"]},
+    "-8311567097674550062": {"m_Text": ["Lightning Mark", "Marca de Raio"]},
+    "181531994377620405": {"m_Text": ["Hitting a marked enemy with Basic Attacks and Red Orb abilities has a chance to trigger Lightning Lure. When triggered for the 5th time, the next Lightning Lure will carry out Ex - Lightning Lure, dealing Lightning DMG to enemies and healing allies in the area.", "Atingir um inimigo marcado com Ataques Básicos e habilidades de Orbe Vermelho tem chance de ativar Lightning Lure. Na 5ª ativação, o próximo Lightning Lure executará Ex - Lightning Lure, causando Dano de Raio aos inimigos e curando aliados na área."]},
+    "649468743170163347": {"m_Text": ["Lightning Mark", "Marca de Raio"]},
+    "4851973146914121077": {"m_Text": ["Entry Description", "Descrição da entrada"]}
+  },
+  "prefab:resource/matrix/817217b619cc4668.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelfightnotebook.prefab",
+    "-8309229768746735843": {"m_Text": ["Report Title", "Título do relatório"]},
+    "-4851865462427195056": {"m_Text": ["Notebook Title", "Título do caderno"]},
+    "-4810842156487218732": {"m_Text": ["Perform a comprehensive and systematic analysis of the information obtained during the research,\nthen propose an argument based on vertical or longitudinal analysis through charts, statistical results, and literature information.", "Realize uma análise abrangente e sistemática das informações obtidas durante a pesquisa,\ndepois proponha um argumento baseado em análise vertical ou longitudinal por meio de gráficos, resultados estatísticos e informações da literatura."]},
+    "-4350997955433297545": {"m_Text": ["Perform a comprehensive and systematic analysis of the information obtained during the research,\nthen propose an argument based on vertical or longitudinal analysis through charts, statistical results, and literature information.", "Realize uma análise abrangente e sistemática das informações obtidas durante a pesquisa,\ndepois proponha um argumento baseado em análise vertical ou longitudinal por meio de gráficos, resultados estatísticos e informações da literatura."]},
+    "-3650771724375115233": {"m_Text": ["Report Title", "Título do relatório"]},
+    "-3246764975932796205": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "-2827176799050490195": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "-2803269801934688574": {"m_Text": ["Pickman", "Pickman"]},
+    "-2074729974737267419": {"m_Text": ["Pickman", "Pickman"]},
+    "-2052378504946271924": {"m_Text": ["Perform a comprehensive and systematic analysis of the information obtained during the research,\nthen propose an argument based on vertical or longitudinal analysis through charts, statistical results, and literature information.", "Realize uma análise abrangente e sistemática das informações obtidas durante a pesquisa,\ndepois proponha um argumento baseado em análise vertical ou longitudinal por meio de gráficos, resultados estatísticos e informações da literatura."]},
+    "-1559346187902470995": {"m_Text": ["Perform a comprehensive and systematic analysis of the information obtained during the research,\nthen propose an argument based on vertical or longitudinal analysis through charts, statistical results, and literature information.\n", "Realize uma análise abrangente e sistemática das informações obtidas durante a pesquisa,\ndepois proponha um argumento baseado em análise vertical ou longitudinal por meio de gráficos, resultados estatísticos e informações da literatura.\n"]},
+    "-1554392089928839126": {"m_Text": ["Report Title", "Título do relatório"]},
+    "-1438919188761997157": {"m_Text": ["Perform a comprehensive and systematic analysis of the information obtained during the research,\nthen propose an argument based on vertical or longitudinal analysis through charts, statistical results, and literature information.", "Realize uma análise abrangente e sistemática das informações obtidas durante a pesquisa,\ndepois proponha um argumento baseado em análise vertical ou longitudinal por meio de gráficos, resultados estatísticos e informações da literatura."]},
+    "-312829166396767952": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "411755092848972847": {"m_Text": ["Pickman", "Pickman"]},
+    "912820596440244825": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "1649279376952165721": {"m_Text": ["Report Title", "Título do relatório"]},
+    "1912875998650822486": {"m_Text": ["Report Title", "Título do relatório"]},
+    "2425773235820477984": {"m_Text": ["Perform a comprehensive and systematic analysis of the information obtained during the research,\nthen propose an argument based on vertical or longitudinal analysis through charts, statistical results, and literature information.", "Realize uma análise abrangente e sistemática das informações obtidas durante a pesquisa,\ndepois proponha um argumento baseado em análise vertical ou longitudinal por meio de gráficos, resultados estatísticos e informações da literatura."]},
+    "2482585315688608495": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "2860283624100171266": {"m_Text": ["Pickman", "Pickman"]},
+    "3612098852167133858": {"m_Text": ["Pickman", "Pickman"]},
+    "4280042744594939368": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "4544488502176943883": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "5191109412625388743": {"m_Text": ["Pickman", "Pickman"]},
+    "5333060974451272127": {"m_Text": ["Pickman", "Pickman"]},
+    "5476762032946653565": {"m_Text": ["Perform a comprehensive and systematic analysis of the information obtained during the research,\nthen propose an argument based on vertical or longitudinal analysis through charts, statistical results, and literature information.", "Realize uma análise abrangente e sistemática das informações obtidas durante a pesquisa,\ndepois proponha um argumento baseado em análise vertical ou longitudinal por meio de gráficos, resultados estatísticos e informações da literatura."]},
+    "7135984881661606340": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "7276235085084912028": {"m_Text": ["Notebook Title", "Título do caderno"]},
+    "7918702946437715789": {"m_Text": ["Perform a comprehensive and systematic analysis of the information obtained during the research,\nthen propose an argument based on vertical or longitudinal analysis through charts, statistical results, and literature information.", "Realize uma análise abrangente e sistemática das informações obtidas durante a pesquisa,\ndepois proponha um argumento baseado em análise vertical ou longitudinal por meio de gráficos, resultados estatísticos e informações da literatura."]},
+    "8018916293379904343": {"m_Text": ["Report Title", "Título do relatório"]},
+    "8187784925036088342": {"m_Text": ["Pickman", "Pickman"]}
+  },
+  "prefab:resource/matrix/885861459ace36d7.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelfightconnection.prefab",
+    "-8632564214559003059": {"m_Text": ["Connecting to M.I.N.D...", "Conectando à M.I.N.D..."]},
+    "-2153200730778070611": {"m_Text": ["Progress Bar Description", "Descrição da barra de progresso"]}
+  },
+  "prefab:resource/matrix/a97fe6d7b5e28876.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelscorerecord.prefab",
+    "-8384924556871970846": {"m_Text": ["Wave", "Onda"]},
+    "-7411442952134919464": {"m_Text": ["Current", "Atual"]},
+    "2616550893637754398": {"m_Text": ["Record", "Recorde"]},
+    "6368328996545371400": {"m_Text": ["Current", "Atual"]}
+  },
+  "prefab:resource/matrix/d4001a807915d2d2.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelassisttip.prefab",
+    "-3524847347537108462": {"m_Text": ["Loki Whatever", "Loki Whatever"]},
+    "5521723306798964252": {"m_Text": ["TEAM NAME", "NOME DA EQUIPE"]}
+  },
+  "prefab:resource/matrix/ef7340ecca224c0a.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelarenafighttips.prefab",
+    "-6856260175171677259": {"m_Text": ["Fire DMG", "Dano de Fogo"]},
+    "-3152822782850635050": {"m_Text": ["Open attacks are easily dodged, but hidden insults are hard to guard against.\nThe flowering buds embellish the rosy clouds, even thieves would avoid them.", "Ataques abertos são fáceis de esquivar, mas insultos velados são difíceis de aparar.\nOs botões em flor enfeitam as nuvens rosadas; até ladrões os evitariam."]},
+    "-2839479086923087778": {"m_Text": ["Machina", "Machina"]},
+    "-2392421070537463581": {"m_Text": ["Highest Points", "Maior pontuação"]},
+    "-1440105962895960215": {"m_Text": ["Recommended Graphics: ", "Gráficos recomendados: "]},
+    "2798155708235888505": {"m_Text": ["Medium", "Médio"]},
+    "3334005397975679188": {"m_Text": ["Top-down Mode", "Modo Vista Superior"]},
+    "5645332217793124641": {"m_Text": ["Can be adjusted in [Settings] later", "Pode ser ajustado em [Configurações] posteriormente"]}
+  },
+  "prefab:resource/matrix/f54d505353b8f5fe.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelcentertoptip.prefab",
+    "-8890685633965766235": {"m_Text": ["Stage 1 Action Phase", "Fase 1 Fase de Ação"]},
+    "-4287797055116433107": {"m_Text": ["Stage Countdown", "Contagem regressiva da fase"]},
+    "-3942034390754882874": {"m_Text": ["4 players survived the Aftermath Phase. The current score bonus x2x2", "4 jogadores sobreviveram à Fase Pós-Colapso. Bônus de pontuação atual x2x2"]},
+    "-852529938042468019": {"m_Text": ["Round 4", "Rodada 4"]}
+  },
+  "prefab:resource/matrix/feff370158fb6a4d.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttips/panelinfomation.prefab",
+    "-7726391466339777281": {"m_Text": ["An economic union formed by the trading ports around the Arctic Circle. One of the biggest four economic entities in the Golden Age.", "Uma união econômica formada pelos portos comerciais ao redor do Círculo Polar Ártico. Uma das quatro maiores entidades econômicas da Era de Ouro."]},
+    "1476581765183634119": {"m_Text": ["Arctic Route Union", "União da Rota do Ártico"]},
+    "8434798390127648519": {"m_Text": ["Name", null]}
+  }
+}

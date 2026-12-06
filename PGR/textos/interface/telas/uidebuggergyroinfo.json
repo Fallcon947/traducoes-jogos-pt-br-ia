@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/08e60a54eed331d4.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggergyroinfo.prefab",
+    "-4931130601050215795": {"m_Text": ["Yes.", "Sim."]},
+    "-4664475858889921487": {"m_Text": ["attitude", "atitude"]},
+    "-3999482052688332927": {"m_Text": ["Does your current device support gyroscope?", "Seu dispositivo atual suporta giroscópio?"]},
+    "-3375606874184528170": {"m_Text": ["Gyroscope Enabled", "Giroscópio ativado"]},
+    "-621056761421774358": {"m_Text": ["Custom Text", "Texto personalizado"]},
+    "3514038605769225795": {"m_Text": ["Custom", "Personalizado"]},
+    "7598146465460422490": {"m_Text": ["gravity", "gravidade"]},
+    "7749017948637148486": {"m_Text": ["Stats", "Estatísticas"]},
+    "8647614180325628193": {"m_Text": ["Gyroscope", "Giroscópio"]},
+    "9019654981684703414": {"m_Text": ["Locked", "Bloqueado"]}
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/7cf9c4f6c51fe348.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgrewardtip.prefab",
+    "-7162289745470275324": {"m_Text": ["Progress Reward", "Recompensa de Progresso"]},
+    "-4185672040349544735": {"m_Text": ["[Normal Mode] and [Explore Mode] share the Current rewards, and the same reward can only be claimed once", "[Modo Normal] e [Modo Explorar] compartilham as recompensas atuais, e a mesma recompensa só pode ser reivindicada uma vez"]},
+    "-2671086443594779481": {"m_Text": ["Claim", "Resgatar"]},
+    "-547019328137810459": {"m_Text": ["Claim", "Resgatar"]},
+    "569070911334522773": {"m_Text": ["Claim", "Resgatar"]},
+    "5716316802648692919": {"m_Text": ["Claimed", "Resgatado"]},
+    "6493912446721406600": {"m_Text": ["Reward Requirements", "Requisitos da recompensa"]},
+    "9208026581175775912": {"m_Text": ["Trigger story [World's End]", "História desencadeadora [Fim do Mundo]"]}
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/eec742d3f3de3ce5.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenchristmasmainlinechapter.prefab",
+    "-8228683850338378936": {"m_Text": ["Play Story", "Reproduzir história"]},
+    "-7982726975533857886": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "-6617533559485105074": {"m_Text": ["Main", "Principal"]},
+    "-4273885626632955973": {"m_Text": ["Back", "Voltar"]},
+    "-3020011084629293633": {"m_Text": ["Arctic Night", "Noite Ártica"]},
+    "-1883118038191220783": {"m_Text": ["Back", "Voltar"]},
+    "659569864782378814": {"m_Text": ["Main", "Principal"]},
+    "2400395170351835427": {"m_Text": ["Play Story", "Reproduzir história"]},
+    "2512672463657300437": {"m_Text": ["Back", "Voltar"]},
+    "2605085277475103845": {"m_Text": ["Mysterious Helper", "Ajudante Misterioso"]},
+    "2805956571347227040": {"m_Text": ["Main", "Principal"]},
+    "4858370384386135802": {"m_Text": ["Main", "Principal"]},
+    "5705944064985748711": {"m_Text": ["Main", "Principal"]},
+    "6029511995768554958": {"m_Text": ["Main", "Principal"]},
+    "6747434712542800618": {"m_Text": ["Back", "Voltar"]},
+    "6823463413566721385": {"m_Text": ["Back", "Voltar"]},
+    "9028906205283403220": {"m_Text": ["To prepare a secret Christmas celebration for Liv, \nother Gray Raven members and the commandant started to take action. They also met a great helper.", "Para preparar uma celebração secreta de Natal para Liv,\noutros membros da Gray Raven e o Comandante entraram em ação. Eles também encontraram uma ótima ajudante."]},
+    "9152022429992177539": {"m_Text": ["Back", "Voltar"]}
+  }
+}

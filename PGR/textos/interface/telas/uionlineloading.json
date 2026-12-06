@@ -1,0 +1,7 @@
+{
+  "prefab:resource/matrix/f7e0e60352403ad3.uab": {
+    "_nome": "assets/product/ui/prefab/uionlineloading.prefab",
+    "-7927161024383378543": {"m_Text": ["LOADING", "CARREGANDO"]},
+    "-1587159607802460290": {"m_Text": ["Tips: Even if other players have loading issues, it will not affect your game.\n", "Dicas: Mesmo que outros jogadores tenham problemas de carregamento, isso não afetará seu jogo.\n"]}
+  }
+}

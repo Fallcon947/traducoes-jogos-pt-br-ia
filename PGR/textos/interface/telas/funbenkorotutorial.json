@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/b7bd38f435d6a39f.uab": {
+    "_nome": "assets/product/ui/componentprefab/funbenkorotutorial/funbenkorotutorial01.prefab",
+    "-8610858317546126598": {"m_Text": ["Claim", "Resgatar"]},
+    "-7804287588026059395": {"m_Text": ["Adaptability Training", "Treinamento de Adaptabilidade"]},
+    "-5348245954292044228": {"m_Text": ["Requirements to claim the reward", "Requisitos para resgatar a recompensa"]},
+    "-2973487382840470122": {"m_Text": ["Claim", "Resgatar"]},
+    "-2877751901736299806": {"m_Text": ["Claim", "Resgatar"]},
+    "-431081246629578789": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "3048337633647544554": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
+    "7597103695266116641": {"m_Text": ["Claim", "Resgatar"]},
+    "7696351043717627792": {"m_Text": ["Claimed", "Resgatado"]},
+    "7819511450712815414": {"m_Text": ["Acquirement", "Aquisição"]}
+  },
+  "prefab:resource/matrix/fcb14907fe166584.uab": {
+    "_nome": "assets/product/ui/componentprefab/funbenkorotutorial/funbenkorotutorial02.prefab",
+    "-8852770137370924149": {"m_Text": ["Claim", "Resgatar"]},
+    "-7203825571348522589": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "-6306613113009152567": {"m_Text": ["Claim", "Resgatar"]},
+    "-3438180301415436958": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "-3221028124648458301": {"m_Text": ["Claim", "Resgatar"]},
+    "891332753164009064": {"m_Text": ["Obtained after capturing all Strongholds", "Obtida após capturar todas as Fortalezas"]},
+    "3740237220258238279": {"m_Text": ["Claim", "Resgatar"]},
+    "4196858091894733491": {"m_Text": ["Requirements to claim the reward", "Requisitos para resgatar a recompensa"]},
+    "4263976175590980465": {"m_Text": ["Overload Calculation", "Cálculo de sobrecarga"]},
+    "4482851049996685724": {"m_Text": ["Claimed", "Resgatado"]},
+    "6161773389263790173": {"m_Text": ["Acquirement", "Aquisição"]},
+    "6916843788117022762": {"m_Text": ["Claimed", "Resgatado"]},
+    "8308174905436607397": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]}
+  }
+}

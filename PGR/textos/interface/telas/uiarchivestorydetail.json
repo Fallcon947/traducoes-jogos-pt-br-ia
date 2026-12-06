@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/e20be75b3b8834e6.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivestorydetail.prefab",
+    "-8461447983111492563": {"m_Text": ["Complete Stage", "Etapa concluída"]},
+    "-6959649321623346304": {"m_Text": ["Back", "Voltar"]},
+    "-6170308522862819561": {"m_Text": ["Back", "Voltar"]},
+    "-5738005312821735374": {"m_Text": ["Main", "Início"]},
+    "-5699599694026353527": {"m_Text": ["Main", "Início"]},
+    "-3525999542429178190": {"m_Text": ["Adawn", "Amanhecer"]},
+    "-3126885352696799010": {"m_Text": ["Back", "Voltar"]},
+    "-611659272274193217": {"m_Text": ["08  Dark Devourer", "08 Devorador Sombrio"]},
+    "-151785107480757693": {"m_Text": ["Main", "Início"]},
+    "1129732131044700299": {"m_Text": ["Back", "Voltar"]},
+    "1790097368726302749": {"m_Text": ["Back", "Voltar"]},
+    "1914651186089120397": {"m_Text": ["Main", "Início"]},
+    "3927086145628891552": {"m_Text": ["Main", "Início"]},
+    "5911025561507975153": {"m_Text": ["Back", "Voltar"]},
+    "6235929501563484695": {"m_Text": ["Main", "Início"]}
+  }
+}

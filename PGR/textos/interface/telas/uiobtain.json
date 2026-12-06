@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/950bba358f269354.uab": {
+    "_nome": "assets/product/ui/prefab/uiobtain.prefab",
+    "-5922440348127523326": {"m_Text": ["OBTAIN REWARDS", "OBTER RECOMPENSAS"]},
+    "-3855927473989986157": {"m_Text": ["Reward", "Recompensa"]},
+    "-2833894160904075656": {"m_Text": ["Owned", "Em posse"]},
+    "104462786331023124": {"m_Text": ["Buy to get", "Compre para obter"]},
+    "3697053350743570983": {"m_Text": ["Obtained", "Obtido"]},
+    "5628079842819415508": {"m_Text": ["Limit Reached", "Limite alcançado"]},
+    "6065950398925966097": {"m_Text": ["Monthly Pass Reward", "Recompensa do Passe Mensal"]},
+    "7528214294829825462": {"m_Text": ["Fortune Bag", "Bolsa da Fortuna"]}
+  }
+}

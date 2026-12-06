@@ -1,0 +1,73 @@
+{
+  "prefab:resource/matrix/06be53318de3860b.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uifubendetail/bt.prefab",
+    "-9108677218416715198": {"m_Text": ["1-1 Gray Raven", "1-1 Gray Raven"]},
+    "-8999520858046070370": {"m_Text": ["Unlimited", "Ilimitado"]}
+  },
+  "prefab:resource/matrix/212de8871a21d486.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uifubendetail/panelbottom.prefab",
+    "-8090275964007966758": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "-6464403468871259020": {"m_Text": ["Cost", "Custo"]},
+    "-2374656249385442800": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "-2055823030617123205": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "2324366029912480992": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "2479195739930106902": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "4936208830050446556": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "5327231725672773065": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "5438471503193339304": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "7962091011765257255": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "8171104944239501773": {"m_Text": ["In Battle", "Em batalha"]}
+  },
+  "prefab:resource/matrix/705a68142dea85df.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uifubendetail/daoju.prefab",
+    "-3033241199281466394": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "5165223852056900289": {"m_Text": ["Drops", "Drops"]}
+  },
+  "prefab:resource/matrix/82a5047d5726372d.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenbranchstagedetail.prefab",
+    "-8885786234796691497": {"m_Text": ["Extra Hard", "Muito difícil"]},
+    "-8873780418569564211": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-7734113474753311346": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "-7005783538697074336": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "-6856342732599647819": {"m_Text": ["Unlimited", "Ilimitado"]},
+    "-6676155181016409040": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "-6459423607728755645": {"m_Text": ["Drops", "Gotas"]},
+    "-6403170827080480309": {"m_Text": ["1-1 Gray Raven", "1-1 Gray Raven"]},
+    "-6108311232587182350": {"m_Text": ["Extra Hard", "Muito difícil"]},
+    "-5067762559911639414": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-4461907826641686537": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "-1641867834958487747": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "-1153699626070892625": {"m_Text": ["Extra Hard", "Muito difícil"]},
+    "166612520498163303": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "845241001737199010": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "1032675922328952246": {"m_Text": ["Extra Hard", "Extra Difícil"]},
+    "1174961465420702268": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "1878210668050295217": {"m_Text": ["(Attempts: ", "(Tentativas: "]},
+    "2452100230975001782": {"m_Text": ["Extra Hard", "Extra Difícil"]},
+    "2974065889120011312": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "3124522177617311000": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "6091576461762602561": {"m_Text": ["(Attempts: ", "(Tentativas: "]},
+    "6625053865184900827": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "6706683054381798266": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "7302328124959190237": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "7675332088582440035": {"m_Text": ["Cost", "Custo"]},
+    "7761587131790954548": {"m_Text": ["Extra Hard", "Extra Difícil"]},
+    "8335336433849392622": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "8786930546348221514": {"m_Text": ["Cost", "Custo"]},
+    "8829293882590407488": {"m_Text": ["Combat Notice", "Aviso de Combate"]}
+  },
+  "prefab:resource/matrix/a4a890c528c8f59b.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uifubendetail/btnenterb.prefab",
+    "-8965590717595797353": {"m_Text": ["Objectives", "Objetivos"]},
+    "-5854898980439631559": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem usar Poções"]},
+    "-5529378177694551382": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "-2508827930518027142": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem usar Poções"]},
+    "-393973980301421339": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem usar Poções"]},
+    "532985764073020037": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem usar Poções"]},
+    "2557608717799287603": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem usar Poções"]},
+    "3890396521673043429": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem usar Poções"]},
+    "4843396554029749932": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem usar Poções"]},
+    "7486039775877789798": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem usar Poções"]},
+    "8545661880678201230": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]}
+  }
+}

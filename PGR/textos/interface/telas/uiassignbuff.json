@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/d5497ac40fb90d2f.uab": {
+    "_nome": "assets/product/ui/prefab/uiassignbuff.prefab",
+    "-8840175572451482954": {"m_Text": ["Area Effect", "Efeito de área"]},
+    "-7340676017990192608": {"m_Text": ["Overall Effect", "Efeito geral"]},
+    "-6880215737001300115": {"m_Text": ["Captured", "Capturado"]},
+    "-5014920369002664850": {"m_Text": ["Area Effect", "Efeito de área"]},
+    "-3538968129090708700": {"m_Text": ["Overall Effect", "Efeito geral"]},
+    "-3075816583385435820": {"m_Text": ["Not captured", "Não capturado"]},
+    "-2969121282753924481": {"m_Text": ["Overall Effect", "Efeito geral"]},
+    "-2492612854706098445": {"m_Text": ["Not captured", "Não capturado"]},
+    "-2197278188449053065": {"m_Text": ["Area Effect", "Efeito de área"]},
+    "-2185668347528741017": {"m_Text": ["Not captured", "Não capturado"]},
+    "-495675757973656750": {"m_Text": ["Overall Effect", "Efeito geral"]},
+    "-313214316149892751": {"m_Text": ["Hot", "Destaque"]},
+    "392365188457163623": {"m_Text": ["No Obtained Effects", "Nenhum efeito obtido"]},
+    "850364199728029656": {"m_Text": ["All Tank members' Red Orb Skill Level +1", "Nível de habilidade Red Orb de todos os membros do Tank +1"]},
+    "1252661113827195084": {"m_Text": ["Character Name", "Nome do personagem"]},
+    "1421577201763371766": {"m_Text": ["Captured", "Capturado"]},
+    "2724042631560466257": {"m_Text": ["Area Effect", "Efeito de área"]},
+    "4980987227626668111": {"m_Text": ["Hot", "Destaque"]},
+    "5152704117741126563": {"m_Text": ["Not captured", "Não capturado"]},
+    "5805061143552837871": {"m_Text": ["Area Name", "Nome da área"]},
+    "6007324084246373956": {"m_Text": ["All Tank members' Red Orb Skill Level +1", "Nível de habilidade Red Orb de todos os membros do Tank +1"]},
+    "6678930161244203106": {"m_Text": ["Overall Effect", "Efeito geral"]},
+    "7926358188906080098": {"m_Text": ["All Tank members' Red Orb Skill Level +1", "Nível de habilidade Red Orb de todos os membros do Tank +1"]},
+    "8309078541715076796": {"m_Text": ["Character Name", "Nome do personagem"]},
+    "8940126651996366505": {"m_Text": ["Area Effect", "Efeito de área"]}
+  }
+}

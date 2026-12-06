@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/2a2221d3cc93460a.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildchangeposition.prefab",
+    "-7402402106133523126": {"m_Text": ["Approval Settings", "Configurações de aprovação"]},
+    "-7321332307437102130": {"m_Text": ["No approval required", "Nenhuma aprovação necessária"]},
+    "-6557873168405652993": {"m_Text": ["<b>*This mandatory name change is free of charge</b>", "<b>*Esta mudança obrigatória de nome é gratuita</b>"]},
+    "-6053726515382146580": {"m_Text": ["No approval required", "Nenhuma aprovação necessária"]},
+    "-5903157178699036840": {"m_Text": ["Approval required", "Aprovação necessária"]},
+    "-4041191072008216339": {"m_Text": ["Enter a nickname", "Insira um apelido"]},
+    "-3174071857828054183": {"m_Text": ["Confirm", "Confirmar"]},
+    "-3051745699959177821": {"m_Text": ["Cancel", "Cancelar"]},
+    "-2829941152866654884": {"m_Text": ["Not allowed to join", "Não é permitido participar"]},
+    "-1193664046145150440": {"m_Text": ["Approval required", "Aprovação necessária"]},
+    "-1125497177019964625": {"m_Text": ["Enter the lowest level required", "Insira o nível mais baixo necessário"]},
+    "-942184023913396294": {"m_Text": ["Level Requirement", "Requisito de Nível"]},
+    "625574951253258772": {"m_Text": [" (1-8 Characters)", " (1-8 caracteres)"]},
+    "1923053721708032618": {"m_Text": ["Not allowed to join", "Não é permitido participar"]},
+    "1974544318617966041": {"m_Text": ["Enter a new Command Bureau name", "Insira um novo nome para o Gabinete de Comando"]},
+    "3191357130843863217": {"m_Text": ["Change Position", "Alterar posição"]},
+    "3996694726019492399": {"m_Text": ["Cancel", "Cancelar"]},
+    "5484388365323159606": {"m_Text": ["No approval required", "Nenhuma aprovação necessária"]},
+    "5619028587612185604": {"m_Text": ["Approval required", "Aprovação necessária"]},
+    "6026481250306962733": {"m_Text": ["Not allowed to join", "Não é permitido participar"]},
+    "6072371388200399033": {"m_Text": ["Please avoid using sensitive words, otherwise your guild might be disbanded forcibly.", "Evite usar palavras sensíveis, caso contrário sua guilda poderá ser dissolvida à força."]},
+    "6887161411652297641": {"m_Text": ["Confirm", "Confirmar"]},
+    "7704641948829874853": {"m_Text": ["Enter a new Command Bureau name", "Insira um novo nome para o Gabinete de Comando"]}
+  }
+}

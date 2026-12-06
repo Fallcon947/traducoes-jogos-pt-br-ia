@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/93a17297520e0367.uab": {
+    "_nome": "assets/product/ui/prefab/uisummertaskreward.prefab",
+    "-8684246831089870832": {"m_Text": ["Claim", "Resgatar"]},
+    "-6059308040383177132": {"m_Text": ["Incomplete", "Incompleto"]},
+    "-4337849695888873811": {"m_Text": ["Claimed", "Resgatado"]},
+    "-3350628592034077789": {"m_Text": ["Daily Mission", "Missão diária"]},
+    "-2127211830623163711": {"m_Text": ["Reward Requirements", "Requisitos da recompensa"]},
+    "-1704170523468928856": {"m_Text": ["Claim", "Resgatar"]},
+    "3407690625622879774": {"m_Text": ["Clear Multiplayer Stages of Operation Summer three times", "Conclua os estágios multijogador da Operação Verão três vezes"]},
+    "4025685405043829395": {"m_Text": ["<color=#FFE75EFF>10</color> H left", "<color=#FFE75EFF>10</color> H restante"]},
+    "4988222275353444772": {"m_Text": ["Upgrade", "Melhorar"]},
+    "6291463390085256207": {"m_Text": ["Claimed", "Resgatado"]},
+    "6465968401360231721": {"m_Text": ["Incomplete", "Incompleto"]},
+    "7460812991229255220": {"m_Text": ["Amount: 999999", "Valor: 999999"]},
+    "8062829498060504605": {"m_Text": ["Claim", "Resgatar"]},
+    "8469881728024659494": {"m_Text": ["Incomplete", "Incompleto"]},
+    "9184404649135848020": {"m_Text": ["Reset Time", "Tempo de redefinição"]}
+  }
+}

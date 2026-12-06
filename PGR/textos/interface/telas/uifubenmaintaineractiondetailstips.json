@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/d10a7420cb6d3f39.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenmaintaineractiondetailstips.prefab",
+    "-9181998642207003485": {"m_Text": ["Owned", "Em posse"]},
+    "-9102973896221942198": {"m_Text": ["Event Description", "Descrição do Evento"]},
+    "-6370212726723976615": {"m_Text": ["(Student has already activated. Awaiting the instructor)", "(Aluno já ativado. Aguardando instrutor)"]},
+    "-141607768215146666": {"m_Text": ["Cross-check: Activate area with both instructor and student to gain rewards.", "Verificação cruzada: Ative a área com o instrutor e o aluno para ganhar recompensas."]},
+    "3371539558184746456": {"m_Text": ["Event\n", "Evento\n"]}
+  }
+}

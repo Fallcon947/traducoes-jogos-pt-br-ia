@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/b18e2c8c9dfa8023.uab": {
+    "_nome": "assets/product/ui/prefab/uifubensnowgamemedaltips.prefab",
+    "-6735730817649626676": {"m_Text": ["Lowest Grade", "Nota mais baixa"]},
+    "-5134003971025960125": {"m_Text": ["Silver", "Prata"]},
+    "-3570970833797582988": {"m_Text": ["Silver", "Prata"]},
+    "866705553040729576": {"m_Text": ["Lowest Grade", "Nota mais baixa"]},
+    "905646352056972459": {"m_Text": ["Lowest Grade", "Nota mais baixa"]},
+    "1005576665750757687": {"m_Text": ["Silver", "Prata"]},
+    "2930273326749793366": {"m_Text": ["Silver", "Prata"]},
+    "3392003579054689225": {"m_Text": ["Grade Description", "Descrição da nota"]},
+    "4099848265537998620": {"m_Text": ["Lowest Grade", "Nota mais baixa"]},
+    "4741715961715921652": {"m_Text": ["Silver", "Prata"]},
+    "5257948359424585404": {"m_Text": ["Silver", "Prata"]},
+    "6287365027783911394": {"m_Text": ["Lowest Grade", "Nota mais baixa"]},
+    "8907513523978204881": {"m_Text": ["Lowest Grade", "Nota mais baixa"]}
+  }
+}

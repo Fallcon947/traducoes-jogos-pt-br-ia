@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/2ba1c378abc44ec6.uab": {
+    "_nome": "assets/product/ui/prefab/uicharskillotherparsing.prefab",
+    "-7959660134991073246": {"m_Text": ["Entry Description Entry Description Entry Description Entry Description Entry Description Entry Description", "Entrada Descrição Entrada Descrição Entrada Descrição Entrada Descrição Entrada Descrição Entrada Descrição"]},
+    "-5898014850629218250": {"m_Text": ["Entry", "Entrada"]},
+    "-4193249586395805687": {"m_Text": ["Entry Description", "Descrição da entrada"]},
+    "-1566390939729233532": {"m_Text": ["Basic skill six characters.", "Habilidade básica de seis caracteres."]},
+    "338048840799583778": {"m_Text": ["Entry Description", "Descrição da entrada"]},
+    "1192242629481222349": {"m_Text": ["Basic skill six characters.", "Habilidade básica de seis caracteres."]},
+    "1724044645030903658": {"m_Text": ["Entry Name", "Nome da entrada"]},
+    "4036583086057456716": {"m_Text": ["Basic skill name can have up to ten characters.", "O nome da habilidade básica pode ter até dez caracteres."]},
+    "4319357810882269268": {"m_Text": ["Entry Description", "Descrição da entrada"]},
+    "5763481267261531097": {"m_Text": ["Sub minor title name", "Nome do título submenor"]},
+    "8586740520227193299": {"m_Text": ["Basic skill name can have up to ten characters.", "O nome da habilidade básica pode ter até dez caracteres."]}
+  }
+}

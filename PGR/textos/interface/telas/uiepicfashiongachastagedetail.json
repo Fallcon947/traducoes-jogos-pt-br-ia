@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/a02acb0b5604aaf9.uab": {
+    "_nome": "assets/product/ui/prefab/uiepicfashiongachastagedetail.prefab",
+    "-8969162311498825869": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "-7731409344097910088": {"m_Text": ["Earphones are recommended for best experience.", "Fones de ouvido são recomendados para uma melhor experiência."]},
+    "-6522177293747409889": {"m_Text": ["New", "Novo"]},
+    "-6416695034125361389": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "-6396712769857538621": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "-5329572576012349571": {"m_Text": ["Obtained", "Obtido"]},
+    "-3411037695735430876": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "3082708637430754278": {"m_Text": ["Play", "Jogar"]},
+    "3400327379335437492": {"m_Text": ["Play", "Jogar"]},
+    "3996831785959554355": {"m_Text": ["Unknown Password", "Senha desconhecida"]},
+    "7792373325305578661": {"m_Text": ["Play", "Jogar"]}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/c5177bbcd6dae512.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3tips.prefab",
+    "-8752311852850229236": {"m_Text": ["Item Details", "Detalhes do item"]},
+    "-7115023901087121568": {"m_Text": ["Description", "Descrição"]},
+    "-1122754981477268566": {"m_Text": ["Own", "Próprio"]},
+    "1127631051322570673": {"m_Text": ["6★ Supply Crate", "6★ Caixa de suprimentos"]}
+  }
+}

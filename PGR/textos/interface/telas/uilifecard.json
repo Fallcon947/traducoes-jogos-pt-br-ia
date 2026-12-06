@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/24996bc851623a83.uab": {
+    "_nome": "assets/product/ui/componentprefab/uilifecard/gridbasiccard.prefab",
+    "-8713374260503624906": {"m_Text": ["Claimed", "Resgatado"]},
+    "-6996466052605784001": {"m_Text": ["Back", "Voltar"]},
+    "-6223478035682824834": {"m_Text": ["Main", "Início"]},
+    "-3840729850473675425": {"m_Text": ["Back", "Voltar"]},
+    "-3061824326135513662": {"m_Text": ["Back", "Voltar"]},
+    "-2542200776449207425": {"m_Text": ["Back", "Voltar"]},
+    "-2251661819433026667": {"m_Text": ["Back", "Voltar"]},
+    "427428494949763666": {"m_Text": ["Main", "Início"]},
+    "1051362208338775671": {"m_Text": ["Main", "Início"]},
+    "1086078383242924280": {"m_Text": ["Main", "Início"]},
+    "1391697446033320535": {"m_Text": ["Back", "Voltar"]},
+    "3011980005185453978": {"m_Text": ["Main", "Início"]},
+    "7361910089793232030": {"m_Text": ["Main", "Início"]}
+  }
+}

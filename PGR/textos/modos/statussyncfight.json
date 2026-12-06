@@ -1,0 +1,2725 @@
+{
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200102.tab.bytes": {
+    "1": {"ActorName": ["Angry Woman", "Mulher irritada"]},
+    "2": {"ActorName": ["Nervous Man", "Homem Nervoso"]},
+    "3": {"ActorName": ["Angry Woman", "Mulher irritada"]},
+    "4": {"ActorName": ["Nervous Man", "Homem Nervoso"]},
+    "5": {"ActorName": ["Angry Woman", "Mulher irritada"]},
+    "6": {"ActorName": ["Nervous Man", "Homem Nervoso"]},
+    "7": {"ActorName": ["Angry Woman", "Mulher irritada"]},
+    "8": {"ActorName": ["Angry Woman", "Mulher irritada"]},
+    "9": {"ActorName": ["Angry Woman", "Mulher irritada"]},
+    "10": {"ActorName": ["Nervous Man", "Homem Nervoso"]},
+    "11": {"ActorName": ["Angry Woman", "Mulher irritada"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200104.tab.bytes": {
+    "24": {"ActorName": ["Crowd", "Multidão"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200107.tab.bytes": {
+    "8": {"ActorName": ["Service Robot XMAX", "Robô de serviço XMAX"]},
+    "9": {"ActorName": ["Service Robot XMAX", "Robô de serviço XMAX"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200108.tab.bytes": {
+    "2": {"ActorName": ["Shop-speare", "Loja"]},
+    "4": {"ActorName": ["Shop-speare", "Loja"]},
+    "7": {"ActorName": ["Shop-speare", "Loja"]},
+    "8": {"ActorName": ["Shop-speare", "Loja"]},
+    "9": {"ActorName": ["Shop-speare", "Loja"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200112.tab.bytes": {
+    "2": {"ActorName": ["Aegina", "Egina"]},
+    "3": {"ActorName": ["Aegina", "Egina"]},
+    "6": {"ActorName": ["Aegina", "Egina"]},
+    "7": {"ActorName": ["Aegina", "Egina"]},
+    "9": {"ActorName": ["Grey", "Cinza"]},
+    "10": {"ActorName": ["Grey", "Cinza"]},
+    "13": {"ActorName": ["Jos", "Jos"]},
+    "14": {"ActorName": ["Jos", "Jos"]},
+    "15": {"ActorName": ["Jos", "Jos"]},
+    "18": {"ActorName": ["Aegina", "Egina"]},
+    "20": {"ActorName": ["Grey", "Cinza"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200113.tab.bytes": {
+    "1": {"ActorName": ["Jos", "Jos"]},
+    "3": {"ActorName": ["Jos", "Jos"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200114.tab.bytes": {
+    "4": {"ActorName": ["Shop-speare", "Loja"]},
+    "6": {"ActorName": ["Shop-speare", "Loja"]},
+    "8": {"ActorName": ["Shop-speare", "Loja"]},
+    "12": {"ActorName": ["Shop-speare", "Loja"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200120.tab.bytes": {
+    "3": {"ActorName": ["Kushushu", "Kusushu"]},
+    "4": {"ActorName": ["Kushushu", "Kusushu"]},
+    "6": {"ActorName": ["Kushushu", "Kusushu"]},
+    "8": {"ActorName": ["Kushushu", "Kusushu"]},
+    "10": {"ActorName": ["Kushushu", "Kusushu"]},
+    "12": {"ActorName": ["Kushushu", "Kusushu"]},
+    "13": {"ActorName": ["Kushushu", "Kusushu"]},
+    "16": {"ActorName": ["Kushushu", "Kusushu"]},
+    "18": {"ActorName": ["Kushushu", "Kusushu"]},
+    "23": {"ActorName": ["Kushushu", "Kusushu"]},
+    "24": {"ActorName": ["Kushushu", "Kusushu"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200122.tab.bytes": {
+    "2": {"ActorName": ["Jos", "Jos"]},
+    "4": {"ActorName": ["Jos", "Jos"]},
+    "7": {"ActorName": ["Jos", "Jos"]},
+    "8": {"ActorName": ["Jos", "Jos"]},
+    "12": {"ActorName": ["Jos", "Jos"]},
+    "16": {"ActorName": ["Jos", "Jos"]},
+    "18": {"ActorName": ["Jos", "Jos"]},
+    "19": {"ActorName": ["Jos", "Jos"]},
+    "21": {"ActorName": ["Jos", "Jos"]},
+    "23": {"ActorName": ["Jos", "Jos"]},
+    "25": {"ActorName": ["Jos", "Jos"]},
+    "26": {"ActorName": ["Jos", "Jos"]},
+    "28": {"ActorName": ["Jos", "Jos"]},
+    "35": {"ActorName": ["Jos", "Jos"]},
+    "36": {"ActorName": ["Jos", "Jos"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200125.tab.bytes": {
+    "1": {"ActorName": ["Manager", "Gerente"]},
+    "3": {"ActorName": ["Manager", "Gerente"]},
+    "5": {"ActorName": ["Manager", "Gerente"]},
+    "6": {"ActorName": ["Manager", "Gerente"]},
+    "8": {"ActorName": ["Manager", "Gerente"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200129.tab.bytes": {
+    "13": {"ActorName": ["Mark", "Marca"]},
+    "15": {"ActorName": ["Mark", "Marca"]},
+    "16": {"ActorName": ["Mark", "Marca"]},
+    "17": {"ActorName": ["Mark", "Marca"]},
+    "18": {"ActorName": ["Mark", "Marca"]},
+    "20": {"ActorName": ["Mark", "Marca"]},
+    "21": {"ActorName": ["Mark", "Marca"]},
+    "23": {"ActorName": ["Mark", "Marca"]},
+    "27": {"ActorName": ["Mark", "Marca"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200402.tab.bytes": {
+    "3": {"ActorName": ["Shop-speare", "Loja"]},
+    "5": {"ActorName": ["Shop-speare", "Loja"]},
+    "7": {"ActorName": ["Shop-speare", "Loja"]},
+    "8": {"ActorName": ["Shop-speare", "Loja"]},
+    "9": {"ActorName": ["Shop-speare", "Loja"]},
+    "13": {"ActorName": ["Shop-speare", "Loja"]},
+    "19": {"ActorName": ["Shop-speare", "Loja"]},
+    "21": {"ActorName": ["Shop-speare", "Loja"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010102.tab.bytes": {
+    "1": {"ActorName": ["Kufixer", "Kufixador"]},
+    "3": {"ActorName": ["Kufixer", "Kufixador"]},
+    "5": {"ActorName": ["Kufixer", "Kufixador"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010103.tab.bytes": {
+    "2": {"ActorName": ["Matthew", "Mateus"]},
+    "4": {"ActorName": ["Matthew", "Mateus"]},
+    "6": {"ActorName": ["Matthew", "Mateus"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010104.tab.bytes": {
+    "3": {"ActorName": ["Jessica", "Jéssica"]},
+    "6": {"ActorName": ["Jessica", "Jéssica"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010105.tab.bytes": {
+    "1": {"ActorName": ["Catherine", "Catherine"]},
+    "3": {"ActorName": ["Catherine", "Catherine"]},
+    "5": {"ActorName": ["Catherine", "Catherine"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010106.tab.bytes": {
+    "1": {"ActorName": ["William", "William"]},
+    "3": {"ActorName": ["William", "William"]},
+    "5": {"ActorName": ["William", "William"]},
+    "7": {"ActorName": ["William", "William"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010110.tab.bytes": {
+    "2": {"ActorName": ["Bot", "Robô"]},
+    "3": {"ActorName": ["Bot", "Robô"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010112.tab.bytes": {
+    "3": {"ActorName": ["Female Student", "Estudante"]},
+    "4": {"ActorName": ["Drink Machine", "Máquina de bebidas"]},
+    "7": {"ActorName": ["Female Student", "Estudante"]},
+    "8": {"ActorName": ["Drink Machine", "Máquina de bebidas"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010113.tab.bytes": {
+    "4": {"ActorName": ["Excited Member No. 1", "Membro entusiasmado nº 1"]},
+    "5": {"ActorName": ["Excited Member No. 2", "Membro entusiasmado nº 2"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010114.tab.bytes": {
+    "1": {"ActorName": ["News Director", "Diretor de Notícias"]},
+    "2": {"ActorName": ["News Director", "Diretor de Notícias"]},
+    "3": {"ActorName": ["News Department Member", "Membro do Departamento de Notícias"]},
+    "4": {"ActorName": ["News Director", "Diretor de Notícias"]},
+    "5": {"ActorName": ["News Department Member", "Membro do Departamento de Notícias"]},
+    "6": {"ActorName": ["News Director", "Diretor de Notícias"]},
+    "7": {"ActorName": ["News Director", "Diretor de Notícias"]},
+    "8": {"ActorName": ["News Director", "Diretor de Notícias"]},
+    "9": {"ActorName": ["News Director", "Diretor de Notícias"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010115.tab.bytes": {
+    "1": {"ActorName": ["Third-Year Student", "Aluno do terceiro ano"]},
+    "2": {"ActorName": ["Second-Year Student", "Aluno do segundo ano"]},
+    "3": {"ActorName": ["Third-Year Student", "Aluno do terceiro ano"]},
+    "4": {"ActorName": ["Second-Year Student", "Aluno do segundo ano"]},
+    "5": {"ActorName": ["Third-Year Student", "Aluno do terceiro ano"]},
+    "6": {"ActorName": ["First-Year Student", "Aluno do primeiro ano"]},
+    "7": {"ActorName": ["Third-Year Student", "Aluno do terceiro ano"]},
+    "8": {"ActorName": ["Second-Year Student", "Aluno do segundo ano"]},
+    "9": {"ActorName": ["Third-Year Student", "Aluno do terceiro ano"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010117.tab.bytes": {
+    "1": {"ActorName": ["Dejected Student", "Aluno desanimado"]},
+    "2": {"ActorName": ["Complaining Student", "Aluno Reclamante"]},
+    "3": {"ActorName": ["Dejected Student", "Aluno desanimado"]},
+    "4": {"ActorName": ["Dejected Student", "Aluno desanimado"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010121.tab.bytes": {
+    "1": {"ActorName": ["Female Student", "Estudante"]},
+    "2": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "3": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "4": {"ActorName": ["Female Student", "Estudante"]},
+    "5": {"ActorName": ["Male Student", "Estudante do sexo masculino"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010122.tab.bytes": {
+    "1": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "4": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "5": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "6": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "7": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "10": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "11": {"ActorName": ["Staff Member", "Membro da equipe"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010123.tab.bytes": {
+    "1": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "2": {"ActorName": ["Female Student", "Estudante"]},
+    "3": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "4": {"ActorName": ["Female Student", "Estudante"]},
+    "5": {"ActorName": ["Female Student", "Estudante"]},
+    "6": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "7": {"ActorName": ["Female Student", "Estudante"]},
+    "8": {"ActorName": ["Female Student", "Estudante"]},
+    "9": {"ActorName": ["Male Student", "Estudante do sexo masculino"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010126.tab.bytes": {
+    "1": {"ActorName": ["Female Student", "Estudante"]},
+    "4": {"ActorName": ["Female Student", "Estudante"]},
+    "5": {"ActorName": ["Female Student", "Estudante"]},
+    "10": {"ActorName": ["Female Student", "Estudante"]},
+    "11": {"ActorName": ["Female Student", "Estudante"]},
+    "12": {"ActorName": ["Female Student", "Estudante"]},
+    "13": {"ActorName": ["Female Student", "Estudante"]},
+    "14": {"ActorName": ["Female Student", "Estudante"]},
+    "15": {"ActorName": ["Female Student", "Estudante"]},
+    "16": {"ActorName": ["Female Student", "Estudante"]},
+    "17": {"ActorName": ["Female Student", "Estudante"]},
+    "18": {"ActorName": ["Female Student", "Estudante"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010127.tab.bytes": {
+    "1": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "2": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "3": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "4": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "5": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "6": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "7": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "10": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "11": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "12": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "13": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "14": {"ActorName": ["Male Student", "Estudante do sexo masculino"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010128.tab.bytes": {
+    "1": {"ActorName": ["Female Student", "Estudante"]},
+    "2": {"ActorName": ["Female Student", "Estudante"]},
+    "3": {"ActorName": ["Female Student", "Estudante"]},
+    "6": {"ActorName": ["Female Student", "Estudante"]},
+    "7": {"ActorName": ["Female Student", "Estudante"]},
+    "8": {"ActorName": ["Female Student", "Estudante"]},
+    "9": {"ActorName": ["Female Student", "Estudante"]},
+    "10": {"ActorName": ["Female Student", "Estudante"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010129.tab.bytes": {
+    "1": {"ActorName": ["Instructor", "Instrutor"]},
+    "2": {"ActorName": ["Instructor", "Instrutor"]},
+    "3": {"ActorName": ["Instructor", "Instrutor"]},
+    "4": {"ActorName": ["Instructor", "Instrutor"]},
+    "5": {"ActorName": ["Instructor", "Instrutor"]},
+    "6": {"ActorName": ["Instructor", "Instrutor"]},
+    "7": {"ActorName": ["Instructor", "Instrutor"]},
+    "8": {"ActorName": ["Instructor", "Instrutor"]},
+    "9": {"ActorName": ["Instructor", "Instrutor"]},
+    "10": {"ActorName": ["Instructor", "Instrutor"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010130.tab.bytes": {
+    "1": {"ActorName": ["Bot", "Robô"]},
+    "4": {"ActorName": ["Bot", "Robô"]},
+    "6": {"ActorName": ["Bot", "Robô"]},
+    "7": {"ActorName": ["Bot", "Robô"]},
+    "9": {"ActorName": ["Bot", "Robô"]},
+    "10": {"ActorName": ["Bot", "Robô"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010132.tab.bytes": {
+    "1": {"ActorName": ["Maintenance Engineer", "Engenheiro de Manutenção"]},
+    "3": {"ActorName": ["Maintenance Engineer", "Engenheiro de Manutenção"]},
+    "5": {"ActorName": ["Maintenance Engineer", "Engenheiro de Manutenção"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010133.tab.bytes": {
+    "1": {"ActorName": ["Mirror", "Espelho"]},
+    "5": {"ActorName": ["Mirror", "Espelho"]},
+    "7": {"ActorName": ["Mirror", "Espelho"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama60010144.tab.bytes": {
+    "1": {"ActorName": ["Maintenance Engineer", "Engenheiro de Manutenção"]},
+    "3": {"ActorName": ["Maintenance Engineer", "Engenheiro de Manutenção"]},
+    "5": {"ActorName": ["Maintenance Engineer", "Engenheiro de Manutenção"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_001.tab.bytes": {
+    "8": {"ActorName": ["Froggie", "Froggie"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_008.tab.bytes": {
+    "1": {"ActorName": ["Froggie?", "Froggie?"]},
+    "2": {"ActorName": ["Froggie?", "Froggie?"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_010.tab.bytes": {
+    "14": {"ActorName": ["Froggie", "Froggie"]},
+    "16": {"ActorName": ["Froggie", "Froggie"]},
+    "17": {"ActorName": ["Froggie", "Froggie"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_012.tab.bytes": {
+    "3": {"ActorName": ["Calm Barista", "Calma Barista"]},
+    "4": {"ActorName": ["Calm Barista", "Calma Barista"]},
+    "9": {"ActorName": ["Calm Barista", "Calma Barista"]},
+    "10": {"ActorName": ["Calm Barista", "Calma Barista"]},
+    "12": {"ActorName": ["Calm Barista", "Calma Barista"]},
+    "16": {"ActorName": ["Calm Barista", "Calma Barista"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_013.tab.bytes": {
+    "7": {"ActorName": ["Busy Waiter", "Garçom Ocupado"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_034.tab.bytes": {
+    "2": {"ActorName": ["Froggie", "Froggie"]},
+    "3": {"ActorName": ["Froggie", "Froggie"]},
+    "4": {"ActorName": ["Froggie", "Froggie"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_035.tab.bytes": {
+    "1": {"ActorName": ["Froggie", "Froggie"]},
+    "2": {"ActorName": ["Froggie", "Froggie"]},
+    "4": {"ActorName": ["Froggie", "Froggie"]},
+    "6": {"ActorName": ["Froggie", "Froggie"]},
+    "7": {"ActorName": ["Froggie", "Froggie"]},
+    "9": {"ActorName": ["Froggie", "Froggie"]},
+    "10": {"ActorName": ["Froggie", "Froggie"]},
+    "11": {"ActorName": ["Froggie", "Froggie"]},
+    "12": {"ActorName": ["Froggie", "Froggie"]},
+    "13": {"ActorName": ["Froggie", "Froggie"]},
+    "15": {"ActorName": ["Froggie", "Froggie"]},
+    "16": {"ActorName": ["Froggie", "Froggie"]},
+    "18": {"ActorName": ["Froggie", "Froggie"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_036.tab.bytes": {
+    "4": {"ActorName": ["Froggie", "Froggie"]},
+    "10": {"ActorName": ["Froggie", "Froggie"]},
+    "12": {"ActorName": ["Froggie", "Froggie"]},
+    "13": {"ActorName": ["Froggie", "Froggie"]},
+    "14": {"ActorName": ["Froggie", "Froggie"]},
+    "16": {"ActorName": ["Froggie", "Froggie"]},
+    "17": {"ActorName": ["Froggie", "Froggie"]},
+    "18": {"ActorName": ["Froggie", "Froggie"]},
+    "19": {"ActorName": ["Froggie", "Froggie"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_037.tab.bytes": {
+    "1": {"ActorName": ["Froggie", "Froggie"]},
+    "2": {"ActorName": ["Froggie", "Froggie"]},
+    "3": {"ActorName": ["Froggie", "Froggie"]},
+    "6": {"ActorName": ["Froggie", "Froggie"]},
+    "7": {"ActorName": ["Froggie", "Froggie"]},
+    "8": {"ActorName": ["Froggie", "Froggie"]},
+    "9": {"ActorName": ["Froggie", "Froggie"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_041.tab.bytes": {
+    "1": {"ActorName": ["Froggie", "Froggie"]},
+    "2": {"ActorName": ["Froggie", "Froggie"]},
+    "3": {"ActorName": ["Froggie", "Froggie"]},
+    "4": {"ActorName": ["Froggie", "Froggie"]},
+    "5": {"ActorName": ["Froggie", "Froggie"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_042.tab.bytes": {
+    "3": {"ActorName": ["Froggie", "Froggie"]},
+    "4": {"ActorName": ["Froggie", "Froggie"]},
+    "5": {"ActorName": ["Froggie", "Froggie"]},
+    "6": {"ActorName": ["Froggie", "Froggie"]},
+    "7": {"ActorName": ["Froggie", "Froggie"]},
+    "8": {"ActorName": ["Froggie", "Froggie"]},
+    "9": {"ActorName": ["Froggie", "Froggie"]},
+    "10": {"ActorName": ["Froggie", "Froggie"]},
+    "11": {"ActorName": ["Froggie", "Froggie"]},
+    "12": {"ActorName": ["Froggie", "Froggie"]},
+    "13": {"ActorName": ["Froggie", "Froggie"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_045.tab.bytes": {
+    "10": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "11": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "12": {"ActorName": ["Staff Member", "Membro da equipe"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_003.tab.bytes": {
+    "1": {"ActorName": ["Engineer", "Engenheiro"]},
+    "2": {"ActorName": ["Engineer", "Engenheiro"]},
+    "3": {"ActorName": ["Engineer", "Engenheiro"]},
+    "4": {"ActorName": ["Engineer", "Engenheiro"]},
+    "5": {"ActorName": ["Engineer", "Engenheiro"]},
+    "6": {"ActorName": ["Engineer", "Engenheiro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_004.tab.bytes": {
+    "2": {"ActorName": ["Construct", "Constructo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_008.tab.bytes": {
+    "1": {"ActorName": ["Navigator", "Navegador"]},
+    "2": {"ActorName": ["Navigator", "Navegador"]},
+    "3": {"ActorName": ["Navigator", "Navegador"]},
+    "4": {"ActorName": ["Navigator", "Navegador"]},
+    "5": {"ActorName": ["Navigator", "Navegador"]},
+    "6": {"ActorName": ["Navigator", "Navegador"]},
+    "7": {"ActorName": ["Navigator", "Navegador"]},
+    "8": {"ActorName": ["Navigator", "Navegador"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_009.tab.bytes": {
+    "1": {"ActorName": ["Navigator", "Navegador"]},
+    "2": {"ActorName": ["Navigator", "Navegador"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_015.tab.bytes": {
+    "1": {"ActorName": ["Man", "Homem"]},
+    "2": {"ActorName": ["Corrupted", "Corrompido"]},
+    "3": {"ActorName": ["Man", "Homem"]},
+    "4": {"ActorName": ["Navigator", "Navegador"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_025.tab.bytes": {
+    "1": {"ActorName": ["Female Construct", "Feminino Constructo"]},
+    "2": {"ActorName": ["Male Construct", "Masculino Constructo"]},
+    "3": {"ActorName": ["Female Construct", "Feminino Constructo"]},
+    "4": {"ActorName": ["Male Construct", "Masculino Constructo"]},
+    "5": {"ActorName": ["Female Construct", "Feminino Constructo"]},
+    "6": {"ActorName": ["Female Construct", "Feminino Constructo"]},
+    "7": {"ActorName": ["Male Construct", "Masculino Constructo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_026.tab.bytes": {
+    "1": {"ActorName": ["The Wounded", "Os Feridos"]},
+    "2": {"ActorName": ["The Wounded", "Os Feridos"]},
+    "3": {"ActorName": ["The Wounded", "Os Feridos"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200205.tab.bytes": {
+    "1": {"ActorName": ["Event Staff", "Equipe do Evento"]},
+    "2": {"ActorName": ["Event Staff", "Equipe do Evento"]},
+    "4": {"ActorName": ["Event Staff", "Equipe do Evento"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200206.tab.bytes": {
+    "10": {"ActorName": ["Haley", "Hayley"]},
+    "11": {"ActorName": ["Haley", "Hayley"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200304.tab.bytes": {
+    "1": {"ActorName": ["Haley", "Hayley"]},
+    "2": {"ActorName": ["Haley", "Hayley"]},
+    "3": {"ActorName": ["Haley", "Hayley"]},
+    "4": {"ActorName": ["Haley", "Hayley"]},
+    "5": {"ActorName": ["Haley", "Hayley"]},
+    "6": {"ActorName": ["Haley", "Hayley"]},
+    "7": {"ActorName": ["Haley", "Hayley"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200306.tab.bytes": {
+    "1": {"ActorName": ["Jason", "Jasão"]},
+    "2": {"ActorName": ["Jason", "Jasão"]},
+    "3": {"ActorName": ["Jason", "Jasão"]},
+    "4": {"ActorName": ["Jason", "Jasão"]},
+    "5": {"ActorName": ["Jason", "Jasão"]},
+    "6": {"ActorName": ["Jason", "Jasão"]},
+    "8": {"ActorName": ["Jason", "Jasão"]},
+    "9": {"ActorName": ["Jason", "Jasão"]},
+    "10": {"ActorName": ["Jason", "Jasão"]},
+    "11": {"ActorName": ["Jason", "Jasão"]},
+    "12": {"ActorName": ["Jason", "Jasão"]},
+    "13": {"ActorName": ["Jason", "Jasão"]},
+    "14": {"ActorName": ["Jason", "Jasão"]},
+    "15": {"ActorName": ["Jason", "Jasão"]},
+    "16": {"ActorName": ["Jason", "Jasão"]},
+    "17": {"ActorName": ["Jason", "Jasão"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200307.tab.bytes": {
+    "1": {"ActorName": ["Pete", "Pedro"]},
+    "2": {"ActorName": ["Pete", "Pedro"]},
+    "3": {"ActorName": ["Pete", "Pedro"]},
+    "4": {"ActorName": ["Pete", "Pedro"]},
+    "5": {"ActorName": ["Pete", "Pedro"]},
+    "6": {"ActorName": ["Pete", "Pedro"]},
+    "7": {"ActorName": ["Pete", "Pedro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200310.tab.bytes": {
+    "5": {"ActorName": ["Customer A", "Cliente A"]},
+    "6": {"ActorName": ["Customer B", "Cliente B"]},
+    "9": {"ActorName": ["Haley", "Hayley"]},
+    "13": {"ActorName": ["Haley", "Hayley"]},
+    "16": {"ActorName": ["Haley", "Hayley"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200311.tab.bytes": {
+    "1": {"ActorName": ["Jason", "Jasão"]},
+    "2": {"ActorName": ["Jason", "Jasão"]},
+    "3": {"ActorName": ["Jason", "Jasão"]},
+    "4": {"ActorName": ["Jason", "Jasão"]},
+    "5": {"ActorName": ["Jason", "Jasão"]},
+    "6": {"ActorName": ["Jason", "Jasão"]},
+    "7": {"ActorName": ["Jason", "Jasão"]},
+    "8": {"ActorName": ["Jason", "Jasão"]},
+    "9": {"ActorName": ["Jason", "Jasão"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200312.tab.bytes": {
+    "4": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "5": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "6": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "7": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "9": {"ActorName": ["Maru Bear", "Urso Maru"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200313.tab.bytes": {
+    "1": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "2": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "3": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "4": {"ActorName": ["Maru Bear", "Urso Maru"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200314.tab.bytes": {
+    "1": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "2": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "4": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "6": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "7": {"ActorName": ["Maru Bear", "Urso Maru"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200315.tab.bytes": {
+    "1": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "3": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "4": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "5": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "6": {"ActorName": ["Maru Bear", "Urso Maru"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200316.tab.bytes": {
+    "1": {"ActorName": ["Maru Bear", "Urso Maru"]},
+    "4": {"ActorName": ["Haley", "Hayley"]},
+    "5": {"ActorName": ["Maru Bear", "Urso Maru"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200317.tab.bytes": {
+    "1": {"ActorName": ["Jason", "Jasão"]},
+    "3": {"ActorName": ["Jason", "Jasão"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_001.tab.bytes": {
+    "1": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "3": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "6": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "12": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "14": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "16": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "18": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "20": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "22": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "23": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "26": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "27": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_003.tab.bytes": {
+    "1": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "2": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "5": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "6": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "7": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "11": {"ActorTalk": ["Right?", "Certo?"]},
+    "13": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "15": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "16": {"ActorTalk": ["What?", "O quê?"]},
+    "17": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "22": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "24": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "25": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "28": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "29": {"ActorTalk": ["Hey.", "Ei."]},
+    "31": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "33": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "36": {"ActorName": ["Male Student", "Estudante do sexo masculino"]},
+    "38": {"ActorName": ["Male Student", "Estudante do sexo masculino"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_005.tab.bytes": {
+    "5": {"ActorName": ["Instructor", "Instrutor"]},
+    "13": {"ActorName": ["Instructor", "Instrutor"]},
+    "15": {"ActorName": ["Instructor", "Instrutor"]},
+    "18": {"ActorName": ["Instructor", "Instrutor"]},
+    "19": {"ActorName": ["Female Student", "Estudante"]},
+    "20": {"ActorName": ["Instructor", "Instrutor"]},
+    "22": {"ActorName": ["Female Student", "Estudante"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_010.tab.bytes": {
+    "1": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "2": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]},
+    "3": {"ActorName": ["Training Kuroro", "Treinando Kuroro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2016_002.tab.bytes": {
+    "4": {"ActorName": ["Broadcast", "Transmissão"]},
+    "5": {"ActorName": ["Broadcast", "Transmissão"]},
+    "7": {"ActorName": ["Broadcast", "Transmissão"]},
+    "8": {"ActorName": ["Broadcast", "Transmissão"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3004_001.tab.bytes": {
+    "1": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "2": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "3": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "4": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "5": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "6": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "7": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "8": {"ActorName": ["Psychologist", "Psicóloga"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3004_002.tab.bytes": {
+    "1": {"ActorName": ["Rhea", "Reia"]},
+    "4": {"ActorName": ["Rhea", "Reia"]},
+    "5": {"ActorName": ["Rhea", "Reia"]},
+    "7": {"ActorName": ["Rhea", "Reia"]},
+    "8": {"ActorName": ["Rhea", "Reia"]},
+    "9": {"ActorName": ["Rhea", "Reia"]},
+    "10": {"ActorName": ["Rhea", "Reia"]},
+    "12": {"ActorName": ["Rhea", "Reia"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3004_003.tab.bytes": {
+    "1": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "2": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "3": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "4": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "5": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "6": {"ActorName": ["Psychologist", "Psicóloga"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3004_005.tab.bytes": {
+    "1": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "2": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "3": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "4": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "5": {"ActorName": ["Psychologist", "Psicóloga"]},
+    "6": {"ActorName": ["Psychologist", "Psicóloga"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3004_006.tab.bytes": {
+    "2": {"ActorName": ["Rhea", "Reia"]},
+    "3": {"ActorName": ["Rhea", "Reia"]},
+    "4": {"ActorName": ["Rhea", "Reia"]},
+    "5": {"ActorName": ["Rhea", "Reia"]},
+    "6": {"ActorName": ["Rhea", "Reia"]},
+    "8": {"ActorName": ["Rhea", "Reia"]},
+    "11": {"ActorName": ["Rhea", "Reia"]},
+    "12": {"ActorName": ["Rhea", "Reia"]},
+    "14": {"ActorName": ["Rhea", "Reia"]},
+    "15": {"ActorName": ["Rhea", "Reia"]},
+    "16": {"ActorName": ["Rhea", "Reia"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3005_001.tab.bytes": {
+    "1": {"ActorName": ["Strange Kuroro", "Estranho Kuroro"]},
+    "2": {"ActorName": ["Strange Kuroro", "Estranho Kuroro"]},
+    "3": {"ActorName": ["Strange Kuroro", "Estranho Kuroro"]},
+    "4": {"ActorName": ["Strange Kuroro", "Estranho Kuroro"]},
+    "5": {"ActorName": ["Strange Kuroro", "Estranho Kuroro"]},
+    "6": {"ActorName": ["Strange Kuroro", "Estranho Kuroro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3005_002.tab.bytes": {
+    "1": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "2": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "3": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "4": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "6": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "7": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "8": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "9": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "10": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "11": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3005_003.tab.bytes": {
+    "1": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "2": {"ActorName": ["Narcissistic Kuroro", "Kuroro narcisista"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3005_004.tab.bytes": {
+    "1": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "2": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "3": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "4": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "5": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "6": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "7": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "8": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "10": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "11": {"ActorName": ["Excited Kuroro", "Kuroro animado"]},
+    "12": {"ActorName": ["Excited Kuroro", "Kuroro animado"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3005_005.tab.bytes": {
+    "1": {"ActorName": ["Competitive Kuroro", "Kuroro Competitivo"]},
+    "3": {"ActorName": ["Competitive Kuroro", "Kuroro Competitivo"]},
+    "9": {"ActorName": ["Competitive Kuroro", "Kuroro Competitivo"]},
+    "10": {"ActorName": ["Competitive Kuroro", "Kuroro Competitivo"]},
+    "11": {"ActorName": ["Competitive Kuroro", "Kuroro Competitivo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3005_006.tab.bytes": {
+    "1": {"ActorName": ["Competitive Kuroro", "Kuroro Competitivo"]},
+    "2": {"ActorName": ["Competitive Kuroro", "Kuroro Competitivo"]},
+    "4": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "5": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "6": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "7": {"ActorName": ["Staff Member", "Membro da equipe"]},
+    "8": {"ActorName": ["Staff Member", "Membro da equipe"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3014_001.tab.bytes": {
+    "3": {"ActorName": ["Commandant", "Comandante"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_005.tab.bytes": {
+    "2": {"ActorName": ["Lute", "Alaúde"]},
+    "5": {"ActorName": ["Lute", "Alaúde"]},
+    "6": {"ActorName": ["Lute", "Alaúde"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_006.tab.bytes": {
+    "1": {"ActorName": ["Lute", "Alaúde"]},
+    "2": {"ActorName": ["Lute", "Alaúde"]},
+    "4": {"ActorName": ["Lute", "Alaúde"]},
+    "8": {"ActorName": ["Lute", "Alaúde"]},
+    "14": {"ActorName": ["Lute", "Alaúde"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_007.tab.bytes": {
+    "2": {"ActorName": ["Lute", "Alaúde"]},
+    "4": {"ActorName": ["Lute", "Alaúde"]},
+    "9": {"ActorName": ["Lute", "Alaúde"]},
+    "10": {"ActorName": ["Lute", "Alaúde"]},
+    "14": {"ActorName": ["Lute", "Alaúde"]},
+    "15": {"ActorName": ["Lute", "Alaúde"]},
+    "16": {"ActorName": ["Lute", "Alaúde"]},
+    "17": {"ActorName": ["Lute", "Alaúde"]},
+    "19": {"ActorName": ["Lute", "Alaúde"]},
+    "20": {"ActorName": ["Lute", "Alaúde"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_102.tab.bytes": {
+    "1": {"ActorName": ["Lute", "Alaúde"]},
+    "2": {"ActorName": ["Lute", "Alaúde"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_001_new.tab.bytes": {
+    "1": {"ActorName": ["Engineer", "Engenheiro"]},
+    "2": {"ActorName": ["Engineer", "Engenheiro"]},
+    "4": {"ActorName": ["Engineer", "Engenheiro"]},
+    "5": {"ActorName": ["Engineer", "Engenheiro"]},
+    "6": {"ActorName": ["Engineer", "Engenheiro"]},
+    "8": {"ActorName": ["Engineer", "Engenheiro"]},
+    "9": {"ActorName": ["Engineer", "Engenheiro"]},
+    "10": {"ActorName": ["Engineer", "Engenheiro"]},
+    "13": {"ActorName": ["Engineer", "Engenheiro"]},
+    "15": {"ActorName": ["Engineer", "Engenheiro"]},
+    "16": {"ActorName": ["Engineer", "Engenheiro"]},
+    "17": {"ActorName": ["Engineer", "Engenheiro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_002.tab.bytes": {
+    "1": {"ActorName": ["Engineer", "Engenheiro"]},
+    "4": {"ActorName": ["Engineer", "Engenheiro"]},
+    "5": {"ActorName": ["Engineer", "Engenheiro"]},
+    "6": {"ActorName": ["Engineer", "Engenheiro"]},
+    "7": {"ActorName": ["Engineer", "Engenheiro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_002_new.tab.bytes": {
+    "1": {"ActorName": ["Engineer", "Engenheiro"]},
+    "4": {"ActorName": ["Engineer", "Engenheiro"]},
+    "5": {"ActorName": ["Engineer", "Engenheiro"]},
+    "6": {"ActorName": ["Engineer", "Engenheiro"]},
+    "7": {"ActorName": ["Engineer", "Engenheiro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_005.tab.bytes": {
+    "1": {"ActorName": ["Engineer", "Engenheiro"]},
+    "2": {"ActorName": ["Engineer", "Engenheiro"]},
+    "4": {"ActorName": ["Engineer", "Engenheiro"]},
+    "5": {"ActorName": ["Engineer", "Engenheiro"]},
+    "6": {"ActorName": ["Engineer", "Engenheiro"]},
+    "8": {"ActorName": ["Engineer", "Engenheiro"]},
+    "9": {"ActorName": ["Engineer", "Engenheiro"]},
+    "10": {"ActorName": ["Engineer", "Engenheiro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_005_new.tab.bytes": {
+    "1": {"ActorName": ["Engineer", "Engenheiro"]},
+    "2": {"ActorName": ["Engineer", "Engenheiro"]},
+    "4": {"ActorName": ["Engineer", "Engenheiro"]},
+    "5": {"ActorName": ["Engineer", "Engenheiro"]},
+    "6": {"ActorName": ["Engineer", "Engenheiro"]},
+    "8": {"ActorName": ["Engineer", "Engenheiro"]},
+    "9": {"ActorName": ["Engineer", "Engenheiro"]},
+    "10": {"ActorName": ["Engineer", "Engenheiro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_006.tab.bytes": {
+    "1": {"ActorName": ["Engineer", "Engenheiro"]},
+    "2": {"ActorName": ["Engineer", "Engenheiro"]},
+    "3": {"ActorName": ["Engineer", "Engenheiro"]},
+    "5": {"ActorName": ["Engineer", "Engenheiro"]},
+    "6": {"ActorName": ["Engineer", "Engenheiro"]},
+    "7": {"ActorName": ["Engineer", "Engenheiro"]},
+    "9": {"ActorName": ["Engineer", "Engenheiro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_006_new.tab.bytes": {
+    "1": {"ActorName": ["Engineer", "Engenheiro"]},
+    "2": {"ActorName": ["Engineer", "Engenheiro"]},
+    "3": {"ActorName": ["Engineer", "Engenheiro"]},
+    "6": {"ActorName": ["Engineer", "Engenheiro"]},
+    "7": {"ActorName": ["Engineer", "Engenheiro"]},
+    "8": {"ActorName": ["Engineer", "Engenheiro"]},
+    "9": {"ActorName": ["Engineer", "Engenheiro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_014.tab.bytes": {
+    "1": {"ActorName": ["System", "Sistema"]},
+    "2": {"ActorName": ["Simon", "Simon"]},
+    "5": {"ActorName": ["Simon", "Simon"]},
+    "7": {"ActorName": ["Simon", "Simon"]},
+    "9": {"ActorName": ["Simon", "Simon"]},
+    "12": {"ActorName": ["Simon", "Simon"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_021.tab.bytes": {
+    "3": {"ActorName": ["Simon", "Simon"]},
+    "4": {"ActorName": ["Simon", "Simon"]},
+    "10": {"ActorName": ["Simon", "Simon"]},
+    "13": {"ActorName": ["Simon", "Simon"]},
+    "15": {"ActorName": ["Simon", "Simon"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_022.tab.bytes": {
+    "1": {"ActorName": ["F.O.S. Instructor", "F.O.S. Instrutor"]},
+    "2": {"ActorName": ["F.O.S. Instructor", "F.O.S. Instrutor"]},
+    "3": {"ActorName": ["F.O.S. Instructor", "F.O.S. Instrutor"]},
+    "4": {"ActorName": ["F.O.S. Instructor", "F.O.S. Instrutor"]},
+    "5": {"ActorName": ["F.O.S. Instructor", "F.O.S. Instrutor"]},
+    "6": {"ActorName": ["F.O.S. Instructor", "F.O.S. Instrutor"]},
+    "7": {"ActorName": ["F.O.S. Instructor", "F.O.S. Instrutor"]},
+    "8": {"ActorName": ["F.O.S. Instructor", "F.O.S. Instrutor"]},
+    "9": {"ActorName": ["F.O.S. Instructor", "F.O.S. Instrutor"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_023.tab.bytes": {
+    "1": {"ActorName": ["Female Student A", "Aluna A"]},
+    "2": {"ActorName": ["Female Student B", "Aluna B"]},
+    "3": {"ActorName": ["Female Student A", "Aluna A"]},
+    "4": {"ActorName": ["Female Student A", "Aluna A"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_027.tab.bytes": {
+    "1": {"ActorName": ["Soldier", "Soldado"]},
+    "2": {"ActorName": ["Soldier", "Soldado"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_028.tab.bytes": {
+    "1": {"ActorName": ["F.O.S. Student A", "F.O.S. Aluno A"]},
+    "2": {"ActorName": ["F.O.S. Student B", "F.O.S. Aluno B"]},
+    "3": {"ActorName": ["F.O.S. Student A", "F.O.S. Aluno A"]},
+    "4": {"ActorName": ["F.O.S. Student A", "F.O.S. Aluno A"]},
+    "5": {"ActorName": ["F.O.S. Student C", "F.O.S. Aluno C"]},
+    "6": {"ActorName": ["F.O.S. Student A", "F.O.S. Aluno A"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_029.tab.bytes": {
+    "1": {"ActorName": ["Construct", "Constructo"]},
+    "2": {"ActorName": ["Well-Dressed Man", "Homem bem vestido"]},
+    "3": {"ActorName": ["Construct", "Constructo"]},
+    "4": {"ActorName": ["Well-Dressed Man", "Homem bem vestido"]},
+    "5": {"ActorName": ["Well-Dressed Man", "Homem bem vestido"]},
+    "6": {"ActorName": ["Well-Dressed Man", "Homem bem vestido"]},
+    "7": {"ActorName": ["Well-Dressed Man", "Homem bem vestido"]},
+    "8": {"ActorName": ["Well-Dressed Man", "Homem bem vestido"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_004.tab.bytes": {
+    "1": {"ActorName": ["Carving-Ku", "Escultura-Ku"]},
+    "3": {"ActorName": ["Carving-Ku", "Escultura-Ku"]},
+    "5": {"ActorName": ["Carving-Ku", "Escultura-Ku"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_005.tab.bytes": {
+    "1": {"ActorName": ["Carving-Ku", "Escultura-Ku"]},
+    "3": {"ActorName": ["Carving-Ku", "Escultura-Ku"]},
+    "5": {"ActorName": ["Carving-Ku", "Escultura-Ku"]},
+    "7": {"ActorName": ["Carving-Ku", "Escultura-Ku"]},
+    "8": {"ActorName": ["Carving-Ku", "Escultura-Ku"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_007.tab.bytes": {
+    "4": {"ActorName": ["Apprentice", "Aprendiz"]},
+    "5": {"ActorName": ["Apprentice", "Aprendiz"]},
+    "6": {"ActorName": ["Apprentice", "Aprendiz"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_008.tab.bytes": {
+    "1": {"ActorName": ["Apprentice", "Aprendiz"]},
+    "2": {"ActorName": ["Apprentice", "Aprendiz"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2100003.tab.bytes": {
+    "2": {"ActorName": ["Construct", "Constructo"]},
+    "7": {"ActorName": ["Construct", "Constructo"]},
+    "8": {"ActorName": ["Construct", "Constructo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2100005.tab.bytes": {
+    "1": {"ActorName": ["Sirian", "Siriano"]},
+    "2": {"ActorName": ["Sirian", "Siriano"]},
+    "5": {"ActorName": ["Sirian", "Siriano"]},
+    "7": {"ActorName": ["Sirian", "Siriano"]},
+    "8": {"ActorName": ["Sirian", "Siriano"]},
+    "10": {"ActorName": ["Sirian", "Siriano"]},
+    "11": {"ActorName": ["Sirian", "Siriano"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2100007.tab.bytes": {
+    "1": {"ActorName": ["Weidong", "Wei Dong"]},
+    "2": {"ActorName": ["Wen He", "Quando ele"]},
+    "3": {"ActorName": ["Weidong", "Wei Dong"]},
+    "6": {"ActorName": ["Weidong", "Wei Dong"]},
+    "8": {"ActorName": ["Wen He", "Quando ele"]},
+    "9": {"ActorName": ["Wen He", "Quando ele"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2100018.tab.bytes": {
+    "1": {"ActorName": ["Imogen", "Imogênio"]},
+    "4": {"ActorName": ["Imogen", "Imogênio"]},
+    "6": {"ActorName": ["Imogen", "Imogênio"]},
+    "7": {"ActorName": ["Imogen", "Imogênio"]},
+    "10": {"ActorName": ["Imogen", "Imogênio"]},
+    "11": {"ActorName": ["Imogen", "Imogênio"]},
+    "14": {"ActorName": ["Imogen", "Imogênio"]},
+    "16": {"ActorName": ["Imogen", "Imogênio"]},
+    "18": {"ActorName": ["Imogen", "Imogênio"]},
+    "20": {"ActorName": ["Imogen", "Imogênio"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2200015.tab.bytes": {
+    "220001501": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001505": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001506": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001507": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001508": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001509": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001512": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001513": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001514": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001517": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001518": {"ActorName": ["Film Promoter", "Promotor de Cinema"]},
+    "220001519": {"ActorName": ["Film Promoter", "Promotor de Cinema"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2200017.tab.bytes": {
+    "1001": {"ActorName": ["Cinema Ticket Seller", "Vendedor de ingressos de cinema"]},
+    "1003": {"ActorName": ["Cinema Ticket Seller", "Vendedor de ingressos de cinema"]},
+    "1004": {"ActorName": ["Cinema Ticket Seller", "Vendedor de ingressos de cinema"]},
+    "1005": {"ActorName": ["Cinema Ticket Seller", "Vendedor de ingressos de cinema"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2200022.tab.bytes": {
+    "220002201": {"ActorName": ["Merchandise Seller", "Vendedor de mercadorias"]},
+    "220002203": {"ActorName": ["Merchandise Seller", "Vendedor de mercadorias"]},
+    "220002205": {"ActorName": ["Merchandise Seller", "Vendedor de mercadorias"]},
+    "220002208": {"ActorName": ["Merchandise Seller", "Vendedor de mercadorias"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2300001.tab.bytes": {
+    "1": {"ActorName": ["Green-Ku", "Verde-Ku"]},
+    "2": {"ActorName": ["Green-Ku", "Verde-Ku"]},
+    "3": {"ActorName": ["Green-Ku", "Verde-Ku"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2300002.tab.bytes": {
+    "1": {"ActorName": ["Flower-Ku", "Flor-Ku"]},
+    "5": {"ActorName": ["Flower-Ku", "Flor-Ku"]},
+    "6": {"ActorName": ["Flower-Ku", "Flor-Ku"]},
+    "7": {"ActorName": ["Flower-Ku", "Flor-Ku"]},
+    "8": {"ActorName": ["Flower-Ku", "Flor-Ku"]},
+    "10": {"ActorName": ["Flower-Ku", "Flor-Ku"]},
+    "11": {"ActorName": ["Flower-Ku", "Flor-Ku"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2300012.tab.bytes": {
+    "1": {"ActorName": ["Anchedore", "Anquedore"]},
+    "4": {"ActorName": ["Anchedore", "Anquedore"]},
+    "5": {"ActorName": ["Anchedore", "Anquedore"]},
+    "7": {"ActorName": ["Anchedore", "Anquedore"]},
+    "8": {"ActorName": ["Anchedore", "Anquedore"]},
+    "9": {"ActorName": ["Anchedore", "Anquedore"]},
+    "12": {"ActorName": ["Anchedore", "Anquedore"]},
+    "13": {"ActorName": ["Anchedore", "Anquedore"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2300016.tab.bytes": {
+    "1": {"ActorName": ["Santi", "Santo"]},
+    "4": {"ActorName": ["Santi", "Santo"]},
+    "5": {"ActorName": ["Santi", "Santo"]},
+    "7": {"ActorName": ["Santi", "Santo"]},
+    "8": {"ActorName": ["Santi", "Santo"]},
+    "9": {"ActorName": ["Santi", "Santo"]},
+    "10": {"ActorName": ["Santi", "Santo"]},
+    "13": {"ActorName": ["Santi", "Santo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2400010.tab.bytes": {
+    "1": {"ActorName": ["Greenie", "Verde"]},
+    "2": {"ActorName": ["Greenie", "Verde"]},
+    "4": {"ActorName": ["Greenie", "Verde"]},
+    "5": {"ActorName": ["Greenie", "Verde"]},
+    "7": {"ActorName": ["Greenie", "Verde"]},
+    "10": {"ActorName": ["Greenie", "Verde"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2400011.tab.bytes": {
+    "1": {"ActorName": ["Kargo", "Cargo"]},
+    "2": {"ActorName": ["Kargo", "Cargo"]},
+    "4": {"ActorName": ["Kargo", "Cargo"]},
+    "6": {"ActorName": ["Kargo", "Cargo"]},
+    "8": {"ActorName": ["Kargo", "Cargo"]},
+    "10": {"ActorName": ["Kargo", "Cargo"]},
+    "12": {"ActorName": ["Kargo", "Cargo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2900002.tab.bytes": {
+    "1": {"ActorName": ["Female Student B", "Aluna B"]},
+    "2": {"ActorName": ["Male Student A", "Estudante masculino A"]},
+    "3": {"ActorName": ["Female Student B", "Aluna B"]},
+    "5": {"ActorName": ["Female Student B", "Aluna B"]},
+    "6": {"ActorName": ["Male Student A", "Estudante masculino A"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2900004.tab.bytes": {
+    "1": {"ActorName": ["Instructor Hartmann", "Instrutor Hartmann"]},
+    "2": {"ActorName": ["Graduate", "Graduação"]},
+    "3": {"ActorName": ["Graduate", "Graduação"]},
+    "4": {"ActorName": ["Instructor Hartmann", "Instrutor Hartmann"]},
+    "5": {"ActorName": ["Instructor Hartmann", "Instrutor Hartmann"]},
+    "6": {"ActorName": ["Graduate", "Graduação"]},
+    "7": {"ActorName": ["Graduate", "Graduação"]},
+    "8": {"ActorName": ["Instructor Hartmann", "Instrutor Hartmann"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2900006.tab.bytes": {
+    "1": {"ActorName": ["Male Student A", "Estudante masculino A"]},
+    "2": {"ActorName": ["Male Student A", "Estudante masculino A"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2900010.tab.bytes": {
+    "1": {"ActorName": ["Strict Instructor", "Instrutor Estrito"]},
+    "2": {"ActorName": ["Kind Professor", "Professor gentil"]},
+    "3": {"ActorName": ["Strict Instructor", "Instrutor Estrito"]},
+    "4": {"ActorName": ["Strict Instructor", "Instrutor Estrito"]},
+    "5": {"ActorName": ["Kind Professor", "Professor gentil"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2900021.tab.bytes": {
+    "1": {"ActorName": ["Male Student A", "Estudante masculino A"]},
+    "2": {"ActorName": ["Male Student A", "Estudante masculino A"]},
+    "5": {"ActorName": ["Male Student A", "Estudante masculino A"]},
+    "8": {"ActorName": ["Male Student A", "Estudante masculino A"]},
+    "9": {"ActorName": ["Male Student A", "Estudante masculino A"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2900022.tab.bytes": {
+    "3": {"ActorName": ["Male Student A", "Estudante masculino A"]},
+    "4": {"ActorName": ["Male Student A", "Estudante masculino A"]},
+    "8": {"ActorName": ["Male Student A", "Estudante masculino A"]},
+    "9": {"ActorName": ["Male Student A", "Estudante masculino A"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2900025.tab.bytes": {
+    "3": {"ActorName": ["Gege", "Gegé"]},
+    "4": {"ActorName": ["Gege", "Gegé"]},
+    "5": {"ActorName": ["Gege", "Gegé"]},
+    "8": {"ActorName": ["Gege", "Gegé"]},
+    "9": {"ActorName": ["Gege", "Gegé"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000001.tab.bytes": {
+    "1": {"ActorName": ["Service Robot XMAX", "Robô de serviço XMAX"]},
+    "3": {"ActorName": ["Service Robot XMAX", "Robô de serviço XMAX"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000007.tab.bytes": {
+    "1": {"ActorName": ["Qiu You", "Qiu Você"]},
+    "2": {"ActorName": ["Qiu You", "Qiu Você"]},
+    "4": {"ActorName": ["Qiu You", "Qiu Você"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000008.tab.bytes": {
+    "1": {"ActorName": ["Grey", "Cinza"]},
+    "2": {"ActorName": ["Grey", "Cinza"]},
+    "4": {"ActorName": ["Grey", "Cinza"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000009.tab.bytes": {
+    "1": {"ActorName": ["Huaiyue", "Huayue"]},
+    "3": {"ActorName": ["Huaiyue", "Huayue"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000011.tab.bytes": {
+    "1": {"ActorName": ["Shop-speare", "Loja"]},
+    "3": {"ActorName": ["Shop-speare", "Loja"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000012.tab.bytes": {
+    "1": {"ActorName": ["Kushushu", "Kusushu"]},
+    "3": {"ActorName": ["Kushushu", "Kusushu"]},
+    "5": {"ActorName": ["Kushushu", "Kusushu"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000015.tab.bytes": {
+    "1": {"ActorName": ["Brick", "Tijolo"]},
+    "3": {"ActorName": ["Brick", "Tijolo"]},
+    "4": {"ActorName": ["Brick", "Tijolo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000018.tab.bytes": {
+    "1": {"ActorName": ["Aegina", "Egina"]},
+    "3": {"ActorName": ["Aegina", "Egina"]},
+    "5": {"ActorName": ["Aegina", "Egina"]},
+    "6": {"ActorName": ["Aegina", "Egina"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000019.tab.bytes": {
+    "1": {"ActorName": ["Pollack", "Polaco"]},
+    "3": {"ActorName": ["Pollack", "Polaco"]},
+    "4": {"ActorName": ["Pollack", "Polaco"]},
+    "7": {"ActorName": ["Pollack", "Polaco"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000022.tab.bytes": {
+    "2": {"ActorName": ["Male Tourist", "Turista masculino"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000024.tab.bytes": {
+    "1": {"ActorName": ["Male Tourist", "Turista masculino"]},
+    "2": {"ActorName": ["Male Tourist", "Turista masculino"]},
+    "4": {"ActorName": ["Male Tourist", "Turista masculino"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000025.tab.bytes": {
+    "1": {"ActorName": ["Kussistant", "Assistente"]},
+    "2": {"ActorName": ["Kussistant", "Assistente"]},
+    "3": {"ActorName": ["Kussistant", "Assistente"]},
+    "4": {"ActorName": ["Kussistant", "Assistente"]},
+    "5": {"ActorName": ["Kussistant", "Assistente"]},
+    "6": {"ActorName": ["Kussistant", "Assistente"]},
+    "7": {"ActorName": ["Kussistant", "Assistente"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000102.tab.bytes": {
+    "1": {"ActorName": ["Amy", "Amiga"]},
+    "2": {"ActorName": ["Amy", "Amiga"]},
+    "4": {"ActorName": ["Amy", "Amiga"]},
+    "6": {"ActorName": ["Amy", "Amiga"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000103.tab.bytes": {
+    "1": {"ActorName": ["Mitt", "Luva"]},
+    "3": {"ActorName": ["Mitt", "Luva"]},
+    "4": {"ActorName": ["Mitt", "Luva"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000104.tab.bytes": {
+    "1": {"ActorName": ["Belle", "Bela"]},
+    "3": {"ActorName": ["Belle", "Bela"]},
+    "5": {"ActorName": ["Belle", "Bela"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000108.tab.bytes": {
+    "1": {"ActorName": ["Holly", "Azevinho"]},
+    "2": {"ActorName": ["Holly", "Azevinho"]},
+    "5": {"ActorName": ["Holly", "Azevinho"]},
+    "6": {"ActorName": ["Holly", "Azevinho"]},
+    "7": {"ActorName": ["Holly", "Azevinho"]},
+    "8": {"ActorName": ["Holly", "Azevinho"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000111.tab.bytes": {
+    "1": {"ActorName": ["Nantao", "Nantão"]},
+    "3": {"ActorName": ["Nantao", "Nantão"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000114.tab.bytes": {
+    "1": {"ActorName": ["Edeline", "Edelina"]},
+    "3": {"ActorName": ["Edeline", "Edelina"]},
+    "4": {"ActorName": ["Edeline", "Edelina"]},
+    "5": {"ActorName": ["Edeline", "Edelina"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000115.tab.bytes": {
+    "1": {"ActorName": ["Black Kuroro", "Kuroro Negro"]},
+    "2": {"ActorName": ["White Kuroro", "Kuroro Branco"]},
+    "3": {"ActorName": ["Black Kuroro", "Kuroro Negro"]},
+    "4": {"ActorName": ["White Kuroro", "Kuroro Branco"]},
+    "5": {"ActorName": ["Black Kuroro", "Kuroro Negro"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000117.tab.bytes": {
+    "1": {"ActorName": ["Kussistant", "Assistente"]},
+    "2": {"ActorName": ["Kussistant", "Assistente"]},
+    "3": {"ActorName": ["Kussistant", "Assistente"]},
+    "4": {"ActorName": ["Kussistant", "Assistente"]},
+    "5": {"ActorName": ["Kussistant", "Assistente"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000118.tab.bytes": {
+    "1": {"ActorName": ["Kussistant", "Assistente"]},
+    "2": {"ActorName": ["Kussistant", "Assistente"]},
+    "3": {"ActorName": ["Kussistant", "Assistente"]},
+    "4": {"ActorName": ["Kussistant", "Assistente"]},
+    "5": {"ActorName": ["Kussistant", "Assistente"]},
+    "6": {"ActorName": ["Kussistant", "Assistente"]},
+    "7": {"ActorName": ["Kussistant", "Assistente"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000120.tab.bytes": {
+    "1": {"ActorName": ["\"Doctor\" Researcher", "Pesquisador \"Doutor\""]},
+    "3": {"ActorName": ["\"Doctor\" Researcher", "Pesquisador \"Doutor\""]},
+    "4": {"ActorName": ["\"Doctor\" Researcher", "Pesquisador \"Doutor\""]},
+    "6": {"ActorName": ["\"Doctor\" Researcher", "Pesquisador \"Doutor\""]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000202.tab.bytes": {
+    "1": {"ActorName": ["Angry Tourist", "Turista irritado"]},
+    "3": {"ActorName": ["Angry Tourist", "Turista irritado"]},
+    "5": {"ActorName": ["Angry Tourist", "Turista irritado"]},
+    "6": {"ActorName": ["Angry Tourist", "Turista irritado"]},
+    "7": {"ActorName": ["Angry Tourist", "Turista irritado"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000203.tab.bytes": {
+    "1": {"ActorName": ["Rose", "Rosa"]},
+    "2": {"ActorName": ["Rose", "Rosa"]},
+    "3": {"ActorName": ["Rose", "Rosa"]},
+    "4": {"ActorName": ["Rose", "Rosa"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000210.tab.bytes": {
+    "2": {"ActorName": ["Gray Boots", "Botas Cinzentas"]},
+    "4": {"ActorName": ["Gray Boots", "Botas Cinzentas"]},
+    "6": {"ActorName": ["Gray Boots", "Botas Cinzentas"]},
+    "10": {"ActorName": ["Gray Boots", "Botas Cinzentas"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000214.tab.bytes": {
+    "1": {"ActorName": ["Kussistant", "Assistente"]},
+    "2": {"ActorName": ["Kussistant", "Assistente"]},
+    "3": {"ActorName": ["Kussistant", "Assistente"]},
+    "4": {"ActorName": ["Kussistant", "Assistente"]},
+    "5": {"ActorName": ["Kussistant", "Assistente"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000301.tab.bytes": {
+    "1": {"ActorName": ["Military Drone", "Drone Militar"]},
+    "2": {"ActorName": ["Military Drone", "Drone Militar"]},
+    "3": {"ActorName": ["Military Drone", "Drone Militar"]},
+    "4": {"ActorName": ["Military Drone", "Drone Militar"]},
+    "5": {"ActorName": ["Military Drone", "Drone Militar"]},
+    "6": {"ActorName": ["Military Drone", "Drone Militar"]},
+    "7": {"ActorName": ["Military Drone", "Drone Militar"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000302.tab.bytes": {
+    "1": {"ActorName": ["Construct Soldier", "Soldado Constructo"]},
+    "2": {"ActorName": ["Construct Soldier", "Soldado Constructo"]},
+    "3": {"ActorName": ["Construct Soldier", "Soldado Constructo"]},
+    "4": {"ActorName": ["Construct Soldier", "Soldado Constructo"]},
+    "5": {"ActorName": ["Construct Soldier", "Soldado Constructo"]},
+    "6": {"ActorName": ["Construct Soldier", "Soldado Constructo"]},
+    "7": {"ActorName": ["Construct Soldier", "Soldado Constructo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000307.tab.bytes": {
+    "1": {"ActorName": ["Viktor", "Vitor"]},
+    "2": {"ActorName": ["Viktor", "Vitor"]},
+    "3": {"ActorName": ["Viktor", "Vitor"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000311.tab.bytes": {
+    "1": {"ActorName": ["Rong", "Ronda"]},
+    "2": {"ActorName": ["Rong", "Ronda"]},
+    "4": {"ActorName": ["Rong", "Ronda"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000313.tab.bytes": {
+    "2": {"ActorName": ["Male Construct", "Masculino Constructo"]},
+    "4": {"ActorName": ["Male Construct", "Masculino Constructo"]},
+    "5": {"ActorName": ["Male Construct", "Masculino Constructo"]},
+    "6": {"ActorName": ["Male Construct", "Masculino Constructo"]},
+    "7": {"ActorName": ["Male Construct", "Masculino Constructo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000314.tab.bytes": {
+    "1": {"ActorName": ["Construct", "Constructo"]},
+    "2": {"ActorName": ["Engineer", "Engenheiro"]},
+    "3": {"ActorName": ["Construct", "Constructo"]},
+    "4": {"ActorName": ["Engineer", "Engenheiro"]},
+    "5": {"ActorName": ["Engineer", "Engenheiro"]},
+    "6": {"ActorName": ["Engineer", "Engenheiro"]},
+    "7": {"ActorName": ["Construct", "Constructo"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/explorationability/scanability/scanplusbescannedactorinfo.tab.bytes": {
+    "1": {"Name": ["Object Name: Kuroro077", "Nome do objeto: Kuroro077"]},
+    "2": {"Name": ["Object Name: Kuroro089", "Nome do objeto: Kuroro089"]},
+    "3": {"Name": ["Object Name: Kuroro162", "Nome do objeto: Kuroro162"]},
+    "4": {"Name": ["Object Name: Kuroro107", "Nome do objeto: Kuroro107"]},
+    "5": {"Name": ["Object Name: Camera", "Nome do objeto: Câmera"]},
+    "7": {"Introduction": ["Unstable Stride", "Passo instável"]},
+    "12": {"Name": ["Object Name: Drone 073", "Nome do objeto: Drone 073"]},
+    "13": {"Name": ["Object Name: Drone 074", "Nome do objeto: Drone 074"]},
+    "14": {"Name": ["Object Name: Drone 075", "Nome do objeto: Drone 075"]},
+    "15": {"Name": ["Object Name: Drone 076", "Nome do objeto: Drone 076"]},
+    "17": {"Name": ["Object Name: Kuroro089", "Nome do objeto: Kuroro089"]},
+    "18": {"Name": ["Object Name: Kuroro073", "Nome do objeto: Kuroro073"]},
+    "19": {"Name": ["Object Name: Kuroro076", "Nome do objeto: Kuroro076"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/fighttips.tab.bytes": {
+    "1001": {"Desc": ["The door is open", "A porta está aberta"]},
+    "1002": {"Desc": ["The door is closed", "A porta está fechada"]},
+    "12021": {"Desc": ["Keep moving", "Continue andando"]},
+    "900200": {"Desc": ["Type 1\\nBanner Tip {0}", "Tipo 1\\nDica de banner {0}"]},
+    "102101": {"Title": ["Avoid the Obstacles", "Evite os obstáculos"]},
+    "102102": {"Title": ["Explosion Countdown", "Contagem regressiva de explosão"]},
+    "102103": {"Title": ["Calculation of Score", "Cálculo da pontuação"]},
+    "102104": {"Title": ["Avoid the Obstacles", "Evite os obstáculos"]},
+    "102105": {"Title": ["Explosion Countdown", "Contagem regressiva de explosão"]},
+    "102106": {"Title": ["Calculation of Score", "Cálculo da pontuação"]},
+    "102107": {"Title": ["Avoid the Obstacles", "Evite os obstáculos"]},
+    "102108": {"Title": ["Explosion Countdown", "Contagem regressiva de explosão"]},
+    "102109": {"Title": ["Calculation of Score", "Cálculo da pontuação"]},
+    "102110": {"Title": ["Avoid the Obstacles", "Evite os obstáculos"]},
+    "102111": {"Title": ["Explosion Countdown", "Contagem regressiva de explosão"]},
+    "102112": {"Title": ["Calculation of Score", "Cálculo da pontuação"]},
+    "102113": {"Title": ["Avoid the Obstacles", "Evite os obstáculos"]},
+    "102114": {"Title": ["Explosion Countdown", "Contagem regressiva de explosão"]},
+    "102115": {"Title": ["Calculation of Score", "Cálculo da pontuação"]},
+    "104101": {"Title": ["Preparation Phase", "Fase de Preparação"]},
+    "104102": {"Title": ["Battle Phase", "Fase de Batalha"]},
+    "104103": {"Title": ["Final Phase", "Fase Final"]},
+    "104108": {"Desc": ["Game Over", "Fim do jogo"]},
+    "90202": {"Desc": ["Battle ends in {0}s", "A batalha termina em {0}s"]}
+  },
+  "assets/temp/bytes/client/statussyncfight/uinode/uibufficon.tab.bytes": {
+    "105301": {"Name": ["ATK Boost", "ATQ Aumento"]},
+    "105302": {"Name": ["Healing Boost", "Impulso de cura"]},
+    "105303": {"Name": ["DMG Reduction", "Dano Redução"]},
+    "105304": {"Name": ["ATK Boost", "ATQ Aumento"]},
+    "105305": {"Name": ["ATK Boost", "ATQ Aumento"]},
+    "105306": {"Name": ["Healing Boost", "Impulso de cura"]},
+    "1025101": {"Name": ["Ignite", "Acender"]},
+    "1025104": {"Name": ["CRIT", "CRÍTICO"]},
+    "1025105": {"Name": ["Block", "Bloquear"]},
+    "1025107": {"Name": ["Rage", "Raiva"]},
+    "1025108": {"Name": ["Berserk", "Furioso"]},
+    "1025111": {"Name": ["Fatigue", "Fadiga"]},
+    "1025901": {"Name": ["Initiative Up", "Iniciativa para cima"]},
+    "1025902": {"Name": ["Hypersequence Up", "Hipersequência para cima"]},
+    "1025903": {"Name": ["Fighting Will Up", "A luta aumentará"]},
+    "1025904": {"Name": ["ATK Up", "ATQ Acima"]},
+    "1025905": {"Name": ["HP Up", "PV Acima"]},
+    "1052254": {"Name": ["Assault", "Assalto"]},
+    "1052383": {"Name": ["Resolved", "Resolvido"]},
+    "1057021": {"Name": ["Blazing Edge", "Borda Flamejante"]},
+    "8060029": {"Name": ["Resurrection", "Ressurreição"]},
+    "10255071": {"Name": ["DMG Up", "Dano Acima"]},
+    "10255091": {"Name": ["Stamina Refund", "Reembolso de Vigor"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/level.tab.bytes": {
+    "1011": {"Name": ["Magic Square Bounce", "Salto do Quadrado Mágico"]},
+    "1021": {"Name": ["Magic Square Bounce", "Salto do Quadrado Mágico"]},
+    "1031": {"Name": ["Magic Square Bounce", "Salto do Quadrado Mágico"]},
+    "1082": {"Name": ["Roguelike 6 Stage 1", "Roguelike 6 Estágio 1"]},
+    "1083": {"Name": ["Roguelike 6 Stage 2", "Roguelike 6 Estágio 2"]},
+    "1084": {"Name": ["Roguelike 6 Stage 3", "Roguelike 6 Estágio 3"]},
+    "4003": {"Name": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "9001": {"Name": ["教学关Relink", "教学关Revincular"]},
+    "9002": {"Name": ["Relink白龙-难度1", "Revincular白龙-难度1"]},
+    "9003": {"Name": ["Relink白龙-难度2", "Revincular白龙-难度2"]},
+    "9004": {"Name": ["Relink白龙-难度3", "Revincular白龙-难度3"]},
+    "9005": {"Name": ["Relink白龙-难度4", "Revincular白龙-难度4"]},
+    "9006": {"Name": ["Relink白龙-难度5", "Revincular白龙-难度5"]},
+    "9009": {"Name": ["Relink黑辉-难度3", "Revincular黑辉-难度3"]},
+    "9010": {"Name": ["Relink黑辉-难度4", "Revincular黑辉-难度4"]},
+    "9011": {"Name": ["Relink黑辉-难度5", "Revincular黑辉-难度5"]},
+    "9012": {"Name": ["Relink White Dragon", "Revincular Dragão Branco"]},
+    "9013": {"Name": ["Relink千子-难度1", "Revincular千子-难度1"]},
+    "9014": {"Name": ["Relink千子-难度2", "Revincular千子-难度2"]},
+    "9015": {"Name": ["Relink千子-难度3", "Revincular千子-难度3"]},
+    "9016": {"Name": ["Relink千子-难度4", "Revincular千子-难度4"]},
+    "9017": {"Name": ["Relink千子-难度5", "Revincular千子-难度5"]},
+    "90002": {"Name": ["Relink White Dragon", "Revincular Dragão Branco"]},
+    "90006": {"Name": ["Relink White Dragon", "Revincular Dragão Branco"]},
+    "90007": {"Name": ["Relink White Dragon", "Revincular Dragão Branco"]},
+    "90008": {"Name": ["Relink White Dragon", "Revincular Dragão Branco"]},
+    "90009": {"Name": ["Relink千子", "Vincular novamente"]},
+    "4023": {"Name": ["Froggie Story Mission", "Missão da História do Froggie"]},
+    "4026": {"Name": ["Froggie Story Mission", "Missão da História do Froggie"]},
+    "4027": {"Name": ["Froggie Story Mission", "Missão da História do Froggie"]},
+    "4028": {"Name": ["Froggie Story Mission", "Missão da História do Froggie"]},
+    "4029": {"Name": ["Froggie Story Mission", "Missão da História do Froggie"]},
+    "4030": {"Name": ["Froggie Story Mission", "Missão da História do Froggie"]},
+    "4031": {"Name": ["Froggie Story Mission", "Missão da História do Froggie"]},
+    "4032": {"Name": ["Military Security Area", "Área de Segurança Militar"]},
+    "4034": {"Name": ["Military Security Area", "Área de Segurança Militar"]},
+    "4036": {"Name": ["Military Security Area", "Área de Segurança Militar"]},
+    "6002": {"Name": ["Virtual Training Field", "Campo de treinamento virtual"]},
+    "4038": {"Name": ["Liv Invitation Mission", "Liv Missão de convite"]},
+    "4039": {"Name": ["Lee Invitation Mission", "Lee Missão de convite"]},
+    "4042": {"Name": ["Military Security Area", "Área de Segurança Militar"]},
+    "4043": {"Name": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "6003": {"Name": ["Virtual Training Field", "Campo de treinamento virtual"]},
+    "6004": {"Name": ["Babylonia 2.0 Demo", "Babylonia Demonstração 2.0"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/mappintext/mappintext_5001.tab.bytes": {
+    "1100003": {"Name": ["Olympia Art Gallery", "Galeria de Arte Olympia"]},
+    "1100005": {"Name": ["Dreamglow Gardens", "Jardins Dreamglow"]},
+    "1100006": {"Name": ["Knowledge Promenade", "Passeio do Conhecimento"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_1001.tab.bytes": {
+    "900003": {"Name": ["Guide", "Guia"]},
+    "900004": {"Name": ["Server", "Servidor"]},
+    "900006": {"Name": ["New Male NPC 3 (Story)", "Novo NPC Masculino 3 (História)"]},
+    "900007": {"Name": ["New Male NPC 4 (Story)", "Novo NPC Masculino 4 (História)"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_1002.tab.bytes": {
+    "1000006": {"Name": ["I'm Mina", "Meu nome é Mina"]},
+    "1000007": {"Name": ["I'm the Navigator", "Eu sou o Navegador"]},
+    "1000022": {"Name": ["New Rosetta", "Novo Rosetta"]},
+    "1000025": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "1000029": {"Name": ["Male Construct", "Masculino Constructo"]},
+    "1000039": {"Name": ["I'm a Polar Soldier", "Sou um soldado polar"]},
+    "1000040": {"Name": ["Service Robot", "Robô de serviço"]},
+    "1000041": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1000042": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "1000043": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "1000046": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1000047": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1000052": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "1000060": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1000061": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1000063": {"Name": ["Service Robot", "Robô de serviço"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2001.tab.bytes": {
+    "600001": {"Name": ["Angry Woman", "Mulher irritada"]},
+    "600007": {"Name": ["Suspect No. 1", "Suspeito nº 1"]},
+    "600008": {"Name": ["Suspect No. 2", "Suspeito nº 2"], "InteractOptionTexts[0]": ["Question suspects", "Questionar suspeitos"]},
+    "600016": {"Name": ["Service Robot XMAX", "Robô de serviço XMAX"]},
+    "600003": {"InteractOptionTexts[0]": ["Enter the secret base", "Entre na base secreta"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2003.tab.bytes": {
+    "500002": {"Name": ["Haley", "Hayley"]},
+    "500003": {"Name": ["Manager Ross", "Gerente Ross"]},
+    "500008": {"Name": ["Furious Man", "Homem Furioso"]},
+    "500012": {"Name": ["Maru Bear", "Urso Maru"]},
+    "500015": {"Name": ["Maru Bear", "Urso Maru"]},
+    "500017": {"Name": ["Maru Bear", "Urso Maru"]},
+    "500024": {"Name": ["Strange Kuroro", "Estranho Kuroro"], "InteractOptionTexts[0]": ["Strange Kuroro", "Estranho Kuroro"]},
+    "500025": {"Name": ["Narcissistic Kuroro", "Kuroro narcisista"], "InteractOptionTexts[0]": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "500028": {"Name": ["Competitive Kuroro", "Kuroro Competitivo"], "InteractOptionTexts[0]": ["Competitive Kuroro", "Kuroro Competitivo"]},
+    "500029": {"Name": ["Excited Kuroro", "Kuroro animado"], "InteractOptionTexts[0]": ["Excited Kuroro", "Kuroro animado"]},
+    "500026": {"Name": ["Staff Member", "Membro da equipe"], "InteractOptionTexts[0]": ["Space Leap", "Salto Espacial"]},
+    "500016": {"Name": ["Narcissistic Kuroro", "Kuroro narcisista"], "InteractOptionTexts[0]": ["Display Photo", "Exibir foto"]},
+    "500027": {"Name": ["Haley", "Hayley"]},
+    "500011": {"InteractOptionTexts[0]": ["Start Mission", "Iniciar missão"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2007.tab.bytes": {
+    "1700001": {"InteractOptionTexts[0]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[1]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[2]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[3]": ["【NpcName】", "【NpcName】"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2008.tab.bytes": {
+    "1600001": {"InteractOptionTexts[4]": ["Poke Teddy's ears", "Cutucar as orelhas de Teddy"]},
+    "1600002": {"Name": ["Cat 3 (White)", "Gato 3 (Branco)"]},
+    "1600003": {"Name": ["Cat 3 (White)", "Gato 3 (Branco)"]},
+    "1600004": {"Name": ["Cat 1 (Calico)", "Gato 1 (Calicó)"]},
+    "1600005": {"Name": ["Cat 3 (White)", "Gato 3 (Branco)"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2009.tab.bytes": {
+    "1800001": {"InteractOptionTexts[0]": ["Start Mission", "Iniciar missão"]},
+    "1800006": {"Name": ["Male Waiter 3 (Story)", "Garçom Masculino 3 (História)"]},
+    "1800038": {"Name": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "1800040": {"Name": ["Robot NPC", "Robô NPC"]},
+    "1800043": {"Name": ["Arctic Male NPC 3", "Ártico Masculino NPC 3"]},
+    "1800044": {"Name": ["Arctic Female NPC 3", "NPC Feminino 3 do Ártico"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2011.tab.bytes": {
+    "1500001": {"InteractOptionTexts[0]": ["Start Mission", "Iniciar missão"]},
+    "1500004": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500005": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500006": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500007": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500008": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500009": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500012": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500014": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500017": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500018": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500020": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500021": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500022": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500023": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]},
+    "1500048": {"Name": ["Malfunctioning Kuroro", "Kuroro com defeito"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes": {
+    "3500001": {"InteractOptionTexts[0]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[1]": ["【NpcName】", "【NpcName】"]},
+    "3500002": {"InteractOptionTexts[0]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[1]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[2]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[3]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[4]": ["【NpcName】", "【NpcName】"]},
+    "3500003": {"InteractOptionTexts[0]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[1]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[2]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[3]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[4]": ["【NpcName】", "【NpcName】"]},
+    "3500004": {"InteractOptionTexts[0]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[1]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[2]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[3]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[4]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[5]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[6]": ["【NpcName】", "【NpcName】"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2017.tab.bytes": {
+    "3800001": {"InteractOptionTexts[0]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[1]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[2]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[3]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[4]": ["【NpcName】", "【NpcName】"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2018.tab.bytes": {
+    "4400001": {"InteractOptionTexts[0]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[1]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[2]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[3]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[4]": ["【NpcName】", "【NpcName】"], "InteractOptionTexts[5]": ["【NpcName】", "【NpcName】"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_3002.tab.bytes": {
+    "700005": {"Name": ["Event Staff", "Equipe do Evento"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4006.tab.bytes": {
+    "100028": {"Name": ["Mumbling Employee", "Funcionário resmungando"]},
+    "100059": {"Name": ["PV Duo Bubble Male NPC", "PV Duo Bubble Masculino NPC"]},
+    "100065": {"Name": ["Exhausted Employee", "Funcionário Exausto"]},
+    "100076": {"Name": ["Male Construct", "Masculino Constructo"]},
+    "100016": {"Name": ["Amy", "Amiga"]},
+    "100037": {"Name": ["Construct Customer", "Constructo Cliente"]},
+    "100079": {"Name": ["Sleepy Staff", "Pessoal sonolento"]},
+    "100086": {"Name": ["Two NPCs Sightseeing", "Passeio com dois NPCs"]},
+    "100087": {"Name": ["Strange Customer", "Cliente Estranho"]},
+    "100088": {"Name": ["Two NPCs Sightseeing", "Passeio com dois NPCs"]},
+    "100092": {"Name": ["\"Doctor\" Researcher", "Pesquisador \"Doutor\""]},
+    "100098": {"Name": ["NPC Looking at Items", "NPC olhando os itens"]},
+    "100099": {"Name": ["NPC Looking at Items", "NPC olhando os itens"]},
+    "100101": {"Name": ["Staying Passerby", "Permanecendo como Transeunte"]},
+    "100106": {"Name": ["Inside the Cedar Shop", "Dentro da Loja de Cedro"]},
+    "100107": {"Name": ["Cedar Shop Customer", "Cliente da Cedar Shop"]},
+    "100113": {"Name": ["Customer in Queue", "Cliente na fila"]},
+    "100119": {"Name": ["Wandering Passerby", "Transeunte errante"]},
+    "100129": {"Name": ["Edeline", "Edelina"]},
+    "100142": {"Name": ["Angry Tourist", "Turista irritado"]},
+    "100020": {"Name": ["Celica", "Celica"], "InteractOptionTexts[0]": ["Celica", "Celica"]},
+    "100161": {"Name": ["Waiting Customer", "Cliente aguardando"]},
+    "100173": {"Name": ["Nantao", "Nantão"]},
+    "100174": {"Name": ["Holly", "Azevinho"]},
+    "100189": {"Name": ["Badman", "Homem Mau"]},
+    "100198": {"Name": ["Resentful Passerby", "Transeunte ressentido"]},
+    "100202": {"Name": ["Huaiyue", "Huayue"]},
+    "100100": {"Name": ["Service Robot XMAX", "Robô de serviço XMAX"]},
+    "100271": {"Name": ["Rose", "Rosa"]},
+    "100272": {"Name": ["Repaired Kuroro", "Kuroro reparado"]},
+    "100275": {"Name": ["Hatted Kuroro", "Kuroro com chapéu"]},
+    "100276": {"Name": ["Three Conversing NPCs", "Três NPCs Conversando"]},
+    "100277": {"Name": ["Three Conversing NPCs", "Três NPCs Conversando"]},
+    "100285": {"Name": ["Two NPCs Conversing", "Dois NPCs conversando"]},
+    "100286": {"Name": ["Two NPCs Conversing", "Dois NPCs conversando"]},
+    "100288": {"Name": ["Female Construct 2", "Feminino Constructo 2"]},
+    "100321": {"Name": ["Qiu You", "Qiu Você"]},
+    "100011": {"Name": ["Test Mission NPC", "NPC da missão de teste"]},
+    "100013": {"Name": ["Three Conversing NPCs", "Três NPCs Conversando"]},
+    "100128": {"Name": ["New Male NPC 5", "Novo NPC Masculino 5"]},
+    "100144": {"Name": ["New Male NPC 6", "Novo NPC Masculino 6"]},
+    "100145": {"Name": ["New Male NPC 4", "Novo NPC Masculino 4"]},
+    "100149": {"Name": ["New Female NPC 7", "Nova NPC Feminina 7"]},
+    "100150": {"Name": ["New Female NPC 8", "Nova NPC Feminina 8"]},
+    "100151": {"Name": ["New Male NPC 5", "Novo NPC Masculino 5"]},
+    "100176": {"Name": ["New Male NPC 4", "Novo NPC Masculino 4"]},
+    "100177": {"Name": ["New Male NPC 6", "Novo NPC Masculino 6"]},
+    "100178": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "100179": {"Name": ["New Female NPC 1", "Nova NPC Feminina 1"]},
+    "100180": {"Name": ["New Male NPC 3", "Novo NPC Masculino 3"]},
+    "100181": {"Name": ["Waitress 9", "Garçonete 9"]},
+    "100233": {"Name": ["New Female NPC 7", "Nova NPC Feminina 7"]},
+    "100234": {"Name": ["Male Construct 3", "Masculino Constructo 3"]},
+    "100317": {"Name": ["New Female NPC 6", "Nova NPC Feminina 6"]},
+    "100323": {"Name": ["New Female NPC 7", "Nova NPC Feminina 7"]},
+    "100324": {"Name": ["New Male NPC 4", "Novo NPC Masculino 4"]},
+    "100325": {"Name": ["New Male NPC 5", "Novo NPC Masculino 5"]},
+    "100003": {"Name": ["New Male NPC 2", "Novo NPC Masculino 2"]},
+    "100005": {"Name": ["New Female NPC 4", "Nova NPC Feminina 4"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4010.tab.bytes": {
+    "800002": {"Name": ["Aegina", "Egina"]},
+    "800017": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "800018": {"Name": ["New Female NPC 5", "Nova NPC Feminina 5"]},
+    "800019": {"Name": ["New Female NPC 3", "Nova NPC Feminina 3"]},
+    "800020": {"Name": ["New Female NPC 4", "Nova NPC Feminina 4"]},
+    "800021": {"Name": ["New Female NPC 1", "Nova NPC Feminina 1"]},
+    "800022": {"Name": ["New Male NPC 3", "Novo NPC Masculino 3"]},
+    "800023": {"Name": ["New Female NPC 2", "Nova NPC Feminina 2"]},
+    "800024": {"Name": ["New Male NPC 4", "Novo NPC Masculino 4"]},
+    "800025": {"Name": ["New Male NPC 2", "Novo NPC Masculino 2"]},
+    "800026": {"Name": ["New Female NPC 3", "Nova NPC Feminina 3"]},
+    "800027": {"Name": ["New Male NPC 2", "Novo NPC Masculino 2"]},
+    "800029": {"Name": ["New Female NPC 1", "Nova NPC Feminina 1"]},
+    "800030": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "800031": {"Name": ["New Male NPC 3", "Novo NPC Masculino 3"]},
+    "800033": {"Name": ["New Female NPC 5", "Nova NPC Feminina 5"]},
+    "800034": {"Name": ["New Female NPC 4", "Nova NPC Feminina 4"]},
+    "800039": {"Name": ["New Male NPC 2", "Novo NPC Masculino 2"]},
+    "800040": {"Name": ["New Male NPC 3", "Novo NPC Masculino 3"]},
+    "800041": {"Name": ["New Male NPC 3", "Novo NPC Masculino 3"]},
+    "800043": {"Name": ["New Female NPC 4", "Nova NPC Feminina 4"]},
+    "800044": {"Name": ["New Male NPC 4", "Novo NPC Masculino 4"]},
+    "800045": {"Name": ["New Male NPC 3", "Novo NPC Masculino 3"]},
+    "800046": {"Name": ["Uniformed Male NPC1", "NPC1 Masculino Uniformizado"]},
+    "800047": {"Name": ["New Female NPC 1", "Nova NPC Feminina 1"]},
+    "800048": {"Name": ["New Male NPC 4", "Novo NPC Masculino 4"]},
+    "800049": {"Name": ["New Female NPC 2", "Nova NPC Feminina 2"]},
+    "800052": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "800053": {"Name": ["New Female NPC 2", "Nova NPC Feminina 2"]},
+    "800054": {"Name": ["New Female NPC 3", "Nova NPC Feminina 3"]},
+    "800055": {"Name": ["New Male NPC 2", "Novo NPC Masculino 2"]},
+    "800056": {"Name": ["New Female NPC 1", "Nova NPC Feminina 1"]},
+    "800058": {"Name": ["New Male NPC 4", "Novo NPC Masculino 4"]},
+    "800059": {"Name": ["New Male NPC 4", "Novo NPC Masculino 4"]},
+    "800060": {"Name": ["New Female NPC 2", "Nova NPC Feminina 2"]},
+    "800061": {"Name": ["New Female NPC 3", "Nova NPC Feminina 3"]},
+    "800064": {"Title": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "800073": {"Name": ["Kussistant", "Assistente"]},
+    "800074": {"Name": ["Kussistant", "Assistente"]},
+    "800075": {"Name": ["Kussistant", "Assistente"]},
+    "800076": {"Name": ["Kussistant", "Assistente"]},
+    "800077": {"Name": ["Bianca: Crepuscule", "Bianca: Crepúsculo"]},
+    "800079": {"Name": ["Robot NPC", "Robô NPC"]},
+    "800084": {"Name": ["Service Robot", "Robô de serviço"]},
+    "800086": {"Name": ["Robot NPC", "Robô NPC"]},
+    "800087": {"Name": ["Robot NPC", "Robô NPC"]},
+    "800090": {"Name": ["Robot NPC", "Robô NPC"]},
+    "800093": {"Name": ["Service Robot", "Robô de serviço"]},
+    "800105": {"Name": ["Uniformed Female NPC 2", "NPC Feminina Uniformizada 2"]},
+    "800107": {"Name": ["Uniformed Female NPC 1", "NPC Feminina Uniformizada 1"]},
+    "800108": {"Name": ["New Female NPC 3", "Nova NPC Feminina 3"]},
+    "800122": {"Name": ["New Female NPC 3", "Nova NPC Feminina 3"]},
+    "800123": {"Name": ["New Male NPC 6", "Novo NPC Masculino 6"]},
+    "800128": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "800129": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "800130": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "800131": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "800132": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "800133": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "800134": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "800135": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "800136": {"Name": ["Lancer White", "Lanceiro Branco"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4034.tab.bytes": {
+    "1100013": {"Name": ["Mecha Soldier Corpse", "Cadáver do Soldado Mecha"]},
+    "1100015": {"Name": ["I'm Wounded", "Estou ferido"]},
+    "1100003": {"Name": ["Mecha Soldier Corpse", "Cadáver do Soldado Mecha"]},
+    "1100005": {"Name": ["Mecha Soldier Corpse", "Cadáver do Soldado Mecha"]},
+    "1100007": {"Name": ["Mecha Soldier Corpse", "Cadáver do Soldado Mecha"]},
+    "1100008": {"Name": ["Mecha Soldier Corpse", "Cadáver do Soldado Mecha"]},
+    "1100010": {"Name": ["Mecha Soldier Corpse", "Cadáver do Soldado Mecha"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4036.tab.bytes": {
+    "1200001": {"Name": ["I'm Asimov", "Meu nome é Asimov"]},
+    "1200002": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200003": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200004": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200005": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200006": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200007": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200008": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200009": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200017": {"Name": ["I'm Rosetta", "Eu sou Rosetta"]},
+    "1200018": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200019": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200025": {"Name": ["Service Robot", "Robô de serviço"]},
+    "1200026": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200028": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200029": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1200030": {"Name": ["Wounded Patient", "Paciente Ferido"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4040.tab.bytes": {
+    "3700007": {"Name": ["Hatted Kuroro", "Kuroro com chapéu"]},
+    "3700008": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3700009": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3700010": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3700011": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3700012": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3700014": {"Name": ["Training Kuroro", "Treinando Kuroro"]},
+    "3700015": {"Name": ["Hatted Kuroro", "Kuroro com chapéu"]},
+    "3700019": {"Name": ["F.O.S. Technician 3", "F.O.S. Técnico 3"]},
+    "3700022": {"Name": ["F.O.S. College Robot 2", "F.O.S. Robô universitário 2"]},
+    "3700023": {"Name": ["F.O.S. Technician 3", "F.O.S. Técnico 3"]},
+    "3700024": {"Name": ["F.O.S. Technician 3", "F.O.S. Técnico 3"]},
+    "3700025": {"Name": ["F.O.S. Male Student 1", "F.O.S. Estudante Masculino 1"]},
+    "3700029": {"Name": ["Commandant (Male)", "Comandante (Masculino)"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4044.tab.bytes": {
+    "4100001": {"Name": ["Exhibition Guide", "Guia da Exposição"]},
+    "4100008": {"Name": ["Wen He", "Quando ele"]},
+    "4100012": {"Name": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "4100015": {"Name": ["Military Guard", "Guarda Militar"]},
+    "4100016": {"Name": ["Military Guard", "Guarda Militar"]},
+    "4100020": {"Name": ["New Female NPC 8", "Nova NPC Feminina 8"]},
+    "4100021": {"Name": ["Uniformed Female NPC 2", "NPC Feminina Uniformizada 2"]},
+    "4100022": {"Name": ["New Female NPC 4", "Nova NPC Feminina 4"]},
+    "4100023": {"Name": ["New Male NPC 6", "Novo NPC Masculino 6"]},
+    "4100036": {"Name": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "4100038": {"Name": ["Robot NPC", "Robô NPC"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500101.tab.bytes": {
+    "2200002": {"Name": ["Service Robot", "Robô de serviço"]},
+    "2200006": {"Name": ["New Male NPC 4 (Story)", "Novo NPC Masculino 4 (História)"]},
+    "2200007": {"Name": ["New Male NPC 6", "Novo NPC Masculino 6"]},
+    "2200009": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "2200015": {"Name": ["Film Promoter", "Promotor de Cinema"]},
+    "2200016": {"Name": ["Waiter 2 (Ecosystem 2)", "Garçom 2 (Ecossistema 2)"]},
+    "2200017": {"Name": ["Cinema Ticket Seller", "Vendedor de ingressos de cinema"]},
+    "2200022": {"Name": ["Merchandise Seller", "Vendedor de mercadorias"]},
+    "2200041": {"Name": ["New Male NPC 2", "Novo NPC Masculino 2"]},
+    "2200043": {"Name": ["Service Robot", "Robô de serviço"]},
+    "2200044": {"Name": ["Service Robot", "Robô de serviço"]},
+    "2200046": {"Name": ["New Male NPC 3 (Story)", "Novo NPC Masculino 3 (História)"]},
+    "2200047": {"Name": ["New Female NPC 8", "Nova NPC Feminina 8"]},
+    "2200048": {"Name": ["New Male NPC 5 (Story)", "Novo NPC Masculino 5 (História)"]},
+    "2200049": {"Name": ["Waitress 3 (Story)", "Garçonete 3 (História)"]},
+    "2200058": {"Name": ["New Male NPC 5 (Story)", "Novo NPC Masculino 5 (História)"]},
+    "2200089": {"Name": ["Repairer Kuroro", "Reparador Kuroro"]},
+    "2200101": {"Name": ["Robot NPC", "Robô NPC"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500102.tab.bytes": {
+    "2100001": {"Name": ["Exhibition Guide", "Guia da Exposição"]},
+    "2100012": {"Name": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "2100015": {"Name": ["Military Guard", "Guarda Militar"]},
+    "2100016": {"Name": ["Military Guard", "Guarda Militar"]},
+    "2100020": {"Name": ["New Female NPC 8", "Nova NPC Feminina 8"]},
+    "2100021": {"Name": ["Uniformed Female NPC 2", "NPC Feminina Uniformizada 2"]},
+    "2100022": {"Name": ["New Female NPC 4", "Nova NPC Feminina 4"]},
+    "2100023": {"Name": ["New Male NPC 6", "Novo NPC Masculino 6"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500103.tab.bytes": {
+    "2300013": {"Name": ["Female Staff", "Funcionários femininos"]},
+    "2300014": {"Name": ["Female Staff", "Funcionários femininos"]},
+    "2300019": {"Name": ["Male Staff", "Pessoal masculino"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500105.tab.bytes": {
+    "1900001": {"Name": ["Military Drone", "Drone Militar"]},
+    "1900020": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1900021": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1900031": {"Name": ["Service Robot", "Robô de serviço"]},
+    "1900033": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "1900055": {"Name": ["Service Robot", "Robô de serviço"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500107.tab.bytes": {
+    "2400010": {"InteractOptionTexts[0]": ["Greenie", "Verde"]},
+    "2400011": {"InteractOptionTexts[0]": ["Kargo", "Cargo"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_6001.tab.bytes": {
+    "2800025": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "2800026": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "2800028": {"Name": ["Repairer Kuroro", "Reparador Kuroro"]},
+    "2800029": {"Name": ["New Female NPC 4", "Nova NPC Feminina 4"]},
+    "2800035": {"Name": ["New Female NPC 3", "Nova NPC Feminina 3"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600101.tab.bytes": {
+    "3200005": {"Name": ["Robot NPC", "Robô NPC"]},
+    "3200006": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3200011": {"Name": ["New Female NPC 4", "Nova NPC Feminina 4"]},
+    "3200031": {"Name": ["Lancer White", "Lanceiro Branco"]},
+    "3200034": {"Name": ["Repairer Kuroro", "Reparador Kuroro"]},
+    "3200041": {"Name": ["New Female NPC 3", "Nova NPC Feminina 3"]},
+    "3200042": {"Name": ["New Female NPC 4", "Nova NPC Feminina 4"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600102.tab.bytes": {
+    "2900001": {"Name": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "2900002": {"Name": ["Male Student A", "Estudante masculino A"]},
+    "2900003": {"Name": ["Female Student B", "Aluna B"]},
+    "2900005": {"Name": ["Instructor Hartmann", "Instrutor Hartmann"]},
+    "2900006": {"Name": ["Male Student A", "Estudante masculino A"]},
+    "2900010": {"Name": ["Strict Instructor", "Instrutor Estrito"]},
+    "2900011": {"Name": ["Kind Professor", "Professor gentil"]},
+    "2900015": {"Name": ["Confused Technician", "Técnico confuso"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600104.tab.bytes": {
+    "4000005": {"Name": ["Maintenance Engineer", "Engenheiro de Manutenção"]},
+    "4000018": {"Name": ["Female Student", "Estudante"], "InteractOptionTexts[0]": ["Let me help", "Deixe-me ajudar"]},
+    "4000019": {"Name": ["Excited Member No. 1", "Membro entusiasmado nº 1"]},
+    "4000022": {"Name": ["Excited Member No. 2", "Membro entusiasmado nº 2"]},
+    "4000025": {"Name": ["News Department Member", "Membro do Departamento de Notícias"]},
+    "4000026": {"Name": ["News Director", "Diretor de Notícias"]},
+    "4000027": {"Name": ["First-Year Student", "Aluno do primeiro ano"]},
+    "4000028": {"Name": ["Third-Year Student", "Aluno do terceiro ano"]},
+    "4000029": {"Name": ["Second-Year Student", "Aluno do segundo ano"]},
+    "4000038": {"Name": ["Dejected Student", "Aluno desanimado"]},
+    "4000045": {"Name": ["Complaining Student", "Aluno Reclamante"]},
+    "4000052": {"Name": ["New Male NPC 4", "Novo NPC Masculino 4"]},
+    "4000059": {"Name": ["Female Student", "Estudante"]},
+    "4000060": {"Name": ["Maintenance Engineer", "Engenheiro de Manutenção"], "InteractOptionTexts[0]": ["What is that?", "O que é isso?"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600105.tab.bytes": {
+    "3100002": {"Name": ["Repairer Kuroro", "Reparador Kuroro"]},
+    "3100003": {"Name": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "3100005": {"Name": ["Hatted Kuroro", "Kuroro com chapéu"]},
+    "3100008": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"], "InteractOptionTexts[0]": ["Identify the suspect", "Identifique o suspeito"]},
+    "3100009": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3100010": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3100013": {"Name": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "3100014": {"Name": ["Repairer Kuroro", "Reparador Kuroro"]},
+    "3100018": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3100019": {"Name": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "3100021": {"Name": ["Repairer Kuroro", "Reparador Kuroro"]},
+    "3100022": {"Name": ["Hatted Kuroro", "Kuroro com chapéu"]},
+    "3100024": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]},
+    "3100025": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]},
+    "3100026": {"Name": ["Military Drone NPC", "NPC Drone Militar"]},
+    "3100027": {"Name": ["Military Drone NPC", "NPC Drone Militar"]},
+    "3100028": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]},
+    "3100031": {"Name": ["Floor-Sweeping Kuroro", "Kuroro varrendo o chão"]},
+    "3100032": {"Name": ["Repairer Kuroro", "Reparador Kuroro"]},
+    "3100033": {"Name": ["Hatted Kuroro", "Kuroro com chapéu"]},
+    "3100038": {"Name": ["New Male NPC 1", "Novo NPC Masculino 1"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_7003.tab.bytes": {
+    "2900005": {"Name": ["F.O.S. Student B", "F.O.S. Aluno B"]},
+    "2900006": {"Name": ["F.O.S. Student A", "F.O.S. Aluno A"]},
+    "2900008": {"Name": ["Well-Dressed Man", "Homem bem vestido"]},
+    "2900015": {"Name": ["F.O.S. Student C", "F.O.S. Aluno C"]},
+    "2900050": {"Name": ["Service Robot", "Robô de serviço"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_700302.tab.bytes": {
+    "3000011": {"Name": ["Training Robot", "Robô de treinamento"]},
+    "3000012": {"Name": ["Training Robot", "Robô de treinamento"]},
+    "3000017": {"Name": ["F.O.S. Instructor", "F.O.S. Instrutor"]},
+    "3000018": {"Name": ["Female Student A", "Aluna A"]},
+    "3000019": {"Name": ["Female Student B", "Aluna B"]},
+    "3000021": {"Name": ["Male Student", "Estudante do sexo masculino"]},
+    "3000040": {"Name": ["New Male NPC 4 (Story)", "Novo NPC Masculino 4 (História)"]},
+    "3000050": {"Name": ["Waiter 2 (Ecosystem 2)", "Garçom 2 (Ecossistema 2)"]},
+    "3000060": {"Name": ["Male Student", "Estudante do sexo masculino"]},
+    "3000062": {"Name": ["Waiter 3 (Ecological)", "Garçom 3 (Ecológico)"]},
+    "3000063": {"Name": ["Waiter 4 (Ecological)", "Garçom 4 (Ecológico)"]},
+    "3000069": {"Name": ["Hatted Kuroro", "Kuroro com chapéu"]},
+    "3000086": {"Name": ["F.O.S. Male Student 1", "F.O.S. Estudante Masculino 1"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1001.tab.bytes": {
+    "900001": {"InteractOptionTexts[0]": ["【SoName】", "【SoName】"], "InteractOptionTexts[1]": ["【SoName】", "【SoName】"], "InteractOptionTexts[2]": ["【SoName】", "【SoName】"]},
+    "900002": {"InteractOptionTexts[0]": ["Enter the Movie World", "Entre no mundo do cinema"], "InteractOptionTexts[1]": ["Enter the Movie World", "Entre no mundo do cinema"], "InteractOptionTexts[2]": ["Enter the Movie World", "Entre no mundo do cinema"]},
+    "900003": {"Name": ["Check", "Verifique"], "InteractOptionTexts[0]": ["【SoName】", "【SoName】"]},
+    "900006": {"Name": ["Check", "Verifique"], "InteractOptionTexts[0]": ["【SoName】", "【SoName】"]},
+    "900005": {"InteractOptionTexts[0]": ["【SoName】", "【SoName】"]},
+    "900007": {"InteractOptionTexts[0]": ["【SoName】", "【SoName】"]},
+    "900009": {"Name": ["Interaction Console", "Console de interação"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1002.tab.bytes": {
+    "1000002": {"Name": ["Deep Dive Device", "Dispositivo de aprofundamento"], "InteractOptionTexts[0]": ["Begin Deep Dive", "Comece o aprofundamento"]},
+    "1000005": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1000006": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1000007": {"InteractOptionTexts[0]": ["Go to the Upper Floor", "Vá para o andar superior"], "InteractOptionTexts[1]": ["Go to the Lower Floor", "Vá para o andar inferior"]},
+    "1000008": {"InteractOptionTexts[0]": ["Go to the Upper Floor", "Vá para o andar superior"], "InteractOptionTexts[1]": ["Go to the Lower Floor", "Vá para o andar inferior"]},
+    "1000032": {"Name": ["Operate equipment", "Operar equipamento"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_2003.tab.bytes": {
+    "500003": {"Name": ["Practical Trash Can", "Lata de lixo prática"]},
+    "500002": {"Name": ["Coffee Cup Plus", "Xícara de Café Plus"]},
+    "500006": {"Name": ["Astral Canopy", "Dossel Astral"]},
+    "500018": {"Name": ["Narcissistic Kuroro", "Kuroro narcisista"]},
+    "500019": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "500020": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_2007.tab.bytes": {
+    "1700001": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "1700003": {"Name": ["Art Museum Reference", "Referência do Museu de Arte"]},
+    "1700006": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_2009.tab.bytes": {
+    "1800014": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1800015": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1800016": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1800017": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1800018": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1800019": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1800020": {"Name": ["Data Screen", "Tela de dados"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1800022": {"InteractOptionTexts[0]": ["Continue Invitation", "Continuar convite"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_2011.tab.bytes": {
+    "1500001": {"InteractOptionTexts[0]": ["Auto Delivery", "Entrega automática"]},
+    "1500002": {"InteractOptionTexts[0]": ["Manual Delivery", "Entrega manual"]},
+    "1500003": {"Name": ["Mission Unlocked", "Missão desbloqueada"], "InteractOptionTexts[1]": ["Mission Unlocked", "Missão desbloqueada"]},
+    "1500004": {"Name": ["Vending Machine", "Máquina de venda automática"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_2016.tab.bytes": {
+    "3300002": {"Name": ["F.O.S. Classroom Chair", "F.O.S. Cadeira de sala de aula"]},
+    "3300003": {"Name": ["F.O.S. Classroom Chair", "F.O.S. Cadeira de sala de aula"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_2017.tab.bytes": {
+    "3800002": {"InteractOptionTexts[0]": ["Turn on the terminal", "Ligue o terminal"]},
+    "3800001": {"InteractOptionTexts[0]": ["Turn on the terminal", "Ligue o terminal"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4004.tab.bytes": {
+    "200009": {"Name": ["Coffee Bar Counter", "Balcão de cafeteria"]},
+    "200010": {"Name": ["Round Table", "Mesa Redonda"]},
+    "200013": {"Name": ["Round Table", "Mesa Redonda"]},
+    "200019": {"Name": ["Cyber Burger", "Hambúrguer Cibernético"]},
+    "200020": {"Name": ["Cyber Burger", "Hambúrguer Cibernético"]},
+    "200021": {"Name": ["Coffee Cup Plus", "Xícara de Café Plus"]},
+    "200022": {"Name": ["Coffee Cup Plus", "Xícara de Café Plus"]},
+    "200023": {"Name": ["Coffee Cup Plus", "Xícara de Café Plus"]},
+    "200024": {"Name": ["Coffee Cup Plus", "Xícara de Café Plus"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4006.tab.bytes": {
+    "100006": {"Name": ["Sequence Chest 1", "Baú de Sequência 1"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100007": {"Name": ["Sequence Chest 2", "Baú de Sequência 2"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100008": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100009": {"Name": ["Dead Zone Trigger", "Gatilho de zona morta"]},
+    "100010": {"InteractOptionTexts[0]": ["Return to the lounge", "Retorno ao salão"]},
+    "100015": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100016": {"Name": ["Sequence Chest 5", "Baú de Sequência 5"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100017": {"Name": ["Sequence Chest 6", "Baú de Sequência 6"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100018": {"Name": ["Sequence Chest 3", "Baú de Sequência 3"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100019": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100020": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100021": {"Name": ["Sequence Chest 4", "Baú de Sequência 4"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100022": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100023": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100074": {"Name": ["Coffee Bar Counter", "Balcão de cafeteria"]},
+    "100076": {"Name": ["Guide", "Guia"]},
+    "100077": {"Name": ["News Investigation", "Investigação de notícias"]},
+    "100079": {"Name": ["Missing Document", "Documento ausente"]},
+    "100080": {"Name": ["Trigger 1", "Gatilho 1"]},
+    "100081": {"Name": ["Trigger 2", "Gatilho 2"]},
+    "100082": {"Name": ["Trigger 3", "Gatilho 3"]},
+    "100083": {"Name": ["Test Trigger", "Gatilho de teste"]},
+    "100085": {"Name": ["Empty Cake Box", "Caixa de bolo vazia"]},
+    "100086": {"Name": ["The Last Book", "O Último Livro"]},
+    "100087": {"Name": ["Trigger 3-1", "Gatilho 3-1"]},
+    "100088": {"Name": ["Trigger 3-2", "Gatilho 3-2"]},
+    "100089": {"Name": ["Trigger 3-3", "Gatilho 3-3"]},
+    "100122": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "100047": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "100121": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "100067": {"Name": ["Go to Sequence Square", "Vá para a Praça da Sequência"], "InteractOptionTexts[0]": ["Go to Sequence Square", "Vá para a Praça da Sequência"]},
+    "100068": {"InteractOptionTexts[0]": ["Go to Sequence Square", "Vá para a Praça da Sequência"]},
+    "100003": {"Name": ["Commercial Square 1", "Praça Comercial 1"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100078": {"Name": ["Commercial Square 2", "Praça Comercial 2"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100125": {"Name": ["Commercial Square 3", "Praça Comercial 3"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100126": {"Name": ["Commercial Square 4", "Praça Comercial 4"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100127": {"Name": ["Commercial Square 5", "Praça Comercial 5"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100130": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "100186": {"Name": ["Babylonia Elevator", "Babylonia Elevador"]},
+    "100140": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100141": {"Name": ["Tree Projection", "Projeção de Árvore"]},
+    "100146": {"Name": ["Charging Station", "Estação de carregamento"]},
+    "100148": {"Name": ["Glowing Lamp", "Lâmpada brilhante"]},
+    "100149": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "100160": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100161": {"Name": ["Card Shop Billboard", "Painel publicitário da loja de cartões"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100162": {"Name": ["Robot at CUB Store", "Robô na loja CUB"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100163": {"Name": ["Book Shop Billboard", "Painel publicitário da livraria"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100164": {"Name": ["KCC Sign", "Sinal KCC"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100165": {"Name": ["Ocean Heart Sign", "Sinal do Coração do Oceano"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100166": {"Name": ["Leisure Store Sign", "Placa de loja de lazer"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100167": {"Name": ["Dessert House Sign", "Placa de casa de sobremesa"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100168": {"Name": ["Food Store Sign", "Placa de loja de alimentos"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100169": {"Name": ["Book Shop Brochure", "Folheto da Livraria"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100170": {"Name": ["KCC Flyer", "Folheto KCC"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100171": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100172": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100173": {"Name": ["Central Area Globe", "Globo da Área Central"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100135": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100174": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100175": {"Name": ["Light Screen on Square", "Tela de Luz no Quadrado"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100178": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100180": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100181": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100182": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100183": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100184": {"Name": ["Bar Drink Menu", "Menu de bebidas do bar"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100185": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100187": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100188": {"Name": ["Ocean Heart Flyer", "Folheto Coração Oceano"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100189": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100190": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100191": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100192": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100193": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100194": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100195": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100196": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100197": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100198": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100200": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100026": {"Name": ["Glowing Lamp", "Lâmpada brilhante"]},
+    "100027": {"Name": ["Kuroro Coffee", "Café Kuroro"], "InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "100028": {"Name": ["Restaurant Entrance", "Entrada do restaurante"], "InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "100029": {"Name": ["Stella Brew", "Cerveja Stella"], "InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "100030": {"Name": ["Ring Avenue", "Avenida Circular"], "InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "100001": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100002": {"Name": ["Commercial Square 6", "Praça Comercial 6"], "InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "100043": {"Name": ["Projection Console", "Console de projeção"], "InteractOptionTexts[0]": ["Switch Projection", "Alternar projeção"]},
+    "100045": {"Name": ["Glowing Lamp", "Lâmpada brilhante"]},
+    "100048": {"Name": ["Space Leap", "Salto Espacial"]},
+    "100049": {"Name": ["Space Leap", "Salto Espacial"]},
+    "100011": {"Name": ["Interaction Flash 2", "Interação Flash 2"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100012": {"Name": ["Interaction Flash 2", "Interação Flash 2"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "100013": {"InteractOptionTexts[0]": ["Go to Test Officer", "Vá para Oficial de Teste"]},
+    "100024": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "100034": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "100035": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "100036": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "100054": {"Name": ["Game Console", "Consola de jogos"]},
+    "100056": {"Name": ["Ocean Heart", "Coração Oceano"]},
+    "100071": {"Name": ["Operate equipment", "Operar equipamento"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4010.tab.bytes": {
+    "800002": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800003": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800004": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800005": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800006": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800007": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800008": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800009": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800013": {"Name": ["Nantao", "Nantão"]},
+    "800015": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800028": {"Name": ["Coffee Machine", "Máquina de café"]},
+    "800029": {"Name": ["Cafe Second Floor Sign", "Placa do segundo andar do café"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800030": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800031": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800032": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800033": {"Name": ["To Underground Sign", "Para placa subterrânea"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800034": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800035": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800036": {"Name": ["Clothing Store Sign", "Placa de loja de roupas"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800016": {"Name": ["Kuroro Billboard", "Painel publicitário Kuroro"]},
+    "800037": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800038": {"Name": ["Grocery Box Stack", "Pilha de caixas de supermercado"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800039": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800040": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800041": {"Name": ["Cube Landscape Object", "Objeto de paisagem em cubo"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800042": {"Name": ["Coffee Cup Plus", "Xícara de Café Plus"]},
+    "800043": {"Name": ["Coffee Cup Plus", "Xícara de Café Plus"]},
+    "800021": {"Name": ["Pool behind Celica", "Piscina atrás de Celica"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800022": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "800046": {"Name": ["Dish Model 2", "Prato Modelo 2"]},
+    "800048": {"Name": ["Dish Model", "Modelo de Prato"]},
+    "800050": {"Name": ["Dish Model 2", "Prato Modelo 2"]},
+    "800052": {"Name": ["Kuroro Object", "Objeto Kuroro"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4034.tab.bytes": {
+    "1100002": {"Name": ["Elevator Control Panel", "Painel de controle do elevador"]},
+    "1100011": {"Name": ["Logistics Center Box", "Caixa Central Logística"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4036.tab.bytes": {
+    "1200014": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1200015": {"InteractOptionTexts[0]": ["Check", "Verifique"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4040.tab.bytes": {
+    "3700001": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700011": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700025": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700020": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700028": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700029": {"Name": ["F.O.S. Gate", "F.O.S. Portão"]},
+    "3700030": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700031": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700032": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700033": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700034": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3700035": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4041.tab.bytes": {
+    "3400001": {"Name": ["Go upstairs", "Suba as escadas"]},
+    "3400007": {"Name": ["F.O.S. Classroom Table", "F.O.S. Mesa de sala de aula"]},
+    "3400008": {"Name": ["F.O.S. Classroom Chair", "F.O.S. Cadeira de sala de aula"]},
+    "3400013": {"Name": ["F.O.S. Classroom Chair", "F.O.S. Cadeira de sala de aula"]},
+    "3400006": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3400014": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3400016": {"Name": ["F.O.S. Gate", "F.O.S. Portão"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4044.tab.bytes": {
+    "4100002": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "4100001": {"Name": ["Sound Trigger", "Gatilho de som"]},
+    "4100004": {"Name": ["Letter Paper", "Papel Carta"]},
+    "4100005": {"Name": ["Quill Pen", "Caneta de pena"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_5001.tab.bytes": {
+    "1100001": {"Name": ["Operate equipment", "Operar equipamento"], "InteractOptionTexts[0]": ["Call Mobile Elevator", "Ligue para o elevador móvel"]},
+    "1100002": {"Name": ["Operate equipment", "Operar equipamento"], "InteractOptionTexts[0]": ["Call Mobile Elevator", "Ligue para o elevador móvel"]},
+    "1100005": {"InteractOptionTexts[0]": ["Go to the Upper Floor", "Vá para o andar superior"], "InteractOptionTexts[1]": ["Go to the Lower Floor", "Vá para o andar inferior"]},
+    "1100006": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "1100007": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "1100021": {"Name": ["Sound Trigger", "Gatilho de som"]},
+    "1100023": {"Name": ["Letter Paper", "Papel Carta"]},
+    "1100025": {"Name": ["Operate equipment", "Operar equipamento"], "InteractOptionTexts[0]": ["Go to F.O.S.", "Vá para F.O.S."]},
+    "1100028": {"InteractOptionTexts[0]": ["Go to the Upper Floor", "Vá para o andar superior"], "InteractOptionTexts[1]": ["Go to the Lower Floor", "Vá para o andar inferior"]},
+    "1100029": {"InteractOptionTexts[0]": ["Go to the Upper Floor", "Vá para o andar superior"], "InteractOptionTexts[1]": ["Go to the Lower Floor", "Vá para o andar inferior"]},
+    "1100030": {"InteractOptionTexts[0]": ["Go to the Upper Floor", "Vá para o andar superior"], "InteractOptionTexts[1]": ["Go to the Lower Floor", "Vá para o andar inferior"]},
+    "1100039": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100040": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100041": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100042": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100043": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100044": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100045": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100046": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100047": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100048": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "1100049": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "1100050": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "1100051": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "1100052": {"Name": ["Movie Theater", "Cinema"], "InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "1100053": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "1100054": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "1100062": {"Name": ["Long Elevator", "Elevador Longo"]},
+    "1100068": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "1100082": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "1100083": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "1100020": {"Name": ["Common Aerial Object", "Objeto aéreo comum"], "InteractOptionTexts[0]": ["Select one", "Selecione um"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500101.tab.bytes": {
+    "2200001": {"Name": ["VR Glasses", "Óculos de realidade virtual"]},
+    "2200002": {"Name": ["VR Glasses", "Óculos de realidade virtual"]},
+    "2200003": {"Name": ["VR Glasses", "Óculos de realidade virtual"]},
+    "2200004": {"Name": ["VR Glasses", "Óculos de realidade virtual"]},
+    "2200006": {"Name": ["VR Glasses", "Óculos de realidade virtual"]},
+    "2200007": {"Name": ["VR Glasses", "Óculos de realidade virtual"]},
+    "2200009": {"Name": ["Hachiko, the Loyal Dog", "Hachiko, o cão leal"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2200010": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2200011": {"Name": ["Last Night of Amore", "Última Noite de Amor"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2200012": {"Name": ["Pacific Rim", "Orla do Pacífico"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2200013": {"Name": ["District 9", "Distrito 9"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2200021": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "2200022": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "2200024": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2200005": {"Name": ["Scan Unlock 2", "Desbloqueio de digitalização 2"]},
+    "2200036": {"Name": ["Scan Trigger", "Acionador de verificação"]},
+    "2200037": {"Name": ["Scan Device", "Dispositivo de digitalização"]},
+    "2200035": {"Name": ["Speed & Fire", "Velocidade e Fogo"]},
+    "2200038": {"Name": ["The Truman Show", "O Show de Truman"]},
+    "2200040": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "2200041": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "2200042": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "2200043": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "2200044": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "2200045": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "2200046": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "2200047": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "2200048": {"Name": ["Interaction Flash 2", "Interação Flash 2"]},
+    "2200050": {"Name": ["Whale Launch", "Lançamento da Baleia"]},
+    "2200051": {"Name": ["Operate equipment", "Operar equipamento"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500102.tab.bytes": {
+    "2100001": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2100002": {"Name": ["Interaction Flash 2", "Interação Flash 2"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2100003": {"Name": ["Data Screen", "Tela de dados"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2100004": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2100005": {"Name": ["Data Screen", "Tela de dados"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2100006": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2100007": {"Name": ["Interaction Flash 2", "Interação Flash 2"], "InteractOptionTexts[2]": ["The Shape of Growth", "A forma do crescimento"]},
+    "2100008": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "2100009": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "2100010": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500103.tab.bytes": {
+    "2300004": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "2300005": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500105.tab.bytes": {
+    "1900009": {"Name": ["Data Screen 3", "Tela de dados 3"]},
+    "1900010": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1900011": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1900013": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1900014": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1900015": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "1900017": {"InteractOptionTexts[0]": ["Check", "Verifique"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500107.tab.bytes": {
+    "2400001": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2400002": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2400003": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2400005": {"InteractOptionTexts[0]": ["Check", "Verifique"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_6001.tab.bytes": {
+    "2800002": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800003": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800004": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800005": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800006": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "2800007": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "2800008": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800009": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800010": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800011": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "2800012": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "2800013": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]},
+    "2800014": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800015": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800033": {"InteractOptionTexts[0]": ["Fine Supply Crate", "Caixa de suprimentos finos"]},
+    "2800034": {"InteractOptionTexts[0]": ["Turn on the terminal", "Ligue o terminal"], "InteractOptionTexts[1]": ["Turn on the terminal", "Ligue o terminal"]},
+    "2800035": {"InteractOptionTexts[0]": ["Terminal Beacon", "Farol Terminal"], "InteractOptionTexts[1]": ["Supply Search", "Pesquisa de suprimentos"], "InteractOptionTexts[2]": ["Supply Search", "Pesquisa de suprimentos"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_600101.tab.bytes": {
+    "3200004": {"InteractOptionTexts[0]": ["Go to Angled Corridor", "Vá para Corredor Angular"], "InteractOptionTexts[1]": ["Go to Founding Hall", "Vá para o Salão da Fundação"]},
+    "3200001": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3200002": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3200006": {"InteractOptionTexts[0]": ["Go to the Golden Hall", "Vá para o Salão Dourado"]},
+    "3200009": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3200010": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3200012": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3200013": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3200014": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3200015": {"Name": ["Interaction Flash 2", "Interação Flash 2"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3200016": {"Name": ["Interaction Flash 2", "Interação Flash 2"], "InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3200022": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3200026": {"Name": ["Data Screen", "Tela de dados"]},
+    "3200031": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_600102.tab.bytes": {
+    "2900001": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2900002": {"InteractOptionTexts[0]": ["Check", "Verifique"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_600103.tab.bytes": {
+    "3900001": {"InteractOptionTexts[0]": ["Heroes Mural", "Mural de Heróis"]},
+    "3900002": {"InteractOptionTexts[0]": ["Offer flowers", "Ofereça flores"]},
+    "3900003": {"InteractOptionTexts[0]": ["Observe the Monument", "Observe o Monumento"]},
+    "3900005": {"InteractOptionTexts[0]": ["Read the Tombstone", "Leia a lápide"]},
+    "3900006": {"InteractOptionTexts[0]": ["Read the Tombstone", "Leia a lápide"]},
+    "3900007": {"InteractOptionTexts[0]": ["Abandoned Notes", "Notas abandonadas"]},
+    "3900009": {"InteractOptionTexts[0]": ["(Look at the flowers)", "(Olhe as flores)"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_600104.tab.bytes": {
+    "4000001": {"InteractOptionTexts[0]": ["(Inspect)", "(Inspecionar)"]},
+    "4000003": {"InteractOptionTexts[0]": ["(Check the sign)", "(Verifique a placa)"]},
+    "4000004": {"InteractOptionTexts[0]": ["(Insert a coin)", "(Insira uma moeda)"], "InteractOptionTexts[1]": ["(Turn the knob)", "(Gire o botão)"]},
+    "4000006": {"InteractOptionTexts[0]": ["(Inspect)", "(Inspecionar)"]},
+    "4000010": {"InteractOptionTexts[0]": ["Fine Supply Crate?", "Caixa de suprimentos finos?"]},
+    "4000011": {"InteractOptionTexts[0]": ["(Observe)", "(Observar)"]},
+    "4000012": {"InteractOptionTexts[0]": ["(Check the mirror)", "(Verifique o espelho)"]},
+    "4000014": {"InteractOptionTexts[0]": ["(Observe)", "(Observar)"]},
+    "4000015": {"InteractOptionTexts[0]": ["(Observe)", "(Observar)"]},
+    "4000016": {"InteractOptionTexts[0]": ["(Take the elevator)", "(Pegue o elevador)"]},
+    "4000017": {"InteractOptionTexts[0]": ["Go to the Lower Floor", "Vá para o andar inferior"], "InteractOptionTexts[1]": ["Go to the Upper Floor", "Vá para o andar superior"]},
+    "4000018": {"InteractOptionTexts[0]": ["Go to the Lower Floor", "Vá para o andar inferior"], "InteractOptionTexts[1]": ["Go to the Upper Floor", "Vá para o andar superior"]},
+    "4000021": {"InteractOptionTexts[0]": ["(Insert a coin)", "(Insira uma moeda)"], "InteractOptionTexts[1]": ["(Turn the knob)", "(Gire o botão)"]},
+    "4000002": {"Name": ["Operate equipment", "Operar equipamento"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_600105.tab.bytes": {
+    "3100001": {"InteractOptionTexts[0]": ["Check Surveillance", "Verificar Vigilância"]},
+    "3100011": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3100012": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3100013": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3100014": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "3100015": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_7003.tab.bytes": {
+    "2900001": {"Name": ["Operate equipment", "Operar equipamento"], "InteractOptionTexts[0]": ["Go to F.O.S.", "Vá para F.O.S."]},
+    "2900003": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2900004": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2900005": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2900006": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "2900007": {"InteractOptionTexts[0]": ["Check", "Verifique"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_700302.tab.bytes": {
+    "3000004": {"Name": ["Watch the chess game", "Assista ao jogo de xadrez"], "InteractOptionTexts[0]": ["Watch the chess game", "Assista ao jogo de xadrez"]},
+    "3000010": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000003": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000019": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000022": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000023": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000026": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000027": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000007": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000008": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000016": {"Name": ["Go to the Golden Hall", "Vá para o Salão Dourado"], "InteractOptionTexts[0]": ["Go to the Golden Hall", "Vá para o Salão Dourado"]},
+    "3000030": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000031": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000032": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000033": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000034": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000060": {"InteractOptionTexts[0]": ["Check", "Verifique"]},
+    "3000065": {"Name": ["F.O.S. Classroom Chair", "F.O.S. Cadeira de sala de aula"]},
+    "3000066": {"Name": ["F.O.S. Classroom Chair", "F.O.S. Cadeira de sala de aula"]},
+    "3000067": {"Name": ["F.O.S. Classroom Table", "F.O.S. Mesa de sala de aula"]},
+    "3000068": {"Name": ["F.O.S. Classroom Table", "F.O.S. Mesa de sala de aula"]},
+    "3000069": {"Name": ["F.O.S. Classroom Chair", "F.O.S. Cadeira de sala de aula"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_4_2mainstorylevel01/npctext/npctext_9002.tab.bytes": {
+    "100002": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]},
+    "100003": {"Name": ["4.5 Enemy - Turret", "4.5 Inimigo - Torreta"]},
+    "100004": {"Name": ["4.5 Enemy - Turret", "4.5 Inimigo - Torreta"]},
+    "100005": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]},
+    "100006": {"Name": ["4.5 Enemy - Turret", "4.5 Inimigo - Torreta"]},
+    "100007": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/npctext/npctext_1001.tab.bytes": {
+    "1": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]},
+    "2": {"Name": ["4.5 Enemy - Turret", "4.5 Inimigo - Torreta"]},
+    "3": {"Name": ["4.5 Enemy - Turret", "4.5 Inimigo - Torreta"]},
+    "4": {"Name": ["4.5 Enemy - Turret", "4.5 Inimigo - Torreta"]},
+    "5": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]},
+    "6": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]},
+    "8": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]},
+    "9": {"Name": ["4.5 Enemy - Turret", "4.5 Inimigo - Torreta"]},
+    "10": {"Name": ["4.5 Enemy - Turret", "4.5 Inimigo - Torreta"]},
+    "11": {"Name": ["4.5 Enemy - Drone", "4.5 Inimigo - Drone"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/sceneobjecttext/sceneobjecttexts_1001.tab.bytes": {
+    "400031": {"InteractOptionTexts[0]": ["Check Communications", "Verifique as comunicações"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/sceneobjecttext/sceneobjecttexts_5001.tab.bytes": {
+    "2": {"InteractOptionTexts[0]": ["Go to Sequence Square", "Vá para a Praça da Sequência"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/part/part.tab.bytes": {
+    "#0": {"Desc": ["Head", "Cabeça"]},
+    "#1": {"Desc": ["Body", "Corpo"]},
+    "#2": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#3": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#5": {"Desc": ["Tail", "Cauda"]},
+    "#6": {"Desc": ["Head", "Cabeça"]},
+    "#7": {"Desc": ["Body", "Corpo"]},
+    "#8": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#9": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#11": {"Desc": ["Tail", "Cauda"]},
+    "#18": {"Desc": ["Head", "Cabeça"]},
+    "#19": {"Desc": ["Body", "Corpo"]},
+    "#20": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#21": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#23": {"Desc": ["Tail", "Cauda"]},
+    "#24": {"Desc": ["Body", "Corpo"]},
+    "#26": {"Desc": ["Body", "Corpo"]},
+    "#28": {"Desc": ["Body", "Corpo"]},
+    "#30": {"Desc": ["Body", "Corpo"]},
+    "#32": {"Desc": ["Head", "Cabeça"]},
+    "#33": {"Desc": ["Body", "Corpo"]},
+    "#34": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#35": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#37": {"Desc": ["Tail", "Cauda"]},
+    "#38": {"Desc": ["Head", "Cabeça"]},
+    "#39": {"Desc": ["Body", "Corpo"]},
+    "#40": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#41": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#43": {"Desc": ["Tail", "Cauda"]},
+    "#44": {"Desc": ["Head", "Cabeça"]},
+    "#45": {"Desc": ["Body", "Corpo"]},
+    "#46": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#47": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#49": {"Desc": ["Tail", "Cauda"]},
+    "#50": {"Desc": ["Head", "Cabeça"]},
+    "#51": {"Desc": ["Body", "Corpo"]},
+    "#52": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#53": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#55": {"Desc": ["Tail", "Cauda"]},
+    "#56": {"Desc": ["Head", "Cabeça"]},
+    "#57": {"Desc": ["Body", "Corpo"]},
+    "#58": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#59": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#61": {"Desc": ["Tail", "Cauda"]},
+    "#62": {"Desc": ["Head", "Cabeça"]},
+    "#63": {"Desc": ["Body", "Corpo"]},
+    "#64": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#65": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#67": {"Desc": ["Tail", "Cauda"]},
+    "#68": {"Desc": ["Head", "Cabeça"]},
+    "#69": {"Desc": ["Body", "Corpo"]},
+    "#70": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#71": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#73": {"Desc": ["Tail", "Cauda"]},
+    "#74": {"Desc": ["Head", "Cabeça"]},
+    "#75": {"Desc": ["Body", "Corpo"]},
+    "#76": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#77": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#79": {"Desc": ["Tail", "Cauda"]},
+    "#80": {"Desc": ["Head", "Cabeça"]},
+    "#81": {"Desc": ["Body", "Corpo"]},
+    "#82": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#83": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#85": {"Desc": ["Tail", "Cauda"]},
+    "#86": {"Desc": ["Head", "Cabeça"]},
+    "#87": {"Desc": ["Body", "Corpo"]},
+    "#88": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#89": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#91": {"Desc": ["Tail", "Cauda"]},
+    "#92": {"Desc": ["Head", "Cabeça"]},
+    "#93": {"Desc": ["Body", "Corpo"]},
+    "#94": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#95": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#97": {"Desc": ["Tail", "Cauda"]},
+    "#101": {"Desc": ["Head", "Cabeça"]},
+    "#102": {"Desc": ["Body", "Corpo"]},
+    "#103": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#104": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#106": {"Desc": ["Tail", "Cauda"]},
+    "#110": {"Desc": ["Head", "Cabeça"]},
+    "#111": {"Desc": ["Body", "Corpo"]},
+    "#112": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#113": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#115": {"Desc": ["Tail", "Cauda"]},
+    "#119": {"Desc": ["Head", "Cabeça"]},
+    "#120": {"Desc": ["Body", "Corpo"]},
+    "#121": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#122": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#124": {"Desc": ["Tail", "Cauda"]},
+    "#128": {"Desc": ["Head", "Cabeça"]},
+    "#129": {"Desc": ["Body", "Corpo"]},
+    "#130": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#131": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#133": {"Desc": ["Tail", "Cauda"]},
+    "#137": {"Desc": ["Head", "Cabeça"]},
+    "#138": {"Desc": ["Body", "Corpo"]},
+    "#139": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#140": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#142": {"Desc": ["Tail", "Cauda"]},
+    "#146": {"Desc": ["Head", "Cabeça"]},
+    "#147": {"Desc": ["Body", "Corpo"]},
+    "#148": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#149": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#151": {"Desc": ["Tail", "Cauda"]},
+    "#155": {"Desc": ["Head", "Cabeça"]},
+    "#156": {"Desc": ["Body", "Corpo"]},
+    "#157": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#158": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#160": {"Desc": ["Tail", "Cauda"]},
+    "#164": {"Desc": ["Head", "Cabeça"]},
+    "#165": {"Desc": ["Body", "Corpo"]},
+    "#166": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#167": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#169": {"Desc": ["Tail", "Cauda"]},
+    "#173": {"Desc": ["Head", "Cabeça"]},
+    "#174": {"Desc": ["Body", "Corpo"]},
+    "#175": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#176": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#178": {"Desc": ["Tail", "Cauda"]},
+    "#292": {"Desc": ["Head", "Cabeça"]},
+    "#293": {"Desc": ["Body", "Corpo"]},
+    "#294": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#295": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#296": {"Desc": ["Tail", "Cauda"]},
+    "#297": {"Desc": ["Shield", "Escudo"]},
+    "#298": {"Desc": ["Head", "Cabeça"]},
+    "#299": {"Desc": ["Body", "Corpo"]},
+    "#300": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#301": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#302": {"Desc": ["Tail", "Cauda"]},
+    "#303": {"Desc": ["Shield", "Escudo"]},
+    "#304": {"Desc": ["Head", "Cabeça"]},
+    "#305": {"Desc": ["Body", "Corpo"]},
+    "#306": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#307": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#308": {"Desc": ["Tail", "Cauda"]},
+    "#309": {"Desc": ["Shield", "Escudo"]},
+    "#310": {"Desc": ["Head", "Cabeça"]},
+    "#311": {"Desc": ["Body", "Corpo"]},
+    "#312": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#313": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#314": {"Desc": ["Tail", "Cauda"]},
+    "#315": {"Desc": ["Shield", "Escudo"]},
+    "#316": {"Desc": ["Head", "Cabeça"]},
+    "#317": {"Desc": ["Body", "Corpo"]},
+    "#318": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#319": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#320": {"Desc": ["Tail", "Cauda"]},
+    "#321": {"Desc": ["Shield", "Escudo"]},
+    "#322": {"Desc": ["Head", "Cabeça"]},
+    "#323": {"Desc": ["Body", "Corpo"]},
+    "#324": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#325": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#326": {"Desc": ["Tail", "Cauda"]},
+    "#327": {"Desc": ["Shield", "Escudo"]},
+    "#328": {"Desc": ["Head", "Cabeça"]},
+    "#329": {"Desc": ["Body", "Corpo"]},
+    "#330": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#331": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#332": {"Desc": ["Tail", "Cauda"]},
+    "#333": {"Desc": ["Shield", "Escudo"]},
+    "#334": {"Desc": ["Head", "Cabeça"]},
+    "#335": {"Desc": ["Body", "Corpo"]},
+    "#336": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#337": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#338": {"Desc": ["Tail", "Cauda"]},
+    "#339": {"Desc": ["Shield", "Escudo"]},
+    "#340": {"Desc": ["Head", "Cabeça"]},
+    "#341": {"Desc": ["Body", "Corpo"]},
+    "#342": {"Desc": ["Left Hand", "Mão Esquerda"]},
+    "#343": {"Desc": ["Right Hand", "Mão Direita"]},
+    "#344": {"Desc": ["Tail", "Cauda"]},
+    "#345": {"Desc": ["Shield", "Escudo"]},
+    "#349": {"Desc": ["Spine", "Coluna"]},
+    "#352": {"Desc": ["Body", "Corpo"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/part/partevent.tab.bytes": {
+    "29": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "34": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "253": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "258": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "272": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "277": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "291": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "296": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "310": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "315": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "329": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "334": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "348": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "353": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "367": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "372": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "386": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "391": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "405": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "410": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]},
+    "424": {"Desc": ["Bloom|Left Hand|Hack", "Bloom|Mão Esquerda|Hackear"]},
+    "429": {"Desc": ["Bloom|Right Hand|Hack", "Bloom|Mão Direita|Hackear"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_1001.tab.bytes": {
+    "1": {"Text": ["Beyond Time's Shore", "Além da Costa do Tempo"]},
+    "5": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "25": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "26": {"Text": ["Leave the lounge", "Saia da sala"]},
+    "34": {"Text": ["Meet up with Lucia", "Encontre-se com Lucia"]},
+    "62": {"Text": ["Talk to the server", "Fale com o servidor"]},
+    "66": {"Text": ["Go to Kuroro Coffee", "Vá para o Café Kuroro"]},
+    "72": {"Text": ["Talk to the staff", "Fale com a equipe"]},
+    "88": {"Text": ["Return to the lounge", "Retorno ao salão"]},
+    "98": {"Text": ["Go to bed", "Vá para a cama"]},
+    "111": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "119": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "123": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "124": {"Text": ["Leave the lounge", "Saia da sala"]},
+    "132": {"Text": ["Meet up with Lucia", "Encontre-se com Lucia"]},
+    "144": {"Text": ["Go to Kuroro Coffee", "Vá para o Café Kuroro"]},
+    "146": {"Text": ["Go to Kuroro Coffee", "Vá para o Café Kuroro"]},
+    "148": {"Text": ["Go to Kuroro Coffee", "Vá para o Café Kuroro"]},
+    "150": {"Text": ["Go to Kuroro Coffee", "Vá para o Café Kuroro"]},
+    "152": {"Text": ["Go to Kuroro Coffee", "Vá para o Café Kuroro"]},
+    "154": {"Text": ["Talk to the staff", "Fale com a equipe"]},
+    "172": {"Text": ["Talk to the staff", "Fale com a equipe"]},
+    "209": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "210": {"Text": ["Leave the lounge", "Saia da sala"]},
+    "218": {"Text": ["Meet with Lucia", "Encontre-se com Lucia"]},
+    "246": {"Text": ["Place Dreamweaver", "Coloque o Dreamweaver"]},
+    "248": {"Text": ["Sit on the sofa", "Sente-se no sofá"]},
+    "263": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "271": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_1002.tab.bytes": {
+    "1": {"Text": ["Frostheart Shadow", "Sombra do Coração Gelado"]},
+    "5": {"Text": ["Military Security Area", "Área de Segurança Militar"]},
+    "15": {"Text": ["Military Security Area", "Área de Segurança Militar"]},
+    "20": {"Text": ["Meet with Rosetta", "Encontre-se com Rosetta"]},
+    "23": {"Text": ["Military Security Area", "Área de Segurança Militar"]},
+    "24": {"Text": ["Meet with Asimov", "Encontre-se com Asimov"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2001.tab.bytes": {
+    "6": {"Text": ["Read comms", "Ler comunicações"]},
+    "14": {"Text": ["Contact Celica", "Entre em contato com Celica"]},
+    "40": {"Text": ["Go to Inn Elite", "Vá para Pousada Elite"]},
+    "42": {"Text": ["Talk to Lucia", "Fale com Lucia"]},
+    "46": {"Text": ["Read Huaiyue's comm", "Leia o comunicado de Huaiyue"]},
+    "48": {"Text": ["Go to Akdilek branch", "Vá para a filial Akdilek"]},
+    "56": {"Text": ["Talk to Lucia", "Fale com Lucia"]},
+    "60": {"Text": ["Talk to the suspect", "Fale com o suspeito"]},
+    "84": {"Text": ["Go to the Marquee area", "Vá para a área do letreiro"]},
+    "92": {"Text": ["Go to Cedar Shop", "Vá para a Cedar Shop"]},
+    "96": {"Text": ["Interrogate Suspects", "Interrogar suspeitos"]},
+    "104": {"Text": ["Enter the secret base", "Entre na base secreta"]},
+    "110": {"Text": ["Report to Celica", "Reporte para Celica"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2002.tab.bytes": {
+    "26": {"Text": ["Meet Liv at the cafe", "Encontre Liv no café"]},
+    "28": {"Text": ["Meet Liv at the cafe", "Encontre Liv no café"]},
+    "30": {"Text": ["Meet Liv at the cafe", "Encontre Liv no café"]},
+    "32": {"Text": ["Meet Liv at the cafe", "Encontre Liv no café"]},
+    "34": {"Text": ["Meet Liv at the cafe", "Encontre Liv no café"]},
+    "66": {"Text": ["View Photo Wall", "Ver mural de fotos"]},
+    "72": {"Text": ["Go to bed", "Vá para a cama"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2003.tab.bytes": {
+    "1": {"Text": ["Caffeine Conundrum", "Enigma da cafeína"]},
+    "6": {"Text": ["Talk to Manager Ross", "Fale com o gerente Ross"]},
+    "10": {"Text": ["Talk to Ed", "Fale com Ed"]},
+    "14": {"Text": ["Talk to Haley", "Fale com Haley"]},
+    "22": {"Text": ["Find Jason", "Encontre Jasão"]},
+    "52": {"Text": ["Find Jason", "Encontre Jasão"]},
+    "56": {"Text": ["Find Maru Bear", "Encontre o Urso Maru"]},
+    "70": {"Text": ["Talk to Maru Bear", "Fale com o Urso Maru"]},
+    "90": {"Text": ["Talk to Maru Bear", "Fale com o Urso Maru"]},
+    "94": {"Text": ["Talk to Jason and Ross", "Fale com Jason e Ross"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2006.tab.bytes": {
+    "1": {"Text": ["In Each Other's Name", "Em nome um do outro"]},
+    "5": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2007.tab.bytes": {
+    "1": {"Text": ["The Number Enigma", "O enigma dos números"]},
+    "6": {"Text": ["Meet with Lee", "Encontre-se com Lee"]},
+    "8": {"Text": ["Meet with Lee", "Encontre-se com Lee"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2009.tab.bytes": {
+    "1": {"Text": ["Blooms in the Sky", "Floresce no céu"]},
+    "8": {"Text": ["Continue Invitation", "Continuar convite"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2011.tab.bytes": {
+    "18": {"Text": ["Talk to Karenina", "Fale com Karenina"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2012.tab.bytes": {
+    "12": {"Text": ["Read message", "Ler mensagem"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2013.tab.bytes": {
+    "6": {"Text": ["Go to Logistics Center", "Acesse o Centro de Logística"]},
+    "8": {"Text": ["Read Teddy's message", "Leia a mensagem de Teddy"]},
+    "16": {"Text": ["Talk to Dahei", "Fale com Dahei"]},
+    "18": {"Text": ["Deliver the photos", "Entregue as fotos"]},
+    "19": {"Text": ["Deliver the photos", "Entregue as fotos"]},
+    "25": {"Text": ["Read message", "Ler mensagem"]},
+    "45": {"Text": ["Photograph the staff", "Fotografe a equipe"]},
+    "47": {"Text": ["Photograph the staff", "Fotografe a equipe"]},
+    "63": {"Text": ["Meet Dahei", "Conheça Dahei"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2014.tab.bytes": {
+    "10": {"Text": ["Read Teddy's message", "Leia a mensagem de Teddy"]},
+    "36": {"Text": ["Talk to Nanami", "Fale com Nanami"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2015.tab.bytes": {
+    "1": {"Text": ["Her Marks", "Suas marcas"]},
+    "5": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2016.tab.bytes": {
+    "1": {"Text": ["Kamui, My Deskmate", "Kamui, Meu colega de mesa"]},
+    "5": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "6": {"Text": ["Revisit F.O.S.", "Revisite F.O.S."]},
+    "8": {"Text": ["Unlock Ending", "Fim do desbloqueio"]},
+    "9": {"Text": ["Invitation Complete", "Convite concluído"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_3004.tab.bytes": {
+    "1": {"Text": ["A Tap on the Heart", "Um toque no coração"]},
+    "8": {"Text": ["Find the psychologist", "Encontre o psicólogo"]},
+    "12": {"Text": ["Find Rhea", "Encontre Reia"]},
+    "14": {"Text": ["Find Rhea", "Encontre Reia"]},
+    "30": {"Text": ["Take the coffee", "Tome o café"]},
+    "36": {"Text": ["Talk to Rhea", "Fale com Rhea"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_3005.tab.bytes": {
+    "1": {"Text": ["Mechanoid Carnival", "Carnaval Mecanóide"]},
+    "12": {"Text": ["Go to Galaxy Fashion", "Vá para Galaxy Fashion"]},
+    "30": {"Text": ["Complete Space Leap", "Salto Espacial Completo"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_3020.tab.bytes": {
+    "1": {"Text": ["Post-Grad Sparring", "Sparring de pós-graduação"]},
+    "3": {"Text": ["Post-Grad Sparring", "Sparring de pós-graduação"]},
+    "6": {"Text": ["Check Communications", "Verifique as comunicações"]},
+    "10": {"Text": ["Talk to Harley Jo", "Fale com Harley Jo"]},
+    "14": {"Text": ["Talk to Harley Jo", "Fale com Harley Jo"]},
+    "18": {"Text": ["Talk to Harley Jo", "Fale com Harley Jo"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_3025.tab.bytes": {
+    "1": {"Text": ["Undeciphered Code", "Código Indecifrado"]},
+    "18": {"Text": ["Talk to Asimov", "Fale com Asimov"]},
+    "42": {"Text": ["Chat with the suspect", "Converse com o suspeito"]},
+    "48": {"Text": ["Follow Kuroro", "Siga Kuroro"]},
+    "50": {"Text": ["Go after the suspect", "Vá atrás do suspeito"]},
+    "58": {"Text": ["Go after the suspect", "Vá atrás do suspeito"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_3027.tab.bytes": {
+    "1": {"Text": ["Spear of Safety", "Lança da Segurança"]},
+    "30": {"Text": ["Search system logs", "Pesquisar registros do sistema"]},
+    "32": {"Text": ["Confirm", "Confirmar"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4012.tab.bytes": {
+    "1": {"Text": ["Beyond Time's Shore", "Além da Costa do Tempo"]},
+    "8": {"Text": ["Find Lucia", "Encontre Lucia"]},
+    "10": {"Text": ["Find Lucia", "Encontre Lucia"]},
+    "16": {"Text": ["Talk to Lucia", "Fale com Lucia"]},
+    "20": {"Text": ["Talk to Lucia", "Fale com Lucia"]},
+    "26": {"Text": ["Talk to Lucia", "Fale com Lucia"]},
+    "42": {"Text": ["Light fireworks", "Fogos de artifício acesos"]},
+    "44": {"Text": ["Light fireworks", "Fogos de artifício acesos"]},
+    "46": {"Text": ["Light fireworks", "Fogos de artifício acesos"]},
+    "50": {"Text": ["Talk to Lucia", "Fale com Lucia"]},
+    "58": {"Text": ["Talk to Lucia", "Fale com Lucia"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4013.tab.bytes": {
+    "1": {"Text": ["Start Investigation", "Iniciar investigação"]},
+    "6": {"Text": ["Investigate the file", "Investigue o arquivo"]},
+    "10": {"Text": ["Investigate the screen", "Investigue a tela"]},
+    "14": {"Text": ["Investigate the gate", "Investigue o portão"]},
+    "18": {"Text": ["Rush through the gate", "Correr pelo portão"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4021.tab.bytes": {
+    "10": {"Text": ["Go to Inn Elite", "Vá para Pousada Elite"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4022.tab.bytes": {
+    "6": {"Text": ["Go to Kushushu's stall", "Vá para a barraca de Kushushu"]},
+    "10": {"Text": ["Go to the Marquee area", "Vá para a área do letreiro"]},
+    "20": {"Text": ["Take a photo with Vera", "Tire uma foto com Vera"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4023.tab.bytes": {
+    "1": {"Text": ["Beyond Time's Shore", "Além da Costa do Tempo"]},
+    "6": {"Text": ["Check on Froggie", "Verifique o Froggie"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4026.tab.bytes": {
+    "1": {"Text": ["Beyond Time's Shore", "Além da Costa do Tempo"]},
+    "8": {"Text": ["Talk to the figure", "Fale com a figura"]},
+    "22": {"Text": ["Talk to Froggie", "Fale com Froggie"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4027.tab.bytes": {
+    "1": {"Text": ["Beyond Time's Shore", "Além da Costa do Tempo"]},
+    "24": {"Text": ["Talk to Froggie", "Fale com Froggie"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4028.tab.bytes": {
+    "1": {"Text": ["Beyond Time's Shore", "Além da Costa do Tempo"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4029.tab.bytes": {
+    "1": {"Text": ["Beyond Time's Shore", "Além da Costa do Tempo"]},
+    "6": {"Text": ["Talk to Froggie", "Fale com Froggie"]},
+    "8": {"Text": ["Search for Clues", "Procure por pistas"]},
+    "12": {"Text": ["Go to the next scene", "Vá para a próxima cena"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4030.tab.bytes": {
+    "1": {"Text": ["Beyond Time's Shore", "Além da Costa do Tempo"]},
+    "6": {"Text": ["Talk to Froggie", "Fale com Froggie"]},
+    "8": {"Text": ["Search for Clues", "Procure por pistas"]},
+    "12": {"Text": ["Go to the next scene", "Vá para a próxima cena"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4031.tab.bytes": {
+    "1": {"Text": ["Beyond Time's Shore", "Além da Costa do Tempo"]},
+    "16": {"Text": ["Investigate the grass", "Investigue a grama"]},
+    "24": {"Text": ["Leave the Movie World", "Deixe o mundo do cinema"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4032.tab.bytes": {
+    "1": {"Text": ["Frostheart Shadow", "Sombra do Coração Gelado"]},
+    "32": {"Text": ["Go to meet Mina", "Vá conhecer Mina"]},
+    "34": {"Text": ["Go to meet Mina", "Vá conhecer Mina"]},
+    "36": {"Text": ["Go to meet Mina", "Vá conhecer Mina"]},
+    "46": {"Text": ["Talk to the navigator", "Fale com o navegador"]},
+    "52": {"Text": ["Enter the ID code", "Insira o código de identificação"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4033.tab.bytes": {
+    "1": {"Text": ["Frostheart Shadow", "Sombra do Coração Gelado"]},
+    "10": {"Text": ["Defeat the Corrupted", "Derrote os Corrompidos"]},
+    "14": {"Text": ["Defeat the Corrupted", "Derrote os Corrompidos"]},
+    "18": {"Text": ["Defeat the Corrupted", "Derrote os Corrompidos"]},
+    "22": {"Text": ["Unlock Data Black Box", "Desbloquear caixa preta de dados"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4034.tab.bytes": {
+    "1": {"Text": ["Frostheart Shadow", "Sombra do Coração Gelado"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4035.tab.bytes": {
+    "1": {"Text": ["Frostheart Shadow", "Sombra do Coração Gelado"]},
+    "6": {"Text": ["Meet with Rosetta", "Encontre-se com Rosetta"]},
+    "8": {"Text": ["Meet with Rosetta", "Encontre-se com Rosetta"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4036.tab.bytes": {
+    "1": {"Text": ["Frostheart Shadow", "Sombra do Coração Gelado"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4038.tab.bytes": {
+    "1": {"Text": ["Blooms in the Sky", "Floresce no céu"]},
+    "8": {"Text": ["Sneak up closer", "Aproxime-se sorrateiramente"]},
+    "10": {"Text": ["Gently Tap Liv", "Toque suavemente em Liv"]},
+    "14": {"Text": ["What should you do?", "O que você deve fazer?"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4039.tab.bytes": {
+    "1": {"Text": ["The Number Enigma", "O enigma dos números"]},
+    "6": {"Text": ["Meet with Lee", "Encontre-se com Lee"]},
+    "8": {"Text": ["Meet with Lee", "Encontre-se com Lee"]},
+    "10": {"Text": ["Talk to Lee", "Fale com Lee"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4040.tab.bytes": {
+    "1": {"Text": ["Her Marks", "Suas marcas"]},
+    "5": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "6": {"Text": ["Check Communications", "Verifique as comunicações"]},
+    "15": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "23": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "31": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "32": {"Text": ["Stop Alpha", "Parar Alpha"]},
+    "47": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "48": {"Text": ["Talk to Kuroro", "Fale com Kuroro"]},
+    "51": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4041.tab.bytes": {
+    "1": {"Text": ["Kamui, My Deskmate", "Kamui, Meu colega de mesa"]},
+    "5": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "18": {"Text": ["Go to the classroom", "Vá para a sala de aula"]},
+    "20": {"Text": ["Go to the classroom", "Vá para a sala de aula"]},
+    "22": {"Text": ["Go to the classroom", "Vá para a sala de aula"]},
+    "24": {"Text": ["Go to the classroom", "Vá para a sala de aula"]},
+    "34": {"Text": ["Leave the classroom", "Sair da sala de aula"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4042.tab.bytes": {
+    "5": {"Text": ["Military Security Area", "Área de Segurança Militar"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4043.tab.bytes": {
+    "5": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "6": {"Text": ["Look around F.O.S.", "Dê uma olhada em F.O.S."]},
+    "9": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "10": {"Text": ["Go to Spectrum Garden", "Vá para Spectrum Garden"]},
+    "19": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "27": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "35": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "42": {"Text": ["Go to the Golden Hall", "Vá para o Salão Dourado"]},
+    "44": {"Text": ["Go to the Golden Hall", "Vá para o Salão Dourado"]},
+    "48": {"Text": ["Go to the Auditorium", "Vá para o Auditório"]},
+    "50": {"Text": ["Go to the Golden Hall", "Vá para o Salão Dourado"]},
+    "55": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]},
+    "56": {"Text": ["Leave the Golden Hall", "Saia do Salão Dourado"]},
+    "58": {"Text": ["Read Chrome's message", "Leia a mensagem de Chrome"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4044.tab.bytes": {
+    "1": {"Text": ["In Each Other's Name", "Em nome um do outro"]},
+    "6": {"Text": ["Check Communications", "Verifique as comunicações"]},
+    "14": {"Text": ["Select one", "Selecione um"]},
+    "16": {"Text": ["Select one", "Selecione um"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_6001.tab.bytes": {
+    "1": {"Text": ["Kuroro Treasure Hunt", "Caça ao Tesouro Kuroro"]},
+    "6": {"Text": ["Kuroro Treasure Hunt", "Caça ao Tesouro Kuroro"]},
+    "8": {"Text": ["Kuroro Treasure Hunt", "Caça ao Tesouro Kuroro"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_7001.tab.bytes": {
+    "5": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "24": {"Text": ["Talk to Selena", "Fale com Selena"]},
+    "28": {"Text": ["Talk to Selena", "Fale com Selena"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_7003.tab.bytes": {
+    "11": {"Text": ["Commandant's Lounge", "Comandante's Lounge"]},
+    "19": {"Text": ["Military Security Area", "Área de Segurança Militar"]},
+    "23": {"Text": ["F.O.S. Military Command College", "F.O.S. Colégio de Comando Militar"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/sceneregion/region/skygarden/scene_faos01.tab.bytes": {
+    "1": {"Name": ["F.O.S. Monument", "F.O.S. Monumento"], "StreamingMaskNames[13]": ["Lights", "Luzes"]},
+    "2": {"Name": ["Contact Platform", "Plataforma de contato"], "StreamingMaskNames[16]": ["Lights", "Luzes"]},
+    "3": {"Name": ["Study Hall", "Sala de estudos"], "StreamingMaskNames[10]": ["Lights", "Luzes"]},
+    "4": {"Name": ["Golden Hall", "Salão Dourado"], "StreamingMaskNames[6]": ["Lights", "Luzes"]},
+    "6": {"Name": ["Transportation Hub", "Centro de Transporte"], "StreamingMaskNames[14]": ["Lights", "Luzes"]},
+    "7": {"StreamingMaskNames[2]": ["Lights", "Luzes"]},
+    "8": {"Name": ["Founding Hall", "Salão Fundador"], "StreamingMaskNames[13]": ["Lights", "Luzes"]},
+    "9": {"Name": ["Angled Corridor", "Corredor Angular"], "StreamingMaskNames[13]": ["Lights", "Luzes"]}
+  },
+  "assets/temp/bytes/share/statussyncfight/sceneregion/region/skygarden/scene_main01.tab.bytes": {
+    "9": {"Name": ["Knowledge Promenade", "Passeio do Conhecimento"]},
+    "10": {"Name": ["Military Security Area", "Área de Segurança Militar"]},
+    "12": {"Name": ["Military Security Area", "Área de Segurança Militar"]},
+    "13": {"Name": ["Skyring Image Gallery", "Galeria de imagens do Skyring"]},
+    "15": {"Name": ["Dreamglow Gardens", "Jardins Dreamglow"]},
+    "16": {"Name": ["Logistics Center", "Centro Logístico"]},
+    "17": {"Name": ["Olympia Art Gallery", "Galeria de Arte Olympia"]},
+    "18": {"Name": ["Military Security Area", "Área de Segurança Militar"]}
+  }
+}

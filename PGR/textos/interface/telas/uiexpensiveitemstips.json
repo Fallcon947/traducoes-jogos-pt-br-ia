@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/441a90f6cbc9fb81.uab": {
+    "_nome": "assets/product/ui/prefab/uiexpensiveitemstips.prefab",
+    "-6914901880625245078": {"m_Text": ["Use", "Usar"]},
+    "-5255201882697222051": {"m_Text": ["Remaining Time: ", "Tempo restante: "]},
+    "-282232174057662367": {"m_Text": ["Use", "Usar"]},
+    "2877425833802191523": {"m_Text": ["Item Name", "Nome do item"]},
+    "3921028587805754048": {"m_Text": ["Use", "Usar"]},
+    "5196850925099916019": {"m_Text": ["No rare items expiring", "Nenhum item raro expirando"]},
+    "6384655344355885215": {"m_Text": ["Rare item expiry notice", "Aviso de expiração de item raro"]},
+    "7011238799841474698": {"m_Text": ["[Normal Mode] and [Explore Mode] share the Current rewards, and the same reward can only be claimed once", "[Modo Normal] e [Modo Explorar] compartilham as recompensas atuais, e a mesma recompensa só pode ser reivindicada uma vez"]},
+    "7110363329881119061": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "9219274702335693003": {"m_Text": ["Use", "Usar"]}
+  }
+}

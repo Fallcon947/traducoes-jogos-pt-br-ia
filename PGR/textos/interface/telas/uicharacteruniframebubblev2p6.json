@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/1c0ded4f61f380aa.uab": {
+    "_nome": "assets/product/ui/prefab/uicharacteruniframebubblev2p6.prefab",
+    "-2427222159871802797": {"m_Text": ["Button", ""]},
+    "548010829450963123": {"m_Text": ["These are frames with exclusive Uniframe Skills (Speed Attacks and Finishing Moves) for Special Dispatch Area", "Estes são frames com habilidades Uniframe exclusivas (ataques rápidos e movimentos finais) para área de despacho especial"]},
+    "4830826532121265350": {"m_Text": ["Uniframe", "Uniframe"]}
+  }
+}

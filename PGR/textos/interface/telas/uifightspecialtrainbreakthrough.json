@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/3257c4bd6d930189.uab": {
+    "_nome": "assets/product/ui/prefab/uifightspecialtrainbreakthrough.prefab",
+    "-7666759209825208581": {"m_Text": ["Commandant! Commandant!", "Comandante! Comandante!"]},
+    "340094338794724132": {"m_Text": ["Score:", "Pontuação:"]},
+    "1801898004299294715": {"m_Text": ["Commandant! Commandant!", "Comandante! Comandante!"]},
+    "5614218074042548967": {"m_Text": ["Score:", "Pontuação:"]},
+    "7027289103474664799": {"m_Text": ["Score:", "Pontuação:"]},
+    "7982964104622506595": {"m_Text": ["Commandant! Commandant!", "Comandante! Comandante!"]}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "prefab:resource/matrix/9f08e6a7e43a975e.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifightprefab/v401closeacc.prefab",
+    "-8928643983316848232": {"m_Text": ["Times", "Vezes"]},
+    "-8301792271815235240": {"m_Text": ["Battle Results", "Resultados da batalha"]},
+    "-6861670727610280320": {"m_Text": ["Failed", "Fracassou"]},
+    "-4726710712835668376": {"m_Text": ["Commandant EXP", "EXP de Comandante"]},
+    "-3035197808864228653": {"m_Text": ["Exit", "Sair"]},
+    "-2375998240732816072": {"m_Text": ["Success", "Sucesso"]},
+    "-1703866386439559776": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "-995659974188717645": {"m_Text": ["1st Clear", "1ª conclusão"]},
+    "-400123119617486248": {"m_Text": ["Total Assist", "Total de assistências"]},
+    "451499593013584466": {"m_Text": ["1 <size=32><color=#D58216>+1</color></size>", "1 <size=32><color=#D58216>+1</color></size>"]},
+    "1431696029805798818": {"m_Text": ["Amount: 26894", "Valor: 26894"]},
+    "1934449316230306820": {"m_Text": ["Retry", "Tentar de novo"]},
+    "2385041738716035080": {"m_Text": ["Obtained", "Obtido"]},
+    "2714752757038269860": {"m_Text": ["Exit", "Sair"]},
+    "2795992984798030876": {"m_Text": ["Times", "Vezes"]},
+    "3799175450731591998": {"m_Text": ["Lv", "Lv"]},
+    "5518976986796104223": {"m_Text": ["Character EXP", "EXP de personagem"]},
+    "8176104041792290351": {"m_Text": ["23rd Row", "23ª linha"]},
+    "8277806472089978967": {"m_Text": ["Opening Chapter", "Capítulo de abertura"]},
+    "8421741292400071572": {"m_Text": ["Total Assist", "Total de assistências"]},
+    "8955974312771747375": {"m_Text": ["No Omniframes died", "Nenhum Omniframe morreu"]},
+    "9006173399320471106": {"m_Text": ["Lv", "Lv"]}
+  }
+}

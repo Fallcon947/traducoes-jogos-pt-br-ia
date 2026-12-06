@@ -1,0 +1,7 @@
+{
+  "prefab:resource/matrix/dac1fcad6c278387.uab": {
+    "_nome": "assets/product/ui/prefab/uiachievementtips.prefab",
+    "1193098576946307746": {"m_Text": ["Congrats, you have completed the achievement!", "Parabéns, você completou a conquista!"]},
+    "1281835579020481927": {"m_Text": ["Long Title", "Título longo"]}
+  }
+}

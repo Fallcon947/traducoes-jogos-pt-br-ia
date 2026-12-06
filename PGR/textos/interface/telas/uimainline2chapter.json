@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/b2ffd3c02cb8f1f3.uab": {
+    "_nome": "assets/product/ui/prefab/uimainline2chapter.prefab",
+    "-8719699762723798809": {"m_Text": ["Back", "Voltar"]},
+    "-7438810335320969734": {"m_Text": ["Main", "Início"]},
+    "-7403386555316068457": {"m_Text": ["Next Chapter", "Próximo Capítulo"]},
+    "-7271334793472266452": {"m_Text": ["Back", "Voltar"]},
+    "-5914500600176880738": {"m_Text": ["Stage Achievement", "Conquista de Estágio"]},
+    "-5832896192797818946": {"m_Text": ["Back", "Voltar"]},
+    "-5582905023577153846": {"m_Text": ["Claimed", "Resgatado"]},
+    "-5324730026729767506": {"m_Text": ["Main", "Início"]},
+    "-5195158630554592194": {"m_Text": ["Astral", "Astral"]},
+    "-4354015134604176437": {"m_Text": ["Astral", "Astral"]},
+    "-3875457376704487665": {"m_Text": ["Title", "Título"]},
+    "-2883702678114144218": {"m_Text": ["Main", "Início"]},
+    "-2024072858379162817": {"m_Text": ["Gray Raven", "Gray Raven"]},
+    "-813510820257157101": {"m_Text": ["Main", "Início"]},
+    "-590829313679108488": {"m_Text": ["3 Days", "3 dias"]},
+    "242800127609585367": {"m_Text": ["Cleared", "Concluído"]},
+    "1585806292777304732": {"m_Text": ["Back", "Voltar"]},
+    "2615303765263718673": {"m_Text": ["Back", "Voltar"]},
+    "2701954009949690301": {"m_Text": ["Remaining Time", "Tempo restante"]},
+    "2925452322674663150": {"m_Text": ["Title", "Título"]},
+    "3890830665846400502": {"m_Text": ["Back", "Voltar"]},
+    "4189836292096970784": {"m_Text": ["Next Chapter", "Próximo Capítulo"]},
+    "6557858581990556127": {"m_Text": ["Claimed", "Resgatado"]},
+    "6679703994745018894": {"m_Text": ["Completed", "Concluído"]},
+    "7060862274374369136": {"m_Text": ["Main", "Início"]},
+    "7744473724982900557": {"m_Text": ["Main", "Início"]},
+    "8384411303309724358": {"m_Text": ["Instructions", "Instruções"]}
+  }
+}

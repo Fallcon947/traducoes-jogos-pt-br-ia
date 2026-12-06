@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/48d443f4ddb9a076.uab": {
+    "_nome": "assets/product/ui/prefab/uifurniturecreate.prefab",
+    "-8585226799175113236": {"m_Text": ["Build", "Construir"]},
+    "-7850676922158228937": {"m_Text": ["Build", "Construir"]},
+    "-6821824316359465526": {"m_Text": ["Build", "Construir"]},
+    "-6366663976458644018": {"m_Text": ["Max", "Máx."]},
+    "-5969200066275136380": {"m_Text": ["Add Type", "Adicionar tipo"]},
+    "-4738548264753692717": {"m_Text": ["Beauty", "Beleza"]},
+    "-4616211258387566395": {"m_Text": ["Add Type", "Adicionar tipo"]},
+    "-435167811462839556": {"m_Text": ["Amount", "Valor"]},
+    "-21579588155795419": {"m_Text": ["Add Type", "Adicionar tipo"]},
+    "3344074694067768824": {"m_Text": ["MAX", "MÁX."]},
+    "4012445451024377113": {"m_Text": ["Decor Coin Cost", "Custo da moeda de decoração"]},
+    "5481649321346630143": {"m_Text": ["The more Coins you spend, the higher the rate for rare Decor.", "Quanto mais moedas você gastar, maior será a taxa de decoração rara."]},
+    "7479190273596688116": {"m_Text": ["Large - Bed", "Grande - Cama"]},
+    "7502772847724624562": {"m_Text": ["Beauty", "Beleza"]},
+    "7889769971663620317": {"m_Text": ["Max", "Máx."]},
+    "8056123792153707729": {"m_Text": ["Max", "Máx."]},
+    "8159213488222691923": {"m_Text": ["Please invest <color=#0E70BDFF>3-10</color> Decor Coins", "Invista <color=#0E70BDFF>3-10</color> Moedas Decorativas"]},
+    "9180454848557328715": {"m_Text": ["Select Decor", "Selecione Decoração"]}
+  }
+}

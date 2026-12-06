@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/20b4fa4d289129bb.uab": {
+    "_nome": "assets/product/ui/uimodel/uilivwarmrace/uilivwarmracemain.prefab",
+    "-8661999697511632811": {"m_Text": ["Progress: 02/03", "Progresso: 03/02"]},
+    "-8403859161877436116": {"m_Text": ["Progress: 02/03", "Progresso: 03/02"]},
+    "-7246532155876298991": {"m_Text": ["Group A", "Grupo A"]},
+    "-5104389630881894068": {"m_Text": ["Locked", "Bloqueado"]},
+    "3535875477224680937": {"m_Text": ["Grand Final", "Grande Final"]},
+    "5183645053405755985": {"m_Text": ["Group B", "Grupo B"]},
+    "5389184859487562263": {"m_Text": ["Progress: 02/03", "Progresso: 03/02"]},
+    "5894690004464375358": {"m_Text": ["Locked", "Bloqueado"]},
+    "7163727550690338214": {"m_Text": ["Group C", "Grupo C"]},
+    "8986752583525057473": {"m_Text": ["Locked", "Bloqueado"]}
+  },
+  "prefab:resource/matrix/2762c453215b3d1c.uab": {
+    "_nome": "assets/product/ui/uifightprefab/achievementnotice.prefab",
+    "-6312735386914496553": {"m_Text": ["Complete 50 Main Stages.", "Conclua 50 Fases Principais."]},
+    "-2998505028097545424": {"m_Text": ["Fledging Commandant up to 14 characters", "Comandante Novato até 14 caracteres"]}
+  },
+  "prefab:resource/matrix/86ea80d2e043b7b1.uab": {
+    "_nome": "assets/product/ui/uifightprefab/continuitybtn.prefab",
+    "-2693726831945822325": {"m_Text": ["Cancel Lock-On", "Cancelar bloqueio"]},
+    "6381200634910063818": {"m_Text": ["Unpredictable Trajectories", "Trajetórias Imprevisíveis"]},
+    "8747683147437845991": {"m_Text": ["Cancel Lock-On", "Cancelar bloqueio"]}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/6cbd22667910b04f.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildskill.prefab",
+    "-7090500346410913655": {"m_Text": ["Back", "Voltar"]},
+    "-6976846588576127992": {"m_Text": ["Back", "Voltar"]},
+    "-3644555505416390496": {"m_Text": ["Main", "Início"]},
+    "-2919594259557557433": {"m_Text": ["Main", "Início"]},
+    "257268876920617974": {"m_Text": ["Main", "Início"]},
+    "351568448371062292": {"m_Text": ["Main", "Início"]},
+    "1492721933811729990": {"m_Text": ["Main", "Início"]},
+    "2063275997954796237": {"m_Text": ["Main", "Início"]},
+    "4975243049512911649": {"m_Text": ["Back", "Voltar"]},
+    "6668556019891113799": {"m_Text": ["Back", "Voltar"]},
+    "8127600298528627841": {"m_Text": ["Back", "Voltar"]},
+    "8158627014085750081": {"m_Text": ["Back", "Voltar"]}
+  }
+}

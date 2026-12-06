@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/dfeb110f8296945c.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholddetail.prefab",
+    "-8218719886275759067": {"m_Text": ["Auto Clear Battle", "Batalha de conclusão automática"]},
+    "-7933977731605674160": {"m_Text": ["Complete the operation to reduce the difficulty of EX6", "Conclua a operação para reduzir a dificuldade do EX6"]},
+    "-7483365673960733223": {"m_Text": ["In battle", "Na batalha"]},
+    "-7468641531219074856": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "-5949823855306646146": {"m_Text": ["Perfect Tactics", "Táticas Perfeitas"]},
+    "-4087900599035173915": {"m_Text": ["XXX Mine Surface ", "XXX Superfície da Mina "]},
+    "-4063598891592792159": {"m_Text": ["XXX Mine Surface ", "XXX Superfície da Mina "]},
+    "-2957170447630743031": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "-1385379111655211068": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "-896348705576771634": {"m_Text": ["Meet XXXXXXXXXX requirement to unlock Blitz", "Atenda ao requisito XXXXXXXXXX para desbloquear o Blitz"]},
+    "500132817238632005": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "913562884298968057": {"m_Text": ["Auto Clear Battle", "Batalha de conclusão automática"]},
+    "1166948723439077846": {"m_Text": ["Complete the operation to reduce the difficulty of EX6", "Conclua a operação para reduzir a dificuldade do EX6"]},
+    "1970171986309127086": {"m_Text": ["Basic Ability", "Habilidade Básica"]},
+    "5304918406415037909": {"m_Text": ["Connection Enhanced", "Conexão aprimorada"]},
+    "5462240605296669576": {"m_Text": ["Perfect Tactics", "Táticas Perfeitas"]},
+    "6052036456948299952": {"m_Text": ["Perfect Tactics", "Táticas Perfeitas"]},
+    "6430370751825450620": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "8279959700013946237": {"m_Text": ["Required team amount:", "Quantidade de equipe necessária:"]}
+  }
+}

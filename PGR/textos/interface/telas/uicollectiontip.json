@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/7d979ab5a418ea1b.uab": {
+    "_nome": "assets/product/ui/prefab/uicollectiontip.prefab",
+    "-9045051808854596735": {"m_Text": ["Collectible", "Colecionável"]},
+    "-6573204218499276413": {"m_Text": ["· When reaching clearance Lv.50, the quality will be upgraded to 3★.", "· Ao atingir o nível de liberação Lv.50, a qualidade será elevada a 3★."]},
+    "-6510221762502558283": {"m_Text": ["Leader of Humanity", "Líder da Humanidade"]},
+    "-6481198861147765146": {"m_Text": ["Collectible Details", "Detalhes do colecionável"]},
+    "-5129787538244646587": {"m_Text": ["· When reaching clearance Lv.50, the quality will be upgraded to 3★.", "· Ao atingir o nível de liberação Lv.50, a qualidade será elevada a 3★."]},
+    "-3970828227659788760": {"m_Text": ["Unlocked", "Desbloqueado"]},
+    "-1508189402860274890": {"m_Text": ["Obtained", "Obtido"]},
+    "2322403914269546849": {"m_Text": ["OBTAIN REWARDS", "OBTER RECOMPENSAS"]},
+    "3218743525996292461": {"m_Text": ["Obtained by worthy Commandants who have cleared the main story", "Obtido por Comandantes dignos que concluíram a história principal"]},
+    "3529724621821923461": {"m_Text": ["View in Collectibles", "Ver em Colecionáveis"]},
+    "4455277868870748768": {"m_Text": ["· When reaching clearance Lv.50, the quality will be upgraded to 3★.", "· Ao atingir o nível de liberação Lv.50, a qualidade será elevada a 3★."]},
+    "5867124117618690748": {"m_Text": ["Up to 8 characters", "Até 8 caracteres"]},
+    "8372716036919675749": {"m_Text": ["Level  3", "Nível  3"]},
+    "8847950652562025547": {"m_Text": ["· When reaching clearance Lv.50, the quality will be upgraded to 3★.", "· Ao atingir o nível de liberação Lv.50, a qualidade será elevada a 3★."]}
+  }
+}

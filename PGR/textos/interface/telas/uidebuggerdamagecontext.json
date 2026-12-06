@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/ad9372e101233440.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerdamagecontext.prefab",
+    "-8543226835664079747": {"m_Text": ["Filter Damage Context ID\n", "ID do contexto de dano do filtro\n"]},
+    "-8371025112557534844": {"m_Text": [" Kind", " Tipo"]},
+    "-7374654720623213202": {"m_Text": ["Damage context detailed information.", "Informações detalhadas sobre o contexto do dano."]},
+    "-5964752551984482490": {"m_Text": ["Target", "Alvo"]},
+    "-5351114663258593028": {"m_Text": ["Source Filter", "Filtro de origem"]},
+    "-5175736791719426492": {"m_Text": ["Skill Details", "Detalhes da habilidade"]},
+    "-2373519045794085017": {"m_Text": ["DMG Source", "Dano Fonte"]},
+    "-1324046265736837939": {"m_Text": ["Id", "Id"]},
+    "-167743542796445870": {"m_Text": ["DMG INFO\n", "Dano INFORMAÇÕES\n"]},
+    "-9728015334061770": {"m_Text": ["Unleasher", "Libertador"]},
+    "1101618894234489179": {"m_Text": ["Clear", "Limpar"]},
+    "1342142777047877633": {"m_Text": ["Option A", "Opção A"]},
+    "4054276250765318480": {"m_Text": ["Details", "Detalhes"]},
+    "4305254825287003993": {"m_Text": ["Details", "Detalhes"]},
+    "4386093941472951572": {"m_Text": ["Kind", "Tipo"]},
+    "5703813498735782107": {"m_Text": ["Damage context detailed information.", "Informações detalhadas sobre o contexto do dano."]},
+    "6179618854120110692": {"m_Text": ["Option A", "Opção A"]},
+    "6751669119448541090": {"m_Text": ["DMG Details", "Dano Detalhes"]}
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/f65686373546af72.uab": {
+    "_nome": "assets/product/ui/prefab/uicoursecombatlicense.prefab",
+    "-9161397942778427309": {"m_Text": ["Main", "Início"]},
+    "-7574488319807392208": {"m_Text": ["Main", "Início"]},
+    "-7260338513306892960": {"m_Text": ["Back", "Voltar"]},
+    "-4238061958766566819": {"m_Text": ["Back", "Voltar"]},
+    "-4143187888753642807": {"m_Text": ["Back", "Voltar"]},
+    "-3407920841719981676": {"m_Text": ["Main", "Início"]},
+    "-1864336614714100710": {"m_Text": ["Main", "Início"]},
+    "-1666874662553993542": {"m_Text": ["General Course", "Curso Geral"]},
+    "-884274440216344048": {"m_Text": ["Claimed", "Resgatado"]},
+    "-187749126597025120": {"m_Text": ["Back", "Voltar"]},
+    "841032196755183537": {"m_Text": ["Back", "Voltar"]},
+    "3507405599783879182": {"m_Text": ["Main", "Início"]},
+    "3677187789578693013": {"m_Text": ["Back", "Voltar"]},
+    "3884361005929460330": {"m_Text": ["Main", "Início"]},
+    "7974952119945036625": {"m_Text": ["General Course", "Curso Geral"]}
+  }
+}

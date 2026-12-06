@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/e56b4d103b3473c9.uab": {
+    "_nome": "assets/product/effect/prefab/fxguanqia/fxguanqia32/fxuidianliu01.prefab",
+    "-2701821063185263905": {"m_Text": ["Connected", "Conectado"]},
+    "44959110142699267": {"m_Text": ["Select the correct circuit exit", "Selecione a saída correta do circuito"]},
+    "2652106256738130258": {"m_Text": ["sec to reconnect", "s para reconectar"]},
+    "4682234778461581679": {"m_Text": ["Connection Error", "Erro de conexão"]}
+  }
+}

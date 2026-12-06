@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/82b15a26f2b1782a.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggermissile.prefab",
+    "-6687395327469692567": {"m_Text": ["Show\n", "Mostrar\n"]},
+    "-6372974503030792245": {"m_Text": ["Level: 10555555555555", "Nível: 10555555555555"]},
+    "-4382748430916370510": {"m_Text": ["Bullet Remove Log", "Registro de remoção de marcador"]},
+    "-4011834376402919010": {"m_Text": ["Tb:", "Tb:"]},
+    "-3683190811128833835": {"m_Text": ["Bullet Info", "Informações do marcador"]},
+    "-1091051049935704796": {"m_Text": ["Show\n", "Mostrar\n"]},
+    "-912347298852568749": {"m_Text": ["Id:", "ID:"]},
+    "-885314734342546624": {"m_Text": ["Bullet Emission Log", "Registro de emissão de bala"]},
+    "1843320648307564207": {"m_Text": ["Bullet Location Display", "Exibição de localização do marcador"]}
+  }
+}

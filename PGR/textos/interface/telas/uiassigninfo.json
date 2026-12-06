@@ -1,0 +1,21 @@
+{
+  "prefab:resource/matrix/3f04d5ea4346ce6a.uab": {
+    "_nome": "assets/product/ui/prefab/uiassigninfo.prefab",
+    "-6838233230815883546": {"m_Text": ["Area 4", "Área 4"]},
+    "-6616553043086223165": {"m_Text": ["Area 1", "Área 1"]},
+    "-6491856443701427377": {"m_Text": ["Chapter 3", "Capítulo 3"]},
+    "-5378132728532721620": {"m_Text": ["Area 1", "Área 1"]},
+    "-3461303391280582251": {"m_Text": ["Area 2", "Área 2"]},
+    "-1368323742364203598": {"m_Text": ["Area 3", "Área 3"]},
+    "-269790502925987993": {"m_Text": ["Area 1", "Área 1"]},
+    "-107282414986111257": {"m_Text": ["Stronghold 3", "Fortaleza 3"]},
+    "580113598839628282": {"m_Text": ["Area 2", "Área 2"]},
+    "1716092157852850745": {"m_Text": ["Area 3", "Área 3"]},
+    "1911808682888775687": {"m_Text": ["Area 1", "Área 1"]},
+    "2417434093715307833": {"m_Text": ["Stronghold 2", "Fortaleza 2"]},
+    "4812037931426907280": {"m_Text": ["Area 2", "Área 2"]},
+    "4900554665781894552": {"m_Text": ["Team 1\n", "Equipe 1\n"]},
+    "7758316826510693051": {"m_Text": ["Stronghold 3", "Fortaleza 3"]},
+    "8101154647401935575": {"m_Text": ["Gray Raven", "Gray Raven"]}
+  }
+}

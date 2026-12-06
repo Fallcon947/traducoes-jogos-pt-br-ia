@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/f8457c2b63688eab.uab": {
+    "_nome": "assets/product/ui/prefab/paneldlctest.prefab",
+    "-8661828179845980504": {"m_Text": ["Left Button: Attack, Right Button: Dodge", "Botão esquerdo: Atacar, Botão direito: Esquivar"]},
+    "-7480513082564831612": {"m_Text": ["Confirm", "Confirmar"]},
+    "-7325120743572577955": {"m_Text": ["Mouse Button Setup 1", "Configuração de botões do mouse 1"]},
+    "-6511357131260907736": {"m_Text": ["Attack", "Ataque"]},
+    "-6228931383034321954": {"m_Text": ["Mouse Button Setup 2", "Configuração de botões do mouse 2"]},
+    "-5801049804170051750": {"m_Text": ["DLC Download Test!!!", "Teste de download de DLC!!!"]},
+    "-5466183100789339000": {"m_Text": ["Left Button: Dodge, Right Button: Attack", "Botão esquerdo: Esquivar, Botão direito: Atacar"]},
+    "-4450824594988137964": {"m_Text": ["(This function is yet to be implemented. Stay tuned for future updates.)", "(Esta função ainda não foi implementada. Aguarde atualizações futuras.)"]},
+    "-4220710452526585184": {"m_Text": ["Left Button: Dodge, Right Button: Attack", "Botão esquerdo: Esquivar, Botão direito: Atacar"]},
+    "-3715329810516320979": {"m_Text": ["Dodge", "Esquivar"]},
+    "-3543726572781859456": {"m_Text": ["Mouse Button Adaptation", "Adaptação dos botões do mouse"]},
+    "-3040863766958162678": {"m_Text": ["Mouse Button Setup 1", "Configuração de botões do mouse 1"]},
+    "-2935333159909484351": {"m_Text": ["Cancel", "Cancelar"]},
+    "-1758093627061173311": {"m_Text": ["Mouse Button Setup 2", "Configuração de botões do mouse 2"]},
+    "-1366423753340587472": {"m_Text": ["Mouse Button Setup 2", "Configuração de botões do mouse 2"]},
+    "-972897399517476134": {"m_Text": ["Left Button: Attack, Right Button: Dodge", "Botão esquerdo: Atacar, Botão direito: Esquivar"]},
+    "-720281304852474181": {"m_Text": ["Cancel", "Cancelar"]},
+    "1439581985081614328": {"m_Text": ["Email: kefu@kurogame.com\t\t\nQQ: 3008586103\t\t\n", "E-mail: kefu@kurogame.com\t\t\nQQ: 3008586103\t\t\n\n"]},
+    "1514092353655469714": {"m_Text": ["Left Button: Dodge, Right Button: Attack", "Botão esquerdo: Esquivar, Botão direito: Atacar"]},
+    "4215716365985363030": {"m_Text": ["Download content", "Baixar conteúdo"]},
+    "4662488877032308964": {"m_Text": ["Left Button: Attack, Right Button: Dodge", "Botão esquerdo: Atacar, Botão direito: Esquivar"]},
+    "5333710874354201209": {"m_Text": ["Confirm", "Confirmar"]},
+    "6474730720429358077": {"m_Text": ["Mouse Button Setup 1", "Configuração de botões do mouse 1"]},
+    "6605239595851776784": {"m_Text": ["Confirm", "Confirmar"]},
+    "7933996904867916422": {"m_Text": ["(This function is yet to be implemented. Stay tuned for future updates.)", "(Esta função ainda não foi implementada. Aguarde atualizações futuras.)"]},
+    "8354565751389146945": {"m_Text": ["*In the classic camera mode, the left mouse button is disabled", "*No modo de câmera clássico, o botão esquerdo do mouse fica desativado"]},
+    "8702976439436628536": {"m_Text": ["Contact customer service to delete your account.", "Entre em contato com o atendimento ao cliente para excluir sua conta."]},
+    "8962515289919508941": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

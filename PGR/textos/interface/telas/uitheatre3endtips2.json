@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/a544fa103560e26b.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3endtips2.prefab",
+    "-8065522382300199815": {"m_Text": ["Do not show again today", "Não mostrar novamente hoje"]},
+    "-975786649410788386": {"m_Text": ["Tips", "Dicas"]},
+    "-927581589072992388": {"m_Text": ["End calculation?\nThis will reset the ongoing calculation\nand start the result calculation.\n", "Finalizar cálculo?\nIsso redefinirá o cálculo em andamento\ne iniciará o cálculo do resultado.\n"]},
+    "-519974715028982835": {"m_Text": ["Purchase", "Comprar"]},
+    "3297342143247473858": {"m_Text": ["Purchase", "Comprar"]},
+    "8768862268543011686": {"m_Text": ["Cancel", "Cancelar"]},
+    "9039680368509139620": {"m_Text": ["Cancel", "Cancelar"]}
+  }
+}

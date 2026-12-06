@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/3aa552f5e334b352.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenroguelike/fubenroguelikebosslevel.prefab",
+    "-8220096985483770174": {"m_Text": ["Clear", "Concluir"]}
+  },
+  "prefab:resource/matrix/d2e9f0b13b7d1615.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenroguelike/fubenroguelikelevel.prefab",
+    "1634917271122890111": {"m_Text": ["Clear", "Concluir"]}
+  }
+}

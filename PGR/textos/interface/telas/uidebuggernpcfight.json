@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/6a0f7196c73c866d.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggernpcfight.prefab",
+    "-8232756150909923666": {"m_Text": ["Status List", "Lista de status"]},
+    "-6482083771914260398": {"m_Text": ["Status:", "Estado:"]},
+    "-6466260694804463485": {"m_Text": ["Status List", "Lista de status"]},
+    "-4652192680168214874": {"m_Text": ["Data List", "Lista de dados"]},
+    "-2659941542489353709": {"m_Text": ["Hp:", "HP:"]},
+    "-1564700514931558359": {"m_Text": ["Name", "Nome"]},
+    "-135628233159045282": {"m_Text": ["Id:", "ID:"]},
+    "682394853391861048": {"m_Text": ["Status:", "Estado:"]},
+    "1382185165234888849": {"m_Text": ["Filtering BuffId", "Filtrando BuffId"]},
+    "2469443483423102703": {"m_Text": ["Filtering BuffId", "Filtrando BuffId"]},
+    "2485675474832714332": {"m_Text": ["Name", "Nome"]},
+    "2771641033420552578": {"m_Text": ["Status:", "Estado:"]},
+    "3087771924928901451": {"m_Text": ["Tb:", "Tb:"]},
+    "8217003151620410603": {"m_Text": ["Data List", "Lista de dados"]},
+    "9222411834781195331": {"m_Text": ["Name", "Nome"]}
+  }
+}

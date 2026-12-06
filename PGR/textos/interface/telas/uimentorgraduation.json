@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/bcb76f0f5952dace.uab": {
+    "_nome": "assets/product/ui/prefab/uimentorgraduation.prefab",
+    "-8772660040547739765": {"m_Text": ["Event Reward", "Recompensa do Evento"]},
+    "-5696799746647947541": {"m_Text": ["Congratulations on completing all the drills and earning the graduation reward", "Parabéns por concluir todos os exercícios e ganhar o prêmio de formatura"]},
+    "2090895683582531756": {"m_Text": ["Graduation", "Graduação"]}
+  }
+}

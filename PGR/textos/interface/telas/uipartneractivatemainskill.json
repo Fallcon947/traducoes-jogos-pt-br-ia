@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/f38f45d742fa7ec4.uab": {
+    "_nome": "assets/product/ui/prefab/uipartneractivatemainskill.prefab",
+    "-8800222198382159795": {"m_Text": ["Physical", "Físico"]},
+    "-8724969435370024442": {"m_Text": ["Skill Nameg", "Nome da habilidade"]},
+    "-8049551447043170832": {"m_Text": ["ELEMENT", "ELEMENTO"]},
+    "-7436271367808164659": {"m_Text": ["Current Carrier:", "Operadora Atual:"]},
+    "-6863654819114604588": {"m_Text": ["The CUB button will light up after any 6 basic orbs have been pinged. Frost Oath will defend the active character, blocking attacks for 0.3s and stomping the enemy, dealing <color=#0f70bc>500%</color> Physical DMG and <color=#0f70bc>1000%</color> Physical DMG upon a successful block. Applies <color=#935ee1>Rigidness</color> to the target and generate a <color=#935ee1>Snowthorn Forest</color> field, dealing <color=#0f70bc>125%</color> Physical DMG for <color=#0f70bc>8s</color>. Adds <color=#935ee1>Advanced Data ATK</color>. <color=#935ee1>Rigidness</color>: Enemies will be snared for 2s.", "O botão CUB acenderá após o ping de quaisquer 6 orbs básicos. Frost Oath defenderá o personagem ativo, bloqueando ataques por 0,3s e pisoteando o inimigo, distribuindo <color=#0f70bc>500%</color> Dano Físico e <color=#0f70bc>1000%</color> Dano Físico após um bloqueio bem-sucedido. Aplica <color=#935ee1>Rigidness</color> ao alvo e gera um campo <color=#935ee1>Snowthorn Forest</color>, distribuindo <color=#0f70bc>125%</color> Dano Físico por <color=#0f70bc>8s</color>. Adiciona <color=#935ee1>Dados Avançados ATQ</color>. <color=#935ee1>Rigidez</color>: Os inimigos ficarão presos por 2s."]},
+    "-6100422136612942325": {"m_Text": ["Physical", "Físico"]},
+    "-5948328867929099481": {"m_Text": ["The CUB button will light up after any 6 basic orbs have been pinged. Frost Oath will defend the active character, blocking attacks for 0.3s and stomping the enemy, dealing <color=#0f70bc>500%</color> Physical DMG and <color=#0f70bc>1000%</color> Physical DMG upon a successful block. Applies <color=#935ee1>Rigidness</color> to the target and generate a <color=#935ee1>Snowthorn Forest</color> field, dealing <color=#0f70bc>125%</color> Physical DMG for <color=#0f70bc>8s</color>. Adds <color=#935ee1>Advanced Data ATK</color>. <color=#935ee1>Rigidness</color>: Enemies will be snared for 2s.", "O botão CUB acenderá após o ping de quaisquer 6 orbs básicos. Frost Oath defenderá o personagem ativo, bloqueando ataques por 0,3s e pisoteando o inimigo, distribuindo <color=#0f70bc>500%</color> Dano Físico e <color=#0f70bc>1000%</color> Dano Físico após um bloqueio bem-sucedido. Aplica <color=#935ee1>Rigidness</color> ao alvo e gera um campo <color=#935ee1>Snowthorn Forest</color>, distribuindo <color=#0f70bc>125%</color> Dano Físico por <color=#0f70bc>8s</color>. Adiciona <color=#935ee1>Dados Avançados ATQ</color>. <color=#935ee1>Rigidez</color>: Os inimigos ficarão presos por 2s."]},
+    "-5787616110546924692": {"m_Text": ["Current Skill Stats Preview", "Visualização das estatísticas de habilidades atuais"]},
+    "-5600332184771672241": {"m_Text": ["Unlock requirement", "Requisito de desbloqueio"]},
+    "-4402891207291181950": {"m_Text": ["Active Skill Selection", "Seleção de habilidades ativas"]},
+    "-3859326583770710567": {"m_Text": ["One Two Three Four Five Six Seven Eight Nine Ten...", "Um Dois Três Quatro Cinco Seis Sete Oito Nove Dez..."]},
+    "-3664312249151344302": {"m_Text": ["Active Skill Preview", "Visualização de habilidade ativa"]},
+    "-3430742475088517494": {"m_Text": ["TYPE", "TIPO"]},
+    "-2062511578128699027": {"m_Text": ["Liv: Luminance", "Liv: Luminância"]},
+    "-2015859423453297453": {"m_Text": ["Current Active", "Atualmente ativo"]},
+    "-1538102264651920698": {"m_Text": ["TYPE", "TIPO"]},
+    "-1490130011519545233": {"m_Text": ["Locked", "Bloqueado"]},
+    "515192958676132374": {"m_Text": ["Select", "Selecionar"]},
+    "1670519328804306917": {"m_Text": ["Select", "Selecionar"]},
+    "2920558477502917773": {"m_Text": ["One Two Three Four Five Six Seven Eight Nine Ten...", "Um Dois Três Quatro Cinco Seis Sete Oito Nove Dez..."]},
+    "3112585453747414479": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "3440170309534342206": {"m_Text": ["ELEMENT", "ELEMENTO"]},
+    "8124387755461211295": {"m_Text": ["Full Attack increases by 8%, Lightning DMG increases by 5%", "Ataque total aumenta em 8%, Dano de Raio aumenta em 5%"]},
+    "8307803470003121243": {"m_Text": ["Skill Nameg", "Nome da habilidade"]}
+  }
+}

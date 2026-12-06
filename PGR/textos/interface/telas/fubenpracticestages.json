@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/c13cc9795420dce1.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenpracticestages/fubenpracticestagesbasics.prefab",
+    "-8759660031654747324": {"m_Text": ["Swap Dodge", "Esquiva de troca"]},
+    "-7491824586008038348": {"m_Text": ["Perfect Dodge", "Esquiva perfeita"]},
+    "-6464593589336510155": {"m_Text": ["Ping Technique", "Técnica de Ping"]},
+    "-278006813283651993": {"m_Text": ["Normal Dodge", "Esquiva normal"]},
+    "1358254697782318600": {"m_Text": ["Class Tutorial", "Tutorial de classe"]},
+    "5752068458643059348": {"m_Text": ["Class Tutorial", "Tutorial de classe"]}
+  },
+  "prefab:resource/matrix/dbe8625ec9f5333c.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenpracticestages/uilivrealistictrainingstagescharacter.prefab",
+    "-6925568638955382281": {"m_Text": ["Hidden Skill", "Habilidade oculta"]},
+    "-5662653770985580501": {"m_Text": ["Technique", "Técnica"]},
+    "-2750044701229884071": {"m_Text": ["Skill Tutorial", "Tutorial de habilidade"]},
+    "-511723841762973069": {"m_Text": ["Summon Lightning", "Invocar Relâmpago"]},
+    "7383832064500603498": {"m_Text": ["By using the Blue Orb Skill [Edison], give the enemy a tear mark. There is a chance to summon tears by using [Copper] or Red Orb to hit enemies with Lightning Mark.\nTriggers [] proposal contest after 5 tears", "Ao usar a Habilidade de Orbe Azul [Edison], marque o inimigo com uma lágrima. Há chance de invocar lágrimas ao usar [Cobre] ou Orbe Vermelho para atingir inimigos com Marca de Relâmpago.\nAciona o concurso de propostas [] após 5 lágrimas"]}
+  }
+}

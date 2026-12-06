@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/805a2d7b9422bfc5.uab": {
+    "_nome": "assets/product/ui/prefab/uiepicfashiongachaquickwear.prefab",
+    "-7930906713908311149": {"m_Text": ["New", "Novo"]},
+    "-6154598963392334707": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "-6093275478729478228": {"m_Text": ["Change Coating", "Trocar revestimento"]},
+    "-1903385653122827306": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "-1422442405972989662": {"m_Text": ["New Coating - Solitary Dream", "Novo Revestimento - Sonho Solitário"]},
+    "770863257693933354": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "2591302810172414735": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "5209932596301402284": {"m_Text": ["Change Coating", "Trocar revestimento"]},
+    "6082503487288541869": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "6190702318385706884": {"m_Text": ["Current", "Atual"]},
+    "6222958498763253807": {"m_Text": ["Change Coating", "Trocar revestimento"]},
+    "7106322198592563335": {"m_Text": ["Auto Clear", "Conclusão automática"]}
+  }
+}

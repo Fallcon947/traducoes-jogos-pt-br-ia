@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/3e388da948e6ca4a.uab": {
+    "_nome": "assets/product/ui/prefab/uicoursesettlement.prefab",
+    "-8008893841891352323": {"m_Text": ["Battle Info", "Informações da Batalha"]},
+    "-6184584866214113870": {"m_Text": ["Challenge Reward", "Recompensa do Desafio"]},
+    "-4691060401114189187": {"m_Text": ["Incomplete", "Incompleto"]},
+    "-4380918792924592108": {"m_Text": ["Your precious challenge result will be overwritten if you save", "Seu precioso resultado do desafio será substituído se você salvar"]},
+    "-3914193359955337093": {"m_Text": ["Stage", "Estágio"]},
+    "-3420942621759371147": {"m_Text": ["Record Cancel", "Cancelamento de registro"]},
+    "-1315141545191996194": {"m_Text": ["Common 01", "Comum 01"]},
+    "-1287353792390774979": {"m_Text": ["Have all members survive.", "Mantenha todos os membros vivos."]},
+    "-100862337835257313": {"m_Text": ["Common 01", "Comum 01"]},
+    "-12491000136686234": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "570224967840755889": {"m_Text": ["Save Score", "Salvar pontuação"]},
+    "1108719117311512096": {"m_Text": ["Clear Record", "Limpar registro"]},
+    "1708097397326886632": {"m_Text": ["Save Score", "Salvar pontuação"]},
+    "1999012270567201366": {"m_Text": ["Highest", "Mais alto"]},
+    "3355225524329719316": {"m_Text": ["Save Cancel", "Salvar Cancelar"]},
+    "4734571478821719114": {"m_Text": ["Defense Point 3-2", "Ponto de Defesa 3-2"]},
+    "4773598578038675526": {"m_Text": ["Save Cancel", "Salvar Cancelar"]},
+    "5817863739333658616": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
+    "6822749288296740161": {"m_Text": ["Refresh Record", "Atualizar registro"]},
+    "8165330729673047139": {"m_Text": ["Final Result", "Resultado Final"]},
+    "8270348209352337826": {"m_Text": ["Success", "Sucesso"]}
+  }
+}

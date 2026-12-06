@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/75db9bd1833815a0.uab": {
+    "_nome": "assets/product/ui/componentprefab/uilogin/btnserver.prefab",
+    "-8881097271597628563": {"m_Text": ["S3 - South East Asia", "S3 - Sudeste Asiático"]},
+    "-3983963318414739492": {"m_Text": ["S3 - South East Asia", "S3 - Sudeste Asiático"]}
+  },
+  "prefab:resource/matrix/b8b7bc9c7d77591b.uab": {
+    "_nome": "assets/product/ui/componentprefab/uilogin/btnnetworkmode.prefab",
+    "-5357053903641478715": {"m_Text": ["Auto", "Auto"]},
+    "-4475182902031705529": {"m_Text": ["Mode 2", "Modo 2"]},
+    "-4305607883325932514": {"m_Text": ["Save", "Salvar"]},
+    "-3710406494521135678": {"m_Text": ["NETWORK CONNECT MODE SETTINGS", "CONFIGURAÇÕES DO MODO DE CONEXÃO DE REDE"]},
+    "-1226807086394149582": {"m_Text": ["Mode 1", "Modo 1"]},
+    "-930712386658461748": {"m_Text": ["Exit", "Sair"]},
+    "3991767906905473247": {"m_Text": ["Exit", "Sair"]},
+    "7918941884641783262": {"m_Text": ["Save", "Salvar"]}
+  }
+}

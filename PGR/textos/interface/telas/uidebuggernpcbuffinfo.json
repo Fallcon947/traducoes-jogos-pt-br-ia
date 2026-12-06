@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/ef50937c1df596ce.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggernpcbuffinfo.prefab",
+    "-4457451696006019590": {"m_Text": ["Id", "Id"]},
+    "-3939241322461263396": {"m_Text": ["Source", "Fonte"]},
+    "-3709383688593867941": {"m_Text": ["Fixed Value", "Valor Fixo"]},
+    "168692602810351554": {"m_Text": ["Dark\nNormal\nNormal", "Escuro\nNormal\nNormal"]},
+    "1299256778113435880": {"m_Text": ["Show Details", "Mostrar detalhes"]},
+    "2083936393675605904": {"m_Text": ["Dark\nNormal\nNormal", "Escuro\nNormal\nNormal"]},
+    "5062660616216011222": {"m_Text": ["Type", "Tipo"]},
+    "6199329214536969589": {"m_Text": ["Target\n", "Alvo\n"]},
+    "7833230376787335830": {"m_Text": ["Permyriad", "Permiríade"]},
+    "7869109224548952722": {"m_Text": ["Remaining Time", "Tempo restante"]}
+  }
+}

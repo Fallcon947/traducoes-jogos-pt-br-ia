@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/e1b2d5a310b3086a.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenstronghold/fubenstrongholdstage02.prefab",
+    "3027966820278842944": {"m_Text": ["Mine Abyss", "Mine Abyss"]},
+    "7227991727440824291": {"m_Text": ["Available for Auto Clear", "Disponível para limpeza automática"]},
+    "7721353582339083837": {"m_Text": ["Suppressing", "Suprimindo"]}
+  },
+  "prefab:resource/matrix/f4b4507fbcb35a92.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenstronghold/fubenstrongholdstage01.prefab",
+    "-8648896153426368300": {"m_Text": ["Suppressing", "Suprimindo"]},
+    "-5482077314615103158": {"m_Text": ["Abyssal Mountain Deep Hive", "Abyssal Mountain Deep Hive"]},
+    "1941190818399474691": {"m_Text": ["Available for Auto Clear", "Disponível para limpeza automática"]}
+  }
+}

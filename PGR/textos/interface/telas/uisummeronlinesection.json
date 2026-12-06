@@ -1,0 +1,21 @@
+{
+  "prefab:resource/matrix/4a9521793c9bb21b.uab": {
+    "_nome": "assets/product/ui/prefab/uisummeronlinesection.prefab",
+    "-8343206081443862730": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-8257399733097718095": {"m_Text": ["No Rewards for Repeat Challenges", "Não há recompensas para desafios repetidos"]},
+    "-7658596481558629937": {"m_Text": ["Quick Match", "Partida rápida"]},
+    "-7033709574684288955": {"m_Text": ["Cost", "Custo"]},
+    "-6885934225328676375": {"m_Text": ["Minimum Members", "Membros Mínimos"]},
+    "-6364134283076219026": {"m_Text": ["(Aid attempts can be accumulated)", "(As tentativas de auxílio podem ser acumuladas)"]},
+    "-5869529273431023014": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "-2464220250165946537": {"m_Text": ["Cost", "Custo"]},
+    "-142875533481370045": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "1247009229044561907": {"m_Text": ["Create Room", "Criar sala"]},
+    "2538399860139125147": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "4317895566531097806": {"m_Text": ["Matching...", "Correspondente..."]},
+    "4764999310878576190": {"m_Text": ["Instructions", "Instruções"]},
+    "6671100056909855014": {"m_Text": ["Create Room", "Criar sala"]},
+    "7857261987426543213": {"m_Text": ["Quick Match", "Partida rápida"]},
+    "7964662867145594455": {"m_Text": ["Possible Drops", "Possíveis quedas"]}
+  }
+}

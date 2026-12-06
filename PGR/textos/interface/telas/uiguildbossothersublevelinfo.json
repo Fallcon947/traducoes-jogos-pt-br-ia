@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/61f59c8ae8f9d481.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildbossothersublevelinfo.prefab",
+    "-8760901603726901572": {"m_Text": ["Commandant 001", "Comandante 001"]},
+    "-6815361740359904235": {"m_Text": ["Triggered:", "Acionado:"]},
+    "-6099498652517660971": {"m_Text": ["Points 2000", "Pontos 2.000"]},
+    "-5351006016121125864": {"m_Text": ["Points 2000", "Pontos 2.000"]},
+    "-3840734043272565496": {"m_Text": ["No challenge records", "Nenhum registro de desafio"]},
+    "-2957934743870785176": {"m_Text": ["Scord", "Escória"]},
+    "-1370147893283644281": {"m_Text": ["Valid:", "Válido:"]},
+    "-1326167128937010058": {"m_Text": ["Player name has 8 characters", "O nome do jogador tem 8 caracteres"]},
+    "-935293051247924416": {"m_Text": ["Player name has 8 characters", "O nome do jogador tem 8 caracteres"]},
+    "-277121749492626822": {"m_Text": ["Player name has 8 characters", "O nome do jogador tem 8 caracteres"]},
+    "88842126781501550": {"m_Text": ["Points Ranking", "Classificação de pontos"]},
+    "1757694247612961830": {"m_Text": ["Points 2000", "Pontos 2.000"]},
+    "2027650060469739568": {"m_Text": ["Triggered: 20/20 times", "Acionado: 20/20 vezes"]},
+    "4659399170642552858": {"m_Text": ["Ranking Details", "Detalhes de classificação"]},
+    "6470472166137871165": {"m_Text": ["(Triggered)", "(Acionado)"]},
+    "6711428570169294019": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "6730641379702472295": {"m_Text": ["Challenge Record", "Registro do Desafio"]},
+    "8180661848568367997": {"m_Text": ["2 rows at max\n2 rows at max", "2 linhas no máximo\n2 linhas no máximo"]},
+    "8273803408632146142": {"m_Text": ["Ranking Details", "Detalhes de classificação"]}
+  }
+}

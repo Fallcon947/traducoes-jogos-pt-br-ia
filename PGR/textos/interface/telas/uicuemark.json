@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/cbed71a87e6e6651.uab": {
+    "_nome": "assets/product/ui/prefab/uicuemark.prefab",
+    "-8545764193658770481": {"m_Text": ["Do not show again today", "Não mostrar novamente hoje"]},
+    "-8386438084682939495": {"m_Text": ["Connection Error.\nReconnect?", "Erro de conexão.\nReconectar?"]},
+    "-7407874406632631720": {"m_Text": ["Cancel", "Cancelar"]},
+    "-7267788484011108517": {"m_Text": ["Confirm", "Confirmar"]},
+    "-6886263243332571317": {"m_Text": ["Cancel", "Cancelar"]},
+    "-1960131333867557480": {"m_Text": ["Confirm", "Confirmar"]},
+    "-1251398258125159722": {"m_Text": ["Selection Reminder", "Lembrete de seleção"]},
+    "863551654205814585": {"m_Text": ["Confirm", "Confirmar"]},
+    "1284382961431153966": {"m_Text": ["Cancel", "Cancelar"]},
+    "2802753199171291399": {"m_Text": ["Confirm", "Confirmar"]},
+    "2954886911455235002": {"m_Text": ["Tips", "Dicas"]},
+    "2972889477536623200": {"m_Text": ["Based on current settings, the Memory set will be converted to Memory EXP 1 day later", "Com as configurações atuais, o conjunto de Memória será convertido em EXP de Memória 1 dia depois"]},
+    "3226405135502279377": {"m_Text": ["Confirm", "Confirmar"]},
+    "4380133471181930774": {"m_Text": ["Cancel", "Cancelar"]},
+    "4592729882795310948": {"m_Text": ["Tips", "Dicas"]},
+    "5334204117695529044": {"m_Text": ["Connection Error.\nReconnect?", "Erro de conexão.\nReconectar?"]},
+    "5336387915067938466": {"m_Text": ["Confirm", "Confirmar"]},
+    "5584181213288693978": {"m_Text": ["Confirm", "Confirmar"]},
+    "6071804597720262518": {"m_Text": ["Confirm", "Confirmar"]},
+    "6236057855393000251": {"m_Text": ["The selected Memory for recycle is <color=#ff8636><size=42>5★</size></color>.\nWould you like to select it anyway?", "A Memória selecionada para reciclagem é <color=#ff8636><size=42>5★</size></color>.\nDeseja selecioná-la mesmo assim?"]},
+    "6420129984247979910": {"m_Text": ["Tips", "Dicas"]}
+  }
+}

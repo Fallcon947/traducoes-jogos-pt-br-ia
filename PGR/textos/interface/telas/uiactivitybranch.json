@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/d86a4515799829ee.uab": {
+    "_nome": "assets/product/ui/prefab/uiactivitybranch.prefab",
+    "-6865165251477187865": {"m_Text": ["Switch to Normal", "Mudar para normal"]},
+    "-5910079824225713072": {"m_Text": ["Back", "Voltar"]},
+    "-5393392993071523509": {"m_Text": ["Shop", "Loja"]},
+    "-4321837963286981763": {"m_Text": ["Back", "Voltar"]},
+    "-3963821771454416424": {"m_Text": ["Switch to Challenge", "Mudar para desafio"]},
+    "-3593881978413823746": {"m_Text": ["Back", "Voltar"]},
+    "-2845721029809451653": {"m_Text": ["Main", "Início"]},
+    "-1308157485521528944": {"m_Text": ["Main", "Início"]},
+    "-1131802024351562811": {"m_Text": ["Mass Deterioration", "Deterioração em massa"]},
+    "-956413109039667255": {"m_Text": ["Back", "Voltar"]},
+    "-789164664009184933": {"m_Text": ["Switch to Challenge", "Mudar para desafio"]},
+    "-380278830598721222": {"m_Text": ["Main", "Início"]},
+    "1180740131574581911": {"m_Text": ["Switch to Challenge", "Mudar para desafio"]},
+    "1559557874430028140": {"m_Text": ["Back", "Voltar"]},
+    "2234305704167200846": {"m_Text": ["Switch to Normal", "Mudar para normal"]},
+    "3642413441411613683": {"m_Text": ["Shop", "Loja"]},
+    "5021680078689748435": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "5066604518953108275": {"m_Text": ["View\nDrops", "Visualizar\nGotas"]},
+    "5454870746233530037": {"m_Text": ["Main", "Início"]},
+    "5534629352136515885": {"m_Text": ["Switch to Normal", "Mudar para normal"]},
+    "6490826189190550613": {"m_Text": ["Main", "Início"]},
+    "6532736605124515426": {"m_Text": ["Level 40-55", "Nível 40-55"]},
+    "7110810135562023151": {"m_Text": ["Main", "Início"]},
+    "7207416186016557856": {"m_Text": ["Back", "Voltar"]},
+    "8058795524385707944": {"m_Text": ["Beacon of Dawn", "Farol do Amanhecer"]}
+  }
+}

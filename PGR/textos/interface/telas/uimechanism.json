@@ -1,0 +1,22 @@
+{
+  "prefab:resource/matrix/ee08e8ae617fef6e.uab": {
+    "_nome": "assets/product/ui/componentprefab/uimechanism/uimechanisminstruction.prefab",
+    "-7620209250120158537": {"m_Text": ["Skill Command", "Comando de habilidade"]},
+    "-6222372210871772174": {"m_Text": ["Gravity Detection: <color=#0d70bc>Tap the Signature button</color>", "Detecção de Gravidade: <color=#0d70bc>Toque no botão Assinatura</color>"]},
+    "-5059218147251108489": {"m_Text": ["Team Details", "Detalhes da equipe"]},
+    "-3834497368898550197": {"m_Text": ["None of my business", "Não é da minha conta"]},
+    "-2954288958234796355": {"m_Text": ["It is used when connecting the external controller", "Usado ao conectar o controle externo"]},
+    "-1402773058204224621": {"m_Text": ["It is used when connecting the external controller", "Usado ao conectar o controle externo"]},
+    "-662853272406450754": {"m_Text": ["Controller Keys", "Teclas do controle"]},
+    "356253306682215560": {"m_Text": ["Skill Command", "Comando de habilidade"]},
+    "784467461798284592": {"m_Text": ["Core Ping", "Ping do Núcleo"]},
+    "1917635199070517851": {"m_Text": ["Team Details", "Detalhes da equipe"]},
+    "2159138956687494705": {"m_Text": ["Fires a Flame Projectile that explodes and sets the area on fire, dealing Fire DMG and inflicting Burn to enemies within the area", "Dispara um Projétil de Chamas que explode e incendeia a área, causando Dano de Fogo e aplicando Queimadura aos inimigos na área"]},
+    "2424572221048354269": {"m_Text": ["Skill Details", "Detalhes da habilidade"]},
+    "4631024516575594234": {"m_Text": ["Controller Keys", "Teclas do controle"]},
+    "6141901104756611887": {"m_Text": ["Team Details", "Detalhes da equipe"]},
+    "6724745704834568299": {"m_Text": ["None of my business", "Não é da minha conta"]},
+    "7070433502894370815": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "8560927265483336084": {"m_Text": ["Skill Command", "Comando de habilidade"]}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/7a339af23fefd494.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenpracticecharacterdetail.prefab",
+    "-7758136603707638975": {"m_Text": ["Main", "Início"]},
+    "-7690164113623524282": {"m_Text": ["Back", "Voltar"]},
+    "-4545030117040319249": {"m_Text": ["Back", "Voltar"]},
+    "-3581308909228282560": {"m_Text": ["Main", "Início"]},
+    "2255755849662705259": {"m_Text": ["Back", "Voltar"]},
+    "4087153437392964272": {"m_Text": ["Back", "Voltar"]},
+    "5148919444325879318": {"m_Text": ["Main", "Início"]},
+    "5481600849685377798": {"m_Text": ["Back", "Voltar"]},
+    "5856723715848726406": {"m_Text": ["Back", "Voltar"]},
+    "7621988771617820525": {"m_Text": ["Main", "Início"]},
+    "8306595592482754736": {"m_Text": ["Main", "Início"]},
+    "9124840423816366867": {"m_Text": ["Main", "Início"]}
+  }
+}

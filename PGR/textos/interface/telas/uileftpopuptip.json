@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/608f28928a1d77ef.uab": {
+    "_nome": "assets/product/ui/prefab/uileftpopuptip.prefab",
+    "2702474530666214866": {"m_Text": ["Physical Attack +50.00   Six-Character Skill Name Lv3\n", "Ataque Físico +50,00 Nome da Habilidade de Seis Caracteres Lv3\n"]},
+    "5564773407698800733": {"m_Text": ["Physical Attack +50.00", "Ataque Físico +50,00"]},
+    "5857462051986168033": {"m_Text": ["New Omniframe unlocked", "Novo Omniframe desbloqueado"]}
+  }
+}

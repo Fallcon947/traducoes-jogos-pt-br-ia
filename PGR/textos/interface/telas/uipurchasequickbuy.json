@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/258079da4865e8f4.uab": {
+    "_nome": "assets/product/ui/prefab/uipurchasequickbuy.prefab",
+    "-1721966654301053193": {"m_Text": ["Other Deals", "Outras ofertas"]},
+    "-1171884439638341185": {"m_Text": ["Other Deals", "Outras ofertas"]},
+    "2549972359024781999": {"m_Text": ["Recommended Recharge Deal", "Oferta de recarga recomendada"]},
+    "4492918072192777583": {"m_Text": ["Recharge l <color=#0f70bc>$648</color> to get <color=#0f70bc>648</color> Rainbow Cards", "Recarregue l <color=#0f70bc>$648</color> para obter <color=#0f70bc>648</color> Cartões Arco-Íris"]},
+    "7989075725440377454": {"m_Text": ["Rainbow Card Quick Buy", "Compra rápida do cartão Rainbow"]},
+    "8988414019718060407": {"m_Text": ["Insufficient Rainbow Cards", "Cartões arco-íris insuficientes"]}
+  }
+}

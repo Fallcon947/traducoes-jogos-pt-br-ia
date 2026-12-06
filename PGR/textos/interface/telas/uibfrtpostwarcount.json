@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/4da4c60d637a95c0.uab": {
+    "_nome": "assets/product/ui/prefab/uibfrtpostwarcount.prefab",
+    "-6431302807830969900": {"m_Text": ["Level", "Nível"]},
+    "-3310163628532729428": {"m_Text": ["Rewards", "Recompensas"]},
+    "-284277046925914875": {"m_Text": ["Team Level", "Nível da equipe"]},
+    "2747573839397798232": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
+    "5298571579584645052": {"m_Text": ["Exit", "Sair"]},
+    "5629286646610201241": {"m_Text": ["Next Stage", "Próxima etapa"]},
+    "6000115480884140733": {"m_Text": ["Amount: 1", "Valor: 1"]}
+  }
+}

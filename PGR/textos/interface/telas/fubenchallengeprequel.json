@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/606dc91366e42246.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenchallengeprequel/fubenchallengeprequel01.prefab",
+    "-9006661711638530181": {"m_Text": ["Unlock", "Desbloquear"]},
+    "-8720186793288045405": {"m_Text": ["Sub 01", "Sub 01"]},
+    "-7905920481450400208": {"m_Text": ["Unlock", "Desbloquear"]},
+    "-7588607309570137516": {"m_Text": ["Unlock", "Desbloquear"]},
+    "-6857152971635040492": {"m_Text": ["Attempts: 2", "Tentativas: 2"]},
+    "-3078214782459967602": {"m_Text": ["Sub 01", "Sub 01"]},
+    "45847170054029421": {"m_Text": ["Attempts: 2", "Tentativas: 2"]},
+    "2105961098210165309": {"m_Text": ["Attempts: 2", "Tentativas: 2"]},
+    "3248803594236495311": {"m_Text": ["Sub 01", "Sub 01"]},
+    "4962468123635957138": {"m_Text": ["Unlock", "Desbloquear"]},
+    "5541294560650282605": {"m_Text": ["Sub 01", "Sub 01"]},
+    "6905953219396268971": {"m_Text": ["Attempts: 2", "Tentativas: 2"]}
+  }
+}

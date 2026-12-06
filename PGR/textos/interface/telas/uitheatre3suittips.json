@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/2747e0c10a8521bc.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3suittips.prefab",
+    "-534756460902636958": {"m_Text": ["Set Activated", "Conjunto ativado"]},
+    "956564303722030673": {"m_Text": ["Details", "Detalhes"]},
+    "5167552354920660629": {"m_Text": ["- Every 5s, gain 1 stack of the bonus effects of all parts of the set.\\n I. DMG Reduction limit increases to 80%.\\nI. DMG Reduction limit increases to 80%\\n", "- A cada 5s, ganhe 1 pilha de efeitos bônus de todas as partes do conjunto.\\n I. Dano O limite de redução aumenta para 80%.\\nI. Dano Limite de redução aumenta para 80%\\n"]}
+  }
+}

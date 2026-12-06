@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/f8f6e13130910928.uab": {
+    "_nome": "assets/product/ui/prefab/uiloading.prefab",
+    "-8257510672927479481": {"m_Text": ["Loading", "Carregando"]},
+    "-2109230124527353544": {"m_Text": ["The Dormitory won in War Zone Q1\n\nThe Gray Raven decides to march forward to the deep of the War Zone", "O Dormitório venceu na Zona de Guerra Q1\n\nO Gray Raven decide marchar para as profundezas da Zona de Guerra"]},
+    "3281933766484091664": {"m_Text": ["War Zone Q1", "Zona de guerra, primeiro trimestre"]}
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "prefab:document/matrix/0c4f9d1c7690081c.uab": {
+    "_nome": "assets/product/ui/prefab/uianniversarypreheating/uianniversarypreheating.prefab",
+    "-8351288056361558009": {"m_Text": ["Main", "Principal"]},
+    "-6662093664403442773": {"m_Text": ["Main", "Principal"]},
+    "-5856855090500564086": {"m_Text": ["Main", "Principal"]},
+    "-5327355841175537204": {"m_Text": ["Back", "Voltar"]},
+    "-4652815104695532021": {"m_Text": ["Back", "Voltar"]},
+    "-2241144649319979143": {"m_Text": ["Main", "Principal"]},
+    "-1830257316644751339": {"m_Text": ["Claimed", "Resgatado"]},
+    "-1355146550000428014": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-1028311727392664464": {"m_Text": ["Main", "Principal"]},
+    "-568756219318698849": {"m_Text": ["Back", "Voltar"]},
+    "-514144861792261772": {"m_Text": ["Time Trace", "Time Trace"]},
+    "-207887711700750852": {"m_Text": ["Back", "Voltar"]},
+    "21709238610057860": {"m_Text": ["Back", "Voltar"]},
+    "1956432709161949410": {"m_Text": ["Main", "Principal"]},
+    "7313082413997295206": {"m_Text": ["Back", "Voltar"]},
+    "-6820735188279013906": {"m_Text": ["View:", "Ver:"]},
+    "-3802273036195930861": {"m_Text": ["Reward Preview", "Visualização da recompensa"]},
+    "1665283595842708139": {"m_Text": ["Participate in the event to receive:", "Participe do evento para receber:"]},
+    "4571534693015357169": {"m_Text": ["Reward Preview", "Visualização da recompensa"]},
+    "7383530387163450887": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "8152858585964912331": {"m_Text": ["Claimed", "Resgatado"]}
+  }
+}

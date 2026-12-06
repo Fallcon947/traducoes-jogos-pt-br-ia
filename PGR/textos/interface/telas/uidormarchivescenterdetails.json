@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/6e6fbe8a24c60b5a.uab": {
+    "_nome": "assets/product/ui/prefab/uidormarchivescenterdetails.prefab",
+    "-2006529200072857893": {"m_Text": ["Summary", "Resumo"]},
+    "-229141370549005053": {"m_Text": ["Frame damaged by Event", "Quadro danificado por Evento"]},
+    "3961821002620523977": {"m_Text": ["Approve: ", "Aprovar: "]},
+    "8740390985614363227": {"m_Text": ["Publisher:", "Editora:"]},
+    "8890452804693259929": {"m_Text": ["Edit: ", "Editar: "]}
+  }
+}

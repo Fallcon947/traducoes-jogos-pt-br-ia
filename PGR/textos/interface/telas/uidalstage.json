@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/9a461e323208a87b.uab": {
+    "_nome": "assets/product/ui/prefab/uidalstage/uidaldetailbattle.prefab",
+    "-6927028541823496161": {"m_Text": ["Deploy", "Mobilizar"]},
+    "-6856861993684532630": {"m_Text": ["Deploy", "Mobilizar"]},
+    "-6605055973245481413": {"m_Text": ["A Nightmare placeholder", "Placeholder de Pesadelo"]},
+    "-6476567225747531052": {"m_Text": ["Achievement", "Conquista"]},
+    "-6426593733980079217": {"m_Text": ["Defeat all enemies", "Derrote todos os inimigos"]},
+    "-6373839574647592677": {"m_Text": ["Skip regular stages with story, exploration, and interactions. Defeat all enemies to clear.", "Pule fases normais com história, exploração e interações. Derrote todos os inimigos para concluir."]},
+    "-5965758176144141279": {"m_Text": ["Normal POV", "POV Normal"]},
+    "-3037452115606687386": {"m_Text": ["Complete all missions in 30s", "Conclua todas as missões em 30s"]},
+    "-1842852902566060778": {"m_Text": ["1-1 Unexpected Visitor Text Placeholder", "1-1 Texto placeholder de Visitante Inesperado"]},
+    "-1448205276135383929": {"m_Text": ["Play Story", "Reproduzir história"]},
+    "-660186936264109572": {"m_Text": ["(Combat configuration is available in this stage)", "(Configuração de combate disponível nesta fase)"]},
+    "-625226617952263313": {"m_Text": ["Play Story", "Reproduzir história"]},
+    "-321140231077155810": {"m_Text": ["Objectives", "Objetivos"]},
+    "381461604577526334": {"m_Text": ["Starter", "Inicial"]},
+    "1058951456585580625": {"m_Text": ["30-1 Chapter Name", "30-1 Nome do capítulo"]},
+    "1428850150641197553": {"m_Text": ["Quick Clear", "Limpeza rápida"]},
+    "1998921093987176869": {"m_Text": ["Description Placeholder", "Marcador de descrição"]},
+    "2885286606362246623": {"m_Text": ["Unseen POV", "POV Oculto"]},
+    "3877062483030741289": {"m_Text": ["Using your own characters will give you different experiences.", "Usar seus próprios personagens proporcionará experiências diferentes."]},
+    "3953606433346096343": {"m_Text": ["Quick Clear", "Limpeza rápida"]},
+    "4151704127530305620": {"m_Text": ["Members to deploy", "Membros para enviar"]},
+    "4788392173679462570": {"m_Text": ["Defeat all enemies placeholder", "Placeholder de derrotar todos os inimigos"]},
+    "5392750526089981293": {"m_Text": ["Complete all missions in 30s text placeholder", "Placeholder do texto de concluir todas as missões em 30s"]},
+    "6072873552176958218": {"m_Text": ["Leave the rest to me.", "Deixe o resto comigo."]},
+    "8311724379320488096": {"m_Text": ["Using your own characters will give you different experiences.", "Usar seus próprios personagens proporcionará experiências diferentes."]}
+  }
+}

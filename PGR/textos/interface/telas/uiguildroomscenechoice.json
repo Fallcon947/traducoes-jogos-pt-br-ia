@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/a11c574fa5071edd.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildroomscenechoice.prefab",
+    "-9190227823949325915": {"m_Text": ["Tag", "Etiqueta"]},
+    "-7315885783961684195": {"m_Text": ["Shop", "Loja"]},
+    "-6806022114074962857": {"m_Text": ["Decorate", "Decorar"]},
+    "-4671990492394202143": {"m_Text": ["Decorate", "Decorar"]},
+    "-4270815801234879846": {"m_Text": ["Remaining Time: 10 Days", "Tempo restante: 10 dias"]},
+    "-1969010514210127633": {"m_Text": ["Shop", "Loja"]},
+    "-845629451263639891": {"m_Text": ["Special Trial Time", "Tempo de teste especial"]},
+    "2573998417589222381": {"m_Text": ["Shop", "Loja"]},
+    "3631298098110848141": {"m_Text": ["Trial", "Teste"]},
+    "3853498306595611928": {"m_Text": ["Decorate", "Decorar"]},
+    "4685250978858592781": {"m_Text": ["Beach Guild Scene Name", "Nome da cena da guilda da praia"]},
+    "6767051968220330378": {"m_Text": ["Select a scene for the Command Bureau", "Selecione uma cena para o Command Bureau"]},
+    "9113228787366388176": {"m_Text": ["Decorating", "Decoração"]}
+  }
+}

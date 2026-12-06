@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/08e984d8e5905699.uab": {
+    "_nome": "assets/product/ui/prefab/uicharacterbuffdetails.prefab",
+    "-9009317718452543377": {"m_Text": ["Upgrade Type", "Tipo de aprimoramento"]},
+    "-4910489869285308543": {"m_Text": ["Affix Details", "Detalhes do afixo"]},
+    "-4863767656439593634": {"m_Text": ["Suppress an enemy to increase movement speed", "Suprima um inimigo para aumentar a velocidade de movimento"]},
+    "-2766563215538454985": {"m_Text": ["Affix Effect Description 30 Charas", "Descrição do efeito do afixo 30 caracteres"]},
+    "-1660585193777040672": {"m_Text": ["Red Orb", "Orbe Vermelho"]},
+    "-173146605451084953": {"m_Text": ["Affix Description", "Descrição do afixo"]},
+    "-172312778115081275": {"m_Text": ["Go to EX-01", "Ir para EX-01"]},
+    "243667491203636530": {"m_Text": ["Level", "Nível"]},
+    "4447683542819782889": {"m_Text": ["Affix Description", "Descrição do afixo"]},
+    "5986910752366781508": {"m_Text": ["Affix Name", "Nome do afixo"]},
+    "6007895577884878760": {"m_Text": ["Affix Name", "Nome do afixo"]},
+    "6322697542528547695": {"m_Text": ["Affix Details", "Detalhes do afixo"]},
+    "7854736133392159239": {"m_Text": ["Unlock requirement: Clear EX1-01", "Requisito de desbloqueio: Concluir EX1-01"]}
+  }
+}

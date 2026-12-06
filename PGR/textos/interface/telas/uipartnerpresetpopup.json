@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/6e8615982fc04988.uab": {
+    "_nome": "assets/product/ui/prefab/uipartnerpresetpopup.prefab",
+    "-9022735821244419412": {"m_Text": ["Default", "Padrão"]},
+    "-8369945498659468924": {"m_Text": ["Carrying: ", "Carregando: "]},
+    "-7368205046791481039": {"m_Text": ["CUB Name", "CUB Nome"]},
+    "-7019087774507137496": {"m_Text": ["Confirm", "Confirmar"]},
+    "-5867358679172860867": {"m_Text": ["Confirm", "Confirmar"]},
+    "-5479155373709931191": {"m_Text": ["Starter", "Inicial"]},
+    "-4852995172039528030": {"m_Text": ["Swap Skill", "Habilidade de troca"]},
+    "-3760890773523722347": {"m_Text": ["Before Overwrite", "Antes de substituir"]},
+    "-3645376931784031334": {"m_Text": ["Current", "Atual"]},
+    "-2379955909899133467": {"m_Text": ["Tips", "Dicas"]},
+    "-1368816425083770765": {"m_Text": ["Leader", "Líder"]},
+    "187566579203214347": {"m_Text": ["After Overwrite", "Após substituição"]},
+    "1540385244909720043": {"m_Text": ["Cancel", "Cancelar"]},
+    "2394190872607111412": {"m_Text": ["Leader", "Líder"]},
+    "3095706468429117396": {"m_Text": ["Leader", "Líder"]},
+    "5089768770548632449": {"m_Text": ["[CUB] presets will be changed accordingly. Confirm?", "[CUB] predefinições serão alteradas de acordo. Confirmar?"]},
+    "6523847843112681285": {"m_Text": ["Starter", "Inicial"]},
+    "7268512512932182703": {"m_Text": ["Cancel", "Cancelar"]},
+    "8084245962691322761": {"m_Text": ["Starter", "Inicial"]}
+  }
+}

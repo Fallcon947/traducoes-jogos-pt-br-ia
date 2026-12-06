@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/9c5fba83975842bd.uab": {
+    "_nome": "assets/product/ui/prefab/uisettlewin.prefab",
+    "-9064033227327460981": {"m_Text": ["Trailblazer", "Pioneiro"]},
+    "-8398875947105606078": {"m_Text": ["Members to deploy", "Membros a serem implantados"]},
+    "-7211357488238128107": {"m_Text": ["Close", "Fechar"]},
+    "-4934682970935615500": {"m_Text": ["Exit", "Sair"]},
+    "-3943722993553765075": {"m_Text": ["Level", "Nível"]},
+    "-3759592576671332739": {"m_Text": ["Share", "Compartilhar"]},
+    "-3589020211929942023": {"m_Text": ["Amount: 26894", "Valor: 26894"]},
+    "-2369587225717611128": {"m_Text": ["23rd Row", "23ª linha"]},
+    "-2328991762543753104": {"m_Text": ["Add", "Adicionar"]},
+    "-301581377289606741": {"m_Text": ["Core", "Núcleo"]},
+    "161209428218993907": {"m_Text": ["Obtained", "Obtido"]},
+    "301363265285094150": {"m_Text": ["Opening Chapter", "Capítulo de abertura"]},
+    "2980174813402456463": {"m_Text": ["Character EXP", "EXP de personagem"]},
+    "3411815733931611623": {"m_Text": ["Commandant EXP", "Comandante EXP"]},
+    "3652057360191115345": {"m_Text": ["Commandant Level", "Comandante Nível"]},
+    "4569534040689313850": {"m_Text": ["Clear Time: 00:00:00", "Hora de limpeza: 00:00:00"]},
+    "5403453943998623458": {"m_Text": ["Howdy", "Olá"]},
+    "6086491251116815113": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
+    "6562416877241199106": {"m_Text": ["Commandant EXP", "Comandante EXP"]},
+    "6943398803856568828": {"m_Text": ["Level", "Nível"]},
+    "7428990389702905723": {"m_Text": ["Hard: Camu", "Difícil: Camu"]},
+    "8509956608710204768": {"m_Text": ["Exit", "Sair"]},
+    "8927646417453533454": {"m_Text": ["time(s)", "vez(es)"]},
+    "9003932329483798312": {"m_Text": ["time(s)", "vez(es)"]},
+    "9025627524403163559": {"m_Text": ["Level", "Nível"]}
+  }
+}

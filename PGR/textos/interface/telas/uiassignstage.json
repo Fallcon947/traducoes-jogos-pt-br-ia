@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/a5b5456c21f6966f.uab": {
+    "_nome": "assets/product/ui/prefab/uiassignstage.prefab",
+    "-8942897161499512043": {"m_Text": ["Back", "Voltar"]},
+    "-8433382468636944141": {"m_Text": ["Main", "Início"]},
+    "-6735024311283838642": {"m_Text": ["Back", "Voltar"]},
+    "-5962985750665981112": {"m_Text": ["Back", "Voltar"]},
+    "-5561084918022869862": {"m_Text": ["Main", "Início"]},
+    "-4401065649829559906": {"m_Text": ["Back", "Voltar"]},
+    "-4348493419208043087": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "-3863378786525367186": {"m_Text": ["Main", "Início"]},
+    "-722617943428362648": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "-702251277325413112": {"m_Text": ["Clear this area to claim rewards", "Limpe esta área para reivindicar recompensas"]},
+    "-298253515800678441": {"m_Text": ["Back", "Voltar"]},
+    "1923537544221286032": {"m_Text": ["Main", "Início"]},
+    "2345505895290918087": {"m_Text": ["Back", "Voltar"]},
+    "3048430288537453080": {"m_Text": ["Main", "Início"]},
+    "3514268845822224816": {"m_Text": ["Stationing", "Estacionamento"]},
+    "4570917856760892151": {"m_Text": ["Main", "Início"]},
+    "6935608748987212168": {"m_Text": ["01 San Anselmo", "01 Santo Anselmo"]},
+    "7080960733744837967": {"m_Text": ["Claimed", "Resgatado"]}
+  }
+}

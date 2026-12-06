@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/2caa1a4b72298df7.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildasset.prefab",
+    "-7543170046016934574": {"m_Text": ["Cancel", "Cancelar"]},
+    "-5342536656564587004": {"m_Text": ["Cancel", "Cancelar"]},
+    "-2981482522389934538": {"m_Text": ["Confirm", "Confirmar"]},
+    "-2376980568144788197": {"m_Text": ["Confirm", "Confirmar"]},
+    "4768655855955662": {"m_Text": ["Depose Leader", "Depor Líder"]},
+    "557475450526217366": {"m_Text": ["After successfully electing a new leader, Dismiss Cost will be transferred to the original leader. If the election fails, the Dismiss Cost will be returned to you.\n\nWhen more than one person dismisses the leader, the authority of the new leader will be determined according to each person's position and total contribution.", "Após eleger com sucesso um novo líder, o Custo de Demissão será transferido para o líder original. Se a eleição falhar, o Custo de Demissão será devolvido a você.\n\nQuando mais de uma pessoa demitir o líder, a autoridade do novo líder será determinada de acordo com a posição de cada pessoa e a contribuição total."]},
+    "1056567878547015749": {"m_Text": ["Dismiss Cost", "Custo de dispensa"]}
+  }
+}

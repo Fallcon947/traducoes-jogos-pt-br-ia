@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/b4b75fcec674fb4d.uab": {
+    "_nome": "assets/product/ui/prefab/uicollectionwallview.prefab",
+    "-8166668281502530677": {"m_Text": ["Main", "Início"]},
+    "-7437304310325333338": {"m_Text": ["Back", "Voltar"]},
+    "-6539860696238691446": {"m_Text": ["Back", "Voltar"]},
+    "-6132763341970671006": {"m_Text": ["Main", "Início"]},
+    "-6034484281196248365": {"m_Text": ["Main", "Início"]},
+    "-3356245102994240989": {"m_Text": ["Back", "Voltar"]},
+    "1075366653725020819": {"m_Text": ["Main", "Início"]},
+    "1777416773404750804": {"m_Text": ["Back", "Voltar"]},
+    "3085357531330772026": {"m_Text": ["Main", "Início"]},
+    "4777955313484282446": {"m_Text": ["Main", "Início"]},
+    "6344759510989941251": {"m_Text": ["Back", "Voltar"]},
+    "7706894685395402905": {"m_Text": ["Back", "Voltar"]}
+  }
+}

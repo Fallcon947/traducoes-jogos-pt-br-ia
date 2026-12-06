@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/087b896745f7a2f4.uab": {
+    "_nome": "assets/product/ui/prefab/uiprequellinedetail.prefab",
+    "-8714323756024217763": {"m_Text": ["Drops", "Gotas"]},
+    "-7742402209401369001": {"m_Text": ["Unlimited", "Ilimitado"]},
+    "-5481223562722257256": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "-5239812301481445852": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "-5053394266028810624": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "-4495733172211003846": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "-2074034474516416071": {"m_Text": ["(Attempts: ", "(Tentativas: "]},
+    "-1659436837209427363": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "-1423865733341371849": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-1352463651890834153": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "286356617203089312": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "1651379821754475569": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "1930066062613512179": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "2453516773031098546": {"m_Text": ["Cost", "Custo"]},
+    "4050643703396596133": {"m_Text": ["In Battle", "Na batalha"]},
+    "4278163752556801054": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "4375240346967470766": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "4559723928800049516": {"m_Text": ["Recommended Lv.", "Nv. recomendado."]},
+    "6068538492987520426": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "6112112080190380702": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "6203737623880864898": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "6819477625641578887": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "6975141453764338557": {"m_Text": ["1-1 Gray Raven", "1-1 Gray Raven"]},
+    "7108899143089208127": {"m_Text": ["Combat Notice", "Aviso de Combate"]},
+    "7292995983023776670": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "7361246656251361794": {"m_Text": ["(Attempts: ", "(Tentativas: "]},
+    "8948365770324062143": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]}
+  }
+}

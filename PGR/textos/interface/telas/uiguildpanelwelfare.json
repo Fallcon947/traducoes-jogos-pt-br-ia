@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/dfcf4b0095810dff.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildpanelwelfare.prefab",
+    "-9095260959203213440": {"m_Text": ["Back", "Voltar"]},
+    "-6949494817466902857": {"m_Text": ["Main", "Início"]},
+    "-6474413015287330868": {"m_Text": ["Back", "Voltar"]},
+    "-4493374239303556933": {"m_Text": ["Back", "Voltar"]},
+    "57857366817779506": {"m_Text": ["Main", "Início"]},
+    "2014874498666823155": {"m_Text": ["Back", "Voltar"]},
+    "3715709473726238808": {"m_Text": ["Back", "Voltar"]},
+    "4322117777155720351": {"m_Text": ["Main", "Início"]},
+    "5140190076058218925": {"m_Text": ["Main", "Início"]},
+    "5245778256760749495": {"m_Text": ["Main", "Início"]},
+    "5511913386674594691": {"m_Text": ["Main", "Início"]},
+    "6886550165450229608": {"m_Text": ["Back", "Voltar"]}
+  }
+}

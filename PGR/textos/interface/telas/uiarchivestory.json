@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/d0f615a7dc439717.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivestory.prefab",
+    "-9116044102432095816": {"m_Text": ["Main", "Início"]},
+    "-8439069669635606563": {"m_Text": ["Story Replay", "Repetição da história"]},
+    "-7709664005146378525": {"m_Text": ["Main", "Início"]},
+    "-7250412304705507807": {"m_Text": ["Back", "Voltar"]},
+    "-6670967326099449956": {"m_Text": ["Main", "Início"]},
+    "-2768205259478272067": {"m_Text": ["Main", "Início"]},
+    "-2041631575986259875": {"m_Text": ["Main", "Início"]},
+    "325322152570091603": {"m_Text": ["<b>08</b> Basic Set", "<b>08</b> Conjunto Básico"]},
+    "354489779268732708": {"m_Text": ["Back", "Voltar"]},
+    "2286224813508032455": {"m_Text": ["Main", "Início"]},
+    "3320787463191831744": {"m_Text": ["Main", "Início"]},
+    "4687883953505493137": {"m_Text": ["Story Collection", "Coleção de histórias"]},
+    "5936921892832870311": {"m_Text": ["Back", "Voltar"]},
+    "6140695564261888718": {"m_Text": ["Main", "Início"]},
+    "6457396058604600910": {"m_Text": ["Back", "Voltar"]},
+    "6903090606562415297": {"m_Text": ["Main", "Início"]},
+    "6921927976588629119": {"m_Text": ["Back", "Voltar"]},
+    "7771999515113996168": {"m_Text": ["Back", "Voltar"]},
+    "8134088101918116864": {"m_Text": ["Story", "História"]},
+    "8942469313721213095": {"m_Text": ["Main", "Início"]}
+  }
+}

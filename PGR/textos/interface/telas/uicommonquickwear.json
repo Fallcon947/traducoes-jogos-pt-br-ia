@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/1073ab266283ffc6.uab": {
+    "_nome": "assets/product/ui/prefab/uicommonquickwear.prefab",
+    "-8813425078599561582": {"m_Text": ["New", "Novo"]},
+    "-7087802090000234075": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "-4913328442166884831": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "-2247573198244926235": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "-2200174382122072567": {"m_Text": ["Use Now", "Usar agora"]},
+    "-730875455837897296": {"m_Text": ["Milestone Reward — Tainted Moonrise", "Recompensa Milestone — Tainted Moonrise"]},
+    "-428502445531408943": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "-136479648137951425": {"m_Text": ["Current", "Atual"]},
+    "5354811975342813830": {"m_Text": ["Use Now", "Usar agora"]},
+    "8021964298616411828": {"m_Text": ["Use Now", "Usar agora"]},
+    "8703490506161402143": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "8989854061448147366": {"m_Text": ["Watch Later", "Assistir depois"]}
+  }
+}

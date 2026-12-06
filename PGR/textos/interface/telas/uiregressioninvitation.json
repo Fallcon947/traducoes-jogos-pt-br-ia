@@ -1,0 +1,22 @@
+{
+  "prefab:resource/matrix/0a861ccae59a0dd6.uab": {
+    "_nome": "assets/product/ui/prefab/uiregressioninvitation.prefab",
+    "-8734958014565611645": {"m_Text": ["I went through the records today and found the last time when we were together was\n<color=#e27b44>February 2, 2022</color>", "Analisei os registros hoje e descobri que a última vez que estivemos juntos foi \n<color=#e27b44>2 de fevereiro de 2022</color>"]},
+    "-5785105668753056725": {"m_Text": ["Back", "Voltar"]},
+    "-5076923147068017407": {"m_Text": ["We want to tell you everything that happened during the <color=#e27b44>300</color> days you were not here.\n\n", "Queremos contar tudo o que aconteceu durante os <color=#e27b44>300</color> dias em que você não esteve aqui.\n\n"]},
+    "-3473873465878827741": {"m_Text": ["Back", "Voltar"]},
+    "-2207873046895898173": {"m_Text": ["Main", "Início"]},
+    "-722821618259845324": {"m_Text": ["Main", "Início"]},
+    "-186441253796868449": {"m_Text": ["Although your life and work are as busy as ever after you return,\nwe are still hoping to have tea with you whenever you are free.", "Embora sua vida e trabalho estejam tão ocupados como sempre depois que você retornar,\nainda esperamos tomar chá com você sempre que estiver livre."]},
+    "1986717361758149829": {"m_Text": ["Gray Raven", "Gray Raven"]},
+    "4225462381080708885": {"m_Text": ["Back", "Voltar"]},
+    "4901149882594524113": {"m_Text": ["Back", "Voltar"]},
+    "5544067114012189010": {"m_Text": ["Dear Commandant", "Caro Comandante"]},
+    "5870371179994140869": {"m_Text": ["Main", "Início"]},
+    "6242921189706537691": {"m_Text": ["Main", "Início"]},
+    "7012350178157292919": {"m_Text": ["Main", "Início"]},
+    "7119510170153039976": {"m_Text": ["Back", "Voltar"]},
+    "7506489877733872650": {"m_Text": ["Main", "Início"]},
+    "8600045466920428936": {"m_Text": ["Back", "Voltar"]}
+  }
+}

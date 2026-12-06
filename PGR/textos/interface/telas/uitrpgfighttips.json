@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/6fddc11276be7043.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgfighttips.prefab",
+    "-5628026612607207825": {"m_Text": ["Give up battle", "Desista da batalha"]},
+    "-3784805092835898900": {"m_Text": ["01 Stage Name", "01 Nome artístico"]},
+    "-2227182086232868801": {"m_Text": ["Quick Battle", "Batalha Rápida"]},
+    "-1152817299404873368": {"m_Text": ["Stage Description", "Descrição do Estágio"]},
+    "-1070857856559253376": {"m_Text": ["Quick Battle", "Batalha Rápida"]},
+    "-850821471343429837": {"m_Text": ["Lv.", "Nv."]},
+    "617133750151281821": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "1003385228697541749": {"m_Text": ["Injured or back to start", "Lesionado ou de volta ao início"]},
+    "2850001657449337498": {"m_Text": ["Quick Battle", "Batalha Rápida"]},
+    "4642613554078037483": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "4810034419089685393": {"m_Text": ["Give up battle", "Desista da batalha"]},
+    "4987785383645474510": {"m_Text": ["Failure Penalty", "Pena de falha"]},
+    "7637892779673555775": {"m_Text": ["Stage Rewards", "Recompensas de etapa"]},
+    "8258708486818649083": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "8927611495904457566": {"m_Text": ["Even at this depth, the heavy concentration of Punishing Virus was impossible to endure. With a Transcendent, you would have no way of knowing where this region began... Down below, the automated structures were under a constant barrage of corruption, causing them to build incessantly with no regard.", "Mesmo nessa profundidade, a forte concentração do Vírus Punidor era impossível de suportar. Com um Transcendente, você não teria como saber onde esta região começou... Lá embaixo, as estruturas automatizadas estavam sob uma barragem constante de corrupção, fazendo com que construíssem incessantemente sem qualquer consideração."]}
+  }
+}

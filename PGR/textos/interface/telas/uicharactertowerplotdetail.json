@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/8ab49f07030e0fb4.uab": {
+    "_nome": "assets/product/ui/prefab/uicharactertowerplotdetail.prefab",
+    "-6346996237059930251": {"m_Text": ["Begin Mission", "Iniciar missão"]},
+    "-6236598775579666901": {"m_Text": ["Begin Mission", "Iniciar missão"]},
+    "-5385524287435882012": {"m_Text": ["Unknown Password", "Senha desconhecida"]},
+    "-3859929973006866459": {"m_Text": ["Play", "Jogar"]},
+    "-2930505116037439506": {"m_Text": ["Play", "Jogar"]},
+    "-836151802040924241": {"m_Text": ["Unknown Password", "Senha desconhecida"]},
+    "1015553881023639475": {"m_Text": ["Begin Mission", "Iniciar missão"]},
+    "4282205491859357384": {"m_Text": ["Play", "Jogar"]}
+  }
+}

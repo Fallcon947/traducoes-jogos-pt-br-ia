@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/e4d713aecb0db07c.uab": {
+    "_nome": "assets/product/ui/prefab/uifangkuai/uifangkuaipopupcollectionupgrade.prefab",
+    "-9095487087683326101": {"m_Text": ["Confirm", "Confirmar"]},
+    "-8722593946867517390": {"m_Text": ["Confirm", "Confirmar"]},
+    "-7118762691875675184": {"m_Text": ["Score Obtained: ", "Pontuação obtida: "]},
+    "-6615226782107492352": {"m_Text": ["Collectible has been upgraded", "O colecionável foi atualizado"]},
+    "-5950123292145494597": {"m_Text": ["Leave", "Sair"]},
+    "-4829402446139797371": {"m_Text": ["Cancel", "Cancelar"]},
+    "-4132766873668901290": {"m_Text": ["Cancel", "Cancelar"]},
+    "-3863179376700104134": {"m_Text": ["Tips", "Dicas"]},
+    "-3819245712202855501": {"m_Text": ["Collectible has been upgraded", "O colecionável foi atualizado"]},
+    "-3570664598262422808": {"m_Text": ["■■■Code fix completed. You've surpassed 1000％ terminals in Babylonia!■■■", "■■■Correção de código concluída. Você superou 1000％ dos terminais da Babylonia!■■■"]},
+    "-3048054798616995669": {"m_Text": ["New Record!", "Novo recorde!"]},
+    "-2397808620588443190": {"m_Text": ["New Record!", "Novo recorde!"]},
+    "-689159905992977435": {"m_Text": ["CHALLENGE SCORE", "PONTUAÇÃO DO DESAFIO"]},
+    "-655931193444473437": {"m_Text": ["Used Turns: ", "Turnos usados: "]},
+    "-454038383491586629": {"m_Text": ["Stage Score Rank", "Rank da pontuação da fase"]},
+    "33234233639184553": {"m_Text": ["Tips", "Dicas"]},
+    "678785686877788144": {"m_Text": ["Points", "Pontos"]},
+    "3885751490774780715": {"m_Text": ["Above 99.99% of players", "Acima de 99,99% dos jogadores"]},
+    "3950938654946976022": {"m_Text": ["Leave", "Sair"]},
+    "4970437722681858144": {"m_Text": ["Pop-up Window Content", "Conteúdo da janela pop-up"]},
+    "6352097493893778410": {"m_Text": ["Complete more rounds to upgrade the collectible's quality", "Conclua mais rodadas para aprimorar a qualidade do colecionável"]},
+    "6472953869778285206": {"m_Text": ["Try Again", "Tentar de novo"]},
+    "6528868629938523685": {"m_Text": ["Level", "Nível"]},
+    "8174417831943033716": {"m_Text": ["Try Again", "Tentar de novo"]},
+    "8837368150961046397": {"m_Text": ["Game Result", "Resultado do jogo"]}
+  }
+}

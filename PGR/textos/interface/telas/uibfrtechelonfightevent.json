@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/1edc7654fac15f91.uab": {
+    "_nome": "assets/product/ui/prefab/uibfrtechelonfightevent.prefab",
+    "-8791372969354665471": {"m_Text": ["Basic Ability", "Habilidade Básica"]},
+    "-5016562328169448376": {"m_Text": ["Eliminated", "Eliminado"]},
+    "-2705461711273225980": {"m_Text": ["Eliminated", "Eliminado"]},
+    "-2357458426064716228": {"m_Text": ["Buff Details", "Detalhes do bônus"]},
+    "-2098919340076027213": {"m_Text": ["Eliminated", "Eliminado"]},
+    "-1305023788554323923": {"m_Text": ["Buff Name", "Nome do bônus"]},
+    "767087984983311602": {"m_Text": ["Eliminated", "Eliminado"]},
+    "1464993856353675461": {"m_Text": ["Buff Name", "Nome do bônus"]},
+    "3290611850203003971": {"m_Text": ["Connection Enhanced", "Conexão aprimorada"]},
+    "3930537890286808954": {"m_Text": ["Tap Screen to Continue", "Toque na tela para continuar"]},
+    "5900736919178946050": {"m_Text": ["When attacked, has a 15%-25% chance to unleash a lightning strike at the attacker's location, dealing 25% Lightning DMG. 2.5s cooldown. The farther from the target, the higher chance it will be triggered.", "Ao ser atacado, tem 15%-25% de chance de lançar um raio no local do atacante, causando 25% de Dano de Raio. Recarga de 2,5s. Quanto mais longe do alvo, maior a chance de ativação."]}
+  }
+}

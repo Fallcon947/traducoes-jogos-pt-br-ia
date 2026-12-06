@@ -1,0 +1,44 @@
+{
+  "assets/temp/bytes/client/guild/guildtaskgroup.tab.bytes": {
+    "1": {"Title": ["Simulated Siege", "Cerco Simulado"]},
+    "2": {"Title": ["Simulated Siege", "Cerco Simulado"]}
+  },
+  "assets/temp/bytes/share/guild/boss/guildbossfightstyleskill.tab.bytes": {
+    "1": {"Name": ["Basic Calibration", "Calibração Básica"]},
+    "2": {"Name": ["Enhanced Matrix", "Matriz Aprimorada"]},
+    "3": {"Name": ["Energy Recharge", "Recarga de Energia"]},
+    "4": {"Name": ["Arrived!", "Chegou!"]},
+    "5": {"Name": ["Time Beyond", "Tempo além"]},
+    "6": {"Name": ["Collab Core α", "Núcleo de colaboração α"]},
+    "7": {"Name": ["Collab Core β", "Núcleo de colaboração β"]},
+    "8": {"Name": ["Basic Calibration", "Calibração Básica"]},
+    "9": {"Name": ["Matrix Cooldown", "Resfriamento da Matriz"]},
+    "10": {"Name": ["Energy Catalyst", "Catalisador de Energia"]},
+    "11": {"Name": ["I'm Here!", "Estou aqui!"]},
+    "12": {"Name": ["Time Beyond", "Tempo além"]},
+    "13": {"Name": ["Solo Core α", "Núcleo Solo α"]},
+    "14": {"Name": ["Solo Core β", "Núcleo Solo β"]}
+  },
+  "assets/temp/bytes/share/guild/guildcustomname.tab.bytes": {
+    "101": {"Name": ["Army Commander", "Comandante do Exército"]},
+    "102": {"Name": ["Army Deputy Commander", "Vice-Comandante do Exército"]},
+    "103": {"Name": ["General in Chief", "General em Chefe"]},
+    "104": {"Name": ["Battle Elite", "Elite de Batalha"]},
+    "201": {"Name": ["Field Commander", "Comandante de Campo"]},
+    "202": {"Name": ["Chief Adviser", "Conselheiro Chefe"]},
+    "203": {"Name": ["Corps Commander", "Comandante do Corpo"]},
+    "204": {"Name": ["Joint Force Elite", "Elite da Força Conjunta"]},
+    "301": {"Name": ["Force Commander", "Comandante da Força"]},
+    "302": {"Name": ["Vice Commander", "Vice-Comandante"]},
+    "303": {"Name": ["Commander Elite", "Comandante Elite"]},
+    "304": {"Name": ["Officer", "Oficial"]},
+    "401": {"Name": ["Supreme Commander", "Comandante Supremo"]},
+    "402": {"Name": ["Vice Adjudicator", "Vice-juiz"]},
+    "403": {"Name": ["Operation Analyst", "Analista de Operações"]},
+    "404": {"Name": ["Operation Executor", "Executor de Operação"]},
+    "501": {"Name": ["Commander-in-Chief", "Comandante-em-Chefe"]},
+    "502": {"Name": ["Deputy Adviser", "Conselheiro Adjunto"]},
+    "503": {"Name": ["Chief Adviser", "Conselheiro Chefe"]},
+    "504": {"Name": ["Chief Elite", "Elite Chefe"]}
+  }
+}

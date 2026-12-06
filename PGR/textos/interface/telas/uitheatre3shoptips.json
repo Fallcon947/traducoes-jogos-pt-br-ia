@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/52b3dfb5f3417861.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3shoptips.prefab",
+    "-6847827906113008472": {"m_Text": ["6★ Supply Crate", "6★ Caixa de suprimentos"]},
+    "-5925874283875457306": {"m_Text": ["Purchase", "Comprar"]},
+    "-4817240183225026341": {"m_Text": ["Cancel", "Cancelar"]},
+    "-2796559839487944812": {"m_Text": ["Purchase", "Comprar"]},
+    "4924687321213770561": {"m_Text": ["Special Bonus", "Bônus Especial"]},
+    "5715032320846933510": {"m_Text": ["Description", "Descrição"]},
+    "8053868196755343392": {"m_Text": ["Cancel", "Cancelar"]}
+  }
+}

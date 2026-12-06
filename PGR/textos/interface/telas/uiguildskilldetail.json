@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/0e3037d214ddece2.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildskilldetail.prefab",
+    "-9031273341687227450": {"m_Text": ["Unlock Requirements", "Requisitos para desbloquear"]},
+    "-8515217385507964842": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-8265866777649345455": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-8210984122470133240": {"m_Text": ["GUILD SKILL", "HABILIDADE DE GUILDA"]},
+    "-3478029136958316019": {"m_Text": ["Level Up Requirements", "Requisitos para subir de nível"]},
+    "-2711230266214974209": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-2693468809610110620": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-2523308723541337677": {"m_Text": ["Only leader and deputy leader can perform this operation", "Somente líder e vice-líder podem realizar esta operação"]},
+    "-2026305254361366663": {"m_Text": ["Next Level", "Próximo nível"]},
+    "-1228102053100636300": {"m_Text": ["Unlock", "Desbloquear"]},
+    "-1136086757424401211": {"m_Text": ["Unlock", "Desbloquear"]},
+    "-1100888954670053441": {"m_Text": ["MAX", "MÁX."]},
+    "-373267465132400900": {"m_Text": ["Upgrade", "Melhorar"]},
+    "259566873632676695": {"m_Text": ["Point Cost", "Custo em Pontos"]},
+    "265629574677360202": {"m_Text": ["Upgrade", "Melhorar"]},
+    "3324541629486896004": {"m_Text": ["MAX", "MÁX."]},
+    "6136829302881681672": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "7498083883504145144": {"m_Text": ["Current Level", "Nível Atual"]},
+    "9091603997624012019": {"m_Text": ["Upgrade", "Melhorar"]}
+  }
+}

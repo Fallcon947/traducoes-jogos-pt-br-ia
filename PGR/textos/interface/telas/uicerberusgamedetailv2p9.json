@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/fc0a4e08503d722f.uab": {
+    "_nome": "assets/product/ui/prefab/uicerberusgamedetailv2p9.prefab",
+    "-8871805083324813596": {"m_Text": ["Join Battle", "Junte-se à batalha"]},
+    "-6927068269251869953": {"m_Text": ["Clear Stage 2 to unlock", "Conclua o Estágio 2 para desbloquear"]},
+    "-6384451989516355561": {"m_Text": ["This is a Coating Trial stage. Since there's not much to say, so there's not much to say.", "Esta é uma etapa de Teste de Revestimento. Como não há muito a dizer, não há muito a dizer."]},
+    "-921900255675734073": {"m_Text": ["Join Battle", "Junte-se à batalha"]},
+    "2409615926252305623": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "2772913290157393800": {"m_Text": ["Mission name 6 characters", "Nome da missão 6 caracteres"]},
+    "7136159907611070508": {"m_Text": ["Objectives", "Objetivos"]},
+    "8422223418130919487": {"m_Text": ["Claimed", "Resgatado"]},
+    "9063247562225531004": {"m_Text": ["Join Battle", "Junte-se à batalha"]}
+  }
+}

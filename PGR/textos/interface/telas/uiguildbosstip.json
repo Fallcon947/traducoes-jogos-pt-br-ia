@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/12045b8241e41f37.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildbosstip.prefab",
+    "-8642386407574245962": {"m_Text": ["Thanks to your Command Bureau's efforts, the target of the Simulated Siege has been destroyed. You can claim your rewards on the Simulated Siege screen.", "Graças aos esforços do seu Departamento de Comando, o alvo do Cerco Simulado foi destruído. Você pode resgatar suas recompensas na tela Simulated Siege."]},
+    "-6142748233219101207": {"m_Text": ["Claim the Reward", "Reivindique a recompensa"]},
+    "-3294923602855319249": {"m_Text": ["Simulated Siege Accomplished", "Cerco Simulado Realizado"]},
+    "-639853356909310396": {"m_Text": ["Siege Target", "Alvo de cerco"]},
+    "2585254723265846779": {"m_Text": ["Defeated", "Derrotado"]},
+    "3969273466252398235": {"m_Text": ["Claim the Reward", "Reivindique a recompensa"]},
+    "8538556935379551552": {"m_Text": ["Claim the Reward", "Reivindique a recompensa"]}
+  }
+}

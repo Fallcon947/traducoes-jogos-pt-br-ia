@@ -1,0 +1,26 @@
+{
+  "assets/temp/bytes/share/guildsign/guildsignspecialdatesign.tab.bytes": {
+    "1": {"Name": ["New Year's Day", "Dia de Ano Novo"]},
+    "2": {"Name": ["4-Year Anniversary", "Aniversário de 4 anos"]},
+    "3": {"Name": ["Mid-Autumn Festival", "Festival do Meio Outono"]},
+    "4": {"Name": ["2024 New Year's Eve", "Véspera de Ano Novo de 2024"]},
+    "5": {"Name": ["2025 New Year Day 1", "Ano Novo de 2025, dia 1"]},
+    "6": {"Name": ["2025 New Year Day 2", "Ano Novo de 2025, dia 2"]},
+    "7": {"Name": ["2025 New Year Day 3", "Ano Novo de 2025, dia 3"]},
+    "10": {"Name": ["National Day 2024", "Dia Nacional de 2024"]},
+    "11": {"Name": ["5th Anniversary", "5º aniversário"]},
+    "12": {"Name": ["2025 New Year's Day", "Dia de Ano Novo de 2025"]},
+    "13": {"Name": ["2024 New Year's Eve", "Véspera de Ano Novo de 2024"]},
+    "14": {"Name": ["2025 New Year Day 1", "Ano Novo de 2025, dia 1"]},
+    "15": {"Name": ["2025 New Year Day 2", "Ano Novo de 2025, dia 2"]},
+    "16": {"Name": ["2024 New Year Day 3", "Ano Novo de 2024, dia 3"]},
+    "17": {"Name": ["2025 Labor Day", "Dia do Trabalho de 2025"]},
+    "21": {"Name": ["2025 6th Anniversary", "6º aniversário de 2025"]},
+    "22": {"Name": ["2026 New Year's Day", "Dia de Ano Novo de 2026"]},
+    "23": {"Name": ["2025 New Year's Eve", "Véspera de Ano Novo de 2025"]},
+    "24": {"Name": ["2026 New Year Day 1", "Ano Novo de 2026, dia 1"]},
+    "25": {"Name": ["2026 New Year Day 2", "Ano Novo de 2026, dia 2"]},
+    "26": {"Name": ["2026 New Year Day 3", "Ano Novo de 2026, dia 3"]},
+    "27": {"Name": ["2026 May Day", "1º de maio de 2026"]}
+  }
+}

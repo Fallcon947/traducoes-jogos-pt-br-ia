@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/0f248a53c7c9a4a0.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgmaptips.prefab",
+    "-9048382513703475368": {"m_Text": ["Reward: 1/4", "Recompensa: 1/4"]},
+    "-8961831180577022905": {"m_Text": ["Total Progress", "Progresso total"]},
+    "-7259345193087195407": {"m_Text": ["Stage Name", "Nome artístico"]},
+    "-6739371790542852388": {"m_Text": ["Floor 9", "Piso 9"]},
+    "-3102316705118123661": {"m_Text": ["Floor 9", "Piso 9"]},
+    "-2009760411349592542": {"m_Text": ["Floor 9", "Piso 9"]},
+    "5664655278443584452": {"m_Text": ["Completed", "Concluído"]},
+    "5815103794318194311": {"m_Text": ["Hot", "Destaque"]},
+    "6236199009310030688": {"m_Text": ["Floor 9", "Piso 9"]},
+    "8175155086611221727": {"m_Text": ["Maze Content", "Conteúdo do labirinto"]}
+  }
+}

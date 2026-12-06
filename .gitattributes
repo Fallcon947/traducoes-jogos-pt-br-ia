@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.lua.bytes binary
+*.cs text eol=crlf
+
+# Assinados byte a byte: o git não pode mexer nos finais de linha
+catalogo.json -text
+catalogo.sig -text

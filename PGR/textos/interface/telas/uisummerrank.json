@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/a4c10beef7564d2f.uab": {
+    "_nome": "assets/product/ui/prefab/uisummerrank.prefab",
+    "-8336191191071685195": {"m_Text": ["Meter", "Medidor"]},
+    "-5720744247156863812": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
+    "-5374180694357408237": {"m_Text": ["Reported", "Relatado"]},
+    "-2739560914575016763": {"m_Text": ["Add Friend", "Adicionar amigo"]},
+    "-1088810300158992640": {"m_Text": ["Added", "Adicionado"]},
+    "-542374466936498768": {"m_Text": ["Blade Length: ", "Comprimento da lâmina: "]},
+    "814874824991324078": {"m_Text": ["Tap Empty Space to Close", "Toque em Espaço vazio para fechar"]},
+    "2284511524119898542": {"m_Text": ["Owned watermelons: ", "Melancias próprias: "]},
+    "5623251368144348344": {"m_Text": ["Add Friend", "Adicionar amigo"]},
+    "7344285922725077979": {"m_Text": ["Commandant name has 8 characters", "Comandante nome tem 8 caracteres"]}
+  }
+}

@@ -1,0 +1,161 @@
+# AGENTS.md — Traduções PT-BR (multijogo)
+
+Este projeto traduz vários jogos para o português do Brasil e instala todos pelo mesmo launcher (`TraducoesPTBR.exe`).
+Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de um jogo fica em `common/`.
+
+- Responda e documente em **português do Brasil**. Termos técnicos, comandos e identificadores ficam no original.
+- Antes de trabalhar num jogo, leia o `AGENTS.md` (ou `NOTAS.md`) da pasta dele.
+
+## Estrutura
+
+| Caminho | Função |
+|---|---|
+| `TraducoesPTBR.exe` | Launcher compilado. Lista os jogos, detecta a pasta e a versão de cada um, baixa o pacote da tradução pelo catálogo, aplica com backup e restaura |
+| `launcher/src/TraducoesPTBR.cs` | Código do launcher (C#, WinForms, .NET 4) |
+| `launcher/assets/` | Ícone do launcher (controle de videogame com balão "PT"): `launcher.ico`, embutido no exe, e `launcher-icon.png`, gerados por `gerar_icone.py` (Pillow: `python gerar_icone.py launcher-icon.png launcher.ico`) |
+| `PGR/` | Punishing: Gray Raven — tradução v1.0 publicada (`PGR/AGENTS.md`, `PGR/GUIA_TRADUCAO.md`) |
+| `ChaosZeroNightmare/` | Chaos Zero Nightmare — formato decifrado, testes C e D confirmados no jogo (lobby e história em PT), montador do pacote pronto (`extrator/montar.py`), guia, glossário e lotes prontos (`ChaosZeroNightmare/GUIA_TRADUCAO.md`), textos extraídos em `textos/` (história com quem fala), tradução não iniciada (`ChaosZeroNightmare/NOTAS.md`) |
+| `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, pull request) |
+| `common/` | Código compartilhado; migra aos poucos (`common/README.md`) |
+| `launcher/release.py` | Monta os ZIPs dos releases e assina o catálogo (seção Release) |
+| `catalogo.json`, `catalogo.sig` | Catálogo dos pacotes publicados e sua assinatura; o launcher lê os dois da branch main |
+
+Os scripts de cada jogo derivam os caminhos da própria pasta (`RAIZ` = pasta acima de `extrator/`).
+Rode-os a partir da pasta do jogo, por exemplo `cd PGR; python extrator/lotes.py resumo`.
+
+## Python
+
+Um só Python para o projeto todo: o **3.14**, que traz `compression.zstd` (CZN) e roda o UnityPy 1.25.4 (PGR). As dependências estão em `requirements.txt`:
+
+```powershell
+py -3.14 -m venv venv
+```
+
+```powershell
+venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+O `venv/` fica na raiz, fora do git. Ative-o (`venv\Scripts\Activate.ps1`) e use `python`, ou chame `..\venv\Scripts\python.exe` de dentro da pasta de um jogo. Traduzir lotes e rodar o QA só usa a biblioteca padrão.
+
+## Configuração local e git
+
+Nada que dependa da máquina fica no código: as pastas dos jogos vêm de argumento ou de variável de ambiente.
+
+- Copie `.env.example` para `.env` na raiz e preencha `CZN_JOGO` e `PGR_JOGO` (e, para publicar releases, `CATALOGO_CHAVE_PRIVADA`). O `.env` não vai para o git; quem lê é `common/ambiente.py` (uma variável já definida no ambiente tem prioridade).
+- Os scripts do CZN usam `CZN_JOGO` quando a pasta não vem como argumento (`ChaosZeroNightmare/extrator/config_jogo.py`).
+- Os scripts do PGR recebem a pasta como argumento. No PowerShell: `python extrator/aplicar.py "$env:PGR_JOGO"`.
+- Ficam fora do git (`.gitignore`):
+  - extrações;
+  - `payload/` e o exe compilado (vão no ZIP do release);
+  - arquivos binários do jogo (`*.resS`, `*.uab`), incluindo os de `PGR/recursos/`;
+  - código de terceiros em `ChaosZeroNightmare/referencias/`.
+
+  Para montar o pacote do PGR, copie de um release os arquivos de `PGR/recursos/` listados em `indice.json` (os `.resS` e o `xuivideoplayer.lua.bytes`).
+- Não escreva caminhos da sua máquina, nomes ou e-mails em código, documentação ou commits. Os commits deste repositório usam a identidade local configurada nele (`git config user.name` e `user.email`), não a global.
+
+## Launcher
+
+Cada jogo é uma entrada `Jogo` na classe `Jogos` do launcher, com estes campos:
+
+- nome, plataforma (Steam, STOVE...), pasta do pacote, executável, processo e pasta de dados;
+- SHA-256 fixo do `manifest.json`;
+- nome da pasta de backup;
+- função de detecção da pasta do jogo (`Deteccao`) e função que lê a versão do jogo instalado (`Versoes`).
+
+Todos os jogos seguem o mesmo padrão; nenhum tem textos, cores ou botões próprios. Os textos da tela saem de `Textos`, e cada pacote traz o seu `<Pasta>/traducao.json`:
+
+| Campo | Conteúdo |
+|---|---|
+| `traducao` | versão da tradução (PGR `1.0`, CZN `0.1`); muda à mão, a cada release |
+| `jogo` | última versão do jogo traduzida, no formato que `Versoes` lê da instalação (PGR `4.9.1`, do `version.json`; CZN `build 196`, do cabeçalho do `manifest.ssra`) |
+| `atualizado_em` | data em que `jogo` foi gravado |
+| `conteudo` | uma linha sobre o que está traduzido |
+
+Os montadores (`PGR/extrator/aplicar.py --gravar` e `ChaosZeroNightmare/extrator/montar.py`) gravam `jogo` e `atualizado_em` por `common/traducao.py`.
+
+A tela inicial mostra um cartão por jogo, em ordem alfabética, com:
+
+- o ícone (`<Pasta>/icone.png` ou o do exe do jogo instalado);
+- a versão instalada do jogo;
+- a compatibilidade com a tradução: em verde, se a versão instalada é a de `traducao.json` e os índices de recursos conferem com o `manifest.json`; em amarelo, se o jogo mudou e é preciso esperar uma nova versão da tradução.
+
+Clicar num cartão abre a tela do jogo, com:
+
+- a pasta;
+- o que está traduzido;
+- os botões **Aplicar tradução**, **Restaurar original** e **Ajuda**;
+- o status.
+
+**Restaurar original** restaura pelo backup ou, se a tradução não estiver aplicada, confere os originais. Não há seletor de idioma nem imagem de fundo. Os botões são desenhados pelo launcher (`BotaoPlano`) para o texto ficar legível também quando desabilitado.
+
+### Pacotes: locais ou baixados
+
+O launcher procura o pacote de cada jogo em três lugares (`Pacotes.Candidatos`):
+
+1. **Pasta ao lado do exe** (`<Pasta>/manifest.json`, como no repositório ou num ZIP completo). Vale se o SHA-256 do manifest for o fixado em `Jogo.ManifestSha256` ou um dos publicados no catálogo.
+2. **Pacote já baixado**, em `%LocalAppData%\TraducoesPTBR\pacotes\<id>\<versão>\`. Fica só a versão mais recente de cada jogo.
+3. **Entrada do catálogo ainda não baixada.** **Aplicar tradução** baixa o ZIP do release, confere tamanho e SHA-256, extrai só dentro da pasta de cache e confere o manifest.
+
+`Pacotes.Escolher` fica com o pacote feito para a versão instalada do jogo (o mais novo, se houver mais de um). Sem nenhum feito para ela, pega o mais novo de todos. Num empate, prefere o que já está no disco.
+
+O catálogo vem de `https://raw.githubusercontent.com/Fallcon947/traducoes-jogos-pt-br-ia/main/catalogo.json`, mais o `.sig` ao lado. O launcher:
+
+- confere a assinatura RSA com a chave pública embutida (`Catalogos.ChavePublica`, gravada por `release.py chave`) e descarta um catálogo com assinatura inválida;
+- guarda o último catálogo válido em `%LocalAppData%\TraducoesPTBR\`; sem conexão, usa esse e os pacotes locais;
+- aceita a variável `TRADUCOES_PTBR_CATALOGO` para trocar o endereço, em testes com servidor local. A assinatura continua obrigatória.
+
+Assim, uma tradução nova sai sem recompilar o launcher: basta publicar o release e o catálogo assinado.
+
+O motor (`Installer`) é o mesmo para todos: confere o manifest, faz backup dos originais em `<jogo>/<BackupName>`, mantém um diário e copia `payload/objects/<sha256>`. Entradas com `ranges` gravam só trechos de arquivos grandes e guardam no backup só os trechos originais (usado nos volumes do CZN; veja `ChaosZeroNightmare/NOTAS.md`).
+
+Linha de comando: `TraducoesPTBR.exe [--jogo <id>] --verify|--apply|--baixar|--restore|--validate-restore|--detectar <pasta> [saida]`. `--apply` e `--baixar` baixam o pacote se preciso; `--verify` usa só o que já estiver no disco.
+Sem `--jogo`, usa `pgr`. Também aceita `--consultar-atualizacoes <saida>` e `--preview` (grava `launcher-inicio.png` e um `launcher-jogo-<id>.png` por jogo ao lado do exe; ficam fora do git).
+
+Para compilar:
+
+```powershell
+cd launcher\src; C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe -nologo -target:winexe -optimize+ -codepage:65001 -win32icon:..\assets\launcher.ico -out:..\..\TraducoesPTBR.exe -r:System.Web.Extensions.dll -r:System.Windows.Forms.dll -r:System.Drawing.dll -r:System.IO.Compression.dll TraducoesPTBR.cs
+```
+
+O projeto não guarda backups (nem do exe, nem do manifest, nem de `textos/`): o histórico do git cumpre esse papel. O único backup é o que o launcher faz dos originais dentro da pasta do jogo, necessário para restaurar.
+
+### Como adicionar um jogo
+
+1. Crie a pasta `<Jogo>/` com `extrator/`, `textos/` e um `AGENTS.md` próprio.
+2. Gere `<Jogo>/manifest.json` e `<Jogo>/payload/` no mesmo formato do PGR (veja `PGR/extrator/aplicar.py`). Quando dois jogos usarem a mesma função, mova-a para `common/`.
+3. Crie `<Jogo>/traducao.json` (campos acima) e faça o montador gravar `jogo` com `common/traducao.py`.
+4. Adicione `public static readonly Jogo X = new Jogo {...}` em `Jogos` e inclua-o em `Jogos.Todos`. Escreva também o `CandidatosX()` em `Deteccao` e o leitor da versão instalada em `Versoes`, no mesmo formato do campo `jogo`.
+5. Opcional: ponha um ícone quadrado em `<Jogo>/icone.png`. Sem ele, o launcher usa o ícone do executável do jogo instalado (ou as iniciais do nome).
+6. Recompile, rode `--preview` para conferir as telas e teste com `--jogo <id> --verify` (só leitura).
+
+## Restrições (valem para todos os jogos)
+
+- **Não testar no jogo nem ler a memória do processo.** O PGR usa o anti-cheat ACE e o CZN tem proteção própria (`ssr-stove-shield`). Quem testa é o usuário.
+- Não alterar a pasta do jogo diretamente: quem aplica é o launcher. Ler a pasta do jogo é permitido.
+- Não instalar nem executar pacotes de terceiros (ex.: `pgr-assets`, toolkits da comunidade): use as ferramentas próprias. Código de terceiros pode ser baixado só para leitura.
+- Não crie backups no projeto; para voltar atrás, use o git. Commite antes de mudanças grandes.
+- Mude a versão de consulta ao GitHub (`Atualizacoes.VersaoAtual`) só em releases oficiais. O repositório consultado é `Fallcon947/traducoes-jogos-pt-br-ia` (constante `Atualizacoes.Repositorio`).
+- Nunca mande textos para serviços externos de tradução.
+- Não encerre o launcher do usuário: peça para ele fechar.
+
+## Release
+
+O launcher e cada tradução saem em releases separados no GitHub. Quem monta tudo é o `launcher/release.py`, rodado da raiz com o Python do projeto (`requirements.txt`).
+
+| Release | Tag | Conteúdo |
+|---|---|---|
+| Launcher | `v<versão>` (ex.: `v1.0`) | `TraducoesPTBR-v<versão>.zip`: `TraducoesPTBR.exe` e `LEIA-ME.md` (~0,2 MB) |
+| Tradução de um jogo | `<id>-v<versão>` (ex.: `pgr-v1.0`, `czn-v0.1`) | `<Pasta>-v<versão>.zip` com a pasta do jogo: `manifest.json`, `payload/`, `traducao.json`, `LEIA-ME.md` e, se houver, `icone.png` |
+
+Passos para publicar a tradução de um jogo:
+
+1. Monte o pacote (`aplicar.py --gravar` no PGR, `montar.py` no CZN). Confira `traducao.json`: a versão da tradução muda à mão.
+2. `python launcher/release.py pacote <id>`: grava `dist/<Pasta>-v<versão>.zip`, acrescenta a entrada em `catalogo.json` e assina (`catalogo.sig`).
+3. `python launcher/release.py publicar <id>`: cria o release `<id>-v<versão>` com o ZIP, pelo `gh`.
+4. Commite e envie `catalogo.json` e `catalogo.sig`. Só depois disso os launchers já instalados enxergam a versão nova.
+
+Para o launcher: compile, rode `python launcher/release.py launcher` e publique o ZIP com a tag `v<versão>`. O botão **Atualizações** compara essa tag com `Atualizacoes.VersaoAtual`.
+
+A chave privada do catálogo fica fora do repositório, no caminho de `CATALOGO_CHAVE_PRIVADA` (`.env`; padrão `%USERPROFILE%\.traducoes-ptbr\catalogo_privada.pem`). Sem ela não dá para publicar versões que os launchers aceitem: guarde uma cópia segura. Se ela vazar, gere outra (`release.py chave`, depois de apagar a antiga), recompile e publique um launcher novo. Os antigos deixam de aceitar o catálogo.
+
+`dist/` fica fora do git. Os demais arquivos (textos, extração, scripts) são de desenvolvimento e não entram em nenhum ZIP.

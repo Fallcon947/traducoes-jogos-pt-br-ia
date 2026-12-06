@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/a91d6d09cc1c7856.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildbossselectstyle.prefab",
+    "-9055429965842994352": {"m_Text": ["Confirm", "Confirmar"]},
+    "-6635229064355458668": {"m_Text": ["Current School", "Escola Atual"]},
+    "-5382749498576899043": {"m_Text": ["Select School", "Selecione a escola"]},
+    "-4428753927127938582": {"m_Text": ["Activated", "Ativado"]},
+    "-3873779060741300244": {"m_Text": ["Back", "Voltar"]},
+    "-3355544708532057056": {"m_Text": ["Back", "Voltar"]},
+    "-3115584277704606222": {"m_Text": ["Confirm", "Confirmar"]},
+    "-1217456776282059696": {"m_Text": ["Current School", "Escola Atual"]},
+    "-1121134900677611549": {"m_Text": ["School Skill", "Habilidade escolar"]},
+    "-841668745631445457": {"m_Text": ["Reset Skill", "Redefinir habilidade"]},
+    "-462752648208285563": {"m_Text": ["Confirm", "Confirmar"]},
+    "442956549741632108": {"m_Text": ["Switch in 23:59:59", "Troca em 23:59:59"]},
+    "1892920797905359633": {"m_Text": ["Current School", "Escola Atual"]},
+    "2057069171256758536": {"m_Text": ["Remove All", "Remover tudo"]},
+    "2381050388001232486": {"m_Text": ["Fixed", "Corrigido"]},
+    "6836463690821938521": {"m_Text": ["Skill Effect", "Efeito de habilidade"]},
+    "7468405108430318065": {"m_Text": ["Switch in 23:59:59", "Troca em 23:59:59"]},
+    "7675231630162779190": {"m_Text": ["Remove All", "Remover tudo"]},
+    "8557845732764554452": {"m_Text": ["Back", "Voltar"]}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/7a6aeaa2649a0914.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenmainlinedetaillivstory.prefab",
+    "-7001973766320212222": {"m_Text": ["MISSION/", "MISSÃO/"]},
+    "-2118206116916442751": {"m_Text": ["Play Story", "Reproduzir história"]},
+    "-533750395365531632": {"m_Text": ["Damage Rate", "Taxa de dano"]},
+    "-505147683739685336": {"m_Text": ["Play Story", "Reproduzir história"]},
+    "1197765875260691497": {"m_Text": ["Asslam has <color=#EE3333><size=24>12</size></color> carriages left.", "Asslam tem <color=#EE3333><size=24>12</size></color> carruagens restantes."]},
+    "3720524544857531070": {"m_Text": ["Casualties", "Vítimas"]},
+    "3933234073828350166": {"m_Text": ["Mysterious Helper", "Ajudante Misterioso"]}
+  }
+}

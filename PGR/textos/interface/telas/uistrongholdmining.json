@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/c2d73dbe6ba7d060.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdmining.prefab",
+    "-8417240624809035473": {"m_Text": ["An autonomous, self-multiplying miner robot that specializes in Tantalum mining. Will join the mining sector once the Elimination battle in a particular abandoned mine is completed.", "Um robô mineiro autônomo e automultiplicador especializado em mineração de tântalo. Irá ingressar no setor de mineração assim que a batalha de eliminação em uma determinada mina abandonada for concluída."]},
+    "-7517846781703936690": {"m_Text": ["Miners grow by 50% every day", "Mineradores crescem 50% todos os dias"]},
+    "-7406379184006907777": {"m_Text": ["Total Miners", "Total de mineradores"]},
+    "-6946411259328134838": {"m_Text": ["Back", "Voltar"]},
+    "-6520065978627047169": {"m_Text": ["Back", "Voltar"]},
+    "-6279367566550425769": {"m_Text": ["Production Log", "Registro de produção"]},
+    "-5922703156675540053": {"m_Text": ["Daily Ore", "Minério diário"]},
+    "-5879098205746438823": {"m_Text": ["Main", "Início"]},
+    "-4651352074039190267": {"m_Text": ["Individual production: 10 ores/day", "Produção individual: 10 minérios/dia"]},
+    "-4415537157870007507": {"m_Text": ["Staff Details", "Detalhes da equipe"]},
+    "-3996070462168742010": {"m_Text": ["Current total ore production", "Produção total atual de minério"]},
+    "-2069451576982797989": {"m_Text": ["Main", "Início"]},
+    "-1824367999078006041": {"m_Text": ["Production Details", "Detalhes de produção"]},
+    "-1527575974367388334": {"m_Text": ["Autonomous Miner", "Mineiro Autônomo"]},
+    "-429167147661110308": {"m_Text": ["You may collect the Tantalum Ores produced after production is finalized every day. It will also be automatically sent to your inventory at the end of the mission.", "Você pode coletar os minérios de tântalo produzidos após a finalização da produção todos os dias. Também será enviado automaticamente para o seu inventário no final da missão."]},
+    "1360578246082437192": {"m_Text": ["Production Log", "Registro de produção"]},
+    "2378076608422665875": {"m_Text": ["Back", "Voltar"]},
+    "4220827089552123010": {"m_Text": ["Back", "Voltar"]},
+    "6715271796242186280": {"m_Text": ["Main", "Início"]},
+    "6736286063231885006": {"m_Text": ["Back", "Voltar"]},
+    "7095266807893274785": {"m_Text": ["Main", "Início"]},
+    "7103039397828487683": {"m_Text": ["Main", "Início"]},
+    "7192875896791187070": {"m_Text": ["Back", "Voltar"]},
+    "7950410644820054204": {"m_Text": ["Main", "Início"]}
+  }
+}

@@ -1,0 +1,1279 @@
+[
+ {
+  "termo": "Captain",
+  "traducao": "Comandante",
+  "categoria": "tratamento",
+  "genero": null,
+  "notas": "o protagonista (pode ser homem ou mulher): \"Comandante\" serve aos dois; não use adjetivos com gênero referidos a ele",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Protos",
+  "traducao": "Protos",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Nightmare",
+  "traducao": "Nightmare",
+  "categoria": "nome",
+  "genero": "f",
+  "notas": "a nave (SS Nightmare): \"a Nightmare\"",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Edenity",
+  "traducao": "Edenity",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Diallos",
+  "traducao": "Diallos",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Speitz",
+  "traducao": "Speitz",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Terrascion",
+  "traducao": "Terrascion",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Ironrain",
+  "traducao": "Ironrain",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Arkhianon",
+  "traducao": "Arkhianon",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Unigram",
+  "traducao": "Unigram",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "app de mensagens",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Seraphion",
+  "traducao": "Seraphion",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Viadeus",
+  "traducao": "Viadeus",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Nihilum",
+  "traducao": "Nihilum",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Luminus",
+  "traducao": "Luminus",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Lumen",
+  "traducao": "Lumen",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Haven",
+  "traducao": "Haven",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Black Spica",
+  "traducao": "Black Spica",
+  "categoria": "nome",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Empire",
+  "traducao": "Império",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Holy Crusaders",
+  "traducao": "Cruzados Sagrados",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Chaos Expeditionary Alliance of Neutral Nations",
+  "traducao": "Aliança Expedicionária do Caos das Nações Neutras",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Invaders",
+  "traducao": "Invasores",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Ark City",
+  "traducao": "Cidade Ark",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "confirmado no teste C",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Dellang Shop",
+  "traducao": "Loja Dellang",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Laboratory 0",
+  "traducao": "Laboratório 0",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Kaleidoscope Hatchery",
+  "traducao": "Incubadora Caleidoscópio",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Theater of Illusions",
+  "traducao": "Teatro das Ilusões",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Unidentified Area",
+  "traducao": "Área Não Identificada",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Chaos",
+  "traducao": "Caos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "confirmado no teste C",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Combatant",
+  "traducao": "Combatente",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "confirmado no teste C",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Partner",
+  "traducao": "Parceiro",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Agent",
+  "traducao": "Agente",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Distortion",
+  "traducao": "Distorção",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Nebula",
+  "traducao": "Nebulosa",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Nebula Distortion",
+  "traducao": "Distorção da Nebulosa",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Void",
+  "traducao": "Vazio",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "também é atributo",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Aether",
+  "traducao": "Éter",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Dark Star",
+  "traducao": "Estrela Sombria",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Galactic Disaster",
+  "traducao": "Desastre Galáctico",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Chaos Core",
+  "traducao": "Núcleo do Caos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Memory Fragment",
+  "traducao": "Fragmento de Memória",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Zero System",
+  "traducao": "Sistema Zero",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Epiphany",
+  "traducao": "Epifania",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Save Data",
+  "traducao": "Dados Salvos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "mecânica que guarda o deck",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Fate",
+  "traducao": "Destino",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Mutation",
+  "traducao": "Mutação",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Harmonization",
+  "traducao": "Harmonização",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Affinity",
+  "traducao": "Afinidade",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Breakdown",
+  "traducao": "Colapso",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "colapso mental",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Stress",
+  "traducao": "Estresse",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Morale",
+  "traducao": "Moral",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Credits",
+  "traducao": "Créditos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "moeda",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Remnants",
+  "traducao": "Remanescentes",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Hyperspace",
+  "traducao": "Hiperespaço",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Counseling",
+  "traducao": "Aconselhamento",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "sessões com os Combatentes",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Policy",
+  "traducao": "Política",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "políticas da Cidade Ark",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Prism Module",
+  "traducao": "Módulo Prisma",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Rare Species",
+  "traducao": "Espécie Rara",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Trauma Code",
+  "traducao": "Código Trauma",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Rescue",
+  "traducao": "Resgate",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "gacha; confirmado no teste C",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Simulation",
+  "traducao": "Simulação",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "confirmado no teste C",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Operation Command",
+  "traducao": "Comando Operacional",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "confirmado no teste C",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Sortie",
+  "traducao": "Incursão",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Story",
+  "traducao": "História",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "confirmado no teste C",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Sub Story",
+  "traducao": "História Secundária",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Episode",
+  "traducao": "Episódio",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Chapter",
+  "traducao": "Capítulo",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Event Encounter",
+  "traducao": "Encontro de Evento",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Battle Mission",
+  "traducao": "Missão de Batalha",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Elite Battle",
+  "traducao": "Batalha de Elite",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Codex",
+  "traducao": "Códice",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Equipment",
+  "traducao": "Equipamento",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Captain Level",
+  "traducao": "Nível de Comandante",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Instinct",
+  "traducao": "Instinto",
+  "categoria": "atributo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Passion",
+  "traducao": "Paixão",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Justice",
+  "traducao": "Justiça",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Order",
+  "traducao": "Ordem",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Desire",
+  "traducao": "Desejo",
+  "categoria": "atributo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Imagination",
+  "traducao": "Imaginação",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Strength",
+  "traducao": "Força",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Agility",
+  "traducao": "Agilidade",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Intelligence",
+  "traducao": "Inteligência",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Willpower",
+  "traducao": "Força de Vontade",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Persevere",
+  "traducao": "Perseverança",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Fortitude",
+  "traducao": "Fortitude",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Damage",
+  "traducao": "Dano",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Damage Amount",
+  "traducao": "Quantidade de Dano",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "em frases, \"aumenta o dano\" pode ficar mais natural",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Fixed Damage",
+  "traducao": "Dano Fixo",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Defense-Based Damage",
+  "traducao": "Dano Baseado em Defesa",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Shield",
+  "traducao": "Escudo",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Fixed Shield",
+  "traducao": "Escudo Fixo",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Health",
+  "traducao": "Vida",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Attack",
+  "traducao": "Ataque",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Defense",
+  "traducao": "Defesa",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Cost",
+  "traducao": "Custo",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Draw",
+  "traducao": "Comprar",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "comprar cartas",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Draw Pile",
+  "traducao": "Pilha de Compra",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Discard",
+  "traducao": "Descartar",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Discard Pile",
+  "traducao": "Pilha de Descarte",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Exhaust",
+  "traducao": "Exaurir",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "palavra-chave de carta",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Exhaust Pile",
+  "traducao": "Pilha de Exaustão",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Retain",
+  "traducao": "Reter",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "palavra-chave de carta",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Unique",
+  "traducao": "Única",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "palavra-chave de carta",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Haste",
+  "traducao": "Pressa",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Vulnerable",
+  "traducao": "Vulnerável",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Weaken",
+  "traducao": "Enfraquecer",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Weakness",
+  "traducao": "Fraqueza",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Counterattack",
+  "traducao": "Contra-ataque",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Extra Attack",
+  "traducao": "Ataque Extra",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Agony",
+  "traducao": "Agonia",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Bind",
+  "traducao": "Amarra",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Bleed",
+  "traducao": "Sangramento",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Burn",
+  "traducao": "Queimadura",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Poison",
+  "traducao": "Veneno",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Stun",
+  "traducao": "Atordoamento",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Shock",
+  "traducao": "Choque",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Taunt",
+  "traducao": "Provocação",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Curse",
+  "traducao": "Maldição",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Barrier",
+  "traducao": "Barreira",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Stealth",
+  "traducao": "Furtividade",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Protection",
+  "traducao": "Proteção",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Break",
+  "traducao": "Quebra",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Faint",
+  "traducao": "Desmaio",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Focus",
+  "traducao": "Foco",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Critical Chance",
+  "traducao": "Chance de Crítico",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Critical Damage",
+  "traducao": "Dano Crítico",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Action Count",
+  "traducao": "Contagem de Ações",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Burning Life",
+  "traducao": "Vida em Chamas",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Attack Card",
+  "traducao": "Carta de Ataque",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Skill Card",
+  "traducao": "Carta de Habilidade",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Upgrade Card",
+  "traducao": "Carta de Aprimoramento",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Basic Card",
+  "traducao": "Carta Básica",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Signature Card",
+  "traducao": "Carta Exclusiva",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Common Card",
+  "traducao": "Carta Comum",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Ego Skill",
+  "traducao": "Habilidade de Ego",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Ego",
+  "traducao": "Ego",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false,
+  "maiusculas": true
+ }
+]

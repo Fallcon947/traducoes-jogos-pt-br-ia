@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/74ae029de349b27a.uab": {
+    "_nome": "assets/product/ui/prefab/uianniversarymain/uianniversaryreviewentrance.prefab",
+    "-6642402663197519580": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]}
+  },
+  "prefab:resource/matrix/e05adeb87a2ff3e7.uab": {
+    "_nome": "assets/product/ui/prefab/uianniversarymain.prefab",
+    "-8542743378110560615": {"m_Text": ["Available on XX/XX", "Disponível em XX/XX"]},
+    "-7977556523422956552": {"m_Text": ["Level Reached", "Nível alcançado"]},
+    "-7643609836485806663": {"m_Text": ["Available at 05:00 on December 1", "Disponível às 05:00 do dia 1º de dezembro"]},
+    "-1321297329310933241": {"m_Text": ["Register before 12/5 to unlock", "Registre-se antes de 05/12 para desbloquear"]},
+    "137746108557263184": {"m_Text": ["Unlocks at Lv.40", "Desbloqueia no nível 40"]},
+    "2160861571523925485": {"m_Text": ["Unlocks at Lv.40", "Desbloqueia no nível 40"]},
+    "7036717402394088740": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "7532681317774052790": {"m_Text": ["Commandant reaches Lv.40", "Comandante atinge o nível 40"]},
+    "7601976445406238676": {"m_Text": ["Available on XX/XX", "Disponível em XX/XX"]}
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "ui_psychosis_erasure_enter": ["Patient Name <#FF7F50>{0}</> Protocol 0, Hormones normalized.<br>Parameters normalized. Ready for <#FF0000>memory deletion</>.", null, "Narração"],
+  "ui_psychosis_erasure_choice": ["Approve", null, "Protagonista"],
+  "ui_psychosis_erasure_complete": ["<#FF0000>Memory deletion</> complete.", null, "Narração"]
+}

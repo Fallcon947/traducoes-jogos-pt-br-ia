@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/bb79520548ca44b5.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/btnexplorechapter.prefab",
+    "-8906671980017690269": {"m_Text": ["Chapter 01 Record", "Registro do Capítulo 01"]},
+    "-3543633281264453535": {"m_Text": ["Chapter 01 Record", "Registro do Capítulo 01"]},
+    "-2684568258186279724": {"m_Text": ["Saving Lucia", "Salvando a Lucia"]},
+    "-1863932207079906626": {"m_Text": ["Saving Lucia", "Salvando a Lucia"]},
+    "4197451052201341559": {"m_Text": ["Awaiting Exploration", "Aguardando exploração"]}
+  }
+}

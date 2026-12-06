@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/c90a08b488d55359.uab": {
+    "_nome": "assets/product/ui/prefab/uiguilddormcommon.prefab",
+    "-8974121397327933940": {"m_Text": ["Tactical Terminal\n", "Terminal Tático\n"]},
+    "-5502049924669899646": {"m_Text": ["Playing - ", "Jogando - "]},
+    "-5354103224220407120": {"m_Text": ["Tactical Terminal\n", "Terminal Tático\n"]},
+    "-3250352327228356488": {"m_Text": ["TACTICAL TERMINAL", "TERMINAL TÁTICO"]},
+    "6030806572340102957": {"m_Text": ["It's beginning to look a lot like Fishmen\nThat I guarantee\n...", "Está começando a se parecer muito com Fishmen\nIsso eu garanto\n..."]},
+    "7351966553149395575": {"m_Text": ["Song name here", "Nome da música aqui"]},
+    "8588422894358437540": {"m_Text": ["Commandant 337845", "Comandante 337845"]},
+    "8877880362192228959": {"m_Text": ["TACTICAL TERMINAL", "TERMINAL TÁTICO"]}
+  }
+}

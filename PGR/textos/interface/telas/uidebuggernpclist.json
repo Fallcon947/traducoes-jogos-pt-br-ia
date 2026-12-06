@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/c3d6e0d6e9596d52.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggernpclist.prefab",
+    "-8404024033190145094": {"m_Text": ["Buff", "Buff"]},
+    "-7110638570760870734": {"m_Text": ["Stats", "Estatísticas"]},
+    "-5540337844799721933": {"m_Text": ["Buff List", "Lista de Buffs"]},
+    "-4614338361800079577": {"m_Text": ["Buff Log", "Registro de bônus"]},
+    "-4096615419831029163": {"m_Text": ["Movement Status Log", "Registro de status de movimento"]},
+    "-1670091535020398446": {"m_Text": ["Status List", "Lista de status"]},
+    "-1272249774336138954": {"m_Text": ["Aggro", "Aggro"]},
+    "519753381759917547": {"m_Text": ["按buff影响的属性ID筛选", "buff影响的属性ID筛选"]},
+    "572510654543809394": {"m_Text": ["Skill Log", "Registro de habilidades"]},
+    "1295706419558316010": {"m_Text": ["Aggro List", "Lista Aggro"]},
+    "2505335383027321372": {"m_Text": ["按buff类型筛选(精确匹配)", "buff类型筛选(精确匹配)"]},
+    "3059949735328859602": {"m_Text": ["Filtering BuffId", "Filtrando BuffId"]},
+    "6345869223713897479": {"m_Text": ["Action Log", "Registro de ações"]},
+    "9131132365665197244": {"m_Text": ["Status", "Estado"]}
+  }
+}

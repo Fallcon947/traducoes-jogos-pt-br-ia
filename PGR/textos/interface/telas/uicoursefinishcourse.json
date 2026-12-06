@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/cf707bd87a57cd6f.uab": {
+    "_nome": "assets/product/ui/prefab/uicoursefinishcourse.prefab",
+    "-5233523354833153036": {"m_Text": ["Courses Completed", "Cursos Concluídos"]},
+    "-4757610022762382510": {"m_Text": ["Incomplete extended courses can be completed any time", "Cursos estendidos incompletos podem ser concluídos a qualquer momento"]},
+    "7596357979914255932": {"m_Text": ["Battle completed by Command Bureau", "Batalha concluída pelo Command Bureau"]}
+  }
+}

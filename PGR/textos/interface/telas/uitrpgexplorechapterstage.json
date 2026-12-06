@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/c131d754a3f7f996.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgexplorechapterstage.prefab",
+    "-7908478052042078055": {"m_Text": ["Back", "Voltar"]},
+    "-4487388496589556206": {"m_Text": ["Main Mission", "Missão Principal"]},
+    "-4461448919636337560": {"m_Text": ["Main", "Início"]},
+    "-4024664338111813709": {"m_Text": ["Back", "Voltar"]},
+    "-3889533136971068831": {"m_Text": ["Preparation Center", "Centro de Preparação"]},
+    "-2920718261212414142": {"m_Text": ["Preparation Center", "Centro de Preparação"]},
+    "-2477222340897589072": {"m_Text": ["Main", "Início"]},
+    "-1624713846792086781": {"m_Text": ["Preparation Center", "Centro de Preparação"]},
+    "-1490911703693700129": {"m_Text": ["Main", "Início"]},
+    "-908011126789075241": {"m_Text": ["Find the key to the safe deposit box in the abandoned factory.", "Encontre a chave do cofre na fábrica abandonada."]},
+    "-359218156581097898": {"m_Text": ["Main", "Início"]},
+    "79318748516574356": {"m_Text": ["Back", "Voltar"]},
+    "172044515110184952": {"m_Text": ["Back", "Voltar"]},
+    "184870261352175088": {"m_Text": ["Lv.", "Nv."]},
+    "2156138425487479754": {"m_Text": ["Mysterious Passerby", "Transeunte Misterioso"]},
+    "2737927579255338038": {"m_Text": ["Preparation Center", "Centro de Preparação"]},
+    "3149621528952237938": {"m_Text": ["Main", "Início"]},
+    "3298976790572286046": {"m_Text": ["Stamina: 120/200", "Vigor: 120/200"]},
+    "3892953022666405288": {"m_Text": ["New Interlude", "Novo Interlúdio"]},
+    "4761077806131288971": {"m_Text": ["New", "Novo"]},
+    "5198540123180615961": {"m_Text": ["Back", "Voltar"]},
+    "5373634306031199586": {"m_Text": ["Mysterious Passerby", "Transeunte Misterioso"]},
+    "5557104477466440475": {"m_Text": ["Southeast Zone", "Zona Sudeste"]},
+    "5589395450793609851": {"m_Text": ["Main", "Início"]},
+    "5654262512498544915": {"m_Text": ["Mission Complete", "Missão concluída"]},
+    "7142606997005639279": {"m_Text": ["Back", "Voltar"]},
+    "7183556681312702162": {"m_Text": ["Mission completed", "Missão concluída"]},
+    "8913173302701143800": {"m_Text": ["Exploration Level", "Nível de Exploração"]}
+  }
+}

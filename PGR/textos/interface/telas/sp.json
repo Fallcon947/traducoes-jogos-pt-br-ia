@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/14f066e9ab5dd5fc.uab": {
+    "_nome": "assets/product/ui/prefab/uifightnpcportrait.prefab",
+    "-5466709164368950891": {"m_Text": ["Function Disabled", "Função desativada"]},
+    "828101542477461550": {"m_Text": ["Function Disabled", "Função desativada"]},
+    "3902410474919413587": {"m_Text": ["Contamination\n99%", "Contaminação\n99%"]},
+    "5260360491708972908": {"m_Text": ["Restarting", "Reiniciando"]}
+  }
+}

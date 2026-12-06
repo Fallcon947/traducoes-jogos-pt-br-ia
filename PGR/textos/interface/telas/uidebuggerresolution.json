@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/c0def54fab10e2d9.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerresolution.prefab",
+    "-6160566045210943697": {"m_Text": ["Enter Screen Size", "Insira o tamanho da tela"]},
+    "-3650864938197497450": {"m_Text": ["Send", "Enviar"]},
+    "-2280454780657206503": {"m_Text": ["Restore", "Restaurar"]},
+    "-309941698785376135": {"m_Text": ["Enter Screen Size", "Insira o tamanho da tela"]}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/0741f21d08891e01.uab": {
+    "_nome": "assets/product/ui/prefab/uiautowindow.prefab",
+    "-8380763827692885597": {"m_Text": ["Tap to Go", "Toque para ir"]},
+    "-6019029496310304105": {"m_Text": ["Tap to Go", "Toque para ir"]},
+    "-4279613695934230137": {"m_Text": ["Starting soon", "Começando em breve"]},
+    "-582916424643491610": {"m_Text": ["Log in to unlock Omniframes", "Faça login para desbloquear Omniframes"]},
+    "342886038601337966": {"m_Text": ["Tap to Go", "Toque para ir"]},
+    "2466289394279408620": {"m_Text": ["<color=red><size=40>45</size></color> days remaining for event", "<color=red><size=40>45</size></color> dias restantes para o evento"]},
+    "2736711526549297213": {"m_Text": ["Tap the blank area to close", "Toque na área em branco para fechar"]},
+    "6354968558885855246": {"m_Text": ["Remaining Time: ", "Tempo restante: "]},
+    "7621259104782806916": {"m_Text": ["Log in to unlock Omniframes", "Faça login para desbloquear Omniframes"]}
+  }
+}

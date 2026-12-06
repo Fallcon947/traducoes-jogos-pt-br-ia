@@ -1,0 +1,21 @@
+{
+  "prefab:resource/matrix/32638be6d80503c4.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgexploreshop.prefab",
+    "-8687925855034130352": {"m_Text": ["Back", "Voltar"]},
+    "-8055781781681035473": {"m_Text": ["Back", "Voltar"]},
+    "-7149532923640340703": {"m_Text": ["Southeast Zone", "Zona Sudeste"]},
+    "-3927912926637536076": {"m_Text": ["Back", "Voltar"]},
+    "-2835829317927981694": {"m_Text": ["Back", "Voltar"]},
+    "-2808780575815173543": {"m_Text": ["Main", "Início"]},
+    "-2319157971454176522": {"m_Text": ["Owned", "Em posse"]},
+    "-1487818764713886445": {"m_Text": ["Main", "Início"]},
+    "-1400487337863212128": {"m_Text": ["Back", "Voltar"]},
+    "-925507405897428853": {"m_Text": ["Main", "Início"]},
+    "-707180829334499688": {"m_Text": ["Main", "Início"]},
+    "-266814602734052292": {"m_Text": ["Main", "Início"]},
+    "235170231860663777": {"m_Text": ["Limited", "Limitado"]},
+    "330435900183598074": {"m_Text": ["Cottie Set", "Conjunto Cottie"]},
+    "4695188354109651113": {"m_Text": ["Back", "Voltar"]},
+    "6286553919176384935": {"m_Text": ["Main", "Início"]}
+  }
+}

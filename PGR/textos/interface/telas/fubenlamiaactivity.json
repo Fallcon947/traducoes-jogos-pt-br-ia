@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/86fd8c1a8ea90640.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenlamiaactivity/fubenlamiaactivity02.prefab",
+    "-6705057259566646284": {"m_Text": ["Claimed", "Resgatado"]},
+    "-6321978223533797431": {"m_Text": ["Acquirement", "Aquisição"]},
+    "-3247211498066889366": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "-2912068733928786580": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "-2662565127640451665": {"m_Text": ["Claimed", "Resgatado"]},
+    "-754335184801913755": {"m_Text": ["Claim", "Resgatar"]},
+    "984809795666677597": {"m_Text": ["Claim", "Resgatar"]},
+    "3652810364605223600": {"m_Text": ["Teaching Mode", "Modo de ensino"]},
+    "3899118871484537368": {"m_Text": ["Claim", "Resgatar"]},
+    "5962498444495939319": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "5962591910301137648": {"m_Text": ["Claim", "Resgatar"]},
+    "8252441953097624281": {"m_Text": ["Obtain after capturing all Strongholds", "Obtida após capturar todas as Fortalezas"]},
+    "8759151817159569013": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]}
+  },
+  "prefab:resource/matrix/dc4450a5bfae53d2.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenlamiaactivity/fubenlamiaactivity01.prefab",
+    "-8976405134654336016": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "-7477912089510666438": {"m_Text": ["Claim", "Resgatar"]},
+    "-7320764676387627887": {"m_Text": ["Claim", "Resgatar"]},
+    "-4882196616969852569": {"m_Text": ["Acquirement", "Aquisição"]},
+    "411787877406969593": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "3704986305648079770": {"m_Text": ["Claimed", "Resgatado"]},
+    "6558793135510371914": {"m_Text": ["Teaching Mode", "Modo de ensino"]},
+    "7613451572698730771": {"m_Text": ["Claim", "Resgatar"]},
+    "7700186728467148061": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "8690484773541176411": {"m_Text": ["Claim", "Resgatar"]}
+  }
+}

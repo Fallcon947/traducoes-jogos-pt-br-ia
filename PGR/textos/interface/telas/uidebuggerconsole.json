@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/eb0f9e874e6894c8.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerconsole.prefab",
+    "-9088982942610978589": {"m_Text": ["Error", "Erro"]},
+    "-8699177532669538506": {"m_Text": ["Clear", "Limpar"]},
+    "-4713938653346543380": {"m_Text": ["Copy", "Copiar"]},
+    "-2530326863648584498": {"m_Text": ["Info", "Informações"]},
+    "-2042839575252888454": {"m_Text": ["Close", "Fechar"]},
+    "-2005294641814932821": {"m_Text": ["Auto Scroll", "Rolagem automática"]},
+    "-1175239955129691001": {"m_Text": ["Enter Lua code...", "Digite o código Lua..."]},
+    "2414380684753484333": {"m_Text": ["Warning", "Aviso"]},
+    "8457887626069563696": {"m_Text": ["Fatal", "Fatal"]},
+    "8760779036603987079": {"m_Text": ["Log", "Registro"]}
+  }
+}

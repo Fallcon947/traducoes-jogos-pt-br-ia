@@ -1,0 +1,60 @@
+{
+  "assets/temp/bytes/client/movie/movies/movieyc00801ba.tab.bytes": {
+    "_nome": "Report",
+    "4": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Mission report.", "Relatório da missão."]},
+    "5": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["I've successfully retreated from those ruins, but I could never have guessed something like that was left for me.", "Eu me retirei com sucesso dessas ruínas, mas eu nunca poderia ter adivinhado algo assim foi deixado para mim."]},
+    "6": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Chrome, too... He knows full well I'm not familiar with these things.", "Chrome, também... Ele sabe muito bem que não conheço essas coisas."]},
+    "7": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Lemme think about the place to start writing about...", "Deixe-me pensar no lugar para começar a escrever sobre..."]},
+    "8": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Even if I slack off a little, it's going to be fine, right?", "Mesmo que eu me acalme um pouco, vai ficar tudo bem, certo?"]},
+    "9": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["I found a small portion of Tenebrion on the upper floors of the ruins... making me certain of its existence...", "Achei uma pequena porção de Tenebrion no piso superior das ruínas... me fazendo ter certeza de sua existência..."]},
+    "10": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["So I went down, and there I saw that peppery girl...", "Então eu desci, e lá eu vi aquela garota apimentada..."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00802ba.tab.bytes": {
+    "_nome": "Retrospective Memory",
+    "4": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["I wanted to get away from her, but she kept coming after me.", "Eu queria me afastar dela, mas ela continuou vindo atrás de mim."]},
+    "5": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["And it made her affected by Tenebrion as well.", "E isso a afetou também com Tenebrion."]},
+    "7": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Thankfully, her condition seems to have stabilized. I'll go see her when I have the time.", "Felizmente, a condição dela parece ter estabilizado. Vou vê-la quando tiver tempo."]},
+    "8": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Too sidetracked, I'll continue on with the actual report.", "Muito desviado, continuarei com o relatório."]},
+    "9": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["After that, I went deeper into the ruins.", "Depois disso, fui mais fundo nas ruínas."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00803ba.tab.bytes": {
+    "_nome": "Dark Pursuit",
+    "4": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["The group of Corrupted moved with a certain intention.", "O grupo de Corrompidos se mudou com uma certa intenção."]},
+    "5": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Camu said that those Corrupted were originally after me.", "Camu disseram que os Corrompidos estavam atrás de mim."]},
+    "7": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Should have something to do with Roland... He's still trying to get me plugged into their Ascension-Network or something.", "Deve ter algo a ver com Roland... Ele ainda está tentando me conectar aos Rede de Ascensão deles ou algo assim."]},
+    "8": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["I fought through the horde. My goal was clear from the start.", "Lutei contra a horda. Meu objetivo era claro desde o início."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00804ba.tab.bytes": {
+    "_nome": "Relentless",
+    "4": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["I don't remember how many battles I have gone through, how many Corrupted I defeated.", "Não me lembro de quantas batalhas passei, quantas Corrompidos I derrotou."]},
+    "5": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["I didn't see Roland though. That was probably quite lucky of me.", "Mas não vi Roland. Foi muita sorte da minha parte."]},
+    "6": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Finally, I reached the bottom of the ruins.", "Finalmente, cheguei ao fundo das ruínas."]},
+    "8": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Can you believe this? Beneath the ruins so deep underground, is another big and spacious... space!", "Dá para acreditar? Sob as ruínas tão profundas, há outro grande e espaçoso... Espaço!"]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00805ba.tab.bytes": {
+    "_nome": "Alter Ego",
+    "4": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Even through the endless fighting, the amount of Corrupted didn't seem to even lower.", "Mesmo durante a luta interminável, a quantidade de Corrompidos não parecia ainda menor."]},
+    "5": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["But I felt it at the time. The thing I was after was in that facility.", "Mas eu senti na época. O que eu estava procurando estava naquela instalação."]},
+    "6": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Almost there.", "Quase lá."]},
+    "7": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Break through the Corrupted defense, and move onwards.", "Abram caminho pela defesa corrompida e avancem."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00806ba.tab.bytes": {
+    "_nome": "Unity",
+    "4": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["And I did so, cleaving open a path, and finally entered the facility beneath the ruins.", "E eu fiz isso, abrindo um caminho, e finalmente entrei no prédio sob as ruínas."]},
+    "5": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Everything was well kept inside, and it feels technologically advanced.", "Tudo estava bem guardado dentro, e parece tecnologicamente avançado."]},
+    "6": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["And I found the Tenebrion I was looking for in large amounts.", "E encontrei o Tenebrion que eu procurava em grandes quantidades."]},
+    "7": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Only, there was another problem I still had.", "Só que ainda tinha outro problema."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00806ea.tab.bytes": {
+    "_nome": "Unity",
+    "4": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["With the help of the Gray Ravens, I successfully defeated Camu.", "Com a ajuda dos Gray Ravens, eu venci Camu."]},
+    "5": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["I understood his purpose of existence, as well as mine...", "Eu entendi o propósito dele de existir, assim como o meu..."]},
+    "7": {"_quem": "", "_tipo": "301", "Params[2]": ["—Deep within Kamui's memories trickled words unbeknownst to others.", "-Deep dentro de Kamui memórias traiçoeira palavras sem conhecimento de outros."]},
+    "8": {"_quem": "", "_tipo": "301", "Params[2]": ["Though we disagreed and fought a lot, we also helped each other.", "Embora discordemos e brigássemos muito, também nos ajudamos."]},
+    "9": {"_quem": "", "_tipo": "301", "Params[2]": ["You will continue onwards, to realize your ideals and your beliefs.", "Você continuará em frente, para realizar seus ideais e suas crenças."]},
+    "10": {"_quem": "", "_tipo": "301", "Params[2]": ["...And I will return to you, bearing your joy, your wrath.", "E eu voltarei para você, levando sua alegria, sua ira."]},
+    "11": {"_quem": "", "_tipo": "301", "Params[2]": ["I will watch over you always.", "Eu sempre cuidarei de você."]},
+    "12": {"_quem": "", "_tipo": "301", "Params[2]": ["I guess, having a nagging idiot around sometimes isn't such a bad thing.", "Acho que ter um idiota por perto às vezes não é tão ruim."]},
+    "13": {"_quem": "", "_tipo": "301", "Params[2]": ["Good night, another me.", "Boa noite, outro eu."]}
+  }
+}

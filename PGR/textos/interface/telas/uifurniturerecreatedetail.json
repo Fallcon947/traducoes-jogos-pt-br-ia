@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/aea008f4ada0f872.uab": {
+    "_nome": "assets/product/ui/prefab/uifurniturerecreatedetail.prefab",
+    "-3190602855177670057": {"m_Text": ["Confirm", "Confirmar"]},
+    "-3156548280437778487": {"m_Text": ["The rating of these Decors will not change after being remade. Continue to recraft?", "A classificação dessas decorações não mudará após serem refeitas. Continuar a refazer?"]},
+    "-2757898647426850545": {"m_Text": ["Cancel", "Cancelar"]},
+    "1129963596840825468": {"m_Text": ["Recraft Tips", "Dicas de reformulação"]},
+    "2109381503659228099": {"m_Text": ["Rating   <size=34><color=#000000CC>25</color></size>", "Avaliação <size=34><color=#000000CC>25</color></size>"]},
+    "5806464972949696702": {"m_Text": ["Cancel", "Cancelar"]},
+    "8235019130941389357": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

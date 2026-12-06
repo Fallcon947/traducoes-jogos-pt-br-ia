@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/fea9a6826c5d770f.uab": {
+    "_nome": "assets/product/ui/prefab/uidlccasualgamerank.prefab",
+    "-8760773235201665759": {"m_Text": ["Back", "Voltar"]},
+    "-8002867970124774161": {"m_Text": ["Total Points", "Total de pontos"]},
+    "-7321382379823932452": {"m_Text": ["Back", "Voltar"]},
+    "-6079655928356876822": {"m_Text": ["Back", "Voltar"]},
+    "-6006647350421973987": {"m_Text": ["Main", "Início"]},
+    "-5884489094989027850": {"m_Text": ["Sylvannas Windrunner", "Sylvannas Correventos"]},
+    "-5838399366595363632": {"m_Text": ["Sylvannas Windrunner", "Sylvannas Correventos"]},
+    "-4422487801706961198": {"m_Text": ["Team Points: Top 100", "Pontos de equipe: 100 melhores"]},
+    "-2759696846329968887": {"m_Text": ["Main", "Início"]},
+    "-1212882193714301950": {"m_Text": ["Main", "Início"]},
+    "-537057821096024351": {"m_Text": ["Back", "Voltar"]},
+    "-9514400522645587": {"m_Text": ["Sylvannas Windrunner", "Sylvannas Correventos"]},
+    "1827609647070695375": {"m_Text": ["Back", "Voltar"]},
+    "2652946692385802229": {"m_Text": ["Main", "Início"]},
+    "2725727757218111490": {"m_Text": ["NO RANKING YET", "SEM CLASSIFICAÇÃO AINDA"]},
+    "3294618353877445628": {"m_Text": ["Sylvannas Windrunner", "Sylvannas Correventos"]},
+    "3576868081427202464": {"m_Text": ["Main", "Início"]},
+    "5196411208770599134": {"m_Text": ["Back", "Voltar"]},
+    "6332544274479937380": {"m_Text": ["Sylvannas Windrunner", "Sylvannas Correventos"]},
+    "6394874070651952853": {"m_Text": ["Main", "Início"]},
+    "7064188129478310352": {"m_Text": ["Sylvannas Windrunner", "Sylvannas Correventos"]},
+    "8737642505715583871": {"m_Text": ["Only hard mode is ranked", "Apenas o modo difícil é classificado"]},
+    "9012028030417031008": {"m_Text": ["No Data", "Sem dados"]}
+  }
+}

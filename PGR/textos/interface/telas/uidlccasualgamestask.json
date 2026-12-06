@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/6a873fc7bfa35bf7.uab": {
+    "_nome": "assets/product/ui/prefab/uidlccasualgamestask.prefab",
+    "-9189984932038559845": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
+    "-8916313596813374962": {"m_Text": ["Main", "Início"]},
+    "-7975086672421100156": {"m_Text": ["Back", "Voltar"]},
+    "-7852336304405291114": {"m_Text": ["Back", "Voltar"]},
+    "-6846114368523165395": {"m_Text": ["Main", "Início"]},
+    "-5768103463899454210": {"m_Text": ["Daily Mission", "Missão diária"]},
+    "-5285334813180100854": {"m_Text": ["Main", "Início"]},
+    "-4905980092218536992": {"m_Text": ["Back", "Voltar"]},
+    "-4734770197642992162": {"m_Text": ["Main", "Início"]},
+    "-3978618058953355883": {"m_Text": ["Claimed", "Resgatado"]},
+    "-2479141164759511171": {"m_Text": ["Back", "Voltar"]},
+    "-1877177920486853006": {"m_Text": ["Accumulation Missions", "Missões de Acumulação"]},
+    "-1702309802463895879": {"m_Text": ["Back", "Voltar"]},
+    "-1417839427098636469": {"m_Text": ["Claim", "Resgatar"]},
+    "169434224825805919": {"m_Text": ["Matching Time", "Tempo de correspondência"]},
+    "433569976143438242": {"m_Text": ["Main", "Início"]},
+    "710643924773868778": {"m_Text": ["Claim", "Resgatar"]},
+    "982099167827570049": {"m_Text": ["Claimed", "Resgatado"]},
+    "1443585906157232308": {"m_Text": ["Accumulation Missions", "Missões de Acumulação"]},
+    "1857075738165773709": {"m_Text": ["Daily Mission", "Missão diária"]},
+    "3005108139052015763": {"m_Text": ["Back", "Voltar"]},
+    "3829660241433609200": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "4459246720664656813": {"m_Text": ["Main", "Início"]},
+    "5253101133884597022": {"m_Text": ["Challenge mission completed", "Missão de desafio concluída"]},
+    "6160383456932293964": {"m_Text": ["Incomplete", "Incompleto"]},
+    "6535728989181787952": {"m_Text": ["Daily Mission", "Missão diária"]},
+    "8123466913538085694": {"m_Text": ["Accumulation Missions", "Missões de Acumulação"]}
+  }
+}

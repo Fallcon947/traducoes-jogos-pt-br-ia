@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/e31d2854a9ac05b7.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchiveweapons.prefab",
+    "-9026889314183105611": {"m_Text": ["New", "Novo"]},
+    "-8845021576189018945": {"m_Text": ["Back", "Voltar"]},
+    "-7795920023801563968": {"m_Text": ["Back", "Voltar"]},
+    "-6254199881710644513": {"m_Text": ["Back", "Voltar"]},
+    "-5586021614322011010": {"m_Text": ["Katana", "Katana"]},
+    "-4764419985338124158": {"m_Text": ["Katana", "Katana"]},
+    "-4154252754699118669": {"m_Text": ["Katana", "Katana"]},
+    "-3304158360937217484": {"m_Text": ["Main", "Início"]},
+    "-2997063008679078766": {"m_Text": ["Weapon Depot", "Depósito de armas"]},
+    "-2949376801609854482": {"m_Text": ["No Weapon Codex", "Sem Códice de Arma"]},
+    "-2941147921933151597": {"m_Text": ["Main", "Início"]},
+    "-2047467572818701923": {"m_Text": ["Collection Rate", "Taxa de cobrança"]},
+    "-1613578584167883780": {"m_Text": ["Basic Set", "Conjunto básico"]},
+    "-1518942336839573040": {"m_Text": ["NEW", "NOVO"]},
+    "256751135153228596": {"m_Text": ["All", "Todos"]},
+    "528763133109025241": {"m_Text": ["Back", "Voltar"]},
+    "568567115059500392": {"m_Text": ["Main", "Início"]},
+    "2089619443696065872": {"m_Text": ["Back", "Voltar"]},
+    "2418099079193303308": {"m_Text": ["NEW", "NOVO"]},
+    "3753008172315024071": {"m_Text": ["Main", "Início"]},
+    "6042736063613824858": {"m_Text": ["New", "Novo"]},
+    "6892085092681839485": {"m_Text": ["Main", "Início"]},
+    "6907223007723186943": {"m_Text": ["Katana", "Katana"]},
+    "7592362381506597853": {"m_Text": ["Main", "Início"]},
+    "8149973189506305035": {"m_Text": ["All", "Todos"]},
+    "8218644748220628589": {"m_Text": ["Collect Katana", "Colete Katana"]},
+    "8515798822929501736": {"m_Text": ["Back", "Voltar"]}
+  }
+}

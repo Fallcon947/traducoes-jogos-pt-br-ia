@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/bf705cb786567b85.uab": {
+    "_nome": "assets/product/ui/prefab/uitip.prefab",
+    "-8716801291375437677": {"m_Text": ["Place the Decor in the Dormitory after successful modification to summon [Azukisan].", "Coloque o Decor no Dormitório após a modificação para invocar [Azukisan]."]},
+    "-7522711611965065107": {"m_Text": ["Set", "Conjunto"]},
+    "-7040046908728000676": {"m_Text": ["Quick Buy", "Compra rápida"]},
+    "-6440103545721536890": {"m_Text": ["Reward Details", "Detalhes da recompensa"]},
+    "-6145524166731646445": {"m_Text": ["Go to Exchange", "Ir para a Troca"]},
+    "-4056104699905699343": {"m_Text": ["Show Pose", "Exibir pose"]},
+    "-3185869792914352641": {"m_Text": ["Show Pose", "Exibir pose"]},
+    "-2882929649657657254": {"m_Text": ["Owned", "Possuído"]},
+    "-2727037869356772970": {"m_Text": ["Item Details", "Detalhes do item"]},
+    "-1471586054144374641": {"m_Text": ["Quick Buy", "Compra rápida"]},
+    "-1455185061581463615": {"m_Text": ["Owned", "Possuído"]},
+    "1163060915263528242": {"m_Text": ["Go to Exchange", "Ir para a Troca"]},
+    "6595741802379322208": {"m_Text": ["Reward", "Recompensa"]}
+  }
+}

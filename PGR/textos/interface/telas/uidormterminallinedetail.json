@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/cda0ed1e306f5c73.uab": {
+    "_nome": "assets/product/ui/prefab/uidormterminallinedetail.prefab",
+    "-8449277185216908734": {"m_Text": ["Publisher：", "Editor:"]},
+    "-7875766161922722062": {"m_Text": ["Recommended Stats", "Estatísticas recomendadas"]},
+    "-6468446050589631293": {"m_Text": ["The Nighter's Invitation to Collaborated Reconstruction", "O convite do Nighter para a reconstrução colaborativa"]},
+    "-4920192603647313196": {"m_Text": ["Time Cost", "Custo de tempo"]},
+    "-4265593887226275712": {"m_Text": ["Extra", "Extra"]},
+    "-2445437449968996117": {"m_Text": ["World Government Association of Art", "Associação Governamental Mundial de Arte"]},
+    "-2429967181686970668": {"m_Text": ["Commission Level", "Nível de comissão"]},
+    "-1851669756652200166": {"m_Text": ["Inspect Rewards", "Inspecionar recompensas"]},
+    "-1703747362961459034": {"m_Text": ["Accept Commission", "Aceitar Comissão"]},
+    "-576376355214027773": {"m_Text": ["Accept Commission", "Aceitar Comissão"]},
+    "1452699779911603748": {"m_Text": ["Member Requirments", "Requisitos para membros"]},
+    "6560938769199516870": {"m_Text": ["Accept Commission", "Aceitar Comissão"]},
+    "7003715331843332897": {"m_Text": ["<color=#0F70BC>4</color> members required.", "<color=#0F70BC>4</color> membros necessários."]}
+  }
+}

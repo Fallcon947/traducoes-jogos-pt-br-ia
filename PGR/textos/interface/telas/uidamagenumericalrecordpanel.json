@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/65f8ea87bb792d85.uab": {
+    "_nome": "assets/product/ui/prefab/uidamagenumericalrecordpanel.prefab",
+    "-7835442493353319577": {"m_Text": ["Use saved control settings", "Usar configurações de controle salvas"]},
+    "-7672710962248723002": {"m_Text": ["Over", "Acima"]},
+    "-7322368452650802162": {"m_Text": ["Replay", "Repetição"]},
+    "-4511769766248192799": {"m_Text": ["Begin", "Começar"]}
+  }
+}

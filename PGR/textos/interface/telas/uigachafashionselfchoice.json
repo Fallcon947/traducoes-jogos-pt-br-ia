@@ -1,0 +1,52 @@
+{
+  "prefab:resource/matrix/07a0250d61f97ff7.uab": {
+    "_nome": "assets/product/ui/prefab/uigachafashionselfchoice/uigachafashionselfchoicedialog.prefab",
+    "-8880899589592482598": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-7714850011885760349": {"m_Text": ["Confirm", "Confirmar"]},
+    "-6498450439577554802": {"m_Text": ["Owned", "Em posse"]},
+    "-4344544828958791588": {"m_Text": ["Cancel", "Cancelar"]},
+    "-3866117402398339907": {"m_Text": ["You can't swap your selection after choosing <color=#1c81c8>1</color> coating, Commandant.\\nAlso, you <color=#ec252c>already owned</color> <color=#ec252c>all special rewards</color> from the [Lucia: Crimson Weave] Coating [Solitary Dream] Research Event. Choose that Research Event?", "Você não pode trocar sua seleção depois de escolher <color=#1c81c8>1</color> revestimento, Comandante.\\nAlém disso, você <color=#ec252c>já possui</color> <color=#ec252c>todas as recompensas especiais</color> do [Lucia: Crimson Weave] Revestimento [Solitary Dream] Evento de Pesquisa. Escolha esse evento de pesquisa?"]},
+    "2612558616489532906": {"m_Text": ["Electricity Used Has Gone Beyond the Recommended Value for the Chapter: <color=#0e70bd>200 (Recommended by System) +210 (Electricity Generated)</color>. Unable to complete some of the challenges. Start battle anyway?", "A eletricidade utilizada ultrapassou o valor recomendado para o capítulo: <color=#0e70bd>200 (recomendado pelo sistema) +210 (eletricidade gerada)</color>. Não foi possível completar alguns dos desafios. Começar a batalha mesmo assim?"]},
+    "3035264844627810639": {"m_Text": ["Notice", "Aviso"]},
+    "4102255282513139510": {"m_Text": ["Cancel", "Cancelar"]},
+    "4727619169579525944": {"m_Text": ["Confirm", "Confirmar"]},
+    "8355284233286609660": {"m_Text": ["Confirm", "Confirmar"]},
+    "8561993321570972992": {"m_Text": ["Confirm", "Confirmar"]},
+    "8607851131069619927": {"m_Text": ["Currently Electricity Used: <color=#0e70bd>450</color>", "Eletricidade usada atualmente: <color=#0e70bd>450</color>"]}
+  },
+  "prefab:resource/matrix/6adeadb511e13405.uab": {
+    "_nome": "assets/product/ui/prefab/uigachafashionselfchoice/uigachafashionselfchoiceentrance.prefab",
+    "-9059210806472612506": {"m_Text": ["Scene", "Cena"]},
+    "-8694873746244274788": {"m_Text": ["Coating Name", "Nome do Revestimento"]},
+    "-8550843334167639369": {"m_Text": ["Back", "Voltar"]},
+    "-8303268494199111249": {"m_Text": ["Select", "Selecionar"]},
+    "-7306050085488278801": {"m_Text": ["Main", "Início"]},
+    "-7018266206876777335": {"m_Text": ["Select", "Selecionar"]},
+    "-4333870969576330443": {"m_Text": ["Main", "Início"]},
+    "-4095803888226432454": {"m_Text": ["Back", "Voltar"]},
+    "-4089787107176713191": {"m_Text": ["Please select <color=#47D4EF>1</color> Coating Research.", "Selecione <color=#47D4EF>1</color> Pesquisa de revestimento."]},
+    "-4010531506644525581": {"m_Text": ["Claim", "Resgatar"]},
+    "-3257233055233240661": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-3002731051652877171": {"m_Text": ["Main", "Início"]},
+    "-2770542975999693180": {"m_Text": ["Main", "Início"]},
+    "-1467848964647046722": {"m_Text": ["Volume Settings", "Configurações de volume"]},
+    "40133848008816265": {"m_Text": ["Back", "Voltar"]},
+    "175586830589626864": {"m_Text": ["Lucia: Crimson Weave", "Lucia: Tecido Carmesim"]},
+    "291352587400685314": {"m_Text": ["Scene Name", "Nome da cena"]},
+    "1115525342077484998": {"m_Text": ["Main", "Início"]},
+    "2343006963343753157": {"m_Text": ["Select", "Selecionar"]},
+    "3973090879768260217": {"m_Text": ["Main", "Início"]},
+    "4696797742433013444": {"m_Text": ["Remaining", "Restante"]},
+    "5491540217513084987": {"m_Text": ["Back", "Voltar"]},
+    "5677184739277642685": {"m_Text": ["Volume Settings", "Configurações de volume"]},
+    "6303086222488308499": {"m_Text": ["Back", "Voltar"]},
+    "7499949078371334325": {"m_Text": ["All Owned", "Todos de propriedade"]},
+    "9028388148296081835": {"m_Text": ["Back", "Voltar"]}
+  },
+  "prefab:resource/matrix/ff0fb5e6b3433f72.uab": {
+    "_nome": "assets/product/ui/prefab/uigachafashionselfchoice/uigachafashionselfchoicedescribe.prefab",
+    "-535831301473718228": {"m_Text": ["Rules", "Regras"]},
+    "2619808745704164779": {"m_Text": ["Same pool after update", "Mesmo pool após atualização"]},
+    "5809101365249733179": {"m_Text": ["Guarantee Inheritance", "Herança garantida"]}
+  }
+}

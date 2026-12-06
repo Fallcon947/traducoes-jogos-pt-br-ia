@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/87f7ea0b65c7583d.uab": {
+    "_nome": "assets/product/ui/uifightprefab/minimap/detailmap.prefab",
+    "-9126277169644764294": {"m_Text": ["Map Content", "Conteúdo do mapa"]},
+    "-8754331132029014051": {"m_Text": ["Enemy Unit", "Unidade Inimiga"]},
+    "-7769141317119955577": {"m_Text": ["Map Title", "Título do mapa"]},
+    "-6940340530032575493": {"m_Text": ["Main", "Principal"]},
+    "-5633622169468682384": {"m_Text": ["Option Content", "Conteúdo da opção"]},
+    "-2240918460347440814": {"m_Text": ["Main", "Principal"]},
+    "-1881336379819635294": {"m_Text": ["Back", "Voltar"]},
+    "-1039091868238247588": {"m_Text": ["Back", "Voltar"]},
+    "-582321810857193587": {"m_Text": ["Back", "Voltar"]},
+    "798551001572966863": {"m_Text": ["Boss Name", "Nome do chefe"]},
+    "809271094905925847": {"m_Text": ["Option Content", "Conteúdo da opção"]},
+    "2257883469993216081": {"m_Text": ["Main", "Principal"]},
+    "2560917512007868674": {"m_Text": ["Main", "Principal"]},
+    "5111807525393810006": {"m_Text": ["Map Title", "Título do mapa"]},
+    "5494347195667919076": {"m_Text": ["Back", "Voltar"]},
+    "6100235107093283949": {"m_Text": ["Main", "Principal"]},
+    "6265202361172583926": {"m_Text": ["Main", "Principal"]},
+    "7967178727033583662": {"m_Text": ["Back", "Voltar"]},
+    "8209328441441579809": {"m_Text": ["Back", "Voltar"]},
+    "8805286581449121423": {"m_Text": ["Option Content", "Conteúdo da opção"]},
+    "8989470474007976521": {"m_Text": ["[Difficulty] ★★★", "[Dificuldade] ★★★"]}
+  }
+}

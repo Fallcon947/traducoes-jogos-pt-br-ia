@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/6c4d0543a2279fa7.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3endloading.prefab",
+    "-6978577658439726290": {"m_Text": ["You wake up from a dream. Despite the unfamiliar surroundings, you feel someone is calling you: the reward of time.", "Você acorda de um sonho. Apesar do ambiente desconhecido, você sente que alguém está te chamando: a recompensa do tempo."]},
+    "170795352953113608": {"m_Text": ["Tap to continue", "Toque para continuar"]},
+    "6094011278514295331": {"m_Text": ["Escape", "Fuga"]}
+  }
+}

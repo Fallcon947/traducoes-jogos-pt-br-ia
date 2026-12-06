@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/ff7af22e95f4a946.uab": {
+    "_nome": "assets/product/ui/prefab/uiconnectinglinereward.prefab",
+    "-4874492153395412623": {"m_Text": ["Mountain and Sea", "Montanha e Mar"]},
+    "-83510999536826793": {"m_Text": ["Tap Empty Space to Claim Rewards", "Toque no espaço vazio para reivindicar recompensas"]},
+    "5093089145345824681": {"m_Text": ["See you not the Yellow River flows from the heavens to the sea, never to return?\nSee you not the mournful reflection, how snow-white the dark hair has turned?\n", "Não vejo você, o Rio Amarelo flui dos céus para o mar, para nunca mais voltar?\nNão vejo você o reflexo triste, como o cabelo escuro ficou branco como a neve?\n"]}
+  }
+}

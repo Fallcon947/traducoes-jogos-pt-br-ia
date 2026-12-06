@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/b210f0c7ef165179.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildmusicedit.prefab",
+    "-8823026053998183412": {"m_Text": ["Delete", "Excluir"]},
+    "-7582842209421786998": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
+    "-7336398341318994176": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
+    "-6287950413128489199": {"m_Text": ["Composed by: Rabbit J  Written by: Xia Tongzi    Performed by: Kinoko      Supervised by: Mangosteen", "Composto por: Rabbit J Escrito por: Xia Tongzi Interpretado por: Kinoko Supervisionado por: Mangosteen"]},
+    "-5248507658121879309": {"m_Text": ["Edit List", "Editar lista"]},
+    "-3977303765490889800": {"m_Text": ["Top", "Superior"]},
+    "-875786718530032620": {"m_Text": ["Music Library", "Biblioteca de música"]},
+    "913380949187638916": {"m_Text": ["Music Library", "Biblioteca de música"]},
+    "4907191677065447783": {"m_Text": ["Music Library", "Biblioteca de música"]},
+    "5403585193826094412": {"m_Text": ["Composed by: Rabbit J  Written by: Xia Tongzi    Performed by: Kinoko      Supervised by: Mangosteen", "Composto por: Rabbit J Escrito por: Xia Tongzi Interpretado por: Kinoko Supervisionado por: Mangosteen"]},
+    "8333283153960452477": {"m_Text": ["Save", "Salvar"]},
+    "8340526164020933841": {"m_Text": ["Save", "Salvar"]},
+    "8358836065935599052": {"m_Text": ["Save", "Salvar"]}
+  }
+}

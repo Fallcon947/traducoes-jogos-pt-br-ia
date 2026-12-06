@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/3ab5fd8ca07ee815.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenyureluna/fubenyureluna.prefab",
+    "-7685208438719449163": {"m_Text": ["Hidden", "Oculto"]},
+    "-5048036215942748975": {"m_Text": ["Virtual Space", "Espaço Virtual"]},
+    "-4161790954844420844": {"m_Text": ["Prototype Workshop", "Oficina de Protótipos"]},
+    "-3764849096567101128": {"m_Text": ["Hidden", "Oculto"]},
+    "-3759084573136468523": {"m_Text": ["Prototype Workshop", "Oficina de Protótipos"]},
+    "-2435893247513776346": {"m_Text": ["A Misty Prelude", "Um prelúdio enevoado"]},
+    "-1671138837395946024": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "-1538348946233619521": {"m_Text": ["Hidden", "Oculto"]},
+    "-1438846193774700993": {"m_Text": ["Hidden Current", "Corrente Oculta"]},
+    "-452875915532659027": {"m_Text": ["Virtual Space", "Espaço Virtual"]},
+    "303154964845107838": {"m_Text": ["Hidden", "Oculto"]},
+    "4711318291218945119": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "6305388548206170772": {"m_Text": ["Among Myriad Finales", "Entre uma miríade de finais"]}
+  }
+}

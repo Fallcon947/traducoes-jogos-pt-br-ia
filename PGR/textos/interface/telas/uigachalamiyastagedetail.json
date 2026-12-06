@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/2b076a5bb6c0877a.uab": {
+    "_nome": "assets/product/ui/prefab/uigachalamiyastagedetail.prefab",
+    "-8131514347149896300": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "-5912629391604806254": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "-2721370351289402012": {"m_Text": ["Play", "Jogar"]},
+    "-1962296278512023333": {"m_Text": ["Obtained", "Obtido"]},
+    "373307081547668719": {"m_Text": ["Unknown Password", "Senha desconhecida"]},
+    "1097814193711842637": {"m_Text": ["Earphones are recommended for best experience.", "Fones de ouvido são recomendados para uma melhor experiência."]},
+    "4183311816659981058": {"m_Text": ["Play", "Jogar"]},
+    "5044867057227014827": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "6230834462051918802": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "6404669163188876739": {"m_Text": ["Play", "Jogar"]},
+    "9016584779081933939": {"m_Text": ["New", "Novo"]}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "prefab:resource/matrix/88d6202bb9aea364.uab": {
+    "_nome": "assets/product/ui/prefab/uipartnerpreview.prefab",
+    "-7265778594281793595": {"m_Text": ["Transform", "Transformar"]},
+    "-6986612332128357580": {"m_Text": ["Back", "Voltar"]},
+    "-6146346718370922024": {"m_Text": ["Main", "Início"]},
+    "-5347380045285092416": {"m_Text": ["Type", "Tipo"]},
+    "-2980896164129663068": {"m_Text": ["Main", "Início"]},
+    "-2048535273608871634": {"m_Text": ["Back", "Voltar"]},
+    "-2025471495829364029": {"m_Text": ["Protect, Continue", "Proteja, continue"]},
+    "-759247729743671501": {"m_Text": ["Back", "Voltar"]},
+    "286476263477179144": {"m_Text": ["Alikita", "Alikita"]},
+    "633417161650748341": {"m_Text": ["Main", "Início"]},
+    "657397468944262387": {"m_Text": ["Recommended Matching Elements", "Elementos correspondentes recomendados"]},
+    "708119973028881935": {"m_Text": ["Combat Unit Booster", "Reforço de Unidade de Combate"]},
+    "715063090055609023": {"m_Text": ["Back", "Voltar"]},
+    "1012293614137103834": {"m_Text": ["Main", "Início"]},
+    "3145900736896004891": {"m_Text": ["Main", "Início"]},
+    "4325494279822962643": {"m_Text": ["Otherworld Armament BP", "PB de Armamento de Outro Mundo"]},
+    "5018171680143770151": {"m_Text": ["Main", "Início"]},
+    "5579337818044192357": {"m_Text": ["Transform", "Transformar"]},
+    "5723306205847368803": {"m_Text": ["CUB BP", "CUB PA"]},
+    "6311341850764264947": {"m_Text": ["Back", "Voltar"]},
+    "6457249717069942810": {"m_Text": ["Back", "Voltar"]},
+    "7123320750268337169": {"m_Text": ["Lightning", "Raio"]}
+  }
+}

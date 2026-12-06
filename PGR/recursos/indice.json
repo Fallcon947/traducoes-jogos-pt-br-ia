@@ -1,0 +1,19 @@
+{
+ "bundles": {
+  "document/matrix/b04053f2934a4b74.uab": {
+   "nos": {
+    "CAB-d8e5821f7f99cd4a64d96fe02983b8e1.resS": "CAB-d8e5821f7f99cd4a64d96fe02983b8e1.resS"
+   },
+   "textassets": {}
+  },
+  "document/matrix/e6b53fac297abd1a.uab": {
+   "nos": {},
+   "textassets": {
+    "assets/temp/lua/matrix/xui/xuivideo/xuivideoplayer.lua.bytes": "xuivideoplayer.lua.bytes"
+   }
+  }
+ },
+ "arquivos": {
+  "PGR_Data/sharedassets1.assets.resS": "sharedassets1.assets.resS"
+ }
+}

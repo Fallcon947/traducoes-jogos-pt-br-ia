@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/e9fe5496f886642f.uab": {
+    "_nome": "assets/product/ui/prefab/uiobtainnameplate.prefab",
+    "-8878109571700812175": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "-8367723345777638034": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "-8164357691223018859": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "-7121363087871293911": {"m_Text": [" Nameplate", " Placa de identificação"]},
+    "-6828776817153838905": {"m_Text": ["You can go to Personal Profile - Nameplate to check and equip", "Você pode ir em Perfil Pessoal - Placa de identificação para verificar e equipar"]},
+    "-6091431855738472556": {"m_Text": ["You can go to Personal Profile - Nameplate to check and equip", "Você pode ir em Perfil Pessoal - Placa de identificação para verificar e equipar"]},
+    "-5572693509161231913": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "-4878829199170571310": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "-1901860939768395468": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "-1465065225826544338": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "224211634044708211": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "843734731568378962": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "1466807914201838591": {"m_Text": ["You can go to Personal Profile - Nameplate to check and equip", "Você pode ir em Perfil Pessoal - Placa de identificação para verificar e equipar"]},
+    "1732585632285250901": {"m_Text": ["OBTAIN REWARDS", "OBTER RECOMPENSAS"]},
+    "2449047725970199507": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "2566922257420006267": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "3533104566296007851": {"m_Text": ["You can go to Personal Profile - Nameplate to check and equip", "Você pode ir em Perfil Pessoal - Placa de identificação para verificar e equipar"]},
+    "3716825594794098730": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "4212828083652315439": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "5605814972689101173": {"m_Text": ["Obtain", "Obter"]},
+    "6056616653132209619": {"m_Text": ["Name of nameplate <color=#0f70bc>(Owned)</color>", "Nome da placa de identificação <color=#0f70bc>(Propriedade)</color>"]},
+    "6110810967404318070": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "6282587300021840709": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "7178680995229924751": {"m_Text": ["Name of nameplate <color=#0f70bc>(Owned)</color>", "Nome da placa de identificação <color=#0f70bc>(Propriedade)</color>"]},
+    "7907912808358524431": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "8561728435279682699": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]},
+    "8922282066989313640": {"m_Text": ["Name of nameplate", "Nome da placa de identificação"]}
+  }
+}

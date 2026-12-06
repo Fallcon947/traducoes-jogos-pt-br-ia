@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/133bad99b1bdcd0a.uab": {
+    "_nome": "assets/product/ui/prefab/uifashionstorystagetrialdetail.prefab",
+    "-9150020093821915979": {"m_Text": ["Main", "Início"]},
+    "-7934280274003418678": {"m_Text": ["Shop", "Loja"]},
+    "-7776285385997941768": {"m_Text": ["Main", "Início"]},
+    "-6784323844154054470": {"m_Text": ["Shop", "Loja"]},
+    "-5897646771104905527": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "-5264979327591768242": {"m_Text": ["COME", "VENHA"]},
+    "-4888054795981174275": {"m_Text": ["Back", "Voltar"]},
+    "-4378323715725909235": {"m_Text": ["Solo Battle", "Batalha Solo"]},
+    "-3820964887325498898": {"m_Text": ["COME", "VENHA"]},
+    "-3585118071552613619": {"m_Text": ["Coating Trial", "Teste de revestimento"]},
+    "-2429736760519199592": {"m_Text": ["Back", "Voltar"]},
+    "-965792849889288956": {"m_Text": ["Terror Camu", "Terror Camu"]},
+    "-384142871735574780": {"m_Text": ["Recommended Level:", "Nível recomendado:"]},
+    "1063921750229415111": {"m_Text": ["Back", "Voltar"]},
+    "1549200760223936095": {"m_Text": ["Mission Name:", "Nome da Missão:"]},
+    "3272051339497073121": {"m_Text": ["Back", "Voltar"]},
+    "3534589341135031569": {"m_Text": ["Back", "Voltar"]},
+    "4072872491738306159": {"m_Text": ["No Stamina cost\nBrings the power of the faun's blade to life using modern technology.\nInside this chocolate box is the name of your destined one. The ancient reign is long gone, but this bizarre tradition still exists.\nCome, find your fate in this box. You have unlimited time.", "Sem custo de resistência\nDá vida ao poder da lâmina do fauno usando tecnologia moderna.\nDentro desta caixa de chocolate está o nome do seu destino. O antigo reinado já se foi, mas essa tradição bizarra ainda existe.\nVenha, encontre seu destino nesta caixa. Você tem tempo ilimitado."]},
+    "4312412804690597483": {"m_Text": ["Back", "Voltar"]},
+    "5840688068216635986": {"m_Text": ["Main", "Início"]},
+    "6672384815802942574": {"m_Text": ["Main", "Início"]},
+    "7431664213584406464": {"m_Text": ["Main", "Início"]},
+    "8188053250065352968": {"m_Text": ["Main", "Início"]},
+    "8273899680307782290": {"m_Text": ["Claimed", "Resgatado"]},
+    "8537304507428937516": {"m_Text": ["Solo Battle", "Batalha Solo"]}
+  }
+}

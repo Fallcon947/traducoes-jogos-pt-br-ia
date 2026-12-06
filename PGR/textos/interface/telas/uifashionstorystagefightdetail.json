@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/749b71ca185add32.uab": {
+    "_nome": "assets/product/ui/prefab/uifashionstorystagefightdetail.prefab",
+    "-8885352703519866710": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-8837302897687439822": {"m_Text": ["Claimed", "Resgatado"]},
+    "-8332913346110183062": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "-7636920787020047811": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-7369634316213153724": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "-7283581764587161918": {"m_Text": ["Solo Battle", "Batalha Solo"]},
+    "-7028138327567677539": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-5885589705368950326": {"m_Text": ["Tips", "Dicas"]},
+    "-4980523279387630397": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "-4218520607725097257": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-4001809269308528883": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "-3665672710005802410": {"m_Text": ["(Attempts: ", "(Tentativas: "]},
+    "-3126090475419695627": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-3093431739164131710": {"m_Text": ["Unlimited", "Ilimitado"]},
+    "-1393452261121050164": {"m_Text": ["Claim Reward", "Resgatar recompensa"]},
+    "-1087697275272333009": {"m_Text": ["Drops", "Gotas"]},
+    "-711881844428904403": {"m_Text": ["1-1 Gray Raven", "1-1 Gray Raven"]},
+    "505723490649279580": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "890527076259269489": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "2326773821258534190": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "2878018947245281169": {"m_Text": ["Solo Battle", "Batalha Solo"]},
+    "3177739154493097448": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "4050843667380915021": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "6528964946733187274": {"m_Text": ["Solo Battle", "Batalha Solo"]},
+    "8196180245611802976": {"m_Text": ["In battle", "Na batalha"]}
+  }
+}

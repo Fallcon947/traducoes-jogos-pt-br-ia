@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/1f034f4d216e275d.uab": {
+    "_nome": "assets/product/ui/prefab/uidormautoeventrewardstip.prefab",
+    "-7106000258630896097": {"m_Text": ["   Mood Up", "   Humor melhor"]},
+    "-4578201648881227877": {"m_Text": ["   Encounter \n   Rewards", "   Encontro \n Recompensas"]},
+    "1248192590739571618": {"m_Text": ["No Member Mood Up", "Nenhum membro está animado"]},
+    "5658741597723826916": {"m_Text": ["No Encounter Rewards", "Recompensas sem encontro"]},
+    "7723811373566493022": {"m_Text": ["Complete Event", "Evento completo"]},
+    "8605825754594053205": {"m_Text": ["Amount: 2\n", "Valor: 2\n"]}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/06b2d736ecd7756f.uab": {
+    "_nome": "assets/product/ui/prefab/uitransfinitehint.prefab",
+    "-9124166989596664044": {"m_Text": ["Leader", "Líder"]},
+    "-7833037003274690900": {"m_Text": ["Leader", "Líder"]},
+    "-7543024457884425040": {"m_Text": ["Battle Duration", "Duração da Batalha"]},
+    "-6851590002029629255": {"m_Text": ["Eliminated", "Eliminado"]},
+    "-6594058601501692147": {"m_Text": ["Complete", "Concluído"]},
+    "-3215813641123336427": {"m_Text": ["Eliminated", "Eliminado"]},
+    "-2016721999198837339": {"m_Text": ["Leader", "Líder"]},
+    "-650622031683902900": {"m_Text": ["Incomplete", "Incompleto"]},
+    "-562952591326434066": {"m_Text": ["You have unsaved battle result. Save now?", "Você tem um resultado de batalha não salvo. Salvar agora?"]},
+    "432780371543905104": {"m_Text": ["Starter", "Inicial"]},
+    "474089898815759304": {"m_Text": ["Extra Requirement", "Requisito Extra"]},
+    "2324118430582587647": {"m_Text": ["Clear within 60s", "Limpar em 60s"]},
+    "2991300342114514227": {"m_Text": ["Abandon", "Abandonar"]},
+    "3280764770711449052": {"m_Text": ["Save", "Salvar"]},
+    "3385381847172575036": {"m_Text": ["Starter", "Inicial"]},
+    "3674747096677695284": {"m_Text": ["Tips", "Dicas"]},
+    "5860938856723153356": {"m_Text": ["Eliminated", "Eliminado"]},
+    "6537048602329772748": {"m_Text": ["Starter", "Inicial"]},
+    "6725494393724782982": {"m_Text": ["Save", "Salvar"]},
+    "8597771391200244786": {"m_Text": ["Abandon", "Abandonar"]}
+  }
+}

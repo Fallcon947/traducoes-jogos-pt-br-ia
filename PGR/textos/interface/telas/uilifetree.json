@@ -1,0 +1,86 @@
+{
+  "prefab:resource/matrix/05482f84c3161e68.uab": {
+    "_nome": "assets/product/ui/prefab/uilifetree/uilifetreecardunlock.prefab",
+    "-7604854225958380581": {"m_Text": ["Go to Phylotree", "Vá para Phylotree"]},
+    "-840452509675112066": {"m_Text": ["Go to Phylotree", "Vá para Phylotree"]},
+    "-136180786733553218": {"m_Text": ["Go to Phylotree", "Vá para Phylotree"]}
+  },
+  "prefab:resource/matrix/0d9c5a910bb12ca4.uab": {
+    "_nome": "assets/product/ui/prefab/uilifetree/uilifetreechapterunlock.prefab",
+    "-6501768498796332886": {"m_Text": ["Go to Chapter", "Vá para o capítulo"]},
+    "-5539775981242522361": {"m_Text": ["Go to Chapter", "Vá para o capítulo"]},
+    "-2287077476310417805": {"m_Text": ["Unlock Phylotree Chapter", "Desbloquear capítulo Phylotree"]},
+    "7393830009584932336": {"m_Text": ["Go to Chapter", "Vá para o capítulo"]}
+  },
+  "prefab:resource/matrix/187da2c9cf292460.uab": {
+    "_nome": "assets/product/ui/prefab/uilifetree/uilifetreetask.prefab",
+    "-8325627558081626036": {"m_Text": ["Back", "Voltar"]},
+    "-7619441442582548472": {"m_Text": ["Main", "Início"]},
+    "-6912380378914810787": {"m_Text": ["Back", "Voltar"]},
+    "-6809763696747435641": {"m_Text": ["Remaining Time: <color=#FFE75EFF> 10 </color>", "Tempo restante: <color=#FFE75EFF> 10 </color>"]},
+    "-6244713966457755510": {"m_Text": ["Claimed", "Resgatado"]},
+    "-1959656017956260131": {"m_Text": ["Claim", "Resgatar"]},
+    "-1576928805360053812": {"m_Text": ["Incomplete", "Incompleto"]},
+    "-1214824579979070927": {"m_Text": ["Main", "Início"]},
+    "-374850889662666749": {"m_Text": ["Back", "Voltar"]},
+    "784881795471438321": {"m_Text": ["Main", "Início"]},
+    "1483492529447199645": {"m_Text": ["Claim", "Resgatar"]},
+    "1674884659324192672": {"m_Text": ["Main", "Início"]},
+    "2407962646997841637": {"m_Text": ["Main", "Início"]},
+    "2704522539865939813": {"m_Text": ["Collection Mission", "Missão de coleta"]},
+    "2985269488740834427": {"m_Text": ["Main", "Início"]},
+    "6090694487768917028": {"m_Text": ["Back", "Voltar"]},
+    "6326581277981070472": {"m_Text": ["Claim", "Resgatar"]},
+    "6507855769403469550": {"m_Text": ["Back", "Voltar"]},
+    "6807584347856917327": {"m_Text": ["GO", "IR"]},
+    "8453928759382859221": {"m_Text": ["Back", "Voltar"]},
+    "8807957196406438742": {"m_Text": ["GO", "IR"]}
+  },
+  "prefab:resource/matrix/27c8b7883fe2a90c.uab": {
+    "_nome": "assets/product/ui/prefab/uilifetree/uilifetreeopen.prefab",
+    "-740417423114102739": {"m_Text": ["Phylotree Dossier", "Dossiê Filotree"]},
+    "3411521471218129320": {"m_Text": ["Analysis complete", "Análise concluída"]}
+  },
+  "prefab:resource/matrix/42e5986cc27798e3.uab": {
+    "_nome": "assets/product/ui/prefab/uilifetree/uilifetreeunlocktype.prefab",
+    "-7539899331872939130": {"m_Text": ["Meet any of the following conditions to unlock", "Atenda a qualquer uma das seguintes condições para desbloquear"]},
+    "-5592976790263835881": {"m_Text": ["Experience this character's story?", "Vivenciar a história deste personagem?"]},
+    "-5033944821033322498": {"m_Text": ["GO", "IR"]},
+    "-3382193883904231280": {"m_Text": ["GO", "IR"]},
+    "-2977006301202619059": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "2110268276337624118": {"m_Text": ["GO", "IR"]}
+  },
+  "prefab:resource/matrix/59d134672b8f8d38.uab": {
+    "_nome": "assets/product/ui/prefab/uilifetree/uilifetreeguide.prefab",
+    "-6523650974957431258": {"m_Text": ["Phylotree Dossier", "Dossiê Filotree"]},
+    "-4125351555471844855": {"m_Text": ["Analyzing...", "Analisando..."]},
+    "-3184808472878874459": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]}
+  },
+  "prefab:resource/matrix/65488d9efe385281.uab": {
+    "_nome": "assets/product/ui/prefab/uilifetree/uilifetreemain.prefab",
+    "-9160917497298352283": {"m_Text": ["Claimed", "Resgatado"]},
+    "-7650361617331822786": {"m_Text": ["Phylotree", "Filoárvore"]},
+    "-4805166587600204845": {"m_Text": ["Main", "Início"]},
+    "-3021995145962767273": {"m_Text": ["Main", "Início"]},
+    "-2050276098824711770": {"m_Text": ["Consciousness Tide", "Maré de Consciência"]},
+    "-1837352768236079226": {"m_Text": ["Back", "Voltar"]},
+    "-1760194392689751126": {"m_Text": ["Main", "Início"]},
+    "-1569222749156172224": {"m_Text": ["Back", "Voltar"]},
+    "1619029603892449767": {"m_Text": ["Back", "Voltar"]},
+    "3699353204286495666": {"m_Text": ["Back", "Voltar"]},
+    "4647189886196518140": {"m_Text": ["Main", "Início"]},
+    "4867954200401665823": {"m_Text": ["Back", "Voltar"]},
+    "6191645369348419116": {"m_Text": ["Consciousness Tide", "Maré de Consciência"]},
+    "6703071098267971952": {"m_Text": ["Phylotree", "Filoárvore"]},
+    "7767177385871611572": {"m_Text": ["Main", "Início"]},
+    "8056899910402775150": {"m_Text": ["Main", "Início"]},
+    "8835915451768945902": {"m_Text": ["Back", "Voltar"]}
+  },
+  "prefab:resource/matrix/752539b5b5c5d3da.uab": {
+    "_nome": "assets/product/ui/prefab/uilifetree/uilifetreeconstellationdetail.prefab",
+    "-8562921113132872542": {"m_Text": ["Full Screen", "Tela cheia"]},
+    "-5633975500293575190": {"m_Text": ["Full Screen", "Tela cheia"]},
+    "-2974484488030625772": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "-401319718815433482": {"m_Text": ["Full Screen", "Tela cheia"]}
+  }
+}

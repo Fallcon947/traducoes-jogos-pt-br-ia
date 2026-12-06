@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/39d44813533a61fb.uab": {
+    "_nome": "assets/product/ui/prefab/uicharactersystemv2p6.prefab",
+    "-8563907144674078525": {"m_Text": ["Back", "Voltar"]},
+    "-6895280932648629416": {"m_Text": ["Back", "Voltar"]},
+    "-6042037157397126057": {"m_Text": ["Back", "Voltar"]},
+    "-5916815709001494757": {"m_Text": ["Main", "Início"]},
+    "-5428900174579738411": {"m_Text": ["Back", "Voltar"]},
+    "605541635030506050": {"m_Text": ["Back", "Voltar"]},
+    "935316433823437184": {"m_Text": ["Back", "Voltar"]},
+    "1046801305473971683": {"m_Text": ["Main", "Início"]},
+    "1749209880659950658": {"m_Text": ["Main", "Início"]},
+    "5699442390017940325": {"m_Text": ["Main", "Início"]},
+    "7096117846438016759": {"m_Text": ["Main", "Início"]},
+    "7810060701667718104": {"m_Text": ["Main", "Início"]}
+  }
+}

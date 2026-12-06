@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/3979bbf855b14cd7.uab": {
+    "_nome": "assets/product/ui/prefab/uipracticecharacterdetail.prefab",
+    "-8986834839610743878": {"m_Text": ["Unlimited", "Ilimitado"]},
+    "-8814264351524929164": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-7825234893164612796": {"m_Text": ["Serum Cost", "Soro Custo"]},
+    "-7198602414613427984": {"m_Text": ["Combat Notice", "Aviso de Combate"]},
+    "-5605571860174901231": {"m_Text": ["(Attempts: ", "(Tentativas: "]},
+    "-5145316102700478634": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "-4906411702200396661": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "-4243865886465525093": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "1072849801938553084": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "1195915981927075313": {"m_Text": ["Extra Hard", "Muito difícil"]},
+    "2377540805326236419": {"m_Text": ["Extra Hard", "Muito difícil"]},
+    "2659938374367052793": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "4655212062758503223": {"m_Text": ["(Attempts: ", "(Tentativas: "]},
+    "5095196236935484102": {"m_Text": ["Extra Hard", "Muito difícil"]},
+    "5176650999734307331": {"m_Text": ["Drops", "Gotas"]},
+    "5731558729136728926": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "5986491020458261642": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "8349481838893926469": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "9068685018914453472": {"m_Text": ["1-1 Gray Raven", "1-1 Gray Raven"]},
+    "9102860063661911518": {"m_Text": ["Claimed", "Resgatado"]},
+    "9199588932962928265": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]}
+  }
+}

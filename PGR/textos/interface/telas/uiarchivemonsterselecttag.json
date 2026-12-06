@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/6ccded0f4a733e2b.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivemonsterselecttag.prefab",
+    "-3850360647689685138": {"m_Text": ["Select Tag", "Selecionar etiqueta"]},
+    "2216234624458058333": {"m_Text": ["Max 3 tags", "Máximo de 3 tags"]},
+    "4801275447970153952": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "6049055662112463047": {"m_Text": ["Submit", "Enviar"]},
+    "6974823525726355597": {"m_Text": ["Submit", "Enviar"]}
+  }
+}

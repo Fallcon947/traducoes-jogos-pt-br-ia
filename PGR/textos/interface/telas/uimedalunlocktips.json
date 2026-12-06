@@ -1,0 +1,7 @@
+{
+  "prefab:resource/matrix/1fa5601b0ed97f89.uab": {
+    "_nome": "assets/product/ui/prefab/uimedalunlocktips.prefab",
+    "-5446979150494870885": {"m_Text": ["[Medal Name]", "[Nome da Medalha]"]},
+    "7485171973688060259": {"m_Text": ["Requirement Met", "Requisito atendido"]}
+  }
+}

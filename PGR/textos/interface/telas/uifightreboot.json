@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/09eb1c5661f0623c.uab": {
+    "_nome": "assets/product/ui/prefab/uifightreboot.prefab",
+    "-8787546856709287586": {"m_Text": ["Reboot", "Reinicializar"]},
+    "-8255080392749056731": {"m_Text": ["Diamond", "Diamante"]},
+    "-8233175011689080228": {"m_Text": ["Switch to other Commandant POV", "Mudar para outro Comandante POV"]},
+    "-8089936111793986704": {"m_Text": ["Cancel", "Cancelar"]},
+    "-7983182246289901894": {"m_Text": ["Reboot will restore all members to full HP and remove all of their debuffs.\nConfirm to reboot?\n\n", "A reinicialização irá restaurar todos os membros para PV completo e remover todos os seus debuffs.\nConfirmar para reiniciar?\n\n"]},
+    "-7185206759943401299": {"m_Text": ["Wait", "Espere"]},
+    "-7132092239821849853": {"m_Text": ["Confirm", "Confirmar"]},
+    "-7104227884571712701": {"m_Text": ["Construct Disconnected", "Constructo Desconectado"]},
+    "-6861459542539786107": {"m_Text": ["Insufficient revives, use", "Revivências insuficientes, use"]},
+    "-6649715535752018809": {"m_Text": ["Degrade", "Degradação"]},
+    "-4707736662313401429": {"m_Text": ["Costs Biomimetic Blood", "Custos Sangue Biomimético"]},
+    "-4274557436108522501": {"m_Text": ["M.I.N.D. Corruption", "M.I.N.D. Corrupção"]},
+    "-2887353592982353599": {"m_Text": ["Reboot", "Reinicializar"]},
+    "-2242322642792502631": {"m_Text": ["Reboot Request", "Solicitação de reinicialização"]},
+    "-2028656125018063541": {"m_Text": ["Owned", "Em posse"]},
+    "-1450404278029819241": {"m_Text": ["Exit Mission", "Sair da missão"]},
+    "-879661881221151658": {"m_Text": ["Support-type Constructs can revive teammates. Wait for your teammate's assistance to continue your fight!\nAre you sure you want to exit? (Return to the battlefield to check the battle progress.)", "O tipo de suporte Constructos pode reviver companheiros de equipe. Aguarde a ajuda do seu companheiro para continuar sua luta!\nTem certeza que deseja sair? (Retorne ao campo de batalha para verificar o progresso da batalha.)"]},
+    "-584019623340498586": {"m_Text": ["Times", "Vezes"]},
+    "136652687125028289": {"m_Text": ["Distress Signal", "Sinal de socorro"]},
+    "843344824061135982": {"m_Text": ["Give up", "Desistir"]},
+    "1401823018724894833": {"m_Text": ["Insufficient revival item. Use instead?", "Item de reavivamento insuficiente. Usar em vez disso?"]},
+    "1979484887529477793": {"m_Text": ["Distress Signal", "Sinal de socorro"]},
+    "2932853088446894083": {"m_Text": ["Awaiting Help", "Aguardando ajuda"]},
+    "5508466391859681289": {"m_Text": ["Cancel", "Cancelar"]},
+    "5966689110088269396": {"m_Text": ["Can Reboot: ", "Pode reiniciar: "]},
+    "6699998875729965440": {"m_Text": ["Current Level", "Nível Atual"]},
+    "6952703435518437293": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

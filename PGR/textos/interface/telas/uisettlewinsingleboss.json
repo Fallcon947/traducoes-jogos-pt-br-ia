@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/9bee06fb76da5d9b.uab": {
+    "_nome": "assets/product/ui/prefab/uisettlewinsingleboss.prefab",
+    "-7177396113422972279": {"m_Text": ["Current Progress", "Progresso Atual"]},
+    "-7164527468252070298": {"m_Text": ["Save Score", "Salvar pontuação"]},
+    "-6882738159711855583": {"m_Text": ["Knight", "Cavaleiro"]},
+    "-6877908098535444336": {"m_Text": ["Remaining Time", "Tempo restante"]},
+    "-4867939888515812660": {"m_Text": ["Progress Tallying", "Registro de progresso"]},
+    "-4650617215218896239": {"m_Text": ["Project", "Projeto"]},
+    "-4520609199512810024": {"m_Text": ["Current Points", "Pontos Atuais"]},
+    "-4250275600662092698": {"m_Text": ["Highest", "Mais alto"]},
+    "-3322128695894361669": {"m_Text": ["Damage dealt to the boss", "Dano causado ao chefe"]},
+    "-2392561796867647782": {"m_Text": ["Current Difficulty", "Dificuldade atual"]},
+    "-1731952555037228839": {"m_Text": ["Progress Obtained", "Progresso obtido"]},
+    "1323480208321977562": {"m_Text": ["Currency Obtained", "Moeda obtida"]},
+    "1652926922601316994": {"m_Text": ["Damage Dealt", "Dano causado"]},
+    "1775367550581737388": {"m_Text": ["Current Boss Total Progress", "Progresso total do chefe atual"]},
+    "2802293799860761372": {"m_Text": ["(Max 99999 obtainable)", "(Máx. 99999 disponíveis)"]},
+    "3123762999793245096": {"m_Text": ["(Max 99999 obtainable)", "(Máx. 99999 disponíveis)"]},
+    "4832181283275738889": {"m_Text": ["Costs character Stamina and challenge attempts", "Custa resistência do personagem e tentativas de desafio"]},
+    "4894492434058789505": {"m_Text": ["Cancel", "Cancelar"]},
+    "5052765987705868210": {"m_Text": ["Progress Obtained", "Progresso obtido"]},
+    "5212083961824044593": {"m_Text": ["Cancel", "Cancelar"]},
+    "5331578183057105577": {"m_Text": ["Currency Obtained", "Moeda obtida"]},
+    "7190809005019898143": {"m_Text": ["Save Score", "Salvar pontuação"]},
+    "7215242508882451939": {"m_Text": ["Progress Obtained", "Progresso obtido"]},
+    "8399184742164666777": {"m_Text": ["(Max 99999 obtainable)", "(Máx. 99999 disponíveis)"]},
+    "8549987964993384891": {"m_Text": ["Clear Time", "Tempo de limpeza"]},
+    "8791657127815035619": {"m_Text": ["Discard current record", "Descartar registro atual"]},
+    "8959898052871808653": {"m_Text": ["Remaining HP", "Restante PV"]},
+    "9022112929233934289": {"m_Text": ["New Record", "Novo recorde"]}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/64d6b5bf82877ac8.uab": {
+    "_nome": "assets/product/ui/prefab/uihomemain.prefab",
+    "-8737534522923320429": {"m_Text": ["Main", "Principal"]},
+    "-7122164254822711139": {"m_Text": ["Main", "Principal"]},
+    "-7060616821928228479": {"m_Text": ["Main", "Principal"]},
+    "-6677925971639150257": {"m_Text": ["Main", "Principal"]},
+    "-5666853452965435088": {"m_Text": ["Back", "Voltar"]},
+    "-5056481861210800460": {"m_Text": ["Back", "Voltar"]},
+    "-4007774927669723242": {"m_Text": ["Back", "Voltar"]},
+    "-3207408873328299060": {"m_Text": ["Main", "Principal"]},
+    "-2314490307358229147": {"m_Text": ["Back", "Voltar"]},
+    "-1679848395473450848": {"m_Text": ["Back", "Voltar"]},
+    "-1536932318832663641": {"m_Text": ["Back", "Voltar"]},
+    "-1188397325731586818": {"m_Text": ["Main", "Principal"]},
+    "-76374084136069848": {"m_Text": ["Back", "Voltar"]},
+    "1780057474193178281": {"m_Text": ["Main", "Principal"]},
+    "3636398800605389815": {"m_Text": ["Main", "Principal"]},
+    "4006776290378579432": {"m_Text": ["Main", "Principal"]},
+    "4156260229438601827": {"m_Text": ["Back", "Voltar"]},
+    "4513165500899177622": {"m_Text": ["Back", "Voltar"]},
+    "4781456864516196533": {"m_Text": ["Back", "Voltar"]},
+    "5901263319680972589": {"m_Text": ["Back", "Voltar"]},
+    "6259835138728079068": {"m_Text": ["Main", "Principal"]},
+    "6449947095748697516": {"m_Text": ["Main", "Principal"]},
+    "6852200591961943006": {"m_Text": ["Main", "Principal"]},
+    "7320297509131690102": {"m_Text": ["Back", "Voltar"]}
+  }
+}

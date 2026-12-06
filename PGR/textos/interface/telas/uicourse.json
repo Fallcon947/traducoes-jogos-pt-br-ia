@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/40f9842350b5aa72.uab": {
+    "_nome": "assets/product/ui/componentprefab/uicourse/gridcoursestage01.prefab",
+    "2064342157688837031": {"m_Text": ["Extended Training Characters", "Personagens de Treinamento Estendido"]},
+    "3174646801822830383": {"m_Text": ["Extended Training Characters", "Personagens de Treinamento Estendido"]}
+  },
+  "prefab:resource/matrix/e7e26626376d93ad.uab": {
+    "_nome": "assets/product/ui/componentprefab/uicourse/gridcoursestage02.prefab",
+    "-8542415777424442649": {"m_Text": ["Extended Training Characters", "Personagens de Treinamento Estendido"]},
+    "-2955739247244124675": {"m_Text": ["Extended Training Characters", "Personagens de Treinamento Estendido"]}
+  }
+}

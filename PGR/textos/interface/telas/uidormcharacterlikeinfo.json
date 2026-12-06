@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/48783e79c75e87cc.uab": {
+    "_nome": "assets/product/ui/prefab/uidormcharacterlikeinfo.prefab",
+    "-6180930644688420499": {"m_Text": ["Decor Preference", "Preferência de decoração"]},
+    "-5530710482694503894": {"m_Text": ["Requirements", "Requisitos"]},
+    "-1616992488731914768": {"m_Text": ["Total >10000", "Total >10.000"]},
+    "1157456112701621392": {"m_Text": ["Stamina Recovery <color=#0E70BDFF>+2.5/h</color>", "Recuperação de resistência <color=#0E70BDFF>+2,5/h</color>"]},
+    "3152605996790792237": {"m_Text": ["Mood Recovery <color=#0E70BDFF>+2.5/h</color>", "Recuperação do humor <color=#0E70BDFF>+2,5/h</color>"]},
+    "3297239858765695628": {"m_Text": ["Current", "Atual"]},
+    "4640715938299137283": {"m_Text": ["Total >10000", "Total >10.000"]},
+    "8002898194057346882": {"m_Text": ["Total >=10000", "Total >=10000"]},
+    "8781162707709113827": {"m_Text": ["Total >10000", "Total >10.000"]}
+  }
+}

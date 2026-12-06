@@ -1,0 +1,43 @@
+{
+  "prefab:resource/matrix/079ece773f61c5a1.uab": {
+    "_nome": "assets/product/ui/componentprefab/uimetafoldergame/uimetafoldergamepassword.prefab",
+    "-7167188464286059081": {"m_Text": ["Enter Password", "Digite a senha"]},
+    "-4435330225810990085": {"m_Text": ["Confirm", "Confirmar"]},
+    "-4254616680466545515": {"m_Text": ["Whoa, whoa, whoa, delete that and it's gone for good!", "Opa, opa, opa, se apagar isso, some para sempre!"]},
+    "-3345258566688846369": {"m_Text": ["Send to USB Drive", "Enviar para o pendrive"]},
+    "-3092675923084901863": {"m_Text": ["Confirm", "Confirmar"]},
+    "-3048031818611551550": {"m_Text": ["Cancel", "Cancelar"]},
+    "-1734415589078380927": {"m_Text": ["Confirm", "Confirmar"]},
+    "-1436599742865400971": {"m_Text": ["Confirm", "Confirmar"]},
+    "-204003086548764454": {"m_Text": ["Send to USB Drive", "Enviar para o pendrive"]},
+    "3923763060283998599": {"m_Text": ["Cancel", "Cancelar"]},
+    "4431108120712799789": {"m_Text": ["Delete BETA.txt?", "Excluir BETA.txt?"]},
+    "6524948990883999125": {"m_Text": ["Tips", "Dicas"]},
+    "9217051464366178093": {"m_Text": ["Tips", "Dicas"]}
+  },
+  "prefab:resource/matrix/9ba7884d141b1bde.uab": {
+    "_nome": "assets/product/ui/prefab/uimetafoldergame/uimetafoldergamedeletetips.prefab",
+    "-6464304371471135983": {"m_Text": ["Deleted: Notes.txt", "Excluído: Notes.txt"]}
+  },
+  "prefab:resource/matrix/ba88ff350e8aa80b.uab": {
+    "_nome": "assets/product/ui/prefab/uimetafoldergame/uimetafoldergamecompletedtips.prefab",
+    "-8236364924177395501": {"m_Text": ["File Retrieved", "Arquivo recuperado"]},
+    "-6911162330157064434": {"m_Text": ["Main", "Principal"]},
+    "-5091478480120253476": {"m_Text": ["Main", "Principal"]},
+    "-4211183436194222959": {"m_Text": ["Tap anywhere to exit", "Toque em qualquer lugar para sair"]},
+    "-4153693441123778886": {"m_Text": ["USB Drive", "Pen drive"]},
+    "-4108094550229341573": {"m_Text": ["Back", "Voltar"]},
+    "-2665150924510419295": {"m_Text": ["Main", "Principal"]},
+    "455374167838163502": {"m_Text": ["Back", "Voltar"]},
+    "504968313032422149": {"m_Text": ["USB Drive", "Pen drive"]},
+    "1776621319189183950": {"m_Text": ["Mission Goal", "Objetivo da Missão"]},
+    "3218640009633168228": {"m_Text": ["Main", "Principal"]},
+    "3778479805728191668": {"m_Text": ["USB Drive", "Pen drive"]},
+    "4558472553355299154": {"m_Text": ["Back", "Voltar"]},
+    "5796347365398830182": {"m_Text": ["Back", "Voltar"]},
+    "7626992763207451932": {"m_Text": ["Back", "Voltar"]},
+    "8674269752454114649": {"m_Text": ["Back", "Voltar"]},
+    "9061013203333843411": {"m_Text": ["Main", "Principal"]},
+    "9126915909983719293": {"m_Text": ["Main", "Principal"]}
+  }
+}

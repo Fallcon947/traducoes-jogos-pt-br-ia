@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/74261b1a029f8135.uab": {
+    "_nome": "assets/product/ui/prefab/uipickflipdialog.prefab",
+    "-7767585356888811780": {"m_Text": ["Add a new reward configuration pop-up where you can include texts.", "Adicione um novo pop-up de configuração de recompensa onde seja possível incluir textos."]},
+    "-7197343855760274091": {"m_Text": ["Cancel", "Cancelar"]},
+    "-5388768615897632214": {"m_Text": ["Select rewards.", "Selecione recompensas."]},
+    "-4032268656165500172": {"m_Text": ["Confirm", "Confirmar"]},
+    "-2292953939263432241": {"m_Text": ["Cancel", "Cancelar"]},
+    "-1266226493599726483": {"m_Text": ["Owned", "Possuído"]},
+    "-1203461405759144816": {"m_Text": ["Cancel", "Cancelar"]},
+    "-210467084764105423": {"m_Text": ["No eligible Memories.", "Nenhuma Memória elegível."]},
+    "1465669950358680486": {"m_Text": ["Tips", "Dicas"]},
+    "1577308521166267766": {"m_Text": ["Confirm", "Confirmar"]},
+    "1716088970261425149": {"m_Text": ["Cancel", "Cancelar"]},
+    "2702449294252955206": {"m_Text": ["Confirm", "Confirmar"]},
+    "2939226058819596160": {"m_Text": ["The following rewards will be added to the reward pool. They cannot be changed once confirmed. Proceed?", "As seguintes recompensas serão adicionadas ao conjunto de recompensas. Eles não podem ser alterados depois de confirmados. Continuar?"]},
+    "3431293901015516015": {"m_Text": ["Common 01", "Comum 01"]},
+    "3658182109064098155": {"m_Text": ["Owned", "Possuído"]},
+    "4939263178655439618": {"m_Text": ["Cancel", "Cancelar"]},
+    "5974393342113018492": {"m_Text": ["Obtained", "Obtido"]},
+    "6097302674447544087": {"m_Text": ["Confirm", "Confirmar"]},
+    "6125782291358298536": {"m_Text": ["Stock: 88888", "Estoque: 88888"]}
+  }
+}

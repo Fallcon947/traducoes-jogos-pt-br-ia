@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/8f6a42666bb73dd2.uab": {
+    "_nome": "assets/product/ui/prefab/uiguilddonation.prefab",
+    "-7100872970926707386": {"m_Text": ["Lucia's Gift", "Presente de Lucia"]},
+    "-6976532041325547046": {"m_Text": ["Requested by: <color=#0f70bc>Commandant 123456</color>", "Solicitado por: <color=#0f70bc>Comandante 123456</color>"]},
+    "-5654289614836834945": {"m_Text": ["Back", "Voltar"]},
+    "-5279326912284139696": {"m_Text": ["Main", "Início"]},
+    "-4066895692609040215": {"m_Text": ["Main", "Início"]},
+    "-2672086197422933503": {"m_Text": ["Wishes Left Today", "Desejos restantes hoje"]},
+    "-1586360623578215953": {"m_Text": ["Main", "Início"]},
+    "-1410949600771403204": {"m_Text": ["Owned: <color=#0f70bc>3</color>", "Propriedade: <color=#0f70bc>3</color>"]},
+    "-1166491790615900635": {"m_Text": ["Main", "Início"]},
+    "-832448678937688523": {"m_Text": ["Main", "Início"]},
+    "508640135830641225": {"m_Text": ["Back", "Voltar"]},
+    "805439803031408708": {"m_Text": ["Go", "Ir"]},
+    "912183118549244264": {"m_Text": ["Go", "Ir"]},
+    "1819741373022336308": {"m_Text": ["Send Wishes", "Enviar desejos"]},
+    "4195529470213165166": {"m_Text": ["Donated", "Doado"]},
+    "4365366699372382933": {"m_Text": ["Send Wishes", "Enviar desejos"]},
+    "5557041334851439482": {"m_Text": ["Send Wishes", "Enviar desejos"]},
+    "6041563660375528891": {"m_Text": ["Position: Leader", "Cargo: Líder"]},
+    "6256830943902960653": {"m_Text": ["Back", "Voltar"]},
+    "6956895945430926950": {"m_Text": ["Back", "Voltar"]},
+    "7050740869026684229": {"m_Text": ["Back", "Voltar"]},
+    "7344685156954587302": {"m_Text": ["Main", "Início"]},
+    "7860698889840557180": {"m_Text": ["No Wish sent", "Nenhum desejo enviado"]},
+    "8309066044836059609": {"m_Text": ["Back", "Voltar"]}
+  }
+}

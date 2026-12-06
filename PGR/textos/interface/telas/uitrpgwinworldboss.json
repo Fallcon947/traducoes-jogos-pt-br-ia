@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/710627c8b4446d84.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgwinworldboss.prefab",
+    "-6725898017843603645": {"m_Text": ["Obtain Reward", "Obter recompensa"]},
+    "-3617975441556549095": {"m_Text": ["Project", "Projeto"]},
+    "-3196308892862903709": {"m_Text": ["Clear Time", "Tempo de limpeza"]},
+    "-848946180376758087": {"m_Text": ["Exit", "Sair"]},
+    "-424101993112445111": {"m_Text": ["Amount: 26894", "Valor: 26894"]},
+    "464215944041503140": {"m_Text": ["Progress Tallying", "Registro de progresso"]},
+    "2532609382532950336": {"m_Text": ["23rd Row", "23ª linha"]},
+    "3098966906907935315": {"m_Text": ["Current Area", "Área Atual"]},
+    "3229053331042112129": {"m_Text": ["Damage dealt to the boss", "Dano causado ao chefe"]},
+    "4112163470725009888": {"m_Text": ["Opening Chapter", "Capítulo de abertura"]},
+    "4754528469192002868": {"m_Text": ["Knight", "Cavaleiro"]}
+  }
+}

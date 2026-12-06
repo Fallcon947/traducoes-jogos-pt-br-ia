@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/2545f50494d9c71a.uab": {
+    "_nome": "assets/product/ui/prefab/uiactivitybranchreward.prefab",
+    "-606190232139597489": {"m_Text": ["Event Drops Overview", "Visão geral dos lançamentos de eventos"]},
+    "4140902349138136587": {"m_Text": ["Current Grade", "Nota Atual"]},
+    "5598814530259814157": {"m_Text": ["Beacon of Dawn", "Farol do Amanhecer"]},
+    "6130642816692696048": {"m_Text": ["(Does not change during event\n)", "(Não muda durante o evento\n)"]},
+    "7920714188238758083": {"m_Text": ["Level 40-55", "Nível 40-55"]}
+  }
+}

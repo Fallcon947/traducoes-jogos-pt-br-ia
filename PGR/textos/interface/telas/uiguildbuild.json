@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/96907e8a0ab2d0b1.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildbuild.prefab",
+    "-7787672718639537022": {"m_Text": ["Confirm", "Confirmar"]},
+    "-7215567609718773271": {"m_Text": ["Cancel", "Cancelar"]},
+    "-6255405005697374966": {"m_Text": ["Unobtained", "Não obtido"]},
+    "-6163702243272542085": {"m_Text": ["Select Portrait", "Selecione Retrato"]},
+    "-5347678197986958389": {"m_Text": ["Cancel", "Cancelar"]},
+    "-4412534008429639175": {"m_Text": ["Swap", "Trocar"]},
+    "-4187502485251595838": {"m_Text": ["Gray Raven Leader Memorial Portrait Calm", "Gray Raven Retrato Memorial do Líder Calmo"]},
+    "-3918881396724936910": {"m_Text": ["Command Bureau Name                                    1-16 chars ", "Nome do Bureau de Comando 1-16 caracteres "]},
+    "-3722523983352804858": {"m_Text": ["Command Bureau Announcement               ", "Anúncio do Gabinete de Comando               "]},
+    "-3008220677015160277": {"m_Text": ["Lucia: Lotus", "Lucia: Lótus"]},
+    "-2243720496456993704": {"m_Text": ["Cancel", "Cancelar"]},
+    "-1949099194042590095": {"m_Text": ["Create", "Criar"]},
+    "-1476119386751999775": {"m_Text": ["In Use\n", "Em uso\n"]},
+    "-1118605997271269017": {"m_Text": ["Post Announcement\n\n\n\n\n                                                                         \n                                                             Max 100 characters", "Anúncio da postagem\n\n\n\n\n \n Máximo de 100 caracteres"]},
+    "250743313748870700": {"m_Text": ["In Use", "Em uso"]},
+    "450721552316766575": {"m_Text": ["Cancel", "Cancelar"]},
+    "1451750992443486252": {"m_Text": ["Gray Raven Leader Memorial Portrait", "Gray Raven Retrato Memorial do Líder"]},
+    "3298287927258543060": {"m_Text": ["Command Bureau Name", "Nome do Gabinete de Comando"]},
+    "4081942135617432717": {"m_Text": ["Unlock Requirements", "Requisitos para desbloquear"]},
+    "4219984512214287748": {"m_Text": ["Confirm", "Confirmar"]},
+    "4545520842671479309": {"m_Text": ["Swap", "Trocar"]},
+    "5572808764450125436": {"m_Text": ["Gray Raven Leader Memorial Portrait GR", "Gray Raven Retrato Memorial do Líder GR"]},
+    "6178575366557571792": {"m_Text": ["Please avoid using sensitive words, otherwise the Command Bureau might be disbanded forcibly.", "Por favor, evite usar palavras sensíveis, caso contrário o Departamento de Comando poderá ser dissolvido à força."]},
+    "6923411108316288696": {"m_Text": ["Select Portrait", "Selecione Retrato"]}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/e4fba48504d1e5c1.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggernpccustom.prefab",
+    "-8423337060005767251": {"m_Text": ["Dodge Energy Auto-regen asdafsag", "Regeneração automática de energia de esquiva asdafsag"]},
+    "-8326926313170460579": {"m_Text": ["NPC Attack Interval", "Intervalo de Ataque do NPC"]},
+    "-7985862463854026378": {"m_Text": ["NPC Status", "Status do NPC"]},
+    "-6455512196765934290": {"m_Text": ["Set\n\n", "Definir\n\n"]},
+    "-6068178817807161706": {"m_Text": ["Use skill ID periodical loop attack when it's not 0", "Use ataque de loop periódico de ID de habilidade quando não for 0"]},
+    "-4245083084314875963": {"m_Text": ["CreateNpc\n", "CriarNpc\n"]},
+    "-4175999593807945541": {"m_Text": ["NPC Formation", "Formação de NPCs"]},
+    "-4086541581594358888": {"m_Text": ["NPC Skill ID", "ID de habilidade do NPC"]},
+    "-3732584674748368456": {"m_Text": ["Open", "Abrir"]},
+    "-2644386829693801385": {"m_Text": ["ATK Max", "ATQ Máx."]},
+    "851992596460609294": {"m_Text": ["NPC Module ID", "ID do Módulo NPC"]},
+    "2312633119683437620": {"m_Text": ["Dying", "Morrendo"]},
+    "2401991670783694031": {"m_Text": ["Level", "Nível"]},
+    "2586695045376469574": {"m_Text": ["Optional", "Opcional"]},
+    "2822095768007455078": {"m_Text": ["Custom NPC", "NPC personalizado"]},
+    "4250803433415022818": {"m_Text": ["Not searched by faction 1 decision tree", "Não pesquisado pela árvore de decisão da facção 1"]},
+    "5742217623636488582": {"m_Text": ["Remove\n", "Remover\n"]},
+    "6561681808816157349": {"m_Text": ["Set\n\n", "Definir\n\n"]},
+    "6706579944048998928": {"m_Text": ["Asdf", "Asdf"]},
+    "7060580174476725352": {"m_Text": ["Buff Time", "Tempo de bônus"]}
+  }
+}

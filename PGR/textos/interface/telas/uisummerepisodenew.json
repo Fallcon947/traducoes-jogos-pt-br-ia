@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/097b6598b0ebdfe3.uab": {
+    "_nome": "assets/product/ui/prefab/uisummerepisodenew.prefab",
+    "-8896174492770530639": {"m_Text": ["(App storage permission must be activated)", "(A permissão de armazenamento do aplicativo deve estar ativada)"]},
+    "-8144748327678796295": {"m_Text": ["Event\nMission", "Evento\nMissão"]},
+    "-7973330359715333663": {"m_Text": ["Random maps will be used in matchmaking", "Mapas aleatórios serão usados no matchmaking"]},
+    "-7677499878516118119": {"m_Text": ["Main", "Início"]},
+    "-6558162447361981882": {"m_Text": ["Auto-save", "Salvar automaticamente"]},
+    "-6205548071054075664": {"m_Text": ["Auto-save", "Salvar automaticamente"]},
+    "-5934411478075893525": {"m_Text": ["Back", "Voltar"]},
+    "-4620911155150097181": {"m_Text": ["Back", "Voltar"]},
+    "-4061509749520259252": {"m_Text": ["Main", "Início"]},
+    "-3969404743174346467": {"m_Text": ["Back", "Voltar"]},
+    "-3882096689642409604": {"m_Text": ["Back", "Voltar"]},
+    "-3850261682178439733": {"m_Text": ["Main", "Início"]},
+    "-3302866605604989818": {"m_Text": ["Main", "Início"]},
+    "-2181935137479352607": {"m_Text": ["Back", "Voltar"]},
+    "128672887693230619": {"m_Text": ["Main", "Início"]},
+    "2339715643707834490": {"m_Text": ["Back", "Voltar"]},
+    "2513857164670905818": {"m_Text": ["Event\nMission", "Evento\nMissão"]},
+    "2884958865962115060": {"m_Text": ["Cooperation Mode", "Modo de Cooperação"]},
+    "3905055467054011598": {"m_Text": ["Winding Path", "Caminho sinuoso"]},
+    "4069265945554219200": {"m_Text": ["Cooperation Mode", "Modo de Cooperação"]},
+    "4166648231921403449": {"m_Text": ["(Players cannot attack each other)", "(Os jogadores não podem atacar uns aos outros)"]},
+    "5314229687210983879": {"m_Text": ["(Players cannot attack each other)", "(Os jogadores não podem atacar uns aos outros)"]},
+    "7001616936339813629": {"m_Text": ["Main", "Início"]},
+    "8003410867786634418": {"m_Text": ["(App storage permission must be activated)", "(A permissão de armazenamento do aplicativo deve estar ativada)"]},
+    "9112689322349433420": {"m_Text": ["30 Days", "30 dias"]}
+  }
+}

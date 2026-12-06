@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/24311ca80dc1bc7d.uab": {
+    "_nome": "assets/product/ui/prefab/uigamenotice.prefab",
+    "-7997751394873766240": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "-7584572292721631525": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "-7509364195463594151": {"m_Text": ["News", "Notícias"]},
+    "-5100105915762129526": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "-4151416611767328945": {"m_Text": ["New Chara", "Nova Chara"]},
+    "-4008956734373869862": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "-3985990320197751860": {"m_Text": ["New Chara", "Nova Chara"]},
+    "-2383395065622302829": {"m_Text": ["Event Title", "Título do Evento"]},
+    "-1824725264090025860": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "-1703029846159791689": {"m_Text": ["Event Title", "Título do Evento"]},
+    "-1377824636731649605": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "-1370427650134913421": {"m_Text": ["Event Info", "Informações do evento"]},
+    "-1298037386557311828": {"m_Text": ["Loading", "Carregando"]},
+    "-1285840548555148938": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "-654977052642694831": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "-42813487943159536": {"m_Text": ["New Chara", "Nova Chara"]},
+    "460083551886813665": {"m_Text": ["Tag", "Etiqueta"]},
+    "490422012602636221": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "982921817932418182": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "1411336725957663275": {"m_Text": ["Tag", "Etiqueta"]},
+    "2604733156314401430": {"m_Text": ["Event Title", "Título do Evento"]},
+    "4359910556722470365": {"m_Text": ["Event Info 1", "Informações do Evento 1"]},
+    "4817048023412123043": {"m_Text": ["Event Title", "Título do Evento"]},
+    "5218061013557962115": {"m_Text": ["Event Title", "Título do Evento"]}
+  }
+}

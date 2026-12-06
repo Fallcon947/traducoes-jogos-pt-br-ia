@@ -1,0 +1,22 @@
+{
+  "prefab:resource/matrix/f005824cdc195ae8.uab": {
+    "_nome": "assets/product/ui/prefab/uiachievementmedal.prefab",
+    "-7453339517464561646": {"m_Text": ["Feature is not available yet", "O recurso ainda não está disponível"]},
+    "-7381393596615529728": {"m_Text": ["Main", "Início"]},
+    "-4284213245116918974": {"m_Text": ["Back", "Voltar"]},
+    "-4219326850756289319": {"m_Text": ["Main", "Início"]},
+    "-2144155915102871955": {"m_Text": ["Back", "Voltar"]},
+    "-596117716458484918": {"m_Text": ["Main", "Início"]},
+    "-358465572734819803": {"m_Text": ["Equipped", "Equipado"]},
+    "522531596584459315": {"m_Text": ["Back", "Voltar"]},
+    "1296396409990506337": {"m_Text": ["Ace Squad", "Esquadrão Ás"]},
+    "1598435727129835414": {"m_Text": ["Back", "Voltar"]},
+    "2234767810917066928": {"m_Text": ["Main", "Início"]},
+    "2583842722130672976": {"m_Text": ["Main", "Início"]},
+    "3627351342058315222": {"m_Text": ["Back", "Voltar"]},
+    "4409561161432170638": {"m_Text": ["Collectible obtained", "Colecionável obtido"]},
+    "4483711063005768432": {"m_Text": ["Back", "Voltar"]},
+    "5416192415233938576": {"m_Text": ["Main", "Início"]},
+    "9059120773857081767": {"m_Text": ["Medal", "Medalha"]}
+  }
+}

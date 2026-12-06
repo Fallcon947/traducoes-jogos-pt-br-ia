@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/47e5b18dec68ec20.uab": {
+    "_nome": "assets/product/ui/prefab/uicollectionwallsetting.prefab",
+    "-8760580583724641447": {"m_Text": ["Save", "Salvar"]},
+    "-8472199282755137398": {"m_Text": ["Main", "Início"]},
+    "-7725427690654894114": {"m_Text": ["Main", "Início"]},
+    "-7270213318152378951": {"m_Text": ["Back", "Voltar"]},
+    "-4676138654489095123": {"m_Text": ["Preview", "Visualização"]},
+    "-4068929160279773667": {"m_Text": ["Back", "Voltar"]},
+    "-3620222563899804294": {"m_Text": ["Display Settings", "Configurações de exibição"]},
+    "-2913111644486144383": {"m_Text": ["External Display", "Display externo"]},
+    "-2392726985863575973": {"m_Text": ["Collection Wall 1", "Parede da Coleção 1"]},
+    "-2233849052428279411": {"m_Text": ["Back", "Voltar"]},
+    "-2064212310528945814": {"m_Text": ["Display Settings", "Configurações de exibição"]},
+    "-388657688866523975": {"m_Text": ["Back", "Voltar"]},
+    "-366518228905689825": {"m_Text": ["Preview", "Visualização"]},
+    "587803506362234872": {"m_Text": ["Back", "Voltar"]},
+    "792191146366625872": {"m_Text": ["Main", "Início"]},
+    "2990226022351750014": {"m_Text": ["Back", "Voltar"]},
+    "5864156378213452429": {"m_Text": ["Main", "Início"]},
+    "6432403843778084402": {"m_Text": ["Claim", "Resgatar"]},
+    "6611624923938940786": {"m_Text": ["Main", "Início"]},
+    "6919612080567674375": {"m_Text": ["Main", "Início"]},
+    "8083032431270763651": {"m_Text": ["Save", "Salvar"]},
+    "8142351880967884027": {"m_Text": ["External Display", "Display externo"]},
+    "8931478240069644703": {"m_Text": ["No Collection", "Sem coleta"]}
+  }
+}

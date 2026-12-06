@@ -1,0 +1,7 @@
+{
+  "prefab:resource/matrix/7bf9dcd2f3d76021.uab": {
+    "_nome": "assets/product/ui/componentprefab/panelstagefight/panelstagefightcontrolex.prefab",
+    "-5013916545534735812": {"m_Text": ["Dangerous", "Perigoso"]},
+    "8179693391626265555": {"m_Text": ["Cautious", "Cauteloso"]}
+  }
+}

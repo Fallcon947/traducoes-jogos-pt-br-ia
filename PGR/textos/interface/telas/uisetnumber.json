@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/c5cb803439223f9f.uab": {
+    "_nome": "assets/product/ui/prefab/uisetnumber.prefab",
+    "-6758572103809884494": {"m_Text": ["Enter the value", "Insira o valor"]},
+    "-6688093002423012182": {"m_Text": ["Nickname", "Apelido"]},
+    "-5364836439298947525": {"m_Text": ["Enter the new value", "Insira o novo valor"]},
+    "-1897467833621792386": {"m_Text": ["Confirm", "Confirmar"]},
+    "574996175878481834": {"m_Text": ["Cancel", "Cancelar"]},
+    "1087240514413713593": {"m_Text": ["Cancel", "Cancelar"]},
+    "9127145067490523516": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

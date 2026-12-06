@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/d3c7db2a0e04d52d.uab": {
+    "_nome": "assets/product/ui/prefab/uidormbagrecycle.prefab",
+    "4609568251913273679": {"m_Text": ["Recycle Reward", "Recompensa de reciclagem"]},
+    "7306147829858598461": {"m_Text": ["Amount: 2\n", "Valor: 2\n"]},
+    "9120653481753580007": {"m_Text": ["Recycled Decor", "Decoração reciclada"]}
+  }
+}

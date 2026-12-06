@@ -1,0 +1,29 @@
+{
+  "assets/temp/bytes/client/dlchunt/character/skill/dlchuntskillupgradedes.tab.bytes": {
+    "1": {"TypeDes": ["Red Orb", "Orbe Vermelho"]},
+    "2": {"TypeDes": ["Yellow Orb", "Orbe Amarelo"]},
+    "3": {"TypeDes": ["Blue Orb", "Orbe Azul"]},
+    "4": {"TypeDes": ["Basic Attack", "Ataque Básico"]},
+    "5": {"TypeDes": ["Core Passive", "Núcleo Passivo"]},
+    "6": {"TypeDes": ["Hunt Basic Attack", "Caça Ataque Básico"]},
+    "7": {"TypeDes": ["Hunt Ping", "Ping de caça"]},
+    "8": {"TypeDes": ["Hunt Termination", "Encerramento da caça"]},
+    "9": {"TypeDes": ["Red Orb", "Orbe Vermelho"]},
+    "10": {"TypeDes": ["Yellow Orb", "Orbe Amarelo"]},
+    "11": {"TypeDes": ["Blue Orb", "Orbe Azul"]},
+    "12": {"TypeDes": ["Basic Attack", "Ataque Básico"]},
+    "13": {"TypeDes": ["Core Passive", "Núcleo Passivo"]},
+    "14": {"TypeDes": ["Hunt Basic Attack", "Caça Ataque Básico"]},
+    "15": {"TypeDes": ["Hunt Ping", "Ping de caça"]},
+    "16": {"TypeDes": ["Hunt Passive", "Caça passiva"]},
+    "17": {"TypeDes": ["Hunt Termination", "Encerramento da caça"]},
+    "18": {"TypeDes": ["Red Orb", "Orbe Vermelho"]},
+    "19": {"TypeDes": ["Yellow Orb", "Orbe Amarelo"]},
+    "20": {"TypeDes": ["Blue Orb", "Orbe Azul"]},
+    "21": {"TypeDes": ["Basic Attack", "Ataque Básico"]},
+    "22": {"TypeDes": ["Core Passive", "Núcleo Passivo"]},
+    "23": {"TypeDes": ["Hunt Basic Attack", "Caça Ataque Básico"]},
+    "24": {"TypeDes": ["Hunt Ping", "Ping de caça"]},
+    "25": {"TypeDes": ["Hunt Termination", "Encerramento da caça"]}
+  }
+}

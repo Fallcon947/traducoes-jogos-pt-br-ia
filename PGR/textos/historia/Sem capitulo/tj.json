@@ -1,0 +1,57 @@
+{
+  "assets/temp/bytes/client/movie/movies/movietj00101ba.tab.bytes": {
+    "4": {"_quem": "α", "_tipo": "301", "Params[2]": ["I didn't think you're the type to like to collect weapons like katanas.", "Não imaginei que você fosse do tipo que coleciona armas como katanas."]},
+    "5": {"_quem": "α", "_tipo": "301", "Params[2]": ["The cracking sound when they're wielded and the metallic roar of when attacking with them are so pleasing to the ear. It's something that other types of weapons can never do.", "O estalo quando são empunhadas e o rugido metálico quando se ataca com elas são tão agradáveis aos ouvidos. É algo que nenhum outro tipo de arma consegue."]},
+    "7": {"_quem": "α", "_tipo": "301", "Params[2]": ["Uh-huh. By the look on your face you should learn this feeling from experience.", "Aham. Pela sua cara, você devia aprender essa sensação na prática."]},
+    "8": {"_quem": "α", "_tipo": "301", "Params[2]": ["Well, let's take this opportunity to trade a few blows and let me see if your strength has grown.", "Bom, vamos aproveitar a oportunidade para trocar alguns golpes e ver se sua força aumentou."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movietj00201ba.tab.bytes": {
+    "4": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It's all done now. Thank you, Commandant, for sorting out these Levi-Guns with me.", "Pronto, terminamos. Obrigada, Comandante, por organizar estas Levi-Guns comigo."]},
+    "6": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Oh, leave little things like these to Liv. Go rest, Commandant.", "Ah, deixe essas coisinhas com a Liv. Vá descansar, Comandante."]},
+    "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Collecting them is hard enough after all. The rest is my job, and I shouldn't trouble Commandant.", "Coletá-las já é difícil o bastante, afinal. O resto é trabalho meu, e não devo incomodar o Comandante."]},
+    "9": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Although Commandant can... with me... I'm so happy...", "Embora o Comandante possa... comigo... Estou tão feliz..."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movietj00301ba.tab.bytes": {
+    "4": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Load, aim, fire. Guns have always been this simple and practical.", "Carregar, mirar, atirar. As armas de fogo sempre foram simples e práticas assim."]},
+    "5": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["The guns you have on display makes me think you feel the same way too.", "As armas que você tem em exposição me fazem pensar que você pensa o mesmo."]},
+    "7": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["...Thanks for your hard work. If you have any problems with guns, you can come to me to have them fixed anytime.", "...Obrigado pelo esforço. Se tiver qualquer problema com armas, pode me procurar para consertá-las a qualquer hora."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movietj00401ba.tab.bytes": {
+    "4": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["It's surprising that Commandant has collected so many bows.", "É surpreendente que o Comandante tenha colecionado tantos arcos."]},
+    "5": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["No, it's nothing. I just didn't expect that you would be interested in bowmanship too, Commandant.", "Não, não é nada. Só não esperava que você também se interessasse por arco e flecha, Comandante."]},
+    "7": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["I can practice with you after work, if you don't mind.", "Posso treinar com você depois do expediente, se não se importar."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movietj00501ba.tab.bytes": {
+    "4": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Careful. Are you alright, Commandant?", "Cuidado. Tudo bem, Comandante?"]},
+    "5": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["It's a rare to see so many greatswords together at once, so I accidentally picked them up one by one and tried them up after coming to you.", "É raro ver tantas espadas grandes juntas, então, depois de vir te ver, acabei pegando uma por uma para experimentar."]},
+    "7": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Ah, I almost forgot. This is the item the leader asked me to hand to you...", "Ah, quase esqueci. Este é o item que o líder me pediu para te entregar..."]},
+    "8": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Huh? Where did I put the things I brought?", "Hã? Onde eu coloquei as coisas que trouxe?"]}
+  },
+  "assets/temp/bytes/client/movie/movies/movietj00601ba.tab.bytes": {
+    "5": {"_quem": "", "_tipo": "301", "Params[2]": ["Buzz— (Saw roaring)", "Zzzzz— (Serra rugindo)"]},
+    "6": {"_quem": "", "_tipo": "301", "Params[2]": ["BOOM BOOM BOOM—", "BUM BUM BUM—"]},
+    "8": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Found you! It's fun to play hide-and-seek with you, Commandant.", "Achei você! É divertido brincar de esconde-esconde com você, Comandante."]},
+    "9": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["It would've taken me a lot longer to find you if you didn't have so many saws.", "Eu teria levado muito mais tempo para te achar se você não tivesse tantas serras."]},
+    "10": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Hehe, you can also praise Nanami for coming up with the great idea to open up the road with saws.", "Hehe, pode elogiar a Nanami pela ótima ideia de abrir caminho com as serras."]},
+    "11": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Okay, next is your turn to look for me!", "Certo, agora é sua vez de me procurar!"]}
+  },
+  "assets/temp/bytes/client/movie/movies/movietj00701ba.tab.bytes": {
+    "4": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["So many rockets in one place... You're really something.", "Tantos foguetes num só lugar... Você é mesmo uma figura."]},
+    "5": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Come on, let's move them out together and test if the firepower decreased!", "Vem, vamos tirar eles daqui juntos e testar se o poder de fogo diminuiu!"]},
+    "7": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["It's just an explosion site. I'm not excited!", "É só um campo de explosões. Não estou empolgada!"]},
+    "8": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Hmph, but since you're working so hard to collect them, I'll compliment you.", "Hmpf, mas, já que você se esforçou tanto para colecioná-los, vou te elogiar."]},
+    "9": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["N-not bad.", "N-nada mal."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movietj00801ba.tab.bytes": {
+    "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Hardness... Good. Durability test... Pass. Heat resistance test... Pass. Done. Testing complete for this dagger.", "Dureza... Boa. Teste de durabilidade... Aprovado. Teste de resistência ao calor... Aprovado. Pronto. Teste desta adaga concluído."]},
+    "5": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Here you are! Seeing as you've collected so many daggers, it must be tough to maintain them.", "Aqui está! Já que você colecionou tantas adagas, deve ser difícil fazer a manutenção delas."]},
+    "6": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["So, I helped you with maintenance on them before you came back. You're welcome.", "Então fiz a manutenção para você antes de voltar. Não precisa agradecer."]},
+    "8": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Just call me when you need me. Besides, I can only help you in limited ways because of circumstances.", "É só me chamar quando precisar. Além disso, por causa das circunstâncias, só posso te ajudar de forma limitada."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movietj00901ba.tab.bytes": {
+    "4": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Commandant, Commandant! Do you also like weapons like scythes?", "Comandante, Comandante! Você também gosta de armas como foices?"]},
+    "5": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["No less from the person Ayla has her eye on.", "Não se espera menos de quem a Ayla tem de olho."]},
+    "7": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Oh yes, do you have some time later, Commandant? Let Ayla draw the cool moments when you swing the scythe!", "Ah, é, você tem um tempinho depois, Comandante? Deixa a Ayla desenhar os momentos legais em que você brande a foice!"]},
+    "8": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["If there's enough time, let us try each scythe once, please?", "Se der tempo, podemos experimentar cada foice uma vez, por favor?"]}
+  }
+}

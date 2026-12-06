@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/605302488c1eaf44.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivepv.prefab",
+    "-8359206913901769200": {"m_Text": ["Back", "Voltar"]},
+    "-8254199984300746589": {"m_Text": ["Main Story", "História principal"]},
+    "-7333861349079539391": {"m_Text": ["Main", "Início"]},
+    "-4327010021891672425": {"m_Text": ["Main", "Início"]},
+    "-3565206829356693105": {"m_Text": ["Main", "Início"]},
+    "-2804338248400723222": {"m_Text": ["Main", "Início"]},
+    "-2739116826636918281": {"m_Text": ["Dynamic", "Dinâmico"]},
+    "-2583771968288753129": {"m_Text": ["Collection Rate: ", "Taxa de coleta: "]},
+    "-685512891407034599": {"m_Text": ["Recollections\n", "Lembranças\n"]},
+    "1034867471713010718": {"m_Text": ["Back", "Voltar"]},
+    "1077239696615196384": {"m_Text": ["Main", "Início"]},
+    "1410032896173950758": {"m_Text": ["<b>08</b> Basic Set", "<b>08</b> Conjunto Básico"]},
+    "2128066623692001851": {"m_Text": ["Main Story", "História principal"]},
+    "2636463970639055515": {"m_Text": ["Back", "Voltar"]},
+    "3088807687338802396": {"m_Text": ["Back", "Voltar"]},
+    "4015741774842882123": {"m_Text": ["Main", "Início"]},
+    "4654028992346284136": {"m_Text": ["Back", "Voltar"]},
+    "5223343903218692901": {"m_Text": ["Main Story", "História principal"]},
+    "6359649462992956925": {"m_Text": ["Gallery", "Galeria"]},
+    "6444409335162889699": {"m_Text": ["Main Story", "História principal"]},
+    "7770864578534928368": {"m_Text": ["Back", "Voltar"]}
+  }
+}

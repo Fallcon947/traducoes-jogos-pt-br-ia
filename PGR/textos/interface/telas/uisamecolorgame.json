@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/71f62af64ca9e720.uab": {
+    "_nome": "assets/product/ui/componentprefab/uisamecolorgame/panelbossdetails.prefab",
+    "-8245299774695413808": {"m_Text": ["Switch", "Alternar"]},
+    "-8101580342727243592": {"m_Text": ["Switch", "Alternar"]},
+    "-6608163685650796735": {"m_Text": ["Energy Type", "Tipo de energia"]},
+    "-6366449666150082335": {"m_Text": ["Highest Record: 99999666", "Registro mais alto: 99999666"]},
+    "-5033835523582387805": {"m_Text": ["Summon", "Invocar"]},
+    "-4445696823702360280": {"m_Text": ["Fire a Flame Projectile, explode and make the area burning, adding Burn state to enemies in the area and dealing Fire DMG to other enemies affected.", "Dispara um Projétil de Chama que explode e incendeia a área, aplicando o estado de Queimadura aos inimigos na área e causando Dano de Fogo aos demais inimigos afetados."]},
+    "-2894780696905516655": {"m_Text": ["Damage Coefficient", "Coeficiente de dano"]},
+    "-2872194567836439129": {"m_Text": ["Available for Purchase", "Disponível para compra"]},
+    "-2507698679546415932": {"m_Text": ["Energy Cost: 99900", "Custo de energia: 99900"]},
+    "-1147194378663322030": {"m_Text": ["Energy Type", "Tipo de energia"]},
+    "-719161424446225565": {"m_Text": ["Action Turn", "Turno de Ação"]},
+    "128969245173295386": {"m_Text": ["Name", null]},
+    "1156210240516539720": {"m_Text": ["Fire a Flame Projectile, explode and make the area burning, adding Burn state to enemies in the area and dealing Fire DMG to other enemies affected.", "Dispara um Projétil de Chama que explode e incendeia a área, aplicando o estado de Queimadura aos inimigos na área e causando Dano de Fogo aos demais inimigos afetados."]},
+    "2133059915207854627": {"m_Text": ["Bursts and burns a certain area, which adds burning effect to the area, and deals Fire DMG to the remaining enemies.", "Explode e queima uma certa área, adicionando efeito de queimadura à área e causando Dano de Fogo aos inimigos restantes."]},
+    "2219870239252116734": {"m_Text": ["Highest Record: 99999666", "Registro mais alto: 99999666"]},
+    "2304902792568200521": {"m_Text": ["Fire a Flame Projectile, explode and make the area burning, adding Burn state to enemies in the area and dealing Fire DMG to other enemies affected.", "Dispara um Projétil de Chama que explode e incendeia a área, aplicando o estado de Queimadura aos inimigos na área e causando Dano de Fogo aos demais inimigos afetados."]},
+    "3733119334156120363": {"m_Text": ["Weakness Type", "Tipo de fraqueza"]},
+    "4323307905073168376": {"m_Text": ["Rule Description", "Descrição da regra"]},
+    "4789270600193892977": {"m_Text": ["Fires a Flame Projectile that explodes and sets the area on fire, dealing Fire DMG and inflicting Burn to enemies within the area", "Dispara um Projétil de Chamas que explode e incendeia a área, causando Dano de Fogo e aplicando Queimadura aos inimigos na área"]},
+    "5427028071974185337": {"m_Text": ["Fire a Flame Projectile, explode and make the area burning, adding Burn state to enemies in the area and dealing Fire DMG to other enemie", "Dispara um Projétil de Chama que explode e incendeia a área, aplicando o estado de Queimadura aos inimigos na área e causando Dano de Fogo aos demais inimigo"]},
+    "5566463874812089274": {"m_Text": ["Recommend", "Recomendado"]},
+    "8290227976629810846": {"m_Text": ["Energy Type", "Tipo de energia"]},
+    "8889666801513466523": {"m_Text": ["After the 7th turn, summons 2 Medical Butterflies onto the field for emergency medical treatmentAfter the 7th turn, summons 2 Medical Butterflies onto the field for emergency medical treatment", "Após o 7º turno, invoca 2 Borboletas Médicas ao campo para tratamento médico de emergênciaApós o 7º turno, invoca 2 Borboletas Médicas ao campo para tratamento médico de emergência"]},
+    "9181859280845797703": {"m_Text": ["Action Time:", "Tempo de ação:"]}
+  }
+}

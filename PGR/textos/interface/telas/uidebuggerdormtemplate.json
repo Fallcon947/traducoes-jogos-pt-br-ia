@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/cc54bae0faf8782f.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerdormtemplate.prefab",
+    "-5541939590607590561": {"m_Text": ["Dormitory Template", "Modelo de dormitório"]},
+    "-4213011304488694598": {"m_Text": ["Generate Template", "Gerar modelo"]},
+    "-3018047671417862285": {"m_Text": ["Enter ID", "Insira o ID"]},
+    "1290864997138961647": {"m_Text": ["Please enter template name", "Insira o nome do modelo"]},
+    "6105173841100116244": {"m_Text": ["Please enter order", "Insira o pedido"]},
+    "8016737036587845768": {"m_Text": ["Display Template: ", "Modelo de exibição: "]}
+  }
+}

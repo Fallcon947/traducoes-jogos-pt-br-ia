@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/b9d1595eba116eef.uab": {
+    "_nome": "assets/product/ui/prefab/uibiancatheatreshoptips.prefab",
+    "-5763042067471995419": {"m_Text": ["Purchase", "Comprar"]},
+    "-1930117742923920758": {"m_Text": ["Cancel", "Cancelar"]},
+    "-1581011314664743641": {"m_Text": ["Purchase", "Comprar"]},
+    "8226867710628702827": {"m_Text": ["Description", "Descrição"]},
+    "8686695691592827815": {"m_Text": ["6★ Supply Crate", "6★ Caixa de suprimentos"]},
+    "8902892263348941997": {"m_Text": ["Cancel", "Cancelar"]},
+    "9196147569614560549": {"m_Text": ["Special Bonus", "Bônus Especial"]}
+  }
+}

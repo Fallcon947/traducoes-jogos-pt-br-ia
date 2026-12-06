@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/bfb25abd3a9fe80b.uab": {
+    "_nome": "assets/product/ui/prefab/uiassignoccupy.prefab",
+    "-8346575427053169658": {"m_Text": ["Red Orb Skill Level +1 for all members", "Nível de habilidade Red Orb +1 para todos os membros"]},
+    "-5031120739282934942": {"m_Text": ["Area Officer", "Oficial de Área"]},
+    "-4745258563446238040": {"m_Text": ["<color=#ff0000>Awakening</color> the character's <color=#ff0000>Ultima Rank</color> and other requirements", "<color=#ff0000>Awakening</color> o <color=#ff0000>Ultima Rank</color> do personagem e outros requisitos"]},
+    "-3399436981834862583": {"m_Text": ["Stationing Requirements", "Requisitos de posicionamento"]},
+    "-341127929404943245": {"m_Text": ["Red Orb Skill Level +1 for all members", "Nível de habilidade Red Orb +1 para todos os membros"]},
+    "1999590532200427893": {"m_Text": ["Switch Defense", "Defesa de troca"]},
+    "7038471860306112184": {"m_Text": ["Station Requirement", "Requisito de estação"]},
+    "7081515957089483572": {"m_Text": ["Bonus", "Bônus"]},
+    "8026433995188606786": {"m_Text": ["<color=#ff0000>Awakening</color> the character's <color=#ff0000>Ultima Rank</color> and other requirements", "<color=#ff0000>Awakening</color> o <color=#ff0000>Ultima Rank</color> do personagem e outros requisitos"]}
+  }
+}

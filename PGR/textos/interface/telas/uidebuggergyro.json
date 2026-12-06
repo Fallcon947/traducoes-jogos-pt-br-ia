@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/b3698024085d37f5.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggergyro.prefab",
+    "-4188866751112248936": {"m_Text": ["Gyro Speed", "Velocidade do giroscópio"]},
+    "814898261994455762": {"m_Text": ["Vertical Gyro Zoom", "Zoom giroscópio vertical"]},
+    "1711528969137448293": {"m_Text": ["Enter text...", "Digite o texto..."]},
+    "2029772183312554551": {"m_Text": ["Close", "Fechar"]},
+    "6353551609432811939": {"m_Text": ["Horizontal Gyro Zoom", "Zoom giroscópio horizontal"]},
+    "6571027023323712350": {"m_Text": ["Lowest Gyro", "Giroscópio mais baixo"]},
+    "6611416862335648104": {"m_Text": ["No XCameraGyroController in scene", "Nenhum XCameraGyroController na cena"]},
+    "7033139143890075527": {"m_Text": ["Enter text...", "Digite o texto..."]},
+    "7903718073358540827": {"m_Text": ["Enter text...", "Digite o texto..."]},
+    "8431980324913105911": {"m_Text": ["Enter text...", "Digite o texto..."]}
+  }
+}

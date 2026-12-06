@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/a309b0882d2f94ee.uab": {
+    "_nome": "assets/product/ui/prefab/uimainlinepopupexplore/uimainline41popupskygardendetail.prefab",
+    "-7302409770545718403": {"m_Text": ["[Babylonia] Special Invitation", "[Babylonia] Convite especial"]},
+    "-6041727905853988329": {"m_Text": ["Go to Babylonia", "Vá para Babylonia"]},
+    "-989188378234340032": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-710026635541278895": {"m_Text": ["Reward Preview", "Visualização da recompensa"]},
+    "4682312358560809370": {"m_Text": ["Go to Babylonia", "Vá para Babylonia"]},
+    "4960953046216260677": {"m_Text": ["Claimed", "Resgatado"]},
+    "7896465933946661256": {"m_Text": ["Go to Babylonia", "Vá para Babylonia"]}
+  }
+}

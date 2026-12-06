@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/8a2d2d43159f5933.uab": {
+    "_nome": "assets/product/ui/prefab/uigachaalphastagedetail.prefab",
+    "-8638348644097788671": {"m_Text": ["Play", "Jogar"]},
+    "-8633239420908399997": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "-8150058705742474443": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "-5978853250716093260": {"m_Text": ["New", "Novo"]},
+    "-2470245693544065404": {"m_Text": ["Earphones are recommended for best experience.", "Fones de ouvido são recomendados para uma melhor experiência."]},
+    "1382597594652102803": {"m_Text": ["Obtained", "Obtido"]},
+    "1579624985549947301": {"m_Text": ["Play", "Jogar"]},
+    "3227965546512786069": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "4786678011304945511": {"m_Text": ["Unknown Password", "Senha desconhecida"]},
+    "6852600867483264448": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "6880006285929007472": {"m_Text": ["Play", "Jogar"]}
+  }
+}

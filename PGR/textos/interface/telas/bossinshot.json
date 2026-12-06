@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/26eff4b27033220e.uab": {
+    "_nome": "assets/product/ui/componentprefab/bossinshot/panelbossinshotcharacterdetail.prefab",
+    "-8621039099840660001": {"m_Text": ["Add to Team", "Adicionar à equipe"]},
+    "-6834456665354463161": {"m_Text": ["Unequip", "Desequipar"]},
+    "-6139790976827622608": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-6090355405379291152": {"m_Text": ["Back", "Voltar"]},
+    "-5596630452715671498": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-5092429259083232924": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-5000030758373723118": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-4723872918679783800": {"m_Text": ["Hat acquisition multiplier increases when Dante is not receiving any damage. It will be full in maximum Xs and will be reset to 0 when Dante takes damage or casts a hat skill on the ground. Casting a hat skill will grant rating points based on the accumulated multiplier and clear the multiplier.", "O multiplicador de obtenção de chapéus aumenta quando Dante não sofre dano. Enche em no máximo Xs e volta a 0 quando Dante sofre dano ou usa uma habilidade de chapéu no chão. Usar uma habilidade de chapéu concede pontos de avaliação com base no multiplicador acumulado e zera o multiplicador."]},
+    "-3223744523384343047": {"m_Text": ["Confirm", "Confirmar"]},
+    "-2991397819929940637": {"m_Text": ["Unequip", "Desequipar"]},
+    "-1254380868052944266": {"m_Text": ["Equipped", "Equipado"]},
+    "-367357996076359050": {"m_Text": ["Confirm", "Confirmar"]},
+    "135981868329234582": {"m_Text": ["Deal 10000 damage to unlock", "Cause 10000 de dano para desbloquear"]},
+    "317380133994594131": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "2870933819359379846": {"m_Text": ["Back", "Voltar"]},
+    "3310312071065003396": {"m_Text": ["Deal 10000 damage to unlock", "Cause 10000 de dano para desbloquear"]},
+    "4016776724820626550": {"m_Text": ["Unequip", "Desequipar"]},
+    "4216854795685675002": {"m_Text": ["Back", "Voltar"]},
+    "4693295970538167924": {"m_Text": ["Deal 10000 damage to unlock", "Cause 10000 de dano para desbloquear"]},
+    "5061010598196384757": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "5448018118067177691": {"m_Text": ["Hat acquisition multiplier increases when Dante is not receiving any damage. It will be full in maximum Xs and will be reset to 0 when Dante takes damage or casts a hat skill on the ground. Casting a hat skill will grant rating points based on the accumulated multiplier and clear the multiplier.", "O multiplicador de obtenção de chapéus aumenta quando Dante não sofre dano. Enche em no máximo Xs e volta a 0 quando Dante sofre dano ou usa uma habilidade de chapéu no chão. Usar uma habilidade de chapéu concede pontos de avaliação com base no multiplicador acumulado e zera o multiplicador."]},
+    "6392919018994704708": {"m_Text": ["Deal 10000 damage to unlock", "Cause 10000 de dano para desbloquear"]},
+    "6432842648992441230": {"m_Text": ["Hat acquisition multiplier increases when Dante is not receiving any damage. It will be full in maximum 2.5s and will be reset to 0 when Dante takes damage or casts a hat skill on the ground. Casting a hat skill will grant rating points based on the accumulated multiplier and clear the multiplier.", "O multiplicador de aquisição de chapéu aumenta quando Dante não está recebendo nenhum dano. Ele estará cheio em no máximo 2,5s e será redefinido para 0 quando Dante sofrer dano ou lançar uma habilidade de chapéu no chão. Lançar uma habilidade de chapéu concederá pontos de classificação com base no multiplicador acumulado e limpará o multiplicador."]},
+    "6831106139082548404": {"m_Text": ["Dismiss", "Destituir"]},
+    "7163122793474010522": {"m_Text": ["Hat acquisition multiplier increases when Dante is not receiving any damage. It will be full in maximum Xs and will be reset to 0 when Dante takes damage or casts a hat skill on the ground. Casting a hat skill will grant rating points based on the accumulated multiplier and clear the multiplier.", "O multiplicador de obtenção de chapéus aumenta quando Dante não sofre dano. Enche em no máximo Xs e volta a 0 quando Dante sofre dano ou usa uma habilidade de chapéu no chão. Usar uma habilidade de chapéu concede pontos de avaliação com base no multiplicador acumulado e zera o multiplicador."]},
+    "7502194634209387779": {"m_Text": ["Activate after accumulating 1500000 Trial Levels with the character", "Ative após acumular 1500000 níveis de teste com o personagem"]},
+    "8135699463570195468": {"m_Text": ["Confirm", "Confirmar"]},
+    "8724267235518753578": {"m_Text": ["Deal 10000 damage to unlock", "Cause 10000 de dano para desbloquear"]}
+  }
+}

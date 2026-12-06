@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/8e682859f3ecba6d.uab": {
+    "_nome": "assets/product/ui/prefab/uimentordeclaration.prefab",
+    "-8799952477912451304": {"m_Text": ["Monthly pass for AFK players", "Passe mensal para jogadores AFK"]},
+    "-7046782135709168206": {"m_Text": ["Click to edit [no more than 15 words]", "Clique para editar [não mais que 15 palavras]"]},
+    "-5533541995005218922": {"m_Text": ["Online Time", "Horário on-line"]},
+    "-4567085843557220237": {"m_Text": ["Select Tag", "Selecionar etiqueta"]},
+    "-4502309979829476535": {"m_Text": ["Claim", "Resgatar"]},
+    "-2449427912102903042": {"m_Text": ["All day", "O dia todo"]},
+    "1264989057215197188": {"m_Text": ["Submit", "Enviar"]},
+    "1855962105049431738": {"m_Text": ["Recruitment Announcement", "Anúncio de recrutamento"]},
+    "3044102047754475096": {"m_Text": ["Monthly pass for AFK players", "Passe mensal para jogadores AFK"]},
+    "5430683120251578757": {"m_Text": ["All day", "O dia todo"]},
+    "8749024818621712644": {"m_Text": ["Submit", "Enviar"]}
+  }
+}

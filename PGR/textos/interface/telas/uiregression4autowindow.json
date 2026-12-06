@@ -1,0 +1,40 @@
+{
+  "prefab:document/matrix/031afe2da3c3da6e.uab": {
+    "_nome": "assets/product/ui/prefab/uiregression4autowindow.prefab",
+    "-9024922756804226228": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "-8380457197373626831": {"m_Text": ["Claimed", "Resgatado"]},
+    "-7933049309731950649": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-7404585885905533534": {"m_Text": ["Remaining Time: ", "Tempo restante: "]},
+    "-5004596972498762036": {"m_Text": ["Details", "Detalhes"]},
+    "-2073827688704385865": {"m_Text": ["Welcome Back Gift:", "Presente de Boas-vindas:"]},
+    "-1395945853432569106": {"m_Text": ["Log in to unlock Omniframes", "Faça login para desbloquear Omniframes"]},
+    "-1384453718948076445": {"m_Text": ["Starting soon", "Em breve"]},
+    "-368014042320206950": {"m_Text": ["Welcome Back", "Bem vindo de volta"]},
+    "342540249882485066": {"m_Text": ["Log in to unlock Omniframes", "Faça login para desbloquear Omniframes"]},
+    "2724237081841050072": {"m_Text": ["Gift", "Presente"]},
+    "3114984980227273182": {"m_Text": ["Tap to Go", "Toque para ir"]},
+    "3703231924939110751": {"m_Text": ["Tap to Go", "Toque para ir"]},
+    "5451012526896546291": {"m_Text": ["Tap to Go", "Toque para ir"]},
+    "5514002127473530835": {"m_Text": ["<color=red><size=40>45</size></color> days remaining for event", "<color=red><size=40>45</size></color> dias restantes do evento"]},
+    "6343817342845816368": {"m_Text": ["Details", "Detalhes"]}
+  },
+  "prefab:resource/matrix/031afe2da3c3da6e.uab": {
+    "_nome": "assets/product/ui/prefab/uiregression4autowindow.prefab",
+    "-8380457197373626831": {"m_Text": ["Claimed", "Resgatado"]},
+    "-7933049309731950649": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-7404585885905533534": {"m_Text": ["Remaining Time: ", "Tempo restante: "]},
+    "-5004596972498762036": {"m_Text": ["Details", "Detalhes"]},
+    "-3719465243891840841": {"m_Text": ["Tap to Go", "Toque para ir"]},
+    "-2073827688704385865": {"m_Text": ["Welcome Back Gift:", "Presente de Boas-vindas:"]},
+    "-1395945853432569106": {"m_Text": ["Log in to unlock Omniframes", "Faça login para desbloquear Omniframes"]},
+    "-1384453718948076445": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "-368014042320206950": {"m_Text": ["Welcome Back", "Bem vindo de volta"]},
+    "342540249882485066": {"m_Text": ["Log in to unlock Omniframes", "Faça login para desbloquear Omniframes"]},
+    "2724237081841050072": {"m_Text": ["A Gift", "Um presente"]},
+    "3703231924939110751": {"m_Text": ["Tap to Go", "Toque para ir"]},
+    "5451012526896546291": {"m_Text": ["Details", "Detalhes"]},
+    "5514002127473530835": {"m_Text": ["<color=red><size=40>45</size></color> days remaining for event", "<color=red><size=40>45</size></color> dias restantes do evento"]},
+    "6343817342845816368": {"m_Text": ["Tap to Go", "Toque para ir"]},
+    "8051476630537162071": {"m_Text": ["Starting soon", "Em breve"]}
+  }
+}

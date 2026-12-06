@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/185e531c5f04f397.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivewafer.prefab",
+    "-7995667881516658255": {"m_Text": ["Standard Memory", "Memória padrão"]},
+    "-7914600506239758352": {"m_Text": ["Main", "Início"]},
+    "-7512323770821719767": {"m_Text": ["Collection Rate", "Taxa de cobrança"]},
+    "-5982201526049034675": {"m_Text": ["Standard Memory", "Memória padrão"]},
+    "-5186851240000272829": {"m_Text": ["All", "Todos"]},
+    "-5147091934602693240": {"m_Text": ["New", "Novo"]},
+    "-4630454096889548862": {"m_Text": ["Back", "Voltar"]},
+    "-2359670422896494890": {"m_Text": ["Standard Memory", "Memória padrão"]},
+    "-1947986497934647323": {"m_Text": ["NEW", "NOVO"]},
+    "-1826747031573037476": {"m_Text": ["Back", "Voltar"]},
+    "-1797008563054378279": {"m_Text": ["Memory Codex", "Códice de Memória"]},
+    "-1776687146174048417": {"m_Text": ["NEW", "NOVO"]},
+    "-1753983628513148985": {"m_Text": ["Owned", "Em posse"]},
+    "-1650685264362684068": {"m_Text": ["Rank", "Patente"]},
+    "-869917881108647121": {"m_Text": ["Back", "Voltar"]},
+    "1372997427137042801": {"m_Text": ["Main", "Início"]},
+    "2072187661926830292": {"m_Text": ["Back", "Voltar"]},
+    "2975181268128188926": {"m_Text": ["No Memory Codex", "Sem Codex de Memória"]},
+    "3071483131061690045": {"m_Text": ["New", "Novo"]},
+    "4594454175642619859": {"m_Text": ["Main", "Início"]},
+    "5398877540080130165": {"m_Text": ["Christmas Event", "Evento de Natal"]},
+    "5477043289357269638": {"m_Text": ["Main", "Início"]},
+    "5851080328864306319": {"m_Text": ["Main", "Início"]},
+    "5928567536829295176": {"m_Text": ["Back", "Voltar"]},
+    "6223589121620566405": {"m_Text": ["Back", "Voltar"]},
+    "6961659719905898286": {"m_Text": ["Main", "Início"]},
+    "8137237967989893516": {"m_Text": ["Standard Memory", "Memória padrão"]}
+  }
+}

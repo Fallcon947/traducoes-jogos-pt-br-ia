@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/bd52f93b89a7584e.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerbehaviourtree.prefab",
+    "-8793325694987727979": {"m_Text": ["Note", "Nota"]},
+    "-4021050224695565250": {"m_Text": ["Note", "Nota"]},
+    "-3074014829755182903": {"m_Text": ["Decision Tree", "Árvore de Decisão"]},
+    "-2969324678003249556": {"m_Text": ["Note", "Nota"]},
+    "-1253092231891710738": {"m_Text": ["Enter to search behavior...", "Digite para pesquisar o comportamento..."]},
+    "2049006879599627936": {"m_Text": ["Fight", "Luta"]},
+    "2516822403839356248": {"m_Text": ["Export", "Exportar"]},
+    "5644564269761212767": {"m_Text": ["Confirm", "Confirmar"]},
+    "5858431525070747794": {"m_Text": ["Enter text...", "Digite o texto..."]},
+    "6687543814060439562": {"m_Text": ["Enter to search key...", "Digite para pesquisar a chave..."]},
+    "7124325919075332379": {"m_Text": ["Npc1:NpcName", "Npc1:NpcNome"]},
+    "8385570984310843257": {"m_Text": ["Debug", "Depurar"]}
+  }
+}

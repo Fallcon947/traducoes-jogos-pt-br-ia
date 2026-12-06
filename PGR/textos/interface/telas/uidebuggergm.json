@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/3a922c688b4213d9.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggergm.prefab",
+    "-1460807225816265092": {"m_Text": ["Hotkey\n(F6)", "Tecla de atalho\n(F6)"]},
+    "2801749245987019981": {"m_Text": ["Enter text...", "Digite o texto..."]},
+    "7283886471856164036": {"m_Text": ["Refresh", "Atualizar"]}
+  }
+}

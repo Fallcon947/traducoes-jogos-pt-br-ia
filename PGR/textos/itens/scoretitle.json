@@ -1,0 +1,13 @@
+{
+  "assets/temp/bytes/share/scoretitle/collectionwalldecoration.tab.bytes": {
+    "1001": {"LockDesc": ["Locked", "Bloqueado"]},
+    "2001": {"LockDesc": ["Locked", "Bloqueado"]}
+  },
+  "assets/temp/bytes/share/scoretitle/scoretitle.tab.bytes": {
+    "13000001": {"GetDesc": ["Unlocks after clearing Main Story 4-12", "Desbloqueia após concluir a história principal 4-12"]},
+    "13006400": {"WorldDesc": ["Limited POD Model", "Modelo POD limitado"]},
+    "13006600": {"GetDesc": ["From White Day event", "Do evento do White Day"]},
+    "13019633": {"GetDesc": ["Obtained on birthday", "Obtido no aniversário"]},
+    "13019664": {"GetDesc": ["Obtained on birthday", "Obtido no aniversário"]}
+  }
+}

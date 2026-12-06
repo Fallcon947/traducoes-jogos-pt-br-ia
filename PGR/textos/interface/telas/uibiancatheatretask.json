@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/166e3e732197398f.uab": {
+    "_nome": "assets/product/ui/prefab/uibiancatheatretask.prefab",
+    "-9105565679075105939": {"m_Text": ["Claim", "Resgatar"]},
+    "-7923355692735270179": {"m_Text": ["Back", "Voltar"]},
+    "-7859621710411520843": {"m_Text": ["Main", "Início"]},
+    "-7712249721942424618": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
+    "-7455928288713309698": {"m_Text": ["Version Missions", "Missões de versão"]},
+    "-6437897616031356839": {"m_Text": ["Claimed", "Resgatado"]},
+    "-4005236616055025827": {"m_Text": ["Claimed", "Resgatado"]},
+    "-3335387917228997555": {"m_Text": ["Back", "Voltar"]},
+    "-2754283657526656149": {"m_Text": ["Version Missions", "Missões de versão"]},
+    "-2044893989646898502": {"m_Text": ["Back", "Voltar"]},
+    "-930261671543750916": {"m_Text": ["Main", "Início"]},
+    "-192202888688868739": {"m_Text": ["Back", "Voltar"]},
+    "614690978681236958": {"m_Text": ["Back", "Voltar"]},
+    "1881331201866161640": {"m_Text": ["Claim", "Resgatar"]},
+    "2084726802556485912": {"m_Text": ["Main", "Início"]},
+    "2543780387495718143": {"m_Text": ["Incomplete", "Incompleto"]},
+    "2917029661104783936": {"m_Text": ["Completed", "Concluído"]},
+    "3819908864685947782": {"m_Text": ["Current mission completed", "Missão atual concluída"]},
+    "4384451102684069483": {"m_Text": ["Advance", "Avançar"]},
+    "4385654716222939553": {"m_Text": ["Version Missions", "Missões de versão"]},
+    "4400966743665640919": {"m_Text": ["Clear any ending when activating the [Bianca] ", "Limpe qualquer final ao ativar o [Bianca] "]},
+    "4554706850068982496": {"m_Text": ["Main", "Início"]},
+    "5789564429546195839": {"m_Text": ["Version Missions will alternate periodically. Previous progress will not be passed on.", "As missões de versão serão alternadas periodicamente. O progresso anterior não será repassado."]},
+    "5823611259227796552": {"m_Text": ["Main", "Início"]},
+    "6570077118618837893": {"m_Text": ["<color=#FFE75EFF>10</color> H left", "<color=#FFE75EFF>10</color> H restante"]},
+    "7102370254719293245": {"m_Text": ["Back", "Voltar"]},
+    "7948889350979975775": {"m_Text": ["Advance", "Avançar"]},
+    "8539484170466732770": {"m_Text": ["Main", "Início"]}
+  }
+}

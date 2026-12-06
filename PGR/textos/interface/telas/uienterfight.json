@@ -1,0 +1,27 @@
+{
+  "prefab:resource/matrix/3296afe7a109c618.uab": {
+    "_nome": "assets/product/ui/prefab/uienterfight.prefab",
+    "-8625499234306345787": {"m_Text": ["Battle", "Batalha"]},
+    "-8172717001907383415": {"m_Text": ["Play", "Jogar"]},
+    "-8066106844502141987": {"m_Text": ["Enter Area", "Entrar na área"]},
+    "-7964411280531347812": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "-6825776322372963134": {"m_Text": ["Unlimited", "Ilimitado"]},
+    "-3711742798947716506": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "-2052595832982966625": {"m_Text": ["Area Points", "Pontos de área"]},
+    "-1926601337769895485": {"m_Text": ["2000 <size=32><color=#000000FF>(Current Highest)</color></size>", "2000 <size=32><color=#000000FF>(Máximo atual)</color></size>"]},
+    "-1704224838033932380": {"m_Text": ["Area 1", "Área 1"]},
+    "-1564838757583278636": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "-611802139544604300": {"m_Text": ["Play", "Jogar"]},
+    "-563197882287998402": {"m_Text": ["Attempts", "Tentativas"]},
+    "183606596424401070": {"m_Text": ["Unknown Password", "Senha desconhecida"]},
+    "1798515067699240266": {"m_Text": ["Elite squad: A large number of bosses has appeared in Area 3!", "Esquadrão de elite: Um grande número de chefes apareceu na Área 3!"]},
+    "2620949440989011833": {"m_Text": ["Battle", "Batalha"]},
+    "3495770427569715768": {"m_Text": ["Play", "Jogar"]},
+    "3517571084455507963": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "3611796488053171045": {"m_Text": ["Battle", "Batalha"]},
+    "5283994132838672240": {"m_Text": ["Enter Area", "Entrar na área"]},
+    "6278889782521283566": {"m_Text": ["Unknown Password", "Senha desconhecida"]},
+    "7594682658097424178": {"m_Text": ["Enter Area", "Entrar na área"]},
+    "9185125042146611994": {"m_Text": ["Stage Reward", "Recompensa de etapa"]}
+  }
+}

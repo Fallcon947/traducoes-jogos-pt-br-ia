@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/1a0dea83ee4337bd.uab": {
+    "_nome": "assets/product/ui/prefab/uisamecolorgameobtain.prefab",
+    "449732708557400269": {"m_Text": ["OBTAIN REWARDS", "OBTER RECOMPENSAS"]},
+    "4092148268462445380": {"m_Text": ["Congratulations", "Parabéns"]},
+    "5330955985831791600": {"m_Text": ["Obtain", "Obter"]}
+  }
+}

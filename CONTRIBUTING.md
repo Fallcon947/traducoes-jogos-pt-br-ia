@@ -1,0 +1,106 @@
+# Como contribuir com a tradução usando agentes de IA
+
+Este projeto traduz jogos para o português do Brasil com agentes de IA que rodam no seu computador, como Claude Code, Codex CLI e Gemini CLI. O agente lê as instruções do repositório e tira lotes de textos pendentes. Depois traduz seguindo o glossário e o guia de estilo, confere com o QA e grava o resultado em `textos/`. Você revisa e manda um pull request.
+
+Você **não precisa** ter o jogo instalado, nem das chaves de cifra, nem compilar o launcher. A montagem dos pacotes e os releases ficam com quem mantém o projeto.
+
+## 1. O que você precisa
+
+- Git e uma conta no GitHub.
+- Python 3.14, o mesmo para todos os jogos. Para traduzir lotes não há dependências extras; o `requirements.txt` só é preciso para extrair textos e montar pacotes.
+- Um agente de IA de linha de comando que leia arquivos e rode comandos na pasta do projeto. Ele encontra as instruções sozinho:
+  - `AGENTS.md`, lido pela maioria dos agentes;
+  - `CLAUDE.md`, lido pelo Claude Code.
+
+Não use serviços de tradução automática (Google Tradutor, DeepL, APIs de tradução etc.). O texto tem de ser traduzido pelo agente, com o glossário e o contexto do projeto. Tradutores automáticos ignoram tudo isso e quebram as marcações do jogo.
+
+## 2. Preparar o repositório
+
+```powershell
+git clone https://github.com/<seu-usuario>/traducoes-jogos-pt-br-ia.git
+```
+
+```powershell
+cd traducoes-jogos-pt-br-ia
+```
+
+```powershell
+git switch -c traducao/pgr-itens
+```
+
+Antes, faça um fork no GitHub e use o endereço do seu fork. Dê ao branch um nome que diga o jogo e a área.
+
+Os scripts de lotes e de QA só usam a biblioteca padrão do Python. As dependências do `requirements.txt` (`UnityPy` e outras) e as chaves do `.env` servem só para extrair textos e montar pacotes, e você não vai precisar delas.
+
+Ao imprimir textos do jogo no terminal, defina `PYTHONIOENCODING=utf-8`.
+
+## 3. Escolher uma área
+
+Para dois colaboradores não traduzirem o mesmo trecho, **abra uma issue antes** dizendo o jogo e a área (por exemplo: "PGR: `itens/`" ou "CZN: `historia/story_main_part2`"). Veja quanto falta em cada área:
+
+| Jogo | Pasta | Comando (dentro da pasta do jogo) |
+|---|---|---|
+| Punishing: Gray Raven | `PGR/` | `python extrator/lotes.py resumo` |
+| Chaos Zero Nightmare | `ChaosZeroNightmare/` | `python extrator/lotes.py resumo` |
+
+Cada jogo tem o seu guia, e o agente deve lê-lo antes de traduzir:
+
+- PGR: `PGR/GUIA_TRADUCAO.md`, `PGR/traducao/INSTRUCOES_TRADUCAO.md` e `PGR/traducao/glossario_ui.md`;
+- CZN: `ChaosZeroNightmare/GUIA_TRADUCAO.md` e `ChaosZeroNightmare/glossario.json`.
+
+## 4. O fluxo de um lote
+
+Tudo roda **dentro da pasta do jogo**, com o Python 3.14 (`python`). Os exemplos são do PGR; no CZN os comandos são os mesmos.
+
+1. **Tirar um lote:** `python extrator/lotes.py novo 120 itens/`.
+   - O script grava `traducao/lotes/L0001.json`.
+   - Ele lista só o que a memória de tradução não resolveu, com os termos do glossário presentes e, nas falas curtas da história, a fala anterior.
+2. **Traduzir:** o agente grava `traducao/lotes/L0001_pt.json` no formato `{"id": "tradução", ...}`, com todas as linhas do lote.
+3. **Conferir:** `python extrator/qa.py --lote L0001`. O QA aponta marcações diferentes do inglês, termos fora do glossário, gênero do Comandante, textos que ficaram em inglês e tamanho. Corrija o que for erro de verdade.
+4. **Importar:** `python extrator/lotes.py importar L0001`. O PT vai para `textos/` (só onde o inglês ainda confere) e o lote é apagado.
+5. Repita até cobrir a área combinada.
+
+### Revisão de contexto (só PGR)
+
+Além de traduzir pendências, dá para revisar falas já traduzidas capítulo a capítulo, de olho em gênero, sujeito trocado e nomes traduzidos por engano. O passo a passo está em `PGR/contexto/INSTRUCOES_REVISAO.md`.
+
+As correções vão para `PGR/contexto/por_linha/` e entram com `python extrator/lotes.py importar-por-linha <arquivo>`.
+
+## 5. Exemplos de pedido ao agente
+
+Abra o agente na raiz do repositório e peça, por exemplo:
+
+> Leia `PGR/traducao/INSTRUCOES_TRADUCAO.md` e o `PGR/GUIA_TRADUCAO.md`. Traduza as pendências de `itens/` em lotes de 120, seguindo o fluxo das instruções: tire o lote, traduza, rode o QA, corrija o que for sinalizado e importe. Pare quando `lotes.py resumo` mostrar `itens/` sem pendências.
+
+> Leia o `ChaosZeroNightmare/GUIA_TRADUCAO.md`. Traduza `historia/story_main_part2` em lotes de 200 com `python extrator/lotes.py`, mantendo a voz dos personagens descrita no guia. Rode o QA de cada lote antes de importar.
+
+> Leia `PGR/contexto/INSTRUCOES_REVISAO.md` e revise os capítulos 13 e 14 da história principal, gravando as correções em `contexto/por_linha/`.
+
+Dicas:
+
+- **Lotes de 100 a 300 linhas** funcionam bem. Lotes grandes demais fazem o agente pular linhas ou perder o estilo.
+- **Peça uma área de cada vez** e confira o resultado antes de pedir a próxima.
+- **Leia uma amostra** do que foi importado (`git diff textos/`). Os agentes erram com mais frequência em gênero, tom dos personagens e nomes próprios, que ficam em inglês: personagens, frames, lugares e eventos.
+
+## 6. Mandar o pull request
+
+1. Confira se não sobrou lote aberto: `traducao/lotes/` deve estar sem arquivos seus.
+2. Coloque no commit **só** os textos: `textos/` e, na revisão de contexto, `contexto/por_linha/`. Descarte os arquivos que os scripts regravam, como `traducao/qa.json`:
+
+   ```powershell
+   git restore PGR/traducao/qa.json
+   ```
+
+3. Commite, envie o branch para o seu fork e abra o PR no repositório principal. Na descrição, diga o jogo, a área, o agente usado e quantos lotes foram feitos.
+
+O PR é revisado por amostragem. Depois que ele entra, quem mantém o projeto monta o pacote, testa no jogo e publica a versão nova pelo launcher.
+
+## 7. Regras que valem para todos
+
+- **Não rode o jogo para testar nem leia a memória dele.** O PGR usa o anti-cheat ACE e o CZN tem proteção própria. Os testes no jogo ficam com quem mantém o projeto.
+- **Não instale nem execute ferramentas de terceiros** para extrair ou modificar os arquivos dos jogos.
+- **Não ponha no repositório** arquivos do jogo, chaves, caminhos da sua máquina, nomes ou e-mails.
+- **Não edite `textos/` à mão** com lotes abertos: o `importar` confere o inglês e pode recusar o que mudou.
+- **Respeite as decisões dos guias** (glossário, nomes em inglês, Comandante com gênero neutro), mesmo que você prefira outra forma. Para propor uma mudança de padrão, abra uma issue.
+
+Dúvidas e sugestões: abra uma issue no repositório.

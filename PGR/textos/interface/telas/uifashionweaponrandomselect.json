@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/0c8a8230983ad3c0.uab": {
+    "_nome": "assets/product/ui/prefab/uifashionweaponrandomselect.prefab",
+    "-7221762563628894951": {"m_Text": ["(Current)", "(Atual)"]},
+    "1399480708080040072": {"m_Text": ["Choose Weapon Coating", "Escolha o revestimento da arma"]},
+    "4211448032315401674": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "6337998875948730793": {"m_Text": ["Default", "Padrão"]},
+    "8947302726117232268": {"m_Text": ["[CUB] presets will be changed accordingly. Confirm?", "[CUB] predefinições serão alteradas de acordo. Confirmar?"]}
+  }
+}

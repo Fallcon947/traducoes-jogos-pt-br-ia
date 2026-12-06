@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/638ff47eae0b3859.uab": {
+    "_nome": "assets/product/ui/prefab/uiepicfashiongachabuyticket.prefab",
+    "-8763777446511901805": {"m_Text": ["67.2% off", "67,2% de desconto"]},
+    "-6841451147400518934": {"m_Text": ["Redeem", "Trocar"]},
+    "-5360570958750834335": {"m_Text": ["Redeem", "Trocar"]},
+    "-2723454952578690625": {"m_Text": ["Redeem", "Trocar"]},
+    "-2678853453554007027": {"m_Text": ["COST.", "CUSTO."]},
+    "-1936127449133466645": {"m_Text": ["Redeem", "Trocar"]},
+    "-1375911389799108682": {"m_Text": ["Remaining exchange attempts: ", "Tentativas de troca restantes: "]},
+    "86632314774187340": {"m_Text": ["Select how you want to redeem", "Selecione como deseja resgatar"]},
+    "1041383344338282190": {"m_Text": ["Redeem", "Trocar"]},
+    "1837621667821323217": {"m_Text": ["COST.", "CUSTO."]},
+    "7108168120655657937": {"m_Text": ["MAX", "MÁX."]},
+    "7520236337852179826": {"m_Text": ["Redeem Coating Voucher", "Resgatar voucher de revestimento"]},
+    "8000528578962594133": {"m_Text": ["Redeem", "Trocar"]},
+    "9142381824314666905": {"m_Text": ["67.2% off", "67,2% de desconto"]}
+  }
+}

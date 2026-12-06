@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/6f5e39c9f2b3d1ed.uab": {
+    "_nome": "assets/product/ui/prefab/uisucceedbosssettlement.prefab",
+    "-8831529684572495985": {"m_Text": ["Elite", "Elite"]},
+    "-8318052489947289444": {"m_Text": ["Station", "Estação"]},
+    "-7524085987568067414": {"m_Text": ["Leader", "Líder"]},
+    "-7175471225414041170": {"m_Text": ["Data Record", "Registro de dados"]},
+    "-4787368117677115847": {"m_Text": ["Confirm", "Confirmar"]},
+    "-4607635822861236376": {"m_Text": ["Clear Time", "Tempo de limpeza"]},
+    "-1753419402999089795": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
+    "-1595240783299516463": {"m_Text": ["Score Grinding Stage", "Estágio de moagem de pontuação"]},
+    "-726467728922031804": {"m_Text": ["Data Details", "Detalhes dos dados"]},
+    "-279009909928563190": {"m_Text": ["Chapter Score", "Pontuação do capítulo"]},
+    "-148277030519914722": {"m_Text": ["Auto Clear Battle", "Batalha de conclusão automática"]},
+    "1568919662789507879": {"m_Text": ["Score Grinding Stage", "Estágio de moagem de pontuação"]},
+    "1607156075978358810": {"m_Text": ["Score", "Pontuação"]},
+    "2677715706302655854": {"m_Text": ["Stage Skill", "Habilidade de Estágio"]},
+    "3354112901407499532": {"m_Text": ["New", "Novo"]},
+    "5116246743678611939": {"m_Text": ["Stage Affix", "Afixo de palco"]},
+    "6007070901840071239": {"m_Text": ["Confirm", "Confirmar"]},
+    "7184288832798524071": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

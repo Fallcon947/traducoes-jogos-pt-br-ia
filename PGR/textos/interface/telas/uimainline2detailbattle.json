@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/b0300ced7521181f.uab": {
+    "_nome": "assets/product/ui/prefab/uimainline2detailbattle.prefab",
+    "-8649390429559807576": {"m_Text": ["Starter", "Inicial"]},
+    "-8380926645821085601": {"m_Text": ["Quick Clear", "Limpeza rápida"]},
+    "-7586771811537623047": {"m_Text": ["1-1 Unexpected Visitor Text Placeholder", "1-1 Texto placeholder de Visitante Inesperado"]},
+    "-7568758298921655431": {"m_Text": ["Defeat all enemies", "Derrote todos os inimigos"]},
+    "-6926588328758631340": {"m_Text": ["Members to deploy", "Membros a serem implantados"]},
+    "-6859225313001778645": {"m_Text": ["Description Placeholder", "Marcador de descrição"]},
+    "-5613963337590551501": {"m_Text": ["Deploy", "Implantar"]},
+    "-5349594017001180472": {"m_Text": ["Using your own characters will give you different experiences.", "Usar seus próprios personagens proporcionará experiências diferentes."]},
+    "-3861090440277993353": {"m_Text": ["Quick Clear", "Limpeza rápida"]},
+    "-1857386396387206354": {"m_Text": ["Complete all missions in 30s text placeholder", "Placeholder do texto de concluir todas as missões em 30s"]},
+    "-503272738103647200": {"m_Text": ["(Combat configuration is available in this stage)", "(A configuração de combate está disponível nesta fase)"]},
+    "389345950107566655": {"m_Text": ["Normal POV", "Ponto de vista normal"]},
+    "2154720260309236948": {"m_Text": ["Deploy", "Implantar"]},
+    "2435630228155996478": {"m_Text": ["Unseen POV", "Ponto de vista invisível"]},
+    "2883153593491427706": {"m_Text": ["Skip regular stages with story, exploration, and interactions. Defeat all enemies to clear.", "Pule fases regulares com história, exploração e interações. Derrote todos os inimigos para limpar."]},
+    "3444796188746404313": {"m_Text": ["Achievement", "Conquista"]},
+    "3835862428260660660": {"m_Text": ["Using your own characters will give you different experiences.", "Usar seus próprios personagens proporcionará experiências diferentes."]},
+    "4535129532784412921": {"m_Text": ["Defeat all enemies placeholder", "Placeholder de derrotar todos os inimigos"]},
+    "4889872570141944260": {"m_Text": ["Complete all missions in 30s", "Complete todas as missões em 30s"]},
+    "4951858121490499890": {"m_Text": ["Objectives", "Objetivos"]},
+    "5437474700693859264": {"m_Text": ["A Nightmare placeholder", "Placeholder de Pesadelo"]}
+  }
+}

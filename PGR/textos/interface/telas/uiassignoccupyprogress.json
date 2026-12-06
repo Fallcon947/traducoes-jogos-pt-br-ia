@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/d511b30b7c024f5d.uab": {
+    "_nome": "assets/product/ui/prefab/uiassignoccupyprogress.prefab",
+    "-8865856837987529765": {"m_Text": ["Skill Bonus applies to all members after stationing.", "O bônus de habilidade se aplica a todos os membros após o estacionamento."]},
+    "-5058239798364445334": {"m_Text": ["01 - Map name 7 characters", "01 - Nome do mapa 7 caracteres"]},
+    "2156928417701471660": {"m_Text": ["All members Core Passive Skill Level +1", "Todos os membros Nível de habilidade passiva básica +1"]},
+    "3449683319616982211": {"m_Text": ["Station Progress", "Progresso da Estação"]},
+    "3686308771892823096": {"m_Text": ["Clear the stage to unlock", "Limpe o cenário para desbloquear"]}
+  }
+}

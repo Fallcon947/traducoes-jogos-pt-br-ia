@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/732d69ed4617728d.uab": {
+    "_nome": "assets/product/ui/prefab/uipanelachieve.prefab",
+    "-5507016078446176489": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "-4438637079895912035": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
+    "-4305426139833645868": {"m_Text": ["Total", "Total"]},
+    "-3948376376086700866": {"m_Text": ["Amount: 999999", "Valor: 999999"]},
+    "-3446412020640452807": {"m_Text": ["Go", "Ir"]},
+    "172561647792279342": {"m_Text": ["Claimed", "Resgatado"]},
+    "2881698215134460044": {"m_Text": ["Claim", "Resgatar"]},
+    "5775877359259024570": {"m_Text": ["Go", "Ir"]},
+    "5847397978706270341": {"m_Text": ["Claim", "Resgatar"]},
+    "5875030515015646109": {"m_Text": ["Claim", "Resgatar"]},
+    "8477322570179018424": {"m_Text": ["<color=#FFE75EFF>10</color> hr left", "<color=#FFE75EFF>10</color> horas restantes"]},
+    "8512064839766365813": {"m_Text": ["Go", "Ir"]}
+  }
+}

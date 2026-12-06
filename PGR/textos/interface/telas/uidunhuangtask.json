@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/3f70206e29d7827b.uab": {
+    "_nome": "assets/product/ui/prefab/uidunhuangtask.prefab",
+    "-8374534009387533213": {"m_Text": ["Back", "Voltar"]},
+    "-8344721216760027984": {"m_Text": ["Back", "Voltar"]},
+    "-7688493022624638764": {"m_Text": ["Incomplete", "Incompleto"]},
+    "-7486198723099245416": {"m_Text": ["Remaining Time: <color=#FFE75EFF> 10 </color>", "Tempo restante: <color=#FFE75EFF> 10 </color>"]},
+    "-7482479302684800614": {"m_Text": ["Claim All", "Resgatar tudo"]},
+    "-7366966736210643270": {"m_Text": ["Back", "Voltar"]},
+    "-5601236420893749525": {"m_Text": ["Clear 1-1 on Hard DifficultyClear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil Conclua 1-1 na dificuldade Difícil"]},
+    "-5493890100578422628": {"m_Text": ["Main", "Início"]},
+    "-4388560634167277310": {"m_Text": ["Main", "Início"]},
+    "-4340672855519826989": {"m_Text": ["Advance", "Avançar"]},
+    "-3751282307884914452": {"m_Text": ["Claim All", "Resgatar tudo"]},
+    "-3229082167104129250": {"m_Text": ["Main", "Início"]},
+    "-1409346183176122337": {"m_Text": ["Back", "Voltar"]},
+    "-1337401761067193572": {"m_Text": ["Back", "Voltar"]},
+    "-1144736983741135178": {"m_Text": ["Claimed", "Resgatado"]},
+    "839537031322731306": {"m_Text": ["Incomplete", "Incompleto"]},
+    "920998419622377285": {"m_Text": ["You have multiple Mission Rewards to claim", "Você tem várias recompensas de missão para reivindicar"]},
+    "2121254407594013514": {"m_Text": ["Challenge mission completed", "Missão de desafio concluída"]},
+    "2406542084249449334": {"m_Text": ["Claim", "Resgatar"]},
+    "3715287734107245789": {"m_Text": ["Advance", "Avançar"]},
+    "3894590647188622941": {"m_Text": ["Main", "Início"]},
+    "3894753580726836466": {"m_Text": ["Main", "Início"]},
+    "4043112517689603793": {"m_Text": ["Back", "Voltar"]},
+    "5804498033935436346": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
+    "6658703495701991342": {"m_Text": ["Claimed", "Resgatado"]},
+    "6819701328848512946": {"m_Text": ["Main", "Início"]},
+    "7185179187619652645": {"m_Text": ["Claim All", "Resgatar tudo"]},
+    "7308881871212556355": {"m_Text": ["Claim", "Resgatar"]}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/d09fdd494a3d68b0.uab": {
+    "_nome": "assets/product/ui/prefab/uidormtemplateshare.prefab",
+    "-6164667920449836451": {"m_Text": ["Commandant,\nthe Scene Code has been copied!", "Comandante,\no código da cena foi copiado!"]},
+    "747930327343438908": {"m_Text": ["Commandant,\nthe Scene Code has been copied!", "Comandante,\no código da cena foi copiado!"]},
+    "7104370184352147652": {"m_Text": ["Scene ID", "ID da cena"]},
+    "8470523819692524193": {"m_Text": ["Scene ID", "ID da cena"]}
+  }
+}

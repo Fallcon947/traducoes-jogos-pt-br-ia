@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/60abb68ce566dbdc.uab": {
+    "_nome": "assets/product/ui/componentprefab/uicollectionwall/gridcollectionone.prefab",
+    "-2488226954603431428": {"m_Text": ["The text consists of a few words", "O texto consiste em poucas palavras"]}
+  },
+  "prefab:resource/matrix/ab04944b5dbd7d21.uab": {
+    "_nome": "assets/product/ui/prefab/uicollectionwall.prefab",
+    "-8680257005070544388": {"m_Text": ["Back", "Voltar"]},
+    "-7674806985995943242": {"m_Text": ["The collection wall", "A parede da coleção"]},
+    "-4737223362872754026": {"m_Text": ["Main", "Início"]},
+    "-4675191327620602758": {"m_Text": ["Main", "Início"]},
+    "-3807892697845092837": {"m_Text": ["Back", "Voltar"]},
+    "-3443551415856039924": {"m_Text": ["Back", "Voltar"]},
+    "-2761349579092518271": {"m_Text": ["Back", "Voltar"]},
+    "-2755173861252681616": {"m_Text": ["Display Settings", "Configurações de exibição"]},
+    "-1830627692478663033": {"m_Text": ["Main", "Início"]},
+    "-1783551994552273366": {"m_Text": ["Description of unlocked conditions", "Descrição das condições desbloqueadas"]},
+    "-9687958539926016": {"m_Text": ["No Collection", "Sem coleta"]},
+    "294420815077435313": {"m_Text": ["Collection Wall 1", "Parede da Coleção 1"]},
+    "533134425764165827": {"m_Text": ["Click to create a collection wall", "Clique para criar um mural de coleção"]},
+    "1595451609760874240": {"m_Text": ["Main", "Início"]},
+    "2702960077611035063": {"m_Text": ["Display Settings", "Configurações de exibição"]},
+    "4411756209902710720": {"m_Text": ["The collection wall", "A parede da coleção"]},
+    "5531740713034238592": {"m_Text": ["Main", "Início"]},
+    "5957612183082111074": {"m_Text": ["Display Settings", "Configurações de exibição"]},
+    "6625271444169002999": {"m_Text": ["Main", "Início"]},
+    "7263604446958637024": {"m_Text": ["Back", "Voltar"]},
+    "8113902899560245403": {"m_Text": ["Back", "Voltar"]}
+  }
+}

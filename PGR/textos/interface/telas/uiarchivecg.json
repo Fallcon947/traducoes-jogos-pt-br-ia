@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/37c0dbf0ff56f5b0.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivecg.prefab",
+    "-9084238132444565178": {"m_Text": ["Main", "Início"]},
+    "-9000175073280184393": {"m_Text": ["Collection Rate", "Taxa de cobrança"]},
+    "-8874233899286471318": {"m_Text": ["Main", "Início"]},
+    "-5716415023493816640": {"m_Text": ["Main", "Início"]},
+    "-5550714137474358926": {"m_Text": ["Main", "Início"]},
+    "-1552794124048834592": {"m_Text": ["Main", "Início"]},
+    "-1037027276950354984": {"m_Text": ["Main", "Início"]},
+    "-215348008659232667": {"m_Text": ["<b>08</b> Basic Set", "<b>08</b> Conjunto Básico"]},
+    "-206567395778537076": {"m_Text": ["Gallery", "Galeria"]},
+    "-17396824529373094": {"m_Text": ["Back", "Voltar"]},
+    "500529397114915271": {"m_Text": ["Back", "Voltar"]},
+    "677776540481509158": {"m_Text": ["Main", "Início"]},
+    "1065422982478410341": {"m_Text": ["Back", "Voltar"]},
+    "1268930713868718158": {"m_Text": ["Back", "Voltar"]},
+    "1621125309500560150": {"m_Text": ["Main", "Início"]},
+    "2157260316175214274": {"m_Text": ["Dynamic\n\n", "Dinâmico\n\n"]},
+    "4082511629213994537": {"m_Text": ["Main", "Início"]},
+    "4799893178116972995": {"m_Text": ["Gallery", "Galeria"]},
+    "6648301076795492365": {"m_Text": ["Main", "Início"]},
+    "7426864954022097577": {"m_Text": ["Custom Loading", "Carregamento personalizado"]},
+    "7495783669594542436": {"m_Text": ["Back", "Voltar"]},
+    "7507927274006295549": {"m_Text": ["Custom Loading", "Carregamento personalizado"]},
+    "7828801884157528531": {"m_Text": ["Back", "Voltar"]}
+  }
+}

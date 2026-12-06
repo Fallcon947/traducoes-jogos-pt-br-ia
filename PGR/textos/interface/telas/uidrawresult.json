@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/2871986d358be5db.uab": {
+    "_nome": "assets/product/ui/prefab/uidrawresult.prefab",
+    "-6143604535053853571": {"m_Text": ["Amount: 940", "Valor: 940"]},
+    "-5951423362491828433": {"m_Text": ["Converted to Shard", "Convertido em fragmento"]},
+    "851019857354158725": {"m_Text": ["Tap Anywhere To Return", "Toque em qualquer lugar para retornar"]},
+    "1520148284347677420": {"m_Text": ["  Details", "  Detalhes"]},
+    "3115835734817570252": {"m_Text": ["Rewards", "Recompensas"]},
+    "8731215092746492474": {"m_Text": ["  Details", "  Detalhes"]}
+  }
+}

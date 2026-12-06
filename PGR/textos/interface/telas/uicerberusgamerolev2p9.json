@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/243b6e020f69daf0.uab": {
+    "_nome": "assets/product/ui/prefab/uicerberusgamerolev2p9.prefab",
+    "-8831178275909669939": {"m_Text": ["Synergy Battle Skill", "Habilidade de Batalha de Sinergia"]},
+    "-7512953663643899631": {"m_Text": ["Vera's Magical Settings", "Configurações mágicas de Vera"]},
+    "-6621473238482488031": {"m_Text": ["Precise Switch will increase the combo. The more combos, the more bonuses the whole team gains.", "A troca precisa aumentará o combo. Quanto mais combos, mais bônus toda a equipe ganha."]},
+    "-4695603725183849095": {"m_Text": ["Main", "Início"]},
+    "-4372737854432536439": {"m_Text": ["Back", "Voltar"]},
+    "-4177590579724778717": {"m_Text": ["Vera's Precise Switch", "Chave precisa de Vera"]},
+    "-3287814362185694263": {"m_Text": ["Personality: XXX", "Personalidade: XXX"]},
+    "-1887876042651425826": {"m_Text": ["Belongs to: Cerberus", "Pertence a: Cerberus"]},
+    "-623360536419631798": {"m_Text": ["Main", "Início"]},
+    "-43137590069362801": {"m_Text": ["Back", "Voltar"]},
+    "337703462451952271": {"m_Text": ["Back", "Voltar"]},
+    "1752067723601468968": {"m_Text": ["Precise Switch will increase the combo. The more combos, the more bonuses the whole team gains.", "A troca precisa aumentará o combo. Quanto mais combos, mais bônus toda a equipe ganha."]},
+    "1824524540019184371": {"m_Text": ["Main", "Início"]},
+    "2243332812842559122": {"m_Text": ["Main", "Início"]},
+    "2425027123713551870": {"m_Text": ["Vera's Precise Switch", "Chave precisa de Vera"]},
+    "3286766317709321513": {"m_Text": ["Back", "Voltar"]},
+    "6482794398477192382": {"m_Text": ["A longer squad description", "Uma descrição mais longa do elenco"]},
+    "6660101105953227807": {"m_Text": ["Back", "Voltar"]},
+    "8134916278411639201": {"m_Text": ["Main", "Início"]},
+    "8407984824691424464": {"m_Text": ["Back", "Voltar"]},
+    "9219410931846697165": {"m_Text": ["Main", "Início"]}
+  }
+}

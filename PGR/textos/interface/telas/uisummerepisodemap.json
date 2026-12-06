@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/8bf9a34e09cd30a2.uab": {
+    "_nome": "assets/product/ui/prefab/uisummerepisodemap.prefab",
+    "-6781409853200448627": {"m_Text": ["Unlock Requirements", "Requisitos para desbloquear"]},
+    "-6465047428096339845": {"m_Text": ["Water Park 1", "Parque Aquático 1"]},
+    "-2949829290479424620": {"m_Text": ["Select Map", "Selecione Mapa"]},
+    "4524176240794636981": {"m_Text": ["Selected", "Selecionado"]}
+  }
+}

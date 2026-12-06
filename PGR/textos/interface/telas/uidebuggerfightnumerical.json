@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/9d28907856db734f.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerfightnumerical.prefab",
+    "-7221176967844045581": {"m_Text": ["Begin", "Começar"]},
+    "-6116153912100679094": {"m_Text": ["Pause", "Pausar"]},
+    "-4472679718616619610": {"m_Text": ["Armorbreak", "Quebra de Armadura"]},
+    "-2608953513904766449": {"m_Text": ["Main", "Início"]},
+    "-2115999784679466849": {"m_Text": ["DMG", "Dano"]},
+    "2830761674040537520": {"m_Text": ["Heal", "Curar"]},
+    "4614596437384039893": {"m_Text": ["Battle Numbers Testing Tool", "Ferramenta de teste de números de batalha"]},
+    "6622752394035585953": {"m_Text": ["Dodge", "Esquivar"]},
+    "7778065588734893707": {"m_Text": ["Frame Interval", "Intervalo de quadros"]}
+  }
+}

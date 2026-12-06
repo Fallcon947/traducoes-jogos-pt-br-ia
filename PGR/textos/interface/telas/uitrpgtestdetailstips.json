@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/11193bc74d69681e.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgtestdetailstips.prefab",
+    "-8815880386995318258": {"m_Text": ["Stamina", "Vigor"]},
+    "-6809455677499340858": {"m_Text": ["(Lose 1 Stamina if you pass the check. If you fail to pass, you will not lose Stamina but another event will be triggered)", "(Perca 1 de Vigor se você passar no teste. Se você não passar, você não perderá Vigor, mas outro evento será acionado)"]},
+    "-6091132049098829585": {"m_Text": ["Confirm", "Confirmar"]},
+    "-5013409083483448924": {"m_Text": ["Confirm", "Confirmar"]},
+    "-4103709009531994082": {"m_Text": ["Strength Casting Area", "Área de Fundição de Força"]},
+    "-3799575012570847411": {"m_Text": ["Story Description Story Description Story Description Story Description Story Description Story Description Story Description Story Description Story Description Story Description Story Description Story Description", "Descrição da história Descrição da história Descrição da história Descrição da história Descrição da história Descrição da história Descrição da história Descrição da história Descrição da história Descrição da história Descrição da história"]},
+    "-3089071929131926264": {"m_Text": ["Strength Requirements", "Requisitos de resistência"]},
+    "-2159702040277758330": {"m_Text": ["Beep beep beep...", "Bip, bip, bip..."]},
+    "-286578104638647087": {"m_Text": ["Confirm", "Confirmar"]},
+    "669466282549282753": {"m_Text": ["Connector's Stats", "Estatísticas do conector"]},
+    "941522951815725936": {"m_Text": ["Round x 3", "Rodada x 3"]},
+    "3238379715794933987": {"m_Text": ["Story Deduction", "Dedução de história"]},
+    "5990680815113174057": {"m_Text": ["Use xxx to pass the check?", "Usar xxx para passar na verificação?"]},
+    "9083476394104955207": {"m_Text": ["Strength Casting Area", "Área de Fundição de Força"]}
+  }
+}

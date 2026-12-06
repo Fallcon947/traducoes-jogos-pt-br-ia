@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/50f8ece44fdbe890.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennewyear/fubenlinechunjie2023.prefab",
+    "-6918292568940459122": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "4813156020759170468": {"m_Text": ["19 Days", "19 dias"]}
+  },
+  "prefab:resource/matrix/809b78869eb558ea.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennewyear/fubenlinenewyear.prefab",
+    "-4455351604695795963": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "3049312579049662805": {"m_Text": ["39 days", "39 dias"]},
+    "7975801046339914195": {"m_Text": ["Arctic Night", "Noite Ártica"]}
+  },
+  "prefab:resource/matrix/963abb9edda8cf0d.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennewyear/fubenlinezhongqiu2022.prefab",
+    "-5259118295053683894": {"m_Text": ["Time Left   ", "Tempo restante   "]},
+    "3706281052020204970": {"m_Text": ["19 Days", "19 dias"]}
+  },
+  "prefab:resource/matrix/a17d8696fab8863a.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennewyear/fubenlinepet.prefab",
+    "-6401044517833374977": {"m_Text": ["Adaptation Fitting", "Adaptação"]},
+    "-1181038122231688537": {"m_Text": ["Remaining Time", "Tempo Restante"]}
+  },
+  "prefab:resource/matrix/c0cc7408cb54dbd7.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennewyear/fubenlineduanwu2022.prefab",
+    "-1960262020555337656": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "-391612998061214810": {"m_Text": ["19 Days", "19 dias"]}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/8b429fa683bc20c4.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3newfunction.prefab",
+    "-6414162701799303926": {"m_Text": ["Text Description", "Descrição do texto"]},
+    "-1962822940754741613": {"m_Text": ["Uploading 50%", "Carregando 50%"]},
+    "2571070148466399765": {"m_Text": ["Tap to continue", "Toque para continuar"]}
+  }
+}

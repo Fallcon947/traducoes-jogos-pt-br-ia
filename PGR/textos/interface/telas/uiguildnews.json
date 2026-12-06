@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/0fa09c81aa3ed05a.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildnews.prefab",
+    "-7800463804922873327": {"m_Text": ["No news", "Sem notícias"]},
+    "-4519828639149548251": {"m_Text": ["News", "Notícias"]},
+    "-4235978271638680972": {"m_Text": ["Decline", "Recusar"]},
+    "-3003032731374795211": {"m_Text": ["Accept", "Aceitar"]},
+    "-1959789929887781150": {"m_Text": ["Punishing: Gray Raven is the best", "Punishing: Gray Raven é o melhor"]},
+    "1417284248197699875": {"m_Text": ["Invited you to join: ", "Convidei você para participar: "]},
+    "1866732793028377268": {"m_Text": ["Invited you to join ", "Convidei você para participar "]},
+    "3038310954670452761": {"m_Text": ["Decline", "Recusar"]},
+    "3612553478008953066": {"m_Text": ["Accept", "Aceitar"]},
+    "8753826275767923010": {"m_Text": ["Accept", "Aceitar"]},
+    "9108127622280069976": {"m_Text": ["Decline", "Recusar"]}
+  }
+}

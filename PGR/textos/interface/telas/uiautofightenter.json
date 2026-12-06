@@ -1,0 +1,27 @@
+{
+  "prefab:resource/matrix/3c1a53845aa13d7e.uab": {
+    "_nome": "assets/product/ui/prefab/uiautofightenter.prefab",
+    "-8479465038235251122": {"m_Text": ["Commandant EXP", "EXP de Comandante"]},
+    "-8077582243077207455": {"m_Text": ["Close", "Fechar"]},
+    "-7972113562894752474": {"m_Text": ["Ticket Used", "Ingresso usado"]},
+    "-6933968151762977002": {"m_Text": ["Add", "Adicionar"]},
+    "-6501174862643213664": {"m_Text": ["Battle Results", "Resultados da batalha"]},
+    "-6477338046441540615": {"m_Text": ["Multi-Drops", "Múltiplos drops"]},
+    "-6333100933893532899": {"m_Text": ["Cost", "Custo"]},
+    "-3627041744595536336": {"m_Text": ["Amount: 26894", "Valor: 26894"]},
+    "-2090735882559056290": {"m_Text": ["Drops", "Drops"]},
+    "-118359537411090204": {"m_Text": ["23rd Row", "23ª linha"]},
+    "14908234442612132": {"m_Text": ["Confirm Deployment", "Confirmar mobilização"]},
+    "201918310949377884": {"m_Text": ["Level", "Nível"]},
+    "656221167741683531": {"m_Text": ["Confirm Deployment", "Confirmar mobilização"]},
+    "1479565040567270823": {"m_Text": ["Howdy", "Olá"]},
+    "3696138751719715530": {"m_Text": ["Attempts", "Tentativas"]},
+    "5117874462600778758": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "5242795798455981739": {"m_Text": ["Confirm", "Confirmar"]},
+    "5610963542301463536": {"m_Text": ["Commandant Level", "Comandante Nível"]},
+    "6102861610497474800": {"m_Text": ["Double", "Dobro"]},
+    "6405818331004405093": {"m_Text": ["Team", "Equipe"]},
+    "8237419721635495552": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "8458655658974673325": {"m_Text": ["Level", "Nível"]}
+  }
+}

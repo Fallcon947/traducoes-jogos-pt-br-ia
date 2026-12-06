@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/f60f61a87a68a2a4.uab": {
+    "_nome": "assets/product/ui/prefab/uifightcomponent.prefab",
+    "-8313253281556899749": {"m_Text": ["Name", "Nome"]},
+    "726194422676828092": {"m_Text": ["Cleansing", "Limpeza"]},
+    "8568555239096683859": {"m_Text": ["Name", "Nome"]}
+  }
+}

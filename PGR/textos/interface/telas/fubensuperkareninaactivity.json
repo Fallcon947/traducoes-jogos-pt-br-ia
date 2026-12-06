@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/64ca2de7195ad1ae.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubensuperkareninaactivity/fubensuperkareninaactivity01.prefab",
+    "-4836806837186104993": {"m_Text": ["Claim", "Resgatar"]},
+    "-4517828298852381676": {"m_Text": ["Claim", "Resgatar"]},
+    "305545360525059928": {"m_Text": ["Acquirement", "Aquisição"]},
+    "950235357771022421": {"m_Text": ["Claim", "Resgatar"]},
+    "1067365056324361913": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
+    "3670483619541993711": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "5567752910316731713": {"m_Text": ["Tutorial Mode", "Modo Tutorial"]},
+    "6447540513026755402": {"m_Text": ["Claim", "Resgatar"]},
+    "7439107606150462681": {"m_Text": ["Claimed", "Resgatado"]},
+    "8939239753755873488": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]}
+  },
+  "prefab:resource/matrix/ca76c7de1dec5f70.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubensuperkareninaactivity/fubensuperkareninaactivity02.prefab",
+    "-5778735641359569500": {"m_Text": ["Claim", "Resgatar"]},
+    "-5275987290742615338": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "-5008018997154446573": {"m_Text": ["Claim", "Resgatar"]},
+    "-1277537855991543823": {"m_Text": ["Challenge Mode", "Modo desafio"]},
+    "-846507252585498794": {"m_Text": ["Claim", "Resgatar"]},
+    "-429783832851857334": {"m_Text": ["Claimed", "Resgatado"]},
+    "2098240231059377916": {"m_Text": ["Obtained after capturing all Strongholds", "Obtida após capturar todas as Fortalezas"]},
+    "2284965507995240759": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
+    "2936867453561349544": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "3200935040500877460": {"m_Text": ["Acquirement", "Aquisição"]},
+    "3278162000699758888": {"m_Text": ["Claim", "Resgatar"]},
+    "6151611196971181193": {"m_Text": ["Claimed", "Resgatado"]},
+    "8068001019539881967": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]}
+  }
+}

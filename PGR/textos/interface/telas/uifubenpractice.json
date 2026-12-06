@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/dfc5781487c4eab9.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenpractice.prefab",
+    "-9216082360372874193": {"m_Text": ["Event Info", "Informações do evento"]},
+    "-9168718636908308158": {"m_Text": ["Event Info", "Informações do evento"]},
+    "-6488043741269824735": {"m_Text": ["Lucrezia: Uniframe\n", "Lucrécia: Uniframe\n"]},
+    "-5927426824780420211": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "-3380723585933465971": {"m_Text": ["Event Info", "Informações do evento"]},
+    "-2931336693148449285": {"m_Text": ["Lucrezia: Uniframe\n", "Lucrécia: Uniframe\n"]},
+    "-2376125410631681398": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "-1166080229165597417": {"m_Text": ["Main", "Início"]},
+    "-1043477752134565021": {"m_Text": ["Main", "Início"]},
+    "-1031483247716230515": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "-1015318171890943249": {"m_Text": ["Training Area 001Training Area 001", "Área de Treinamento 001Área de Treinamento 001"]},
+    "13758130915058862": {"m_Text": ["Back", "Voltar"]},
+    "1798877905043726306": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "1994849340725857041": {"m_Text": ["Back", "Voltar"]},
+    "2455811875140225450": {"m_Text": ["Main", "Início"]},
+    "2693318034433441550": {"m_Text": ["Event Info", "Informações do evento"]},
+    "3597978045239178043": {"m_Text": ["Back", "Voltar"]},
+    "3991173687830910858": {"m_Text": ["Back", "Voltar"]},
+    "5490932830522042700": {"m_Text": ["Main", "Início"]},
+    "5971213979190205890": {"m_Text": ["Back", "Voltar"]},
+    "6922759801916347114": {"m_Text": ["Event Info", "Informações do evento"]},
+    "7322212626397465403": {"m_Text": ["Main", "Início"]},
+    "7368956993127320063": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "8019197463885654259": {"m_Text": ["Main", "Início"]},
+    "8301103888827795645": {"m_Text": ["Back", "Voltar"]},
+    "9220120341675033688": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]}
+  }
+}

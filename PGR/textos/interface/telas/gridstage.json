@@ -1,0 +1,457 @@
+{
+  "prefab:resource/matrix/008ee3f3badbd3d3.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelstageactivemainlinebattleboss.prefab",
+    "1438706024497482451": {"m_Text": ["12-12\n<size=30>Chapter Name</size>", "12-12\n<size=30>Nome do capítulo</size>"]}
+  },
+  "prefab:resource/matrix/0283a7b6df946a22.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagejunqingduanwu.prefab",
+    "2407565058432967263": {"m_Text": ["Hidden", "Oculto"]},
+    "8783996346896508973": {"m_Text": ["Cleared", "Concluído"]}
+  },
+  "prefab:resource/matrix/04f4e1ee5170a6cc.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagebrilliantwalkboss03.prefab",
+    "-7810753460685833247": {"m_Text": ["Locked text configurations", "Configurações de texto bloqueadas"]},
+    "5105186457232520370": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/05b847784d4b96cd.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagefightzhongyuan.prefab",
+    "-339796379091824125": {"m_Text": ["Hidden", "Oculto"]},
+    "4283339752075968443": {"m_Text": ["Cleared", "Concluído"]}
+  },
+  "prefab:resource/matrix/05d5c68382b141a1.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagebrilliantwalkboss01.prefab",
+    "-5747208999155039028": {"m_Text": ["Hidden", "Oculto"]},
+    "-4029970840881404907": {"m_Text": ["Locked text configurations", "Configurações de texto bloqueadas"]}
+  },
+  "prefab:resource/matrix/0e4b4b9f361414d7.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/chunjie2023story.prefab",
+    "-1903690514340236047": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/180bc134e0e56b91.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagefwsquare.prefab",
+    "-33987239646334192": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/189411d9a80ebc05.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagejunqingyurenjie.prefab",
+    "-6684214594858457727": {"m_Text": ["Hidden", "Oculto"]},
+    "4718056306595079973": {"m_Text": ["Cleared", "Concluído"]}
+  },
+  "prefab:resource/matrix/2bfa46eec0bd0df9.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridblackrockstagefight.prefab",
+    "-7686133048143090132": {"m_Text": ["Hidden", "Oculto"]},
+    "4632837252444719760": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "6898377535567549175": {"m_Text": ["Stage Name", "Nome da fase"]}
+  },
+  "prefab:resource/matrix/2d0ee916d0a65162.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagerectangleex.prefab",
+    "-9212040100770527639": {"m_Text": ["Hidden", "Oculto"]},
+    "952725157848070591": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/2df4251c44173d3d.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagebrilliantwalkbossh03.prefab",
+    "66643228317526702": {"m_Text": ["Locked text configurations", "Configurações de texto bloqueadas"]},
+    "5397957466599436585": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/366142ef8b217146.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/zhongqiu2022fight.prefab",
+    "-3175018473217177955": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/379596e88d7c25dd.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridworldbossstagenewhard.prefab",
+    "-8872161923372052571": {"m_Text": ["Progress", "Progresso"]}
+  },
+  "prefab:resource/matrix/3d704f85a3e94a18.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/zhongqiu2022story.prefab",
+    "2427464809164357979": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/3d947592be16973f.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/duanwu2023story.prefab",
+    "9187575940962261104": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/3eaf9dcced83a57f.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagesquare.prefab",
+    "4629926133485255462": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/4744abfef9b12d36.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelstagelockpracticerectanglezx8.prefab",
+    "-6676622724479289313": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]},
+    "4695805276365022552": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]}
+  },
+  "prefab:resource/matrix/496afc5a6d86d502.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/griddevilmaycrystagestory.prefab",
+    "-8995772930133871209": {"m_Text": ["Hidden", "Oculto"]},
+    "-1348560015136567520": {"m_Text": ["Locked", "Bloqueado"]},
+    "4025602427846796637": {"m_Text": ["Stage Name", "Nome da fase"]}
+  },
+  "prefab:resource/matrix/4bb8989906769db5.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/griddevilmaycrystagefight.prefab",
+    "5841350791406300369": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "5942394137820523888": {"m_Text": ["Locked", "Bloqueado"]}
+  },
+  "prefab:resource/matrix/4d2cea8a56f2fdf7.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridfunbenwhitevalentinefight.prefab",
+    "-8888142250292038843": {"m_Text": ["Hidden", "Oculto"]},
+    "-8555477186565815556": {"m_Text": ["Hidden", "Oculto"]},
+    "-8269176729333892327": {"m_Text": ["Hidden", "Oculto"]},
+    "-7288085028752207401": {"m_Text": ["Cleared", "Concluído"]},
+    "-6614707470612381338": {"m_Text": ["Hidden", "Oculto"]},
+    "-6511274978565873919": {"m_Text": ["Hidden", "Oculto"]},
+    "-4640039467389894574": {"m_Text": ["Cleared", "Concluído"]},
+    "-4354742099420879151": {"m_Text": ["Hidden", "Oculto"]},
+    "-3991887464458090156": {"m_Text": ["FINAL BATTLE", "FINAL BATTLE"]},
+    "-3452947356462325631": {"m_Text": ["Deep Dive", "Aprofundamento"]},
+    "-3320509170437325749": {"m_Text": ["COMING AGAIN", "COMING AGAIN"]},
+    "-3013995347815591660": {"m_Text": ["Cleared", "Concluído"]},
+    "-2546440126389048055": {"m_Text": ["Cleared", "Concluído"]},
+    "-1760505559219413924": {"m_Text": ["Cleared", "Concluído"]},
+    "-1759593043959957076": {"m_Text": ["Hidden", "Oculto"]},
+    "-1148197521157990789": {"m_Text": ["Hidden", "Oculto"]},
+    "-1049000998917778408": {"m_Text": ["Hidden", "Oculto"]},
+    "-1038565648101849449": {"m_Text": ["Hidden", "Oculto"]},
+    "-750590995267660094": {"m_Text": ["Final", "Final"]},
+    "1400656375558224163": {"m_Text": ["Cleared", "Concluído"]},
+    "1430716424416380630": {"m_Text": ["Hidden", "Oculto"]},
+    "1479977151313516681": {"m_Text": ["DEEP DIVING", "DEEP DIVING"]},
+    "1539654081670017382": {"m_Text": ["Cleared", "Concluído"]},
+    "2042180732107206459": {"m_Text": ["Hidden", "Oculto"]},
+    "2839573255518860574": {"m_Text": ["Cleared", "Concluído"]},
+    "3182106824155527994": {"m_Text": ["Hidden", "Oculto"]},
+    "4104979204480697370": {"m_Text": ["Return", "Retorno"]},
+    "6267137746870909292": {"m_Text": ["Hidden", "Oculto"]},
+    "6437061082582684291": {"m_Text": ["Hidden", "Oculto"]},
+    "7048136237127534741": {"m_Text": ["Hidden", "Oculto"]},
+    "7657097190283766714": {"m_Text": ["Hidden", "Oculto"]},
+    "7790705902380180444": {"m_Text": ["Hidden", "Oculto"]},
+    "8576540279040850381": {"m_Text": ["Cleared", "Concluído"]},
+    "8882366980653216599": {"m_Text": ["Cleared", "Concluído"]}
+  },
+  "prefab:resource/matrix/506ef0a05a9c60d1.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelstageactivemainlinebattlebossv402.prefab",
+    "7360085429191961567": {"m_Text": ["12-12\n<size=30>Chapter Name</size>", "12-12\n<size=30>Nome do capítulo</size>"]}
+  },
+  "prefab:resource/matrix/5bf9c62bb77e8384.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagepracticerectangle2.prefab",
+    "5749726412023326732": {"m_Text": ["Event", "Evento"]}
+  },
+  "prefab:resource/matrix/5d2a5d75e65919ce.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagepracticesquare.prefab",
+    "-4442631053463761551": {"m_Text": ["Attack Type Effect", "Efeito do tipo de ataque"]},
+    "-125728272482134074": {"m_Text": ["Cleared", "Concluído"]},
+    "5399033242932729195": {"m_Text": ["Attack Type Effect", "Efeito do tipo de ataque"]}
+  },
+  "prefab:resource/matrix/5d4ce2e4c8e20875.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/duanwu2022story.prefab",
+    "-3605503135684913214": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/5e07d37671236297.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelstageactivemainlinebattlespecial.prefab",
+    "-1141662323741741786": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]},
+    "8314587985467483154": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]}
+  },
+  "prefab:resource/matrix/623ced9fe998f24d.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstageyurelunastory.prefab",
+    "-8620919782906442827": {"m_Text": ["- Cleared -", "- Concluído -"]},
+    "-7191445396773967300": {"m_Text": ["Hidden", "Oculto"]},
+    "-6594376923934917881": {"m_Text": ["Hidden", "Oculto"]},
+    "-5042514732317472092": {"m_Text": ["Hidden", "Oculto"]},
+    "-3278427198762110744": {"m_Text": ["- Cleared -", "- Concluído -"]},
+    "-163156200268283961": {"m_Text": ["- Cleared -", "- Concluído -"]},
+    "1353047786122293886": {"m_Text": ["Cleared", "Concluído"]},
+    "3512817249797649042": {"m_Text": ["Hidden", "Oculto"]},
+    "6662699099685274918": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/6262637e5aac7fa6.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagerectangle.prefab",
+    "8665190901945999687": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/651475b8be2f12a4.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagerectanglemw.prefab",
+    "8806522485663543962": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/68e9453241729e76.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagetuzhuangfight.prefab",
+    "6211756804896995434": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/6dc78fefbc9e4f35.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridworldbossstagenewnor.prefab",
+    "-8908646362157949273": {"m_Text": ["Progress", "Progresso"]}
+  },
+  "prefab:resource/matrix/6e13806e0f9148f6.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelautofight.prefab",
+    "-583338158962031941": {"m_Text": ["Bounty", "Recompensa"]},
+    "4114100351519488542": {"m_Text": ["Defeated", "Derrotado"]}
+  },
+  "prefab:resource/matrix/6e63788d4d013e50.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagetrpgfightrectangleboss.prefab",
+    "-8370759946747541346": {"m_Text": ["Cleared", "Concluído"]},
+    "4411542835191389879": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/72a6c0ab07f1aa29.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelstageactivemainlinestory.prefab",
+    "-3956764627243648677": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]},
+    "-3419818954598344686": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]}
+  },
+  "prefab:resource/matrix/73bb499176936e22.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/griddalstagefight07.prefab",
+    "-1210291700856056572": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "4735770090769998611": {"m_Text": ["Locked", "Bloqueado"]}
+  },
+  "prefab:resource/matrix/78166e189eee5fe2.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/chunjie2023fight.prefab",
+    "-6382414699558346992": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/78461d33c686091c.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagebrilliantwalkstoy01.prefab",
+    "-4617759287035671170": {"m_Text": ["Hidden", "Oculto"]},
+    "4566033438565589274": {"m_Text": ["Locked text configurations", "Configurações de texto bloqueadas"]}
+  },
+  "prefab:resource/matrix/7aeff679cbbf4043.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagetrpgfightrectangle.prefab",
+    "-6149685701891879924": {"m_Text": ["Cleared", "Concluído"]},
+    "881621019625842512": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/7bc830875f57834d.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagerealistictrainingboss.prefab",
+    "4800611526246934659": {"m_Text": ["Event", "Evento"]},
+    "7548981545289680799": {"m_Text": ["Shieldbearer", "Shieldbearer"]},
+    "8911076686343874669": {"m_Text": ["Event", "Evento"]}
+  },
+  "prefab:resource/matrix/837d0cd2e1f8af3b.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagefwrectanglezx.prefab",
+    "-6986047079293451853": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/83d6432f4a88b1b1.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagebrilliantwalkbossh02.prefab",
+    "-5183594754185764165": {"m_Text": ["Locked text configurations", "Configurações de texto bloqueadas"]},
+    "326373198709835536": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/8806fc6df5a61839.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/duanwu2022fight.prefab",
+    "-403046521434953546": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/8895ef724110621a.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelfightactive.prefab",
+    "-6599081283264059840": {"m_Text": ["Open Fire", "Fogo aberto"]},
+    "-3140705940992368714": {"m_Text": ["Open Fire", "Fogo aberto"]},
+    "-734344109319842615": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/8f1d2bdbd04bb300.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagetrpgfightsquare.prefab",
+    "-4786019390667999326": {"m_Text": ["Hidden", "Oculto"]},
+    "630582525838349206": {"m_Text": ["Cleared", "Concluído"]}
+  },
+  "prefab:resource/matrix/8fe16e61038573e6.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagebrilliantwalkboss02.prefab",
+    "-2685841262456141870": {"m_Text": ["Hidden", "Oculto"]},
+    "5785393905965620315": {"m_Text": ["Locked text configurations", "Configurações de texto bloqueadas"]}
+  },
+  "prefab:resource/matrix/92ea0ed21c186e6b.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagepracticerectangleeffect.prefab",
+    "-7470640985911321610": {"m_Text": ["Event", "Evento"]}
+  },
+  "prefab:resource/matrix/94e059e18c1d13f3.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagepetfight.prefab",
+    "5173838990607838103": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/9a67035de4d65b9d.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagejuqingluosaita.prefab",
+    "5599828118855445760": {"m_Text": ["Cleared", "Concluído"]},
+    "6517414502355657721": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/9d091d791a5f624e.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagefwrectangleex.prefab",
+    "-9104574300924389935": {"m_Text": ["Hidden", "Oculto"]},
+    "5709130272198328260": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/9f5dd703fa7e9060.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagepracticecharacterreward.prefab",
+    "-3314957848595259710": {"m_Text": ["Stage name 7 characters", "Nome da fase com 7 caracteres"]}
+  },
+  "prefab:resource/matrix/a1a1cd906e76fb1b.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagepracticecharacterfight.prefab",
+    "7235132257396561090": {"m_Text": ["Stage name 7 characters", "Nome da fase com 7 caracteres"]}
+  },
+  "prefab:resource/matrix/a26f64cf22c9dd67.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagefwrectangle.prefab",
+    "-5340513335705384117": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/aab9e011e378dd1a.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagebrilliantwalkstage01.prefab",
+    "-8648118313038976146": {"m_Text": ["Locked text configurations", "Configurações de texto bloqueadas"]},
+    "6699763256372349309": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/ada0790fc0e25f2d.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/duanwu2023fight.prefab",
+    "-9005529510267699708": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/af1ebc5ba3816f7e.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelstageactivemainlinecg.prefab",
+    "-8856458130904713567": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]},
+    "-5624886595627058497": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]}
+  },
+  "prefab:resource/matrix/b51e5a8395fd7896.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagechristmasday.prefab",
+    "-9147673773001118336": {"m_Text": ["Cleared", "Concluído"]},
+    "-25745917780103176": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/b766e47a6f7289e8.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagebrilliantwalkstage02.prefab",
+    "-6814214103780716685": {"m_Text": ["Locked text configurations", "Configurações de texto bloqueadas"]},
+    "-2716215927232559856": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/b7cb6e2e082a19ab.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagtrpgstory.prefab",
+    "-3328086362591460281": {"m_Text": ["Cleared", "Concluído"]},
+    "-2616755516662647465": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/bf63158da6f05ca1.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagecombattaskfight.prefab",
+    "-8580328960678896545": {"m_Text": ["Hidden", "Oculto"]},
+    "-6756203553168830388": {"m_Text": ["LNY - 01", "LNY - 01"]}
+  },
+  "prefab:resource/matrix/bf903cb4f678ff07.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagecerberusgameboss.prefab",
+    "-8894799792478115789": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "-8043083617317214885": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "-3018729760475434592": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "-102580691648418878": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "788567355457858755": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "2993358379502559732": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "3301256536259154517": {"m_Text": ["Hidden", "Oculto"]},
+    "4197592874662527447": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "6757128945025270380": {"m_Text": ["Stage Name", "Nome da fase"]}
+  },
+  "prefab:resource/matrix/c14c625c18be6a4d.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/griddalstagestory01.prefab",
+    "-7984665578745492100": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "-6159276431665225987": {"m_Text": ["Hidden", "Oculto"]},
+    "3765475971565673478": {"m_Text": ["Locked", "Bloqueado"]}
+  },
+  "prefab:resource/matrix/c62b7e3bc4557541.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagenewyearstory.prefab",
+    "5984735356326336695": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/ca749580f8231852.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagerealistictraininginfernalmobs.prefab",
+    "-7245855472111901419": {"m_Text": ["Shieldbearer", "Shieldbearer"]},
+    "3065832738391100291": {"m_Text": ["Event", "Evento"]}
+  },
+  "prefab:resource/matrix/d032590a88f4e7bc.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagetuzhuangstory1.prefab",
+    "-4896414917145519617": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/d0bd6e5da5cc9d29.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagetrpgtalent.prefab",
+    "-8419414345774850433": {"m_Text": ["Back", "Voltar"]},
+    "-8255039735249890238": {"m_Text": ["Back", "Voltar"]},
+    "-8080627792771030719": {"m_Text": ["Unique Talent", "Talento Único"]},
+    "-6161212935334144478": {"m_Text": ["Main", "Início"]},
+    "-6079176989492423595": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "-5790110285488528570": {"m_Text": ["Main", "Início"]},
+    "-4573530675127479109": {"m_Text": ["Reset", "Redefinir"]},
+    "-4159892346974343975": {"m_Text": ["TALENT SKILL", "HABILIDADE DE TALENTO"]},
+    "-3539424951439245678": {"m_Text": ["Back", "Voltar"]},
+    "-3230620170395631841": {"m_Text": ["Main", "Início"]},
+    "-3080859422275785646": {"m_Text": ["Main", "Início"]},
+    "-2612820433485155724": {"m_Text": ["Reset", "Redefinir"]},
+    "-504390189193964849": {"m_Text": ["Main", "Início"]},
+    "2464797242687694527": {"m_Text": ["Connector's Perception permanently increases by 1", "A Percepção do Conector aumenta permanentemente em 1"]},
+    "2557239030044677479": {"m_Text": ["Back", "Voltar"]},
+    "2690021902564143057": {"m_Text": ["STR Check", "Verificação de FOR"]},
+    "3002579126115913432": {"m_Text": ["Main", "Início"]},
+    "4749873244428311785": {"m_Text": ["Activate Talent", "Ativar talentos"]},
+    "5119321799724548659": {"m_Text": ["Past clues have enhanced the connected person's perception,\nmaking obtaining intel easier.", "Pistas passadas melhoraram a percepção da pessoa conectada,\nfacilitando a obtenção de informações."]},
+    "5664821349275969750": {"m_Text": ["Back", "Voltar"]},
+    "5670106109528718224": {"m_Text": ["Back", "Voltar"]},
+    "6640095193355674332": {"m_Text": ["Activate Talent", "Ativar talentos"]},
+    "6895554222369493139": {"m_Text": ["Distributed       points", "Pontos distribuídos"]},
+    "7843786844576578420": {"m_Text": ["Spend Talent", "Gastar talento"]}
+  },
+  "prefab:resource/matrix/d3d0c807506181a0.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagejuqingzhongyuan.prefab",
+    "1311337831722934008": {"m_Text": ["Cleared", "Concluído"]},
+    "4672833644545819162": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/d49a0d69209d9ecd.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagebrilliantwalkbossh01.prefab",
+    "-207373268151921742": {"m_Text": ["Hidden", "Oculto"]},
+    "7209238538594682121": {"m_Text": ["Locked text configurations", "Configurações de texto bloqueadas"]}
+  },
+  "prefab:resource/matrix/d73fa75ec93eead9.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagejuqingswimming.prefab",
+    "797253280813698372": {"m_Text": ["Cleared", "Concluído"]},
+    "944069389085563934": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/db0d97dd414eaa34.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridfuncharactertowerbattle.prefab",
+    "-1796509433844799825": {"m_Text": ["Basic Mechanics Tutorial", "Tutorial de Mecânicas Básicas"]}
+  },
+  "prefab:resource/matrix/e55c2579decc39f0.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelstageactiveskip.prefab",
+    "-8553386487144063451": {"m_Text": ["Upload", "Enviar"]},
+    "-8341822031559488838": {"m_Text": ["The uploaded logs will be used only for troubleshooting purposes. Thank you for your understanding and support!", "Os registros enviados serão usados apenas para solucionar problemas. Obrigado pela compreensão e pelo apoio!"]},
+    "-8208606425832135539": {"m_Text": ["Locked", "Bloqueado"]},
+    "-8173640063762620531": {"m_Text": ["Main", "Principal"]},
+    "-7699061172773400344": {"m_Text": ["Back", "Voltar"]},
+    "-6885801852965414816": {"m_Text": ["I acknowledge and consent to uploading the log files.", "Reconheço e concordo com o envio dos arquivos de registro."]},
+    "-6719195012698559092": {"m_Text": ["Main", "Principal"]},
+    "-6311643906303942055": {"m_Text": ["Close", "Fechar"]},
+    "-4906753671586177495": {"m_Text": ["Complete", "Concluir"]},
+    "-4821025209410588089": {"m_Text": ["Back", "Voltar"]},
+    "-4586361213924022272": {"m_Text": ["Uploading journal...", "Enviando diário..."]},
+    "-3925216686249583337": {"m_Text": ["Back", "Voltar"]},
+    "-2995118487214320562": {"m_Text": ["Main", "Principal"]},
+    "-2977977282296565786": {"m_Text": ["Current Theme", "Tema atual"]},
+    "-2297255832433000496": {"m_Text": ["Upload again", "Enviar novamente"]},
+    "-2167421969636618983": {"m_Text": ["Upload", "Enviar"]},
+    "-1927504239164423696": {"m_Text": ["Set Theme Music", "Definir música-tema"]},
+    "-1051321045671246002": {"m_Text": ["Do Not Remind Again", "Não lembrar novamente"]},
+    "-588106859640541705": {"m_Text": ["New Text", null]},
+    "293689682681438042": {"m_Text": ["Upload again", "Enviar novamente"]},
+    "1194199289016799735": {"m_Text": ["Upload again", "Enviar novamente"]},
+    "1272686998011469471": {"m_Text": ["Back", "Voltar"]},
+    "1864612186849303495": {"m_Text": ["Journal Upload", "Envio de diário"]},
+    "2036768666801185281": {"m_Text": ["Back", "Voltar"]},
+    "2182158428106286936": {"m_Text": ["Main", "Principal"]},
+    "2291860455444901125": {"m_Text": ["[Uploading journal. Please do not perform any other operation]", "[Enviando diário. Não realize nenhuma outra operação]"]},
+    "2529761638944817376": {"m_Text": ["Main", "Principal"]},
+    "2924138579635140198": {"m_Text": ["Complete <color=#00c0ff>[Heart-Lock Trial]</color> with a 3-star rating", "Conclua o <color=#00c0ff>[Teste do Coração Trancado]</color> com classificação de 3 estrelas"]},
+    "3281776911104957991": {"m_Text": ["Do Not Remind Again", "Não lembrar novamente"]},
+    "4653891635935484872": {"m_Text": ["Upload", "Enviar"]},
+    "4901779697108231981": {"m_Text": ["Set Theme Music", "Definir música-tema"]},
+    "5144472221019361700": {"m_Text": ["Obtain \"Scene Name\" to unlock", "Obtenha \"Nome do cenário\" para desbloquear"]},
+    "5353448547397653293": {"m_Text": ["Set Theme Music", "Definir música-tema"]},
+    "5547299595881277924": {"m_Text": ["Close", "Fechar"]},
+    "5665711178099966116": {"m_Text": ["Main", "Principal"]},
+    "5858033551610713649": {"m_Text": ["Vanguard Sound", "Som da Vanguarda"]},
+    "5906830323978575427": {"m_Text": ["Lucia: Crimson Abyss", "Lucia: Abismo Carmesim"]},
+    "6106219680012267223": {"m_Text": ["Frozen Darkness - Narwhal", "Frozen Darkness - Narwhal"]},
+    "6423832308753194263": {"m_Text": ["Back", "Voltar"]},
+    "7387825165763460485": {"m_Text": ["Close", "Fechar"]},
+    "8496123591923301287": {"m_Text": ["Tap the empty space to close the window", "Toque no espaço vazio para fechar a janela"]}
+  },
+  "prefab:resource/matrix/e8c0ea39469a1bd6.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagejuqingsummer.prefab",
+    "5594662314142122268": {"m_Text": ["Cleared", "Concluído"]},
+    "8690591310828824353": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/e99a1d6a53c2271c.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelstageactivemainlinebattlenormal.prefab",
+    "-5955008362029019574": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]},
+    "638567829099906868": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]}
+  },
+  "prefab:resource/matrix/ec84314fd929ffe5.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/panelstagelockpracticerectanglezx7.prefab",
+    "4028031036059677909": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]},
+    "5388406921271821676": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]}
+  },
+  "prefab:resource/matrix/fad419dccf29d606.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridstagesquaremw.prefab",
+    "9198417223088675068": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/fc7d24d37d701aa9.uab": {
+    "_nome": "assets/product/ui/componentprefab/gridstage/gridblackrockstagestory.prefab",
+    "1733532878958940221": {"m_Text": ["Stage Name", "Nome da fase"]},
+    "1754590318849875593": {"m_Text": ["Hidden", "Oculto"]}
+  }
+}

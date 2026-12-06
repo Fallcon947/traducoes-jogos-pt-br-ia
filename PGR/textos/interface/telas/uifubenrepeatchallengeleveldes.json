@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/fcb61f6316d51b89.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenrepeatchallengeleveldes.prefab",
+    "-9135260158612548911": {"m_Text": ["No Bonuses", "Sem bônus"]},
+    "-9006772967020524118": {"m_Text": ["No Bonuses", "Sem bônus"]},
+    "-5006440661599346734": {"m_Text": ["Daily EXP Limit: 30000/35000", "Limite diário de EXP: 30.000/35.000"]},
+    "-3460825647979243608": {"m_Text": ["Authority Level", "Nível de autoridade"]}
+  }
+}

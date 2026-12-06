@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/c1fbc6776b4493f8.uab": {
+    "_nome": "assets/product/ui/prefab/uiactivitybosssinglereward.prefab",
+    "-7733029326166981079": {"m_Text": ["Claim", "Resgatar"]},
+    "-7182046177277726273": {"m_Text": ["Claim", "Resgatar"]},
+    "-276080093652170322": {"m_Text": ["Claim", "Resgatar"]},
+    "1367217585687293490": {"m_Text": ["Claim", "Resgatar"]},
+    "1477201997204668904": {"m_Text": ["Claimed", "Resgatado"]},
+    "4649668748331001465": {"m_Text": ["Collection Targets", "Metas de coleta"]},
+    "7307821144005130349": {"m_Text": [" R E C E I V E", " R E S G A T A R"]},
+    "7676670809837212795": {"m_Text": ["Reward Requirements", "Requisitos da recompensa"]},
+    "7744308476708884160": {"m_Text": [" R E C E I V E D", " R E S G A T A D O"]}
+  }
+}

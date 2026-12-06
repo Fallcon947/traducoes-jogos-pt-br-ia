@@ -1,0 +1,20 @@
+{
+  "prefab:document/matrix/ab9daa88d88eda36.uab": {
+    "_nome": "assets/product/ui/prefab/uiguidefight.prefab",
+    "-9191508491265197619": {"m_Text": ["Claimed", "Resgatado"]},
+    "-7768519777741563075": {"m_Text": ["Upgraded", "Aprimorado"]},
+    "-3775264436504623105": {"m_Text": ["Connecting", "Conectando"]},
+    "5320491405254397617": {"m_Text": ["Connecting", "Conectando"]},
+    "5998465726722599338": {"m_Text": ["Insufficient Coins", "Moedas insuficientes"]},
+    "9205554261853655729": {"m_Text": ["Skip", "Pular"]}
+  },
+  "prefab:resource/matrix/ab9daa88d88eda36.uab": {
+    "_nome": "assets/product/ui/prefab/uiguidefight.prefab",
+    "-9191508491265197619": {"m_Text": ["Claimed", "Resgatado"]},
+    "-7768519777741563075": {"m_Text": ["Upgraded", "Aprimorado"]},
+    "1062929184508585751": {"m_Text": ["Connecting", "Conectando"]},
+    "5354002925761746515": {"m_Text": ["Connecting", "Conectando"]},
+    "5998465726722599338": {"m_Text": ["Insufficient Coins", "Moedas insuficientes"]},
+    "9205554261853655729": {"m_Text": ["Skip", "Pular"]}
+  }
+}

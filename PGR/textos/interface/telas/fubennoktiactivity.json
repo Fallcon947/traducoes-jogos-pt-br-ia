@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/80bf1eb656834fc0.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennoktiactivity/fubennoktiactivity01.prefab",
+    "-5962823449054173342": {"m_Text": ["Teaching Mode", "Modo de ensino"]},
+    "-2420052759387650577": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "-1977714204695974833": {"m_Text": ["Acquirement", "Aquisição"]},
+    "-868876047173842658": {"m_Text": ["Claim", "Resgatar"]},
+    "1298853498005144324": {"m_Text": ["Claim", "Resgatar"]},
+    "4560077289078100133": {"m_Text": ["Claim", "Resgatar"]},
+    "6187797450983584660": {"m_Text": ["Claim", "Resgatar"]},
+    "7204742431253707900": {"m_Text": ["Claimed", "Resgatado"]},
+    "7828262691963917584": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "9070542813406575536": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]}
+  },
+  "prefab:resource/matrix/bb5d6f3386324188.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennoktiactivity/fubennoktiactivity02.prefab",
+    "-7505114499921574066": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "-7103732018644476705": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "-6821443788438358125": {"m_Text": ["Acquirement", "Aquisição"]},
+    "-6696002885592084074": {"m_Text": ["Claim", "Resgatar"]},
+    "-6102263034183870297": {"m_Text": ["Obtain after capturing all Strongholds", "Obtida após capturar todas as Fortalezas"]},
+    "-2326686019719838359": {"m_Text": ["Challenge Mode", "Modo desafio"]},
+    "665866900179099276": {"m_Text": ["Claimed", "Resgatado"]},
+    "2611802392556256379": {"m_Text": ["Claim", "Resgatar"]},
+    "2738833217980293874": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "2844874197424663983": {"m_Text": ["Claim", "Resgatar"]},
+    "3013673261113337718": {"m_Text": ["Claimed", "Resgatado"]},
+    "6980780396576399006": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "8822557685756179071": {"m_Text": ["Claim", "Resgatar"]}
+  }
+}

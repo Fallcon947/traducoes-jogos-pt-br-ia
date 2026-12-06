@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/b799ce5b443130f9.uab": {
+    "_nome": "assets/product/ui/prefab/uiarenabattleroletips.prefab",
+    "-6225620010274582775": {"m_Text": ["Not Equipped", "Não equipado"]},
+    "-3069568834558459733": {"m_Text": ["Player Lineup", "Escalação de jogadores"]},
+    "-2246094690082929899": {"m_Text": ["Battle Power", "Poder de combate"]},
+    "-512709578846915535": {"m_Text": ["Not Deployed", "Não implantado"]},
+    "1096157412921903474": {"m_Text": ["Lucia: Crimson Abyss", "Lucia: Abismo Carmesim"]},
+    "2604765195443134482": {"m_Text": ["Current Highest Points", "Pontos mais altos atuais"]},
+    "9177466537062911173": {"m_Text": ["Machine Factory", "Fábrica de Máquinas"]}
+  }
+}

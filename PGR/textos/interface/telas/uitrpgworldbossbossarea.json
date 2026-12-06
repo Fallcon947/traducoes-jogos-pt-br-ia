@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/2c88a11809281cdd.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgworldbossbossarea.prefab",
+    "-8754049716446164793": {"m_Text": ["Attempts: ", "Tentativas: "]},
+    "-7917478424297969624": {"m_Text": ["Challenge Reward", "Recompensa do Desafio"]},
+    "-7226996376821124166": {"m_Text": ["6 Days", "6 dias"]},
+    "-4581736188713441307": {"m_Text": ["Current HP", "Atual PV"]},
+    "-3891106717157261187": {"m_Text": ["Back", "Voltar"]},
+    "-3460307745637240551": {"m_Text": ["Main", "Início"]},
+    "-2559417099871147552": {"m_Text": ["Main", "Início"]},
+    "-1513071375492060084": {"m_Text": ["Main", "Início"]},
+    "-1480676739834439872": {"m_Text": ["Claimed", "Resgatado"]},
+    "-1102477793330207285": {"m_Text": ["Main", "Início"]},
+    "-1074880629337119825": {"m_Text": ["Back", "Voltar"]},
+    "1278363827512222082": {"m_Text": ["Main", "Início"]},
+    "1468852150602902639": {"m_Text": ["Common Talent", "Talento Comum"]},
+    "2303542189886523976": {"m_Text": ["Back", "Voltar"]},
+    "2423728717884248846": {"m_Text": ["Back", "Voltar"]},
+    "2508988750572551590": {"m_Text": ["Enemy Info", "Informações do inimigo"]},
+    "3044840933606740370": {"m_Text": ["Main", "Início"]},
+    "4040917055275035868": {"m_Text": ["Back", "Voltar"]},
+    "4167875469845000234": {"m_Text": ["Back", "Voltar"]},
+    "4272820936223668321": {"m_Text": ["Event Stamina: ", "Vigor do Evento: "]},
+    "4670602891597027802": {"m_Text": ["A mysterious Ascendant who holds a book in its hand. After several\nencounters with Babylonia, its form has evolved accordingly.", "Um misterioso Ascendente que segura um livro nas mãos. Depois de vários \n encontros com Babylonia, sua forma evoluiu de acordo."]},
+    "6629050071274725147": {"m_Text": ["Common Talent", "Talento Comum"]},
+    "6629662593516040213": {"m_Text": ["Time", "Hora"]}
+  }
+}

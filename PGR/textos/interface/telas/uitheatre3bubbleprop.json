@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/5d7b5889e2bc2b4c.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3bubbleprop.prefab",
+    "-8921138109665168065": {"m_Text": ["Effect Description", "Descrição do efeito"]},
+    "-7609318304201339305": {"m_Text": ["Artifact Effect", "Efeito de artefato"]},
+    "3492801659416439349": {"m_Text": ["Set Name", "Nome do conjunto"]}
+  }
+}

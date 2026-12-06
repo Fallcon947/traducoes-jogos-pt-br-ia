@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/526817566e892cd8.uab": {
+    "_nome": "assets/product/ui/prefab/uidormcomponent.prefab",
+    "-9150998889185791374": {"m_Text": ["Mood Recovery/hr", "Recuperação do humor/hora"]},
+    "-8608882779710602450": {"m_Text": ["Recraft", "Recriar"]},
+    "-7145689277406317816": {"m_Text": ["Likes: ", "Gostos: "]},
+    "-6926029556593782993": {"m_Text": ["Great Cthulhu\nGo back to sleep\nThank you", "Ótimo Cthulhu\nVolte a dormir\nObrigado"]},
+    "-6124171362618270157": {"m_Text": ["Current Effect", "Efeito Atual"]},
+    "-5743253718440306680": {"m_Text": ["Current Effect", "Efeito Atual"]},
+    "-5090003737306550265": {"m_Text": ["Stamina Recovery/hr", "Recuperação de resistência/hora"]},
+    "-4957204821307466451": {"m_Text": ["Assad's Fish Tank", "Aquário de Assad"]},
+    "-4181730852988224792": {"m_Text": ["Mood: ", "Humor: "]},
+    "-3886342961640606595": {"m_Text": ["Mood Recovery/hr", "Recuperação do humor/hora"]},
+    "-3292494077031214947": {"m_Text": ["It’s beginning to look a lot like Fishmen\nThat I guarantee\n...", "Está começando a parecer muito com Fishmen\nIsso eu garanto\n..."]},
+    "-159531507587985555": {"m_Text": ["Stamina", "Vigor"]},
+    "1869140859427074422": {"m_Text": ["Stamina Recovery/hr", "Recuperação de resistência/hora"]},
+    "4634357069387266660": {"m_Text": ["Mood: ", "Humor: "]},
+    "5251364910302597388": {"m_Text": ["Recraft", "Recriar"]},
+    "7366554084458316043": {"m_Text": ["Pat", "Afagar"]},
+    "7654604768200868495": {"m_Text": ["Next Requirement", "Próximo requisito"]},
+    "8065227059670692081": {"m_Text": ["Pat", "Afagar"]},
+    "9160636889325055326": {"m_Text": ["Recraft", "Recriar"]}
+  }
+}

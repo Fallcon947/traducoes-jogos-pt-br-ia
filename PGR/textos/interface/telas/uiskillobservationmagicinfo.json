@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/5ddf453127db341d.uab": {
+    "_nome": "assets/product/ui/prefab/uiskillobservationmagicinfo.prefab",
+    "-7463396165173292505": {"m_Text": ["Hot", "Destaque"]},
+    "-4186184398892769460": {"m_Text": ["Tank/Breaker Form", "Formulário do Tanque/Disjuntor"]},
+    "-3159015632698974581": {"m_Text": ["Tank/Breaker Form", "Formulário do Tanque/Disjuntor"]},
+    "-1807944754481850248": {"m_Text": ["Ingredient Preparation", "Preparação de Ingredientes"]},
+    "4708515042843092587": {"m_Text": ["Physical", "Físico"]},
+    "6928624757465773018": {"m_Text": ["Tank/Breaker Form", "Formulário do Tanque/Disjuntor"]},
+    "7975669633754717176": {"m_Text": ["Tank/Breaker Form", "Formulário do Tanque/Disjuntor"]},
+    "8579250297763514992": {"m_Text": ["Tank/Breaker Form", "Formulário do Tanque/Disjuntor"]}
+  }
+}

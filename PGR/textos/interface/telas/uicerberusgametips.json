@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/be1099619456d030.uab": {
+    "_nome": "assets/product/ui/prefab/uicerberusgametips.prefab",
+    "-8438547580065663869": {"m_Text": ["News", "Notícias"]},
+    "-7680231048912474596": {"m_Text": ["V30 [Across the Ruined Sea] Version Update News", "V30 [Across the Ruined Sea] Notícias sobre atualização de versão"]},
+    "-6444077339719433791": {"m_Text": ["Stage Name", "Nome artístico"]},
+    "-6281360535293044783": {"m_Text": ["News", "Notícias"]},
+    "-6121121947769349103": {"m_Text": ["Supply", "Fornecimento"]},
+    "-4605776863919078224": {"m_Text": ["News", "Notícias"]},
+    "-203128812440906267": {"m_Text": ["[Left Unsaid] PV Public 1", "[Não dito] PV Público 1"]},
+    "-25798783653733762": {"m_Text": ["Enter Battle", "Entre na batalha"]},
+    "125230579841998710": {"m_Text": ["Enter Battle", "Entre na batalha"]},
+    "1106562556908632786": {"m_Text": ["Mechanism Description", "Descrição do mecanismo"]},
+    "1775451595007969861": {"m_Text": ["Placeholder", "Placeholder"]},
+    "2216485841165156208": {"m_Text": ["Goals and Clear Rewards", "Metas e recompensas claras"]},
+    "2490264600948603524": {"m_Text": ["Loading", "Carregando"]},
+    "3096032230909221144": {"m_Text": ["News", "Notícias"]},
+    "4252232380158152823": {"m_Text": ["Important", "Importante"]},
+    "4768120409613894628": {"m_Text": ["<color=#dbd146>Tremendously dangerous</color>! In this stage, <color=#dbd146>characters cannot revive</color>.", "<color=#dbd146>Tremendamente perigoso</color>! Nesta fase, <color=#dbd146>personagens não podem reviver</color>."]},
+    "5466811758411892903": {"m_Text": ["Event", "Evento"]},
+    "6174007579449888141": {"m_Text": ["Event Details", "Detalhes do Evento"]},
+    "6519620506391752740": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "7738064841269173558": {"m_Text": ["Enter Battle", "Entre na batalha"]},
+    "7803854427303344969": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "8178238410369266254": {"m_Text": [" —.Across the Ruined Sea—New Character | Weapon | Coating", " —.Através do Mar Arruinado — Novo Personagem | Arma | Revestimento"]},
+    "8840663322151537207": {"m_Text": ["[Left Unsaid] PV Public 1", "[Não dito] PV Público 1"]}
+  }
+}

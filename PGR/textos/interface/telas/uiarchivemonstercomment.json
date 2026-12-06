@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/13569b33417bc607.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivemonstercomment.prefab",
+    "-8832744017641298207": {"m_Text": ["Sister", "Irmã"]},
+    "-7352627389711147831": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "-6805650390898532025": {"m_Text": ["423 Members", "423 membros"]},
+    "-6405988918735260052": {"m_Text": ["423 Members", "423 membros"]},
+    "-6038794323492612741": {"m_Text": ["Difficulty", "Dificuldade"]},
+    "-5843812195298970809": {"m_Text": ["423 Members", "423 membros"]},
+    "-5714672042608259590": {"m_Text": ["854314 Comments", "854314 comentários"]},
+    "-4680601569803619307": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "-4320515988923263937": {"m_Text": ["423 Members", "423 membros"]},
+    "-2206638295811403976": {"m_Text": ["423 Members", "423 membros"]},
+    "-1691456029293357518": {"m_Text": ["854314 Comments", "854314 comentários"]},
+    "-1132498995061036519": {"m_Text": ["423 Members", "423 membros"]},
+    "-581207407913926410": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "702299177624756457": {"m_Text": ["423 Members", "423 membros"]},
+    "1363013753887872641": {"m_Text": ["423 Members", "423 membros"]},
+    "1963801409082476164": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "2153390946830757914": {"m_Text": ["423 Members", "423 membros"]},
+    "2406168310333007878": {"m_Text": ["Comment", "Comentário"]},
+    "3738725853055980892": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "4110350245598391826": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "4658531249866954615": {"m_Text": ["Rating", "Avaliação"]},
+    "5335415573524657135": {"m_Text": ["423 Members", "423 membros"]},
+    "5346683321524863798": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "5361841309290196291": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "6080754538397254100": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "8635681223974717827": {"m_Text": ["Show top 10 selected tags", "Mostrar as 10 principais tags selecionadas"]},
+    "8970579019309990914": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]}
+  }
+}

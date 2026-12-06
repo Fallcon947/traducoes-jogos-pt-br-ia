@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/8ab2b83069a41e7d.uab": {
+    "_nome": "assets/product/ui/prefab/uisimulatetrainmain.prefab",
+    "-9112097459140352481": {"m_Text": ["Unlocks on July 13", "Desbloqueio em 13 de julho"]},
+    "-8473998349443735514": {"m_Text": ["Main", "Início"]},
+    "-8146901959564568796": {"m_Text": ["Challenge Progress", "Progresso do Desafio"]},
+    "-7983582626153266910": {"m_Text": ["Challenge Progress", "Progresso do Desafio"]},
+    "-6497870753295816502": {"m_Text": ["Challenge Progress", "Progresso do Desafio"]},
+    "-6454522274215549905": {"m_Text": ["Available", "Disponível"]},
+    "-5339592845921331796": {"m_Text": ["Back", "Voltar"]},
+    "-4692427613993996178": {"m_Text": ["31 days", "31 dias"]},
+    "-4334675547801453085": {"m_Text": ["Back", "Voltar"]},
+    "-4198793982475984494": {"m_Text": ["Event Title", "Título do Evento"]},
+    "-4156755891577999266": {"m_Text": ["Unlocks on July 13", "Desbloqueio em 13 de julho"]},
+    "-3467613780076456801": {"m_Text": ["Back", "Voltar"]},
+    "-3445677115048150704": {"m_Text": ["Back", "Voltar"]},
+    "-2355293641243485353": {"m_Text": ["Main", "Início"]},
+    "-2265425525340988176": {"m_Text": ["Unlocks on July 13", "Desbloqueio em 13 de julho"]},
+    "-977070801105328122": {"m_Text": ["Main", "Início"]},
+    "312732879590233815": {"m_Text": ["Available", "Disponível"]},
+    "960032486101690556": {"m_Text": ["Main", "Início"]},
+    "1061480454356687442": {"m_Text": ["Available", "Disponível"]},
+    "1295138142564850244": {"m_Text": ["Main", "Início"]},
+    "1590227595426184451": {"m_Text": ["Back", "Voltar"]},
+    "2063364331464499174": {"m_Text": ["Remaining Time:", "Tempo restante:"]},
+    "2165032142983813539": {"m_Text": ["Available", "Disponível"]},
+    "3271296467347420711": {"m_Text": ["Main", "Início"]},
+    "3517032104698886673": {"m_Text": ["Unlocks on July 13", "Desbloqueio em 13 de julho"]},
+    "6174328817391913296": {"m_Text": ["Challenge Progress", "Progresso do Desafio"]},
+    "6706132057759185724": {"m_Text": ["Event Info", "Informações do evento"]},
+    "9194754492335177538": {"m_Text": ["Back", "Voltar"]}
+  }
+}

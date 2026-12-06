@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/aab04977f906716c.uab": {
+    "_nome": "assets/product/ui/prefab/uiactivitychapter.prefab",
+    "-8524042868482442503": {"m_Text": ["ACTIVE", "ATIVO"]},
+    "-7873613523340058444": {"m_Text": ["Back", "Voltar"]},
+    "-6432052946520310345": {"m_Text": ["Killed", "Morto"]},
+    "-5125153674435896354": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "-4224854061807402540": {"m_Text": ["Back", "Voltar"]},
+    "-2205863173475366444": {"m_Text": ["Main", "Início"]},
+    "-2070934659584512259": {"m_Text": ["Event", "Evento"]},
+    "-482803021844155908": {"m_Text": ["Co-op (Event)", "Cooperativa (Evento)"]},
+    "402253599277509271": {"m_Text": ["Back", "Voltar"]},
+    "560510163932034057": {"m_Text": ["Main", "Início"]},
+    "3037008408882944408": {"m_Text": ["Back", "Voltar"]},
+    "4055308743279926477": {"m_Text": ["Limited Access", "Acesso limitado"]},
+    "4971127477007474152": {"m_Text": ["Back", "Voltar"]},
+    "5747940419294670427": {"m_Text": ["Event Time Left: 01:59:26", "Tempo restante do evento: 01:59:26"]},
+    "6015802301639333131": {"m_Text": ["Main", "Início"]},
+    "7826613385521351626": {"m_Text": ["Main", "Início"]},
+    "7836719442086008019": {"m_Text": ["Main", "Início"]},
+    "7882388518328449787": {"m_Text": ["Main", "Início"]},
+    "8019949074695159732": {"m_Text": ["Clear Main Story Crisis 2-16", "Limpar história principal crise 2-16"]},
+    "8866136904057331481": {"m_Text": ["Back", "Voltar"]}
+  }
+}

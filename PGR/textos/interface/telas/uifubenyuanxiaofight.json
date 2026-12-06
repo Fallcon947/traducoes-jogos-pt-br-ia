@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/b66a812b3e4f5a1b.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenyuanxiaofight.prefab",
+    "-9026093199402739156": {"m_Text": ["Report", "Relatório"]},
+    "-8638473244096060914": {"m_Text": ["Add Friend", "Adicionar amigo"]},
+    "-6889162459200293969": {"m_Text": ["Like +1", "Curtir +1"]},
+    "-6885902031766720287": {"m_Text": ["Report", "Relatório"]},
+    "-5372453332951318037": {"m_Text": ["Fraud", "Fraude"]},
+    "-5218286643489176112": {"m_Text": ["Like +1", "Curtir +1"]},
+    "-4019269085280234142": {"m_Text": ["Countdown", "Contagem regressiva"]},
+    "-3129136118079361936": {"m_Text": ["CONFIRM", "CONFIRMAR"]},
+    "-1662255116054127339": {"m_Text": ["Next Grade", "Próxima série"]},
+    "-1467850785852834737": {"m_Text": ["Grade Result Calculation", "Cálculo do resultado da nota"]},
+    "-944655100832097643": {"m_Text": ["Add Friend", "Adicionar amigo"]},
+    "1210177060109773267": {"m_Text": ["Other reason", "Outro motivo"]},
+    "1340258482893573384": {"m_Text": ["You", "Você"]},
+    "3159601967113865917": {"m_Text": ["Vulgar remarks", "Observações vulgares"]},
+    "3180713000204712646": {"m_Text": ["Report", "Relatório"]},
+    "3282929865204992270": {"m_Text": ["You", "Você"]},
+    "3525811598641935835": {"m_Text": ["Submitting report", "Envio de relatório"]},
+    "3664173047205568517": {"m_Text": ["Report", "Relatório"]},
+    "3781648445612723629": {"m_Text": ["Damage", "Dano"]},
+    "3880793129682387660": {"m_Text": ["Confirm", "Confirmar"]},
+    "5731362304727743857": {"m_Text": ["Damage", "Dano"]},
+    "7230468798959190822": {"m_Text": ["Please enter the reason...", "Insira o motivo..."]},
+    "8518305142628563001": {"m_Text": ["My name has 8 characters", "Meu nome tem 8 caracteres"]},
+    "8830169839468821623": {"m_Text": ["My name has 8 characters", "Meu nome tem 8 caracteres"]},
+    "8945407227596619971": {"m_Text": ["Ads", "Anúncios"]},
+    "9020619023178922709": {"m_Text": ["- Tap the blank area to continue -", "- Toque na área em branco para continuar -"]}
+  }
+}

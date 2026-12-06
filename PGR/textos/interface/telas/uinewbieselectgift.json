@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/85373404c7d4a1dd.uab": {
+    "_nome": "assets/product/ui/prefab/uinewbieselectgift.prefab",
+    "-7883641765545177667": {"m_Text": ["(Choose <color=#0e70bd>5</color> rewards)", "(Escolha <color=#0e70bd>5</color> recompensas)"]},
+    "-5556046620109287473": {"m_Text": ["Clear Selection", "Limpar seleção"]},
+    "-4153308535628206170": {"m_Text": ["Clear Selection", "Limpar seleção"]},
+    "-4135876634835059017": {"m_Text": ["Choice Pack", "Pacote de escolha"]},
+    "-3001945657878557237": {"m_Text": ["Cancel", "Cancelar"]},
+    "3757792841716936522": {"m_Text": ["Selected", "Selecionado"]},
+    "4290202396300816884": {"m_Text": ["Lucia", "Lucia"]},
+    "4905063376426042393": {"m_Text": ["(Owned)", "(Proprietário)"]},
+    "8981218350077772748": {"m_Text": ["Cancel", "Cancelar"]}
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/2a265d9096391d22.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerfighttabmacro.prefab",
+    "-8454618199190028715": {"m_Text": ["<size=50><b>Tips:</b></size>\n\nYou can export the operation table from the playback file.\nAfter selecting playback in the playback tool, press the \"Export Operation Macro\" button.\nFor multiple selections, directly press the \"Export All Operation Macros\" button.\n", "<size=50><b>Dicas:</b></size>\n\nVocê pode exportar a tabela de operações do arquivo de reprodução.\nApós selecionar a reprodução na ferramenta de reprodução, pressione o botão \"Exportar macro de operação\".\nPara seleções múltiplas, pressione diretamente o Botão \"Exportar todas as macros de operação\".\n"]},
+    "-6302271467823517620": {"m_Text": ["No operation macro data", "Nenhum dado macro de operação"]},
+    "-5162609665235567646": {"m_Text": ["File", "Arquivo"]},
+    "-4936728915478137881": {"m_Text": ["Delete", "Excluir"]},
+    "-4109113901098192127": {"m_Text": ["Date:2021/11/08 11:34:04,Stage:90090001,Npc:1001 1002 1003", "Date:2021/11/08 11:34:04,Stage:90090001,Npc:1001 1002 1003"]},
+    "-942932508759138757": {"m_Text": ["Reload Configuration", "Configuração de atualização"]},
+    "1238875356714687582": {"m_Text": ["Use\n", "Usar\n"]},
+    "2597890639002758069": {"m_Text": ["Open ID index file", "Abrir arquivo de índice de ID"]},
+    "3001851813356432744": {"m_Text": ["Mission Operation Macro", "Macro de Operação da Missão"]},
+    "5315454130131799104": {"m_Text": ["Open file location", "Abrir local do arquivo"]},
+    "6308815259682217839": {"m_Text": ["Add Operation Macro", "Adicionar macro de operação"]}
+  }
+}

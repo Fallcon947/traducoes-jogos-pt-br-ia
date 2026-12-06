@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/6e468ac56201456c.uab": {
+    "_nome": "assets/product/ui/prefab/uimovie/uimoviesummary.prefab",
+    "-9142204527454240849": {"m_Text": ["Skip", "Pular"]},
+    "-8416547746096397223": {"m_Text": ["Keep Watching", "Assistir"]},
+    "-6358746295485807599": {"m_Text": ["Cancel", "Cancelar"]},
+    "-5300108739418797481": {"m_Text": ["Cutscene Skip Notice", "Pular cena"]},
+    "-4977335448405566615": {"m_Text": ["Pause", "Pausar"]},
+    "-4768169689367676230": {"m_Text": ["Continue", "Continuar"]},
+    "-4697893860889025894": {"m_Text": ["Confirm", "Confirmar"]},
+    "-2709311456768989858": {"m_Text": ["SKIP", "PULAR"]},
+    "-2470801378840926121": {"m_Text": ["Story Overview", "Resumo da História"]},
+    "-2329636875224624202": {"m_Text": ["Confirm", "Confirmar"]},
+    "-1225476955318143130": {"m_Text": ["Pause", "Pausar"]},
+    "-641118821012565228": {"m_Text": ["Pause", "Pausar"]},
+    "-138271677114193776": {"m_Text": ["Story Overview", "Resumo da História"]},
+    "838373144967378150": {"m_Text": ["Continue", "Continuar"]},
+    "1479304038579845597": {"m_Text": ["Connection Error.\nReconnect?", "Erro de conexão.\nReconectar?"]},
+    "1488850249403895577": {"m_Text": ["Chapter Name", "Nome do Capítulo"]},
+    "1863291822153806048": {"m_Text": ["Watching the full story helps you understand the story development. Skip anyway?", "Assistir à cena inteira ajuda a entender a história. Pular mesmo assim?"]},
+    "2841517766283043243": {"m_Text": ["SKIP", "PULAR"]},
+    "5029386757744105701": {"m_Text": ["Skip cutscene?", "Pular a cena?"]},
+    "5695727392305345764": {"m_Text": ["Pause", "Pausar"]},
+    "5929596524219433641": {"m_Text": ["Skip", "Pular"]},
+    "6265080169185913692": {"m_Text": ["Cancel", "Cancelar"]},
+    "6511305873032129731": {"m_Text": ["SKIP", "PULAR"]},
+    "6828648582521339250": {"m_Text": ["Keep Watching", "Assistir"]},
+    "8244895351752612971": {"m_Text": ["SKIP", "PULAR"]}
+  }
+}

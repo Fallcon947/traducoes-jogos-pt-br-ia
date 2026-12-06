@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/95e6e379926fe1fe.uab": {
+    "_nome": "assets/product/ui/prefab/uiconnectinglinetabletask.prefab",
+    "-7967183970823385895": {"m_Text": ["Claim", "Resgatar"]},
+    "-7353297998395143041": {"m_Text": ["Main", "Início"]},
+    "-7204863099075854711": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
+    "-7037915701308349474": {"m_Text": ["Main", "Início"]},
+    "-6962717732252900329": {"m_Text": ["Claim", "Resgatar"]},
+    "-6487714899991038762": {"m_Text": ["Go", "Ir"]},
+    "-6016525993921876374": {"m_Text": ["Daily Mission", "Missão diária"]},
+    "-5784656309903306610": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "-5414681435534661913": {"m_Text": ["Main", "Início"]},
+    "-4873608626307584888": {"m_Text": ["Back", "Voltar"]},
+    "-4464636366520297563": {"m_Text": ["Main", "Início"]},
+    "-3660253466836634369": {"m_Text": ["Claimed", "Resgatado"]},
+    "-1941112974123015624": {"m_Text": ["Challenge mission completed", "Missão de desafio concluída"]},
+    "-918108793712721841": {"m_Text": ["Back", "Voltar"]},
+    "-495848737178006565": {"m_Text": ["Claimed", "Resgatado"]},
+    "-407810483990334436": {"m_Text": ["Incomplete", "Incompleto"]},
+    "147286680060052397": {"m_Text": ["Main", "Início"]},
+    "842606780657751873": {"m_Text": ["Claim", "Resgatar"]},
+    "1409405220350859132": {"m_Text": ["Back", "Voltar"]},
+    "1420752407264610733": {"m_Text": ["Go", "Ir"]},
+    "2890563456174586888": {"m_Text": ["Back", "Voltar"]},
+    "2903655746185589549": {"m_Text": ["Daily Mission", "Missão diária"]},
+    "3380402200817496823": {"m_Text": ["Remaining Time: <color=#FFE75EFF> 10 </color>", "Tempo restante: <color=#FFE75EFF> 10 </color>"]},
+    "3438234627459823589": {"m_Text": ["Main", "Início"]},
+    "3942671693156282574": {"m_Text": ["Daily Mission", "Missão diária"]},
+    "3996404825434700820": {"m_Text": ["Back", "Voltar"]},
+    "9089896568870597312": {"m_Text": ["Back", "Voltar"]}
+  }
+}

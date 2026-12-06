@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/acd8c7cc196ce3b6.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdjournal.prefab",
+    "-8311629598923822261": {"m_Text": ["Day 1", "Dia 1"]},
+    "-4749210736270431260": {"m_Text": ["Day 1", "Dia 1"]},
+    "-2282211031708746664": {"m_Text": ["Day 1", "Dia 1"]},
+    "-2116852854647393610": {"m_Text": ["The ore production of the day will be collected at 16:32 of the next day", "A produção de minério do dia será coletada às 16h32 do dia seguinte"]},
+    "-86922109476054476": {"m_Text": ["Total Ore production", "Produção total de minério"]},
+    "2437903708279010900": {"m_Text": ["Time", "Hora"]},
+    "6139856071987207616": {"m_Text": ["Production Log", "Registro de produção"]},
+    "6284079810150758745": {"m_Text": ["Daily Ore", "Minério diário"]},
+    "8807798896524594249": {"m_Text": ["Total miners", "Total de mineradores"]}
+  }
+}

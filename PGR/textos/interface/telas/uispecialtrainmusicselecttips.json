@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/ffac5773bc9f4e02.uab": {
+    "_nome": "assets/product/ui/prefab/uispecialtrainmusicselecttips.prefab",
+    "-5561088292278857146": {"m_Text": ["Select", "Selecionar"]},
+    "-526604939545761898": {"m_Text": ["Select", "Selecionar"]},
+    "-3298311680992858": {"m_Text": ["Change Music", "Alterar música"]},
+    "198041948252699920": {"m_Text": ["Selected", "Selecionado"]},
+    "5880035948695691652": {"m_Text": ["Select", "Selecionar"]},
+    "6306257285139381152": {"m_Text": ["<  Endless Trick  >", "<  Endless Trick  >"]}
+  }
+}

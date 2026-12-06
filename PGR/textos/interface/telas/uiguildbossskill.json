@@ -1,0 +1,19 @@
+{
+  "prefab:document/matrix/99bc6cb03242e526.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildbossskill.prefab",
+    "856197202922115167": {"m_Text": ["(Triggered)", "(Acionado)"]},
+    "1561104685826030738": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "5789530296393199164": {"m_Text": ["Special Dispatch Area", "Área de Despacho Especial"]},
+    "6962362628811827001": {"m_Text": ["Valid:", "Válido:"]},
+    "9201621302213089897": {"m_Text": ["Regular Zone", "Zona Regular"]},
+    "7875543304274776626": {"m_Text": ["2 rows at max 2 rows at max at max 2 rows at max", "2 rows at max 2 rows at max at max 2 rows at max"]}
+  },
+  "prefab:resource/matrix/99bc6cb03242e526.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildbossskill.prefab",
+    "-8617992452522859991": {"m_Text": ["Special Dispatch Area", "Área de Despacho Especial"]},
+    "1561104685826030738": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "6962362628811827001": {"m_Text": ["Valid:", "Válido:"]},
+    "7875543304274776626": {"m_Text": ["2 rows at max\n2 rows at max", "No máximo 2 linhas\nNo máximo 2 linhas"]},
+    "9201621302213089897": {"m_Text": ["Regular Zone", "Zona Regular"]}
+  }
+}

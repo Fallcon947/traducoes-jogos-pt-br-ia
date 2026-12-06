@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/e11d7ec3044f8c4a.uab": {
+    "_nome": "assets/product/ui/prefab/uigachaalphabuyticket.prefab",
+    "-3300563805247765287": {"m_Text": ["Exchange", "Trocar"]},
+    "-2851772008659438317": {"m_Text": ["Exchange", "Trocar"]},
+    "-2147456984117108681": {"m_Text": ["Exchange", "Trocar"]},
+    "-2096846820200960222": {"m_Text": ["Exchange", "Trocar"]},
+    "-1556663263428244402": {"m_Text": ["Redeem Coating Voucher", "Resgatar voucher de revestimento"]},
+    "46403761850002639": {"m_Text": ["COST.", "CUSTO."]},
+    "1049482790626501552": {"m_Text": ["Remaining exchange attempts:", "Tentativas de troca restantes:"]},
+    "5628907960755178481": {"m_Text": ["Select how you want to redeem", "Selecione como deseja resgatar"]},
+    "5703560806680526278": {"m_Text": ["67.2% off", "67,2% de desconto"]},
+    "6578228184132176511": {"m_Text": ["67.2% off", "67,2% de desconto"]},
+    "8129667434666219912": {"m_Text": ["Exchange", "Trocar"]},
+    "8900652096324241634": {"m_Text": ["Exchange", "Trocar"]}
+  }
+}

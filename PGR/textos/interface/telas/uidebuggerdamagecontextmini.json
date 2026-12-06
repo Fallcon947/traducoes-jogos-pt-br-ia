@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/979e46e32ede9e5c.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerdamagecontextmini.prefab",
+    "-7625036107293041161": {"m_Text": ["Details", "Detalhes"]},
+    "-4162767607645530908": {"m_Text": ["Damage Context Details", "Detalhes do contexto do dano"]},
+    "-1954230161177830965": {"m_Text": ["Target", "Alvo"]},
+    "194535802768187245": {"m_Text": ["Details", "Detalhes"]},
+    "2221701562789308797": {"m_Text": ["Damage Context Details", "Detalhes do contexto do dano"]},
+    "4877764019567687883": {"m_Text": ["Damage Context Mini", "Contexto de dano Mini"]},
+    "8100407095106697157": {"m_Text": ["Clear", "Limpar"]}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/6544ba2966214628.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivepartner.prefab",
+    "-8005657010789575267": {"m_Text": ["Back", "Voltar"]},
+    "-7890999995313671544": {"m_Text": ["Back", "Voltar"]},
+    "-6052070422362556726": {"m_Text": ["New", "Novo"]},
+    "-4908004608663805596": {"m_Text": ["Main", "Início"]},
+    "-4554205084739223504": {"m_Text": ["No Enemy Codex yet", "Nenhum Codex do Inimigo ainda"]},
+    "-4472444149281046420": {"m_Text": ["Collect", "Coletar"]},
+    "-4285896519327387717": {"m_Text": ["Main", "Início"]},
+    "-3995586604671776374": {"m_Text": ["Back", "Voltar"]},
+    "-1737415732981915353": {"m_Text": ["NEW\n", "NOVO\n"]},
+    "-1595298763015453611": {"m_Text": ["A-Rank Partner", "Parceiro de classificação A"]},
+    "-1591454109641571084": {"m_Text": ["NEW", "NOVO"]},
+    "468772603401253174": {"m_Text": ["A-Rank Partner", "Parceiro de classificação A"]},
+    "1734867357327853282": {"m_Text": ["Main", "Início"]},
+    "1904898359207188779": {"m_Text": ["Main", "Início"]},
+    "2124426684365449162": {"m_Text": ["Basic Set", "Conjunto Básico"]},
+    "2766703177560858252": {"m_Text": ["Main", "Início"]},
+    "3667964596113021014": {"m_Text": ["Back", "Voltar"]},
+    "4657379283736837611": {"m_Text": ["Main", "Início"]},
+    "5214976124988621152": {"m_Text": ["A-Rank Partner", "Parceiro de classificação A"]},
+    "7119788001454790535": {"m_Text": ["A-Rank Partner", "Parceiro de classificação A"]},
+    "7464540962027557501": {"m_Text": ["Back", "Voltar"]},
+    "7471158320836362770": {"m_Text": ["A-Rank Partner", "Parceiro de classificação A"]},
+    "7799470776800967537": {"m_Text": ["Back", "Voltar"]},
+    "8601707501056375651": {"m_Text": ["NEW", "NOVO"]}
+  }
+}

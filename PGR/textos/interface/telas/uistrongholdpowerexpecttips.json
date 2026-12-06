@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/567647a3341723c1.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdpowerexpecttips.prefab",
+    "-5223694529504560730": {"m_Text": ["POWER EXPECT", "ESPERA DE ENERGIA"]},
+    "-4913631891173871447": {"m_Text": ["POWER EXPECT", "ESPERA DE ENERGIA"]},
+    "-4663073245005217155": {"m_Text": ["Day 4", "Dia 4"]},
+    "-107952863032243506": {"m_Text": ["Expected Electricity supply", "Fornecimento de eletricidade esperado"]},
+    "8513903534613310774": {"m_Text": ["Day 4", "Dia 4"]}
+  }
+}

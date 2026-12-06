@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/72bd021276c7caa7.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifightmovietalknew/panelfightcompletetip.prefab",
+    "-5859743443311889023": {"m_Text": ["The Enhanced Ping has boosted the score", "O Ping Aprimorado aumentou a pontuação"]},
+    "-1592924037581912193": {"m_Text": ["Identify the boss's shield color and choose matching Signal Orbs to break it or avoid it by moving to the right position.", "Identifique a cor do escudo do chefe e escolha Orbes de Sinal correspondente para quebrá-lo ou evitá-lo movendo-se para a posição correta."]},
+    "1849015714117899818": {"m_Text": ["The Enhanced Ping has boosted the score", "O Ping Aprimorado aumentou a pontuação"]}
+  },
+  "prefab:resource/matrix/7d826dafec64577f.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifightmovietalknew/panelfightmovietalk.prefab",
+    "-4511740521823932233": {"m_Text": ["Skip", "Pular"]},
+    "-2319064203628572503": {"m_Text": ["No. 21 - Cerberus Member", "Nº 21 - Membro da Cerberus"]},
+    "998471801285384441": {"m_Text": ["Skip", "Pular"]},
+    "6390998338503556352": {"m_Text": ["No. 21 - Cerberus Member", "Nº 21 - Membro da Cerberus"]},
+    "8564352489192649593": {"m_Text": ["Here is the second stage: the all-time favorite photo-shooting session! We've got some rules for you to read, inspired by the Golden Age's million-plus hits, \"Share it with Your Partner: One Hundred Tips for Taking Couple Pictures\".", "Aqui está a segunda etapa: a sessão de fotos favorita de todos os tempos! Temos algumas regras para você ler, inspiradas no best-seller de milhões de cópias da Era de Ouro, \"Compartilhe com seu parceiro: Cem dicas para tirar fotos de casal\"."]},
+    "8785821797408605313": {"m_Text": [" inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted inflicted", " causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou causou"]}
+  },
+  "prefab:resource/matrix/8024c0073394fed9.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifightmovietalknew/panelfightmoviefreecountdown.prefab",
+    "-8855964216638288272": {"m_Text": ["No. 21 - Cerberus Member", "Nº 21 - Membro da Cerberus"]},
+    "-8654098670181353820": {"m_Text": ["Lucia: Crimson Weave", "Lucia: Crimson Weave"]},
+    "-3803124894465453406": {"m_Text": ["This is the character's dialogue text.", "Este é o texto de diálogo do personagem."]},
+    "3894274531507214371": {"m_Text": ["This is the character's dialogue text.ddddddd5\n5616515", "Este é o texto de diálogo do personagem.ddddddd5\n5616515"]},
+    "4954601021421587299": {"m_Text": ["Lucia: Crimson Weave", "Lucia: Crimson Weave"]},
+    "5045239513699000832": {"m_Text": ["Lucia: Crimson Weave configuration text approx. 25 characters", "Lucia: Crimson Weave texto de configuração de aprox. 25 caracteres"]},
+    "7462825782518478262": {"m_Text": ["No. 21 - Cerberus Member", "Nº 21 - Membro da Cerberus"]},
+    "7576229388693911090": {"m_Text": ["Lucia: Crimson Weave configuration text approx. 25 characters", "Lucia: Crimson Weave texto de configuração de aprox. 25 caracteres"]}
+  }
+}

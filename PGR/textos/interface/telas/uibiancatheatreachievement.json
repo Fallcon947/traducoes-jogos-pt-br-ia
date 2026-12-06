@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/860e1aa665582a32.uab": {
+    "_nome": "assets/product/ui/prefab/uibiancatheatreachievement.prefab",
+    "-7744031735418338565": {"m_Text": ["Next reward remaining:", "Próxima recompensa restante:"]},
+    "-7683984344734246814": {"m_Text": ["Back", "Voltar"]},
+    "-7155043171258912138": {"m_Text": ["Window", "Janela"]},
+    "-6753394550178997928": {"m_Text": ["Back", "Voltar"]},
+    "-4988586210634203789": {"m_Text": ["Back", "Voltar"]},
+    "-4936590539506346406": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "-4935349702230407096": {"m_Text": ["Back", "Voltar"]},
+    "-4603184460688980245": {"m_Text": ["Window", "Janela"]},
+    "-4027627454699559903": {"m_Text": ["Main", "Início"]},
+    "-3501196373256714845": {"m_Text": ["Completed: <color=#d7c979>20</color>/99", "Concluído: <color=#d7c979>20</color>/99"]},
+    "-3064541173824137650": {"m_Text": ["Mission Name", "Nome da Missão"]},
+    "-2868966380057045356": {"m_Text": ["Back", "Voltar"]},
+    "652700061486308167": {"m_Text": ["Window", "Janela"]},
+    "669742518377980923": {"m_Text": ["Main", "Início"]},
+    "796395367820639929": {"m_Text": ["Window", "Janela"]},
+    "1425397726699356888": {"m_Text": ["Mission completed", "Missão concluída"]},
+    "1913881542316783851": {"m_Text": ["Back", "Voltar"]},
+    "2269586712793728745": {"m_Text": ["Window", "Janela"]},
+    "3312241597146631981": {"m_Text": ["Main", "Início"]},
+    "4504675992370946793": {"m_Text": ["Window", "Janela"]},
+    "5531098198604927649": {"m_Text": ["Window", "Janela"]},
+    "5749959838350639914": {"m_Text": ["Window", "Janela"]},
+    "6450921986190732252": {"m_Text": ["Main", "Início"]},
+    "7096614335380345945": {"m_Text": ["Window", "Janela"]},
+    "7849679263072579358": {"m_Text": ["Main", "Início"]},
+    "7933846329610273200": {"m_Text": ["Main", "Início"]},
+    "8002520996902540147": {"m_Text": ["Not Owned", "Não pertencente"]}
+  }
+}

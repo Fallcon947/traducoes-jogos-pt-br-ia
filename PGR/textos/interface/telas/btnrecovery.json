@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/8952ebb7ab8cdd00.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/btnrecovery.prefab",
+    "-8480333503109920460": {"m_Text": ["Recycle", "Reciclar"]},
+    "-5785925381549122189": {"m_Text": ["Recycle", "Reciclar"]},
+    "-2272943867644930848": {"m_Text": ["Pat", "Afagar"]},
+    "-1083034543633568051": {"m_Text": ["Set", "Conjunto"]},
+    "588275211961023479": {"m_Text": ["Set", "Conjunto"]},
+    "3877687476655412495": {"m_Text": ["Pat", "Afagar"]}
+  }
+}

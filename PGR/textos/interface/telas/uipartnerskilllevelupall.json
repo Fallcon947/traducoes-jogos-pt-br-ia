@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/3b423da8cd9143fb.uab": {
+    "_nome": "assets/product/ui/prefab/uipartnerskilllevelupall.prefab",
+    "-8174217698885373968": {"m_Text": ["Cogs Cost", "Custo das engrenagens"]},
+    "-3266019788650032926": {"m_Text": ["Enter a nickname", "Insira um apelido"]},
+    "-3064870846064444230": {"m_Text": ["Cost 1", "Custo 1"]},
+    "-1700513115581991403": {"m_Text": ["Select skill improvement attempts", "Selecionar tentativas de melhoria de habilidades"]},
+    "-829930307623084666": {"m_Text": ["Level Up", "Subir de nível"]},
+    "2578620965061128321": {"m_Text": ["Level Up", "Subir de nível"]},
+    "5137919045058503205": {"m_Text": ["MAX", "MÁX."]},
+    "7306579894376635465": {"m_Text": ["Cost 2", "Custo 2"]}
+  }
+}

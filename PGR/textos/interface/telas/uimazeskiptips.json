@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/55de3241fafe20aa.uab": {
+    "_nome": "assets/product/ui/prefab/uimazeskiptips.prefab",
+    "-9025822252774297528": {"m_Text": ["Main", "Principal"]},
+    "-7807535790827774006": {"m_Text": ["Incomplete", "Incompleto"]},
+    "-7752828861743929461": {"m_Text": ["Incomplete", "Incompleto"]},
+    "-5798221734489764003": {"m_Text": ["Main", "Principal"]},
+    "-5178760852541239173": {"m_Text": ["<i>Glinting Dreamwave</i>", "<i>Glinting Dreamwave</i>"]},
+    "-4560865296092424165": {"m_Text": ["Confirm", "Confirmar"]},
+    "-2345463842539320069": {"m_Text": ["Claim", "Resgatar"]},
+    "-1918409897702452043": {"m_Text": ["Main", "Principal"]},
+    "-982066398671736346": {"m_Text": ["After clearing Looking Glass Vows with any character, entering the stage again with this character will activate a Quick Clear point. Once you have cleared Looking Glass Vows with 3 characters, all the characters will have their Quick Clear points activated. Entering the Quick Clear point will teleport you directly to the maze's end.", "Depois de concluir Looking Glass Vows com qualquer personagem, entrar na fase novamente com esse personagem ativará um ponto de Conclusão Rápida. Quando você concluir Looking Glass Vows com 3 personagens, todos os personagens terão seus pontos de Conclusão Rápida ativados. Entrar no ponto de Conclusão Rápida teleporta você direto ao fim do labirinto."]},
+    "-842882179989651808": {"m_Text": ["Incomplete", "Incompleto"]},
+    "-691850290614485479": {"m_Text": ["Back", "Voltar"]},
+    "-675721327648436761": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "-574920181398206630": {"m_Text": ["Back", "Voltar"]},
+    "940101299644103273": {"m_Text": ["Claim", "Resgatar"]},
+    "958327031340248243": {"m_Text": ["Main", "Principal"]},
+    "1707386723226166235": {"m_Text": ["Confirm", "Confirmar"]},
+    "2147434320257774241": {"m_Text": ["Path of Exile", "Path of Exile"]},
+    "2246474464007505312": {"m_Text": ["Claimed", "Resgatado"]},
+    "2593035485725815645": {"m_Text": ["Back", "Voltar"]},
+    "2802243065063585157": {"m_Text": ["Back", "Voltar"]},
+    "3651405785946649838": {"m_Text": ["Quick Clear Instructions", "Instruções de Conclusão Rápida"]},
+    "4693581891999833853": {"m_Text": ["Main", "Principal"]},
+    "5696788162952723349": {"m_Text": ["Back", "Voltar"]},
+    "6177744459295302848": {"m_Text": ["Remaining Time: <color=#FFE75EFF> 10 </color>", "Tempo restante: <color=#FFE75EFF> 10 </color>"]},
+    "7232533421100263789": {"m_Text": ["Main", "Principal"]},
+    "9000058233539620827": {"m_Text": ["Back", "Voltar"]}
+  }
+}

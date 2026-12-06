@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/81c599f6758d76f3.uab": {
+    "_nome": "assets/product/ui/prefab/uiplayerpopupsetgender.prefab",
+    "-9180575933608604244": {"m_Text": ["Confirm", "Confirmar"]},
+    "-8328756953736983172": {"m_Text": ["Cancel", "Cancelar"]},
+    "-8218380706394328256": {"m_Text": ["Commandant Level Up", "Aumento de nível do Comandante"]},
+    "-8064927981542542469": {"m_Text": ["The gender you have selected will influence the subsequent stories. This information is only visible to yourself.", "O gênero selecionado influenciará as histórias seguintes. Esta informação só é visível para você."]},
+    "-7030774217074310836": {"m_Text": ["Male", "Masculino"]},
+    "-6339668526304874497": {"m_Text": ["Commandant Level Up", "Aumento de nível do Comandante"]},
+    "-4781911428803787382": {"m_Text": ["Obtained", "Obtido"]},
+    "-4135487544166917580": {"m_Text": ["Male", "Masculino"]},
+    "-111719598515311643": {"m_Text": ["Set gender", "Definir gênero"]},
+    "1122367640985011867": {"m_Text": ["Stamina Limit", "Limite de Stamina"]},
+    "1972504515452053746": {"m_Text": ["Confirm", "Confirmar"]},
+    "2100210147592915724": {"m_Text": ["You can reset gender xxx days after setting it", "Você poderá redefinir o gênero xxx dias após defini-lo"]},
+    "2527375993747626578": {"m_Text": ["Stamina Limit", "Limite de Stamina"]},
+    "3747417588757203979": {"m_Text": ["Cancel", "Cancelar"]},
+    "4278574517073509042": {"m_Text": ["Obtain Stamina", "Obter Stamina"]},
+    "4681888167723807515": {"m_Text": ["Honor Rank Up", "Aumento de Rank de Honra"]},
+    "4905023247593324394": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "6563935096162886301": {"m_Text": ["Male", "Masculino"]},
+    "6977868032252100211": {"m_Text": ["1st setup earns you 50", "A 1ª configuração rende 50"]},
+    "8528189770358036785": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

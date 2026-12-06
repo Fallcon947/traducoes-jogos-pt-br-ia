@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/73ebaa9caa6b8202.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerfightshortcut.prefab",
+    "-6507041463608822785": {"m_Text": ["Enter text...", "Digite o texto..."]},
+    "-669025952598315824": {"m_Text": ["Shortcut", "Atalho"]},
+    "6986703388789089648": {"m_Text": ["buton", ""]}
+  }
+}

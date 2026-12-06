@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/3d98b1a83f3a0c80.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivecgdetail.prefab",
+    "-8887595787600299708": {"m_Text": ["Back", "Voltar"]},
+    "-7944044158041850412": {"m_Text": ["PUNISHING", "PUNIÇÃO"]},
+    "-7217303834563536246": {"m_Text": ["Toast the Absurdity of the World", "Brinde ao Absurdo do Mundo"]},
+    "-7148268009330045628": {"m_Text": ["Back", "Voltar"]},
+    "-6142028096651014018": {"m_Text": ["Main", "Início"]},
+    "-3980896661044124198": {"m_Text": ["Back", "Voltar"]},
+    "-3652462190296709591": {"m_Text": ["Main", "Início"]},
+    "-2251312611200022393": {"m_Text": ["Main", "Início"]},
+    "-2212957387371653812": {"m_Text": ["Back", "Voltar"]},
+    "111433698376285019": {"m_Text": ["Main", "Início"]},
+    "2533671184802574989": {"m_Text": ["[Artist: Karenina]", "[Artista: Karenina]"]},
+    "2744104522998103159": {"m_Text": ["Main", "Início"]},
+    "4800332493429222695": {"m_Text": ["Main", "Início"]},
+    "5408278632818832269": {"m_Text": ["Back", "Voltar"]},
+    "8321705752912759641": {"m_Text": ["Back", "Voltar"]}
+  }
+}

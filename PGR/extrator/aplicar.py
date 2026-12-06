@@ -1,0 +1,266 @@
+"""Monta o pacote (payload/ + manifest.json) a partir de textos/ e recursos/ sobre os originais do jogo.
+
+Uso:
+  python extrator/aplicar.py "<pasta do jogo>"            # simulação: monta e confere, não grava
+  python extrator/aplicar.py "<pasta do jogo>" --gravar   # grava os bundles, o manifest e apaga blobs sem uso
+  opções: --tudo (remonta todos os bundles, não só os que mudaram)
+
+Para cada bundle com textos (traducao/indice.json diz onde está cada tabela; prefabs trazem o bundle no nome):
+  - lê o original do jogo (se o arquivo instalado for o traduzido, usa a cópia do launcher em
+    .PGR_PTBR_Backup_v4.9/original);
+  - troca cada célula pelo PT, só se o EN da célula ainda for o registrado em textos/ (senão conta como
+    "desatualizado": rode atualizar.py depois de uma atualização do jogo);
+  - aplica os recursos de recursos/indice.json (imagens, script do player de vídeo);
+  - confere o bundle remontado.
+Só os bundles cujo original ou textos mudaram são remontados (traducao/montagem.json guarda a impressão).
+Só lê a pasta do jogo; nunca grava nela.
+"""
+import collections, hashlib, importlib.util, json, os, re, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import textos as T
+
+PREF = 'PGR_Data/StreamingAssets/'
+BACKUP_LAUNCHER = '.PGR_PTBR_Backup_v4.9'
+RECURSOS = os.path.join(T.RAIZ, 'recursos')
+PAYLOAD = os.path.join(T.RAIZ, 'payload')
+MONTAGEM = os.path.join(T.TRADUCAO, 'montagem.json')
+NUCLEOS = max(2, (os.cpu_count() or 4) - 2)
+sha = lambda b: hashlib.sha256(b).hexdigest()
+
+
+def versao_jogo(jogo):
+    """Versão instalada do PGR, de version.json ({package_version:4.9.1}, sem aspas); a mesma que o launcher lê."""
+    try:
+        m = re.search(r'package_version\W*([0-9][0-9.]*)', open(os.path.join(jogo, 'version.json'), encoding='utf-8').read())
+        return m.group(1) if m else None
+    except OSError:
+        return None
+
+
+def _traducao():
+    """common/traducao.py (traducao.json da pasta do jogo no repositório)."""
+    caminho = os.path.join(os.path.dirname(T.RAIZ), 'common', 'traducao.py')
+    spec = importlib.util.spec_from_file_location('common_traducao', caminho)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def original(jogo, path, nossos):
+    """Bytes do arquivo original do jogo. nossos = hashes de arquivos traduzidos (atuais e anteriores)."""
+    raw = open(os.path.join(jogo, path), 'rb').read()
+    if sha(raw) not in nossos:
+        return raw
+    bk = os.path.join(jogo, BACKUP_LAUNCHER, 'original', path)
+    if os.path.exists(bk):
+        raw = open(bk, 'rb').read()
+        if sha(raw) not in nossos:
+            return raw
+    raise RuntimeError('original indisponível (instalado o traduzido e sem backup do launcher): ' + path)
+
+
+def por_bundle():
+    """{bundle_rel: {container: {linha: {coluna: [EN, PT]}}}} só com o que tem PT diferente do EN."""
+    ind = T.indice()['tabelas']; r = collections.defaultdict(dict); sem = []
+    for _, chave, cont in T.todos():
+        linhas = {}
+        for k, lin in cont.items():
+            if k.startswith('_'):
+                continue
+            cols = {c: v for c, v in lin.items() if not c.startswith('_') and v[1] is not None and v[1] != v[0]}
+            if cols:
+                linhas[k] = cols
+        if not linhas:
+            continue
+        if chave.startswith(T.PREFAB):
+            r[chave[len(T.PREFAB):]][chave] = linhas
+        elif chave in ind:
+            for b in ind[chave]:
+                r[b][chave] = linhas
+        else:
+            sem.append(chave)
+    if sem:
+        print('AVISO: containers sem bundle em traducao/indice.json:', len(sem), sem[:3])
+    return r
+
+
+def recursos():
+    p = os.path.join(RECURSOS, 'indice.json')
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {'bundles': {}, 'arquivos': {}}
+
+
+def _ler(nome):
+    return open(os.path.join(RECURSOS, nome), 'rb').read()
+
+
+def montar(raw, conts, rec, cont):
+    """Monta um bundle: troca células e textos de prefab, aplica recursos e confere."""
+    from bundle_pgr import abrir, arquivo_de
+    from editor_tabela import substituir_celulas
+    from unitycn import BundleCN
+    env = abrir(raw); alterados = set(); esperado = {}
+    conteiner = dict(env.container.items())
+    for c, linhas in conts.items():
+        if c.startswith(T.PREFAB):
+            continue
+        obj = conteiner.get(c)
+        if obj is None:
+            cont['tabela ausente no jogo'] += 1; continue
+        ta = obj.read(); buf = ta.m_Script.encode('utf-8', 'surrogateescape')
+        tab = T.ler_tabela(buf)
+        if tab is None:
+            cont['tabela ilegível'] += 1; continue
+        cab, lin = tab
+        ks = T.chaves_linhas(lin); pos = {k: i for i, k in enumerate(ks)}; trocas = {}
+        for k, cols in linhas.items():
+            i = pos.get(k)
+            for col, (en, pt) in cols.items():
+                j = cab.index(col) if i is not None and col in cab else None
+                if j is None or lin[i][j] != en:
+                    cont['desatualizado'] += 1; continue
+                trocas[(i, col)] = (en, pt)
+        def troca(i, col, v, trocas=trocas):
+            t = trocas.get((i, col))
+            return t[1] if t and t[0] == v else None
+        novo = substituir_celulas(buf, troca, cont)
+        if novo != buf:
+            ta.m_Script = novo.decode('utf-8', 'surrogateescape'); ta.save(); alterados.add(arquivo_de(obj))
+            esperado[c] = novo
+    pref = {}
+    for c, linhas in conts.items():
+        if c.startswith(T.PREFAB):
+            pref.update({int(k): cols['m_Text'] for k, cols in linhas.items() if 'm_Text' in cols})
+    if pref:
+        for obj in env.objects:
+            if obj.type.name != 'MonoBehaviour' or obj.path_id not in pref:
+                continue
+            en, pt = pref.pop(obj.path_id)
+            t = obj.read_typetree()
+            if t.get('m_Text') != en:
+                cont['desatualizado'] += 1; continue
+            t['m_Text'] = pt; obj.save_typetree(t); alterados.add(arquivo_de(obj)); cont['telas'] += 1
+        cont['desatualizado'] += len(pref)
+    for c, nome in (rec or {}).get('textassets', {}).items():
+        obj = conteiner[c]; ta = obj.read()
+        ta.m_Script = _ler(nome).decode('utf-8', 'surrogateescape'); ta.save(); alterados.add(arquivo_de(obj))
+        cont['recursos'] += 1
+    nos = {n: f.save() for n, f in env.file.files.items() if f in alterados}
+    for n, nome in (rec or {}).get('nos', {}).items():
+        nos[n] = _ler(nome); cont['recursos'] += 1
+    if not nos:
+        return None
+    bundle = BundleCN(raw).montar(nos)
+    for c, obj in abrir(bundle).container.items():
+        if c in esperado:
+            assert obj.read().m_Script.encode('utf-8', 'surrogateescape') == esperado[c], 'divergência em ' + c
+    return bundle
+
+
+def _impressao(conts, rec, h_orig):
+    return sha(json.dumps([h_orig, conts, rec], sort_keys=True, ensure_ascii=False).encode('utf-8'))[:20]
+
+
+def _um(args):
+    jogo, rel, conts, rec, nossos, anterior, saida_ant, gravar = args
+    cont = collections.Counter()
+    raw = original(jogo, PREF + rel, nossos)
+    ho = sha(raw); imp = _impressao(conts, rec, ho)
+    if anterior == imp and saida_ant and os.path.exists(os.path.join(PAYLOAD, 'objects', saida_ant + '.uab')):
+        return rel, ho, imp, None, cont
+    bundle = montar(raw, conts, rec, cont)
+    if bundle is None:
+        return rel, ho, imp, None, cont
+    hn = sha(bundle)
+    if gravar:
+        open(os.path.join(PAYLOAD, 'objects', hn + '.uab'), 'wb').write(bundle)
+    return rel, ho, imp, (hn, len(bundle)), cont
+
+
+def main():
+    jogo = sys.argv[1]; gravar = '--gravar' in sys.argv; tudo = '--tudo' in sys.argv
+    limpar = '--sem-limpeza' not in sys.argv
+    man_p = os.path.join(T.RAIZ, 'manifest.json'); man = json.load(open(man_p, encoding='utf-8'))
+    antigos = {f['path']: f for f in man['files']}
+    nossos = {f['patched_sha256'] for f in man['files']} | {p['patched_sha256'] for p in man.get('previous_files', [])}
+    mont = {} if tudo or not os.path.exists(MONTAGEM) else json.load(open(MONTAGEM, encoding='utf-8'))
+    pb = por_bundle(); rec = recursos()
+    for b in rec['bundles']:
+        pb.setdefault(b, {})
+    tarefas = []
+    for rel in sorted(pb):
+        m = mont.get(PREF + rel, {}); a = antigos.get(PREF + rel)
+        saida = m.get('saida') if a and a['patched_sha256'] == m.get('saida') else None
+        tarefas.append((jogo, rel, pb[rel], rec['bundles'].get(rel), nossos, m.get('impressao'), saida, gravar))
+    print('bundles com tradução:', len(tarefas), flush=True)
+    os.makedirs(os.path.join(PAYLOAD, 'objects'), exist_ok=True)
+    import multiprocessing as mp
+    novos = {}; total = collections.Counter(); iguais = 0
+    with mp.Pool(NUCLEOS) as pool:
+        for k, (rel, ho, imp, res, cont) in enumerate(pool.imap_unordered(_um, tarefas, chunksize=2), 1):
+            total.update(cont)
+            if res is None and imp == mont.get(PREF + rel, {}).get('impressao'):
+                iguais += 1; res = (antigos[PREF + rel]['patched_sha256'], antigos[PREF + rel]['size'])
+            if res:
+                novos[rel] = (ho, imp, res)
+            if k % 200 == 0:
+                print(f'  {k}/{len(tarefas)}', flush=True)
+    print('montados:', len(novos) - iguais, '| sem mudança:', iguais, '| contagem:', dict(total))
+
+    # manifest novo
+    files = []
+    for rel, (ho, imp, (hn, tam)) in sorted(novos.items()):
+        files.append(dict(path=PREF + rel, source=PREF + rel, baseline_sha256=ho, original_sha256=ho,
+                          patched_sha256=hn, blob=f'objects/{hn}.uab', size=tam))
+    blobs_extra = {}
+    for nome, src in sorted(T.indice().get('legendas', {}).items()):
+        dados = open(os.path.join(T.TEXTOS, 'legendas', nome), 'rb').read(); h = sha(dados)
+        files.append(dict(path='PGR-PTBR/Legendas/' + nome, source=PREF + src, blob=f'objects/{h}.tsv', size=len(dados),
+                          baseline_sha256=sha(original(jogo, PREF + src, nossos)), original_sha256=None,
+                          patched_sha256=h))
+        blobs_extra[f'objects/{h}.tsv'] = dados
+    for path, nome in sorted(rec['arquivos'].items()):
+        dados = _ler(nome); h = sha(dados); ho = sha(original(jogo, path, nossos))
+        files.append(dict(path=path, source=path, baseline_sha256=ho, original_sha256=ho, patched_sha256=h,
+                          blob=f'objects/{h}' + os.path.splitext(path)[1], size=len(dados)))
+        blobs_extra[files[-1]['blob']] = dados
+    prev = man.setdefault('previous_files', [])
+    vistos = {(p['path'], p['patched_sha256']) for p in prev}
+    for f in files:
+        a = antigos.get(f['path'])
+        if a and a['patched_sha256'] != f['patched_sha256'] and (a['path'], a['patched_sha256']) not in vistos:
+            prev.append({'path': a['path'], 'patched_sha256': a['patched_sha256']}); vistos.add((a['path'], a['patched_sha256']))
+    sumiram = sorted(set(antigos) - {f['path'] for f in files})
+    if sumiram:
+        print('saem do pacote (sem tradução):', len(sumiram), sumiram[:5])
+    for i in man['indexes']:
+        h = sha(open(os.path.join(jogo, i['path']), 'rb').read())
+        if h != i['sha256']:
+            print('índice do jogo mudou:', i['path']); i['sha256'] = h
+    if not gravar:
+        print('Simulação concluída (use --gravar para gravar).'); return
+
+    for b, dados in blobs_extra.items():
+        p = os.path.join(PAYLOAD, b)
+        if not os.path.exists(p):
+            open(p, 'wb').write(dados)
+    man['files'] = files
+    dados = json.dumps(man).encode('utf-8'); open(man_p, 'wb').write(dados)
+    json.dump({PREF + rel: {'impressao': imp, 'saida': hn} for rel, (ho, imp, (hn, tam)) in novos.items()},
+              open(MONTAGEM, 'w', encoding='utf-8'), indent=0)
+    if limpar:
+        usados = {os.path.basename(f['blob']) for f in files}
+        apagados = 0
+        for n in os.listdir(os.path.join(PAYLOAD, 'objects')):
+            if n not in usados:
+                os.remove(os.path.join(PAYLOAD, 'objects', n)); apagados += 1
+        print('blobs sem uso apagados:', apagados)
+    v = versao_jogo(jogo)
+    if v:
+        _traducao().registrar_jogo(T.RAIZ, v)
+    else:
+        print('aviso: version.json não lido; atualize "jogo" em traducao.json à mão')
+    print('manifest.json sha256:', sha(dados), '(atualize ManifestSha256 de Jogos.PGR em launcher/src/TraducoesPTBR.cs e recompile)')
+
+
+if __name__ == '__main__':
+    main()

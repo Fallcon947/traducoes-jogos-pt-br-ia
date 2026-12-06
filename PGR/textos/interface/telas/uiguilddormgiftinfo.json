@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/4d24c5480a18e3a7.uab": {
+    "_nome": "assets/product/ui/prefab/uiguilddormgiftinfo.prefab",
+    "-8415454715075069561": {"m_Text": ["Tap Blank Area To Close", "Toque na área em branco para fechar"]},
+    "-3055366157305091829": {"m_Text": ["Claim", "Resgatar"]},
+    "-958764024800894825": {"m_Text": ["Claimed", "Resgatado"]},
+    "1487150839305491783": {"m_Text": ["Claim", "Resgatar"]},
+    "1561149909799878386": {"m_Text": ["Weekly Contribution", "Contribuição Semanal"]},
+    "1565755078040531043": {"m_Text": ["Claim", "Resgatar"]},
+    "2391310641427792584": {"m_Text": ["Required Contribution", "Contribuição obrigatória"]},
+    "4381618854410125882": {"m_Text": ["Reset weekly. Reach the target Contribution to claim.", "Redefinir semanalmente. Alcance a contribuição alvo a ser reivindicada."]},
+    "8427658499275961514": {"m_Text": ["Amount: 1", "Valor: 1"]},
+    "8609345041694995395": {"m_Text": ["Current Contribution: 36548", "Contribuição atual: 36548"]},
+    "8737145227835396316": {"m_Text": ["Claimed", "Resgatado"]}
+  }
+}

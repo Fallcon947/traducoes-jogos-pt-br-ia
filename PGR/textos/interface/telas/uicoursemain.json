@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/36e4f0464419a819.uab": {
+    "_nome": "assets/product/ui/prefab/uicoursemain.prefab",
+    "-9038472289496207941": {"m_Text": ["Back", "Voltar"]},
+    "-8310065481556980191": {"m_Text": ["Back", "Voltar"]},
+    "-7973237565698719337": {"m_Text": ["Main", "Início"]},
+    "-7159619539624904380": {"m_Text": ["Back", "Voltar"]},
+    "-7124298009141721282": {"m_Text": ["Main", "Início"]},
+    "-6754526803058248799": {"m_Text": ["Battle License", "Licença de Batalha"]},
+    "-5295795335981408852": {"m_Text": ["Back", "Voltar"]},
+    "-4268210390232358587": {"m_Text": ["Unlock A1", "Desbloquear A1"]},
+    "-2434547428515873170": {"m_Text": ["Back", "Voltar"]},
+    "-1597303024864245552": {"m_Text": ["In progress", "Em andamento"]},
+    "-505498144063253580": {"m_Text": ["Battle License", "Licença de Batalha"]},
+    "-216286152774612889": {"m_Text": ["Uniframe Combat Subject", "Uniframe Assunto de Combate"]},
+    "4054925560448851391": {"m_Text": ["Main", "Início"]},
+    "4243585216934759595": {"m_Text": ["Back", "Voltar"]},
+    "4748330522275903673": {"m_Text": ["Main", "Início"]},
+    "5348656006631729150": {"m_Text": ["Unlock License 1", "Desbloquear licença 1"]},
+    "6505934553645543666": {"m_Text": ["Main", "Início"]},
+    "6552772480712725638": {"m_Text": ["Main", "Início"]},
+    "8395172012111510964": {"m_Text": ["Graduate", "Graduação"]}
+  }
+}

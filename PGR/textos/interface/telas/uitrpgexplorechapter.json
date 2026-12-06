@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/b5c9199eb50430d1.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgexplorechapter.prefab",
+    "-8092877864332600226": {"m_Text": ["Exploration Level", "Nível de Exploração"]},
+    "-7752299110589234255": {"m_Text": ["Main Mission", "Missão Principal"]},
+    "-6695105231867414763": {"m_Text": ["Back", "Voltar"]},
+    "-4552516359130799461": {"m_Text": ["Back", "Voltar"]},
+    "-4138771040946770602": {"m_Text": ["Back", "Voltar"]},
+    "-4132717709539243485": {"m_Text": ["Headquarters", "Sede"]},
+    "-3822156461722630963": {"m_Text": ["New Interlude", "Novo Interlúdio"]},
+    "-3778311248227937549": {"m_Text": ["Main", "Início"]},
+    "-3588039117747219950": {"m_Text": ["Back", "Voltar"]},
+    "-3317085671992974065": {"m_Text": ["Stamina: 120/200", "Vigor: 120/200"]},
+    "-3300005878401567071": {"m_Text": ["Southeast Zone", "Zona Sudeste"]},
+    "-2202522679630160065": {"m_Text": ["Main", "Início"]},
+    "1071473881982344054": {"m_Text": ["Lv.", "Nv."]},
+    "1480890193673832132": {"m_Text": ["Preparation Center", "Centro de Preparação"]},
+    "1850488887954633076": {"m_Text": ["Main", "Início"]},
+    "1910004059218106012": {"m_Text": ["New", "Novo"]},
+    "2393247534999079995": {"m_Text": ["Main", "Início"]},
+    "2839729334934775069": {"m_Text": ["Back", "Voltar"]},
+    "4096319283478483148": {"m_Text": ["Back", "Voltar"]},
+    "4336986632435561164": {"m_Text": ["Headquarters", "Sede"]},
+    "4763400500377717729": {"m_Text": ["Mission Complete", "Missão concluída"]},
+    "5384725057946883139": {"m_Text": ["Preparation Center", "Centro de Preparação"]},
+    "6248744115609274666": {"m_Text": ["Mission completed", "Missão concluída"]},
+    "6431636744073288222": {"m_Text": ["Main", "Início"]},
+    "7234605617552187218": {"m_Text": ["Main", "Início"]},
+    "7675729066345880477": {"m_Text": ["Find the key to the safe deposit box in the abandoned factory.", "Encontre a chave do cofre na fábrica abandonada."]},
+    "8299643867520671726": {"m_Text": ["Preparation Center", "Centro de Preparação"]},
+    "8682486218851808904": {"m_Text": ["Preparation Center", "Centro de Preparação"]}
+  }
+}

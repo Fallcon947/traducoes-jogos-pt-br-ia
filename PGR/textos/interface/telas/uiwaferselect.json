@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/6ab1049133c6654e.uab": {
+    "_nome": "assets/product/ui/prefab/uiwaferselect.prefab",
+    "-8319313479673462175": {"m_Text": ["Confirm", "Confirmar"]},
+    "-6908724500290373127": {"m_Text": ["NEW", "NOVO"]},
+    "-5191683934460111880": {"m_Text": ["NEW", "NOVO"]},
+    "-3005995137004959969": {"m_Text": ["Close Range Boost", "Aumento de alcance próximo"]},
+    "-2245121913802700066": {"m_Text": ["All", "Todos"]},
+    "-589551709902098997": {"m_Text": ["Confirm", "Confirmar"]},
+    "-478094598871338064": {"m_Text": ["Clear Filter", "Limpar filtro"]},
+    "2445283346930966433": {"m_Text": ["Recommended for", "Recomendado para"]},
+    "3397478302920176391": {"m_Text": ["Select Memory Set", "Selecionar conjunto de memória"]},
+    "3953657168890564764": {"m_Text": ["All", "Todos"]},
+    "6006426099330831572": {"m_Text": ["All", "Todos"]},
+    "7662337910269203118": {"m_Text": ["Modell", "Modelo"]},
+    "8585949198297719244": {"m_Text": ["Clear Filter", "Limpar filtro"]},
+    "8643945480683857015": {"m_Text": ["All", "Todos"]},
+    "9038999898524829634": {"m_Text": ["No Memory Set", "Nenhuma memória definida"]}
+  }
+}

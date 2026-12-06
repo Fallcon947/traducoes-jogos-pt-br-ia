@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/faba9e76ba99df06.uab": {
+    "_nome": "assets/product/ui/prefab/uiloadingoption.prefab",
+    "-8653104719086539061": {"m_Text": ["Main", "Início"]},
+    "-8489319438070880535": {"m_Text": ["Save", "Salvar"]},
+    "-6703136275005189403": {"m_Text": ["Custom Loading Screen", "Tela de carregamento personalizada"]},
+    "-6039539881989589893": {"m_Text": ["Main", "Início"]},
+    "-5697626498284184274": {"m_Text": ["<b>08</b> Basic Set", "<b>08</b> Conjunto Básico"]},
+    "-5403243588321266306": {"m_Text": ["Main", "Início"]},
+    "-4716820386509842529": {"m_Text": ["Back", "Voltar"]},
+    "-4175104673398743530": {"m_Text": ["News", "Notícias"]},
+    "-3936316131842071442": {"m_Text": ["Main Story", "História principal"]},
+    "-1841430685327731308": {"m_Text": ["Main Story", "História principal"]},
+    "-1661640633584427431": {"m_Text": ["Not selected", "Não selecionado"]},
+    "-1383184693709648598": {"m_Text": ["Back", "Voltar"]},
+    "-742830656265761495": {"m_Text": ["Custom Loading Screen", "Tela de carregamento personalizada"]},
+    "1121224258566628868": {"m_Text": ["Main", "Início"]},
+    "3129767778970800175": {"m_Text": ["Save", "Salvar"]},
+    "3163110179159303978": {"m_Text": ["Back", "Voltar"]},
+    "3636683407379343233": {"m_Text": ["Main Story", "História principal"]},
+    "3850362191094833202": {"m_Text": ["Selected", "Selecionado"]},
+    "4320631703139920690": {"m_Text": ["Back", "Voltar"]},
+    "4452858619962996009": {"m_Text": ["Main Story", "História principal"]},
+    "6506099018193385015": {"m_Text": ["Main", "Início"]},
+    "7496311010150159697": {"m_Text": ["Selected", "Selecionado"]},
+    "7532624440029026031": {"m_Text": ["Save", "Salvar"]},
+    "7621602433405379605": {"m_Text": ["Back", "Voltar"]},
+    "7850432420140266680": {"m_Text": ["Main", "Início"]},
+    "8950615602779051551": {"m_Text": ["Back", "Voltar"]}
+  }
+}

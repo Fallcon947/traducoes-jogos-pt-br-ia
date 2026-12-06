@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/40978db041021a39.uab": {
+    "_nome": "assets/product/ui/prefab/uidrawbuyvoucher.prefab",
+    "-3345244938803838162": {"m_Text": ["Insufficient Cards", "Cartões insuficientes"]},
+    "-2819642196876573677": {"m_Text": ["Purchase", "Comprar"]},
+    "-404741811939844519": {"m_Text": ["  Details", "  Detalhes"]},
+    "61499870078216725": {"m_Text": ["Cancel", "Cancelar"]},
+    "6003878520249435964": {"m_Text": ["<size=34><color=#838383FF>Owned: </color></size>0", "<size=34><color=#838383FF>Propriedade: </color></size>0"]},
+    "8748997848774288691": {"m_Text": ["  Details", "  Detalhes"]},
+    "8982482217848644386": {"m_Text": ["Pay <color=#0f70bc>260</color> 【name】 to purchase <color=#0f70bc>20</color>x 【name】?", "Pague <color=#0f70bc>260</color> 【name】 para comprar <color=#0f70bc>20</color>x 【name】?"]}
+  }
+}

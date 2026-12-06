@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/601fa8d227f15b51.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggermultiplayerfightlaglosspacket.prefab",
+    "-3846780269586106922": {"m_Text": ["Fluctuation Intervals (ms): ", "Intervalos de flutuação (ms): "]},
+    "-1526513140340082675": {"m_Text": ["Simulation Delay Size\n(ms): ", "Tamanho do atraso de simulação\n(ms): "]},
+    "1957952870835645903": {"m_Text": ["Big and Small Wave Troughs\n(ms): ", "Calhas de ondas grandes e pequenas\n(ms): "]},
+    "4695141889168450234": {"m_Text": ["Confirm", "Confirmar"]},
+    "7490148182395256375": {"m_Text": ["Big and Small Wave Crests\n(ms): ", "Cristas de ondas grandes e pequenas\n(ms): "]},
+    "8193199092636193111": {"m_Text": ["Battle Network Delay Simulation", "Simulação de atraso na rede de batalha"]}
+  }
+}

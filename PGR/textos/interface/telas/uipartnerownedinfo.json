@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/c69ad6db6b9f261f.uab": {
+    "_nome": "assets/product/ui/prefab/uipartnerownedinfo.prefab",
+    "-8247726842757551156": {"m_Text": ["CUB's BP", "CUB PA de"]},
+    "-6329691083151620258": {"m_Text": ["Feature", "Recurso"]},
+    "-5928939637086907938": {"m_Text": ["  Train", "  Trem"]},
+    "-5860228294621715077": {"m_Text": ["Active Skill", "Habilidade Ativa"]},
+    "-4520143752739116910": {"m_Text": ["Karenina", "Karenina"]},
+    "-4187362273918868746": {"m_Text": ["Protection, damage ov", "Proteção, danos causados"]},
+    "-3982796510316894400": {"m_Text": ["Otherworld Armament BP", "PB de Armamento de Outro Mundo"]},
+    "-29195394464344680": {"m_Text": ["Level", "Nível"]},
+    "82732463274850341": {"m_Text": ["Radiative Shock - Barrier - Lightning", "Choque Radiativo - Barreira - Relâmpago"]},
+    "1022262169582257480": {"m_Text": ["Passive Skill", "Habilidade Passiva"]},
+    "1233872503738560750": {"m_Text": ["Locked", "Bloqueado"]},
+    "3738471967445692636": {"m_Text": ["  Train", "  Trem"]},
+    "7142100934492833549": {"m_Text": ["Level", "Nível"]}
+  }
+}

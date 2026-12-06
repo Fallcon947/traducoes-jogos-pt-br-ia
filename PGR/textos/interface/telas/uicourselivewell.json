@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/c08d05fe64ca64f9.uab": {
+    "_nome": "assets/product/ui/prefab/uicourselivewell.prefab",
+    "-4134139434037411096": {"m_Text": ["Exam Passed", "Exame aprovado"]},
+    "-1952352627292612389": {"m_Text": ["Owned", "Em posse"]},
+    "1681058207779220683": {"m_Text": ["You have passed the exam and promoted to B4 Combat Specialist", "Você passou no exame e foi promovido a Especialista em Combate B4"]}
+  }
+}

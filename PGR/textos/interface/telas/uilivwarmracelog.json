@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/8959c140a600fb47.uab": {
+    "_nome": "assets/product/ui/prefab/uilivwarmracelog.prefab",
+    "-5948537479036702535": {"m_Text": ["Swap to Drops Overview", "Visão geral da troca para Drops"]},
+    "-5404897325277719803": {"m_Text": ["Up", "Subir"]},
+    "-5257657539173760815": {"m_Text": ["Drop Details", "Detalhes dos espólios"]},
+    "-3166696758204867810": {"m_Text": ["Rewards of Your Choice", "Recompensas de sua escolha"]},
+    "-1054166413932533576": {"m_Text": ["Swap to Drops Overview", "Visão geral da troca para Drops"]},
+    "-477549508710575361": {"m_Text": ["Rules", "Regras"]},
+    "-423440821347428779": {"m_Text": ["Basic Rules", "Regras básicas"]},
+    "352564802933077523": {"m_Text": ["Basic Rules", "Regras básicas"]},
+    "597289651319178859": {"m_Text": ["Swap to Rates Notice", "Aviso de troca para taxas"]},
+    "1021034391453295801": {"m_Text": ["Basic Rules", "Regras básicas"]},
+    "1339531881299054226": {"m_Text": ["Liv: Sun", "Liv: Sol"]},
+    "1488305538614105741": {"m_Text": ["Swap to Rates Notice", "Aviso de troca para taxas"]},
+    "5650323628108217681": {"m_Text": ["Probabilities", "Probabilidades"]},
+    "5681991364423634118": {"m_Text": ["Hot", "Destaque"]},
+    "5712620775826314314": {"m_Text": ["Floor 1 Reward Details", "Detalhes da recompensa do primeiro andar"]},
+    "6681843846264931897": {"m_Text": ["Same pool after update", "Mesmo pool após atualização"]},
+    "7444892269023806928": {"m_Text": ["[Weapon] Registered Card Color", "[Arma] Cor do cartão registrado"]},
+    "8348961394552650873": {"m_Text": ["Basic Rules", "Regras básicas"]}
+  }
+}

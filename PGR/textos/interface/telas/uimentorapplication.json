@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/3c8f2d326fb9b1df.uab": {
+    "_nome": "assets/product/ui/prefab/uimentorapplication.prefab",
+    "-7963703453066688612": {"m_Text": ["Monthly pass for AFK players", "Passe mensal para jogadores AFK"]},
+    "-7396901289422393832": {"m_Text": ["   Accept", "   Aceitar"]},
+    "-5721171054371741733": {"m_Text": ["Application List", "Lista de aplicativos"]},
+    "-5712041798887352950": {"m_Text": ["Refresh List", "Atualizar lista"]},
+    "-5575464168230586334": {"m_Text": ["   Decline", "   Recusar"]},
+    "-3601802282716079058": {"m_Text": ["Level", "Nível"]},
+    "-3069405702916882729": {"m_Text": ["Monthly pass for AFK players", "Passe mensal para jogadores AFK"]},
+    "-2757786062423835426": {"m_Text": ["Monthly pass for AFK players", "Passe mensal para jogadores AFK"]},
+    "-2338767538864997403": {"m_Text": ["Refresh List", "Atualizar lista"]},
+    "661663438857069073": {"m_Text": ["Reject all", "Rejeitar tudo"]},
+    "1437930884579896817": {"m_Text": ["2 members can be recruited", "2 membros podem ser recrutados"]},
+    "2123149104377309846": {"m_Text": ["Refresh List", "Atualizar lista"]},
+    "2923768256406414546": {"m_Text": ["   Decline", "   Recusar"]},
+    "3431122295000253801": {"m_Text": ["Reject all", "Rejeitar tudo"]},
+    "5832684431461986106": {"m_Text": ["Admission Declaration Admission Declaration Admission Declaration Admission Declaration...", "Declaração de admissão Declaração de admissão Declaração de admissão Declaração de admissão..."]},
+    "6596261823022756187": {"m_Text": ["   Accept", "   Aceitar"]},
+    "7755780238219924737": {"m_Text": ["No applicant yet", "Nenhum candidato ainda"]},
+    "8708546699017230708": {"m_Text": ["Reject all", "Rejeitar tudo"]}
+  }
+}

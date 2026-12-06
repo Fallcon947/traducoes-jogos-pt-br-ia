@@ -1,0 +1,13 @@
+{
+  "assets/temp/bytes/share/newactivitycalendar/newactivitycalendaractivity.tab.bytes": {
+    "49001": {"Name": ["Endeavorer's Charm", "Charme de Quem se Esforça"]},
+    "49004": {"Name": ["Dreamhouse Tycoon", "Magnata da Casa dos Sonhos"]}
+  },
+  "assets/temp/bytes/share/newactivitycalendar/newactivitycalendarweekactivity.tab.bytes": {
+    "1001": {"Name": ["Phantom Pain Cage", "Jaula da Dor Fantasma"], "Description": ["Phantom Pain Cage", "Jaula da Dor Fantasma"]},
+    "1002": {"Name": ["War Zone", "Zona de Guerra"], "Description": ["War Zone", "Zona de Guerra"]},
+    "1005": {"Name": ["Simulated Siege", "Cerco Simulado"], "Description": ["Simulated Siege", "Cerco Simulado"]},
+    "1003": {"Name": ["Norman Revival Plan", "Plano de Renascimento Normando"], "Description": ["Norman Revival Plan", "Plano de Renascimento Normando"]},
+    "1004": {"Name": ["Clash Reflection", "Reflexão de conflito"], "Description": ["Clash Reflection", "Reflexão de conflito"]}
+  }
+}

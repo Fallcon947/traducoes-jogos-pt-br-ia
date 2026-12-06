@@ -1,0 +1,7 @@
+{
+  "prefab:resource/matrix/f43ab25361739e5c.uab": {
+    "_nome": "assets/product/ui/prefab/uivideodebug.prefab",
+    "-5564295267047081198": {"m_Text": ["Enter Story ID:", "Insira o ID da história:"]},
+    "-3634825685328725724": {"m_Text": ["Play", "Jogar"]}
+  }
+}

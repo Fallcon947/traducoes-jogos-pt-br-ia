@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/86c9d369086fd5ec.uab": {
+    "_nome": "assets/product/ui/prefab/uiregressionactivity.prefab",
+    "-8331215806762191075": {"m_Text": ["Back", "Voltar"]},
+    "-8317373290423980091": {"m_Text": ["Returning Sign-in", "Retornando login"]},
+    "-8020691385510112406": {"m_Text": ["Returning Sign-in", "Retornando login"]},
+    "-7354789280651631084": {"m_Text": ["Returning Sign-in", "Retornando login"]},
+    "-6557164061018950857": {"m_Text": ["Hot", "Destaque"]},
+    "-5882414954596573057": {"m_Text": ["Back", "Voltar"]},
+    "-3710674659707207400": {"m_Text": ["Back", "Voltar"]},
+    "-3622311896230900498": {"m_Text": ["Back", "Voltar"]},
+    "-1539850772340519420": {"m_Text": ["Returning Sign-in", "Retornando login"]},
+    "-1501155223710844623": {"m_Text": ["Main", "Início"]},
+    "-990203746573657386": {"m_Text": ["Main", "Início"]},
+    "-573889355051512566": {"m_Text": ["Main", "Início"]},
+    "204851538458514348": {"m_Text": ["Back", "Voltar"]},
+    "568893038702132771": {"m_Text": ["Main", "Início"]},
+    "3851160635643626410": {"m_Text": ["Event Info", "Informações do evento"]},
+    "6740230315237417716": {"m_Text": ["Back", "Voltar"]},
+    "8754608197934666323": {"m_Text": ["Main", "Início"]},
+    "8911726478245802167": {"m_Text": ["Main", "Início"]}
+  }
+}

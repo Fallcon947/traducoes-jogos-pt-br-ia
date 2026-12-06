@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/83088684ea1909af.uab": {
+    "_nome": "assets/product/ui/prefab/uicloudgaming/uicloudgamingpopupmain.prefab",
+    "-4745803843923446421": {"m_Text": ["Android", "Android"]},
+    "-4733536210471271961": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-4610244727751980598": {"m_Text": ["Android", "Android"]},
+    "-3270670481003535848": {"m_Text": ["App Store", "App Store"]},
+    "-1621007979888511114": {"m_Text": ["Placeholder text", null]},
+    "-944746885749384362": {"m_Text": ["App Store", "App Store"]},
+    "-673903159971469712": {"m_Text": ["Android", "Android"]},
+    "605184059493559615": {"m_Text": ["Download", "Baixar"]},
+    "845599126239049042": {"m_Text": ["Download", "Baixar"]},
+    "1372207406217336981": {"m_Text": ["Download", "Baixar"]},
+    "1943493260675128902": {"m_Text": ["Purchase", "Comprar"]},
+    "2046446671587224463": {"m_Text": ["App Store", "App Store"]},
+    "3603720669637224567": {"m_Text": ["Download", "Baixar"]},
+    "5296756938419292883": {"m_Text": ["Download", "Baixar"]},
+    "6754788072880361515": {"m_Text": ["TOP-SECRET INTEL", "INTEL SECRETO"]},
+    "7925123557042124037": {"m_Text": ["Purchase [Tactical Assessment Manual - Top-Secret Intel] and get", "Adquira o [Manual de avaliação tática - Intel ultrassecreto] e obtenha"]},
+    "8356106566933005842": {"m_Text": ["Download", "Baixar"]},
+    "8998917881299662790": {"m_Text": ["Cloud PGR - 42-Day Game Pass", "Cloud PGR - Passe de jogo de 42 dias"]},
+    "9008336869490680719": {"m_Text": ["Purchase", "Comprar"]}
+  }
+}

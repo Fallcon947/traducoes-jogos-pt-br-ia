@@ -1,0 +1,27 @@
+{
+  "prefab:resource/matrix/4a7f489c1092d3fa.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenexplorechapter.prefab",
+    "-8501439546862186573": {"m_Text": ["Back", "Voltar"]},
+    "-8238063870493518274": {"m_Text": ["Main", "Início"]},
+    "-8160947714806167506": {"m_Text": ["Main", "Início"]},
+    "-7699023139033497004": {"m_Text": ["Main", "Início"]},
+    "-7237337931708215751": {"m_Text": ["Main", "Início"]},
+    "-7211614293184972988": {"m_Text": ["Back", "Voltar"]},
+    "-4484739787999377373": {"m_Text": ["Record 01 Record 01 Record 01 Record 01 Record 01", "Registro 01 Registro 01 Registro 01 Registro 01 Registro 01"]},
+    "-2805322430309864725": {"m_Text": ["Back", "Voltar"]},
+    "-392951891394391438": {"m_Text": ["Back", "Voltar"]},
+    "204491228011614129": {"m_Text": ["Exploring. Clear stage to display all...", "Explorando. Limpe o cenário para exibir todos..."]},
+    "1138081912410988759": {"m_Text": ["pewpewpew", "banco de banco"]},
+    "1155095634834001637": {"m_Text": ["Golden Vortex", "Vórtice Dourado"]},
+    "1966313825644651869": {"m_Text": ["Exploration Rate", "Taxa de Exploração"]},
+    "2947511581442305266": {"m_Text": ["Opening soon", "Abertura em breve"]},
+    "4057544197855873667": {"m_Text": ["Back", "Voltar"]},
+    "5042791502170657444": {"m_Text": ["Opening soon", "Abertura em breve"]},
+    "5797048677985863283": {"m_Text": ["Main", "Início"]},
+    "5801826059920953912": {"m_Text": ["Saving Lucia", "Economizando Lucia"]},
+    "6728757817127136033": {"m_Text": ["Back", "Voltar"]},
+    "7324824800590313570": {"m_Text": ["Main", "Início"]},
+    "8035905435141463508": {"m_Text": ["Event Info", "Informações do evento"]},
+    "9023300190113068700": {"m_Text": ["Explore", "Explorar"]}
+  }
+}

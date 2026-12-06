@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/8ed64ffe5aa8a41d.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchivemonsterevaluate.prefab",
+    "-7056102796080224367": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "-5771750536590653555": {"m_Text": ["Tap to rate", "Toque para avaliar"]},
+    "-4969396132613075419": {"m_Text": ["Rating", "Avaliação"]},
+    "2022051006353673920": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "3068379139698483973": {"m_Text": ["Sister", "Irmã"]},
+    "4342572772839923805": {"m_Text": ["Max 3 tags", "Máximo de 3 tags"]},
+    "4394512358467108134": {"m_Text": ["Super Armor Damage Reduction", "Redução de danos de super armadura"]},
+    "4440148802569335912": {"m_Text": ["Submit", "Enviar"]},
+    "6417132300122468671": {"m_Text": ["Submit", "Enviar"]},
+    "8466063349329284701": {"m_Text": ["Difficulty", "Dificuldade"]},
+    "9168250317136641639": {"m_Text": ["Comment", "Comentário"]}
+  }
+}

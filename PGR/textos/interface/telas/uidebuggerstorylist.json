@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/f9dad146fd123b9f.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerstorylist.prefab",
+    "-8388921582321263082": {"m_Text": ["Story List", "Lista de histórias"]},
+    "2200745761690987335": {"m_Text": ["Start ActionId", "Iniciar ActionId"]},
+    "4972079633583248566": {"m_Text": ["Branch Options, Example: 5,1; 10,2 5(ActionId) 1(First Option)", "Opções de filial, exemplo: 5,1; 10,2 5(ActionId) 1(Primeira Opção)"]},
+    "7147868911909311911": {"m_Text": ["Begin", "Começar"]}
+  }
+}

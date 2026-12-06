@@ -1,0 +1,22 @@
+{
+  "prefab:resource/matrix/bf17764182787dff.uab": {
+    "_nome": "assets/product/ui/prefab/uiitemcollectionmain.prefab",
+    "-7900119418002968877": {"m_Text": ["Back", "Voltar"]},
+    "-6038617758133171899": {"m_Text": ["Main", "Início"]},
+    "-5407286330137057941": {"m_Text": ["Back", "Voltar"]},
+    "-3931622234522114953": {"m_Text": ["Keepsake Box", "Caixa de lembranças"]},
+    "-1232063244632715319": {"m_Text": ["Back", "Voltar"]},
+    "-1075231364212388371": {"m_Text": ["Unlocks after clearing Main Story 4-12", "Desbloqueia após concluir a história principal 4-12"]},
+    "-992671797474627788": {"m_Text": ["Back", "Voltar"]},
+    "-852855787195406591": {"m_Text": ["Main", "Início"]},
+    "-510285637315847962": {"m_Text": ["Commandant's Exclusive Space Helmet", "Capacete Espacial Exclusivo de Comandante"]},
+    "-401733021915098930": {"m_Text": ["Souvenir obtained", "Lembrança obtida"]},
+    "1820082256285657483": {"m_Text": ["Main", "Início"]},
+    "5667016390936239198": {"m_Text": ["No Souvenir yet", "Nenhuma lembrança ainda"]},
+    "5710852984324411002": {"m_Text": ["Main", "Início"]},
+    "6003743339035688841": {"m_Text": ["Main", "Início"]},
+    "7180108052986094632": {"m_Text": ["Back", "Voltar"]},
+    "8717440250097835991": {"m_Text": ["Main", "Início"]},
+    "8959844036631421510": {"m_Text": ["Back", "Voltar"]}
+  }
+}

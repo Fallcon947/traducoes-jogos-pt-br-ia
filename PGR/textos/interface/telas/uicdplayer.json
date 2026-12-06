@@ -1,0 +1,38 @@
+{
+  "prefab:resource/matrix/4a0dce10addd62a7.uab": {
+    "_nome": "assets/product/ui/componentprefab/uicdplayer/btnbgm.prefab",
+    "-8956688528721760091": {"m_Text": ["Frozen Darkness - Narwhal", "Frozen Darkness - Narwhal"]},
+    "-8343285298442585417": {"m_Text": ["Main", "Principal"]},
+    "-6341787448058278810": {"m_Text": ["Frozen Darkness - Narwhal", "Frozen Darkness - Narwhal"]},
+    "-4954554447977342335": {"m_Text": ["Batch Manage", "Gerenciar em lote"]},
+    "-4607770433249457031": {"m_Text": ["Back", "Voltar"]},
+    "-4318234803225211927": {"m_Text": ["Back", "Voltar"]},
+    "-3639786206503374050": {"m_Text": ["Back", "Voltar"]},
+    "-3394883670181752119": {"m_Text": ["Restore Default Background Music", "Restaurar música de fundo padrão"]},
+    "-3334125111528582578": {"m_Text": ["Back", "Voltar"]},
+    "-3208540977717906429": {"m_Text": ["Main", "Principal"]},
+    "-2840399824784111774": {"m_Text": ["All Songs", "Todas as músicas"]},
+    "-2700090075315755680": {"m_Text": ["Vanguard Sound", "Som da Vanguarda"]},
+    "-2428644561780739185": {"m_Text": ["Search All Songs", "Buscar em todas as músicas"]},
+    "-2193226894436992728": {"m_Text": ["Back", "Voltar"]},
+    "-818507603989281485": {"m_Text": ["Main", "Principal"]},
+    "-504706761838532798": {"m_Text": ["Locked", "Bloqueado"]},
+    "136416731885278877": {"m_Text": ["No songs added to Favorites yet", "Nenhuma música adicionada aos Favoritos"]},
+    "683460140185523632": {"m_Text": ["Complete", "Concluir"]},
+    "1283883501889916368": {"m_Text": ["Set All as Background Music", "Definir todas como música de fundo"]},
+    "2153887829502237527": {"m_Text": ["Complete", "Concluir"]},
+    "2483905640100406048": {"m_Text": ["Back", "Voltar"]},
+    "3855395182866405141": {"m_Text": ["Obtain \"Scene Name\" to unlock", "Obtenha \"Nome do cenário\" para desbloquear"]},
+    "3883419704014583524": {"m_Text": ["Track not found.", "Faixa não encontrada."]},
+    "3949695559626648375": {"m_Text": ["Frozen Darkness - Narwhal", "Frozen Darkness - Narwhal"]},
+    "4891644160036690836": {"m_Text": ["Main", "Principal"]},
+    "6485240142224287123": {"m_Text": ["Placeholder_New TextNew TextNew TextNew TextNew TextNew TextNew TextNew TextNew TextNew TextNew TextNew TextNew TextNew TextNew Text", "Provisório_Novo TextoNovo TextoNovo TextoNovo TextoNovo TextoNovo TextoNovo TextoNovo TextoNovo TextoNovo TextoNovo TextoNovo TextoNovo TextoNovo Texto"]},
+    "7552094607103582061": {"m_Text": ["Main", "Principal"]},
+    "8017855999274720515": {"m_Text": ["Main", "Principal"]},
+    "8732675900898195275": {"m_Text": ["Vanguard Sound", "Som da Vanguarda"]}
+  },
+  "prefab:resource/matrix/4eb2e970c558432d.uab": {
+    "_nome": "assets/product/ui/prefab/uicdplayer/uicdplayermusicdetailpopup.prefab",
+    "6080142027417338461": {"m_Text": ["Track Info", "Info. da faixa"]}
+  }
+}

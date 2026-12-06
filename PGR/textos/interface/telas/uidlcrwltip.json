@@ -1,0 +1,22 @@
+{
+  "prefab:resource/matrix/d08ce3c0bd903d51.uab": {
+    "_nome": "assets/product/ui/prefab/uidlcrwltip.prefab",
+    "-9112141256394881486": {"m_Text": ["Obtained", "Obtido"]},
+    "-8350954583710096545": {"m_Text": ["Purchase", "Comprar"]},
+    "-7669271240240218807": {"m_Text": ["Description", "Descrição"]},
+    "-6432262798535876860": {"m_Text": ["Item Details", "Detalhes do item"]},
+    "-5644456751059775458": {"m_Text": ["Description", "Descrição"]},
+    "-3395726822399001763": {"m_Text": ["6★ Supply Crate", "Caixa de Suprimentos 6★"]},
+    "-1712001396412927697": {"m_Text": ["Description", "Descrição"]},
+    "-1592003009726863280": {"m_Text": ["Limited warehouse spaces left. You can only purchase ", "Poucos espaços restantes no depósito. Você só pode comprar "]},
+    "-1476394416734652534": {"m_Text": ["Own", "Possui"]},
+    "186308058791273311": {"m_Text": ["Purchase", "Comprar"]},
+    "2033959289316907049": {"m_Text": ["Inver-Shard - Lucia: Dawn", "Inver-Shard - Lucia: Dawn"]},
+    "2304794924476083868": {"m_Text": ["6★ Supply Crate", "Caixa de Suprimentos 6★"]},
+    "2916709762880822453": {"m_Text": ["Own", "Possui"]},
+    "4535508838944802194": {"m_Text": ["Owned", "Possuído"]},
+    "7194007374340640757": {"m_Text": ["(Owned: 12)", "(Propriedade: 12)"]},
+    "8233491261290333590": {"m_Text": ["Purchase", "Comprar"]},
+    "8262268828996112075": {"m_Text": ["Description", "Descrição"]}
+  }
+}

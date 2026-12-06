@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/c575d6ece724021a.uab": {
+    "_nome": "assets/product/ui/prefab/uifubensnowgamemaptips.prefab",
+    "-8518311933184091282": {"m_Text": ["<  Endless Trick  >", "<  Endless Trick  >"]},
+    "-6362154645496934291": {"m_Text": ["Select", "Selecionar"]},
+    "-1717082335551096576": {"m_Text": ["Select", "Selecionar"]},
+    "-883930442099516079": {"m_Text": ["Select", "Selecionar"]},
+    "476482125244267052": {"m_Text": ["Change Map", "Alterar mapa"]},
+    "1649878388800414645": {"m_Text": ["Selected", "Selecionado"]}
+  }
+}

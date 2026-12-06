@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/3f6b1b2107c1aab8.uab": {
+    "_nome": "assets/product/ui/componentprefab/uifpsgame/uifpsgamegridweapon.prefab",
+    "-9214822806845636554": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-2606826575257240677": {"m_Text": ["Weapon Detail", "Detalhes da arma"]},
+    "-748178615972130117": {"m_Text": ["Sensitivity", "Sensibilidade"]},
+    "1890191950926543110": {"m_Text": ["Sensitivity", "Sensibilidade"]},
+    "2533168933190661145": {"m_Text": ["Weapon Details", "Detalhes da arma"]},
+    "6178364427789434447": {"m_Text": ["Basic Attack", "Ataque Básico"]},
+    "7109039661546514469": {"m_Text": ["Equipped", "Equipado"]},
+    "8754787890162242129": {"m_Text": ["Equipped", "Equipado"]},
+    "8994996446096785177": {"m_Text": ["Press and hold Dodge to accumulate Blade Aura. When Blade Aura is full, press and hold Basic Attack to pull in enemies and deal AOE DMG.", "Mantenha Esquivar pressionado para acumular Aura da Lâmina. Com a Aura da Lâmina cheia, mantenha Ataque Básico pressionado para puxar inimigos e causar Dano em Área."]}
+  }
+}

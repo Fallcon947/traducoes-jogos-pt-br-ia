@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/10472c0868771848.uab": {
+    "_nome": "assets/product/ui/componentprefab/uiroomsinglegroup/paenlsupertowerroomsingle.prefab",
+    "-8572543550582776254": {"m_Text": ["Add-on Name (a few char.)\n", "Nome do complemento (poucos car.)\n"]},
+    "-8455768452051327567": {"m_Text": ["      Clearing consumes Add-on", "      Concluir consome o Complemento"]},
+    "-3540730364510171087": {"m_Text": ["Capacity  <color=#0e70bd><size=50>+4</size></color>", "Capacidade <color=#0e70bd><size=50>+4</size></color>"]},
+    "-1860431022596089333": {"m_Text": ["Unlock after Floor 11", "Desbloqueia após o Andar 11"]},
+    "1671209693665562353": {"m_Text": ["Select Add-on to consume", "Selecione o Complemento a consumir"]},
+    "6407719288378242430": {"m_Text": ["Select Add-on to consume", "Selecione o Complemento a consumir"]}
+  }
+}

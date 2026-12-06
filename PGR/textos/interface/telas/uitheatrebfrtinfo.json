@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/9f10de88fe7e9dff.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatrebfrtinfo.prefab",
+    "-9060301321447255861": {"m_Text": ["Chapter 3", "Capítulo 3"]},
+    "-8487574225230781606": {"m_Text": ["Stronghold 3", "Fortaleza 3"]},
+    "-5820004775925904966": {"m_Text": ["Operation Base", "Base de Operação"]},
+    "-4688233034775101470": {"m_Text": ["Stronghold 2", "Fortaleza 2"]},
+    "-4566919526780058856": {"m_Text": ["Operation Base", "Base de Operação"]},
+    "-3832003296185661433": {"m_Text": ["Stronghold 2", "Fortaleza 2"]},
+    "-2704768235737873854": {"m_Text": ["Stronghold 3", "Fortaleza 3"]},
+    "-1334507544556180921": {"m_Text": ["Stronghold 2", "Fortaleza 2"]},
+    "2083165472505526296": {"m_Text": ["Gray Raven", "Gray Raven"]},
+    "2671191396930531900": {"m_Text": ["Stronghold 3", "Fortaleza 3"]},
+    "5348339019944386212": {"m_Text": ["Operation Base", "Base de Operação"]},
+    "5456973258268746730": {"m_Text": ["Team 1\n", "Equipe 1\n"]},
+    "6700708529876960060": {"m_Text": ["Stronghold 1", "Fortaleza 1"]},
+    "6980494076520447359": {"m_Text": ["Stronghold 1", "Fortaleza 1"]},
+    "8999215124006501578": {"m_Text": ["Stronghold 1", "Fortaleza 1"]}
+  }
+}

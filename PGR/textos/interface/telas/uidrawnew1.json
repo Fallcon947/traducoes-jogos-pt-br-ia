@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/f2067d36ce7fe529.uab": {
+    "_nome": "assets/product/ui/prefab/uidrawnew1.prefab",
+    "-7394020143746074221": {"m_Text": ["Guaranteed in 100 pulls", "Garantido em 100 recrutamentos"]},
+    "-6648006087784503979": {"m_Text": ["Pause", "Pausar"]},
+    "-3362327249819671026": {"m_Text": ["Pause", "Pausar"]},
+    "-1169788358408938695": {"m_Text": ["If there is a restricted item exceeding the upper limit in the area, it will be processed\nRedraw the excess item until it is replaced with an unrestricted item (Replacing will not change the attempts. For example, replaced 2 times, the attempts are still 1-10 not 1-12).", "Se houver um item restrito acima do limite na área, ele será processado\nSorteie novamente o item excedente até que seja substituído por um item sem restrição (a substituição não altera as tentativas. Por exemplo, se substituído 2 vezes, as tentativas continuam 1-10, e não 1-12)."]},
+    "1730755447362218591": {"m_Text": ["Event Rules", "Regras do evento"]},
+    "9109230191126449192": {"m_Text": ["Play", "Jogar"]}
+  }
+}

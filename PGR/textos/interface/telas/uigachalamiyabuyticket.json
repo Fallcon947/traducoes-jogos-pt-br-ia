@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/2981cfad4d3a623d.uab": {
+    "_nome": "assets/product/ui/prefab/uigachalamiyabuyticket.prefab",
+    "-5742687547944479011": {"m_Text": ["COST.", "CUSTO."]},
+    "-5483177808123841968": {"m_Text": ["Redeem", "Trocar"]},
+    "-5066312686892392007": {"m_Text": ["COST.", "CUSTO."]},
+    "-4975300818698646506": {"m_Text": ["Redeem", "Trocar"]},
+    "-4287984136950238401": {"m_Text": ["67.2% off", "67,2% de desconto"]},
+    "-1859761301278103441": {"m_Text": ["67.2% off", "67,2% de desconto"]},
+    "-811237810861143107": {"m_Text": ["Redeem", "Trocar"]},
+    "-715404897068237589": {"m_Text": ["Redeem", "Trocar"]},
+    "1083233230934860707": {"m_Text": ["MAX", "MÁX."]},
+    "1798260096384360351": {"m_Text": ["Select how you want to redeem", "Selecione como deseja resgatar"]},
+    "2747385212962374027": {"m_Text": ["Remaining exchange attempts:", "Tentativas de troca restantes:"]},
+    "3996386360066974476": {"m_Text": ["Redeem Coating Voucher", "Resgatar voucher de revestimento"]},
+    "4141558911017605134": {"m_Text": ["Redeem", "Trocar"]},
+    "4341218249228117967": {"m_Text": ["Redeem", "Trocar"]}
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/2f059211befde4b8.uab": {
+    "_nome": "assets/product/ui/prefab/uidormterminalupgradedetail.prefab",
+    "-8468778536059164437": {"m_Text": ["Time Cost", "Custo de tempo"]},
+    "-5886703858705365628": {"m_Text": [" until the upgrade completes", " até que a atualização seja concluída"]},
+    "-5224061202045327901": {"m_Text": ["Upgrade System to increase Commission Rewards", "Sistema de atualização para aumentar as recompensas de comissão"]},
+    "-4205023439707824381": {"m_Text": ["Commission System", "Sistema de Comissões"]},
+    "-3511560315079760148": {"m_Text": ["Confirm", "Confirmar"]},
+    "-2492506030716293615": {"m_Text": ["Developed by Babylonia, the new commission system accepts commissions from different forces and aims to support the reconstruction of cities and conservation areas on the surface.", "Desenvolvido por Babylonia, o novo sistema de comissões aceita comissões de diferentes forças e visa apoiar a reconstrução de cidades e áreas de conservação na superfície."]},
+    "-1779672407485839532": {"m_Text": ["Complete", "Concluído"]},
+    "-898988605143035637": {"m_Text": ["Confirm", "Confirmar"]},
+    "-507059892009823756": {"m_Text": ["System Effect", "Efeito do sistema"]},
+    "-52791083728446636": {"m_Text": ["Commission Refreshes", "Atualizações da Comissão"]},
+    "1236881582046385181": {"m_Text": ["Max level reached", "Nível máximo alcançado"]},
+    "2227683926613020395": {"m_Text": ["Lv.10\n", "Nível 10\n"]},
+    "3235056686918770019": {"m_Text": ["Teams available to dispatch", "Equipes disponíveis para envio"]},
+    "4838171160988316775": {"m_Text": ["Spend the following materials to upgrade the <color=#0d70bc>Commission System</color>", "Gaste os seguintes materiais para atualizar o <color=#0d70bc>Sistema de Comissão</color>"]},
+    "5307370650963952747": {"m_Text": ["System level upgraded", "Nível do sistema atualizado"]},
+    "5365892146197219862": {"m_Text": ["Lv.10\n", "Nível 10\n"]},
+    "5696096884668860119": {"m_Text": ["Commissions to upgrade", "Comissões para atualização"]},
+    "7075731278161942189": {"m_Text": ["Upgrading", "Atualização"]},
+    "8922938070456966765": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

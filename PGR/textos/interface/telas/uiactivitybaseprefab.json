@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/ddee21325a2d4aff.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uiactivitybaseprefab/gridshop.prefab",
+    "-8879611391874622589": {"m_Text": ["Sold Out", "Esgotado"]},
+    "-8648895581388697234": {"m_Text": ["Available for 88:88:88", "Disponível por 88:88:88"]},
+    "2042189450153861100": {"m_Text": ["Cannot Purchase", "Não é possível comprar"]},
+    "2879955253857127409": {"m_Text": ["30% Off", "30% de desconto"]},
+    "4435160861416499182": {"m_Text": ["Daily Purchase Limit: 8", "Limite diário de compras: 8"]},
+    "8714238190213977917": {"m_Text": ["Amount: 999999", "Valor: 999999"]}
+  }
+}

@@ -1,0 +1,44 @@
+# Configuração local de cada máquina (copie .env.example)
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Compilados e pacotes de release (gerados; vão no ZIP do release)
+*.exe
+*.zip
+PGR/payload/
+ChaosZeroNightmare/payload/
+
+# Dados do jogo e cópias locais (grandes e com direitos dos estúdios)
+PGR/extracao/
+PGR/backups/
+ChaosZeroNightmare/extracao/*
+!ChaosZeroNightmare/extracao/info.json
+ChaosZeroNightmare/backups/
+*.resS
+*.uab
+*.lua.bytes
+PGR/recursos/*
+!PGR/recursos/indice.json
+
+# Código de terceiros baixado só para leitura (licença própria)
+ChaosZeroNightmare/referencias/
+
+# Temporários de scripts e editores
+*.tmp
+text_en.db
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.claude/
+
+# Prévias do launcher (--preview)
+/launcher-*.png
+
+# Releases montados por launcher/release.py
+dist/

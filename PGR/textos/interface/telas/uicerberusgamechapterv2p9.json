@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/31f8646cae6c1fc2.uab": {
+    "_nome": "assets/product/ui/prefab/uicerberusgamechapterv2p9.prefab",
+    "-8762635547538080994": {"m_Text": ["Main", "Início"]},
+    "-7963530084937302155": {"m_Text": ["Back", "Voltar"]},
+    "-6225912237431574630": {"m_Text": ["Back", "Voltar"]},
+    "-4887919821684988714": {"m_Text": ["Main", "Início"]},
+    "-2763964146184926039": {"m_Text": ["Main", "Início"]},
+    "-2534817258389750411": {"m_Text": ["Back", "Voltar"]},
+    "-2497087323393594298": {"m_Text": ["Main", "Início"]},
+    "1662189867299264349": {"m_Text": ["Tales of the Babylonia Legends", "Contos das Babylonia Lendas"]},
+    "2303779710418461132": {"m_Text": ["Back", "Voltar"]},
+    "3677256453265586596": {"m_Text": ["Back", "Voltar"]},
+    "3733074168783205473": {"m_Text": ["Main", "Início"]},
+    "4329052970540861788": {"m_Text": ["Back", "Voltar"]},
+    "7387946541452802828": {"m_Text": ["Awakened Realm", "Reino Desperto"]},
+    "8701401758700614246": {"m_Text": ["Main", "Início"]}
+  }
+}

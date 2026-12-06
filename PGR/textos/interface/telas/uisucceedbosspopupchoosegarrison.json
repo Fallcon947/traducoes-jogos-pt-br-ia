@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/317b35f480410f28.uab": {
+    "_nome": "assets/product/ui/prefab/uisucceedbosspopupchoosegarrison.prefab",
+    "-8097322313536852717": {"m_Text": ["Placeholder text", null]},
+    "-7482717031823948533": {"m_Text": ["Station", "Estação"]},
+    "-7060069064266442669": {"m_Text": ["Station", "Estação"]},
+    "-5962807613995821995": {"m_Text": ["Stationed characters cannot be deployed in this stage", "Personagens estacionados não podem ser implantados neste estágio"]},
+    "-2055597870616199568": {"m_Text": ["Station", "Estação"]},
+    "-776677484264623202": {"m_Text": ["Placeholder text description", "Texto de descrição provisório"]},
+    "1381395306894587361": {"m_Text": ["Current", "Atual"]},
+    "7029706845455567245": {"m_Text": ["Cannot be replaced", "Não pode ser substituído"]}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/e1c5b84b1da1bff4.uab": {
+    "_nome": "assets/product/ui/prefab/panelsupertowerchip.prefab",
+    "-8534886879722566183": {"m_Text": ["Select All", "Selecionar tudo"]},
+    "-7102924158402589586": {"m_Text": ["No Add-On Units", "Sem unidades complementares"]},
+    "-5899288790224530488": {"m_Text": ["Add-on Name (a few char.)\n", "Nome do complemento (poucos car.)\n"]},
+    "-5215161990033989703": {"m_Text": ["Select All", "Selecionar tudo"]},
+    "-5173279719467773014": {"m_Text": ["Obtain Add-on", "Obter complemento"]},
+    "-3020667820417546018": {"m_Text": ["Owned Add-On Units", "Unidades complementares possuídas"]},
+    "-2773471555520506948": {"m_Text": ["Unknown Password", "Senha desconhecida"]},
+    "-2699461133751265618": {"m_Text": ["Ascending", "Crescente"]},
+    "-2058711034749893600": {"m_Text": ["Before Action", "Antes da ação"]},
+    "-1882845174291343983": {"m_Text": ["Level up", "Subir de nível"]},
+    "-1768424789823312304": {"m_Text": ["Level up", "Subir de nível"]},
+    "-1669340376364162896": {"m_Text": ["Unlock after Floor 11", "Desbloqueia após o Andar 11"]},
+    "146343905251536015": {"m_Text": ["Ultralimit Lv.", "Ultralimit Lv."]},
+    "1830892538568481845": {"m_Text": ["Level up", "Subir de nível"]},
+    "2616965004422918671": {"m_Text": ["Descending", "Decrescente"]},
+    "4166206441036637948": {"m_Text": ["Before Action", "Antes da ação"]},
+    "7013948563476415267": {"m_Text": ["Capacity  <color=#0e70bd><size=50>+4</size></color>", "Capacidade <color=#0e70bd><size=50>+4</size></color>"]},
+    "7750675792714133621": {"m_Text": ["After Action", "Após a ação"]},
+    "7823779345608748230": {"m_Text": ["After Action", "Após a ação"]},
+    "8142360083369738440": {"m_Text": ["Obtain Add-on", "Obter complemento"]}
+  }
+}

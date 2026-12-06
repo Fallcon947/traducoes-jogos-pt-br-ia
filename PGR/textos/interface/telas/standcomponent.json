@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/27c6f18639263a72.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/standcomponent/btnblacksquare.prefab",
+    "-4115699616863334656": {"m_Text": ["More Drops", "Mais drops"]},
+    "4007371880587497743": {"m_Text": ["Common 01", "Comum 01"]},
+    "5922608867490904527": {"m_Text": ["Common 01", "Comum 01"]},
+    "7221562923720014694": {"m_Text": ["More Drops", "Mais drops"]}
+  },
+  "prefab:resource/matrix/3980c07cc1671719.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/standcomponent/btntabshortnew.prefab",
+    "-5958760822957982999": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "-5554291512225343891": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "-4023274702907657311": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "868188430013049050": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "3641654760092444929": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "3828568340005805890": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]},
+    "6596911405235783563": {"m_Text": ["Training Area 001", "Área de Treinamento 001"]}
+  },
+  "prefab:resource/matrix/d3b1b3a016cceeb3.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/standcomponent/panelstagefightcontrol.prefab",
+    "-3397407741111164415": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "1086613561196161174": {"m_Text": ["Extra Hard", "Extra Difícil"]},
+    "2125081605593091296": {"m_Text": ["Extra Hard", "Extra Difícil"]},
+    "4836329816332728906": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "6977236152837128201": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "7055854830718304425": {"m_Text": ["Extra Hard", "Extra Difícil"]}
+  }
+}

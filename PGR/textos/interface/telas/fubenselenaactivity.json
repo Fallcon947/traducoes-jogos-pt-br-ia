@@ -1,0 +1,46 @@
+{
+  "prefab:document/matrix/8c4ba8429fd158b6.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenselenaactivity/gridselenaactivitystage01.prefab",
+    "-8907587122395830861": {"m_Text": ["Cleared", "Concluído"]},
+    "3358843289478085913": {"m_Text": ["Character Challenge", "Desafio de personagem"]}
+  },
+  "prefab:resource/matrix/26ee6dcc5f602b8c.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenselenaactivity/fubenselenaactivity02.prefab",
+    "-6355864163380605512": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "-5797076187359439095": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "-5728145911193075395": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
+    "-4899030282584030783": {"m_Text": ["Claim", "Resgatar"]},
+    "-2777558571557771811": {"m_Text": ["Challenge Mode", "Modo desafio"]},
+    "-2431200455567789901": {"m_Text": ["Claim", "Resgatar"]},
+    "-1835698720880485365": {"m_Text": ["Claimed", "Resgatado"]},
+    "-349069769451008653": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "1002297426891211842": {"m_Text": ["Claim", "Resgatar"]},
+    "1364541630468578998": {"m_Text": ["Claimed", "Resgatado"]},
+    "2927978128649300779": {"m_Text": ["Obtained after capturing all Strongholds", "Obtida após capturar todas as Fortalezas"]},
+    "3497277441943676417": {"m_Text": ["Claim", "Resgatar"]},
+    "7871793888522700401": {"m_Text": ["Acquirement", "Aquisição"]}
+  },
+  "prefab:resource/matrix/4dc9b8c5f99924db.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenselenaactivity/gridselenaactivitystage02.prefab",
+    "-1678578441411922134": {"m_Text": ["Cleared", "Concluído"]},
+    "1383654255941990622": {"m_Text": ["Character Challenge (I)", "Desafio de Personagem (I)"]}
+  },
+  "prefab:resource/matrix/8c4ba8429fd158b6.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenselenaactivity/gridselenaactivitystage01.prefab",
+    "-8907587122395830861": {"m_Text": ["Cleared", "Concluído"]},
+    "3358843289478085913": {"m_Text": ["Character Challenge", "Desafio de personagem"]}
+  },
+  "prefab:resource/matrix/e831ba881c727106.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenselenaactivity/fubenselenaactivity01.prefab",
+    "-6611275502380783115": {"m_Text": ["Claim", "Resgatar"]},
+    "-5980758164195896109": {"m_Text": ["Tutorial Mode", "Modo Tutorial"]},
+    "-5382104480781569517": {"m_Text": ["Claim", "Resgatar"]},
+    "-2691475828058001492": {"m_Text": ["Claim", "Resgatar"]},
+    "-2460118900032185166": {"m_Text": ["Acquirement", "Aquisição"]},
+    "-673263201110333776": {"m_Text": ["Claim", "Resgatar"]},
+    "3974292586211293600": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
+    "6144869773584481944": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "6665683975656326797": {"m_Text": ["Claimed", "Resgatado"]},
+    "7943173218713123172": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]}
+  }
+}

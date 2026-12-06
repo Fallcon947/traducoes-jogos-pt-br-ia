@@ -1,0 +1,26 @@
+{
+  "prefab:document/matrix/4d8e308f4da7c0d4.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubengachaalpha/fubengachaalphaline.prefab",
+    "-6932569898488996470": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "5991206135945750390": {"m_Text": ["12 Days", "12 dias"]}
+  },
+  "prefab:resource/matrix/2ce59282b90ebe36.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubengachaalpha/gridgachaalphafight.prefab",
+    "-8207471339565608801": {"m_Text": ["Remaining Time: ", "Tempo restante: "]},
+    "-6034470747793200488": {"m_Text": ["Hidden", "Oculto"]},
+    "-4729940755738664592": {"m_Text": ["Obtained by clearing the collab story", "Obtido ao concluir a história da colab"]},
+    "-4514238884926213938": {"m_Text": ["300 Days", "300 dias"]},
+    "-3402970531771293426": {"m_Text": ["Obtained by clearing the collab story", "Obtido ao concluir a história da colab"]},
+    "3616121148889763329": {"m_Text": ["Kurumi Tokisaki x1", "Kurumi Tokisaki x1"]},
+    "3662722093751050677": {"m_Text": ["Kurumi Tokisaki x1", "Kurumi Tokisaki x1"]}
+  },
+  "prefab:resource/matrix/4d8e308f4da7c0d4.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubengachaalpha/fubengachaalphaline.prefab",
+    "-6932569898488996470": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "5991206135945750390": {"m_Text": ["12 Days", "12 dias"]}
+  },
+  "prefab:resource/matrix/9c7ccb48fecb799f.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubengachaalpha/gridgachaalphastory.prefab",
+    "65109057361342355": {"m_Text": ["Hidden", "Oculto"]}
+  }
+}

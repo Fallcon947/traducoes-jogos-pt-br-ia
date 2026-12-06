@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/3d00356c0a56ffa8.uab": {
+    "_nome": "assets/product/ui/prefab/uifightmoviebagua.prefab",
+    "-9015073065958504025": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]},
+    "-8753537614005876392": {"m_Text": ["Remaining Hacking Time:", "Tempo de hacking restante:"]},
+    "-8555797127626616782": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]},
+    "-5612339372654628887": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]},
+    "-5545744928918140065": {"m_Text": ["To win the game, destroy all turrets by attacking the black parts. Note that the white section are shields and cannot be destroyed. You need to defeat all the other turrets first to attack the round shield.", "Para vencer, destrua todas as torretas atacando as partes pretas. Atenção: as seções brancas são escudos e não podem ser destruídas. É preciso derrotar primeiro todas as outras torretas para atacar o escudo redondo."]},
+    "-5229583588121300886": {"m_Text": ["Hacking Mini-game", "Minijogo de hacking"]},
+    "-4884031469964060297": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]},
+    "-4410348385326204279": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]},
+    "-2842651603541464618": {"m_Text": ["Share to", "Compartilhar em"]},
+    "-955254898744591385": {"m_Text": ["Save locally", "Salvar localmente"]},
+    "156557015373182512": {"m_Text": ["Textual description placement", "Posição da descrição em texto"]},
+    "2680603368448844497": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]},
+    "2937244553019880103": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]},
+    "3103669735844973325": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]},
+    "4426044318282457717": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]},
+    "6290833481972912110": {"m_Text": ["Textual description placement", "Posição da descrição em texto"]},
+    "6901464430216818395": {"m_Text": ["Save locally", "Salvar localmente"]},
+    "7099706515686743941": {"m_Text": ["WeChat Share", "Compartilhar no WeChat"]}
+  }
+}

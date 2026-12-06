@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/300d48772feaa403.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttipsdlc/panelfighttoptip.prefab",
+    "746767522134046342": {"m_Text": ["<color=#34AFF8>Green</color> Bombs will explode in the <color=#34AFF8>3x3</color> area. <color=#34AFF8>Blue</color> Bombs will explode in the <color=#34AFF8>diagonal</color> path. <color=#34AFF8>Yellow</color> Bombs will explode in the <color=#34AFF8>cross-shaped</color> area.", "As Bombas <color=#34AFF8>Verdes</color> explodem na área <color=#34AFF8>3x3</color>. As Bombas <color=#34AFF8>Azuis</color> explodem na <color=#34AFF8>diagonal</color>. As Bombas <color=#34AFF8>Amarelas</color> explodem em <color=#34AFF8>cruz</color>."]},
+    "5727771719157650059": {"m_Text": ["Round 2", "Rodada 2"]}
+  },
+  "prefab:resource/matrix/a0b0e0122f42cda7.uab": {
+    "_nome": "assets/product/ui/uifightprefab/uifighttipsdlc/uitheatre5countdown.prefab",
+    "-1426101069231879067": {"m_Text": ["Death Speed", "Velocidade da morte"]}
+  }
+}

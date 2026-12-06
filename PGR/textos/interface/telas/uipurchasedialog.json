@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/8eff058b3287d283.uab": {
+    "_nome": "assets/product/ui/prefab/uipurchasedialog.prefab",
+    "-9128269387010817468": {"m_Text": ["Currently Electricity Used: <color=#0e70bd>450</color>", "Eletricidade usada atualmente: <color=#0e70bd>450</color>"]},
+    "-8667823776421927692": {"m_Text": ["View Bundle", "Ver pacote"]},
+    "-7023823775297263551": {"m_Text": ["Confirm", "Confirmar"]},
+    "-6428614161085103353": {"m_Text": ["Cancel", "Cancelar"]},
+    "-5920780534317951001": {"m_Text": ["Confirm", "Confirmar"]},
+    "-5319435408464912243": {"m_Text": ["System Notice", "Aviso do sistema"]},
+    "-4079561343360587494": {"m_Text": ["System Notice", "Aviso do sistema"]},
+    "-3530516474387808674": {"m_Text": ["View Bundle", "Ver pacote"]},
+    "-1701579513368592026": {"m_Text": ["Continue", "Continuar"]},
+    "-1543535839220424690": {"m_Text": ["Confirm", "Confirmar"]},
+    "572839346112023266": {"m_Text": ["Cancel", "Cancelar"]},
+    "891504059902902607": {"m_Text": ["Confirm", "Confirmar"]},
+    "902463934234659978": {"m_Text": ["Confirm", "Confirmar"]},
+    "1727077818473074438": {"m_Text": ["Connection Error.\nReconnect?", "Erro de conexão.\nReconectar?"]},
+    "2748684993708848604": {"m_Text": ["System Notice", "Aviso do sistema"]},
+    "2830379461430134523": {"m_Text": ["Confirm", "Confirmar"]},
+    "2935481976002624002": {"m_Text": ["This pack is available at a bundle discount. Continue buying at full price?", "Este pacote está disponível com desconto de pacote. Continuar comprando pelo preço total?"]},
+    "3290097055347200449": {"m_Text": ["Confirm", "Confirmar"]},
+    "5254069328514778169": {"m_Text": ["Electricity Used Has Gone Beyond the Recommended Value for the Chapter: <color=#0e70bd>200 (Recommended by System) +210 (Electricity Generated)</color>. Unable to complete some of the challenges. Start battle anyway?", "A eletricidade utilizada ultrapassou o valor recomendado para o capítulo: <color=#0e70bd>200 (recomendado pelo sistema) +210 (eletricidade gerada)</color>. Não foi possível completar alguns dos desafios. Começar a batalha mesmo assim?"]},
+    "5311981668935938895": {"m_Text": ["Cancel", "Cancelar"]},
+    "6184415895948369249": {"m_Text": ["Continue", "Continuar"]},
+    "8733970640943540201": {"m_Text": ["Confirm", "Confirmar"]},
+    "8934541406432969868": {"m_Text": ["Cancel", "Cancelar"]}
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/07e3ddbf0e75aac3.uab": {
+    "_nome": "assets/product/ui/componentprefab/uimainlineeventboard/uimainlineeventboardgridevent.prefab",
+    "-319111465087364673": {"m_Text": ["Simulation Available", "Simulação disponível"]},
+    "3109350148746060379": {"m_Text": ["Core", "Núcleo"]},
+    "4836645089891416856": {"m_Text": ["Simulation Available", "Simulação disponível"]}
+  },
+  "prefab:resource/matrix/346971ac65be55a6.uab": {
+    "_nome": "assets/product/ui/prefab/uimainlineeventboard/uimainlineeventboardmain.prefab",
+    "-8930510540982727358": {"m_Text": ["Event Calculation", "Cálculo do evento"]},
+    "-8655309865788939272": {"m_Text": ["Teddy's Dialogue", "Diálogo de Teddy"]},
+    "-5870025174001997575": {"m_Text": ["Calculation", "Cálculo"]},
+    "-5151654098448221251": {"m_Text": ["Simulation Available", "Simulação disponível"]},
+    "-2719361723215693406": {"m_Text": ["Core", "Núcleo"]},
+    "-2483006914612055244": {"m_Text": ["Calculation", "Cálculo"]},
+    "-1735762880202347995": {"m_Text": ["Simulation Available", "Simulação disponível"]},
+    "-806704807267716815": {"m_Text": ["Calculation", "Cálculo"]},
+    "8206437476246932": {"m_Text": ["Core", "Núcleo"]},
+    "599049360286768705": {"m_Text": ["Simulation Available", "Simulação disponível"]},
+    "2712226519023508464": {"m_Text": ["Multiple clues selectable", "Várias pistas selecionáveis"]},
+    "4241295684922466274": {"m_Text": ["Simulation Available", "Simulação disponível"]}
+  }
+}

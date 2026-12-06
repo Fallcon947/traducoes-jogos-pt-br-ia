@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/ef09340763643c7f.uab": {
+    "_nome": "assets/product/ui/prefab/uimentorawarenesspopup.prefab",
+    "-8310273516577905868": {"m_Text": ["Suppress an enemy to increase", "Suprima um inimigo para aumentar"]},
+    "-6532106436936986098": {"m_Text": ["Suppress an enemy to increase", "Suprima um inimigo para aumentar"]},
+    "-5806890910808336378": {"m_Text": ["All gifts can be claimed once a week. Gifts will be cleared at 05:00 every Monday", "Todos os presentes podem ser resgatados uma vez por semana. Os presentes serão liberados às 05:00 todas as segundas-feiras"]},
+    "-5247839110490927611": {"m_Text": ["2-Piece Set", "Conjunto de 2 peças"]},
+    "-4891248334396351745": {"m_Text": ["Select", "Selecionar"]},
+    "-4692815213660857245": {"m_Text": ["4-Piece Set", "Conjunto de 4 peças"]},
+    "-4637594556750281869": {"m_Text": ["Collaborated date", "Data da colaboração"]},
+    "-4407098236181435318": {"m_Text": ["Cottie", "Cottie"]},
+    "-3757503910264758124": {"m_Text": ["December 20, 2020", "Dezembro 20, 2020"]},
+    "-2836128765345769277": {"m_Text": ["The Instructor can obtain 3 gifts upon reaching 100 Mission Activity. The gifts can be sent to the students who complete Guide Missions.", "O instrutor pode obter 3 presentes ao atingir 100 atividades missionárias. Os presentes podem ser enviados aos alunos que concluírem Missões de Guia."]},
+    "-550580386234558286": {"m_Text": ["Send", "Enviar"]},
+    "842870230597080667": {"m_Text": ["Level", "Nível"]},
+    "1131135424260897606": {"m_Text": ["Go to Mission", "Vá para a missão"]},
+    "1257727663751365785": {"m_Text": ["Level", "Nível"]},
+    "2466115486191052828": {"m_Text": ["Owned", "Possuído"]},
+    "3094437112374585763": {"m_Text": ["Send", "Enviar"]},
+    "3532299816599591923": {"m_Text": ["Select", "Selecionar"]},
+    "4379542758741677267": {"m_Text": ["Gift for Instructor", "Presente para o Instrutor"]},
+    "4639692234665643060": {"m_Text": ["Suppress an enemy to increase", "Suprima um inimigo para aumentar"]},
+    "5106372254146519105": {"m_Text": ["Go to Mission", "Vá para a missão"]},
+    "7152488250255263701": {"m_Text": ["Daily Activity", "Atividade Diária"]},
+    "7600192546550198355": {"m_Text": ["Last login: Dec. 20, 2020\n", "Último login: 20 dez. 2020\n\n"]},
+    "8473505300229036328": {"m_Text": ["6-Piece Set", "Conjunto de 6 peças"]},
+    "8748973656498552002": {"m_Text": ["Lv. 80 date", "Data Nv. 80"]},
+    "9007463137385850086": {"m_Text": ["Commandant 123456", "Comandante 123456"]},
+    "9020734111708931669": {"m_Text": ["Go to Mission", "Vá para a missão"]},
+    "9175937882666020441": {"m_Text": ["Select", "Selecionar"]}
+  }
+}

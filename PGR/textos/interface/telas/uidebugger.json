@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/67595e93471533f1.uab": {
+    "_nome": "assets/product/ui/prefab/uidebugger.prefab",
+    "-5882803034909341237": {"m_Text": ["Confirm", "Confirmar"]},
+    "-3168394545205366547": {"m_Text": ["Toggle", "Alternar"]},
+    "-557910288187070269": {"m_Text": ["Enter text...", "Digite o texto..."]},
+    "4583902245923418428": {"m_Text": ["Button", ""]}
+  }
+}

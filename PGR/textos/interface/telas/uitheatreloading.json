@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/a6e641e3e193cd7b.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatreloading.prefab",
+    "-7843919717259947242": {"m_Text": ["Recruit", "Recrutar"]},
+    "-7714717277284868009": {"m_Text": ["Battle Power", "Poder de combate"]},
+    "-6007949226472023810": {"m_Text": ["Blood Curse - 02", "Maldição de Sangue - 02"]},
+    "-5210635011955862054": {"m_Text": ["During adventure, you can strengthen yourself through", "Durante a aventura, você pode se fortalecer por meio de"]},
+    "421506219027922419": {"m_Text": ["Level", "Nível"]},
+    "1267790733910420190": {"m_Text": ["Karenina", "Karenina"]},
+    "1685127265665536695": {"m_Text": ["Version", "Versão"]},
+    "2073272802236231541": {"m_Text": ["Equipped Memory", "Memória equipada"]},
+    "2444669041915255950": {"m_Text": ["Crimson Abyss", "Abismo Carmesim"]},
+    "3539979968547089199": {"m_Text": ["Equipped Weapon", "Arma equipada"]},
+    "4825883036345851899": {"m_Text": ["Recruit", "Recrutar"]},
+    "8316816162336927351": {"m_Text": ["Recruit", "Recrutar"]}
+  }
+}

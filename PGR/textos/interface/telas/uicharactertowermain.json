@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/741ae2c3caec9e34.uab": {
+    "_nome": "assets/product/ui/prefab/uicharactertowermain.prefab",
+    "-8541540075285191071": {"m_Text": ["Story Mode", "Modo História"]},
+    "-7171105646838375983": {"m_Text": ["Lucia", "Lucia"]},
+    "-6060538284257322330": {"m_Text": ["Main", "Início"]},
+    "-5772775774431167802": {"m_Text": ["Lucia", "Lucia"]},
+    "-5095637971296471630": {"m_Text": ["Back", "Voltar"]},
+    "-4964877516004551393": {"m_Text": ["Crimson Abyss 02", "Abismo Carmesim 02"]},
+    "-4904312924986745553": {"m_Text": ["In Progress: <color=#b2a851>5 Days and 12 Hours</color>", "Em andamento: <color=#b2a851>5 dias e 12 horas</color>"]},
+    "-4324112774056442781": {"m_Text": ["Back", "Voltar"]},
+    "-3776827318676952215": {"m_Text": ["Main", "Início"]},
+    "-3388869662231322113": {"m_Text": ["Back", "Voltar"]},
+    "-2993484112233786383": {"m_Text": ["In Progress: <color=#fee82a>5 Days and 12 Hours</color>", "Em andamento: <color=#fee82a>5 dias e 12 horas</color>"]},
+    "-2570998232464748567": {"m_Text": ["Main", "Início"]},
+    "-1655483232767121492": {"m_Text": ["Main", "Início"]},
+    "-883575376162930683": {"m_Text": ["Story", "História"]},
+    "-225637343202136992": {"m_Text": ["Back", "Voltar"]},
+    "14082738371404269": {"m_Text": ["Character Challenge", "Desafio de personagem"]},
+    "1899729089633017126": {"m_Text": ["Back", "Voltar"]},
+    "2310436267212007032": {"m_Text": ["Crimson Abyss 02", "Abismo Carmesim 02"]},
+    "2354350928719888407": {"m_Text": ["Back", "Voltar"]},
+    "2977516610637035531": {"m_Text": ["Character Challenge", "Desafio de personagem"]},
+    "4301501895901238731": {"m_Text": ["Event", "Evento"]},
+    "4356206671350779159": {"m_Text": ["Main", "Início"]},
+    "4436992709547175917": {"m_Text": ["Main", "Início"]},
+    "4437712670899250604": {"m_Text": ["Story", "História"]},
+    "4708388422533187575": {"m_Text": ["Challenge Mode", "Modo desafio"]},
+    "5969775538166448159": {"m_Text": ["Alpha: Crimson Abyss\nReaches Lv.80", "Alpha: Abismo Carmesim\nAtinge o nível 80"]}
+  }
+}

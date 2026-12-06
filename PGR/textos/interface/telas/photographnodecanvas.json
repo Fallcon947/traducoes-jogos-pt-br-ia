@@ -1,0 +1,7 @@
+{
+  "prefab:resource/matrix/707aad4d765f690c.uab": {
+    "_nome": "assets/product/ui/prefab/photographnodecanvas/recallphotopanel.prefab",
+    "4081615294012592231": {"m_Text": ["Player Nickname", "Apelido do jogador"]},
+    "7331078160312203291": {"m_Text": ["Invite Code: 214ddf", "Código de convite: 214ddf"]}
+  }
+}

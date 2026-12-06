@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/7d7c8f8ac6933442.uab": {
+    "_nome": "assets/product/ui/componentprefab/uipc/btnclosepc.prefab",
+    "-8625698146517725884": {"m_Text": ["Confirm", "Confirmar"]},
+    "149563587424420785": {"m_Text": ["Confirm", "Confirmar"]},
+    "4272492982992521521": {"m_Text": ["Cancel", "Cancelar"]},
+    "4882210582211018005": {"m_Text": ["Cancel", "Cancelar"]}
+  },
+  "prefab:resource/matrix/b9f22f4a3816bfd8.uab": {
+    "_nome": "assets/product/ui/componentprefab/uipc/btnautopc.prefab",
+    "-5200431898223266529": {"m_Text": ["Review", "Revisar"]},
+    "-3115838809730286749": {"m_Text": ["Auto", "Auto"]},
+    "-210729629088876656": {"m_Text": ["Auto", "Auto"]},
+    "7450235577515182107": {"m_Text": ["Auto", "Auto"]},
+    "7465618255168240401": {"m_Text": ["Review", "Revisar"]}
+  }
+}

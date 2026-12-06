@@ -1,0 +1,43 @@
+{
+  "prefab:resource/matrix/5acab7de171bb29c.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchive/uiarchivecomic.prefab",
+    "-8720579655912567868": {"m_Text": ["Main", "Início"]},
+    "-7799055154233484265": {"m_Text": ["Main", "Início"]},
+    "-7220452134996035200": {"m_Text": ["Custom Loading", "Carregamento personalizado"]},
+    "-6464784386873196512": {"m_Text": ["Back", "Voltar"]},
+    "-6093437242215384074": {"m_Text": ["Main", "Início"]},
+    "-5398392964202796287": {"m_Text": ["Gallery", "Galeria"]},
+    "-5314309278409852997": {"m_Text": ["Main", "Início"]},
+    "-2211438588529257169": {"m_Text": ["Back", "Voltar"]},
+    "-2100268054324454742": {"m_Text": ["Main", "Início"]},
+    "-1984634759935643582": {"m_Text": ["Main", "Início"]},
+    "-1281550856633838815": {"m_Text": ["Back", "Voltar"]},
+    "-1070690988391320712": {"m_Text": ["Back", "Voltar"]},
+    "-793808513388991033": {"m_Text": ["Custom Loading", "Carregamento personalizado"]},
+    "223444132606014399": {"m_Text": ["Main", "Início"]},
+    "1455121056019676242": {"m_Text": ["Back", "Voltar"]},
+    "1466969117742888222": {"m_Text": ["Back", "Voltar"]},
+    "1757694951798136528": {"m_Text": ["Main", "Início"]},
+    "1960227366451631744": {"m_Text": ["<b>08</b> Basic Set", "<b>08</b> Conjunto Básico"]},
+    "2422947150808458458": {"m_Text": ["Main", "Início"]},
+    "4027649567877807544": {"m_Text": ["Collection Rate:", "Taxa de coleta:"]},
+    "6336276409302283619": {"m_Text": ["Comic", "Quadrinhos"]},
+    "7566294459505680543": {"m_Text": ["Main", "Início"]},
+    "8766636491296052685": {"m_Text": ["Dynamic", "Dinâmico"]}
+  },
+  "prefab:resource/matrix/fd718f8a387ad6c4.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchive/uiarchivecomicdetail.prefab",
+    "-7006548792680161831": {"m_Text": ["Back", "Voltar"]},
+    "-5660432822004715426": {"m_Text": ["Main", "Início"]},
+    "-5348953181219431728": {"m_Text": ["Main", "Início"]},
+    "-4354817664091919112": {"m_Text": ["Main", "Início"]},
+    "-4046909388040284812": {"m_Text": ["Back", "Voltar"]},
+    "-3883876914383701561": {"m_Text": ["Main", "Início"]},
+    "-2183040533537174599": {"m_Text": ["Back", "Voltar"]},
+    "4939138114216369566": {"m_Text": ["Back", "Voltar"]},
+    "5835039036026052424": {"m_Text": ["Main", "Início"]},
+    "6479124663489286124": {"m_Text": ["Back", "Voltar"]},
+    "8937572043768765524": {"m_Text": ["Main", "Início"]},
+    "9063295571211770086": {"m_Text": ["Back", "Voltar"]}
+  }
+}

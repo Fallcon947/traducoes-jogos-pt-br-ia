@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/6a47e87fda947699.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerreplay.prefab",
+    "-8076032428669579038": {"m_Text": ["Equip\n", "Equipar\n"]},
+    "-3710571933854354672": {"m_Text": ["Operation Macro\n", "Macro de Operação\n"]},
+    "-3514846661240194397": {"m_Text": ["Run", "Executar"]},
+    "-2516192919415049597": {"m_Text": ["筛选StageId", "NomeStageId"]},
+    "-1225858583888763688": {"m_Text": ["Back", "Voltar"]},
+    "-861249456958859970": {"m_Text": ["<size=50><b>Kind Reminder</b></size>\n\nUpdate both Dev and Product to the latest version when you record for troubleshooting.\n\nComplete the steps required and tap Battle Victory to exit and save the last battle.\n\nTable data can be saved using binary storage, but playback will fail if the combat data type changes.\nNon-binary storage has better compatibility but cannot save table data.", "<size=50><b>Lembrete gentil</b></size>\n\nAtualize o desenvolvedor e o produto para a versão mais recente ao gravar para solução de problemas.\n\nConclua as etapas necessárias e toque em Battle Victory para sair e salvar o último batalha.\n\nOs dados da tabela podem ser salvos usando armazenamento binário, mas a reprodução falhará se o tipo de dados de combate mudar.\nO armazenamento não binário tem melhor compatibilidade, mas não pode salvar dados da tabela."]},
+    "1757818738249455482": {"m_Text": ["Date:2021/11/08 11:34:04,Stage:90090001,Npc:1001 1002 1003", "Date:2021/11/08 11:34:04,Stage:90090001,Npc:1001 1002 1003"]},
+    "2171752500148450830": {"m_Text": ["Enter Directory...", "Entre no diretório..."]}
+  }
+}

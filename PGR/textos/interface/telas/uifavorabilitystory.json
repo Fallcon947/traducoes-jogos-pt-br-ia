@@ -1,0 +1,27 @@
+{
+  "prefab:resource/matrix/9fc6b545b047b8f7.uab": {
+    "_nome": "assets/product/ui/prefab/uifavorabilitystory.prefab",
+    "-8587719644104849324": {"m_Text": ["Main", "Início"]},
+    "-8523569603784298866": {"m_Text": ["Back", "Voltar"]},
+    "-7188698608784053735": {"m_Text": ["Back", "Voltar"]},
+    "-4326819861675285578": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-3846417701318024703": {"m_Text": ["Claimed", "Resgatado"]},
+    "-3658512001953696699": {"m_Text": ["Event Info", "Informações do evento"]},
+    "-3226935857576932500": {"m_Text": ["Left: ", "Esquerda: "]},
+    "-1585574097250107322": {"m_Text": ["Claimed", "Resgatado"]},
+    "-1524364290130083017": {"m_Text": ["-   Lucia: Lotus   -", "- Lucia: Lótus -"]},
+    "-1475192695599713978": {"m_Text": ["30 Days", "30 dias"]},
+    "-1191844482994713332": {"m_Text": ["Back", "Voltar"]},
+    "-365074936330159387": {"m_Text": ["Back", "Voltar"]},
+    "783714844336182248": {"m_Text": ["Main", "Início"]},
+    "1978115699896670808": {"m_Text": ["Stages cleared", "Etapas concluídas"]},
+    "2489988079976266364": {"m_Text": ["Main", "Início"]},
+    "3259445681035617029": {"m_Text": ["Clear Story", "Progresso da história"]},
+    "4295573877597543573": {"m_Text": ["Main", "Início"]},
+    "5267136844103495004": {"m_Text": ["Back", "Voltar"]},
+    "7262203396925019683": {"m_Text": ["Clear Reward", "Recompensa de conclusão"]},
+    "7306780794357556775": {"m_Text": ["Main", "Início"]},
+    "7796537191446271061": {"m_Text": ["Back", "Voltar"]},
+    "8908227227724509774": {"m_Text": ["Main", "Início"]}
+  }
+}

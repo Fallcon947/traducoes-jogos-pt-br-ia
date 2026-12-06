@@ -1,0 +1,42 @@
+{
+  "assets/temp/bytes/share/race/racebroadcast.tab.bytes": {
+    "6": {"Desc": ["Stellar Rush live now", "Stellar Rush ao vivo agora"]},
+    "8": {"Desc": ["Stellar Rush live now", "Stellar Rush ao vivo agora"]}
+  },
+  "assets/temp/bytes/share/race/racecharacterskill.tab.bytes": {
+    "15": {"Desc": ["Immune to all effects", "Imune a todos os efeitos"]},
+    "1000": {"Desc": ["Starts with Mark Buff", "Começa com Mark Buff"]},
+    "2006": {"Desc": ["Immune to all effects.", "Imune a todos os efeitos."]}
+  },
+  "assets/temp/bytes/share/race/raceskillcondition.tab.bytes": {
+    "1": {"Desc": ["The race has started!", "A corrida começou!"]},
+    "3": {"Desc": ["First half in progress", "Primeiro semestre em andamento"]},
+    "4": {"Desc": ["When gaining Red Orbs", "Ao ganhar Orbes Vermelhos"]},
+    "10": {"Desc": ["Bianca Signature Mark", "Bianca Marca de Assinatura"]},
+    "11": {"Desc": ["Bianca Dark Signature", "Bianca Assinatura Escura"]},
+    "12": {"Desc": ["Bianca Light Signature", "Bianca Assinatura luminosa"]},
+    "14": {"Desc": ["When affected by buffs", "Quando afetado por buffs"]},
+    "15": {"Desc": ["Have Forsaken buff", "Possui bônus de Abandonado"]},
+    "20": {"Desc": ["When entering a turn", "Ao entrar em uma curva"]},
+    "23": {"Desc": ["When ranking drops", "Quando a classificação cai"]},
+    "51": {"Desc": ["When starting with 50+", "Ao começar com 50+"]},
+    "53": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "54": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "55": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "56": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "57": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "58": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "59": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "60": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "61": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "62": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "63": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "64": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "65": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "66": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "67": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "68": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "69": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]},
+    "73": {"Desc": ["Race 5% intervals", "Corrida 5% iintervalos"]}
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/3f7b5d689310735e.uab": {
+    "_nome": "assets/product/ui/prefab/uipanelcharproperty.prefab",
+    "-8555409366263541230": {"m_Text": ["Level up", "Subir de nível"]},
+    "-8271968930535737357": {"m_Text": ["Evolve", "Evoluir"]},
+    "-8108028352605781021": {"m_Text": ["Leap", "Salto"]},
+    "-7966519665853490252": {"m_Text": ["Max", "Máx."]},
+    "-7943221170662456367": {"m_Text": ["Switch", "Alternar"]},
+    "-7385621368621978926": {"m_Text": ["Skill", "Habilidade"]},
+    "-7278746436951406702": {"m_Text": ["Level up", "Subir de nível"]},
+    "-7006057571548379277": {"m_Text": ["Skill", "Habilidade"]},
+    "-6460849020414467760": {"m_Text": ["Evolve", "Evoluir"]},
+    "-6012438957475388339": {"m_Text": ["Promote", "Promover"]},
+    "-5643514174977519243": {"m_Text": ["Leap", "Salto"]},
+    "-5118495969791271485": {"m_Text": ["Switch", "Alternar"]},
+    "-4442647583695207012": {"m_Text": ["Level up", "Subir de nível"]},
+    "-4288072173485806651": {"m_Text": ["Promote", "Promover"]},
+    "-3860924986632056535": {"m_Text": ["Max", "Máx."]},
+    "-3423290256596947577": {"m_Text": ["Max", "Máx."]},
+    "-3185207901727573194": {"m_Text": ["Leap", "Salto"]},
+    "-2860127093203032166": {"m_Text": ["Max", "Máx."]},
+    "-2492627530848359243": {"m_Text": ["Switch", "Alternar"]},
+    "-2433822885624824287": {"m_Text": ["Level up", "Subir de nível"]},
+    "-1965283263273177815": {"m_Text": ["Leap", "Salto"]},
+    "-788129988396663294": {"m_Text": ["Evolve", "Evoluir"]},
+    "-563016605118232913": {"m_Text": ["Skill", "Habilidade"]},
+    "34609512987861132": {"m_Text": ["Promote", "Promover"]},
+    "4063431184831318299": {"m_Text": ["Evolve", "Evoluir"]},
+    "4279161144255750869": {"m_Text": ["Max", "Máx."]},
+    "5202890314649016387": {"m_Text": ["Skill", "Habilidade"]},
+    "7408688959859728930": {"m_Text": ["Promote", "Promover"]}
+  }
+}

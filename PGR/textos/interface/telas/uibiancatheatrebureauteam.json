@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/bcfd16dd5792227e.uab": {
+    "_nome": "assets/product/ui/prefab/uibiancatheatrebureauteam.prefab",
+    "-8883053130397372413": {"m_Text": ["[Ocean Expedition]", "[Expedição Oceânica]"]},
+    "-7896627616906056159": {"m_Text": ["Clyphas Black Codex", "Códice Negro de Clyphas"]},
+    "-6031287828873204489": {"m_Text": ["Main", "Início"]},
+    "-3904074677715316414": {"m_Text": ["No Artifacts owned", "Nenhum artefato de propriedade"]},
+    "-3712825599023276175": {"m_Text": ["All characters' ATK +10% Float", "Todos os personagens ATQ +10% Flutuação"]},
+    "-3074180921679765948": {"m_Text": ["Back", "Voltar"]},
+    "-2958462536197245790": {"m_Text": ["Back", "Voltar"]},
+    "-2175033628213452079": {"m_Text": ["Main", "Início"]},
+    "-985333246423838915": {"m_Text": ["At Max Rank\nWhen Recruiting Bianca", "Na classificação máxima\nAo recrutar Bianca"]},
+    "216104021077860953": {"m_Text": ["Current: 5% bonus", "Atual: bônus de 5%"]},
+    "470372979509030356": {"m_Text": ["Liv's Levi-Gun", "Liv Arma Levi"]},
+    "1786628748652483300": {"m_Text": ["Back", "Voltar"]},
+    "1889009248095904839": {"m_Text": ["Main", "Início"]},
+    "3563596020858705192": {"m_Text": ["Due to the effect of Artifact [Long Name], you can only deploy up to 2 members.", "Devido ao efeito do Artefato [Nome Longo], você só pode implantar até 2 membros."]},
+    "3707238038680653753": {"m_Text": ["Main", "Início"]},
+    "4970803414442721683": {"m_Text": ["Back", "Voltar"]},
+    "5420590156327332292": {"m_Text": ["Liv's Levi-Gun", "Liv Arma Levi"]},
+    "6302401285815807076": {"m_Text": ["Due to the effect of Artifact [Long Name], you can only deploy up to 2 members.", "Devido ao efeito do Artefato [Nome Longo], você só pode implantar até 2 membros."]},
+    "7233179245077682117": {"m_Text": ["Back", "Voltar"]},
+    "7779852639392320748": {"m_Text": ["Main", "Início"]},
+    "8102809893099467531": {"m_Text": ["Version Squad", "Esquadrão de versões"]},
+    "8421011808991621121": {"m_Text": ["Main", "Início"]},
+    "8633292910121006613": {"m_Text": ["The antique book that has been passed on through generations in an ancient school, whose founder seems to be the heir of a mythological hero. The knowledge passed on through a single bloodline failed to bring happiness to the world and eventually met its end.", "O livro antigo que foi transmitido de geração em geração em uma escola antiga, cujo fundador parece ser o herdeiro de um herói mitológico. O conhecimento transmitido através de uma única linhagem não conseguiu trazer felicidade ao mundo e acabou chegando ao fim."]},
+    "8693500848543157095": {"m_Text": ["Back", "Voltar"]}
+  }
+}

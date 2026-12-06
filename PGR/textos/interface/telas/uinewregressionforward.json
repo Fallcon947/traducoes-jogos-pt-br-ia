@@ -1,0 +1,24 @@
+{
+  "prefab:resource/matrix/3cc8490030aae2d5.uab": {
+    "_nome": "assets/product/ui/prefab/uinewregressionforward.prefab",
+    "-8943501838082361191": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]},
+    "-8584607987598644522": {"m_Text": ["Save locally", "Salvar localmente"]},
+    "-7763467977076498581": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]},
+    "-7172466966197750658": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]},
+    "-6527764770762975939": {"m_Text": ["Save locally", "Salvar localmente"]},
+    "-5525528808051523621": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]},
+    "-4290733334905332012": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]},
+    "-3716983771803129917": {"m_Text": ["Copy link", "Copiar link"]},
+    "-887586277915493316": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]},
+    "-799585759360548974": {"m_Text": ["Copy link", "Copiar link"]},
+    "540217130679793893": {"m_Text": ["Share to", "Compartilhar para"]},
+    "1138682492860410193": {"m_Text": ["Save locally", "Salvar localmente"]},
+    "1287651397644364369": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]},
+    "1814686118626273161": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]},
+    "2917684969924753538": {"m_Text": ["Copy link", "Copiar link"]},
+    "4747726967531548766": {"m_Text": ["Save locally", "Salvar localmente"]},
+    "6802476292901846175": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]},
+    "7718769417020455120": {"m_Text": ["Save locally", "Salvar localmente"]},
+    "8953514425246018723": {"m_Text": ["WeChat Share", "Compartilhamento do WeChat"]}
+  }
+}

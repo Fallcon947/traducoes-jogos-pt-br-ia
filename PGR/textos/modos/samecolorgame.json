@@ -1,0 +1,24 @@
+{
+  "assets/temp/bytes/share/samecolorgame/samecolorgamebuff.tab.bytes": {
+    "1": {"Desc": ["Add 1 Move", "Adicionar 1 movimento"]},
+    "33": {"Desc": ["Deducts 2 steps", "Deduz 2 etapas"]},
+    "54": {"Desc": ["Combos grant Energy", "Combos concedem Energia"]},
+    "70": {"Desc": ["Add 1 Move", "Adicionar 1 movimento"]},
+    "82": {"Desc": ["Add 1 Move", "Adicionar 1 movimento"]},
+    "3131": {"Desc": ["Immune to Red Orb DMG.", "Imune ao Orbe Vermelho Dano."]},
+    "3134": {"Desc": ["Immune to Red Orb DMG.", "Imune ao Orbe Vermelho Dano."]},
+    "4441": {"Desc": ["Immune to Red Orb DMG.", "Imune ao Orbe Vermelho Dano."]}
+  },
+  "assets/temp/bytes/share/samecolorgame/samecolorgameskill.tab.bytes": {
+    "9": {"Desc": ["Swap two random Orbs.", "Troque dois orbes aleatórios."]},
+    "13": {"Desc": ["Add 1 Move.", "Adicione 1 movimento."]},
+    "15": {"Desc": ["Ping 1 Orb", "Ping 1 Orbe"]},
+    "23": {"Desc": ["Clear One Column", "Limpar uma coluna"]},
+    "25": {"Desc": ["Swap two random Orbs.", "Troque dois orbes aleatórios."]},
+    "29": {"Desc": ["Add 1 Move", "Adicionar 1 movimento"]},
+    "31": {"Desc": ["Ping 1 Orb", "Ping 1 Orbe"]},
+    "39": {"Desc": ["Clear One Row", "Limpar uma linha"]},
+    "40": {"Desc": ["Clear Two Rows", "Limpar duas linhas"]},
+    "43": {"Desc": ["Gain 15 Energy.", "Ganhe 15 de energia."]}
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "prefab:resource/matrix/20c5fbd4c6c8eada.uab": {
+    "_nome": "assets/product/ui/componentprefab/uisupersmashbros/gridsupersmashbrosready1v1.prefab",
+    "-8820010118915985248": {"m_Text": ["Start New Challenge", "Iniciar novo desafio"]},
+    "-3989066739570578294": {"m_Text": ["Challenge Record", "Registro de desafios"]},
+    "99500650181531971": {"m_Text": ["Next", "Próximo"]},
+    "990410906745075347": {"m_Text": ["Next", "Próximo"]},
+    "3578863104784561562": {"m_Text": ["Progress", "Progresso"]},
+    "4078820203061923662": {"m_Text": ["Next", "Próximo"]},
+    "4458953677850176103": {"m_Text": ["Start New Challenge", "Iniciar novo desafio"]},
+    "5495872533308605946": {"m_Text": ["Start New Challenge", "Iniciar novo desafio"]},
+    "6807317175978289718": {"m_Text": ["Total Challenge Duration:", "Duração total dos desafios:"]},
+    "7493820853105239371": {"m_Text": ["Challenge Record", "Registro de desafios"]},
+    "8690776839085558260": {"m_Text": ["Challenge Record", "Registro de desafios"]}
+  },
+  "prefab:resource/matrix/2cee36b83d2148a5.uab": {
+    "_nome": "assets/product/ui/componentprefab/uisupersmashbros/gridsupersmashbrospick1v1.prefab",
+    "-5245629205159439194": {"m_Text": ["Clear Record", "Limpar registro"]},
+    "-3786319185593799591": {"m_Text": ["Member Preparation", "Preparação de Membros"]},
+    "-203930751831520334": {"m_Text": ["Ranking", "Ranking"]},
+    "392940010482437321": {"m_Text": ["Monster Details", "Detalhes do monstro"]},
+    "967687692405544204": {"m_Text": ["Member Preparation", "Preparação de Membros"]},
+    "988227559681783863": {"m_Text": ["Balance Info", "Info de equilíbrio"]},
+    "2242716843634188712": {"m_Text": ["Current Streak: <color=#31a2e7>20</color>", "Sequência Atual: <color=#31a2e7>20</color>"]},
+    "2401022989319871554": {"m_Text": ["Member Preparation", "Preparação de Membros"]},
+    "5168301719919149284": {"m_Text": ["Clear Record", "Limpar registro"]},
+    "6202621605715544680": {"m_Text": ["Clear Record", "Limpar registro"]},
+    "7213804289138485669": {"m_Text": ["Current Rank: <color=#31a2e7>50000</color>", "Classificação Atual: <color=#31a2e7>50000</color>"]},
+    "7243635212898584439": {"m_Text": ["Balance Info", "Info de equilíbrio"]}
+  },
+  "prefab:resource/matrix/2fea8163c37d5755.uab": {
+    "_nome": "assets/product/ui/componentprefab/uisupersmashbros/gridsupersmashbrospicknormal.prefab",
+    "-7633090732832773946": {"m_Text": ["Member Preparation", "Preparação de Membros"]},
+    "-4140598406823996999": {"m_Text": ["Member Preparation", "Preparação de Membros"]},
+    "-2854495528418704077": {"m_Text": ["Sort Order", "Ordem"]},
+    "-2460416653055015136": {"m_Text": ["Member Preparation", "Preparação de Membros"]},
+    "-2396935497395326416": {"m_Text": ["Sort Order", "Ordem"]},
+    "-73739384718490565": {"m_Text": ["Sort Order", "Ordem"]}
+  },
+  "prefab:resource/matrix/49ce14de9e26d179.uab": {
+    "_nome": "assets/product/ui/componentprefab/uisupersmashbros/gridsupersmashbrosreadynormal.prefab",
+    "-2151732558153862111": {"m_Text": ["Ready for Combat", "Pronto para o combate"]},
+    "-2054828345859222072": {"m_Text": ["Start New Challenge", "Iniciar novo desafio"]},
+    "615782498273843838": {"m_Text": ["Ready for Combat", "Pronto para o combate"]},
+    "6645975975201569024": {"m_Text": ["Start New Challenge", "Iniciar novo desafio"]},
+    "7812866433161930361": {"m_Text": ["Start New Challenge", "Iniciar novo desafio"]},
+    "7871093822495433606": {"m_Text": ["Ready for Combat", "Pronto para o combate"]}
+  }
+}

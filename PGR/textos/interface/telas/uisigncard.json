@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/b6cb6bf0bfe6d81d.uab": {
+    "_nome": "assets/product/ui/prefab/uisigncard/uisigncard.prefab",
+    "-9109683005367838085": {"m_Text": ["Missed sign-ins this month:", "Logins perdidos este mês:"]},
+    "-8939812478600521687": {"m_Text": ["Monthly Pass Days Left: ", "Dias restantes do passe mensal: "]},
+    "-8481772508903922077": {"m_Text": ["Purchase <color=#ed691a>30</color> RC", "Compra <color=#ed691a>30</color> RC"]},
+    "-6197576897119748324": {"m_Text": ["Claim <color=#ed691a>100</color> BC", "Reivindicação <color=#ed691a>100</color> AC"]},
+    "-3438464354628633382": {"m_Text": ["Expires in 3d 12h", "Expira em 3d 12h"]},
+    "-2579434204620403541": {"m_Text": ["Monthly Pass Details", "Detalhes do passe mensal"]},
+    "-1072721099265991575": {"m_Text": ["Purchase <color=#ed691a>30</color> RC", "Compra <color=#ed691a>30</color> RC"]},
+    "-539331067561275317": {"m_Text": ["Expires in 3d 12h", "Expira em 3d 12h"]},
+    "400777578633324863": {"m_Text": ["Expires in 30 days", "Expira em 30 dias"]},
+    "1198458537073318024": {"m_Text": ["Makeup Card", "Cartão de maquiagem"]},
+    "1407729441655899825": {"m_Text": ["Claim <color=#ed691a>100</color> BC", "Reivindicação <color=#ed691a>100</color> AC"]},
+    "1904004056420689320": {"m_Text": ["Expires in 3d 12h", "Expira em 3d 12h"]},
+    "2414598801866826138": {"m_Text": ["Renew Pass", "Renovar passe"]},
+    "5268297574746605760": {"m_Text": ["Makeup Card", "Cartão de maquiagem"]},
+    "6946890539270083565": {"m_Text": ["Makeup Card", "Cartão de maquiagem"]},
+    "6989135130862263738": {"m_Text": ["Renew Pass", "Renovar passe"]},
+    "7092340391812507795": {"m_Text": ["Daily log-in gives <color=#FFED71>100</color> BC", "Login diário dá <color=#FFED71>100</color> BC"]},
+    "7892421933510248539": {"m_Text": ["Claimed", "Resgatado"]}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/46d7ba3380b5760d.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennanamiactivity/fubennanamiactivity01.prefab",
+    "-3182754800672799515": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "-2114446404377745942": {"m_Text": ["Claim", "Resgatar"]},
+    "-70382717815460013": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
+    "1033111793927216282": {"m_Text": ["Tutorial Mode", "Modo Tutorial"]},
+    "2088490857213013006": {"m_Text": ["Claim", "Resgatar"]},
+    "4677290135858261831": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "6144456113330989039": {"m_Text": ["Claimed", "Resgatado"]},
+    "7585675406700110535": {"m_Text": ["Claim", "Resgatar"]},
+    "7778797952623157480": {"m_Text": ["Claim", "Resgatar"]},
+    "9046656819470578534": {"m_Text": ["Acquirement", "Aquisição"]}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/48b0c838e43d5d30.uab": {
+    "_nome": "assets/product/ui/prefab/uiskip.prefab",
+    "-9146008059911453196": {"m_Text": ["Go", "Ir"]},
+    "-7598780643328358016": {"m_Text": [" [Purchase] Back-end Terminal (Purchase at Level 50)", " [Compra] Terminal back-end (compra no nível 50)"]},
+    "-6802467279810440788": {"m_Text": ["  Details", "  Detalhes"]},
+    "-6201502655773292369": {"m_Text": ["Go", "Ir"]},
+    "-4344684286244965965": {"m_Text": ["Item Name", "Nome do item"]},
+    "-3522482511802193785": {"m_Text": ["Go", "Ir"]},
+    "3516032446529686610": {"m_Text": ["Owned", "Em posse"]},
+    "4333154486727733569": {"m_Text": ["Acquirement", "Obtenção"]},
+    "5911126155922650124": {"m_Text": ["  Details", "  Detalhes"]}
+  }
+}

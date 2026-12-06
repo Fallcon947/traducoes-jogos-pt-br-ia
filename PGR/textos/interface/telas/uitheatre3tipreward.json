@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/7aab667451264c45.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3tipreward.prefab",
+    "-5799589078018188048": {"m_Text": ["Configured Text", null]},
+    "-1531438753409079831": {"m_Text": ["Rewards Obtained", "Recompensas obtidas"]},
+    "-781127607442582202": {"m_Text": ["Item Name", "Nome do item"]},
+    "6573464098529337843": {"m_Text": ["Tips", "Dicas"]},
+    "7669942821434174487": {"m_Text": ["Item Name", "Nome do item"]}
+  }
+}

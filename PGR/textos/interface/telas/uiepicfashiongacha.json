@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/5512ff1f9d391e1c.uab": {
+    "_nome": "assets/product/ui/prefab/uiepicfashiongacha/uiepicfashiongachatip.prefab",
+    "-6500554326449122665": {"m_Text": ["Own", "Próprio"]},
+    "-6019040601071400624": {"m_Text": ["Current: iOS", "Atual: iOS"]},
+    "-5531114575418492742": {"m_Text": ["Details", "Detalhes"]},
+    "-5108861638583955134": {"m_Text": ["Place the Decor in the Dormitory after successful modification to summon [Azukisan].", "Coloque a decoração no dormitório após a modificação bem-sucedida para invocar [Azukisan]."]},
+    "-2367388991588475613": {"m_Text": ["Switch to Android Rainbow Card", "Mudar para Android Rainbow Card"]},
+    "-1886720090083563453": {"m_Text": ["Switch to Android Rainbow Card", "Mudar para Android Rainbow Card"]},
+    "260188491165840177": {"m_Text": ["Show Pose", "Mostrar pose"]},
+    "1945407445519838266": {"m_Text": ["Leap Wafer - Crimson Abyss", "Salto Wafer - Abismo Carmesim"]},
+    "2915881338676151205": {"m_Text": ["Quick Buy", "Compra Rápida"]},
+    "3700411243488642985": {"m_Text": ["Description", "Descrição"]},
+    "4693630234015503219": {"m_Text": ["Item Details", "Detalhes do item"]},
+    "5934434247241019364": {"m_Text": ["Description", "Descrição"]},
+    "7035938586872178120": {"m_Text": ["Quick Buy", "Compra Rápida"]},
+    "8184034001414318012": {"m_Text": ["Show Pose", "Mostrar pose"]},
+    "9176247688755466370": {"m_Text": ["Details", "Detalhes"]}
+  },
+  "prefab:resource/matrix/6217b2381245cba9.uab": {
+    "_nome": "assets/product/ui/prefab/uiepicfashiongacha/uiepicfashiongachapassport.prefab",
+    "-7451728304708815893": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "-4003117339346999967": {"m_Text": ["Use Now", "Usar agora"]},
+    "-2688783264874355518": {"m_Text": ["Use Now", "Usar agora"]},
+    "-1817893519673507698": {"m_Text": ["Use Now", "Usar agora"]},
+    "1611999362956294661": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "2586878829858245639": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]}
+  }
+}

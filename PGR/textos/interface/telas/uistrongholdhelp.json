@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/ce5c7ca87a86bbf9.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdhelp.prefab",
+    "-5241467796328299208": {"m_Text": ["No Support Character added yet", "Nenhum personagem de suporte adicionado ainda"]},
+    "-5073928951910369647": {"m_Text": ["Support Character", "Personagem de suporte"]},
+    "-3622724401518131298": {"m_Text": ["Lucia: Crimson Abyss", "Lucia: Abismo Carmesim"]},
+    "1197481451286371856": {"m_Text": ["No reward received yet", "Nenhuma recompensa recebida ainda"]},
+    "1812279724236574244": {"m_Text": ["Day xx, battle support provided for xx min. Received rewards\nfrom Babylonia, received Cogs x50000", "Dia xx, suporte de batalha fornecido por xx min. Recompensas recebidas\nde Babylonia, recebeu Cogs x50000"]},
+    "4605249021367327074": {"m_Text": ["Battle Power", "Poder de combate"]},
+    "8050175241693384438": {"m_Text": ["Switch Support", "Suporte para troca"]},
+    "8076424653150632127": {"m_Text": ["Support members have no restriction\nThey can be borrowed by fellow Command Bureau members and friends\nYou will receive Cogs as reward if the borrower has successfully cleared a stage\nThe rewards are calculated daily", "Membros de suporte não têm restrições\nEles podem ser emprestados por outros membros do Command Bureau e amigos\nVocê receberá Cogs como recompensa se o mutuário tiver concluído uma fase com sucesso\nAs recompensas são calculadas diariamente"]}
+  }
+}

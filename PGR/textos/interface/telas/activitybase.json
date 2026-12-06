@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/a782c16fd606b9f0.uab": {
+    "_nome": "assets/product/ui/componentprefab/activitybase/panelacceptinvitation.prefab",
+    "-9167641785169789211": {"m_Text": ["Claimed", "Resgatado"]},
+    "-8643280838431902466": {"m_Text": ["Claimed", "Resgatado"]},
+    "-3754128309960172470": {"m_Text": ["Claim", "Resgatar"]},
+    "-1276513615909375146": {"m_Text": ["  Claim Reward", "  Resgatar recompensa"]},
+    "-40142968875143606": {"m_Text": ["Invite Reward", "Recompensa de convite"]},
+    "2739742337052370537": {"m_Text": ["  Claim Reward", "  Resgatar recompensa"]},
+    "3029857562124462954": {"m_Text": ["  Claim Reward", "  Resgatar recompensa"]},
+    "3438628720521439764": {"m_Text": ["Claimed", "Resgatado"]},
+    "4139159088752641269": {"m_Text": ["Enter invite code", "Inserir código de convite"]},
+    "6115116685896235004": {"m_Text": ["Claimed", "Resgatado"]},
+    "8731365369413681314": {"m_Text": ["Invitation Reward", "Recompensa de convite"]},
+    "9016339396580168411": {"m_Text": ["Enter the invite code of other Commandants to claim rewards. You can only claim this reward once.", "Insira o código de convite de outros Comandantes para resgatar recompensas. Esta recompensa só pode ser resgatada uma vez."]}
+  },
+  "prefab:resource/matrix/b1d6012afa9f53cd.uab": {
+    "_nome": "assets/product/ui/componentprefab/activitybase/panelrepeatactivity.prefab",
+    "-3443417409994846872": {"m_Text": ["Event Content", "Conteúdo do evento"]},
+    "-2151085581101142838": {"m_Text": ["Claim", "Resgatar"]},
+    "-985509902738744830": {"m_Text": ["Claimed", "Resgatado"]},
+    "198881577974626038": {"m_Text": ["Go", "Ir"]},
+    "1982208003833642205": {"m_Text": ["Event Content", "Conteúdo do evento"]},
+    "3505885856631083840": {"m_Text": ["Go", "Ir"]},
+    "6169400317499030615": {"m_Text": ["Serum Consumption", "Soro Consumo"]},
+    "8068532414892769311": {"m_Text": ["Total Serum Consumption Reward", "Recompensa de consumo total de soro"]}
+  }
+}

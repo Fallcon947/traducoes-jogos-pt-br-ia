@@ -1,0 +1,21 @@
+{
+  "prefab:resource/matrix/2b512692e439822b.uab": {
+    "_nome": "assets/product/ui/prefab/uicerberusgamechallengev2p9.prefab",
+    "-7656665855229213250": {"m_Text": ["Back", "Voltar"]},
+    "-6463192460032572587": {"m_Text": ["Main", "Início"]},
+    "-4757111695186599985": {"m_Text": ["Powder and Sleet", "Pó e granizo"]},
+    "-3617596893196389578": {"m_Text": ["Main", "Início"]},
+    "-3227861406399842870": {"m_Text": ["Back", "Voltar"]},
+    "-1460788626048819004": {"m_Text": ["Powder and Sleet", "Pó e granizo"]},
+    "-812866091968193033": {"m_Text": ["Back", "Voltar"]},
+    "3523443523920366566": {"m_Text": ["Main", "Início"]},
+    "3995670115010773713": {"m_Text": ["Powder and Sleet", "Pó e granizo"]},
+    "4534930777939439907": {"m_Text": ["Main", "Início"]},
+    "5174122119070416837": {"m_Text": ["Powder and Sleet", "Pó e granizo"]},
+    "5511541419253245723": {"m_Text": ["Back", "Voltar"]},
+    "6128668242557197599": {"m_Text": ["Main", "Início"]},
+    "6382073882809460321": {"m_Text": ["Back", "Voltar"]},
+    "8576622304311274619": {"m_Text": ["Back", "Voltar"]},
+    "8940982541438707857": {"m_Text": ["Main", "Início"]}
+  }
+}

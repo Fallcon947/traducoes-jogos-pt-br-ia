@@ -1,0 +1,22 @@
+{
+  "prefab:resource/matrix/fa06b61a23f7e8a5.uab": {
+    "_nome": "assets/product/ui/prefab/uisamecolorgamepopup.prefab",
+    "-7442806980507419233": {"m_Text": ["Unload", "Descarregar"]},
+    "-7216461165609942280": {"m_Text": ["Creates a black hole that exerts terrifying gravitational pull on your enemies and deals DMG. CD: 10s", "Cria um buraco negro que exerce uma atração gravitacional terrível sobre seus inimigos e causa Dano. Disco: 10s"]},
+    "-6467231206444640457": {"m_Text": ["Single Orb Distortion", "Distorção de Orbe Único"]},
+    "-6151695114596738791": {"m_Text": ["Unequip", "Desequipar"]},
+    "-5123273894279187353": {"m_Text": ["Unequip", "Desequipar"]},
+    "-4732341551625414909": {"m_Text": ["Unequip", "Desequipar"]},
+    "-4583487681794534105": {"m_Text": ["Energy Cost: 1000", "Custo de energia: 1000"]},
+    "-4276057282174528381": {"m_Text": ["Creates a black hole that exerts terrifying gravitational pull on your enemies and deals DMG. CD: 10s\n", "Cria um buraco negro que exerce uma atração gravitacional terrível sobre seus inimigos e causa Dano. CD: 10s\n"]},
+    "-3881842032094129696": {"m_Text": ["Equip", "Equipar"]},
+    "253691737541693690": {"m_Text": ["Activate\n", "Ativar\n"]},
+    "1395313110326709801": {"m_Text": ["Equipped", "Equipado"]},
+    "2137264139155196462": {"m_Text": ["Cooldown: 10", "Recarga: 10"]},
+    "2498655921901222925": {"m_Text": ["Equip", "Equipar"]},
+    "3014566738049506545": {"m_Text": ["Equip", "Equipar"]},
+    "3073527319382026278": {"m_Text": ["Go to [Edit Add-ons] to upgrade/reset Add-ons", "Vá para [Editar complementos] para atualizar/redefinir complementos"]},
+    "3445716491905567240": {"m_Text": ["Switch", "Alternar"]},
+    "7648615101661159990": {"m_Text": ["Switch", "Alternar"]}
+  }
+}

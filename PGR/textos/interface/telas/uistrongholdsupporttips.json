@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/b3c9db57c17b27ab.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdsupporttips.prefab",
+    "-8034112476357851114": {"m_Text": ["Perfect Tactics Unlock Requirement", "Requisito de desbloqueio de táticas perfeitas"]},
+    "-7929473544574394597": {"m_Text": ["Activated", "Ativado"]},
+    "-6075038670927571546": {"m_Text": ["Members into play with full HP", "Membros entram em jogo com PV completo"]},
+    "-5565543935516704856": {"m_Text": ["Members into play with full HP", "Membros entram em jogo com PV completo"]},
+    "-4034354650866302792": {"m_Text": ["Locked", "Bloqueado"]},
+    "-2686993128969150048": {"m_Text": ["Perfect Tactics", "Táticas Perfeitas"]},
+    "184706376120711390": {"m_Text": ["Members into play with full HP", "Membros entram em jogo com PV completo"]},
+    "2049206660109238070": {"m_Text": ["Perfect Tactics", "Táticas Perfeitas"]},
+    "4391140129493864132": {"m_Text": ["Members into play with full HP", "Membros entram em jogo com PV completo"]}
+  }
+}

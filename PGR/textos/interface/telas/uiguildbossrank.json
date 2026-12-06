@@ -1,0 +1,30 @@
+{
+  "prefab:resource/matrix/36ef2f78c61cbed2.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildbossrank.prefab",
+    "-8323473734268594498": {"m_Text": ["Main", "Início"]},
+    "-7588879972795902544": {"m_Text": ["Back", "Voltar"]},
+    "-6090584854710023701": {"m_Text": ["Trial", "Teste"]},
+    "-5573833258066627840": {"m_Text": ["Trial", "Teste"]},
+    "-5452659215453277965": {"m_Text": ["Commander-in-Chief", "Comandante-em-Chefe"]},
+    "-4855576871340905937": {"m_Text": ["Back", "Voltar"]},
+    "-4702145378899265683": {"m_Text": ["Main", "Início"]},
+    "-3822224430747197792": {"m_Text": ["Main", "Início"]},
+    "-3678580979702814168": {"m_Text": ["Back", "Voltar"]},
+    "-3578520213106710146": {"m_Text": ["Main", "Início"]},
+    "-834195871274978117": {"m_Text": ["No Ranking Info", "Nenhuma informação de classificação"]},
+    "-634855898575909110": {"m_Text": ["Ranking", "Classificação"]},
+    "-287410135508188337": {"m_Text": ["<size=22>Points in this round</size>", "<size=22>Pontos nesta rodada</size>"]},
+    "55690582262975002": {"m_Text": ["<size=22><color=#000000FF>Points in this round</color></size>", "<size=22><color=#000000FF>Pontos nesta rodada</color></size>"]},
+    "81542050562661639": {"m_Text": ["Back", "Voltar"]},
+    "1671624917732628799": {"m_Text": ["Rank", "Patente"]},
+    "4141981927968525653": {"m_Text": ["Sylvannas Windrunner", "Sylvannas Correventos"]},
+    "4297887719840030080": {"m_Text": ["Sylvannas Windrunner", "Sylvannas Correventos"]},
+    "5122644867124665414": {"m_Text": ["Commander-in-Chief", "Comandante-em-Chefe"]},
+    "5616304608841509170": {"m_Text": ["Back", "Voltar"]},
+    "5938228860892182928": {"m_Text": ["Back", "Voltar"]},
+    "6911142020483463403": {"m_Text": ["Trial", "Teste"]},
+    "7734021234679434389": {"m_Text": ["Main", "Início"]},
+    "8567066652633025481": {"m_Text": ["Rank", "Patente"]},
+    "8915622546112810823": {"m_Text": ["Main", "Início"]}
+  }
+}

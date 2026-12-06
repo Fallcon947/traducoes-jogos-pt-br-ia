@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/553973535ccdf0af.uab": {
+    "_nome": "assets/product/ui/prefab/uisucceedbosspopupchooseweakness.prefab",
+    "-7943200470256996511": {"m_Text": ["Back", "Voltar"]},
+    "-7168441139967152625": {"m_Text": ["Claim", "Resgatar"]},
+    "-6505016090559745761": {"m_Text": ["Placeholder text", null]},
+    "-3479006106616004471": {"m_Text": ["Battle", "Batalha"]},
+    "121026940148086408": {"m_Text": ["Weakness Description", "Descrição do ponto fraco"]},
+    "634873941755153389": {"m_Text": ["Confirm", "Confirmar"]},
+    "2302461560758525709": {"m_Text": ["Confirm", "Confirmar"]},
+    "3953550165472459890": {"m_Text": ["Choose Weakness", "Escolha Fraqueza"]},
+    "5445307886740698398": {"m_Text": ["Battle", "Batalha"]},
+    "5906223006865714147": {"m_Text": ["Once the battle starts, the weakness cannot be changed.", "Depois que a batalha começa, a fraqueza não pode ser alterada."]},
+    "7858378419499414079": {"m_Text": ["Back", "Voltar"]},
+    "9097903140540899557": {"m_Text": ["Battle", "Batalha"]}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "prefab:resource/matrix/f95c59b0d3360316.uab": {
+    "_nome": "assets/product/ui/prefab/uifightsupertowerenhancerselect.prefab",
+    "-8422883488397781760": {"m_Text": ["Core Name", "Nome do núcleo"]},
+    "-7597477573937665250": {"m_Text": ["Crimson Abyss:Overclock 2 |", "Crimson Abyss:Overclock 2 |"]},
+    "-6976607550017817480": {"m_Text": ["Crimson Abyss:Overclock 2 |", "Crimson Abyss:Overclock 2 |"]},
+    "-5940171671855415544": {"m_Text": ["Choose Tower Climb Buffs", "Escolha os buffs da Escalada da Torre"]},
+    "-5037979021031444212": {"m_Text": ["(Buffs earned during Tower Climb will accumulate)", "(Os buffs obtidos durante a Escalada da Torre se acumulam)"]},
+    "-4141618895878731680": {"m_Text": ["Full Attack +8%, Lightning DMG +5%\n1 2 3 4 5", "Ataque Total +8%, Dano de Raio +5%\n1 2 3 4 5"]},
+    "-2075350810177071366": {"m_Text": ["Confirm", "Confirmar"]},
+    "-1775254925126045211": {"m_Text": ["Confirm", "Confirmar"]},
+    "-542400023912581430": {"m_Text": ["(Distributes after the adventure has finished. Gain a chance to flip cards after every 5 floors. Flip count is determined by the floor number.)", "(Distribuído após o fim da aventura. Ganhe uma chance de virar cartas a cada 5 andares. O número de viradas é determinado pelo número do andar.)"]},
+    "458458930010231448": {"m_Text": ["Full Attack +8%, Lightning DMG +5%\n1 2 3 4 5", "Ataque Total +8%, Dano de Raio +5%\n1 2 3 4 5"]},
+    "2540167411649356607": {"m_Text": ["Full Attack +8%, Lightning DMG +5%\n1 2 3 4 5", "Ataque Total +8%, Dano de Raio +5%\n1 2 3 4 5"]},
+    "4438704490579691032": {"m_Text": ["Attacks have a 50% chance to deal Lightning DMG equal to 120% of self ATK to all units within 2m around the target. It can only be triggered once per 5s.", "Os ataques têm 50% de chance de causar dano de Raio igual a 120% do ATQ próprio a todas as unidades em 2m ao redor do alvo. Só pode ser acionado uma vez a cada 5s."]},
+    "6634195707778523333": {"m_Text": ["Choose Tower Climb Buffs", "Escolha os buffs da Escalada da Torre"]},
+    "6640472601932335536": {"m_Text": ["Confirm", "Confirmar"]},
+    "8409953254099520626": {"m_Text": ["Crimson Abyss:Overclock 2 |", "Crimson Abyss:Overclock 2 |"]},
+    "8633753636508935776": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/738cc5de18f9cc95.uab": {
+    "_nome": "assets/product/ui/prefab/uiautofightdialog.prefab",
+    "-9038789183268557565": {"m_Text": ["Max", "Máx."]},
+    "-1442278902735583982": {"m_Text": ["Team", "Equipe"]},
+    "1432622159334332213": {"m_Text": ["Simulate", "Simular"]},
+    "1777694185923481627": {"m_Text": ["Cost", "Custo"]},
+    "8695006903988398618": {"m_Text": ["Time Spent: ", "Tempo gasto: "]}
+  }
+}

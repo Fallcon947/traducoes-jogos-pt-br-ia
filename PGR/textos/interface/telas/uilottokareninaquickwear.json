@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/53b817e3b73f87b0.uab": {
+    "_nome": "assets/product/ui/prefab/uilottokareninaquickwear.prefab",
+    "-2395232120763149510": {"m_Text": ["New", "Novo"]},
+    "-1705719074514330161": {"m_Text": ["Use Now", "Usar agora"]},
+    "-1360582218445088168": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "-433221006378652416": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "1257519276980387914": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "1485306279205799505": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "3529553711882848629": {"m_Text": ["Use Now", "Usar agora"]},
+    "4059414557194495920": {"m_Text": ["Use Now", "Usar agora"]},
+    "5620311497207650522": {"m_Text": ["Milestone Reward — Solitary Dream", "Recompensa Milestone — Sonho Solitário"]},
+    "5712499184067406406": {"m_Text": ["Current", "Atual"]},
+    "7309970792522899117": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "8155031912199332640": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]}
+  }
+}

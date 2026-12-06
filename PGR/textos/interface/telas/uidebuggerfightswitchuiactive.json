@@ -1,0 +1,7 @@
+{
+  "prefab:resource/matrix/f95a50e012637865.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerfightswitchuiactive.prefab",
+    "-3921852485379039848": {"m_Text": ["buton", ""]},
+    "4051974784801071310": {"m_Text": ["Toggle Battle UI Display On/Off", "Ativar/desativar exibição da UI de batalha"]}
+  }
+}

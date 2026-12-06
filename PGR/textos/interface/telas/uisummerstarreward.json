@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/26cff549c8079751.uab": {
+    "_nome": "assets/product/ui/prefab/uisummerstarreward.prefab",
+    "-5955403825585698845": {"m_Text": ["Claim", "Resgatar"]},
+    "-1269538040179659902": {"m_Text": [" R E C E I V E", " R E S G A T A R"]},
+    "1425807296314239611": {"m_Text": ["Acquirement", "Obtenção"]},
+    "2847201786844367554": {"m_Text": ["Claimed", "Resgatado"]},
+    "4068332708244174375": {"m_Text": [" R E C E I V E D", " R E S G A T A D O"]},
+    "4696695085946669079": {"m_Text": ["Claim", "Resgatar"]},
+    "6106965307616459010": {"m_Text": ["Claim", "Resgatar"]},
+    "7665776364298102017": {"m_Text": ["C H A L L E N G E", "D E S A F I O"]},
+    "7766929143421123381": {"m_Text": ["Reward Requirements", "Requisitos da recompensa"]},
+    "7958623138572073873": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "8210767823804595334": {"m_Text": ["Claim", "Resgatar"]}
+  }
+}

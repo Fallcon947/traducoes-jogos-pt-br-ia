@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/b13eb27344d64d09.uab": {
+    "_nome": "assets/product/ui/prefab/uipartnerproperty.prefab",
+    "-8406774348950714710": {"m_Text": ["Skill", "Habilidade"]},
+    "-7513410103102826844": {"m_Text": ["Skill", "Habilidade"]},
+    "-7499125937136440375": {"m_Text": ["Max", "Máx."]},
+    "-6928196691484604326": {"m_Text": ["Skill", "Habilidade"]},
+    "-5640867516208751519": {"m_Text": ["Evolve", "Evoluir"]},
+    "-5570247901702487709": {"m_Text": ["Max", "Máx."]},
+    "-4023544133186549338": {"m_Text": ["Story", "História"]},
+    "-2169691765950332381": {"m_Text": ["Story", "História"]},
+    "-830203320806644730": {"m_Text": ["Story", "História"]},
+    "346369044037507932": {"m_Text": ["Level up", "Subir de nível"]},
+    "1397284767129081099": {"m_Text": ["Evolve", "Evoluir"]},
+    "3330737060102124115": {"m_Text": ["Skill", "Habilidade"]},
+    "3703110405972145865": {"m_Text": ["Level up", "Subir de nível"]},
+    "5901830784904073553": {"m_Text": ["Level up", "Subir de nível"]},
+    "6162960188871026566": {"m_Text": ["Max", "Máx."]},
+    "6459880402964281459": {"m_Text": ["Evolve", "Evoluir"]},
+    "6514040916303497260": {"m_Text": ["Max", "Máx."]},
+    "6771077676429172129": {"m_Text": ["Story", "História"]},
+    "6782717103677629793": {"m_Text": ["Evolve", "Evoluir"]},
+    "8580566670025960157": {"m_Text": ["Level up", "Subir de nível"]}
+  }
+}

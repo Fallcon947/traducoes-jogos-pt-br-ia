@@ -1,0 +1,169 @@
+# AGENTS.md — Tradução PT-BR de Punishing: Gray Raven (PGR)
+
+Instruções para agentes (IA ou pessoas) que forem continuar a tradução ou a revisão deste pacote.
+
+Esta pasta (`PGR/`) faz parte do projeto multijogo **Traduções PT-BR** (veja `../AGENTS.md`). Todos os caminhos abaixo são relativos a `PGR/`; rode os scripts a partir dela (`python extrator/...`). O launcher fica em `../launcher/`.
+
+## Idioma e escopo
+
+- Responda e documente em **português do Brasil**. Termos técnicos, comandos e identificadores ficam no original.
+- Escopo da tradução: **falas e legendas da história** e **textos de interface**. Outros textos (itens, arquivos de personagem etc.) estão fora do escopo, a menos que o usuário peça.
+- Antes de traduzir ou revisar, leia **`GUIA_TRADUCAO.md`**: regras, glossário, linha do tempo, vozes dos personagens, erros recorrentes e, na seção 8, **onde consultar contexto**.
+
+## Regras de tradução (resumo; detalhes no guia)
+
+1. Preservar exatamente as tags e os placeholders: `<color=…>`, `<size=…>`, `<b>`, `<i>`, `{0}`, `%s`, `%d`, `【kuroname】`, `<phonetic=…>` (traduzir também o valor do atributo). Não pôr espaços dentro ou em volta das tags.
+2. `\n` literal no texto do jogo vira `"\\n"` no JSON.
+3. **O Comandante tem gênero neutro.** Não use "(a)" nem adjetivos ou particípios com gênero referidos ao Comandante; reescreva a frase.
+4. Concordância com quem fala: confira `_quem` (quem fala) para escolher "obrigado/obrigada" etc.
+5. Nomes próprios em inglês (personagens, esquadrões, frames, lugares). Nomes de quem fala não se traduzem, exceto rótulos genéricos ("Child C" → "Criança C").
+6. Glossário principal: Comandante; Constructo; **o frame** (masculino); **o Vírus Punishing** (singular); Corrompidos; Ascendente(s); a Rede de Ascensão; Transcendente; **a M.I.N.D.**; desvio de M.I.N.D.; Farol Mental; Dispositivo Inver; Heterocriatura; Maré Vermelha; Zona Limpa; **a Era de Ouro**; Força-Tarefa; Força Purificadora; Força de Engenharia; Força de Apoio; Conselho Científico; Abandonados (Forsaken); Catadores; Igreja de Machina; Arma Ômega; Agente.
+7. "frame" que não é o corpo de um Constructo (moldura de foto, janela, porta, avatar) continua **moldura**.
+8. Códigos de erro do servidor: manter o número, traduzir o resto ("20215020 A fase não existe").
+
+## Como o jogo guarda os textos
+
+- Bundles `.uab` em `PGR_Data/StreamingAssets/`: 32 bytes de prefixo Kuro (`HARUINKUROGAME`), depois UnityFS (Unity 2022.3.52f1c1) com LZ4HC.
+- Flags `0x1243` indicam cifra **UnityCN**; a chave fica fora do repositório, na variável `PGR_CHAVE_UNITYCN` (`.env` da raiz). A cifra só atinge os bytes de controle das sequências LZ4 nos blocos com flag `0x100`.
+- TextAssets em `assets/temp/bytes/...*.tab.bytes` são tabelas binárias (colunas tipadas, LEB128, pool de strings). As tabelas não têm assinatura; outros textos não UTF-8 têm uma assinatura RSA de 128 bytes no início e os `.lua` usam XOR.
+- Textos fixos das telas ficam no campo `m_Text` de MonoBehaviours dos bundles de prefabs.
+- A versão em `document/matrix/` tem prioridade sobre a de `resource/`. Bundles de texto principais:
+
+| Bundle | Conteúdo |
+|---|---|
+| `document/matrix/5503bea57ac0c089.uab` | História: `client/movie/movies/*.tab.bytes` (4.160 cenas) |
+| `document/matrix/07b0625a2f70e795.uab` | Interface: `client/text/text` e `luatext` |
+| `document/matrix/02f838de0589d267.uab` | Interface: `share/text/codetext` e `rpcexceptioncodetext` |
+
+- Colunas traduzíveis das cenas (`Type`/coluna): 301/`Params[2]` (fala; `Params[1]` = quem fala), 302/`Params[1,3,5]` (opções), 304/0, 307/0, 309/0-1, 310/0, 109/1, 107/0,1,3,4, 102/0,1.
+- Strings em inglês também podem ser **chaves internas** em outras colunas (ex.: `Key` do `codetext` tem "Success"). Trocar uma chave faz o jogo travar logo após o login. Por isso a tradução é aplicada **por célula** (linha + coluna), nunca por valor. Para diagnosticar travamentos, leia o log do jogo em `%USERPROFILE%\AppData\LocalLow\kurogame\PGR\log\` (é só um arquivo em disco) e procure `XCode Key:... 不存在` e `XTextManager GetText error`.
+
+## Arquitetura do projeto
+
+O fluxo: **`textos/`** (EN + PT de cada texto, por categoria) → **lotes** para o que falta (memória, glossário e QA) → **`aplicar.py`** monta os bundles sobre os originais do jogo (`payload/` + `manifest.json`) → o **launcher** instala no jogo. Depois de uma atualização do jogo, **`atualizar.py`** renova o EN de `textos/`.
+
+### Pasta `PGR/`
+
+| Caminho | Função |
+|---|---|
+| `traducao.json` | Versão da tradução (`1.0`) e última versão do jogo traduzida (`4.9.1`, lida do `version.json` do jogo). `aplicar.py --gravar` atualiza `jogo`; o launcher compara com a versão instalada (veja `../AGENTS.md`) |
+| `manifest.json` | Arquivos do pacote: `path`, `source`, `baseline_sha256` (original do jogo), `patched_sha256`, `blob` e `size`; `previous_files` (hashes já publicados, para atualizar por cima) e `indexes` (índices do jogo validados). Gerado por `aplicar.py`. O launcher só aceita o manifest com o SHA-256 fixo no código |
+| `glossario.json` | Glossário gerado da seção 2 do `GUIA_TRADUCAO.md` (por `glossario.py`; não editar à mão) |
+| `AGENTS.md` | Instruções deste jogo para agentes (as gerais ficam em `../AGENTS.md`) |
+| `GUIA_TRADUCAO.md` | Guia de estilo, glossário, linha do tempo, vozes dos personagens e onde consultar contexto |
+| `LEIA-ME.md` | Notas para quem usa o pacote |
+| `ROADMAP.md` | Próximas etapas, em ordem de prioridade (inclui a revisão por contexto por capítulo) |
+
+### `textos/` — a fonte da tradução
+
+Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha do arquivo:
+
+```json
+{
+  "assets/temp/bytes/client/movie/movies/moviezx00101ba.tab.bytes": {
+    "_nome": "A Brief Transit",
+    "4": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Next, we'll be reliving…", "Agora vamos reviver…"]}
+  },
+  "prefab:document/matrix/3f00a04bc7886d9e.uab": {
+    "-9184739839088979159": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}
+```
+
+- Chave do container: caminho da tabela, ou `prefab:<bundle>` para textos fixos de telas. Chave da linha: a 1ª coluna (Id) ou `#posição` se ela não for única; nos prefabs, o `path_id`.
+- `[EN, PT]`: PT `null` = falta traduzir; PT igual ao EN = mantido em inglês de propósito. Chaves com `_` são informação (`_quem`, `_tipo`, `_nome`, `_antes` = PT anterior a uma mudança do EN) e não vão para o jogo.
+- Pode editar o PT à mão (o EN não). Para traduzir em quantidade, use `lotes.py`.
+
+| Pasta | Conteúdo |
+|---|---|
+| `historia/<NN grupo>/<NNN capítulo>.json` | Cenas por grupo e capítulo, na ordem do menu Arquivo > História do jogo (principal, oculta, Floating Record, extras, interlúdios, eventos, colaborações…) |
+| `historia/Afinidade/<personagem>.json` | Histórias de afinidade |
+| `historia/Outras/`, `historia/Sem capitulo/`, `historia/resumos.json` | Cenas de modos especiais, cenas sem capítulo no jogo (por prefixo) e resumos/palavras-chave da história |
+| `interface/` | Tabelas de interface (`text.json`: menus, mensagens, erros do servidor) e `telas/<grupo>.json` (textos fixos das telas, por grupo de prefab) |
+| `personagens/`, `itens/`, `missoes/`, `combate/`, `tutoriais/`, `arquivo/` | Tabelas do jogo por assunto (um arquivo por pasta do jogo: `itens/item.json`, `missoes/task.json`…) |
+| `modos/` | Eventos e modos de jogo (teatros, mundo aberto, dormitório…) |
+| `legendas/*.tsv` | Legendas dos vídeos (início, fim, texto), instaladas em `PGR-PTBR/Legendas/` |
+
+### Outras pastas
+
+| Pasta | Função |
+|---|---|
+| `payload/objects/<sha256>.<ext>` | Arquivos traduzidos que o launcher copia para o jogo (gerados por `aplicar.py`) |
+| `recursos/` | O que não é texto e entra no pacote como está: uma imagem traduzida (`.resS` de um bundle), o script do player de vídeo que mostra as legendas e um arquivo de fonte; `indice.json` diz onde cada um vai |
+| `traducao/` | `indice.json` (em que bundle está cada tabela; legendas → bundle de referência), `alvos.json` (tabelas/colunas e prefabs que se traduzem fora das cenas e da interface), `montagem.json` (impressão de cada bundle montado, para não remontar o que não mudou), `lotes/` (lotes abertos), `qa.json`, `glossario_ui.md` e `INSTRUCOES_TRADUCAO.md` |
+| `extracao/` | Extração completa do jogo em inglês (tabelas em CSV, `.lua`, textos) com `_mapa.json` (container → bundle). Fonte de contexto, do mapa de capítulos e de `atualizar.py` |
+| `contexto/` | Revisão por contexto: `varredura.json`, `generos.json`, `INSTRUCOES_REVISAO.md`, `resumos/` (resumo de cada capítulo revisado: enredo, personagens e notas de tradução) e `por_linha_parcial/` (correções dos agentes ainda não revisadas) |
+| `auditoria/` | Resultado das auditorias do jogo instalado: tabelas (`auditoria.json`) e prefabs (`auditoria_ui.json`) |
+
+### Scripts (`extrator/`)
+
+**Formato do jogo**
+
+| Arquivo | Função | Principais funções |
+|---|---|---|
+| `bundle_pgr.py` | Chave UnityCN e utilitários de bundle | `abrir(raw)` (prefixo Kuro + UnityFS; não procura dependências no disco), `arquivo_de(obj)`, `textassets(env)`, `BUNDLES_ALVO` |
+| `unitycn.py` | Cifra UnityCN e remontagem de bundles | `Cifra`, `BundleCN.montar(nos)` (recompacta e recifra com os arquivos alterados) |
+| `prefiltro.py` | Busca rápida de assinaturas sem o UnityPy | `primeiros_dados`, `tem_assinatura` |
+| `tabela_binaria.py` | Leitura das tabelas `.tab.bytes` | `Tabela` (`valida`, `cabecalho`, `celulas`, `para_csv`), `Leitor`, `Coluna` |
+| `editor_tabela.py` | Troca células de uma tabela sem mexer no resto | `substituir_celulas(buf, troca)` com `troca(linha, coluna, valor)`; `testar_ida_volta` |
+| `extrair_textos.py` | Extração dos TextAssets em paralelo | `decode_text`, `lua_decrypt`, `_um_bundle`, `main`. Uso: `extrair_textos.py <StreamingAssets> extracao [--todos]` |
+
+**Tradução**
+
+| Arquivo | Função | Principais funções |
+|---|---|---|
+| `textos.py` | Biblioteca de `textos/`: leitura, gravação, regras de célula traduzível e categorias | `gravar`, `ler`, `todos`, `entradas`, `cenas`, `celula_alvo`, `traduzivel`, `eh_texto`, `chaves_linhas`, `ler_tabela`, `mapa_cenas` (cena → capítulo), `destino` (container → arquivo) |
+| `lotes.py` | Lotes do que falta traduzir | `resumo`, `novo <qtd> [prefixo]`, `importar L####`, `importar-por-linha <arq>` |
+| `memoria.py` | Memória de tradução a partir de `textos/`: exato, modelo com variáveis e "manter original" | `Memoria.sugerir(en)`, `_modelo`, `manter_original`, `nomes_proprios` |
+| `glossario.py` | Gera e carrega o glossário a partir do guia | `gerar`, `carregar`, `termos_em`, `formatar` |
+| `qa.py` | QA automático (tags, glossário, Comandante neutro, tamanho, loop, inglês) → `traducao/qa.json` | `verificar(en, pt)`; uso: `qa.py [prefixo]` ou `qa.py --lote L####` |
+
+**Pacote**
+
+| Arquivo | Função | Principais funções |
+|---|---|---|
+| `aplicar.py` | Monta o pacote a partir de `textos/` e `recursos/` sobre os originais do jogo, em paralelo e só nos bundles que mudaram; grava `payload/`, `manifest.json` e apaga blobs sem uso | `original` (lê o original, ou a cópia do launcher se o jogo estiver traduzido), `por_bundle`, `montar`, `main` (`--gravar`, `--tudo`) |
+| `atualizar.py` | Depois de uma atualização do jogo: EN novo, textos novos, índice de bundles e cenas movidas para o arquivo do capítulo certo | `_ler_bundle` (worker), `mover_cenas`, `main` (`--gravar`) |
+
+**Auditoria e revisão por contexto**
+
+| Arquivo | Função | Principais funções |
+|---|---|---|
+| `auditar.py`, `auditar_ui.py` | Comparam o jogo instalado com o original do backup do launcher: o que segue em inglês nas tabelas e nos prefabs (para escolher novos alvos) | `comparar`, `eh_texto`, `textos`, `_ler` |
+| `varredura.py` | Procura erros que dependem de contexto nas cenas (gênero de quem fala, Comandante com gênero, "tu", "ela" para frame, incoerências) → `contexto/varredura.json` | `marcas`, `genero_palavra`, `main`; tabela `FIXOS` |
+| `revisar.py` | Revisão por contexto por capítulo: itens da varredura e sugestões com as falas vizinhas | `capitulos [prefixo]`, `capitulo "<arquivo>"`, `<início> <qtd>` |
+
+## Fluxo para publicar uma nova revisão
+
+1. Traduza ou corrija em `textos/`: à mão (só o PT) ou por lotes.
+   - `python extrator/lotes.py novo 120 <pasta>` → o tradutor grava `traducao/lotes/L####_pt.json` → `python extrator/qa.py --lote L####` → `python extrator/lotes.py importar L####` (instruções em `traducao/INSTRUCOES_TRADUCAO.md`).
+   - Use um modelo forte para falas da história e um menor para erros, rótulos e itens.
+   - Nunca mande textos para serviços externos de tradução (privacidade).
+   - Correções de falas específicas (revisão por contexto): `python extrator/lotes.py importar-por-linha <arquivo>`.
+   - Os scripts imprimem só contagens e gravam os detalhes em arquivo; leia o arquivo filtrando o que precisa.
+2. `python extrator/qa.py` (ou com um prefixo) e revise `traducao/qa.json`.
+3. `python extrator/aplicar.py "<pasta do jogo>"` (simulação) e depois `--gravar`. Só os bundles que mudaram são remontados; a primeira vez (ou `--tudo`) leva uns 30 min: rode em segundo plano.
+4. O launcher confere o SHA-256 do `manifest.json` com um valor fixo no código. Atualize `ManifestSha256` em `Jogos.PGR` (`../launcher/src/TraducoesPTBR.cs`) e recompile (veja `../AGENTS.md`):
+
+```powershell
+cd ..\launcher\src; C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe -nologo -target:winexe -optimize+ -codepage:65001 -win32icon:..\assets\launcher.ico -out:..\..\TraducoesPTBR.exe -r:System.Web.Extensions.dll -r:System.Windows.Forms.dll -r:System.Drawing.dll -r:System.IO.Compression.dll TraducoesPTBR.cs
+```
+
+5. Registre a mudança no `LEIA-ME.md`.
+
+Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/StreamingAssets" extracao`, `atualizar.py "<jogo>" --gravar`, traduza o que voltou a ficar pendente e siga do passo 2.
+
+## Restrições
+
+- **Não testar no jogo nem ler a memória do processo:** o PGR usa o anti-cheat ACE. Quem testa é o usuário.
+- Não alterar a pasta do jogo diretamente; quem aplica é o launcher.
+- Não executar pacotes de terceiros (ex.: `pgr-assets`); usar as ferramentas próprias de `extrator/`.
+- Não crie backups no projeto (nem do manifest, nem do exe): use o git para voltar atrás.
+- Mudar a versão de consulta ao GitHub (`Atualizacoes.VersaoAtual`) só em releases oficiais.
+
+## Estado atual (v1.0, jogo 4.9.1)
+
+- `textos/`: 752.363 textos traduzidos (células de tabela e textos de telas); 30.961 ainda em inglês (`lotes.py resumo`), quase todos descrições de habilidades, tutoriais, dicas de combate, conteúdos de funções, lore de itens e arquivos de personagens (~760 mil palavras). A história está toda traduzida, menos 2 textos legais do servidor JP.
+- Revisão por contexto **em andamento** (`ROADMAP.md`, etapa 4): história principal, capítulos 00 a 12, revisada e importada; os resumos dos capítulos ficam em `contexto/resumos/` e devem ser lidos antes de revisar os seguintes. `varredura.py` ainda sinaliza cerca de 3 mil falas nos outros capítulos. Há 3.275 correções feitas por agentes em `contexto/por_linha_parcial/` (a–f), ainda não revisadas; depois de revisar, importe com `lotes.py importar-por-linha`. As correções em massa (nomes próprios e rótulos traduzidos por engano, verbo com "o Vírus Punishing", Yui F) já foram aplicadas.
+- Ainda não testado no jogo.
+- Decisões de estilo: "o Escolhido" (título do Comandante) fica assim; "The Merciful One" é sempre "o Misericordioso".

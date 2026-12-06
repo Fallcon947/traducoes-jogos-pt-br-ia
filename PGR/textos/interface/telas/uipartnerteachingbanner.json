@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/82f53f50f8cb52f6.uab": {
+    "_nome": "assets/product/ui/prefab/uipartnerteachingbanner.prefab",
+    "-8968092630706345070": {"m_Text": ["ADAPTATION FITTING", "AJUSTE DE ADAPTAÇÃO"]},
+    "-8917270288314234481": {"m_Text": ["Back", "Voltar"]},
+    "-8902981398391314026": {"m_Text": ["Progress: 1/3", "Progresso: 1/3"]},
+    "-8169835925146786279": {"m_Text": ["Unlock CUB [Toniris]\nto activate", "Desbloqueie CUB [Toniris]\npara ativar"]},
+    "-6017991985012437936": {"m_Text": ["Main", "Início"]},
+    "-5244764380475202864": {"m_Text": ["Back", "Voltar"]},
+    "-4873928293163322556": {"m_Text": ["Main", "Início"]},
+    "-2254634254475070124": {"m_Text": ["Adaptation Fitting", "Adaptação"]},
+    "-2068253488540647461": {"m_Text": ["Main", "Início"]},
+    "-2042483076962693195": {"m_Text": ["Remaining Event Time: 16 days", "Tempo restante do evento: 16 dias"]},
+    "-605213745950986454": {"m_Text": ["Back", "Voltar"]},
+    "2871332795177775679": {"m_Text": ["Main", "Início"]},
+    "3497727364619647284": {"m_Text": ["Adaptation Fitting - Toniris", "Adaptação - Toniris"]},
+    "4685286487857087108": {"m_Text": ["Back", "Voltar"]},
+    "5958524719742840136": {"m_Text": ["ACTIVE", "ATIVO"]},
+    "6330455315009408363": {"m_Text": ["Event", "Evento"]},
+    "7133247504998097394": {"m_Text": ["Back", "Voltar"]},
+    "8103620663155507898": {"m_Text": ["Main", "Início"]},
+    "9146370401190709520": {"m_Text": ["Back", "Voltar"]},
+    "9216943556377004290": {"m_Text": ["Main", "Início"]}
+  }
+}

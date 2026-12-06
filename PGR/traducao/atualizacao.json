@@ -1,0 +1,87 @@
+{
+ "assets/temp/bytes/share/task/task.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "3000546",
+    "Desc",
+    "Clear 1 War Zone stages for the first time",
+    "Clear War Zone for the first time"
+   ],
+   [
+    "3001712",
+    "Desc",
+    "Clear 3 War Zone stages for the first time",
+    "Clear War Zone for the first time"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/helpcourse/helpcourse.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "10250",
+    "Name",
+    "Placeholder",
+    "Time Trace"
+   ],
+   [
+    "10250",
+    "Describe",
+    "Placeholder",
+    "Time Trace"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/helpcourse/helpcoursetextgroup.tab.bytes": {
+  "EN mudou": 7,
+  "exemplos": [
+   [
+    "1025001",
+    "Texts[0]",
+    "Placeholder",
+    "① The Time Trace event consists of 7 chapters, which unlock <color=#0E70BD>over time</color>."
+   ],
+   [
+    "1025001",
+    "Texts[1]",
+    "Placeholder",
+    "② Tap the <color=#0E70BD>Chapter</color> tabs on the left to switch between different types of chapter content."
+   ],
+   [
+    "1025002",
+    "Texts[0]",
+    "Placeholder",
+    "① Tap the <color=#0E70BD>content tabs</color> above to view different content."
+   ]
+  ]
+ },
+ "prefab:document/matrix/25525c0149837af9.uab": {
+  "textos novos": 2
+ },
+ "prefab:document/matrix/0c4f9d1c7690081c.uab": {
+  "linhas removidas": 4,
+  "textos novos": 6,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-514144861792261772",
+    "m_Text",
+    "Event Name",
+    "Time Trace"
+   ]
+  ]
+ },
+ "prefab:document/matrix/4fef3bd7ba3545b0.uab": {
+  "textos novos": 1
+ },
+ "prefab:document/matrix/99bc6cb03242e526.uab": {
+  "textos novos": 1
+ },
+ "prefab:document/matrix/94eab88f7d8a4ee3.uab": {
+  "textos novos": 1
+ },
+ "prefab:document/matrix/b157afc35f2715e7.uab": {
+  "textos novos": 3
+ }
+}

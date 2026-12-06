@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/c4760c80e3de5a18.uab": {
+    "_nome": "assets/product/ui/prefab/uimentorannouncement.prefab",
+    "-9162724331892083101": {"m_Text": ["Confirm", "Confirmar"]},
+    "-7464540842078962992": {"m_Text": ["Enter signature", "Insira a assinatura"]},
+    "-7395118859876894432": {"m_Text": ["Cancel", "Cancelar"]},
+    "-4908808650763008333": {"m_Text": ["Message Board", "Quadro de mensagens"]},
+    "125439643575995917": {"m_Text": ["Confirm", "Confirmar"]},
+    "1093739419191245947": {"m_Text": [" (1-100 Char.)", " (1-100 caracteres)"]},
+    "2203984488376904285": {"m_Text": ["Edit message here", "Edite a mensagem aqui"]},
+    "4097715076692396947": {"m_Text": ["Confirm", "Confirmar"]},
+    "4812489090869541364": {"m_Text": ["Cancel", "Cancelar"]},
+    "5362572097849141500": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

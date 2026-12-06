@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/a7ec46a3511c58d7.uab": {
+    "_nome": "assets/product/ui/prefab/uireformpreview2.prefab",
+    "-8848581596016811701": {"m_Text": ["Time not selected", "Tempo não selecionado"]},
+    "-8745165944447751022": {"m_Text": ["Modified", "Modificado"]},
+    "-8241617924049038186": {"m_Text": ["<color=#3B9FFF>5</color> / 5", "<color=#3B9FFF>5</color> / 5"]},
+    "-7080428595791361154": {"m_Text": ["Wave 1", "Onda 1"]},
+    "-5399125827276408331": {"m_Text": ["Modified", "Modificado"]},
+    "-4960030496355760590": {"m_Text": ["<color=#3B9FFF>5</color> / 5", "<color=#3B9FFF>5</color> / 5"]},
+    "-4393896077516424705": {"m_Text": ["No environment or bonus selected", "Nenhum ambiente ou bônus selecionado"]},
+    "-4382727018202649293": {"m_Text": ["Flame Burn", "Queimadura de Chamas"]},
+    "-3067939285205307185": {"m_Text": ["Modified", "Modificado"]},
+    "-3040604779627514660": {"m_Text": ["<color=#3B9FFF>5</color> / 5", "<color=#3B9FFF>5</color> / 5"]},
+    "-1551459385290629421": {"m_Text": ["Modify Enemy", "Modificar inimigo"]},
+    "-416766954808861902": {"m_Text": ["You haven't selected an environment to modify.", "Você não selecionou um ambiente para modificar."]},
+    "-77635033267052611": {"m_Text": ["Enemy", "Inimigo"]},
+    "-59253921303497774": {"m_Text": ["<color=#3B9FFF>5</color> / 5", "<color=#3B9FFF>5</color> / 5"]},
+    "-54633544564379615": {"m_Text": ["Modify Environment", "Modificar ambiente"]},
+    "8656739614145960": {"m_Text": ["No environment or bonus selected", "Nenhum ambiente ou bônus selecionado"]},
+    "1280397874430184442": {"m_Text": ["Enemies and Affixes", "Inimigos e Afixos"]},
+    "2195508962835804842": {"m_Text": ["Closing in 5s", "Fechando em 5s"]},
+    "2797868861884082924": {"m_Text": ["Wave 1", "Onda 1"]},
+    "3838808385553449538": {"m_Text": ["St.", "St."]},
+    "4220088232740797698": {"m_Text": ["St.", "St."]},
+    "5476902331253152185": {"m_Text": ["Modified", "Modificado"]},
+    "5484029895376203976": {"m_Text": ["Flame Burn", "Queimadura de Chamas"]},
+    "6601576949904192451": {"m_Text": ["Enemy", "Inimigo"]},
+    "6888145635212231218": {"m_Text": ["Stage Modification Points:", "Pontos de modificação da fase:"]},
+    "8606052065154100096": {"m_Text": ["You haven't selected an environment.", "Você não selecionou um ambiente."]},
+    "8936970456637298713": {"m_Text": ["Flame Burn", "Queimadura de Chamas"]},
+    "8964544197854958369": {"m_Text": ["Time", "Tempo"]}
+  }
+}

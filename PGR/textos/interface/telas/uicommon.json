@@ -1,0 +1,94 @@
+{
+  "prefab:resource/matrix/11434753cfafc23a.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uicommon/drdsort.prefab",
+    "-7922509933090067724": {"m_Text": ["Rank", "Patente"]},
+    "-4509901137331067579": {"m_Text": ["Rank", "Patente"]}
+  },
+  "prefab:resource/matrix/568c6229166f9700.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uicommon/grid256new.prefab",
+    "-6662214245441849712": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]}
+  },
+  "prefab:resource/matrix/69b0b570d371ccdb.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uicommon/btnarchivetab.prefab",
+    "-5017318045926486719": {"m_Text": ["Normal", "Normal"]},
+    "-283316816676134984": {"m_Text": ["Normal", "Normal"]},
+    "6125679203958690996": {"m_Text": ["New", "Novo"]},
+    "7512792452346022534": {"m_Text": ["Normal", "Normal"]},
+    "7522148368755935018": {"m_Text": ["Normal", "Normal"]}
+  },
+  "prefab:resource/matrix/7189dca244311da0.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uicommon/tanchuang01.prefab",
+    "-4850765132820419464": {"m_Text": ["Acquirement", "Aquisição"]}
+  },
+  "prefab:resource/matrix/831976bfcd463959.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uicommon/imgempty.prefab",
+    "1818272428143148082": {"m_Text": ["Story mission completed", "Missão da história concluída"]}
+  },
+  "prefab:resource/matrix/8c7257d1e59f9f7e.uab": {
+    "_nome": "assets/product/ui/prefab/uicommon/uicommonpopupgetcharacter.prefab",
+    "-7517702621523946759": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "5877269891300244914": {"m_Text": ["Obtained <color=#ff5f2d>[S-Rank Character]</color>", "Obtido <color=#ff5f2d>[Personagem Rank S]</color>"]}
+  },
+  "prefab:resource/matrix/8f1956947ad88f0c.uab": {
+    "_nome": "assets/product/ui/prefab/uicommon/uicommonpopupbuyasset.prefab",
+    "-9164593596908094050": {"m_Text": ["Cancel", "Cancelar"]},
+    "-8919643243422253415": {"m_Text": ["Select how you want to redeem", "Selecione como deseja resgatar"]},
+    "-8431277189913663269": {"m_Text": ["Own  <color=#106dba><size=32>20</size></color>\n", "Possui  <color=#106dba><size=32>20</size></color>\n"]},
+    "-7816510943256573250": {"m_Text": ["Use to Obtain", "Usar para obter"]},
+    "-7275127383289316759": {"m_Text": ["Select", "Selecionar"]},
+    "-6871939435011669807": {"m_Text": ["Daily Purchase\n\nLimit Reached", "Limite diário de compras\natingido"]},
+    "-5940415794347530970": {"m_Text": ["Confirm", "Confirmar"]},
+    "-5692868091710892581": {"m_Text": ["Cancel", "Cancelar"]},
+    "-5271683965931908851": {"m_Text": ["Select", "Selecionar"]},
+    "-5133773211930195530": {"m_Text": ["Select Token", "Selecionar token"]},
+    "-4650116033481333003": {"m_Text": ["Purchase", "Comprar"]},
+    "-4575828405675661170": {"m_Text": ["Material Pack", "Pacote de materiais"]},
+    "-3385710565494770445": {"m_Text": ["Use?", "Usar?"]},
+    "-1999041648986167852": {"m_Text": ["Select", "Selecionar"]},
+    "-1696224996215418626": {"m_Text": ["Purchase", "Comprar"]},
+    "-1573257800757520202": {"m_Text": ["Current: 800000", "Atual: 800000"]},
+    "-1440629542555590669": {"m_Text": ["Cogs Obtained", "Engrenagens obtidas"]},
+    "-1193048315188351527": {"m_Text": ["Daily Purchase Attempts", "Tentativas diárias de compra"]},
+    "-581998379000893024": {"m_Text": ["Confirm", "Confirmar"]},
+    "-544261308749192319": {"m_Text": ["Purchase Limit Reached", "Limite de compras atingido"]},
+    "1291989141221083044": {"m_Text": ["Confirm", "Confirmar"]},
+    "1648328888202793437": {"m_Text": ["Material Pack", "Pacote de materiais"]},
+    "1904822826802820115": {"m_Text": ["Confirm", "Confirmar"]},
+    "1986759580554631468": {"m_Text": ["Selected", "Selecionado"]},
+    "2173984725736567390": {"m_Text": ["Tips", "Dicas"]},
+    "2385428977581598129": {"m_Text": ["Owned:", "Possuído:"]},
+    "3977493153664846647": {"m_Text": ["Select Serum Bundle", "Selecionar pacote de Soro"]},
+    "4801731041803940314": {"m_Text": ["Black Card", "Cartão Negro"]},
+    "5939171370885923979": {"m_Text": ["Cancel", "Cancelar"]},
+    "5994182637031516913": {"m_Text": ["Confirm", "Confirmar"]},
+    "6349227772587389610": {"m_Text": ["No Serum Bundles Available", "Nenhum pacote de Soro disponível"]},
+    "6808320819268235605": {"m_Text": ["Use to Obtain", "Usar para obter"]},
+    "7761280583365460988": {"m_Text": ["Cancel", "Cancelar"]},
+    "7874910277155360318": {"m_Text": ["No Cog Boxes to use", "Nenhuma caixa de engrenagem para usar"]}
+  },
+  "prefab:resource/matrix/92b483c4500355fa.uab": {
+    "_nome": "assets/product/ui/prefab/uicommon/uicommonpopupemojidetail.prefab",
+    "878819338367358626": {"m_Text": ["Animated Stamp - Sleepy Puppy", "Carimbo Animado - Cachorrinho Sonolento"]},
+    "6063905412613909316": {"m_Text": ["Wanshi - Sleepy Puppy", "Wanshi - Cachorrinho Sonolento"]}
+  },
+  "prefab:resource/matrix/a12f34d1b06a54c9.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uicommon/btntianjia02nor.prefab",
+    "2392810461277838831": {"m_Text": ["- REST -", "- DESCANSO -"]}
+  },
+  "prefab:resource/matrix/e02edb157f0d4e62.uab": {
+    "_nome": "assets/product/ui/prefab/uicommon/uinewbiepopup.prefab",
+    "-9168375244125122345": {"m_Text": ["Black Card Exchange", "Cartão Negro Troca"]},
+    "-7758482984398227721": {"m_Text": ["Basic Construct R&D Ticket", "Bilhete Básico Constructo P&D"]},
+    "-5980714866765332878": {"m_Text": ["You can still get [Basic Construct R&D Tickets] from [Beginner Tutorial]. Exchange with [Black Cards] anyway?", "Você ainda pode obter [Tutorial Básico Constructo P&D] no [Tutorial para Iniciantes]. Trocar com [Cartões Negros] mesmo assim?"]},
+    "-3656120224034942010": {"m_Text": ["Black Card Exchange", "Cartão Negro Troca"]},
+    "2542170526315860869": {"m_Text": ["Go to Beginner Tutorial", "Vá para o tutorial para iniciantes"]},
+    "5155146429707875459": {"m_Text": ["Celica's Reminder", "Lembrete de Celica"]},
+    "7046196103341387599": {"m_Text": ["Go to Beginner Tutorial", "Vá para o tutorial para iniciantes"]},
+    "7234792030370532998": {"m_Text": ["Black Card Exchange", "Cartão Negro Troca"]},
+    "7749038511874045999": {"m_Text": ["Go to Beginner Tutorial", "Vá para o tutorial para iniciantes"]}
+  },
+  "prefab:resource/matrix/f6ce4c251e89ef31.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uicommon/grid256.prefab",
+    "7161390342637265728": {"m_Text": ["Owned", "Possuído"]}
+  }
+}

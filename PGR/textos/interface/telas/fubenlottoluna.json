@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/2c46b8597e71bc9f.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenlottoluna/gridlottolunastory.prefab",
+    "-4501270036845391327": {"m_Text": ["Snowy Prophecy", "Profecia da Neve"]},
+    "-1130901299460019215": {"m_Text": ["Snowy Prophecy", "Profecia da Neve"]}
+  },
+  "prefab:resource/matrix/c6ea2887c1fcee48.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenlottoluna/gridlottolunafight.prefab",
+    "5652870773673645453": {"m_Text": ["Snowy Prophecy", "Profecia da Neve"]},
+    "5920605905451481097": {"m_Text": ["Snowy Prophecy", "Profecia da Neve"]}
+  }
+}

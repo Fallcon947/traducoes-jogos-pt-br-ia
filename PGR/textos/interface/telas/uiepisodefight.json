@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/fd426daf34c0af25.uab": {
+    "_nome": "assets/product/ui/prefab/uiepisodefight.prefab",
+    "-9212201139530240055": {"m_Text": ["Personal", "Pessoal"]},
+    "-7088603628194469815": {"m_Text": ["Save to local storage", "Salvar no armazenamento local"]},
+    "-6644160396297553929": {"m_Text": ["Cooperation", "Cooperação"]},
+    "-3763717411344832751": {"m_Text": ["Points:", "Pontos:"]},
+    "-835792672779572412": {"m_Text": ["f8 3dB", "f8 3dB"]},
+    "-53683932941448137": {"m_Text": ["Cooperation", "Cooperação"]},
+    "1563394342656925077": {"m_Text": ["Save to local storage", "Salvar no armazenamento local"]},
+    "1808369933071902031": {"m_Text": ["Personal", "Pessoal"]},
+    "4415912301059685663": {"m_Text": ["Points:", "Pontos:"]},
+    "6027578593614786065": {"m_Text": ["f8 3dB", "f8 3dB"]},
+    "7004436394188893172": {"m_Text": ["Personal", "Pessoal"]},
+    "8055247282086802359": {"m_Text": ["Cooperation", "Cooperação"]}
+  }
+}

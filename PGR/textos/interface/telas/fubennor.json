@@ -1,0 +1,99 @@
+{
+  "prefab:resource/matrix/136e31745a4f2090.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor06dp.prefab",
+    "-4931148680948837222": {"m_Text": ["The Songs of Eternal Earth", "As Canções da Terra Eterna"]}
+  },
+  "prefab:resource/matrix/16b40541a66108e1.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor07dp.prefab",
+    "4008131255102450462": {"m_Text": ["The Songs of Eternal Earth", "As Canções da Terra Eterna"]}
+  },
+  "prefab:resource/matrix/255adc132369fdc7.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor00.prefab",
+    "-9034914050287716831": {"m_Text": ["Motion Comic", "Quadrinhos Animados"]},
+    "-4830948325479466166": {"m_Text": ["Chapter 1", "Capítulo 1"]},
+    "-2912685547910353566": {"m_Text": ["Lucia: Crimson Weave I", "Lucia: Crimson Weave I"]},
+    "-2489150736656890777": {"m_Text": ["Chapter 1", "Capítulo 1"]},
+    "-1601538967267220565": {"m_Text": ["Chapter 1", "Capítulo 1"]},
+    "1288054628980799083": {"m_Text": ["Affection 5", "Afeição 5"]},
+    "5266330419250281697": {"m_Text": ["Embers I", "Brasas I"]},
+    "6200840191815236482": {"m_Text": ["Embers I", "Brasas I"]},
+    "7505202090713486597": {"m_Text": ["Newbie Island", "Newbie Island"]}
+  },
+  "prefab:resource/matrix/3b4854dbcd2ba779.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor05dp.prefab",
+    "-9072600874436108907": {"m_Text": ["The Songs of Eternal Earth", "As Canções da Terra Eterna"]}
+  },
+  "prefab:resource/matrix/3daf74faef7fe0b7.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor31a.prefab",
+    "-8559025679258269968": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]},
+    "6218374430151130669": {"m_Text": ["12-12 Chapter Name", "12-12 Nome do capítulo"]}
+  },
+  "prefab:resource/matrix/4752e67f715cdf8c.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor04fw.prefab",
+    "-2889495768974046041": {"m_Text": ["The Lost's Field", "The Lost's Field"]},
+    "8782653112897080949": {"m_Text": ["The Songs of Eternal Earth", "As Canções da Terra Eterna"]}
+  },
+  "prefab:resource/matrix/48b1c05388a38918.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor02dp.prefab",
+    "6214828323821900226": {"m_Text": ["The Songs of Eternal Earth", "As Canções da Terra Eterna"]}
+  },
+  "prefab:resource/matrix/4eb2a2c959a327b3.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor05fw.prefab",
+    "-7014299863197850961": {"m_Text": ["The Songs of Eternal Earth", "As Canções da Terra Eterna"]}
+  },
+  "prefab:resource/matrix/51a37e55a994eae4.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor03dp.prefab",
+    "-5308306414528469760": {"m_Text": ["The Songs of Eternal Earth", "As Canções da Terra Eterna"]}
+  },
+  "prefab:resource/matrix/6b28251141d555bd.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor30.prefab",
+    "-8482353737762117451": {"m_Text": ["Future War", "Future War"]},
+    "-1195044265200500501": {"m_Text": ["Final Journey", "Jornada Final"]}
+  },
+  "prefab:resource/matrix/a58bb9d99d9f88b6.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor12dp.prefab",
+    "-8694039230927508141": {"m_Text": ["Crossroads", "Encruzilhada"]},
+    "-6451979979623274514": {"m_Text": ["Burning Waters", "Águas em Chamas"]},
+    "-1495404362449796058": {"m_Text": ["Wildfire", "Incêndio Florestal"]}
+  },
+  "prefab:resource/matrix/aee5abc929debf59.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor04dp.prefab",
+    "-8622458408645455013": {"m_Text": ["The Songs of Eternal Earth", "As Canções da Terra Eterna"]}
+  },
+  "prefab:resource/matrix/bb056c585847fdb1.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor01dp.prefab",
+    "8358051287776332436": {"m_Text": ["The Songs of Eternal Earth", "As Canções da Terra Eterna"]}
+  },
+  "prefab:resource/matrix/c6aafa41fb4d7d1f.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor12ex.prefab",
+    "-5652552544780882926": {"m_Text": ["Strike Hawk's POV", "Ponto de vista da Strike Hawk"]},
+    "-1133245927721008190": {"m_Text": ["Strike Hawk's POV", "Ponto de vista da Strike Hawk"]},
+    "-215602869909270748": {"m_Text": ["Support Force's POV", "Ponto de vista da Força de Apoio"]},
+    "72178587003730242": {"m_Text": ["Gray Raven's POV", "Ponto de vista da Gray Raven"]},
+    "2237050266853248350": {"m_Text": ["Another POV", "Outro ponto de vista"]},
+    "3909792911135154269": {"m_Text": ["Gray Raven Side", "Lado da Gray Raven"]},
+    "4657010104354067514": {"m_Text": ["Another POV", "Outro ponto de vista"]},
+    "6493588788204616582": {"m_Text": ["Gray Raven Side", "Lado da Gray Raven"]},
+    "6772879396202371706": {"m_Text": ["Support Force's POV", "Ponto de vista da Força de Apoio"]}
+  },
+  "prefab:resource/matrix/cd9d07436a551d70.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor01fw.prefab",
+    "-8907231318255865601": {"m_Text": ["Strike Hawk's POV", "Ponto de vista da Strike Hawk"]},
+    "-1173500828639626501": {"m_Text": ["Gray Raven's POV", "Ponto de vista da Gray Raven"]},
+    "2020684437685813931": {"m_Text": ["Gray Raven's POV", "Ponto de vista da Gray Raven"]},
+    "5540433739802089608": {"m_Text": ["Gray Raven's POV", "Ponto de vista da Gray Raven"]}
+  },
+  "prefab:resource/matrix/d8c9716b352b67a5.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor18.prefab",
+    "-5553712912298768093": {"m_Text": ["Infinite Simulation", "Simulação Infinita"]},
+    "-3536969591984451800": {"m_Text": ["Long Goodbye", "Long Goodbye"]},
+    "-2964109080274377836": {"m_Text": ["Final Journey", "Jornada Final"]},
+    "-2121400161205680854": {"m_Text": ["Future War", "Future War"]}
+  },
+  "prefab:resource/matrix/fbdcc098fe3d8c9d.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennor/fubennor41.prefab",
+    "-8487788473513695551": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]},
+    "-328449577547871185": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]},
+    "567721093141438506": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/6ccc7109f6913c51.uab": {
+    "_nome": "assets/product/ui/prefab/uikujiequtips.prefab",
+    "-8360185821727986265": {"m_Text": ["  Details", "  Detalhes"]},
+    "-4330666851870256660": {"m_Text": ["Do not show again during this session", "Não mostrar novamente durante esta sessão"]},
+    "-3136166865089313985": {"m_Text": ["First entrance reward", "Recompensa de primeira entrada"]},
+    "-42340576687887588": {"m_Text": ["  Details", "  Detalhes"]}
+  }
+}

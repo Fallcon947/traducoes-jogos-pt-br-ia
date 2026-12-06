@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/00233ecc24349c10.uab": {
+    "_nome": "assets/product/ui/prefab/uitransfinitedetails.prefab",
+    "-7732960572214959302": {"m_Text": ["Intel Analysis", "Análise Intel"]},
+    "-6841217755197199161": {"m_Text": ["Punishing Storm", "Tempestade Punição"]},
+    "-5314174098857889036": {"m_Text": ["Support Details", "Detalhes de suporte"]},
+    "-4284134523286678321": {"m_Text": ["Punishing Storm", "Tempestade Punição"]},
+    "-3761078802803455077": {"m_Text": ["Swift Shoes", "Sapatos rápidos"]},
+    "-732659504422707703": {"m_Text": ["Gain 100 Extra DMG Bonus when pinging the same Signal Orb. Gain 10% Extra DMG Bonus when consuming the same Signal Orb.", "Ganhe 100 Dano bônus extras ao fazer ping no mesmo Orbe de Sinal. Ganhe 10% Extra Dano Bônus ao consumir o mesmo Orbe de Sinal."]},
+    "522945726274221029": {"m_Text": ["Environment Intel", "Ambiente Intel"]},
+    "1060721514076887317": {"m_Text": ["Description", "Descrição"]},
+    "3373065372084953312": {"m_Text": ["Intel", "Intel"]},
+    "4201358964557555503": {"m_Text": ["Description", "Descrição"]},
+    "4618174079882803170": {"m_Text": ["Description", "Descrição"]},
+    "6672176415423063775": {"m_Text": ["Environment Intel", "Ambiente Intel"]},
+    "7975277078886645577": {"m_Text": ["Description", "Descrição"]},
+    "8338709146701220089": {"m_Text": ["Challenge Details", "Detalhes do Desafio"]}
+  }
+}

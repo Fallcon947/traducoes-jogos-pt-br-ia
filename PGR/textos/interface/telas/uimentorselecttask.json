@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/37120f18eadb662b.uab": {
+    "_nome": "assets/product/ui/prefab/uimentorselecttask.prefab",
+    "-5224664765747580029": {"m_Text": ["Optional missions", "Missões opcionais"]},
+    "-5177051168012984817": {"m_Text": ["Claim", "Resgatar"]},
+    "-2696203201326475593": {"m_Text": ["Amount available today", "Valor disponível hoje"]},
+    "-2469741384748938501": {"m_Text": ["Claim", "Resgatar"]},
+    "1735192069593940018": {"m_Text": ["Claim", "Resgatar"]},
+    "2759385365871990061": {"m_Text": ["Claimed", "Resgatado"]},
+    "3682774259136009535": {"m_Text": ["Earn 10000 coins in Operation Guardians", "Ganhe 10.000 moedas na Operação Guardiões"]},
+    "5908913006818484742": {"m_Text": ["(Military Instructor's recommendation)", "(recomendação do instrutor militar)"]},
+    "6342232144725268149": {"m_Text": ["Mission Name", "Nome da Missão"]}
+  }
+}

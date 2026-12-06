@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/c81fd04a0b01326a.uab": {
+    "_nome": "assets/product/ui/prefab/uidormterminalcompletedetail.prefab",
+    "-6035465902305115590": {"m_Text": ["Commission Level", "Nível de comissão"]},
+    "-5783002618170224643": {"m_Text": ["Lv", "Lv"]},
+    "-5278538677199093934": {"m_Text": ["Frame damaged by XX Event\n", "Quadro danificado pelo Evento XX\n"]},
+    "-5257830336544064221": {"m_Text": ["Completed", "Concluído"]},
+    "-4523327141046966459": {"m_Text": ["Extra", "Extra"]},
+    "-4170684325119577178": {"m_Text": ["File Obtained", "Arquivo obtido"]},
+    "-3713897839788476092": {"m_Text": ["World Government Association of Art", "Associação Governamental Mundial de Arte"]},
+    "-2100963688512864793": {"m_Text": ["Publisher：", "Editor:"]},
+    "-1896633010202418491": {"m_Text": ["Commission Completed", "Comissão concluída"]},
+    "-1370920554305524054": {"m_Text": ["Commission Reward", "Recompensa de Comissão"]},
+    "-947486074440446079": {"m_Text": ["Dispatch suitable members to complete commissions for a chance to obtain special files", "Envie membros adequados para completar comissões e ter a chance de obter arquivos especiais"]},
+    "-43925586344446510": {"m_Text": ["Return Members", "Membros Retornados"]},
+    "2843311535808379887": {"m_Text": ["Team Members\n", "Membros da equipe\n"]},
+    "7687908573042788810": {"m_Text": ["No files found", "Nenhum arquivo encontrado"]},
+    "8928476015404459091": {"m_Text": ["Eliminate All Corrupted Around the Kowloong Ruins", "Elimine todos os corrompidos nas ruínas Kowloong"]}
+  }
+}

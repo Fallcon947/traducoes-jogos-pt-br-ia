@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/3a915a378f93c53b.uab": {
+    "_nome": "assets/product/ui/prefab/uicharactertowertask.prefab",
+    "-9018264944803449647": {"m_Text": [" R E C E I V E", " R E S G A T A R"]},
+    "-8341811631355650877": {"m_Text": ["Claimed", "Resgatado"]},
+    "-7785046932468835950": {"m_Text": ["Back", "Voltar"]},
+    "-7770295538583068007": {"m_Text": ["Coating", "Visual"]},
+    "-6366487106454773341": {"m_Text": ["Swap", "Trocar"]},
+    "-6320504491923262558": {"m_Text": ["Swap", "Trocar"]},
+    "-6257971293580195926": {"m_Text": ["Interact", "Interagir"]},
+    "-6058431061836586753": {"m_Text": ["Interact", "Interagir"]},
+    "-5810410733719907539": {"m_Text": ["My name is Lucia", "Meu nome é Lucia"]},
+    "-5021143857698201050": {"m_Text": ["Claim", "Resgatar"]},
+    "-4375884157696134136": {"m_Text": ["Main", "Início"]},
+    "-3803361370977646784": {"m_Text": ["Main", "Início"]},
+    "-3754981555326036136": {"m_Text": ["Main", "Início"]},
+    "-3733660677777221295": {"m_Text": ["Claim", "Resgatar"]},
+    "-968099223473757225": {"m_Text": ["Claim", "Resgatar"]},
+    "-36634246658225220": {"m_Text": ["Main", "Início"]},
+    "548092966228586651": {"m_Text": ["Main", "Início"]},
+    "1482284764218116023": {"m_Text": ["Completed", "Concluído"]},
+    "2154700849162324800": {"m_Text": ["Coating", "Visual"]},
+    "2183366181892175789": {"m_Text": ["Back", "Voltar"]},
+    "2635482454691447690": {"m_Text": ["Back", "Voltar"]},
+    "3023440084068981671": {"m_Text": ["Back", "Voltar"]},
+    "3145588353163047997": {"m_Text": ["Upgrade character to Lv.<color=#009fe1>80</color> during the event", "Atualize o personagem para o nível <color=#009fe1>80</color> durante o evento"]},
+    "3856008218078622062": {"m_Text": ["Back", "Voltar"]},
+    "5052547886472534551": {"m_Text": ["Back", "Voltar"]},
+    "5400709551208574177": {"m_Text": ["Claim", "Resgatar"]},
+    "6763284234264251403": {"m_Text": ["Total Rank", "Classificação total"]},
+    "8328745790642576235": {"m_Text": ["Main", "Início"]}
+  }
+}

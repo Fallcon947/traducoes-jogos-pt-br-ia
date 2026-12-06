@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/5a219fb898526526.uab": {
+    "_nome": "assets/product/ui/componentprefab/drawcoating/drawcoating04.prefab",
+    "-5179981245605350919": {"m_Text": ["Researched: <color=#ff8636><size=26>10</size></color>/10", "Pesquisado: <color=#ff8636><size=26>10</size></color>/10"]},
+    "-3735000617982194998": {"m_Text": ["Guaranteed <color=#ff8636><size=42>Character</size></color> Pack<color=#ff8636><size=42></size></color> in 10 pulls", "Pacote de <color=#ff8636><size=42>Personagem</size></color><color=#ff8636><size=42></size></color> garantido em 10 pulls"]},
+    "3813528623469884979": {"m_Text": ["Claimed", "Resgatado"]},
+    "8324827369708507915": {"m_Text": ["Bonus <color=#fff21f><size=57>3</size></color> for every <color=#fff21f><size=57>10</size></color> attempts", "Bônus de <color=#fff21f><size=57>3</size></color> a cada <color=#fff21f><size=57>10</size></color> tentativas"]}
+  },
+  "prefab:resource/matrix/6f8ead514a96d566.uab": {
+    "_nome": "assets/product/ui/componentprefab/drawcoating/endrawcoating01.prefab",
+    "-1492591931623118563": {"m_Text": ["Researched: <color=#ff8636><size=26>10</size></color>/10", "Pesquisado: <color=#ff8636><size=26>10</size></color>/10"]},
+    "7475109328756616550": {"m_Text": ["Claimed", "Resgatado"]},
+    "8131426556062737866": {"m_Text": ["Guaranteed to receive a <color=#ff8636><size=42>limited Coating</size></color> within <color=#ff8636><size=42>10 attempts</size></color>", "Garantido receber um <color=#ff8636><size=42>Revestimento limitado</size></color> em até <color=#ff8636><size=42>10 tentativas</size></color>"]}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/49babfae2e399c85.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenpracticestagelist.prefab",
+    "-7417025952805293835": {"m_Text": ["Main", "Início"]},
+    "-4117118344164190969": {"m_Text": ["Back", "Voltar"]},
+    "-3098807132506585480": {"m_Text": ["Back", "Voltar"]},
+    "-1684788686107292788": {"m_Text": ["Back", "Voltar"]},
+    "-1075960127770446563": {"m_Text": ["Main", "Início"]},
+    "1396997781370313080": {"m_Text": ["Main", "Início"]},
+    "1558927729383464259": {"m_Text": ["Main", "Início"]},
+    "3233080718256402949": {"m_Text": ["Back", "Voltar"]},
+    "3412025295863433021": {"m_Text": ["Main", "Início"]},
+    "4226182724651852693": {"m_Text": ["Back", "Voltar"]},
+    "6592190893871843786": {"m_Text": ["Main", "Início"]},
+    "7351792931432693912": {"m_Text": ["Back", "Voltar"]}
+  }
+}

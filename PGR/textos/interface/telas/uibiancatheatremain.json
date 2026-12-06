@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/5fc6d8538e086f1a.uab": {
+    "_nome": "assets/product/ui/prefab/uibiancatheatremain.prefab",
+    "-8461796688175340691": {"m_Text": ["Main", "Início"]},
+    "-8369478004549750588": {"m_Text": ["Main", "Início"]},
+    "-6251626682920238595": {"m_Text": ["Main", "Início"]},
+    "-5570544018771243740": {"m_Text": ["Main", "Início"]},
+    "-5223341774862421765": {"m_Text": ["Main", "Início"]},
+    "-4881966851238326379": {"m_Text": ["Progress: 11/99", "Progresso: 11/99"]},
+    "-4848736345409982054": {"m_Text": ["Back", "Voltar"]},
+    "-4174759255316300165": {"m_Text": ["Main", "Início"]},
+    "-2984688608501560779": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-2822034833172271393": {"m_Text": ["Back", "Voltar"]},
+    "1640728545992043448": {"m_Text": ["Back", "Voltar"]},
+    "4715693842628532778": {"m_Text": ["Progress: 11/99", "Progresso: 11/99"]},
+    "6511442096056250227": {"m_Text": ["Back", "Voltar"]},
+    "6757795161182679414": {"m_Text": ["Back", "Voltar"]},
+    "8664801489678131735": {"m_Text": ["Back", "Voltar"]}
+  }
+}

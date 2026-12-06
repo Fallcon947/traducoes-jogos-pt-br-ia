@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/023a2f4961208914.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubennewcharactivity/fubennewcharactivity.prefab",
+    "-6941356978939292917": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
+    "-4834794885477184410": {"m_Text": ["Claimed", "Resgatado"]},
+    "-3692364801423404808": {"m_Text": ["Acquirement", "Aquisição"]},
+    "-3183390113992164192": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "-2809871791233789216": {"m_Text": ["Claimed", "Resgatado"]},
+    "-1357312015428740796": {"m_Text": ["Teaching Mode", "Modo de ensino"]},
+    "-258848690510639607": {"m_Text": ["Claim", "Resgatar"]},
+    "1791229746595707901": {"m_Text": ["Claim", "Resgatar"]},
+    "2091043989879534866": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "5730635800442851814": {"m_Text": ["Claim", "Resgatar"]},
+    "6461319266171606605": {"m_Text": ["Obtained after capturing all Strongholds", "Obtida após capturar todas as Fortalezas"]},
+    "7718229034883769954": {"m_Text": ["Claim", "Resgatar"]},
+    "9105458017504898449": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]}
+  }
+}

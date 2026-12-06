@@ -1,0 +1,20 @@
+{
+  "prefab:resource/matrix/04e36c18a3bd0be8.uab": {
+    "_nome": "assets/product/ui/prefab/uiactivitybosssinglev216.prefab",
+    "-9126363790638729050": {"m_Text": ["Battle Preparation", "Preparação para a Batalha"]},
+    "-7304231940355430152": {"m_Text": ["Reminder", "Lembrete"]},
+    "-6914708266020963427": {"m_Text": ["Challenge", "Desafio"]},
+    "-5926823015074420709": {"m_Text": ["Challenge", "Desafio"]},
+    "-4886300427210324980": {"m_Text": ["Battle Preparation", "Preparação para a Batalha"]},
+    "-4436531994347194933": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "-1702550143104535852": {"m_Text": ["Possible Drops", "Possíveis quedas"]},
+    "1198633524175846756": {"m_Text": ["DANGER", "PERIGO"]},
+    "1557005938366865776": {"m_Text": ["REWARD", "RECOMPENSA"]},
+    "2423402469993526333": {"m_Text": ["Possible Drops", "Possíveis quedas"]},
+    "3244741315391161730": {"m_Text": ["DANGER", "PERIGO"]},
+    "5406653692862114248": {"m_Text": ["Time Left", "Tempo restante"]},
+    "6000357479741246257": {"m_Text": ["Reminder", "Lembrete"]},
+    "8405578163796654772": {"m_Text": ["DANGER", "PERIGO"]},
+    "9056419206027411600": {"m_Text": ["Reminder", "Lembrete"]}
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/f6cc9b8c9ab0aad4.uab": {
+    "_nome": "assets/product/ui/prefab/uisamecolorgamepopuptwo.prefab",
+    "-6639542185449049102": {"m_Text": ["Switch", "Alternar"]},
+    "-5251706253500548122": {"m_Text": ["Unequip", "Desequipar"]},
+    "-5235812154133136887": {"m_Text": ["Finishing Move", "Movimento Final"]},
+    "-4343356818906659538": {"m_Text": ["Unequip", "Desequipar"]},
+    "-4252920000328166814": {"m_Text": ["Creates a black hole that exerts terrifying gravitational pull on your enemies and deals DMG. CD: 10s\n", "Cria um buraco negro que exerce uma atração gravitacional terrível sobre seus inimigos e causa Dano. CD: 10s\n"]},
+    "789412169934153197": {"m_Text": ["Energy Cost: 1,000", "Custo de energia: 1.000"]},
+    "2102172359838373901": {"m_Text": ["Enhanced Red Orb", "Orbe Vermelho Aprimorado"]},
+    "2452783715337218142": {"m_Text": ["Cooldown: 10", "Recarga: 10"]},
+    "3932250956564740949": {"m_Text": ["Switch", "Alternar"]},
+    "4440635326161365856": {"m_Text": ["Unequip", "Desequipar"]},
+    "4534394935402436298": {"m_Text": ["Unload", "Descarregar"]},
+    "4729387144231230044": {"m_Text": ["Equipped", "Equipado"]},
+    "5727798104128342373": {"m_Text": ["Creates a black hole that exerts terrifying gravitational pull on your enemies and deals DMG. CD: 10s", "Cria um buraco negro que exerce uma atração gravitacional terrível sobre seus inimigos e causa Dano. Disco: 10s"]}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/da3076ab37dee52d.uab": {
+    "_nome": "assets/product/ui/prefab/uisucceedbosspopupgarrisondetail.prefab",
+    "-8619252651927308104": {"m_Text": ["Description", "Descrição"]},
+    "-7355689748194424601": {"m_Text": ["After defeating the enemy, you can send members to station and earn rewards", "Depois de derrotar o inimigo, você pode enviar membros para a estação e ganhar recompensas"]},
+    "2204311940929015389": {"m_Text": ["Stationing Effects", "Efeitos de posicionamento"]}
+  }
+}

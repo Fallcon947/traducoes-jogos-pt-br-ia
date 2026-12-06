@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/542b28539794d2cc.uab": {
+    "_nome": "assets/product/ui/componentprefab/babeltower/panelbabel.prefab",
+    "-8179814106304342367": {"m_Text": ["Condition", "Condição"]},
+    "-8033909791514066518": {"m_Text": ["Deploy 1 Tank Omniframe", "Implante 1 tanque Omniframe"]},
+    "-2666231988699161374": {"m_Text": ["Deploy 1 Tank Omniframe", "Implante 1 tanque Omniframe"]},
+    "-1697655013746954209": {"m_Text": ["Support Points", "Pontos de apoio"]},
+    "1980958900524449765": {"m_Text": ["Add Points", "Adicionar pontos"]}
+  }
+}

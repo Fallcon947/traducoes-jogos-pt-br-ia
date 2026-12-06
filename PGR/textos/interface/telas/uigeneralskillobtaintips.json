@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/ac2f210d64b1898c.uab": {
+    "_nome": "assets/product/ui/prefab/uigeneralskillobtaintips.prefab",
+    "-5795948435750335346": {"m_Text": ["Mechanism", "Mecanismo"]},
+    "-5650947962032796419": {"m_Text": ["Mechanism", "Mecanismo"]},
+    "-3011553866501529196": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "6560443118385078668": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "8675090754923151215": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
+    "8796162629256197108": {"m_Text": ["Effect Unlocked", "Efeito desbloqueado"]}
+  }
+}

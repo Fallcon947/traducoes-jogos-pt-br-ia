@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/265b1692bbe5e5f7.uab": {
+    "_nome": "assets/product/ui/prefab/uifurnitureobtain.prefab",
+    "-8188767557442582591": {"m_Text": ["Bulk Recycle", "Reciclagem em massa"]},
+    "-7197602740367174045": {"m_Text": ["C-Rank", "Classificação C"]},
+    "-6794505323378496934": {"m_Text": ["Recycle", "Reciclar"]},
+    "-4718634651543111915": {"m_Text": ["Bulk Refit", "Reequipamento em massa"]},
+    "-4064399284573738912": {"m_Text": ["A-Rank", "Classificação A"]},
+    "-3798741593286702250": {"m_Text": ["Obtained Decor", "Decoração obtida"]},
+    "-3425161074521452034": {"m_Text": ["Bulk Refit", "Reequipamento em massa"]},
+    "-1759209818666403739": {"m_Text": ["Refit Again", "Reinstalar novamente"]},
+    "-1159598419706551743": {"m_Text": ["Insufficient Decor Coins", "Moedas de decoração insuficientes"]},
+    "-1061058054957370493": {"m_Text": ["Rebuild", "Reconstruir"]},
+    "227364870903590402": {"m_Text": ["Refit Again", "Reinstalar novamente"]},
+    "1726507439945005296": {"m_Text": ["Bulk Refit", "Reequipamento em massa"]},
+    "2380425617478148758": {"m_Text": ["Recycle", "Reciclar"]},
+    "2969592082410891791": {"m_Text": ["A-Rank", "Classificação A"]},
+    "3805444833469922812": {"m_Text": ["B-Rank", "Classificação B"]},
+    "4073678738711423483": {"m_Text": ["Rebuild", "Reconstruir"]},
+    "5229994503371132171": {"m_Text": ["Overall Rating", "Avaliação geral"]},
+    "6292539915360651587": {"m_Text": ["Bulk Recycle", "Reciclagem em massa"]},
+    "6978035094056787939": {"m_Text": ["B-Rank", "Classificação B"]},
+    "8025352614425617475": {"m_Text": ["C-Rank", "Classificação C"]},
+    "8339846670609910052": {"m_Text": ["Bulk Refit", "Reequipamento em massa"]}
+  }
+}

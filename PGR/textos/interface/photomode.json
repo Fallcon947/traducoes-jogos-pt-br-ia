@@ -1,0 +1,16 @@
+{
+  "assets/temp/bytes/share/photomode/background.tab.bytes": {
+    "14000001": {"Description": ["Default main scene", "Cena principal padrão"], "Tag[0]": ["Low Battery Mode", "Modo de bateria fraca"], "SwitchDesc[1]": ["Low Battery", "Bateria Fraca"], "TabTag": ["Low Battery", "Bateria Fraca"]},
+    "14000003": {"Tag[0]": ["Low Battery Mode", "Modo de bateria fraca"], "SwitchDesc[1]": ["Low Battery", "Bateria Fraca"], "TabTag": ["Low Battery", "Bateria Fraca"]},
+    "14000004": {"Tag[0]": ["Day/Dusk Mode", "Modo Dia/Crepúsculo"]},
+    "14000005": {"Tag[0]": ["Real-time Clock", "Relógio em tempo real"], "Tag[1]": ["Exclusive Music", "Música Exclusiva"]},
+    "14000007": {"Tag[0]": ["Day & Night Mode", "Modo Dia e Noite"], "Tag[1]": ["Exclusive Music", "Música Exclusiva"]},
+    "14000008": {"Tag[0]": ["Day & Night Mode", "Modo Dia e Noite"], "Tag[1]": ["Exclusive Music", "Música Exclusiva"]},
+    "14000010": {"Tag[0]": ["Exclusive Music", "Música Exclusiva"]},
+    "14000011": {"Tag[0]": ["Day & Night Mode", "Modo Dia e Noite"], "Tag[1]": ["Exclusive Music", "Música Exclusiva"]},
+    "14000012": {"Tag[0]": ["Day & Night Mode", "Modo Dia e Noite"], "Tag[1]": ["Exclusive Music", "Música Exclusiva"]},
+    "14000014": {"Tag[0]": ["Exclusive Music", "Música Exclusiva"]},
+    "14000015": {"Tag[0]": ["Gyroscope Mode", "Modo giroscópio"], "Tag[1]": ["Exclusive Music", "Música Exclusiva"], "TabTag": ["Gyroscope", "Giroscópio"]},
+    "14000016": {"Tag[0]": ["Gyroscope Mode", "Modo giroscópio"], "Tag[1]": ["Exclusive Music", "Música Exclusiva"], "TabTag": ["Gyroscope", "Giroscópio"]}
+  }
+}

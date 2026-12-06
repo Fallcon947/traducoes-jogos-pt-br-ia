@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/408b767b16f4cd75.uab": {
+    "_nome": "assets/product/ui/componentprefab/uibattleroomroledetailgroup/panelareawarroomroledetail.prefab",
+    "-8144194838963039661": {"m_Text": ["Add-on Name (a few char.)\n", "Nome do complemento (poucos car.)\n"]},
+    "-4332429490003086250": {"m_Text": ["Select Add-on to consume", "Selecione o Complemento a consumir"]},
+    "-3703103087797206580": {"m_Text": ["Attacker", "Attacker"]},
+    "3481353721013296462": {"m_Text": ["Consumed Add-on", "Complemento consumido"]},
+    "4020838609770523962": {"m_Text": ["Character Description\n", "Descrição do personagem\n"]},
+    "4268062219971926946": {"m_Text": ["Unlock after Floor 11", "Desbloqueia após o Andar 11"]},
+    "6598770423123878434": {"m_Text": ["Select Add-on to consume", "Selecione o Complemento a consumir"]},
+    "7275300443239215542": {"m_Text": ["Capacity  <color=#0e70bd><size=50>+4</size></color>", "Capacidade <color=#0e70bd><size=50>+4</size></color>"]}
+  }
+}

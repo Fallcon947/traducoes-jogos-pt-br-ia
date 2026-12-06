@@ -1,0 +1,34 @@
+{
+  "prefab:document/matrix/6693654b31de94d0.uab": {
+    "_nome": "assets/product/ui/prefab/uirepeatchallengesettlewin.prefab",
+    "-7428817642441315990": {"m_Text": ["23rd Row", "23ª linha"]},
+    "-6975632346511535744": {"m_Text": ["Amount: 26894", "Valor: 26894"]},
+    "-6339158927709117855": {"m_Text": ["Exit", "Sair"]},
+    "-4474677658402227625": {"m_Text": ["Commandant EXP", "Comandante EXP"]},
+    "-1728926743491899545": {"m_Text": ["Double", "Duplo"]},
+    "-1551083177551497744": {"m_Text": ["Level", "Nível"]},
+    "29859467698721438": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
+    "828862053946501920": {"m_Text": ["Add", "Adicionar"]},
+    "927345845139849051": {"m_Text": ["Level", "Nível"]},
+    "2194736008712046006": {"m_Text": ["Howdy", "Olá"]},
+    "3383425286016927832": {"m_Text": ["Commandant Level", "Comandante Nível"]},
+    "4611262806013623643": {"m_Text": ["Exit", "Sair"]},
+    "6362801841177421748": {"m_Text": ["Close", "Fechar"]}
+  },
+  "prefab:resource/matrix/6693654b31de94d0.uab": {
+    "_nome": "assets/product/ui/prefab/uirepeatchallengesettlewin.prefab",
+    "-7428817642441315990": {"m_Text": ["23rd Row", "23ª linha"]},
+    "-6975632346511535744": {"m_Text": ["Amount: 26894", "Valor: 26894"]},
+    "-6339158927709117855": {"m_Text": ["Exit", "Sair"]},
+    "-4474677658402227625": {"m_Text": ["Commandant EXP", "EXP de Comandante"]},
+    "-1728926743491899545": {"m_Text": ["Double", "Dobro"]},
+    "-1551083177551497744": {"m_Text": ["Level", "Nível"]},
+    "29859467698721438": {"m_Text": ["Battle Results", "Resultados da batalha"]},
+    "828862053946501920": {"m_Text": ["Add", "Adicionar"]},
+    "927345845139849051": {"m_Text": ["Level", "Nível"]},
+    "2194736008712046006": {"m_Text": ["Howdy", "Olá"]},
+    "3383425286016927832": {"m_Text": ["Commandant Level", "Comandante Nível"]},
+    "4611262806013623643": {"m_Text": ["Exit", "Sair"]},
+    "6362801841177421748": {"m_Text": ["Close", "Fechar"]}
+  }
+}

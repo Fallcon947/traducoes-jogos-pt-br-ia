@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/57d3dd9c35dbd838.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3propchoose.prefab",
+    "-9179728777674073424": {"m_Text": ["Claim", "Resgatar"]},
+    "-8847744586626146424": {"m_Text": ["Main", "Início"]},
+    "-8019965318473584442": {"m_Text": ["Back", "Voltar"]},
+    "-7338810470373657101": {"m_Text": ["Back", "Voltar"]},
+    "-7188271185561757834": {"m_Text": ["Abnormal", "Anormal"]},
+    "-6665027197778838420": {"m_Text": ["Select", "Selecionar"]},
+    "-6151581958064453272": {"m_Text": ["Main", "Início"]},
+    "-5380554205902878879": {"m_Text": ["Iteration Collectibles", "Colecionáveis de Iteração"]},
+    "-4479955553775178800": {"m_Text": ["Main", "Início"]},
+    "-3983300531561470507": {"m_Text": ["Main", "Início"]},
+    "-2387711078477660436": {"m_Text": ["Main", "Início"]},
+    "-1945096737337713474": {"m_Text": ["Main", "Início"]},
+    "-1591482258793320246": {"m_Text": ["Item Description", "Descrição do item"]},
+    "-1181795261970201748": {"m_Text": ["Back", "Voltar"]},
+    "-148427549475664349": {"m_Text": ["Next", "Próximo"]},
+    "920480549395995757": {"m_Text": ["Item Name", "Nome do item"]},
+    "1403417844088978452": {"m_Text": ["Leave", "Sair"]},
+    "1502477192066645435": {"m_Text": ["Peak Value", "Valor de pico"]},
+    "2718223824292668057": {"m_Text": ["Next", "Próximo"]},
+    "4336374968661909773": {"m_Text": ["Back", "Voltar"]},
+    "6621958279000825976": {"m_Text": ["Back", "Voltar"]},
+    "7064713603516295586": {"m_Text": ["Unlocks after completing a game with 10 Abnormal Collectibles", "Desbloqueia após completar um jogo com 10 itens colecionáveis anormais"]},
+    "7544471283949397673": {"m_Text": ["Select", "Selecionar"]},
+    "7836361070309333587": {"m_Text": ["Back", "Voltar"]}
+  }
+}

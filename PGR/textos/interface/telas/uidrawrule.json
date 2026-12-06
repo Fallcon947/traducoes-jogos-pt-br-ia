@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/f76fb46f4521ddf3.uab": {
+    "_nome": "assets/product/ui/prefab/uidrawrule.prefab",
+    "-7857335623571123712": {"m_Text": ["Rules", "Regras"]},
+    "-4076523190303345104": {"m_Text": ["Rate Details", "Detalhes da taxa"]},
+    "-371100615710562389": {"m_Text": ["Up", "Subir"]},
+    "1447280120184568033": {"m_Text": ["Liv Beige", "Liv Bege"]},
+    "4803239187917270629": {"m_Text": ["1. Access info through tapping the background non-button spaces.\n\n2. Scroll up to view.", "1. Acesse informações tocando nos espaços sem botão do fundo.\n\n2. Role para cima para visualizar."]},
+    "5108052589068079082": {"m_Text": ["Omniframe", "Omniframe"]}
+  }
+}

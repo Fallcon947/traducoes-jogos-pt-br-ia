@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/459a442fd4134086.uab": {
+    "_nome": "assets/product/ui/prefab/uibiancatheatreendtips.prefab",
+    "-8490226132878600476": {"m_Text": ["Tips", "Dicas"]},
+    "1319293234435953689": {"m_Text": ["Cancel", "Cancelar"]},
+    "1722563465022274413": {"m_Text": ["Confirm", "Confirmar"]},
+    "2401444432475020691": {"m_Text": ["Cancel", "Cancelar"]},
+    "2999217073803931378": {"m_Text": ["End the adventure?\n\n<color=#998f72>Reset ongoing adventure</color> and enter the <color=#998f72>result calculation process</color>.", "Terminar a aventura?\n\n<color=#998f72>Redefinir a aventura em andamento</color> e entrar no <color=#998f72>processo de cálculo de resultado</color>."]},
+    "8528666564142474908": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

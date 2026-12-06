@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/630b843be91a67e8.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubengachalamiya/gridgachalamiyafight.prefab",
+    "-5404456164480116260": {"m_Text": ["Hidden", "Oculto"]},
+    "2622807619248774465": {"m_Text": ["Hidden", "Oculto"]},
+    "8867076056212883179": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/a4399bca52ee5993.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubengachalamiya/gridgachalamiyastory.prefab",
+    "387847965229973296": {"m_Text": ["Hidden", "Oculto"]}
+  },
+  "prefab:resource/matrix/f5a2e7baa2a39df9.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubengachalamiya/fubengachalamiyaline.prefab",
+    "-6728506420867656503": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "7803008188531560590": {"m_Text": ["Remaining Time: 12 Days", "Tempo restante: 12 dias"]}
+  }
+}

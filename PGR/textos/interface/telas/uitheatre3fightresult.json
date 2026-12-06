@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/d29a6cb45ea9de72.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3fightresult.prefab",
+    "-8994628256583754056": {"m_Text": ["No Damage", "Sem danos"]},
+    "-7851086487459227039": {"m_Text": ["No Damage", "Sem danos"]},
+    "-6786464611254680006": {"m_Text": ["Set", "Definir"]},
+    "-6650308768858831434": {"m_Text": ["Level Up", "Subir de nível"]},
+    "-5564367476050912977": {"m_Text": ["Previous", "Anterior"]},
+    "-4425199251642830322": {"m_Text": ["Advance Level", "Nível Avançado"]},
+    "-2647110145379298695": {"m_Text": ["Cancel", "Cancelar"]},
+    "-809299387355719015": {"m_Text": ["Level Up", "Subir de nível"]},
+    "2140324616483493321": {"m_Text": ["Total Damage", "Dano Total"]},
+    "2169286428823184303": {"m_Text": ["Cancel", "Cancelar"]},
+    "2772104783794630555": {"m_Text": ["Level Up", "Subir de nível"]},
+    "3965459161940405832": {"m_Text": ["Current", "Atual"]},
+    "4840815049270034454": {"m_Text": ["Advance Level", "Nível Avançado"]},
+    "5450587138148327623": {"m_Text": ["Total Damage", "Dano Total"]},
+    "6502911594581552312": {"m_Text": ["Set", "Definir"]},
+    "7487966498269337314": {"m_Text": ["Set Name", "Nome do conjunto"]},
+    "7506867417380636383": {"m_Text": ["No Data", "Sem dados"]},
+    "7595023410289489164": {"m_Text": ["Advance Level", "Nível Avançado"]},
+    "7957792536747176082": {"m_Text": ["Cancel", "Cancelar"]},
+    "8122946234575825782": {"m_Text": ["Set", "Definir"]}
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "prefab:resource/matrix/6d2de2ef52b93d5f.uab": {
+    "_nome": "assets/product/ui/componentprefab/uiescape/panelescapeteam.prefab",
+    "-7144754146991478862": {"m_Text": ["Trial Character", "Personagem de teste"]},
+    "-2579232492605778743": {"m_Text": ["Trial Character", "Personagem de teste"]},
+    "-2257524868695423412": {"m_Text": ["Filter", "Filtro"]},
+    "-2041480382343269031": {"m_Text": ["Trial Character", "Personagem de teste"]},
+    "3631044226923398273": {"m_Text": ["Environments", "Ambientes"]},
+    "4188194469658656334": {"m_Text": ["Avoid the boss. You will lose 5s escape time if you get hit by the boss. <color=#35aef7>100</color>", "Evite o Chefe. Você perderá 5s de tempo de fuga se for atingido pelo Chefe. <color=#35aef7>100</color>"]},
+    "8384909804966957924": {"m_Text": ["Trial Character", "Personagem de teste"]},
+    "8390747353862068460": {"m_Text": ["Filter", "Filtro"]}
+  }
+}

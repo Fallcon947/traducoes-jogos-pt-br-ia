@@ -1,0 +1,31 @@
+{
+  "assets/temp/bytes/client/shop/screengroup.tab.bytes": {
+    "1": {"GroupName": ["Grid", "Grade"], "ScreenName[0]": ["Grid 1", "Grade 1"], "ScreenName[1]": ["Grid 2", "Grade 2"], "ScreenName[2]": ["Grid 3", "Grade 3"], "ScreenName[3]": ["Grid 4", "Grade 4"], "ScreenName[4]": ["Grid 5", "Grade 5"], "ScreenName[5]": ["Grid 6", "Grade 6"]},
+    "3": {"GroupName": ["Weapon", "Arma"]},
+    "4": {"GroupName": ["Construct", "Constructo"]},
+    "5": {"GroupName": ["Type", "Tipo"], "ScreenName[1]": ["Currency", "Moeda"], "ScreenName[2]": ["Material", "Materiais"], "ScreenName[3]": ["Shard", "Fragmento"], "ScreenName[4]": ["Pack", "Pacote"], "ScreenName[5]": ["Character EXP", "EXP de personagem"], "ScreenName[6]": ["Equipment EXP", "EXP do equipamento"], "ScreenName[7]": ["Modify Equipment", "Modificar Equipamento"], "ScreenName[8]": ["Decor Blueprint", "Projeto de decoração"]},
+    "7": {"ScreenName[4]": ["Bathlon", "Banho"], "ScreenName[6]": ["Chen Jiyuan", "Chen Ji Yuan"]},
+    "8": {"ScreenName[0]": ["Chen Jiyuan", "Chen Ji Yuan"], "ScreenName[2]": ["Bathlon", "Banho"]}
+  },
+  "assets/temp/bytes/client/shop/shopbuylimitlabel.tab.bytes": {
+    "0": {"TextLimitLabel": ["Available: %s", "Disponível: %s"]},
+    "10000": {"TextLimitLabel": ["Available today: %s", "Disponível hoje: %s"]},
+    "10002": {"TextLimitLabel": ["Available: %s", "Disponível: %s"]},
+    "10003": {"TextLimitLabel": ["Available today: %s", "Disponível hoje: %s"]}
+  },
+  "assets/temp/bytes/client/shop/shoptypename.tab.bytes": {
+    "1": {"TypeName": ["Daily", "Diário"], "Desc": ["Regular Shop", "Loja normal"]},
+    "2": {"TypeName": ["Event", "Evento"], "Desc": ["Event Shop", "Loja de eventos"]},
+    "3": {"TypeName": ["Voucher Exchange", "Troca de voucher"], "Desc": ["Voucher Shop", "Loja de vouchers"]},
+    "102": {"TypeName": ["Phantom Pain Cage", "Jaula da Dor Fantasma"], "Desc": ["Phantom Shop", "Loja Fantasma"]},
+    "103": {"TypeName": ["War Zone", "Zona de Guerra"], "Desc": ["War Shop", "Loja de Guerra"]},
+    "104": {"Desc": ["HQ Shop", "Loja da sede"]},
+    "101": {"TypeName": ["Dormitory", "Dormitório"], "Desc": ["Dormitory Shop", "Loja de dormitórios"]},
+    "301": {"TypeName": ["Command Bureau", "Gabinete de Comando"], "Desc": ["Bureau Shop", "Loja de departamentos"]},
+    "401": {"Desc": ["Resource Shop", "Loja de Recursos"]},
+    "501": {"TypeName": ["Event", "Evento"]},
+    "601": {"TypeName": ["Shop", "Loja"], "Desc": ["Circuit Connect Shop", "Loja de conexão de circuito"]},
+    "602": {"TypeName": ["Event", "Evento"], "Desc": ["Tree of Life", "Árvore da Vida"]},
+    "801": {"TypeName": ["Operation Uniframe", "Operação Uniframe"], "Desc": ["Unipower Module Shop", "Loja de módulos Unipower"]}
+  }
+}

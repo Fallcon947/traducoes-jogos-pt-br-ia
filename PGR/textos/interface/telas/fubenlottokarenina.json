@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/3d6efea5eafa48ce.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenlottokarenina/gridlottokareninafight.prefab",
+    "-8498787326719080887": {"m_Text": ["Snowy Prophecy", "Profecia da Neve"]},
+    "-6893987834539412327": {"m_Text": ["Snowy Prophecy", "Profecia da Neve"]},
+    "856562303610733042": {"m_Text": ["Snowy Prophecy", "Profecia da Neve"]},
+    "3830636320409319952": {"m_Text": ["Snowy Prophecy", "Profecia da Neve"]}
+  },
+  "prefab:resource/matrix/9fe63252b6345d90.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenlottokarenina/fubenlottokarenina.prefab",
+    "-6766186675355117285": {"m_Text": ["Sound Settings", "Configurações de som"]},
+    "-2139767870128030426": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
+    "-584358924348068861": {"m_Text": ["34 Days", "34 dias"]},
+    "4877118209510866424": {"m_Text": ["Arctic Night", "Noite Ártica"]},
+    "5763480338312118921": {"m_Text": ["Sound Settings", "Configurações de som"]}
+  }
+}

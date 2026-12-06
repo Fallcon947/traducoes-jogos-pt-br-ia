@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/00fb44246f868069.uab": {
+    "_nome": "assets/product/ui/prefab/uiplanetpropertyresources.prefab",
+    "-9084572128474224172": {"m_Text": ["Sunny", "Ensolarado"]},
+    "-8412596038093509156": {"m_Text": ["Use to change the current weather to Sunny for 5 cycles", "Use para mudar o clima atual para Ensolarado por 5 ciclos"]},
+    "-6394096245677530368": {"m_Text": ["Cloudy", "Nublado"]},
+    "-6258469162383168717": {"m_Text": ["A crucial component in constructing buildings on planets. Gain a certain amount of ores every cycle by building the Norman Star Mine.", "Componente essencial na construção de edifícios em planetas. Obtém certa quantidade de minérios a cada ciclo ao construir a Mina Estelar Norman."]},
+    "-5984231561519951419": {"m_Text": ["Star Ore", "Minério Estelar"]},
+    "-4878684484083970052": {"m_Text": ["Ore", "Minério"]},
+    "-4762554711000828213": {"m_Text": ["Resource Amount", "Quantidade de recursos"]},
+    "-2164152934836315795": {"m_Text": ["No Effects", "Sem efeitos"]},
+    "-230900207266060425": {"m_Text": ["Sunbathing time!", "Hora do banho de sol!"]},
+    "536853532978975012": {"m_Text": ["Resource Amount", "Quantidade de recursos"]},
+    "1134310017457050188": {"m_Text": ["Use to change the current weather to Sunny for 5 cycles", "Use para mudar o clima atual para Ensolarado por 5 ciclos"]},
+    "1203603155585517597": {"m_Text": ["Enter after 5 Cycles ", "Entre após 5 ciclos "]},
+    "1504198503219350005": {"m_Text": ["Sunny", "Ensolarado"]},
+    "1508907849389829980": {"m_Text": ["Buff Effect", "Efeito de bônus"]},
+    "1966600976781644259": {"m_Text": ["Sunbathing time!", "Hora do banho de sol!"]},
+    "2071306558854252055": {"m_Text": ["No Effects", "Sem efeitos"]},
+    "3578455002765272016": {"m_Text": ["Debuff Effect", "Efeito de debuff"]},
+    "4642065569328704186": {"m_Text": ["Inspect Resources", "Inspecionar recursos"]},
+    "5505085158743137745": {"m_Text": ["Sunny", "Ensolarado"]},
+    "5766120156783047217": {"m_Text": ["Ore", "Minério"]},
+    "8610038195045466039": {"m_Text": ["Inspect Weather", "Inspecionar clima"]}
+  }
+}

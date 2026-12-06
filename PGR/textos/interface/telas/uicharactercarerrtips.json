@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/821eba0e079bb99d.uab": {
+    "_nome": "assets/product/ui/prefab/uicharactercarerrtips.prefab",
+    "-2286033766056258534": {"m_Text": ["Attacker", "Atacante"]},
+    "-213653569828646669": {"m_Text": ["High Burst Class", "Classe de alta explosão"]},
+    "9167951697590413419": {"m_Text": ["Class Preview", "Visualização da aula"]}
+  }
+}

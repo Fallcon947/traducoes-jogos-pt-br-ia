@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/3b5788fc5f3f4389.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenmaintaineractionfighting.prefab",
+    "-4351574207636022128": {"m_Text": ["In face of the enemy, there are no other options but to fight. In face of the enemy, there are no other options but to fight.", "Diante do inimigo, não há outra opção a não ser lutar. Diante do inimigo, não há outra opção senão lutar."]},
+    "-3235664723440160271": {"m_Text": ["Avoid Battle", "Evite a batalha"]},
+    "-2970347746213470030": {"m_Text": ["Battle", "Batalha"]},
+    "-1016901963793558930": {"m_Text": ["Battle", "Batalha"]},
+    "-14988140278643624": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "120735987510408789": {"m_Text": ["Battle", "Batalha"]},
+    "1215413761220731566": {"m_Text": ["Avoid Battle", "Evite a batalha"]},
+    "5032182135290330137": {"m_Text": ["1-1 Gray Raven", "1-1 Gray Raven"]},
+    "7361477804735189744": {"m_Text": ["Avoid Battle", "Evite a batalha"]},
+    "7640565578865463687": {"m_Text": ["Drops", "Gotas"]}
+  }
+}

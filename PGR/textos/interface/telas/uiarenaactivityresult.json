@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/7cf10e0f72e125db.uab": {
+    "_nome": "assets/product/ui/prefab/uiarenaactivityresult.prefab",
+    "-5836363638515568109": {"m_Text": ["Ranking\nReview", "Classificação\nRevisão"]},
+    "-3388119428757359146": {"m_Text": ["Event Reward", "Recompensa do Evento"]},
+    "-1925444898393431234": {"m_Text": ["You have reached <color=#0f70bc><size=77>Scout</size></color> Team in War Zone", "Você alcançou a equipe <color=#0f70bc><size=77>Scout</size></color> na zona de guerra"]},
+    "5178697418220907892": {"m_Text": ["Ranking\nReview", "Classificação\nRevisão"]},
+    "6777059458461711145": {"m_Text": ["Ranking\nReview", "Classificação\nRevisão"]}
+  }
+}

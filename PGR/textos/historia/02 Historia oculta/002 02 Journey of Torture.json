@@ -1,0 +1,68 @@
+{
+  "assets/temp/bytes/client/movie/movies/movieyc00201ba.tab.bytes": {
+    "_nome": "Into the M.I.N.D.",
+    "4": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Never thought you also moved Tifa's body to the base.", "Não imaginei que você também tivesse levado o corpo da Tifa para a base."]},
+    "5": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["With her viral density, are you not afraid of hurting this lil' lass?", "Com essa concentração do vírus nela, não tem medo de machucar a garota?"]},
+    "7": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["The base facilities should be enough of a barrier. Just reading the M.I.N.D. should be safe. No need to worry.", "As instalações da base devem oferecer contenção suficiente. Apenas ler a M.I.N.D. deve ser seguro. Não precisa se preocupar."]},
+    "8": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["And, this is a rare chance to gain information about the enemy. I cannot let this go to waste.", "Além disso, esta é uma chance rara de obter informações sobre o inimigo. Não posso desperdiçá-la."]},
+    "10": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I'm ready.", "Estou pronto."]},
+    "12": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["If there are any abnormalities, we will help you eject immediately.", "Se houver qualquer anomalia, vamos ajudar você a se desconectar imediatamente."]},
+    "14": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Then let's begin.", "Então vamos começar."]},
+    "15": {"_quem": "", "_tipo": "301", "Params[2]": ["Liv connects herself to the tattered remains of Tifa—", "Liv se conecta aos restos destroçados de Tifa—"]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00202ba.tab.bytes": {
+    "_nome": "Dark Struggle",
+    "4": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["What... is this place...?", "Que... lugar é este...?"]},
+    "5": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["I... my body...", "Eu... Meu corpo..."]},
+    "8": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["You have been successfully modified, Miss Tifa.", "Sua modificação foi concluída com sucesso, senhorita Tifa."]},
+    "9": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["How does it feel? Still a much more humane process than turning a human into a Construct, don't you agree? The pain... that will pass soon.", "Como se sente? Ainda é um processo muito mais humano do que transformar uma pessoa em um Constructo, não concorda? A dor... logo vai passar."]},
+    "10": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["Roland... You lied to me...", "Roland... Você mentiu para mim..."]},
+    "11": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Oh?", "Ah?"]},
+    "12": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["I did not grow stronger... and now you turned me into this...", "Eu não fiquei mais forte... e agora você me transformou nisso..."]},
+    "13": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Indeed, you're still very weak, but... the Punishing Virus is strong.", "De fato, você continua muito fraca, mas... o Vírus Punishing é forte."]},
+    "14": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["You need only familiarize yourself with the power of the virus. Trust me, you will very quickly grow to like your new body...", "Você só precisa se familiarizar com o poder do vírus. Acredite, você vai crescer muito rapidamente para gostar do seu novo corpo..."]},
+    "15": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["But I have to tell you, in this place... you are not the only special one...", "Mas tenho que te dizer, neste lugar... Você não é o único especial..."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00203ea.tab.bytes": {
+    "_nome": "New Masterpiece",
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["Silence fills the air after the battle ended. Tifa slowly moves toward the Musashi IX, and—", "O silêncio enche o ar depois que a batalha terminou. Tifa lentamente se move em direção ao Musashi IX, e..."]},
+    "5": {"_quem": "", "_tipo": "301", "Params[2]": ["She easily pulls out Musashi IX's head and raises it up.", "Ela facilmente puxa a cabeça de Musashi IX e levanta."]},
+    "6": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["I win.", "Eu ganhei."]},
+    "7": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"]},
+    "8": {"_quem": "", "_tipo": "301", "Params[2]": ["Still smiling, Roland remains silent.", "Ainda sorrindo, Roland permanece em silêncio."]},
+    "9": {"_quem": "", "_tipo": "301", "Params[2]": ["Tifa stares mesmerized at the mechanoid head. She seems to be immersed in her own world...", "Tifa encara hipnotizada a cabeça mecanóide. Ela parece estar imersa em seu próprio mundo..."]},
+    "10": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["What an amazing feeling... How irresistible...", "Que sensação incrível... Que irresistível..."]},
+    "11": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["Commandant, did you see that?", "Comandante, você viu isso?"]},
+    "12": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["I—", "Eu—"]},
+    "13": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["Survived...", "Sobreviveu..."]},
+    "15": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["What a masterpiece...", "Que obra-prima..."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00206ba.tab.bytes": {
+    "_nome": "Collapsed Bridge",
+    "6": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["Kamui, what's the situation on your end?", "Kamui, qual é a situação do seu lado?"]},
+    "7": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Captain, there are no Ascendants around here, but I found a...", "Capitão, não há Ascendentes por aqui, mas encontrei um..."]},
+    "8": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Monster with a lot of spikes... uh... it looks quite... terrifying...", "Monstro com muitos espinhos... Uh... Parece bastante... Aterrorizante..."]},
+    "9": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["That's \"Iron Maiden.\" She's not your main target, leave her to other squads. Don't do stupid things.", "É \"Iron Maiden\". Ela não é o seu alvo principal, deixe-a com outros esquadrões. Não faça coisas estúpidas."]},
+    "10": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["But we already made eye contact.", "Mas já fizemos contato visual."]},
+    "19": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["What? You... (Sighs) Hold your fort until I get there!", "O quê? Você... Segurem o forte até eu chegar!"]},
+    "20": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["No problem, Capt!", "Não há problema, Capitão!"]},
+    "23": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["A mere Construct, showing itself before me alone...", "Um mero Constructo, mostrando-se diante de mim sozinho..."]},
+    "24": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Um, just passing by, here to find out about this \"Ascendant\" hot topic.", "Só de passagem, aqui para saber sobre esse assunto quente \"Ascendente\"."]},
+    "25": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["Oh? You're interested in becoming an Ascendant as well?", "Oh? Está interessado em se tornar um Ascendente também?"]},
+    "26": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Uh, not really! We're just trying to find the Ascendants and... give them a good beating!", "Na verdade, não! Só estamos tentando encontrar os Ascendentes e... Dê uma boa surra neles!"]},
+    "27": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["Ahahaha, foolish humans...", "Ahahaha, humanos tolos..."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00206ea.tab.bytes": {
+    "_nome": "Collapsed Bridge",
+    "4": {"_quem": "", "_tipo": "301", "Params[2]": ["Boom—", "Bum—"]},
+    "6": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Woah, this bridge is... not going to hold!", "Essa ponte é... Não vai aguentar!"]},
+    "8": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["Hahaha, the power of the Ascnet is indeed wonderful...", "Hahaha, o poder da Ascnet é realmente maravilhoso..."]},
+    "9": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["Who would ever want to share such power with others?", "Quem iria querer compartilhar esse poder com os outros?"]},
+    "10": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["Those Ascendants must be foolish...", "Esses Ascendentes devem ser tolos..."]},
+    "11": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["Especially that Roland, someday... I'll...", "Especialmente que Roland, algum dia... Eu vou..."]},
+    "13": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Hey, what name did you say? I didn't catch that! You mind saying it again?", "Ei, que nome você disse? Eu não peguei isso! Importa-se de repetir?"]},
+    "16": {"_quem": "", "_tipo": "301", "Params[2]": ["Tifa ignores Kamui, and leaves before the bridge collapsed entirely.", "Tifa ignora Kamui, e sai antes que a ponte desmorone completamente."]},
+    "18": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Darn it!", "Droga!"]},
+    "19": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Hey! Captain, you hear this? The target has retreated!", "Hey! Capitão, ouviu isso? O alvo recuou!"]}
+  }
+}

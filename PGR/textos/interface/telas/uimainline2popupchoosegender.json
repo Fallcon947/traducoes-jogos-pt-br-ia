@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/ae13d0656ce3e676.uab": {
+    "_nome": "assets/product/ui/prefab/uimainline2popupchoosegender.prefab",
+    "-6789232778393120628": {"m_Text": ["Confirm", "Confirmar"]},
+    "-6640871010356267704": {"m_Text": ["Male Commandant", "Masculino Comandante"]},
+    "-5835820180541358988": {"m_Text": ["Combat Configuration", "Configuração de Combate"]},
+    "-5180928325058456795": {"m_Text": ["This option will influence the subsequent stories.", "Esta opção influenciará as histórias subsequentes."]},
+    "-4283066372822655057": {"m_Text": ["Cancel", "Cancelar"]},
+    "-2353167778732926128": {"m_Text": ["Tap the Commandant Portrait in stage details to change later", "Toque em Comandante Retrato nos detalhes do cenário para alterar mais tarde"]},
+    "4055572306726066937": {"m_Text": ["Male Commandant", "Masculino Comandante"]},
+    "5613969356818907635": {"m_Text": ["Battle Starts", "A batalha começa"]},
+    "5731136124663952001": {"m_Text": ["Male Commandant", "Masculino Comandante"]},
+    "5785642409366375866": {"m_Text": ["Male Commandant", "Masculino Comandante"]},
+    "6990644896600089041": {"m_Text": ["Cancel", "Cancelar"]},
+    "7320984814645224091": {"m_Text": ["Male Commandant", "Masculino Comandante"]},
+    "7713197754356841172": {"m_Text": ["Battle Starts", "A batalha começa"]},
+    "8418845962434124434": {"m_Text": ["Male Commandant", "Masculino Comandante"]}
+  }
+}

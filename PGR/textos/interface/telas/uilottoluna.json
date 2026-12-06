@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/74b0ba4246c92c45.uab": {
+    "_nome": "assets/product/ui/prefab/uilottoluna/uilottolunaquickwear.prefab",
+    "-5679273689479365259": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "-5365194809161198885": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "-3084426603297749141": {"m_Text": ["New", "Novo"]},
+    "-2172523683345052128": {"m_Text": ["Current", "Atual"]},
+    "-1735536581053443041": {"m_Text": ["Watch Later", "Assistir depois"]},
+    "-591976859946957640": {"m_Text": ["Auto Clear", "Conclusão automática"]},
+    "1545977621148029108": {"m_Text": ["Use Now", "Usar agora"]},
+    "3031704429670815793": {"m_Text": ["Use Now", "Usar agora"]},
+    "5502195830394544790": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "5830346133336517196": {"m_Text": ["Milestone Reward — Tainted Moonrise", "Recompensa Milestone — Tainted Moonrise"]},
+    "6171277489313573388": {"m_Text": ["Use Now", "Usar agora"]},
+    "6626515139234685885": {"m_Text": ["Watch Later", "Assistir depois"]}
+  },
+  "prefab:resource/matrix/76eded1fb6c92338.uab": {
+    "_nome": "assets/product/ui/prefab/uilottoluna/uilottolunapassport.prefab",
+    "-8708437684819420874": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "-8495702907275061700": {"m_Text": ["Use Now", "Usar agora"]},
+    "-1458772188302902030": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "-1171022524443440679": {"m_Text": ["Use Now", "Usar agora"]},
+    "3112515642483748882": {"m_Text": ["Set as Chief Assistant", "Definir como assistente principal"]},
+    "6671183158849093969": {"m_Text": ["Use Now", "Usar agora"]}
+  }
+}

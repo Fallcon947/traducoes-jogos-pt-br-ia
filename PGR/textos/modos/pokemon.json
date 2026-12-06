@@ -1,0 +1,33 @@
+{
+  "assets/temp/bytes/share/pokemon/monster/pokemonmonsterskill.tab.bytes": {
+    "10201": {"Description": ["Deals 3 AOE hits", "Causa 3 acertos AOE"]},
+    "10203": {"Description": ["Deals area damage", "Causa dano de área"]},
+    "10407": {"Description": ["Deals multiple hits", "Causa vários hits"]},
+    "50000": {"Description": ["Deals damage 2 times", "Causa dano 2 vezes"]},
+    "50006": {"Description": ["Deals 3 AOE hits", "Causa 3 acertos AOE"]},
+    "50008": {"Description": ["Deals multiple hits", "Causa vários hits"]},
+    "50017": {"Description": ["Deals area damage", "Causa dano de área"]}
+  },
+  "assets/temp/bytes/share/pokemon/pokemonstage.tab.bytes": {
+    "1": {"UnlockDesc": ["Unlock the 2nd slot", "Desbloqueie o segundo slot"]},
+    "4": {"UnlockDesc": ["Unlock the 3rd slot", "Desbloqueie o terceiro slot"]},
+    "8": {"UnlockDesc": ["Unlock the 4th slot", "Desbloqueie a 4ª vaga"]},
+    "13": {"UnlockDesc": ["Unlock the 5th slot", "Desbloqueie a 5ª vaga"]},
+    "25": {"UnlockDesc": ["Unlock the 6th slot", "Desbloqueie a 6ª vaga"]},
+    "36": {"UnlockDesc": ["Unlock the 2nd slot", "Desbloqueie o segundo slot"]},
+    "39": {"UnlockDesc": ["Unlock the 3rd slot", "Desbloqueie o terceiro slot"]},
+    "43": {"UnlockDesc": ["Unlock the 4th slot", "Desbloqueie a 4ª vaga"]},
+    "48": {"UnlockDesc": ["Unlock the 5th slot", "Desbloqueie a 5ª vaga"]},
+    "60": {"UnlockDesc": ["Unlock the 6th slot", "Desbloqueie a 6ª vaga"]},
+    "1001": {"UnlockDesc": ["Unlock the 2nd slot", "Desbloqueie o segundo slot"]},
+    "1004": {"UnlockDesc": ["Unlock the 3rd slot", "Desbloqueie o terceiro slot"]},
+    "1008": {"UnlockDesc": ["Unlock the 4th slot", "Desbloqueie a 4ª vaga"]},
+    "1013": {"UnlockDesc": ["Unlock the 5th slot", "Desbloqueie a 5ª vaga"]},
+    "1025": {"UnlockDesc": ["Unlock the 6th slot", "Desbloqueie a 6ª vaga"]},
+    "2001": {"UnlockDesc": ["Unlock the 2nd slot", "Desbloqueie o segundo slot"]},
+    "2002": {"UnlockDesc": ["Unlock the 3rd slot", "Desbloqueie o terceiro slot"]},
+    "2004": {"UnlockDesc": ["Unlock the 6th slot", "Desbloqueie a 6ª vaga"]},
+    "2005": {"UnlockDesc": ["Unlock the 1st slot", "Desbloqueie a primeira vaga"]},
+    "2006": {"UnlockDesc": ["Unlock the 4th slot", "Desbloqueie a 4ª vaga"]}
+  }
+}

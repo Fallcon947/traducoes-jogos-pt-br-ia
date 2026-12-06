@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/3e62522d1c8e2022.uab": {
+    "_nome": "assets/product/ui/componentprefab/uisupertower/gridsupertowercore.prefab",
+    "-8703957819549048153": {"m_Text": ["Capacity  <color=#0e70bd><size=50>+4</size></color>", "Capacidade <color=#0e70bd><size=50>+4</size></color>"]},
+    "-8447218354007149459": {"m_Text": ["Add-on Name (a few char.)\n", "Nome do complemento (poucos car.)\n"]},
+    "4742563125901317144": {"m_Text": ["Unlock after Floor 11", "Desbloqueia após o Andar 11"]}
+  }
+}

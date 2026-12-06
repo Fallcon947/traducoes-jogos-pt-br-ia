@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/aa3d2e659c5ad90a.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenmaintaineractiontiplayer.prefab",
+    "-6487403911818680056": {"m_Text": ["Rewards have been sent to the inbox", "As recompensas foram enviadas para a caixa de entrada"]},
+    "-4157990352977356157": {"m_Text": ["Weekly mission completed", "Missão semanal concluída"]},
+    "-3945575940915691352": {"m_Text": ["Cross-check complete", "Verificação cruzada concluída"]},
+    "-2098096623000652958": {"m_Text": ["Battle Victory: 5/5", "Vitória na batalha: 5/5"]},
+    "-863362783525967054": {"m_Text": ["Battle mission completed", "Missão de batalha concluída"]},
+    "4496207803564146776": {"m_Text": ["Supply Crate: 3/3", "Caixa de suprimentos: 3/3"]},
+    "7700866512891330714": {"m_Text": ["Supply Crate: 3/3", "Caixa de suprimentos: 3/3"]}
+  }
+}

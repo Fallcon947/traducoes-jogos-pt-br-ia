@@ -1,0 +1,68 @@
+{
+  "prefab:document/matrix/5d3345aa8f56bad7.uab": {
+    "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev449.prefab",
+    "-5323483192336832976": {"m_Text": ["Reset", "Redefinir"]},
+    "-288997784788796679": {"m_Text": ["Reset", "Redefinir"]},
+    "1294565871030052253": {"m_Text": ["Reset", "Redefinir"]}
+  },
+  "prefab:resource/matrix/01153edf87c21a4e.uab": {
+    "_nome": "assets/product/ui/prefab/uifight/uifightscoretower33.prefab",
+    "-3870359821211296053": {"m_Text": ["Objectives:", "Objetivos:"]},
+    "362334019200276693": {"m_Text": ["Best", "Melhor"]}
+  },
+  "prefab:resource/matrix/170646845ea5ae1f.uab": {
+    "_nome": "assets/product/ui/prefab/uifight/uifightcomponentv30.prefab",
+    "-4853845798988522252": {"m_Text": ["Name", "Nome"]},
+    "2308519059136743245": {"m_Text": ["Name", "Nome"]},
+    "3462830882469366005": {"m_Text": ["Cleansing", "Limpeza"]}
+  },
+  "prefab:resource/matrix/435b6ce59a255068.uab": {
+    "_nome": "assets/product/ui/prefab/uifight/uifightbuouxionghack1.prefab",
+    "-7495304876351034973": {"m_Text": ["Hacking Progress: 100%", "Progresso do hacking: 100%"]},
+    "-6908649777680582430": {"m_Text": ["Hacking Progress: 100%", "Progresso do hacking: 100%"]},
+    "-2390815339575233556": {"m_Text": ["Hacking Progress: 100%", "Progresso do hacking: 100%"]},
+    "7052110564961096684": {"m_Text": ["Hacking Progress: 100%", "Progresso do hacking: 100%"]}
+  },
+  "prefab:resource/matrix/4f0a4120cba2b208.uab": {
+    "_nome": "assets/product/ui/prefab/uifight/uifightlilithgacha.prefab",
+    "-6338499976256555019": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]}
+  },
+  "prefab:resource/matrix/5d3345aa8f56bad7.uab": {
+    "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev449.prefab",
+    "-8926731472746612630": {"m_Text": ["Reset", "Redefinir"]},
+    "-288997784788796679": {"m_Text": ["Reset", "Redefinir"]},
+    "2187442718012827893": {"m_Text": ["Reset", "Redefinir"]}
+  },
+  "prefab:resource/matrix/68b2f6239f02ce0c.uab": {
+    "_nome": "assets/product/ui/prefab/uifight/uifighttaskcomponent.prefab",
+    "-7752112887204773243": {"m_Text": ["Title Mission:", "Título Missão:"]},
+    "-6911768616787410276": {"m_Text": ["Rest in the center and fast forward to training start (Optional)", "Descanse no centro e avance para o início do treinamento (opcional)"]},
+    "-6306801601793120466": {"m_Text": ["Title Mission:", "Título Missão:"]},
+    "-6170490271735058414": {"m_Text": ["Title Mission:", "Título Missão:"]},
+    "-5626069423034891971": {"m_Text": ["Rest in the center and fast forward to training start (Optional)", "Descanse no centro e avance para o início do treinamento (opcional)"]},
+    "-5551967020337626989": {"m_Text": ["Title Mission:", "Título Missão:"]},
+    "-4936950376702652394": {"m_Text": ["Title Mission:", "Título Missão:"]},
+    "-17131208365712642": {"m_Text": ["Rest in the center and fast forward to training start (Optional)", "Descanse no centro e avance para o início do treinamento (opcional)"]},
+    "704468012563988184": {"m_Text": ["Rest in the center and fast forward to training start (Optional)", "Descanse no centro e avance para o início do treinamento (opcional)"]},
+    "855047683461716517": {"m_Text": ["Rest in the center and fast forward to training start (Optional)", "Descanse no centro e avance para o início do treinamento (opcional)"]},
+    "4793866534295902790": {"m_Text": ["Rest in the center and fast forward to training start (Optional)", "Descanse no centro e avance para o início do treinamento (opcional)"]},
+    "7663167859855408012": {"m_Text": ["Title Mission:", "Título Missão:"]}
+  },
+  "prefab:resource/matrix/e78f7a9cb2fb18e4.uab": {
+    "_nome": "assets/product/ui/prefab/uifight/uipbrfight.prefab",
+    "-8125581903935929008": {"m_Text": ["Combo", "Combinação"]},
+    "-6620523367773198199": {"m_Text": ["/6 Combo", "/6 Combo"]},
+    "-3459947853470075363": {"m_Text": ["Level Up", "Subir de nível"]},
+    "-2433613712641054248": {"m_Text": ["Fever！", "Febre！"]},
+    "-1224343460507017215": {"m_Text": ["Enter on the beat to extend the duration", "Entre na batida para estender a duração"]},
+    "-681587561985226722": {"m_Text": ["Wave 11/12", "Onda 11/12"]},
+    "-320963228624355559": {"m_Text": ["Challenge Complete", "Desafio concluído"]},
+    "4635664691249414978": {"m_Text": ["Enemies Defeated: ", "Inimigos derrotados: "]}
+  },
+  "prefab:resource/matrix/fe7233ae761a5dac.uab": {
+    "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev440.prefab",
+    "-9151342564832198418": {"m_Text": ["Reset", "Redefinir"]},
+    "-292690665415957467": {"m_Text": ["Reset", "Redefinir"]},
+    "8866821757723676369": {"m_Text": ["Reset", "Redefinir"]}
+  }
+}

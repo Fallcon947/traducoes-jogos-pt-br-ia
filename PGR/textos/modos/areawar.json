@@ -1,0 +1,30 @@
+{
+  "assets/temp/bytes/share/areawar/areawarbuff.tab.bytes": {
+    "301": {"Desc": ["ATK increases by 3%", "ATQ aumenta em 3%"]},
+    "303": {"Desc": ["HP increases by 3%", "PV aumenta em 3%"]},
+    "309": {"Desc": ["HP increases by 5%", "PV aumenta em 5%"]},
+    "313": {"Desc": ["ATK increases by 7%", "ATQ aumenta em 7%"]},
+    "315": {"Desc": ["HP increases by 7%", "PV aumenta em 7%"]},
+    "418": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "419": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "420": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "421": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "422": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "423": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "424": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "425": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "426": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "427": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "428": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "429": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "430": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "431": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "432": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "433": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "434": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "435": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "436": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "437": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]},
+    "438": {"Desc": ["ATK & HP Up", "ATQ e PV Acima"]}
+  }
+}

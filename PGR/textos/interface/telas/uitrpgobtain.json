@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/46ff2b9d4f37cd1f.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgobtain.prefab",
+    "-8653007152988976316": {"m_Text": ["Rare", "Raro"]},
+    "300224867666854896": {"m_Text": ["(Has reached the upper limit of holding)", "(atingiu o limite superior de retenção)"]},
+    "4144214234414493310": {"m_Text": ["Obtain Reward", "Obter recompensa"]},
+    "4495107501484298345": {"m_Text": ["Integrated Cleansing Module", "Módulo de Limpeza Integrado"]},
+    "6965315732904373612": {"m_Text": ["Buff", "Buff"]}
+  }
+}

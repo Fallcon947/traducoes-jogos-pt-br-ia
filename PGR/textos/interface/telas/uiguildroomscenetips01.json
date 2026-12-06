@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/e0c06391246f47fc.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildroomscenetips01.prefab",
+    "-5486163040694392390": {"m_Text": ["Tag Details", "Detalhes da etiqueta"]},
+    "-2096846042501638781": {"m_Text": ["Description", "Descrição"]},
+    "1257783138732917814": {"m_Text": ["Tag Description", "Descrição da etiqueta"]}
+  }
+}

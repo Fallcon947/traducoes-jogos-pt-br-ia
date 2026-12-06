@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/9a38a11c66b11262.uab": {
+    "_nome": "assets/product/ui/prefab/uitransfinitebattlesettlement.prefab",
+    "-6658860128264808771": {"m_Text": ["Main", "Início"]},
+    "-6150561695077119584": {"m_Text": ["Main", "Início"]},
+    "-5543751647535498165": {"m_Text": ["Restart", "Reiniciar"]},
+    "-5243610800389785517": {"m_Text": ["Main", "Início"]},
+    "-5232361278348170808": {"m_Text": ["Main", "Início"]},
+    "-5216526713188350225": {"m_Text": ["Clear within 60s", "Limpar em 60s"]},
+    "-3297686953678374146": {"m_Text": ["Back", "Voltar"]},
+    "-3101311554299541657": {"m_Text": ["Continue", "Continuar"]},
+    "-933039743916541537": {"m_Text": ["Continue", "Continuar"]},
+    "-575187512320271410": {"m_Text": ["Continue", "Continuar"]},
+    "178130553282578770": {"m_Text": ["Main", "Início"]},
+    "509060577412154738": {"m_Text": ["Back", "Voltar"]},
+    "804176550740438498": {"m_Text": ["Back", "Voltar"]},
+    "1569374513048498688": {"m_Text": ["Win Streak", "Sequência de vitórias"]},
+    "1763859279020043622": {"m_Text": ["Extra Requirement:", "Requisito Extra:"]},
+    "2057743008228556544": {"m_Text": ["Restart", "Reiniciar"]},
+    "2768300444900198816": {"m_Text": ["Back", "Voltar"]},
+    "2986597291098915191": {"m_Text": ["Clear within 60s", "Limpar em 60s"]},
+    "3361171453304826923": {"m_Text": ["Restart", "Reiniciar"]},
+    "6779173003192117166": {"m_Text": ["Main", "Início"]},
+    "7623090559696753330": {"m_Text": ["Back", "Voltar"]},
+    "7862582484121439136": {"m_Text": ["NEW", "NOVO"]},
+    "8589888409739298443": {"m_Text": ["Extra Requirement:", "Requisito Extra:"]},
+    "8851100970319157443": {"m_Text": ["Back", "Voltar"]}
+  }
+}

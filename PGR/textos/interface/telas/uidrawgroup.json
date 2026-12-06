@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/de215ed0f03aa228.uab": {
+    "_nome": "assets/product/ui/prefab/uidrawgroup.prefab",
+    "-6912513760187552281": {"m_Text": ["Back", "Voltar"]},
+    "-4719707156721191959": {"m_Text": ["Back", "Voltar"]},
+    "-1365041157787733751": {"m_Text": ["Back", "Voltar"]},
+    "-1205326286957421901": {"m_Text": ["Main", "Início"]},
+    "-685990092921718747": {"m_Text": ["Back", "Voltar"]},
+    "-342167074507412800": {"m_Text": ["Supply Research", "Pesquisa de suprimentos"]},
+    "-172846699586842341": {"m_Text": ["Main", "Início"]},
+    "520318084216300163": {"m_Text": ["Main", "Início"]},
+    "2423245516197481467": {"m_Text": ["Main", "Início"]},
+    "2520917592834727007": {"m_Text": ["Back", "Voltar"]},
+    "6670553547200654024": {"m_Text": ["Main", "Início"]},
+    "8150362639502119140": {"m_Text": ["Back", "Voltar"]},
+    "8501006708895402679": {"m_Text": ["Main", "Início"]}
+  }
+}

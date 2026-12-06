@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/ab37f9e1b3c13fae.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdfightmain.prefab",
+    "-8175121966002097575": {"m_Text": ["Main", "Início"]},
+    "-7569550988350902714": {"m_Text": ["Groening Mine", "Mina Groening"]},
+    "-7155472809386527663": {"m_Text": ["Back", "Voltar"]},
+    "-6981727558407964447": {"m_Text": ["To Deep Hive", "Para a Colmeia Profunda"]},
+    "-6818599012403277318": {"m_Text": ["Main", "Início"]},
+    "-6236003303606913927": {"m_Text": ["To Deep Hive", "Para a Colmeia Profunda"]},
+    "-4270956134503188913": {"m_Text": ["Reward", "Recompensa"]},
+    "-3340586671110424918": {"m_Text": ["Reward", "Recompensa"]},
+    "-3188810587586987516": {"m_Text": ["Back", "Voltar"]},
+    "-2586273567681120179": {"m_Text": ["Back", "Voltar"]},
+    "362765073046429599": {"m_Text": ["Main", "Início"]},
+    "1131460594279630799": {"m_Text": ["To Deep Hive", "Para a Colmeia Profunda"]},
+    "4154263520837486346": {"m_Text": ["Main", "Início"]},
+    "7128086269930924380": {"m_Text": ["Back", "Voltar"]},
+    "7702250768745679513": {"m_Text": ["Main", "Início"]},
+    "8447111819846812611": {"m_Text": ["Back", "Voltar"]},
+    "8522495845844172686": {"m_Text": ["Back", "Voltar"]},
+    "8741463050578667693": {"m_Text": ["Main", "Início"]}
+  }
+}

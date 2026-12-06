@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/145fac64b42cb7ca.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerdps.prefab",
+    "-7624193894636922270": {"m_Text": ["Total Damage", "Dano Total"]},
+    "-6704848888722439718": {"m_Text": ["DMG", "Dano"]},
+    "3400422372948482121": {"m_Text": ["Damage Taken", "Dano sofrido"]},
+    "6659948095486432412": {"m_Text": ["Heal", "Curar"]}
+  }
+}

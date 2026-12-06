@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/6619a16af08902f6.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildbossmainlevelinfo.prefab",
+    "-8123073730257654969": {"m_Text": ["Remaining HP", "Restante PV"]},
+    "-8113578244145588926": {"m_Text": ["score", ""]},
+    "-7749212285296708978": {"m_Text": ["Player name has 8 characters", "O nome do jogador tem 8 caracteres"]},
+    "-7699855260387299304": {"m_Text": ["Begin Mission", "Iniciar missão"]},
+    "-7310342790432307875": {"m_Text": ["Return to Emptiness", "Retorno ao Vazio"]},
+    "-5851763518162558408": {"m_Text": ["Player name has 8 characters", "O nome do jogador tem 8 caracteres"]},
+    "-4784684175656297125": {"m_Text": ["Points 2000", "Pontos 2.000"]},
+    "-4374064976525514090": {"m_Text": ["Prior", "Antes"]},
+    "-3466542923188850061": {"m_Text": ["Deal damage to the boss when you get a new high score.", "Cause dano ao chefe ao obter uma nova pontuação alta."]},
+    "-3083199562152251400": {"m_Text": ["Points 2000", "Pontos 2.000"]},
+    "-2137314295110199419": {"m_Text": ["Ranking Details", "Detalhes de classificação"]},
+    "-2029880995722841103": {"m_Text": ["Commandant 001", "Comandante 001"]},
+    "468575633954769888": {"m_Text": ["Current Record: ", "Registro atual: "]},
+    "583252973891591412": {"m_Text": ["(Repeat Siege)", "(Repetir cerco)"]},
+    "2943993486477630789": {"m_Text": ["(Active)", "(Ativo)"]},
+    "3172495037710718676": {"m_Text": ["Points Ranking", "Classificação de pontos"]},
+    "4657412654550399966": {"m_Text": ["Player name has 8 characters", "O nome do jogador tem 8 caracteres"]},
+    "5808329100766729148": {"m_Text": ["Ranking Details", "Detalhes de classificação"]},
+    "6634880245287335774": {"m_Text": ["Begin Mission", "Iniciar missão"]},
+    "6892961524773376357": {"m_Text": ["When the Siege Target reaches 0 HP, all members of the Command Bureau will gain 40000 Personal Points.", "Quando o alvo do cerco atingir 0 PV, todos os membros do Command Bureau ganharão 40.000 pontos pessoais."]},
+    "6921493354837547535": {"m_Text": ["Uniframes Only", "Somente Uniframes"]},
+    "7473792249417871431": {"m_Text": ["Points 2000", "Pontos 2.000"]},
+    "7717455507130301763": {"m_Text": ["Victory", "Vitória"]},
+    "7729857859541327828": {"m_Text": ["(Battle data saved: 0/3)", "(Dados de batalha salvos: 0/3)"]}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/d9bb84a8b2c77873.uab": {
+    "_nome": "assets/product/ui/prefab/uiradiosign/uiradiosignmain.prefab",
+    "-9087628242511034614": {"m_Text": ["Tap to receive", "Toque para receber"]},
+    "-8225956231198042083": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "-7970241371101564065": {"m_Text": ["Main", "Principal"]},
+    "-6491820904608386334": {"m_Text": ["Back", "Voltar"]},
+    "-6320445785830160485": {"m_Text": ["Claimed", "Resgatado"]},
+    "-5944289108809391917": {"m_Text": ["The signal stands out clearly in the 28–80GHz range.", "O sinal se destaca claramente na faixa de 28–80GHz."]},
+    "-5505356349697986286": {"m_Text": ["Main", "Principal"]},
+    "-3512477654877474943": {"m_Text": ["Replay", "Repetir"]},
+    "-3456962517139148434": {"m_Text": ["Back", "Voltar"]},
+    "-2365115758354648834": {"m_Text": ["Back", "Voltar"]},
+    "-1895040004253512501": {"m_Text": ["Day 1", "Dia 1"]},
+    "-1451946481909284930": {"m_Text": ["Tap to receive", "Toque para receber"]},
+    "-476450806484347208": {"m_Text": ["Main", "Principal"]},
+    "237033231059099513": {"m_Text": ["Rotate the dial to begin frequency Calibration.\n<size=26><color=#ffffff>Receive <color=#75faff>video</color> signals from Babylonia</color></size>.", "Gire o seletor para iniciar a calibração de frequência.\n<size=26><color=#ffffff>Receba sinais de <color=#75faff>vídeo</color> da Babylonia</color></size>."]},
+    "819397002317286400": {"m_Text": ["Day 1", "Dia 1"]},
+    "822526867938612747": {"m_Text": ["Back", "Voltar"]},
+    "2204671707874611441": {"m_Text": ["Back", "Voltar"]},
+    "2250468030387145486": {"m_Text": ["Replay", "Repetir"]},
+    "2306208511800671875": {"m_Text": ["Tap the blank area to close", "Toque na área vazia para fechar"]},
+    "3181039672210075296": {"m_Text": ["Day 1", "Dia 1"]},
+    "4626271112326948441": {"m_Text": ["Main", "Principal"]},
+    "5491523481216034687": {"m_Text": ["Main", "Principal"]},
+    "6331541023909944214": {"m_Text": ["A <color=#76faff><size=38>mysterious signal</size></color> is coming from Babylonia.", "Um <color=#76faff><size=38>sinal misterioso</size></color> vem da Babylonia."]},
+    "6507714271764491621": {"m_Text": ["Day 1", "Dia 1"]},
+    "6556842383912149985": {"m_Text": ["Main", "Principal"]},
+    "7236381407893252949": {"m_Text": ["Back", "Voltar"]},
+    "7736620129242093317": {"m_Text": ["Calibration Rewards", "Recompensas de calibração"]}
+  }
+}

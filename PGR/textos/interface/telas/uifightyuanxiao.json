@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/bce202d2df21a660.uab": {
+    "_nome": "assets/product/ui/prefab/uifightyuanxiao.prefab",
+    "-4815095913033029805": {"m_Text": ["Commandant! Commandant!", "Comandante! Comandante!"]},
+    "-3414367217646170376": {"m_Text": ["Score:", "Pontuação:"]},
+    "-3139977823599437219": {"m_Text": ["Combo", "Combinação"]},
+    "-3011931767617478579": {"m_Text": ["Combo", "Combinação"]},
+    "-2354780565918279517": {"m_Text": ["Commandant! Commandant!", "Comandante! Comandante!"]},
+    "-979647577567067325": {"m_Text": ["Combo", "Combinação"]},
+    "2382833212556672178": {"m_Text": ["Commandant! Commandant!", "Comandante! Comandante!"]},
+    "2804474730719154893": {"m_Text": ["Combo", "Combinação"]},
+    "3133637038899921357": {"m_Text": ["Score:", "Pontuação:"]},
+    "4264185867107134266": {"m_Text": ["Score:", "Pontuação:"]}
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "prefab:resource/matrix/4fa3f6cad22d2682.uab": {
+    "_nome": "assets/product/ui/prefab/uisettlewincommon.prefab",
+    "-9047468049393958772": {"m_Text": ["Howdy", "Olá"]},
+    "-8281482423260402099": {"m_Text": ["Try Again", "Tente novamente"]},
+    "-7556866164992678069": {"m_Text": ["3★ Challenge", "3★ Desafio"]},
+    "-6300100583453146395": {"m_Text": ["Failed", "Falhou"]},
+    "-6292776900162445194": {"m_Text": ["23rd Row", "23ª linha"]},
+    "-6089607158131888589": {"m_Text": ["Award", "Prêmio"]},
+    "-5690793169069891823": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
+    "-5598196134800806752": {"m_Text": ["Exit", "Sair"]},
+    "-5473728299697151246": {"m_Text": ["Commandant EXP", "Comandante EXP"]},
+    "-5346106318389928267": {"m_Text": ["Level", "Nível"]},
+    "-4452977583679235711": {"m_Text": ["Close", "Fechar"]},
+    "-4071463683618006851": {"m_Text": ["Success", "Sucesso"]},
+    "-3898357613442628492": {"m_Text": ["Exit", "Sair"]},
+    "-1463601183085788913": {"m_Text": ["time(s)", "vez(es)"]},
+    "-1039126136706573975": {"m_Text": ["1st Clear", "1ª Limpeza"]},
+    "-190220406072480071": {"m_Text": ["Add", "Adicionar"]},
+    "-164900900003763401": {"m_Text": ["Level", "Nível"]},
+    "1716950538429901433": {"m_Text": ["No Omniframes died", "Nenhum Omniframe morreu"]},
+    "2432108737504964431": {"m_Text": ["Opening Chapter", "Capítulo de abertura"]},
+    "2862547558118595037": {"m_Text": ["Commandant Level", "Comandante Nível"]},
+    "5570494249563642414": {"m_Text": ["time(s)", "vez(es)"]},
+    "7727388683773005437": {"m_Text": ["Character EXP", "EXP de personagem"]},
+    "7958904922009895601": {"m_Text": ["Amount: 26894", "Valor: 26894"]}
+  }
+}

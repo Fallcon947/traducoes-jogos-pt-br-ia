@@ -1,0 +1,33 @@
+{
+  "prefab:resource/matrix/ee956a0b07d9c3cb.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3task.prefab",
+    "-8761315770630385257": {"m_Text": ["Claimed", "Resgatado"]},
+    "-8412231726991646997": {"m_Text": ["Main", "Início"]},
+    "-7313417080004071940": {"m_Text": ["Version Missions", "Missões de versão"]},
+    "-6733114434886750987": {"m_Text": ["Back", "Voltar"]},
+    "-5739166402919043471": {"m_Text": ["Back", "Voltar"]},
+    "-5362791191208055911": {"m_Text": ["Completed", "Concluído"]},
+    "-5303339994325652048": {"m_Text": ["Claim", "Resgatar"]},
+    "-5050135217934716331": {"m_Text": ["Back", "Voltar"]},
+    "-4273543122361150288": {"m_Text": ["Version Missions", "Missões de versão"]},
+    "-3553557225912407208": {"m_Text": ["Claimed", "Resgatado"]},
+    "-3109812584042582812": {"m_Text": ["Main", "Início"]},
+    "-2697386464085671940": {"m_Text": ["Remaining Time: <color=#FFE75EFF> 10 </color>", "Tempo restante: <color=#FFE75EFF> 10 </color>"]},
+    "-2692575250579279739": {"m_Text": ["Main", "Início"]},
+    "-2417030446993582620": {"m_Text": ["Back", "Voltar"]},
+    "-2320108515802238831": {"m_Text": ["Current mission completed", "Missão atual concluída"]},
+    "-1959948208767705925": {"m_Text": ["Back", "Voltar"]},
+    "-1782056928569657502": {"m_Text": ["Claim", "Resgatar"]},
+    "-1608057304675993198": {"m_Text": ["Version Missions will alternate periodically. Previous progress will not be passed on.", "As missões de versão serão alternadas periodicamente. O progresso anterior não será repassado."]},
+    "-1333008765509121882": {"m_Text": ["Main", "Início"]},
+    "-1200291385228336645": {"m_Text": ["Back", "Voltar"]},
+    "79719942676594343": {"m_Text": ["Incomplete", "Incompleto"]},
+    "111164891827242549": {"m_Text": ["Version Missions", "Missões de versão"]},
+    "2723991258237665806": {"m_Text": ["Advance", "Avançar"]},
+    "4092364069509331382": {"m_Text": ["Clear any ending with [Bianca] Bond activated", "Limpe qualquer final com [Bianca] Bond ativado"]},
+    "5770328681636424946": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
+    "5987202737172845448": {"m_Text": ["Advance", "Avançar"]},
+    "6342959380511243252": {"m_Text": ["Main", "Início"]},
+    "8934976828468023611": {"m_Text": ["Main", "Início"]}
+  }
+}

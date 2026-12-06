@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/4236e26bfe842ffb.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdcoretips.prefab",
+    "-9189916024729344317": {"m_Text": ["Confirm", "Confirmar"]},
+    "-2852216056219735689": {"m_Text": ["Attack Add-on", "Complemento de ataque"]},
+    "-1870636706593679021": {"m_Text": ["Attack Add-on", "Complemento de ataque"]},
+    "-1587241027614228857": {"m_Text": ["Confirm", "Confirmar"]},
+    "2787034521257259025": {"m_Text": ["Form a team between lasers", "Forme uma equipe entre lasers"]},
+    "8058963264546000494": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

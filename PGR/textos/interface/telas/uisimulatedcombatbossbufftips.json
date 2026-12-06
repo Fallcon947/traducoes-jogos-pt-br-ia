@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/21a2e620c3a1dc81.uab": {
+    "_nome": "assets/product/ui/prefab/uisimulatedcombatbossbufftips.prefab",
+    "-6845470257983001839": {"m_Text": ["Swift Shoes", "Sapatos rápidos"]},
+    "3671241196664891518": {"m_Text": ["Stage Affix", "Afixo de palco"]},
+    "8395123328858802319": {"m_Text": ["Constructs restore 4 Stamina every hour when the current Dormitory has 100 Beauty and 100 Comfort", "Constructos restaura 4 de Vigor a cada hora quando o Dormitório atual tiver 100 de Beleza e 100 de Conforto"]}
+  }
+}

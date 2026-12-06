@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/4d5fe08720437dba.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerfightbuff.prefab",
+    "-7833180450281742982": {"m_Text": ["Type", "Tipo"]},
+    "-7437647611448677119": {"m_Text": ["Remove", "Remover"]},
+    "-5719435299844340550": {"m_Text": ["Floor Count", "Contagem de andares"]},
+    "-4823572891099981967": {"m_Text": ["All NPCs/stages (Decision Tree) by default   Available; Separate", "Todos os NPCs/estágios (Árvore de Decisão) por padrão Disponível; Separado"]},
+    "-4461009150115533175": {"m_Text": ["Optional after filling the caster", "Opcional após preenchimento do rodízio"]},
+    "-2862307538114598282": {"m_Text": ["Delay", "Atraso"]},
+    "-897668142903395737": {"m_Text": ["1 by default", "1 por padrão"]},
+    "-133997436969063100": {"m_Text": ["Target", "Alvo"]},
+    "713245882459299488": {"m_Text": ["Duration", "Duração"]},
+    "778515112142451891": {"m_Text": ["Available; Separates multiple Ids", "Disponível; Separa vários IDs"]},
+    "899569335563184595": {"m_Text": ["Optional. According to the configuration by default", "Opcional. De acordo com a configuração por padrão"]},
+    "1742848744119922106": {"m_Text": ["Buff/Magic/Decision Tree Adjustment", "Ajuste de Buff/Magia/Árvore de decisão"]},
+    "1987830625032575582": {"m_Text": ["Caster", "Conjurador"]},
+    "2657455031057102327": {"m_Text": ["For delete use, available; separate multiple Kind", "Para uso de exclusão, disponível; separar vários tipos"]},
+    "2857332261835312451": {"m_Text": ["Fill", "Preencher"]},
+    "3325459932345906402": {"m_Text": ["Id", "Id"]},
+    "3581124417152180796": {"m_Text": ["Add", "Adicionar"]},
+    "5048273476978826933": {"m_Text": ["Optional. 0 by default", "Opcional. 0 por padrão"]},
+    "5056769375579623461": {"m_Text": ["Level", "Nível"]},
+    "7026354307266524293": {"m_Text": ["Add List", "Adicionar lista"]}
+  }
+}

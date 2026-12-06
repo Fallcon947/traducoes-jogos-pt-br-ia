@@ -1,0 +1,19 @@
+{
+  "prefab:resource/matrix/d71f63d0e85bc225.uab": {
+    "_nome": "assets/product/ui/prefab/uireformrolelist.prefab",
+    "-8389963031405833628": {"m_Text": ["Back", "Voltar"]},
+    "-8091308619457272892": {"m_Text": ["Back", "Voltar"]},
+    "-4799879373511454580": {"m_Text": ["Main", "Principal"]},
+    "-4646481490979491506": {"m_Text": ["Main", "Principal"]},
+    "-750410834696644850": {"m_Text": ["Main", "Principal"]},
+    "-46411232391951562": {"m_Text": ["Main", "Principal"]},
+    "340554303255021522": {"m_Text": ["In Team", "Em equipe"]},
+    "2932985431173746461": {"m_Text": ["Back", "Voltar"]},
+    "4252104573864256836": {"m_Text": ["Main", "Principal"]},
+    "4421658358355596204": {"m_Text": ["Main", "Principal"]},
+    "4927196378985727216": {"m_Text": ["Battle Power", "Poder de combate"]},
+    "5185034388910860324": {"m_Text": ["Back", "Voltar"]},
+    "5785482387493910485": {"m_Text": ["Back", "Voltar"]},
+    "8757331471363294894": {"m_Text": ["Back", "Voltar"]}
+  }
+}

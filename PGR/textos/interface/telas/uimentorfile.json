@@ -1,0 +1,21 @@
+{
+  "prefab:resource/matrix/385f24bc69b69b13.uab": {
+    "_nome": "assets/product/ui/prefab/uimentorfile.prefab",
+    "-8959053402970785146": {"m_Text": ["Military Instructor\n", "Instrutor Militar\n"]},
+    "-7298827389273956458": {"m_Text": ["Instructor", "Instrutor"]},
+    "-5346399259018573637": {"m_Text": ["Back", "Voltar"]},
+    "-3025898473505812584": {"m_Text": ["Back", "Voltar"]},
+    "-2963610130808066953": {"m_Text": ["Back", "Voltar"]},
+    "-2478941004943303659": {"m_Text": ["Main", "Início"]},
+    "-1256431228744540309": {"m_Text": ["Interim Instructor", "Instrutor Interino"]},
+    "-1012691915912495176": {"m_Text": ["Main", "Início"]},
+    "-472840509412708951": {"m_Text": ["Main", "Início"]},
+    "-470926807809317616": {"m_Text": ["Back", "Voltar"]},
+    "2633900872974227782": {"m_Text": ["Back", "Voltar"]},
+    "3340084779350789809": {"m_Text": ["Main", "Início"]},
+    "4584686792732370708": {"m_Text": ["Main", "Início"]},
+    "5761465775713467512": {"m_Text": ["Back", "Voltar"]},
+    "6918615674004145602": {"m_Text": ["Main", "Início"]},
+    "8761722304773511061": {"m_Text": ["Event Info", "Informações do evento"]}
+  }
+}

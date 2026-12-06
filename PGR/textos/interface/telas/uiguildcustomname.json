@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/ac2e3139317f6c15.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildcustomname.prefab",
+    "-9066604647245408475": {"m_Text": ["Custom Position", "Posição personalizada"]},
+    "-5369361445619150277": {"m_Text": ["Confirm", "Confirmar"]},
+    "-3223378941652820622": {"m_Text": ["Cancel", "Cancelar"]},
+    "839399568763962782": {"m_Text": ["Tap to choose a position name", "Toque para escolher um nome de posição"]},
+    "6593266132822782394": {"m_Text": ["Normal Member", "Membro Normal"]},
+    "8371526586967082520": {"m_Text": ["Cancel", "Cancelar"]},
+    "8737082004881088577": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

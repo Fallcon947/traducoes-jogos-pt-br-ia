@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/f8cc88c647bd5e66.uab": {
+    "_nome": "assets/product/ui/prefab/uiphotograph2tip.prefab",
+    "-8634436145620687276": {"m_Text": ["Upgraded", "Atualizado"]},
+    "2311838669116591611": {"m_Text": ["Insufficient gold", "Ouro insuficiente"]},
+    "2560839690599837095": {"m_Text": ["Claimed", "Resgatado"]}
+  }
+}

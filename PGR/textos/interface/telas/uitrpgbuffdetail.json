@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/de366cc16cb9ad56.uab": {
+    "_nome": "assets/product/ui/prefab/uitrpgbuffdetail.prefab",
+    "-7135691985002942532": {"m_Text": ["Continuous Fire", "Fogo Contínuo"]},
+    "-6535361079529544786": {"m_Text": ["Description", "Descrição"]},
+    "1910397279301040105": {"m_Text": ["BUFF details", "Detalhes do MELHOR"]},
+    "8005290183052064235": {"m_Text": ["Skill Description", "Descrição da habilidade"]}
+  }
+}

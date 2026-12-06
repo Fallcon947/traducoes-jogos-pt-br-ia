@@ -1,0 +1,15 @@
+{
+  "assets/temp/bytes/client/regression3/regression3clientconfig.tab.bytes": {
+    "InvitationContent": {"Values[0]": ["Commandant %s", "Comandante %s"], "Values[1]": ["I went through the records today and found the last time when we were \\ntogether was <color=#e27b44>%s.</color>", "Revisei os registros hoje e descobri que a última vez que estivemos \\njuntos foi em <color=#e27b44>%s.</color>"], "Values[2]": ["We want to tell you everything that happened during the <color=#e27b44>%s</color> you were not here.", "Queremos contar tudo o que aconteceu durante os <color=#e27b44>%s</color> em que você esteve fora."]},
+    "TaskEndTime": {"Values[0]": ["Remaining: <color=#0e70bd>%s</color>%s", "Restante: <color=#0e70bd>%s</color>%s"], "Values[1]": ["Unlock <color=#0e70bd>%s</color>%s", "Desbloqueia em <color=#0e70bd>%s</color>%s"]},
+    "SignDaysDesc": {"Values[0]": ["Total Sign-in Days: <color=#0f70bc><size=40>%s</size></color>", "Total de dias de login: <color=#0f70bc><size=40>%s</size></color>"], "Values[1]": ["Day %s", "Dia %s"]},
+    "StopPayPassportTips": {"Values[0]": ["Insufficient time left. Cannot purchase Special Tea Voucher Manual.", "Não há tempo suficiente. Não é possível comprar o Manual Especial de Cupons de Chá."]},
+    "NoRewardAvailableTips": {"Values[0]": ["No claimable rewards", "Nenhuma recompensa disponível para resgate"]},
+    "ActivityNotOpenTips": {"Values[0]": ["New content under construction. Please stay tuned.", "Novo conteúdo em desenvolvimento. Aguarde novidades."]},
+    "TipRewardTitle": {"Values[0]": ["    Reward Details", "    Detalhes da recompensa"]},
+    "RepeatSignTips": {"Values[0]": ["Signed in. Cannot sign in again.", "Login já registrado. Não é possível registrá-lo novamente."]},
+    "ShopSellOutTips": {"Values[0]": ["Item sold out", "Item esgotado"]},
+    "SurveyDesc": {"Values[0]": ["Survey Title", "Título da pesquisa"], "Values[1]": ["Welcome back, Commandant. Give us a new order, and Gray Raven will hit the road once again!", "Bem-vindo de volta, Comandante. Dê uma nova ordem, e a Gray Raven partirá mais uma vez!"]},
+    "SurveyAchievedTips": {"Values[0]": ["Survey completed", "Pesquisa concluída"]}
+  }
+}

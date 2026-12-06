@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/52784bba0eca3725.uab": {
+    "_nome": "assets/product/ui/prefab/uifurniturerecycleobtain.prefab",
+    "-7962493196043959781": {"m_Text": ["Cancel", "Cancelar"]},
+    "-7649624586160957150": {"m_Text": ["Owned", "Em posse"]},
+    "-7389558924767590234": {"m_Text": ["Can Obtain", "Pode obter"]},
+    "-6250732660727850452": {"m_Text": ["Common 01", "Comum 01"]},
+    "-2690062667980319483": {"m_Text": ["Decor in use. Recycle?", "Decoração em uso. Reciclar?"]},
+    "-1005400151544360242": {"m_Text": ["Common 01", "Comum 01"]},
+    "821081733231563325": {"m_Text": ["Confirm", "Confirmar"]},
+    "2105026116917339836": {"m_Text": ["Cancel", "Cancelar"]},
+    "5696344803193602839": {"m_Text": ["Recycle Details", "Detalhes de reciclagem"]},
+    "6231711550845121625": {"m_Text": ["Recycle", "Reciclar"]},
+    "8069499884777065784": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

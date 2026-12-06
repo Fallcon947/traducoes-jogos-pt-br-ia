@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/995ed5cca59cb73c.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatreinfinitesettlewin.prefab",
+    "-8216657154685586372": {"m_Text": ["Total Level", "Nível total"]},
+    "-7119791006209046841": {"m_Text": ["Floors Cleared", "Pisos liberados"]},
+    "-5181016617531525113": {"m_Text": ["Commandant Name 678", "Comandante Nome 678"]},
+    "-5029334418657227409": {"m_Text": ["Members", "Membros"]},
+    "-4695413635317193519": {"m_Text": ["Adventure Info", "Informações sobre a aventura"]},
+    "-4348982762705421763": {"m_Text": ["Commandant", "Comandante"]},
+    "-4061437176327102595": {"m_Text": ["Act 3 Scene 6", "Ato 3 Cena 6"]},
+    "-3644856386691204559": {"m_Text": ["Average BP", "PA média"]},
+    "-2494490505787043956": {"m_Text": ["Data Statistics", "Estatísticas de dados"]},
+    "-717197876795405193": {"m_Text": ["Total Points", "Total de pontos"]},
+    "184938231805414036": {"m_Text": ["New Record!", "Novo recorde!"]},
+    "542133243830250536": {"m_Text": ["Drop x2.0", "Queda x2,0"]},
+    "953282708656742081": {"m_Text": ["Item Rewards", "Recompensas de itens"]},
+    "1416359022613892653": {"m_Text": ["Selena has returned to reality as the mist engulfing the stage disappears. The incredible adventures remain in her heart like a dream...", "Selena voltou à realidade enquanto a névoa que envolvia o palco desaparece. As incríveis aventuras permanecem em seu coração como um sonho..."]},
+    "6067621070614719466": {"m_Text": ["arrived at the end of the journey", "chegou no final da viagem"]},
+    "6312691502903821142": {"m_Text": ["Exit", "Sair"]},
+    "6777205177766971373": {"m_Text": ["New Ending", "Novo final"]},
+    "7341803160250733580": {"m_Text": ["First Impression", "Primeira impressão"]},
+    "7507685207849332458": {"m_Text": ["Exit", "Sair"]},
+    "7654467235506846546": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]}
+  }
+}

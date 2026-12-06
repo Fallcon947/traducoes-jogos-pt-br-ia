@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/4ef652d459f75749.uab": {
+    "_nome": "assets/product/ui/prefab/uifubenmaintaineractiontreasurechest.prefab",
+    "-4463172347930218749": {"m_Text": ["Amount of supplies left: ", "Quantidade de suprimentos restantes: "]},
+    "-4428452968926162666": {"m_Text": ["Supplies", "Suprimentos"]},
+    "2020802081807111534": {"m_Text": ["Owned", "Em posse"]}
+  }
+}

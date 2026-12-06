@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/cbfc2c4dd50bcad3.uab": {
+    "_nome": "assets/product/ui/prefab/uiguilddialog.prefab",
+    "-9086726968161238496": {"m_Text": ["Exit Hall", "Hall de Saída"]},
+    "-7832858026326021111": {"m_Text": ["Tips", "Dicas"]},
+    "-4752516070290279166": {"m_Text": ["Exit Hall", "Hall de Saída"]},
+    "-4238483714022139374": {"m_Text": ["(Players will exit the Command Bureau Hall automatically once the timer is over.)", "(Os jogadores sairão do Command Bureau Hall automaticamente assim que o cronômetro terminar.)"]},
+    "8500728311613338679": {"m_Text": ["Changes to the Command Bureau Hall detected. Commandants, please exit the Hall to allow Babylonia to apply changes to the Hall Scene. Reenter to inspect the new Command Bureau Hall.", "Foram detectadas alterações no Command Bureau Hall. Comandantes, por favor, saiam do Salão para permitir que Babylonia aplique alterações na Cena do Salão. Entre novamente para inspecionar o novo Command Bureau Hall."]}
+  }
+}

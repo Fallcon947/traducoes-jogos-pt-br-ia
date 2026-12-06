@@ -1,0 +1,10 @@
+{
+  "prefab:resource/matrix/2d5b703ce6f35184.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdactivityresult.prefab",
+    "-6443069097003102965": {"m_Text": ["Battle Progress", "Progresso da Batalha"]},
+    "-4547146913953702178": {"m_Text": ["Total miners", "Total de mineradores"]},
+    "-1914772179017898025": {"m_Text": ["Assist Stat", "Estatística de assistência"]},
+    "3021029167585104755": {"m_Text": ["Total Ore production", "Produção total de minério"]},
+    "8848195496231452210": {"m_Text": ["Last Battle Report", "Relatório da última batalha"]}
+  }
+}

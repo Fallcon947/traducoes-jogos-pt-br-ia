@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/dbbe04102fc77e98.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildsign3.prefab",
+    "-9129867023141513652": {"m_Text": ["Advisable", "Aconselhável"]},
+    "-7150291006819459369": {"m_Text": ["Loading...", "Carregando..."]},
+    "-6005624074084682954": {"m_Text": ["Keep Improving", "Continue melhorando"]},
+    "-5141428824755428298": {"m_Text": ["Oracle Explanation", "Explicação do Oráculo"]},
+    "-3569369140387079114": {"m_Text": ["Claim", "Resgatar"]},
+    "-119220856851561140": {"m_Text": ["Reward", "Recompensa"]},
+    "1465217644586786389": {"m_Text": ["Claimed", "Resgatado"]},
+    "2774217079590122062": {"m_Text": ["Inadvisable", "Desaconselhável"]},
+    "4428273504393348459": {"m_Text": ["Claim", "Resgatar"]},
+    "7294017007068976345": {"m_Text": ["Loading...", "Carregando..."]}
+  }
+}

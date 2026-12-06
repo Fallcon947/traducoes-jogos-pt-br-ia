@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/d8342493a4b9c491.uab": {
+    "_nome": "assets/product/ui/prefab/uibiancatheatreskill.prefab",
+    "-7392625216637311947": {"m_Text": ["Main", "Início"]},
+    "-4296856634269650884": {"m_Text": ["Activate", "Ativar"]},
+    "-4060948066972845856": {"m_Text": ["Main", "Início"]},
+    "-3993830312212787554": {"m_Text": ["Activate", "Ativar"]},
+    "-2746871302165177787": {"m_Text": ["(Note activated) The first character died in every battle will be immune to death and revived with full HP", "(Nota ativada) O primeiro personagem morto em cada batalha será imune à morte e revivido com PV total"]},
+    "-2522952915573676084": {"m_Text": ["Back", "Voltar"]},
+    "-2147179548437126712": {"m_Text": ["Phase 2", "Fase 2"]},
+    "-1405103345410700782": {"m_Text": ["Main", "Início"]},
+    "-1236478425067115190": {"m_Text": ["Recruitment Refresh Tips", "Dicas de atualização de recrutamento"]},
+    "-1071022097581770283": {"m_Text": ["Activate", "Ativar"]},
+    "-997150970726945936": {"m_Text": ["Activate", "Ativar"]},
+    "134492631725528848": {"m_Text": ["Main", "Início"]},
+    "2303497524985575048": {"m_Text": ["Activate", "Ativar"]},
+    "3625127669264666608": {"m_Text": ["Back", "Voltar"]},
+    "4014080346240320156": {"m_Text": ["Shark-speare Express Enhancement", "Aprimoramento expresso de lança de tubarão"]},
+    "4651789647047833866": {"m_Text": ["Back", "Voltar"]},
+    "5255171328875644031": {"m_Text": ["Activate", "Ativar"]},
+    "6077517631701963221": {"m_Text": ["(Note activated) The first character died in every battle will be immune to death and revived with full HP", "(Nota ativada) O primeiro personagem morto em cada batalha será imune à morte e revivido com PV total"]},
+    "6669090357644228691": {"m_Text": ["Main", "Início"]},
+    "7879679791802042561": {"m_Text": ["Main", "Início"]},
+    "8095239826282317734": {"m_Text": ["Unlocks after activating all nodes of the previous phase", "Desbloqueia após ativar todos os nós da fase anterior"]},
+    "8166495870426497703": {"m_Text": ["Back", "Voltar"]},
+    "8488949791224922014": {"m_Text": ["Back", "Voltar"]},
+    "9205061846137679700": {"m_Text": ["Back", "Voltar"]}
+  }
+}

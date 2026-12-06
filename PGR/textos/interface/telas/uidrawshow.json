@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/81f60e6c1d76fd71.uab": {
+    "_nome": "assets/product/ui/prefab/uidrawshow.prefab",
+    "-7946522640552223294": {"m_Text": ["Gloomlight", "Luz sombria"]},
+    "-6818091895123336701": {"m_Text": ["SKIP", "PULAR"]},
+    "6015985299673536072": {"m_Text": ["SKIP", "PULAR"]},
+    "7080938817773794427": {"m_Text": ["Memory", "Memória"]}
+  }
+}

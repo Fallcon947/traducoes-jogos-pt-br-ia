@@ -1,0 +1,9 @@
+# Dependências do projeto (todos os jogos), para Python 3.14:
+#   py -3.14 -m venv venv
+#   venv\Scripts\python.exe -m pip install -r requirements.txt
+# Traduzir lotes e rodar o QA não precisa de nada daqui (só a biblioteca padrão).
+UnityPy==1.25.4      # PGR: leitura e remontagem dos bundles
+lz4==4.4.5           # PGR: blocos dos bundles
+msgpack==1.2.4       # PGR: tabelas binárias
+pycryptodome==4.7.0  # PGR (cifra) e launcher/release.py (assinatura do catálogo)
+Pillow==13.0.0       # imagens do PGR e launcher/assets/gerar_icone.py

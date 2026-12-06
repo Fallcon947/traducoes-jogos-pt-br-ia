@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/3f59c3a66d0a8d43.uab": {
+    "_nome": "assets/product/ui/componentprefab/funbenweilatutorial/funbenweilatutorial01.prefab",
+    "-6054928261799356811": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "-5791882049500295649": {"m_Text": ["Claimed", "Resgatado"]},
+    "-4646202546321574885": {"m_Text": ["Claim", "Resgatar"]},
+    "-3751508865197755906": {"m_Text": ["Claim", "Resgatar"]},
+    "-2312138744227406230": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "-1800261170584229902": {"m_Text": ["Claim", "Resgatar"]},
+    "-910464382429971729": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "1011177670619172543": {"m_Text": ["Acquirement", "Aquisição"]},
+    "9077592876606334977": {"m_Text": ["Claim", "Resgatar"]}
+  },
+  "prefab:resource/matrix/5775c7a03449c06d.uab": {
+    "_nome": "assets/product/ui/componentprefab/funbenweilatutorial/funbenweilatutorial02.prefab",
+    "-7330306704822690767": {"m_Text": ["Claim", "Resgatar"]},
+    "-6768768401239691810": {"m_Text": ["Claim", "Resgatar"]},
+    "-3287405523754679387": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "-276175521649895026": {"m_Text": ["Acquirement", "Aquisição"]},
+    "214044179239959339": {"m_Text": ["Obtained after capturing all Strongholds", "Obtida após capturar todas as Fortalezas"]},
+    "736250305854733118": {"m_Text": ["Claimed", "Resgatado"]},
+    "2135418742736158494": {"m_Text": ["Claim", "Resgatar"]},
+    "3410616125810067250": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "3780551965795149970": {"m_Text": ["Claimed", "Resgatado"]},
+    "4017837179393159595": {"m_Text": ["Claim", "Resgatar"]},
+    "8607296050862480281": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "8853896093925861824": {"m_Text": ["Collection Progress", "Progresso da coleção"]}
+  }
+}

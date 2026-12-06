@@ -1,0 +1,14 @@
+{
+  "prefab:resource/matrix/7f021d8526bea6e3.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenhard/fubenhard03fw.prefab",
+    "5633284801733378602": {"m_Text": ["Unforeseen Storm", "Tempestade Imprevista"]}
+  },
+  "prefab:resource/matrix/7f611937d86b3e41.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenhard/fubenhard05fw.prefab",
+    "-9143535161559037193": {"m_Text": ["First Assignment", "Primeira missão"]}
+  },
+  "prefab:resource/matrix/83c5924aa3b0e80d.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenhard/fubenhard04fw.prefab",
+    "9067506001199587239": {"m_Text": ["First Assignment", "Primeira missão"]}
+  }
+}

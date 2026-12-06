@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/b03e0572b286c0df.uab": {
+    "_nome": "assets/product/ui/prefab/uifubentaskreward.prefab",
+    "-8422678332997032576": {"m_Text": ["Claim", "Resgatar"]},
+    "-2005654450288564071": {"m_Text": ["Claim", "Resgatar"]},
+    "-1572527045673318565": {"m_Text": ["Assault: Perturbation stage progress reaches 2", "Assalto: O progresso do estágio de perturbação chega a 2"]},
+    "1670249173524168138": {"m_Text": ["Claim", "Resgatar"]},
+    "2440201614426448993": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "3934311457643270552": {"m_Text": ["Reset Time", "Tempo de redefinição"]},
+    "4540515717853084929": {"m_Text": ["Upgrade", "Melhorar"]},
+    "4665977017346839384": {"m_Text": ["Claimed", "Resgatado"]},
+    "5267493389148272768": {"m_Text": ["Claimed", "Resgatado"]},
+    "7045127981308322794": {"m_Text": ["<color=#FFE75EFF>10hr</color> left", "<color=#FFE75EFF>10h</color> restantes"]},
+    "8589348247976940074": {"m_Text": ["Amount: 999999", "Valor: 999999"]},
+    "9000520929159834664": {"m_Text": ["Reward Requirements", "Requisitos da recompensa"]}
+  }
+}

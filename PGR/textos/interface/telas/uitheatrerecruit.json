@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/fb8e9febdad39961.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatrerecruit.prefab",
+    "-8707477031576959934": {"m_Text": ["Act 6 in progress...", "Ato 6 em andamento..."]},
+    "-8349170946291988537": {"m_Text": ["Lucia: Crimson Abyss", "Lucia: Abismo Carmesim"]},
+    "-8274912987323031407": {"m_Text": ["Refresh", "Atualizar"]},
+    "-7728519711854175464": {"m_Text": ["Act 6 in progress...", "Ato 6 em andamento..."]},
+    "-7404777508911144998": {"m_Text": ["Refresh", "Atualizar"]},
+    "-6870005088862516219": {"m_Text": ["Recruited", "Recrutado"]},
+    "-6510374419019946983": {"m_Text": ["Main", "Início"]},
+    "-5954315597466378354": {"m_Text": ["Back", "Voltar"]},
+    "-5848361633082883189": {"m_Text": ["Main", "Início"]},
+    "-2600110138519702452": {"m_Text": ["Main", "Início"]},
+    "-1436313938241784195": {"m_Text": ["Recruit", "Recrutar"]},
+    "-1122483463263876424": {"m_Text": ["Back", "Voltar"]},
+    "-114289257155499943": {"m_Text": ["Not recruited", "Não recrutado"]},
+    "165514270368080695": {"m_Text": ["Recruit", "Recrutar"]},
+    "707984120863892695": {"m_Text": ["There are no characters of this class.", "Não há caracteres desta classe."]},
+    "1251822340185182335": {"m_Text": ["Main", "Início"]},
+    "2021065196966808606": {"m_Text": ["Recruit", "Recrutar"]},
+    "2336761991958245233": {"m_Text": ["Lucia: Crimson Abyss", "Lucia: Abismo Carmesim"]},
+    "2754089536398065670": {"m_Text": ["Refresh Attempts", "Tentativas de atualização"]},
+    "2860976555118983890": {"m_Text": ["Main", "Início"]},
+    "3741697165910063945": {"m_Text": ["Back", "Voltar"]},
+    "3973162602792362552": {"m_Text": ["Back", "Voltar"]},
+    "4179639546161890121": {"m_Text": ["Back", "Voltar"]},
+    "4838562251349858921": {"m_Text": ["Main", "Início"]},
+    "5252812728716654164": {"m_Text": ["NOT YET", "AINDA NÃO"]},
+    "5894790511608035363": {"m_Text": ["Remaining Recruitments:", "Recrutamentos Restantes:"]},
+    "5899086695914108215": {"m_Text": ["Back", "Voltar"]}
+  }
+}

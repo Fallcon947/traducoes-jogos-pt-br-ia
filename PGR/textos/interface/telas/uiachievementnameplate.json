@@ -1,0 +1,29 @@
+{
+  "prefab:resource/matrix/91091752d3adb4c0.uab": {
+    "_nome": "assets/product/ui/prefab/uiachievementnameplate.prefab",
+    "-8556679176407128563": {"m_Text": ["Nameplate Name", "Nome da placa de identificação"]},
+    "-8554949632391707215": {"m_Text": ["Nameplate Name", "Nome da placa de identificação"]},
+    "-8465343972013956494": {"m_Text": ["Back", "Voltar"]},
+    "-8297700794668922178": {"m_Text": ["Nameplate", "Placa de identificação"]},
+    "-7415705704836876065": {"m_Text": ["Main", "Início"]},
+    "-6288376760144802606": {"m_Text": ["Back", "Voltar"]},
+    "-5609358715033382252": {"m_Text": ["Main", "Início"]},
+    "-3843303178386350975": {"m_Text": ["Main", "Início"]},
+    "-3609715128075767782": {"m_Text": ["Nameplate Name", "Nome da placa de identificação"]},
+    "-2971323016789936806": {"m_Text": ["Feature is not available yet", "O recurso ainda não está disponível"]},
+    "-2532660312420105275": {"m_Text": ["Feature is not available yet", "O recurso ainda não está disponível"]},
+    "-1536701454028329129": {"m_Text": ["Expired", "Expirado"]},
+    "-1510026806730420307": {"m_Text": ["Nameplate", "Placa de identificação"]},
+    "142320765029966462": {"m_Text": ["Back", "Voltar"]},
+    "515513500008759740": {"m_Text": ["Collectible Obtained", "Colecionável obtido"]},
+    "1818075071560826932": {"m_Text": ["Back", "Voltar"]},
+    "1947049706082479201": {"m_Text": ["Main", "Início"]},
+    "1982679841882195716": {"m_Text": ["Main", "Início"]},
+    "2927804805993846352": {"m_Text": ["NEW", "NOVO"]},
+    "5205936622520939454": {"m_Text": ["Equipped", "Equipado"]},
+    "6187956937909177431": {"m_Text": ["Back", "Voltar"]},
+    "7071530520431638021": {"m_Text": ["Back", "Voltar"]},
+    "8431737908113680651": {"m_Text": ["Ace Squad", "Esquadrão Ás"]},
+    "8914578329043753135": {"m_Text": ["Main", "Início"]}
+  }
+}

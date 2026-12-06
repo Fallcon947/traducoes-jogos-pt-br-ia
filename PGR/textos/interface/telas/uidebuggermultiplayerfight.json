@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/d015dd573e835996.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggermultiplayerfight.prefab",
+    "-6741581601260503657": {"m_Text": ["Battle Network", "Rede de Batalha"]},
+    "-5871959213053124341": {"m_Text": ["Lowest Delay: ", "Menor atraso: "]},
+    "-4488522959740757101": {"m_Text": ["Highest Delay: ", "Maior atraso: "]},
+    "-3679928571286107597": {"m_Text": ["Delay", "Atraso"]},
+    "-2475632996794623347": {"m_Text": ["Delay", "Atraso"]},
+    "-1789841721933487100": {"m_Text": ["Delay", "Atraso"]},
+    "1438605121216119258": {"m_Text": ["Confirm", "Confirmar"]}
+  }
+}

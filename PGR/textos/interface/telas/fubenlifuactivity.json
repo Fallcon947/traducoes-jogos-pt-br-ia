@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/ea52ad5579542ab8.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenlifuactivity/fubenlifuactivity01.prefab",
+    "-8576592186375275365": {"m_Text": ["Acquirement", "Aquisição"]},
+    "-6730392743013876645": {"m_Text": ["Claim", "Resgatar"]},
+    "-5637160127029252853": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "-3622860268017220734": {"m_Text": ["Teaching Model", "Modelo de ensino"]},
+    "-3481726298571141036": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "-1978590694789489585": {"m_Text": ["Claimed", "Resgatado"]},
+    "-1886339794902535954": {"m_Text": ["Claim", "Resgatar"]},
+    "-684058657082003837": {"m_Text": ["Claim", "Resgatar"]},
+    "6443866090691455814": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
+    "6590503727398871547": {"m_Text": ["Claim", "Resgatar"]}
+  },
+  "prefab:resource/matrix/f5743e5e3e918191.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenlifuactivity/fubenlifuactivity02.prefab",
+    "-8353160456039766658": {"m_Text": ["Acquirement", "Aquisição"]},
+    "-6121074654211159211": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "-5627348618202098784": {"m_Text": ["Claimed", "Resgatado"]},
+    "-4679573063977747144": {"m_Text": ["Challenge Mode", "Modo desafio"]},
+    "-4266769413738937723": {"m_Text": ["Claimed", "Resgatado"]},
+    "148837934526423147": {"m_Text": ["Claim", "Resgatar"]},
+    "990133118635596372": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
+    "1453444465247864598": {"m_Text": ["Claim", "Resgatar"]},
+    "2530453479481034324": {"m_Text": ["Claim", "Resgatar"]},
+    "2797769736142856343": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "4717250733861435987": {"m_Text": ["Claim", "Resgatar"]},
+    "5369246859495497894": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "8225629329723844102": {"m_Text": ["Obtained after capturing all Strongholds", "Obtida após capturar todas as Fortalezas"]}
+  }
+}

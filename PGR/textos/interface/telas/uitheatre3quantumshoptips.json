@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/fbe6094bd3fbb247.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3quantumshoptips.prefab",
+    "-8717623703869502459": {"m_Text": ["Purchase", "Comprar"]},
+    "-1590059858939093250": {"m_Text": ["Special Bonus", "Bônus Especial"]},
+    "-1550881735921129603": {"m_Text": ["Cancel", "Cancelar"]},
+    "1404432765136592672": {"m_Text": ["Cancel", "Cancelar"]},
+    "1498401702549355051": {"m_Text": ["Description", "Descrição"]},
+    "4539009780073607195": {"m_Text": ["Purchase", "Comprar"]},
+    "8186031712278156382": {"m_Text": ["6★ Supply Crate", "6★ Caixa de suprimentos"]}
+  }
+}

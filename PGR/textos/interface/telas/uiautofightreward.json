@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/5f7b3b9f73824f47.uab": {
+    "_nome": "assets/product/ui/prefab/uiautofightreward.prefab",
+    "-8512682141319242875": {"m_Text": ["Amount: 2\n", "Valor: 2\n"]},
+    "-3678352039309265706": {"m_Text": ["Reward", "Recompensa"]},
+    "-2798014884826974348": {"m_Text": ["Level", "Nível"]},
+    "2625323111647051856": {"m_Text": ["Omniframe EXP", "EXP de Omniframe"]},
+    "7225249370713379139": {"m_Text": ["Mission Complete", "Missão concluída"]},
+    "8374544282038840659": {"m_Text": ["Level", "Nível"]},
+    "9048378028299506622": {"m_Text": ["Commandant EXP", "Comandante EXP"]}
+  }
+}

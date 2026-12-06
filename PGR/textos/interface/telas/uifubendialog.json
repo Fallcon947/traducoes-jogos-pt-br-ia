@@ -1,0 +1,32 @@
+{
+  "prefab:resource/matrix/5da476e268e307dd.uab": {
+    "_nome": "assets/product/ui/prefab/uifubendialog.prefab",
+    "-8339452866802017247": {"m_Text": ["Locked", "Bloqueado"]},
+    "-7005835516274416323": {"m_Text": ["Leader Skill Settings", "Configurações de habilidade de líder"]},
+    "-6949224318447161140": {"m_Text": ["No member deployed", "Nenhum membro mobilizado"]},
+    "-6892347458247224956": {"m_Text": ["Selected", "Selecionado"]},
+    "-5974276147594087603": {"m_Text": ["Leader - Integrated Management", "Líder - Gestão Integrada"]},
+    "-5829660421420288119": {"m_Text": ["Selected", "Selecionado"]},
+    "-4550889558593985470": {"m_Text": ["No member deployed", "Nenhum membro mobilizado"]},
+    "-3108092871744339288": {"m_Text": ["Locked", "Bloqueado"]},
+    "-2764168388972858258": {"m_Text": ["Rules", "Regras"]},
+    "-2461604037318946763": {"m_Text": ["Lucia: Lotus", "Lucia: Lótus"]},
+    "-2357948120587882211": {"m_Text": ["Leader - Tactical Operation", "Líder - Operação Tática"]},
+    "-1720896145548190900": {"m_Text": ["On the team, Physical DMG of 2B, 9S, and A2 increases by <color=#D91414>8%</color>, and they gain additional <color=#D91414>25</color> Signature Energy when entering the battle for the first time.", "Na equipe, o Dano Físico de 2B, 9S e A2 aumenta em <color=#D91414>8%</color>, e eles recebem <color=#D91414>25</color> de Energia de Assinatura adicional ao entrar em batalha pela primeira vez."]},
+    "-1559051853171731616": {"m_Text": ["Lucia: Lotus", "Lucia: Lótus"]},
+    "-1550045006277354620": {"m_Text": ["Selected", "Selecionado"]},
+    "-818342585270002812": {"m_Text": ["On the team, Physical DMG of 2B, 9S, and A2 increases by <color=#D91414>8%</color>, and they gain additional <color=#D91414>25</color> Signature Energy when entering the battle for the first time.", "Na equipe, o Dano Físico de 2B, 9S e A2 aumenta em <color=#D91414>8%</color>, e eles recebem <color=#D91414>25</color> de Energia de Assinatura adicional ao entrar em batalha pela primeira vez."]},
+    "1134990053121202756": {"m_Text": ["No member deployed", "Nenhum membro mobilizado"]},
+    "2230126599675952569": {"m_Text": ["On the team, Physical DMG of 2B, 9S, and A2 increases by <color=#D91414>8%</color>, and they gain additional <color=#D91414>25</color> Signature Energy when entering the battle for the first time.", "Na equipe, o Dano Físico de 2B, 9S e A2 aumenta em <color=#D91414>8%</color>, e eles recebem <color=#D91414>25</color> de Energia de Assinatura adicional ao entrar em batalha pela primeira vez."]},
+    "2340440490868125597": {"m_Text": ["Selected", "Selecionado"]},
+    "2672872797733879942": {"m_Text": ["Lucia: Lotus", "Lucia: Lótus"]},
+    "2961788762854135435": {"m_Text": ["Leader - Tactical Operation", "Líder - Operação Tática"]},
+    "3715706976089805447": {"m_Text": ["Select", "Selecionar"]},
+    "3957386138831808147": {"m_Text": ["Locked", "Bloqueado"]},
+    "4310666924954948315": {"m_Text": ["Selected", "Selecionado"]},
+    "6135449021502357143": {"m_Text": ["Select", "Selecionar"]},
+    "6441687962803132050": {"m_Text": ["Select", "Selecionar"]},
+    "6442580233134477200": {"m_Text": ["Selected", "Selecionado"]},
+    "7073091230740768663": {"m_Text": ["Acquirement", "Aquisição"]}
+  }
+}

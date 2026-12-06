@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/3dfe00652fff4555.uab": {
+    "_nome": "assets/product/ui/prefab/uibiancatheatrelvreward.prefab",
+    "-8319516168645691229": {"m_Text": ["Reward Name", "Nome da recompensa"]},
+    "-6900338340573064856": {"m_Text": ["Claim All", "Resgatar tudo"]},
+    "-6598747635756994001": {"m_Text": ["Reward Name", "Nome da recompensa"]},
+    "-4478362276941208457": {"m_Text": ["Description", "Descrição"]},
+    "-3824853312516693538": {"m_Text": ["Reward Name", "Nome da recompensa"]},
+    "-3759969261472114871": {"m_Text": ["Back", "Voltar"]},
+    "-3342113056467086312": {"m_Text": ["Main", "Início"]},
+    "-2717798599747777430": {"m_Text": ["Main", "Início"]},
+    "-2639742926071508924": {"m_Text": ["Claim All", "Resgatar tudo"]},
+    "-2017646557879770692": {"m_Text": ["Progress", "Progresso"]},
+    "-1069848003074382319": {"m_Text": ["Back", "Voltar"]},
+    "908799838434833434": {"m_Text": ["Back", "Voltar"]},
+    "1084757450315393518": {"m_Text": ["Main", "Início"]},
+    "1254364767750356140": {"m_Text": ["Progress", "Progresso"]},
+    "1274612051610293424": {"m_Text": ["Reward Name", "Nome da recompensa"]},
+    "1519959466067029336": {"m_Text": ["Gain [Downfall Crystal(s)] during the adventure result calculation. Use them to obtain a better reward.", "Ganhe [Cristal(s) da Queda] durante o cálculo do resultado da aventura. Use-os para obter uma recompensa melhor."]},
+    "1576479361940521391": {"m_Text": ["Main", "Início"]},
+    "2161941935958770380": {"m_Text": ["Back", "Voltar"]},
+    "3598159658290549842": {"m_Text": ["Back", "Voltar"]},
+    "5686170428146888699": {"m_Text": ["Back", "Voltar"]},
+    "6949121212433596046": {"m_Text": ["Curse Queller's Path", "Caminho do Maldito Queller"]},
+    "7724336067980227820": {"m_Text": ["Description", "Descrição"]},
+    "8205272237355230490": {"m_Text": ["Description", "Descrição"]},
+    "8681141179910215837": {"m_Text": ["Description", "Descrição"]},
+    "8998158763761205760": {"m_Text": ["Main", "Início"]},
+    "9198491623279611907": {"m_Text": ["Main", "Início"]}
+  }
+}

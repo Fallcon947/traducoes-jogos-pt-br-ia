@@ -1,0 +1,21 @@
+# CLAUDE.md
+
+Este projeto traduz vários jogos para PT-BR, todos instalados pelo mesmo launcher. As instruções gerais estão em `AGENTS.md`, importado abaixo. As de cada jogo ficam na pasta dele:
+
+- `PGR/AGENTS.md` e `PGR/GUIA_TRADUCAO.md`: Punishing: Gray Raven;
+- `ChaosZeroNightmare/NOTAS.md`, `ChaosZeroNightmare/GUIA_TRADUCAO.md` e `ChaosZeroNightmare/ROADMAP.md`: Chaos Zero Nightmare.
+
+Leia as do jogo antes de trabalhar nele.
+
+@AGENTS.md
+
+## Notas específicas para o Claude Code
+
+- Responda sempre em português do Brasil.
+- Scripts de um jogo rodam a partir da pasta dele (`cd PGR; python extrator/...`).
+- Python: um só para o projeto todo, o 3.14, no venv da raiz (`venv/`, fora do git), criado com `py -3.14 -m venv venv` e `venv\Scripts\python.exe -m pip install -r requirements.txt`. Rode os scripts com `..\venv\Scripts\python.exe` a partir da pasta do jogo, ou ative o venv e use `python`. Não use o Python do MSYS nem outras versões.
+- Ao imprimir texto do jogo, defina `PYTHONIOENCODING=utf-8`.
+- No Bash do Windows, evite `sed -i` ou heredocs com `\b`, `\1`, `\v`, `\a` etc. dentro de strings Python não cruas: as barras viram caracteres de controle. Prefira a ferramenta Edit.
+- PGR: `aplicar.py` só remonta os bundles cujos textos mudaram (de segundos a poucos minutos); com `--tudo` ou na primeira vez, leva cerca de 30 min. `atualizar.py`, `extrair_textos.py` e as auditorias usam todos os núcleos e levam minutos: rode-os em segundo plano.
+- PGR, antes de traduzir: rode `python extrator/lotes.py novo <qtd> <pasta>` (dentro de `PGR/`) e leia `GUIA_TRADUCAO.md`. Para o contexto de uma fala, abra a cena em `PGR/textos/historia/` (seção 8 do guia).
+- Não rode os jogos, não leia a memória deles e não instale nem execute `pgr-assets` ou toolkits de terceiros.

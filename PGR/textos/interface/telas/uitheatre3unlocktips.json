@@ -1,0 +1,8 @@
+{
+  "prefab:resource/matrix/a75ad6f9ec4c84eb.uab": {
+    "_nome": "assets/product/ui/prefab/uitheatre3unlocktips.prefab",
+    "-6180700903619803959": {"m_Text": ["Unlock Set", "Conjunto de desbloqueio"]},
+    "928631686941467905": {"m_Text": ["Unlock Collectible", "Desbloquear colecionável"]},
+    "1043306565237893680": {"m_Text": ["Unlock Artifact", "Desbloquear artefato"]}
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "assets/temp/bytes/share/linkcraft/linkcraftskill.tab.bytes": {
+    "1": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"]},
+    "2": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"]},
+    "3": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"]},
+    "4": {"UnlockTips": ["Clear CRA-V to unlock", "Limpe o CRA-V para desbloquear"]},
+    "6": {"UnlockTips": ["Clear CRA-VI to unlock", "Limpe o CRA-VI para desbloquear"]},
+    "8": {"UnlockTips": ["Clear CRA-II to unlock", "Limpe o CRA-II para desbloquear"]}
+  }
+}

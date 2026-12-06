@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/195f44cb081fec09.uab": {
+    "_nome": "assets/product/ui/componentprefab/uilink/panelinstructionlink.prefab",
+    "-8517798666943655690": {"m_Text": ["Fires a Flame Projectile that explodes and sets the area on fire, dealing Fire DMG and inflicting Burn to enemies within the area", "Dispara um Projétil de Chamas que explode e incendeia a área, causando Dano de Fogo e aplicando Queimadura aos inimigos na área"]},
+    "-8239295346268976072": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-7667291384908118702": {"m_Text": ["Controller Keys", "Teclas do controle"]},
+    "-4005021848035135803": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-3684132523815745149": {"m_Text": ["Gravity Detection: <color=#0d70bc>Tap the Signature button</color>", "Detecção de Gravidade: <color=#0d70bc>Toque no botão Assinatura</color>"]},
+    "-3109443280338317594": {"m_Text": ["It is used when connecting the external controller", "Usado ao conectar o controle externo"]},
+    "-2824048585562091918": {"m_Text": ["Skill Command", "Comando de habilidade"]},
+    "-2581668688366849411": {"m_Text": ["Skill Details", "Detalhes da habilidade"]},
+    "-206758782717587858": {"m_Text": ["Skill Command", "Comando de habilidade"]},
+    "1686760665225413941": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "3141688758578932144": {"m_Text": ["Nexus Trek", "Jornada no Nexus"]},
+    "3371614981250433656": {"m_Text": ["Skill Details", "Detalhes da habilidade"]},
+    "3563208546923962253": {"m_Text": ["Nexus Trek", "Jornada no Nexus"]},
+    "4966483530768235648": {"m_Text": ["Nexus Trek", "Jornada no Nexus"]},
+    "5162425578402144470": {"m_Text": ["It is used when connecting the external controller", "Usado ao conectar o controle externo"]},
+    "5924283723190495344": {"m_Text": ["Skill Details", "Detalhes da habilidade"]},
+    "6181079157685002311": {"m_Text": ["Controller Keys", "Teclas do controle"]},
+    "7043795976163461090": {"m_Text": ["Skill Command", "Comando de habilidade"]},
+    "7354637057104914243": {"m_Text": ["Core Ping", "Ping do Núcleo"]},
+    "7791907754133561399": {"m_Text": ["None of my business", "Não é da minha conta"]},
+    "7915778645891678168": {"m_Text": ["None of my business", "Não é da minha conta"]}
+  }
+}

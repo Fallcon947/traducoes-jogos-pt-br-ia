@@ -1,0 +1,13 @@
+{
+  "assets/temp/bytes/share/slotmachines/slotmachinesrules.tab.bytes": {
+    "1": {"Title": ["Draw Instructions", "Instruções do sorteio"]},
+    "2": {"Title": ["Obtain Tokens", "Obter tokens"]},
+    "3": {"Title": ["Point Exchange", "Troca de pontos"]},
+    "5": {"Title": ["Draw Rate", "Taxa de empate"]},
+    "6": {"Title": ["Draw Instructions", "Instruções do sorteio"]},
+    "7": {"Title": ["Obtain Token", "Obter token"]},
+    "8": {"Title": ["Point Exchange", "Troca de pontos"]},
+    "9": {"Title": ["Point Exchange", "Troca de pontos"]},
+    "10": {"Title": ["Draw Rate", "Taxa de empate"]}
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/bf7f36d6bf694f30.uab": {
+    "_nome": "assets/product/ui/prefab/uidlccasualgamesexchange.prefab",
+    "-9096361148551414575": {"m_Text": ["Main", "Início"]},
+    "-9006756564864487428": {"m_Text": ["Main", "Início"]},
+    "-4798671454654449181": {"m_Text": ["Add to Team", "Adicionar à equipe"]},
+    "-4318594017653317936": {"m_Text": ["SPACE MINER", "MINEIRO ESPACIAL"]},
+    "-4090641596765389726": {"m_Text": ["Add to Team", "Adicionar à equipe"]},
+    "-2317314756035402465": {"m_Text": ["Back", "Voltar"]},
+    "-1353509523654062992": {"m_Text": ["Add to Team", "Adicionar à equipe"]},
+    "-906306386780709196": {"m_Text": ["Main", "Início"]},
+    "-510074613247315252": {"m_Text": ["Back", "Voltar"]},
+    "456556266062283825": {"m_Text": ["Switch", "Alternar"]},
+    "1324022888748972258": {"m_Text": ["Confirm", "Confirmar"]},
+    "2460710239882947489": {"m_Text": ["Confirm", "Confirmar"]},
+    "2864223693073818458": {"m_Text": ["Back", "Voltar"]},
+    "3259142748927985275": {"m_Text": ["Crimson Abyss", "Abismo Carmesim"]},
+    "3506350869309841028": {"m_Text": ["Main", "Início"]},
+    "3680109510024968549": {"m_Text": ["Main", "Início"]},
+    "4945325992277287039": {"m_Text": ["Back", "Voltar"]},
+    "5680893784637397864": {"m_Text": ["Lucia", "Lucia"]},
+    "8652082335244829533": {"m_Text": ["Back", "Voltar"]},
+    "8826238011997564891": {"m_Text": ["Back", "Voltar"]},
+    "8990641455539245505": {"m_Text": ["Main", "Início"]}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/036b644e006be7cc.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/explorebuff.prefab",
+    "-8567411598878329877": {"m_Text": ["Clear S-01, S-02 to unlock", "Conclua S-01, S-02 para desbloquear"]},
+    "-4153933897794230147": {"m_Text": ["S-19 All enemies have their ATK reduced by 30%", "S-19 Todos os inimigos têm o ATQ reduzido em 30%"]},
+    "-2638848217172327799": {"m_Text": ["3D ago 22:15", "3D atrás 22:15"]},
+    "2954579380631889014": {"m_Text": ["3D ago 22:15", "3D atrás 22:15"]},
+    "7197382546807471570": {"m_Text": ["Completed", "Concluído"]},
+    "7305580966499048697": {"m_Text": ["Clear S-01, S-02 to unlock", "Conclua S-01, S-02 para desbloquear"]},
+    "7522994843841979816": {"m_Text": ["Completed", "Concluído"]}
+  }
+}

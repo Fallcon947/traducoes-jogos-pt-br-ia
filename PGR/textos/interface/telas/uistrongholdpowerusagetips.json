@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/ca5055edd6189f74.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdpowerusagetips.prefab",
+    "-9010593192155346929": {"m_Text": ["Mine 1", "Mina 1"]},
+    "-8759920109999898215": {"m_Text": ["You can still challenge the mission when Electricity used is higher than the recommended value but will lose some of the rewards.", "Você ainda pode desafiar a missão quando a eletricidade usada for superior ao valor recomendado, mas perderá algumas das recompensas."]},
+    "-4312206372604612339": {"m_Text": ["Currently Electricity Used: <color=#0e70bd>450</color>", "Eletricidade usada atualmente: <color=#0e70bd>450</color>"]},
+    "352112738004862499": {"m_Text": ["Mine 1", "Mina 1"]},
+    "1087204559900152035": {"m_Text": ["Electricity Details", "Detalhes de eletricidade"]},
+    "1391254739411330618": {"m_Text": ["Mine Name", "Nome da Mina"]},
+    "1465669384136410632": {"m_Text": ["50+210 [Generated]", "50+210 [Gerado]"]},
+    "4813298175269389794": {"m_Text": ["50+210 [Generated]", "50+210 [Gerado]"]},
+    "5477936274367048451": {"m_Text": ["Battery Limit", "Limite de bateria"]},
+    "7729228470158157108": {"m_Text": ["When Electricity used does not go beyond the recommended Electricity, all chapter rewards will be granted.", "Quando a Eletricidade utilizada não ultrapassar a Eletricidade recomendada, todas as recompensas do capítulo serão concedidas."]},
+    "8327751835564576010": {"m_Text": ["Recommended Battery [All Rewards]", "Bateria recomendada [Todas as recompensas]"]}
+  }
+}

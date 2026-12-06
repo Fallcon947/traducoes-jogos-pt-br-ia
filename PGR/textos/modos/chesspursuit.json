@@ -1,0 +1,16 @@
+{
+  "assets/temp/bytes/share/chesspursuit/chesspursuitmap.tab.bytes": {
+    "4": {"StageName": ["Generic Operation", "Operação Genérica"]},
+    "5": {"StageName": ["Elite Operation", "Operação Elite"]},
+    "9": {"StageName": ["Generic Operation", "Operação Genérica"]},
+    "10": {"StageName": ["Elite Operation", "Operação Elite"]},
+    "14": {"StageName": ["Generic Operation", "Operação Genérica"]},
+    "15": {"StageName": ["Elite Operation", "Operação Elite"]},
+    "19": {"StageName": ["Generic Operation", "Operação Genérica"]},
+    "20": {"StageName": ["Elite Operation", "Operação Elite"]},
+    "24": {"StageName": ["Generic Operation", "Operação Genérica"]},
+    "25": {"StageName": ["Elite Operation", "Operação Elite"]},
+    "29": {"StageName": ["Generic Operation", "Operação Genérica"]},
+    "30": {"StageName": ["Elite Operation", "Operação Elite"]}
+  }
+}

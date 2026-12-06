@@ -1,0 +1,60 @@
+{
+  "assets/temp/bytes/client/movie/movies/movieyc00401ba.tab.bytes": {
+    "_nome": "Zack Activated",
+    "4": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Liv, did you succeed?", "Liv, você conseguiu?"]},
+    "6": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Yes. Connection established. The corruption status isn't severe.", "Sim. Conexão estabelecida. O status de corrupção não é grave."]},
+    "8": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["This big fella's quite amazing.", "Esse grandão é incrível."]},
+    "10": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["If possible, we'll read part of its memories and try to find info worth reporting.", "Se possível, leremos parte de suas memórias e tentaremos encontrar informações que valham a pena relatar."]},
+    "12": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Yes.", "Sim."]},
+    "14": {"_quem": "", "_tipo": "301", "Params[2]": ["Data loaded...", "Dados carregados..."]},
+    "15": {"_quem": "", "_tipo": "301", "Params[2]": ["Rendering image signals...", "Renderizando sinais de imagem..."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00402ba.tab.bytes": {
+    "_nome": "Ruthlessness",
+    "3": {"_quem": "Emma", "_tipo": "301", "Params[1]": ["Emma", "Emma"], "Params[2]": ["Okay, story's over.", "Certo, a história acabou."]},
+    "4": {"_quem": "Emma", "_tipo": "301", "Params[1]": ["Emma", "Emma"], "Params[2]": ["Zack, do you think the rabbit's right? Or the donkey's right?", "Zack, acha que o coelho está certo? Ou o burro está certo?"]},
+    "6": {"_quem": "Zack", "_tipo": "301", "Params[2]": ["...Zack... Zack thinks that...", "Zack... Zack acha que..."]},
+    "8": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["Milady, the time.", "Senhora, a hora."]},
+    "9": {"_quem": "Emma", "_tipo": "301", "Params[1]": ["Emma", "Emma"], "Params[2]": ["Alright...", "Tudo bem..."]},
+    "10": {"_quem": "", "_tipo": "301", "Params[2]": ["Emma hopped off of Zack and landed right into the arms of the estate butler.", "Emma pulou de Zack e caiu nos braços do mordomo."]},
+    "11": {"_quem": "Emma", "_tipo": "301", "Params[1]": ["Emma", "Emma"], "Params[2]": ["Is this really the last day?", "Este é mesmo o último dia?"]},
+    "12": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["Yes. From tomorrow onwards, Emma, you will have to live in a new home.", "Sim. A partir de amanhã, Emma, você terá que viver em uma nova casa."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00403ba.tab.bytes": {
+    "_nome": "Her",
+    "4": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["Master, the Corrupted have broken through the outer doors.", "Mestre, os Corrompidos invadiram as portas externas."]},
+    "5": {"_quem": "Copperfield", "_tipo": "301", "Params[1]": ["Copperfield", "Copperfield"], "Params[2]": ["Are the citizens all evacuated?", "Os cidadãos foram evacuados?"]},
+    "6": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["They have all evacuated.", "Todos evacuaram."]},
+    "7": {"_quem": "Copperfield", "_tipo": "301", "Params[1]": ["Copperfield", "Copperfield"], "Params[2]": ["And the defenses, all on?", "E as defesas, tudo ligado?"]},
+    "8": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["They are all on, but they would likely only last forty minutes max.", "Estão todos ligados, mas provavelmente só durariam quarenta minutos, no máximo."]},
+    "9": {"_quem": "Copperfield", "_tipo": "301", "Params[1]": ["Copperfield", "Copperfield"], "Params[2]": ["Very well. Then I will be leaving too.", "Muito bem. Então eu também vou."]},
+    "10": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["Wait...", "Espere..."]},
+    "11": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["Miss Emma's signal... appeared in the courtyard...", "O sinal da Srta. Emma... apareceu no pátio..."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00404ba.tab.bytes": {
+    "_nome": "Protection",
+    "4": {"_quem": "Corrupted", "_tipo": "301", "Params[1]": ["Corrupted", "Corrompido"], "Params[2]": ["Urgh—", "Urgh..."]},
+    "6": {"_quem": "Zack", "_tipo": "301", "Params[2]": ["Emma... Sit tight...", "Emma... Fique aí..."]},
+    "7": {"_quem": "Emma", "_tipo": "301", "Params[1]": ["Emma", "Emma"], "Params[2]": ["O—kay—", "Certo..."]},
+    "8": {"_quem": "Zack", "_tipo": "301", "Params[2]": ["Zack... is strong... Stronger than... the enemy...", "Zack... é forte... Mais forte que... O inimigo..."]},
+    "9": {"_quem": "Zack", "_tipo": "301", "Params[2]": ["Zack... will... send Emma... back to... Copperfield...", "Zack... Will... Mande Emma... De volta para... Copperfield..."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00405ba.tab.bytes": {
+    "_nome": "Emma",
+    "3": {"_quem": "Emma", "_tipo": "301", "Params[1]": ["Emma", "Emma"], "Params[2]": ["Daddy!", "Papai!"]},
+    "4": {"_quem": "Copperfield", "_tipo": "301", "Params[1]": ["Copperfield", "Copperfield"], "Params[2]": ["Without them, you'll never see your mom and dad again.", "Sem eles, nunca mais verá seus pais."]},
+    "6": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["Well then. Master, milady. I wish you two a safe journey.", "Bem, então. Mestre, milady. Desejo uma viagem segura a vocês dois."]},
+    "7": {"_quem": "Emma", "_tipo": "301", "Params[1]": ["Emma", "Emma"], "Params[2]": ["Daddy... Are Leon and Zack not coming with us?", "Papai... Leon e Zack não vêm conosco?"]},
+    "8": {"_quem": "Copperfield", "_tipo": "301", "Params[1]": ["Copperfield", "Copperfield"], "Params[2]": ["Emma, Babylonia entry is limited...", "Emma, Babylonia entrada é limitada..."]},
+    "9": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["Do not worry, milady. Master has already made backups of our data. We will be with you through another form in Babylonia.", "Não se preocupe, minha senhora. O Mestre já fez backups dos nossos dados. Estaremos com você através de outra forma em Babylonia."]},
+    "10": {"_quem": "Emma", "_tipo": "301", "Params[1]": ["Emma", "Emma"], "Params[2]": ["But...", "Mas..."]},
+    "12": {"_quem": "Zack", "_tipo": "301", "Params[2]": ["Goodbye... Emma...", "Adeus... Emma..."]}
+  },
+  "assets/temp/bytes/client/movie/movies/movieyc00406ba.tab.bytes": {
+    "_nome": "Farewell",
+    "4": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"]},
+    "5": {"_quem": "", "_tipo": "301", "Params[2]": ["The estate butler watches as the last plane leaves the inner garden.", "O mordomo observa quando o último avião sai do jardim interno."]},
+    "6": {"_quem": "", "_tipo": "301", "Params[2]": ["Behind him are a horde of Corrupted frames, and the already corrupted Zack.", "Atrás dele há uma horda de frames corrompidos, e o Zack já corrompido."]},
+    "7": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["Well then. Master, milady. I wish you two a safe journey.", "Bem, então. Mestre, milady. Desejo uma viagem segura a vocês dois."]}
+  }
+}

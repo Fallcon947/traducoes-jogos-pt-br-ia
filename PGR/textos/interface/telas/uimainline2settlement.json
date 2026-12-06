@@ -1,0 +1,16 @@
+{
+  "prefab:resource/matrix/edfd634402caac68.uab": {
+    "_nome": "assets/product/ui/prefab/uimainline2settlement.prefab",
+    "-8552091710197865561": {"m_Text": ["Achievement Description", "Descrição da conquista"]},
+    "-7210741554657729795": {"m_Text": ["Defeat all enemies", "Derrote todos os inimigos"]},
+    "-6537112399528245705": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
+    "-6334143600679604098": {"m_Text": ["Achievement Requirement", "Requisito de realização"]},
+    "-3450997730437568390": {"m_Text": ["Target", "Alvo"]},
+    "-1595144696999726262": {"m_Text": ["Achievement", "Conquista"]},
+    "-1160794031058838365": {"m_Text": ["Tap Empty Space to Continue", "Toque em Espaço vazio para continuar"]},
+    "721457214831831638": {"m_Text": ["Achievement Name placeholder", "Placeholder do nome da conquista"]},
+    "1733037423469213307": {"m_Text": ["1-1 Unleashed Torrents", "1-1 torrentes liberados"]},
+    "5593561688485918540": {"m_Text": ["Achievement Name placeholder", "Placeholder do nome da conquista"]},
+    "7207346134947617942": {"m_Text": ["Achievement Description placeholder", "Placeholder da descrição da conquista"]}
+  }
+}

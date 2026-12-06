@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/13e2bd8fff73c065.uab": {
+    "_nome": "assets/product/ui/prefab/uidebuggerfubenlist.prefab",
+    "-8966104144470104415": {"m_Text": ["Solo\nBattle", "Solo\nBatalha"]},
+    "-6884396516042832262": {"m_Text": ["Wp:", "Arm:"]},
+    "-4510180111916335373": {"m_Text": ["Pet:", "Animal de estimação:"]},
+    "2756297671833982556": {"m_Text": ["Fashion:", "Moda:"]},
+    "5260342719457578755": {"m_Text": ["Lv:", "Nível:"]},
+    "5922385347165629337": {"m_Text": ["Md:", "Mod:"]},
+    "7706627901520837462": {"m_Text": ["Loading\nScene\nTest", "Carregando\nCena\nTeste"]}
+  }
+}

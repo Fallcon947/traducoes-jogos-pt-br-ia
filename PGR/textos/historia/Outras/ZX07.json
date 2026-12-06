@@ -1,0 +1,21 @@
+{
+  "assets/temp/bytes/client/movie/movies/moviezx00708ea.tab.bytes": {
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["The chaotic barrage of cannon fire finally comes to a halt, and Karenina's frame softly collapses on her weapon. Her fingertips still twirling with a halo of energy in pale violet.", "A barragem caótica de tiros finalmente cessa, e Karenina desaba suavemente sobre a própria arma. Uma aura de energia violeta pálida ainda gira nas pontas de seus dedos."]},
+    "5": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Commandant, Karenina's M.I.N.D. will need to be manually rebooted.", "Comandante, a M.I.N.D. de Karenina precisa ser reiniciado manualmente."]},
+    "8": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Wait, if we don't solve her issue before rebooting, it'll all just be the same as before.", "Espere. Se não resolvermos o problema antes de reiniciar, tudo vai se repetir."]},
+    "11": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Understood... That strange light seething out of her—how should we deal with it?", "Entendido... Aquela luz estranha saindo dela... Como devemos lidar com isso?"]},
+    "14": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["It looks like some form of energy.", "Parece algum tipo de energia."]},
+    "17": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Don't touch it! I accessed Karenina's logs... She met Kamui.", "Não toquem! Acessei os registros de Karenina... Ela encontrou Kamui."]},
+    "18": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Her M.I.N.D. went into an infinite loop in the middle of the fight.", "A M.I.N.D. dela entrou em um ciclo infinito durante a luta."]},
+    "21": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Wait...", "Espere..."]},
+    "22": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["From the visual image extracted from the logs... this command function is visual imagery saving, she must have saved something in an emergency...", "Pela imagem extraída dos registros... Esta função salva imagens. Ela deve ter gravado algo numa emergência..."]},
+    "24": {"_quem": "", "_tipo": "301", "Params[2]": ["(Liv manipulates the glowing particles in the air into an image.)", "(Liv manipula as partículas luminosas no ar para formar uma imagem.)"]},
+    "25": {"_quem": "", "_tipo": "301", "Params[2]": ["(In the image, a purplish fluid-like something is attached to Kamui's weapon and his left shoulder.)", "(Na imagem, algo semelhante a um fluido arroxeado está preso à arma e ao ombro esquerdo de Kamui.)"]},
+    "28": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Kamui must have left us for this...", "Kamui deve ter nos deixado por causa disso..."]},
+    "31": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Looks like he succeeded.", "Parece que ele conseguiu."]},
+    "34": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["No, he's still on the move. If this is the \"last resort,\" then he'll already have returned to you.", "Não, ele continua em movimento. Se este fosse o último recurso, já teria voltado para vocês."]},
+    "35": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Wait! Lucia!", "Espere! Lucia!"]},
+    "38": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'll try, there's no other way.", "Vou tentar. Não há outro jeito."]},
+    "42": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["...Commandant, is that you?", "...Comandante, é você?"]}
+  }
+}

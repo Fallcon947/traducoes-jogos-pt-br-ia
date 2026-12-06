@@ -1,0 +1,11 @@
+{
+  "prefab:resource/matrix/52296dd82c0cec99.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdfightsettlewin.prefab",
+    "-6716076096240120245": {"m_Text": ["Amount: 26894", "Valor: 26894"]},
+    "-5927471082698378291": {"m_Text": ["Back", "Voltar"]},
+    "30418585839126420": {"m_Text": ["Level", "Nível"]},
+    "1442007486522924999": {"m_Text": ["Forced crack succeeded", "Crack forçado bem-sucedido"]},
+    "3137192302073750569": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
+    "5030048696760629098": {"m_Text": ["Commandant EXP", "Comandante EXP"]}
+  }
+}

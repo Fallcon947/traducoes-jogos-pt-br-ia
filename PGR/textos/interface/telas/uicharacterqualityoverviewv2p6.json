@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/c66bfef8a70e6819.uab": {
+    "_nome": "assets/product/ui/prefab/uicharacterqualityoverviewv2p6.prefab",
+    "-7534756499795171824": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-7365698601816902640": {"m_Text": ["Check", "Verifique"]},
+    "-6156035822158563585": {"m_Text": ["CRIT", "CRÍTICO"]},
+    "-5876854886476852780": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-5843916392907358199": {"m_Text": ["Growth", "Crescimento"]},
+    "-5301358676095528878": {"m_Text": ["Current", "Atual"]},
+    "-4925861110449330882": {"m_Text": ["Stats Growth", "Crescimento das estatísticas"]},
+    "-3792804059491338136": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-3169525893729064475": {"m_Text": ["Stats Growth", "Crescimento das estatísticas"]},
+    "-2890831522257995211": {"m_Text": ["Check", "Verifique"]},
+    "-2468676380962889217": {"m_Text": ["Check", "Verifique"]},
+    "-2375383319073771797": {"m_Text": ["ATK", "ATQ"]},
+    "-1280274831991469786": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "-860085845559290909": {"m_Text": ["Evolution Overview", "Visão geral da evolução"]},
+    "287507207094261110": {"m_Text": ["Skill Description", "Descrição da habilidade"]},
+    "288449798551646363": {"m_Text": ["Phase Bonus", "Bônus de Fase"]},
+    "2163300858391497740": {"m_Text": ["Stats Growth", "Crescimento das estatísticas"]},
+    "3009600718538668498": {"m_Text": ["Skill Growth", "Crescimento de habilidades"]},
+    "4364026861700926798": {"m_Text": ["Growth", "Crescimento"]},
+    "7078515621373519048": {"m_Text": ["Skill Growth", "Crescimento de habilidades"]},
+    "7696336747814186076": {"m_Text": ["Stats", "Estatísticas"]},
+    "7762392061874842138": {"m_Text": ["Skill Growth", "Crescimento de habilidades"]},
+    "7864732699619685523": {"m_Text": ["Unlock", "Desbloquear"]},
+    "8283353309185869785": {"m_Text": ["Check", "Verifique"]},
+    "8293645028146453244": {"m_Text": ["Stats", "Estatísticas"]},
+    "9092117032854926590": {"m_Text": ["Phase Bonus", "Bônus de Fase"]}
+  }
+}

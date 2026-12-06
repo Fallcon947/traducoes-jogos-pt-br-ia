@@ -1,0 +1,12 @@
+{
+  "prefab:resource/matrix/8fea633e4db15293.uab": {
+    "_nome": "assets/product/ui/prefab/uidormnotification.prefab",
+    "-4388542150244420245": {"m_Text": ["Quick Craft", "Artesanato Rápido"]},
+    "-2157731003967848942": {"m_Text": ["Quick Craft", "Artesanato Rápido"]},
+    "-97300359806550312": {"m_Text": ["Save Directly", "Salvar diretamente"]},
+    "719741253861401349": {"m_Text": ["Replace All and the template decoration in the Dormitory will be lost. Save the decoration to Favorite Templates?", "Substitua Tudo e a decoração do modelo no Dormitório será perdida. Salvar a decoração em Modelos Favoritos?"]},
+    "1279854562607192626": {"m_Text": ["Set Production Date", "Definir data de produção"]},
+    "2200474360887013455": {"m_Text": ["Quick Place Template", "Modelo de local rápido"]},
+    "6470706943832972253": {"m_Text": ["Save Directly", "Salvar diretamente"]}
+  }
+}

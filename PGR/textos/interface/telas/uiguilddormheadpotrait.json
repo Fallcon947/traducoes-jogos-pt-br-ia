@@ -1,0 +1,23 @@
+{
+  "prefab:resource/matrix/f12585d3ad56dc27.uab": {
+    "_nome": "assets/product/ui/prefab/uiguilddormheadpotrait.prefab",
+    "-8558957741974806422": {"m_Text": ["Gray Raven Team Captain Commemoration Portrait Gray Raven", "Gray Raven Retrato de comemoração do capitão da equipe Gray Raven"]},
+    "-5287873997489030896": {"m_Text": ["Unlock", "Desbloquear"]},
+    "-4994408670473816424": {"m_Text": ["In Use\n", "Em uso\n"]},
+    "-2739465182274451259": {"m_Text": ["Cancel", "Cancelar"]},
+    "-1333018415544967519": {"m_Text": ["Unlock", "Desbloquear"]},
+    "-1092229813467632801": {"m_Text": ["Lucia: Lotus", "Lucia: Lótus"]},
+    "875869371739732948": {"m_Text": ["Gray Raven Team Captain Commemoration Portrait", "Gray Raven Retrato de comemoração do capitão da equipe"]},
+    "1116930056545179733": {"m_Text": ["A gilded portrait custom-made by the WGAA. \"Lord Shark-speare is so cool! Yet another day in awe of the power of Shark-speare!\" — A heartfelt endorsement from a certain Construct.", "Um retrato dourado feito sob medida pela WGAA. \"Lord Shark-speare é tão legal! Mais um dia de admiração pelo poder do Shark-speare!\" — Um endosso sincero de um certo Constructo."]},
+    "2209169957333477841": {"m_Text": ["Unobtained", "Não obtido"]},
+    "2746582502938860413": {"m_Text": ["Swap", "Trocar"]},
+    "5914975473755819726": {"m_Text": ["Select Portrait", "Selecione Retrato"]},
+    "7171042577138515185": {"m_Text": ["Unlock", "Desbloquear"]},
+    "7299867712987022960": {"m_Text": ["Unlock Requirements", "Requisitos para desbloquear"]},
+    "8420251488020977199": {"m_Text": ["Select Portrait", "Selecione Retrato"]},
+    "8919488607520720410": {"m_Text": ["Cancel", "Cancelar"]},
+    "8941562487289416836": {"m_Text": ["Swap", "Trocar"]},
+    "9013775903768100504": {"m_Text": ["Unlock", "Desbloquear"]},
+    "9056141112389114371": {"m_Text": ["In Use", "Em uso"]}
+  }
+}

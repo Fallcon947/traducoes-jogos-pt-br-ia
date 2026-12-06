@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/977245784a40151a.uab": {
+    "_nome": "assets/product/ui/prefab/uiguildwelcomeword.prefab",
+    "-7026562242370591326": {"m_Text": ["Tap to customize the welcome message", "Toque para personalizar a mensagem de boas-vindas"]},
+    "-6675860110553518986": {"m_Text": ["Customize the welcome message", "Personalize a mensagem de boas-vindas"]},
+    "-5644960528182075383": {"m_Text": ["Tap to customize the welcome message", "Toque para personalizar a mensagem de boas-vindas"]},
+    "-193304407630233681": {"m_Text": ["Confirm", "Confirmar"]},
+    "948224861750890297": {"m_Text": ["Tap to customize the welcome message", "Toque para personalizar a mensagem de boas-vindas"]},
+    "3843595623324884012": {"m_Text": ["Cancel", "Cancelar"]},
+    "3892416771423243412": {"m_Text": ["Confirm", "Confirmar"]},
+    "6466511074609083693": {"m_Text": ["Tap to customize the welcome message", "Toque para personalizar a mensagem de boas-vindas"]},
+    "7382531649338921809": {"m_Text": ["Cancel", "Cancelar"]},
+    "8449451481998904127": {"m_Text": ["Disable Channel Chat", "Desativar bate-papo do canal"]}
+  }
+}

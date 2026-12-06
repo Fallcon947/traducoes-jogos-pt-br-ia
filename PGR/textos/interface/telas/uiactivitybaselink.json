@@ -1,0 +1,26 @@
+{
+  "prefab:resource/matrix/a52f09f17250458f.uab": {
+    "_nome": "assets/product/ui/prefab/uiactivitybaselink.prefab",
+    "-8740035984699943066": {"m_Text": ["Punishing: Gray Raven Official Twitter", "Twitter oficial de Punishing: Gray Raven"]},
+    "-5784641143254328111": {"m_Text": ["Clear Reward", "Recompensa de conclusão"]},
+    "-4948073081521755256": {"m_Text": ["Match Teams", "Formar equipes"]},
+    "-4467350889602383235": {"m_Text": ["Requirement: Level             ", "Requisito: Nível             "]},
+    "-3696402225992921173": {"m_Text": ["1-7 Dark Forest", "1-7 Floresta Sombria"]},
+    "-3546158344712048842": {"m_Text": ["CREATE ROOM", "CRIAR SALA"]},
+    "-2650394048237865490": {"m_Text": ["Create Room", "Criar sala"]},
+    "-2506130580115825946": {"m_Text": ["CREATE ROOM", "CRIAR SALA"]},
+    "-1792994490924315886": {"m_Text": ["Battery Usage", "Uso da bateria"]},
+    "-1019511151212520551": {"m_Text": ["1st Clear", "1ª conclusão"]},
+    "-529759618273350914": {"m_Text": ["Close", "Fechar"]},
+    "893441094902117433": {"m_Text": ["Formation Tips", "Dicas de formação"]},
+    "896623404593591193": {"m_Text": ["Button", null]},
+    "1453321254335239466": {"m_Text": ["Notice Info", "Info do aviso"]},
+    "1900386418722413721": {"m_Text": ["Fire Damage Character", "Personagem de dano de Fogo"]},
+    "2426192690532673363": {"m_Text": ["Drops", "Drops"]},
+    "4103889735272877366": {"m_Text": ["Create Room", "Criar sala"]},
+    "6874491915111692714": {"m_Text": ["Advance", "Avançar"]},
+    "7989201914105554518": {"m_Text": ["Attempts", "Tentativas"]},
+    "8521406190368878051": {"m_Text": ["Minimum Members", "Mínimo de membros"]},
+    "8775786002542528165": {"m_Text": ["Close", "Fechar"]}
+  }
+}

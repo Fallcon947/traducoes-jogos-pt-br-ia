@@ -1,0 +1,18 @@
+{
+  "prefab:resource/matrix/1ea13c2294dea7ba.uab": {
+    "_nome": "assets/product/ui/prefab/uicharactertowerphotograph.prefab",
+    "-8472245346331899267": {"m_Text": ["Main", "Início"]},
+    "-7760231950742728982": {"m_Text": ["Main", "Início"]},
+    "-7727292657919225439": {"m_Text": ["Main", "Início"]},
+    "-7502311265290653653": {"m_Text": ["Back", "Voltar"]},
+    "-7488058573889257369": {"m_Text": ["Back", "Voltar"]},
+    "-5834695270827739601": {"m_Text": ["Extended Standby Action", "Ação de espera estendida"]},
+    "-5411301910586012303": {"m_Text": ["Back", "Voltar"]},
+    "-5338845044861132789": {"m_Text": ["Back", "Voltar"]},
+    "-3793934320029995405": {"m_Text": ["Back", "Voltar"]},
+    "2117019664729575641": {"m_Text": ["Main", "Início"]},
+    "5258185123504192768": {"m_Text": ["Back", "Voltar"]},
+    "6847954873395825138": {"m_Text": ["Main", "Início"]},
+    "7243032511099185520": {"m_Text": ["Main", "Início"]}
+  }
+}

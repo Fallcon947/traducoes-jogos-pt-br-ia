@@ -1,0 +1,31 @@
+{
+  "prefab:resource/matrix/3d3d7df8a34ceb85.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenechoactivity/fubenechoactivity02.prefab",
+    "-8497960301393262238": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "-6648721710748433050": {"m_Text": ["Claim", "Resgatar"]},
+    "-6349029194515135484": {"m_Text": ["Challenge Mode", "Modo desafio"]},
+    "-6087752529065417657": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "-5052955816221248323": {"m_Text": ["Acquirement", "Aquisição"]},
+    "-4949668221694072700": {"m_Text": ["Claimed", "Resgatado"]},
+    "-317076692720611501": {"m_Text": ["Claim", "Resgatar"]},
+    "-137162488015023216": {"m_Text": ["Claimed", "Resgatado"]},
+    "3781381214189419192": {"m_Text": ["Obtain after capturing all Strongholds", "Obtida após capturar todas as Fortalezas"]},
+    "4275124596386669422": {"m_Text": ["Claim", "Resgatar"]},
+    "5368287316286043662": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "5433136732862458737": {"m_Text": ["Claim", "Resgatar"]},
+    "7922814882983454151": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]}
+  },
+  "prefab:resource/matrix/a506d4c040049a58.uab": {
+    "_nome": "assets/product/ui/componentprefab/fubenechoactivity/fubenechoactivity01.prefab",
+    "-9190291540150699140": {"m_Text": ["Claim", "Resgatar"]},
+    "-5427045700340093232": {"m_Text": ["Claimed", "Resgatado"]},
+    "-5359584820982042134": {"m_Text": ["Challenge Goal", "Objetivo do desafio"]},
+    "-4266994729088250817": {"m_Text": ["Claim", "Resgatar"]},
+    "-2787454991567017931": {"m_Text": ["Clear 1-1 on Hard Difficulty", "Conclua 1-1 na dificuldade Difícil"]},
+    "-2085308986138632303": {"m_Text": ["Teaching Mode", "Modo de ensino"]},
+    "447220008755061389": {"m_Text": ["Claim", "Resgatar"]},
+    "4712694513097842875": {"m_Text": ["Reward Requirements", "Requisitos de recompensa"]},
+    "6402614630482456450": {"m_Text": ["Claim", "Resgatar"]},
+    "8438537258594130955": {"m_Text": ["Acquirement", "Aquisição"]}
+  }
+}

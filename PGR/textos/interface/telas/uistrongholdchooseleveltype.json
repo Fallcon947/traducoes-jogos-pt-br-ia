@@ -1,0 +1,17 @@
+{
+  "prefab:resource/matrix/072a7b20d159a6ee.uab": {
+    "_nome": "assets/product/ui/prefab/uistrongholdchooseleveltype.prefab",
+    "-9220708564405089069": {"m_Text": ["Stable Zone (less difficult with fewer rewards)", "Zona Estável (menos difícil com menos recompensas)"]},
+    "-7483461219517700926": {"m_Text": ["High-pressure Zone (more difficult with better rewards)", "Zona de alta pressão (mais difícil com melhores recompensas)"]},
+    "-5647183345807822876": {"m_Text": ["Stable Zone (less difficult with fewer rewards)", "Zona Estável (menos difícil com menos recompensas)"]},
+    "-5100728881077950324": {"m_Text": ["Confirm", "Confirmar"]},
+    "-4562404805841530302": {"m_Text": ["You are not allowed to change your selection during this round.", "Você não tem permissão para alterar sua seleção durante esta rodada."]},
+    "-4141544631628265246": {"m_Text": ["Confirm", "Confirmar"]},
+    "532467876809570457": {"m_Text": ["Select a difficulty for this round.", "Selecione uma dificuldade para esta rodada."]},
+    "4549385026898907568": {"m_Text": ["High-pressure Zone (more difficult with better rewards)", "Zona de alta pressão (mais difícil com melhores recompensas)"]},
+    "5529664278573758147": {"m_Text": ["Cancel", "Cancelar"]},
+    "5801685504352043890": {"m_Text": ["Stable Zone (less difficult with fewer rewards)", "Zona Estável (menos difícil com menos recompensas)"]},
+    "6634276340035584491": {"m_Text": ["Cancel", "Cancelar"]},
+    "7782803676260594616": {"m_Text": ["High-pressure Zone (more difficult with better rewards)", "Zona de alta pressão (mais difícil com melhores recompensas)"]}
+  }
+}

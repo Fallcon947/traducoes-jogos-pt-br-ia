@@ -1,0 +1,25 @@
+{
+  "prefab:resource/matrix/aa0adea5a8c52f7e.uab": {
+    "_nome": "assets/product/ui/prefab/uipracticesingledetail.prefab",
+    "-8913327607832337219": {"m_Text": ["Combat Notice", "Aviso de Combate"]},
+    "-8816543799628090587": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-6105838306343932857": {"m_Text": ["Extra Hard", "Muito difícil"]},
+    "-5632743487515446617": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "-4697965059878520724": {"m_Text": ["Unlimited", "Ilimitado"]},
+    "-4454560343510527147": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "-4425798976429917513": {"m_Text": ["Drops", "Gotas"]},
+    "-3377103629295406430": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "-979000272016391535": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "-52111857008734384": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
+    "297970860084142320": {"m_Text": ["Extra Hard", "Muito difícil"]},
+    "440727992719940913": {"m_Text": ["(Attempts: ", "(Tentativas: "]},
+    "5766791885935972387": {"m_Text": ["Clear 1-3 Hard without any Potions", "Conclua 1-3 Difícil sem Poções"]},
+    "6171485935550078967": {"m_Text": ["1-1 Gray Raven", "1-1 Gray Raven"]},
+    "6296456318563230033": {"m_Text": ["(Attempts: ", "(Tentativas: "]},
+    "6509886391263084782": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "7238508116943336665": {"m_Text": ["Battle Preparations", "Preparativos"]},
+    "7769653510590333634": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
+    "8013689841131535734": {"m_Text": ["Extra Hard", "Muito difícil"]},
+    "8752178928580973155": {"m_Text": ["Cost", "Custo"]}
+  }
+}

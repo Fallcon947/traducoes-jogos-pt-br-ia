@@ -1,0 +1,27 @@
+{
+  "prefab:resource/matrix/08bf2e3d2ad81987.uab": {
+    "_nome": "assets/product/ui/componentprefab/partnerteaching/mateachingchapter.prefab",
+    "-7196848257911943697": {"m_Text": ["Stage Progress", "Progresso da etapa"]},
+    "-3916259138102030099": {"m_Text": ["CUB Toniris", "CUB Toniris"]}
+  },
+  "prefab:resource/matrix/170958e3ab965ddb.uab": {
+    "_nome": "assets/product/ui/componentprefab/partnerteaching/huteachingchapter.prefab",
+    "-8910238019955038668": {"m_Text": ["Stage Progress", "Progresso da etapa"]},
+    "2331284963612298390": {"m_Text": ["CUB Jet Jaeger", "CUB Jet Jaeger"]}
+  },
+  "prefab:resource/matrix/6507d9fd5fa77f82.uab": {
+    "_nome": "assets/product/ui/componentprefab/partnerteaching/maoteachingchapter.prefab",
+    "641837662539398722": {"m_Text": ["CUB Toniris", "CUB Toniris"]},
+    "1937659438593963289": {"m_Text": ["Stage Progress", "Progresso da etapa"]}
+  },
+  "prefab:resource/matrix/6696c0db5ebf535e.uab": {
+    "_nome": "assets/product/ui/componentprefab/partnerteaching/heteachingchapter.prefab",
+    "-2037192190245570101": {"m_Text": ["Adaptation Fitting - Toniris", "Adaptação - Toniris"]},
+    "7191912938065629016": {"m_Text": ["Stage Progress", "Progresso da etapa"]}
+  },
+  "prefab:resource/matrix/c48cc904e05ab55e.uab": {
+    "_nome": "assets/product/ui/componentprefab/partnerteaching/tuteachingchapter.prefab",
+    "4891432775693857788": {"m_Text": ["CUB Toniris", "CUB Toniris"]},
+    "8810229832883247506": {"m_Text": ["Stage Progress", "Progresso da etapa"]}
+  }
+}

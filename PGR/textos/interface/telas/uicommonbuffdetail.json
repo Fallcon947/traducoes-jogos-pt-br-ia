@@ -1,0 +1,9 @@
+{
+  "prefab:resource/matrix/da4e1fdd571b9aea.uab": {
+    "_nome": "assets/product/ui/prefab/uicommonbuffdetail.prefab",
+    "-2529579689018666258": {"m_Text": ["Affix Description", "Descrição do afixo"]},
+    "-1392624363948203006": {"m_Text": ["Affix Name", "Nome do Afixo"]},
+    "4145193196556067667": {"m_Text": ["Affix Details", "Detalhes do Afixo"]},
+    "6617593456549137642": {"m_Text": ["Affix Effect Description 30 Charas", "Descrição do efeito de afixo 30 charas"]}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "prefab:resource/matrix/4e569dc2c5b8d537.uab": {
+    "_nome": "assets/product/ui/prefab/uiarchiveweaponscollection.prefab",
+    "-8147850198170946593": {"m_Text": ["Tap to Play [Sea of Arms]", "Toque para jogar [Sea of Arms]"]},
+    "-995462202776815689": {"m_Text": ["Basic Bladecaller", "Invocador de Lâminas Básico"]},
+    "-582918726785554675": {"m_Text": ["Tap to Play [Sea of Arms]", "Toque para jogar [Sea of Arms]"]},
+    "-373461347263734668": {"m_Text": ["Collection Progress", "Progresso da coleção"]},
+    "4040134126598526": {"m_Text": ["Tap to Play [Sea of Arms]", "Toque para jogar [Sea of Arms]"]},
+    "3726718146542754870": {"m_Text": ["Collect Katana", "Colete Katana"]},
+    "4662946074975242777": {"m_Text": ["Basic Bladecaller", "Invocador de Lâminas Básico"]},
+    "5379138143507155257": {"m_Text": ["Collect Katana", "Colete Katana"]},
+    "6658478512370215891": {"m_Text": ["Basic Bladecaller", "Invocador de Lâminas Básico"]},
+    "8789571616519265886": {"m_Text": ["Collect Katana", "Colete Katana"]}
+  }
+}
