@@ -8,12 +8,12 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## Resumo
 
-**97,7% traduzido**: 765.499 de 783.334 textos (17.835 pendentes). Arquivos: 1259 de 1263 completos; faltam 4 (4 🔄 parciais e 0 ⬜ não iniciados).
+**98,1% traduzido**: 768.139 de 783.334 textos (15.195 pendentes). Arquivos: 1259 de 1263 completos; faltam 4 (4 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | arquivo | 100,0% | 9.049 / 9.049 | 0 | 1 / 0 / 0 | 0 |
-| combate | 73,9% | 16.654 / 22.542 | 5.888 | 0 / 1 / 0 | 1 |
+| combate | 85,6% | 19.294 / 22.542 | 3.248 | 0 / 1 / 0 | 1 |
 | historia/01 Historia principal | 100,0% | 147.231 / 147.231 | 0 | 45 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
 | historia/03 Floating Record | 100,0% | 68.678 / 68.678 | 0 | 17 / 0 / 0 | 0 |
@@ -50,13 +50,13 @@ Todos os 1 arquivos completos.
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `combate/fight.json` | 73,9% | 5.888 | 22.542 |
+| 🔄 | `combate/fight.json` | 85,6% | 3.248 | 22.542 |
 
 <details><summary><code>combate/fight.json</code>: 1 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `fighttips.tab.bytes` | 39,8% | 5.888 | 9.784 |
+| 🔄 | `fighttips.tab.bytes` | 66,8% | 3.248 | 9.784 |
 
 </details>
 
