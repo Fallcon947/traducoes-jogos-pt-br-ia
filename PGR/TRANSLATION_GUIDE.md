@@ -409,29 +409,61 @@ Antes de começar, leia as seções 1 (regras), 2 (glossário), 4 (vozes), 5 (ma
 
 **Ambiente**
 
-- Python 3.14 do venv da raiz (veja `../AGENTS.md`, seção Python), com `PYTHONIOENCODING=utf-8`; rode tudo a partir de `PGR/`.
-- Não rode o jogo, não leia a memória dele e não use serviços externos de tradução.
-- Só crie ou edite os `traducao/lotes/L####_pt.json` dos seus lotes. Não edite `textos/` à mão enquanto houver lotes abertos.
-- Não crie scripts nem listas no repositório: `lotes.py` (`novo`, `revisar`, `ver`, `importar`) e `qa.py` cobrem o fluxo (`../AGENTS.md`, "use as ferramentas").
-- Grave o `_pt.json` com a ferramenta de escrita de arquivos, nunca pelo terminal (argumento, pipe, `echo`): o PowerShell troca acentos por `?`. O `importar` recusa lotes com texto corrompido.
+- Python 3.14 do venv da raiz (`../AGENTS.md`, seção Python), com `PYTHONIOENCODING=utf-8`; rode tudo a partir de `PGR/`.
+- Não rode o jogo, não leia a memória dele e nunca mande textos para serviços externos de tradução.
+- Só crie ou edite os `traducao/lotes/L####_pt.json` dos seus lotes. Não grave em `textos/` por fora do `lotes.py`
+  enquanto houver lotes abertos; uma correção pontual pode ser feita editando a linha (só o PT) com a ferramenta
+  de edição de arquivos.
+- Não crie scripts nem listas no repositório: `lotes.py` e `qa.py` cobrem o fluxo (`../AGENTS.md`, "use as
+  ferramentas").
+- Grave o `_pt.json` com a ferramenta de escrita de arquivos, nunca pelo terminal (argumento, pipe, `echo`): o
+  PowerShell troca acentos por `?`. O `importar` recusa lotes com texto corrompido.
 
-**Passos** (repita até cobrir sua parte)
+**Passos** (repita do 2 ao 6 até cobrir sua parte)
 
-1. Tire um lote de pendências da pasta que lhe foi dada: `python extrator/lotes.py novo 120 itens/`.
-   - A saída traz o nome do lote (`L0001`), `#glossário` (termos presentes), `## arquivo | tabela` e linhas `id|quem fala ou coluna|EN`.
+1. `python extrator/lotes.py resumo`: traduzidos e pendentes por pasta.
+2. `python extrator/lotes.py novo 120 <pasta>`: próximo lote, da pasta que lhe foi dada (ex.: `itens/`). Sem prefixo,
+   segue a ordem dos arquivos de `textos/`.
+   - A saída traz o nome do lote (`L0001`), `#glossário` (termos presentes), `## arquivo | tabela` e linhas
+     `id|quem fala ou coluna|EN`.
    - O que a memória de tradução já resolve não aparece (fica gravado no próprio lote).
-2. Traduza **todas** as linhas listadas e grave `traducao/lotes/L0001_pt.json` com o objeto `{"id": "tradução", ...}` (JSON válido; o `\n` literal do jogo vira `\\n`).
-3. QA do lote: `python extrator/qa.py --lote L0001`. Grava `traducao/qa.json` e imprime contagens; leia só as linhas sinalizadas e corrija o que for erro de verdade.
-4. Importe: `python extrator/lotes.py importar L0001`.
-5. Repita. `python extrator/lotes.py resumo` mostra quanto falta em cada pasta.
-6. Ao terminar a sessão, `python extrator/lotes.py estado` atualiza o `STATUS.md` e o bloco "Progresso" do `ROADMAP.md`.
+3. Traduza **todas** as linhas listadas e grave `traducao/lotes/L0001_pt.json` = `{"id": "tradução", ...}` (JSON
+   válido; o `\n` literal do jogo vira `\\n`).
+4. `python extrator/qa.py --lote L0001`: grava `traducao/qa.json` e imprime as contagens. Leia só as linhas
+   sinalizadas e corrija o que for erro de verdade.
+5. `python extrator/lotes.py importar L0001`: grava o PT em `textos/`, só onde o EN ainda confere, e apaga o lote.
+6. Volte ao passo 2.
+7. Ao fim da sessão, `python extrator/qa.py`: auditoria geral (todos os tipos, mais os
+   arquivos soltos). Leva minutos: rode em segundo plano.
+8. `python extrator/lotes.py estado`: regrava `STATUS.md` (mapa por arquivo, ✅ 🔄 ⬜ e %), o bloco "Progresso"
+   do `ROADMAP.md`, a % nos READMEs e a seção 2 deste guia. Commite os arquivos alterados.
 
-Para corrigir textos já traduzidos: `python extrator/qa.py`, depois `python extrator/lotes.py revisar 100 --qa <tipo>` (ex.: `acento`, `misto`) ou `revisar 100 <prefixo> --busca REGEX` (para acentos, acrescente `--sugerir`). O lote mostra o EN e o PT atual; grave no `_pt.json` só os ids que mudam e siga os passos 3 e 4. Para só consultar: `python extrator/lotes.py ver <prefixo> --busca REGEX`.
+**Corrigir o que já foi traduzido**
 
-Use um modelo forte para falas da história e um menor para erros, rótulos e itens.
+- `python extrator/lotes.py revisar 100 --qa <tipo>` (ex.: `acento`, `misto`, `tags`, `comandante`, `glossario`, `variante`): lote com o EN e o PT atual dos textos
+  sinalizados no último `qa.py`. Grave no `_pt.json` só os ids que mudam e siga os passos 4 e 5.
+- `python extrator/lotes.py revisar 50 historia/ --busca REGEX`: o mesmo, por busca no EN ou no PT.
+- Acentos corrompidos: `revisar 100 --qa acento --sugerir` já grava no `_pt.json` o que a ferramenta resolveu;
+  confira e corrija à mão só o que ela listar.
+- Termos do glossário: depois de mudar o `glossario.json` (seção 2.4), `revisar 100 --qa glossario` e `--qa variante`.
+- `python extrator/lotes.py ver <prefixo ou chave> [--pendentes|--traduzidos] [--busca REGEX]`: só consulta
+  (contexto, um termo, uma área).
+- Falas da história com o contexto da cena: revisão por contexto (seção 11), que grava em
+  `contexto/por_linha/` e entra com `lotes.py importar-por-linha`.
 
-**Relatório final**, em poucas linhas: lotes feitos; quantos itens você traduziu e quantos a memória resolveu; problemas que não conseguiu resolver.
+**Montar e publicar** (quem coordena)
 
+1. `python extrator/aplicar.py "<pasta do jogo>"` (simulação) e depois com `--gravar`: monta `payload/` e
+   `manifest.json` e grava `jogo` em `traducao.json`. Só os bundles que mudaram são remontados; a primeira vez
+   (ou `--tudo`) leva uns 30 min: rode em segundo plano.
+2. Confira `traducao.json` (a versão da tradução muda à mão).
+
+Depois, publique conforme `../AGENTS.md`, seção Release (`release.py pacote` e `publicar`, catálogo assinado).
+
+**Modelo**: use um modelo forte para falas da história e um menor para interface, rótulos e itens.
+
+**Relatório final**, em poucas linhas: lotes feitos; quantos itens você traduziu e quantos a memória resolveu;
+problemas que não conseguiu resolver.
 
 ---
 

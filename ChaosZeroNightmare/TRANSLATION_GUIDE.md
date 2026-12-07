@@ -506,6 +506,9 @@ vêm das biografias do jogo; complete conforme a tradução avançar.
 | Yuki | brincalhona, provocadora |
 | Beryl | tenta soar adulta e militar; escapa o lado infantil |
 | Asteria | o inglês usa "they": formas neutras |
+| Orlea | sonolenta; enigmática nas profecias, brincalhona com quem conhece |
+| Parthena | direta e pragmática; exige resultados e reconhecimento |
+| Wilhelmina | formal e disciplinada no trabalho; cordial com pessoas conhecidas |
 
 
 ---
@@ -587,33 +590,63 @@ glossario`.
 
 ## 10. Fluxo de trabalho: tradução por lotes
 
-Comandos a partir de `ChaosZeroNightmare/`, com o Python do projeto (`python`, 3.14):
+Antes de começar, leia as seções 1 (regras), 2 (glossário), 4 (vozes), 5 (marcações) e 7 (interface).
+
+**Ambiente**
+
+- Python 3.14 do venv da raiz (`../AGENTS.md`, seção Python), com `PYTHONIOENCODING=utf-8`; rode tudo a partir de `ChaosZeroNightmare/`.
+- Não rode o jogo, não leia a memória dele e nunca mande textos para serviços externos de tradução.
+- Só crie ou edite os `traducao/lotes/L####_pt.json` dos seus lotes. Não grave em `textos/` por fora do `lotes.py`
+  enquanto houver lotes abertos; uma correção pontual pode ser feita editando a linha (só o PT) com a ferramenta
+  de edição de arquivos.
+- Não crie scripts nem listas no repositório: `lotes.py` e `qa.py` cobrem o fluxo (`../AGENTS.md`, "use as
+  ferramentas").
+- Grave o `_pt.json` com a ferramenta de escrita de arquivos, nunca pelo terminal (argumento, pipe, `echo`): o
+  PowerShell troca acentos por `?`. O `importar` recusa lotes com texto corrompido.
+
+**Passos** (repita do 2 ao 6 até cobrir sua parte)
 
 1. `python extrator/lotes.py resumo`: traduzidos e pendentes por pasta (`--arquivos` detalha por arquivo).
-2. `python extrator/lotes.py novo 300 [prefixo]`: próximo lote. Sem prefixo, segue a prioridade:
-   interface (`ui_*` primeiro), história principal, outras histórias, cenas, tabelas.
-   Traduza para `traducao/lotes/L0001_pt.json` = `{id: PT}`, gravado com a ferramenta de escrita de arquivos
-   (nunca pelo terminal: o PowerShell troca acentos por `?`).
-3. `python extrator/qa.py --lote L0001`: revise o que for sinalizado (`traducao/qa.json`).
-4. `python extrator/lotes.py importar L0001`: grava o PT em `textos/`. Recusa o lote se algum PT vier corrompido.
-5. `python extrator/qa.py`: auditoria geral, espaço do `text.db`, formato de `textos/` e arquivos soltos.
-6. `python extrator/lotes.py estado`: regrava `STATUS.md` (mapa por arquivo, ✅ 🔄 ⬜ e %) e o bloco
-   "Progresso" do `ROADMAP.md`. Rode ao fim de cada sessão de lotes.
-7. `python extrator/montar.py "<pasta do jogo>"`: gera o pacote; atualize o SHA no launcher e recompile.
+2. `python extrator/lotes.py novo 300 [prefixo]`: próximo lote. Sem prefixo, segue a prioridade: interface (`ui_*`
+   primeiro), história principal, outras histórias, cenas, tabelas. Os textos legados (`legado/`) ficam de fora.
+   - A saída traz o nome do lote (`L0001`), `#glossário` (termos presentes), `## arquivo` e linhas
+     `id|quem fala ou chave|EN` (com «antes: …» nas falas curtas).
+   - O que a memória de tradução já resolve não aparece (fica gravado no próprio lote).
+3. Traduza **todas** as linhas listadas e grave `traducao/lotes/L0001_pt.json` = `{"id": "tradução", ...}` (JSON
+   válido; o `\n` literal do jogo vira `\\n`).
+4. `python extrator/qa.py --lote L0001`: grava `traducao/qa.json` e imprime as contagens. Leia só as linhas
+   sinalizadas e corrija o que for erro de verdade.
+5. `python extrator/lotes.py importar L0001`: grava o PT em `textos/`, só onde o EN ainda confere, e apaga o lote.
+6. Volte ao passo 2.
+7. Ao fim da sessão, `python extrator/qa.py`: auditoria geral (todos os tipos, mais o
+   espaço do `text.db`, o formato de `textos/` e os arquivos soltos).
+8. `python extrator/lotes.py estado`: regrava `STATUS.md` (mapa por arquivo, ✅ 🔄 ⬜ e %), o bloco "Progresso"
+   do `ROADMAP.md`, a % nos READMEs e a seção 2 deste guia. Commite os arquivos alterados.
 
-Para corrigir o que já foi traduzido:
+**Corrigir o que já foi traduzido**
 
-- `python extrator/lotes.py revisar 100 --qa misto` (ou `acento`, `cifrao`, `glossario`...): lote com o EN e o PT
-  atual dos textos sinalizados no último `qa.py`. Grave no `_pt.json` só os ids que mudam e importe.
-- `python extrator/lotes.py revisar 50 interface/ --busca "Agentee"` ou `--chaves k1,k2`: o mesmo, por busca ou chave.
-- `python extrator/lotes.py ver interface/friendship --traduzidos`: só consulta (contexto, termos, uma área).
+- `python extrator/lotes.py revisar 100 --qa <tipo>` (ex.: `misto`, `acento`, `cifrao`, `glossario`, `marcas`): lote com o EN e o PT atual dos textos
+  sinalizados no último `qa.py`. Grave no `_pt.json` só os ids que mudam e siga os passos 4 e 5.
+- `python extrator/lotes.py revisar 50 interface/ --busca REGEX` (ou `--chaves k1,k2`): o mesmo, por busca no EN ou no PT.
+- Acentos corrompidos: `revisar 100 --qa acento --sugerir` já grava no `_pt.json` o que a ferramenta resolveu;
+  confira e corrija à mão só o que ela listar.
+- Termos do glossário: depois de mudar o `glossario.json` (seção 2.4), `revisar 100 --qa glossario`.
+- `python extrator/lotes.py ver <prefixo ou chave> [--pendentes|--traduzidos] [--busca REGEX]`: só consulta
+  (contexto, um termo, uma área).
 
-Não crie scripts nem listas nesta pasta para traduzir, consultar ou corrigir: os comandos acima cobrem o fluxo
-(veja `../AGENTS.md`, "use as ferramentas"). Não grave em `textos/` por fora do `lotes.py`; uma correção pontual
-pode ser feita editando a linha com a ferramenta de edição de arquivos.
+**Montar e publicar** (quem coordena)
 
-Nunca mande textos para serviços externos de tradução.
+1. `python extrator/montar.py "<pasta do jogo>"`: grava `payload/`, `manifest.json` e `pacote.json` e
+   atualiza `jogo` em `traducao.json`. Para se alguma marcação do PT diferir da do EN (`--ignorar-qa` pula a checagem).
+2. Confira `traducao.json` (a versão da tradução muda à mão) e atualize `ManifestSha256` de `Jogos.CZN` no
+   launcher com o SHA-256 impresso, se o pacote for ao lado do exe.
 
+Depois, publique conforme `../AGENTS.md`, seção Release (`release.py pacote` e `publicar`, catálogo assinado).
+
+**Modelo**: use um modelo forte para falas da história e um menor para interface, rótulos e itens.
+
+**Relatório final**, em poucas linhas: lotes feitos; quantos itens você traduziu e quantos a memória resolveu;
+problemas que não conseguiu resolver.
 
 ---
 
