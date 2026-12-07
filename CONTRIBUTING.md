@@ -16,8 +16,10 @@ Não use serviços de tradução automática (Google Tradutor, DeepL, APIs de tr
 
 ## 2. Preparar o repositório
 
+Clone o repositório principal (não é preciso fazer fork) e crie um branch para o seu trabalho:
+
 ```powershell
-git clone https://github.com/<seu-usuario>/traducoes-jogos-pt-br-ia.git
+git clone https://github.com/Fallcon947/traducoes-jogos-pt-br-ia.git
 ```
 
 ```powershell
@@ -28,7 +30,7 @@ cd traducoes-jogos-pt-br-ia
 git switch -c traducao/pgr-itens
 ```
 
-Antes, faça um fork no GitHub e use o endereço do seu fork. Dê ao branch um nome que diga o jogo e a área.
+Dê ao branch um nome que diga o jogo e a área. **Todo o trabalho entra por pull request**: nunca commite na `main` nem envie (`git push`) para ela. A `main` publica direto para os jogadores (o launcher lê o catálogo dela), e só quem mantém o projeto mexe nela.
 
 Os scripts de lotes e de QA só usam a biblioteca padrão do Python. As dependências do `requirements.txt` (`UnityPy` e outras) e as chaves do `.env` servem só para extrair textos e montar pacotes, e você não vai precisar delas.
 
@@ -75,7 +77,7 @@ As correções vão para `PGR/contexto/por_linha/` e entram com `python extrator
 
 Abra o agente na raiz do repositório e peça, por exemplo:
 
-> Leia o `PGR/TRANSLATION_GUIDE.md`. Traduza as pendências de `itens/` em lotes de 120, seguindo o fluxo da seção 10: tire o lote, traduza, rode o QA, corrija o que for sinalizado e importe. Pare quando `lotes.py resumo` mostrar `itens/` sem pendências.
+> Leia o `PGR/TRANSLATION_GUIDE.md`. Traduza as pendências de `itens/` em lotes de 120, seguindo o fluxo da seção 10: tire o lote, traduza, rode o QA, corrija o que for sinalizado e importe. Pare quando `lotes.py resumo` mostrar `itens/` sem pendências. No fim, rode `lotes.py estado`, commite no branch `traducao/pgr-itens` e abra um pull request para a `main`, sem commitar nem enviar nada para a `main`.
 
 > Leia o `ChaosZeroNightmare/TRANSLATION_GUIDE.md`. Traduza `historia/story_main_part2` em lotes de 200 com `python extrator/lotes.py`, mantendo a voz dos personagens descrita no guia. Rode o QA de cada lote antes de importar.
 
@@ -89,16 +91,35 @@ Dicas:
 
 ## 6. Mandar o pull request
 
-1. Confira se não sobrou lote aberto (`traducao/lotes/`, fora do git) nem arquivo solto: `git status` deve mostrar só `textos/` (e, na revisão de contexto, `contexto/por_linha/`).
-2. Coloque no commit **só** os textos: `textos/` e, na revisão de contexto, `contexto/por_linha/`. Descarte os arquivos que os scripts regravam, como `traducao/qa.json`:
+1. Confira o branch: `git branch --show-current` tem de mostrar o seu (ex.: `traducao/pgr-itens`), nunca `main`. Se você commitou na `main` por engano, leve o commit para um branch novo antes de enviar (`git switch -c traducao/<area>`, depois `git branch -f main origin/main`).
+2. Confira se não sobrou lote aberto (`traducao/lotes/`, fora do git) nem arquivo solto (`git status`).
+3. Coloque no commit só:
+   - `textos/` (e, na revisão de contexto, `contexto/por_linha/`);
+   - os arquivos que o `lotes.py estado` regrava: `STATUS.md`, `ROADMAP.md`, os `README.md` e a seção 2 do `TRANSLATION_GUIDE.md`.
+
+   Descarte o resto que os scripts regravam, como `traducao/qa.json`:
 
    ```powershell
    git restore PGR/traducao/qa.json
    ```
 
-3. Commite, envie o branch para o seu fork e abra o PR no repositório principal. Na descrição, diga o jogo, a área, o agente usado e quantos lotes foram feitos.
+4. Commite e envie o branch, e abra o PR para a `main`:
+
+   ```powershell
+   git push -u origin traducao/pgr-itens
+   ```
+
+   ```powershell
+   gh pr create --base main --fill
+   ```
+
+   Sem o `gh`, abra o PR pelo link que o `git push` mostra. Na descrição, diga o jogo, a área, o agente usado e quantos lotes foram feitos.
+
+5. Para corrigir o que o revisor pedir, commite no mesmo branch e envie de novo: o PR se atualiza sozinho.
 
 O PR é revisado por amostragem. Depois que ele entra, quem mantém o projeto monta o pacote, testa no jogo e publica a versão nova pelo launcher.
+
+**Para o agente:** ao terminar, ele faz o commit no branch e abre o PR, e não faz merge nem envia nada para a `main`. Diga isso no pedido se o agente costuma commitar sozinho (veja os exemplos da seção 5).
 
 ## 7. Regras que valem para todos
 
@@ -106,6 +127,7 @@ O PR é revisado por amostragem. Depois que ele entra, quem mantém o projeto mo
 - **Não instale nem execute ferramentas de terceiros** para extrair ou modificar os arquivos dos jogos.
 - **Não ponha no repositório** arquivos do jogo, chaves, caminhos da sua máquina, nomes ou e-mails.
 - **Não edite `textos/` à mão** com lotes abertos: o `importar` confere o inglês e pode recusar o que mudou.
+- **Nada vai direto para a `main`:** trabalhe num branch e mande um pull request (seção 6).
 - **Respeite as decisões dos guias** (glossário, nomes em inglês, Comandante com gênero neutro), mesmo que você prefira outra forma. Para propor uma mudança de padrão, abra uma issue.
 
 Dúvidas e sugestões: abra uma issue no repositório.
