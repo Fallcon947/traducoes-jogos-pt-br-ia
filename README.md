@@ -17,10 +17,10 @@ O launcher guarda um backup dos arquivos originais dentro da pasta do jogo. Pres
 
 | Jogo | Estado | Detalhes |
 |---|---|---|
-| Punishing: Gray Raven (Steam global) | v1.0, para o jogo 4.9.1 | `PGR/LEIA-ME.md` |
-| Chaos Zero Nightmare (STOVE) | v0.1, em desenvolvimento, ainda sem pacote | — |
+| Punishing: Gray Raven (Steam global) | v1.1, para o jogo 4.9.1 | `PGR/LEIA-ME.md` |
+| Chaos Zero Nightmare (STOVE) | v0.1, para o build 196: só a interface | `ChaosZeroNightmare/LEIA-ME.md` |
 
-A última versão de cada jogo traduzida fica em `<pasta do jogo>/traducao.json`. Launcher: v1.0.
+A última versão de cada jogo traduzida fica em `<pasta do jogo>/traducao.json`. Launcher: v1.1.
 
 ## Contribuir
 

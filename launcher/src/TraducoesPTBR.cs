@@ -733,7 +733,7 @@ public class ConsultaGitHub : WebClient {
     }
 }
 public static class Atualizacoes {
-    public const string VersaoAtual = "1.0";
+    public const string VersaoAtual = "1.1";
     public const string Repositorio = "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia";
     const string Api = "https://api.github.com/repos/Fallcon947/traducoes-jogos-pt-br-ia/releases?per_page=30";
     static readonly Regex Tag = new Regex(@"^v?(?<base>\d+\.\d+(?:\.\d+)?)(?:-beta(?:\.(?<beta>\d+))?)?$");

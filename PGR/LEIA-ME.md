@@ -1,4 +1,4 @@
-﻿# PGR PT-BR v1.0 — tradução de Punishing: Gray Raven
+﻿# PGR PT-BR v1.1 — tradução de Punishing: Gray Raven
 
 Feita para a versão 4.9.1 do jogo (Steam global). A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**. O botão **Atualizações**, na tela inicial, consulta versões novas no GitHub.
 
@@ -7,7 +7,8 @@ Feita para a versão 4.9.1 do jogo (Steam global). A tela inicial do launcher mo
 - **História:** todas as cenas (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade) e 83 vídeos com legendas.
 - **Interface:** menus, mensagens, erros do servidor e textos fixos das telas.
 - **Outros textos:** missões, conquistas, condições, eventos, resumos de capítulo, nomes e descrições de itens. Ficam no original os nomes próprios, os títulos de capítulos e eventos e os marcadores de editor ("New Text", "Placeholder text"), que o jogo substitui em tempo de execução.
-- **Ainda em inglês:** descrições de habilidades, passos dos tutoriais e dicas de combate, conteúdos de funções, lore dos itens e arquivos dos personagens.
+- **Tutoriais:** passos dos tutoriais e guias de personagem.
+- **Ainda em inglês (cerca de 2% dos textos):** parte das descrições de habilidades, das dicas de combate, da lore dos itens e dos arquivos dos personagens.
 
 ## Como instalar
 
@@ -17,6 +18,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.1, launcher v1.1):** cerca de 13 mil textos novos: tutoriais, guias de personagem e parte das habilidades (97,7% dos textos do jogo traduzidos). Acentos e marcações de cor corrigidos nesses textos. O launcher passou a restaurar o original mesmo quando o jogo atualizou um arquivo que a tradução não alterava.
 - **Dezembro de 2026 (launcher v1.0):** o pacote da tradução passou a ser baixado pelo launcher a partir de um catálogo assinado no GitHub. O ZIP do launcher ficou com menos de 1 MB.
 - **Dezembro de 2026 (v1.0):** a tradução passou a se chamar v1.0 e o launcher, v1.0. A tela inicial mostra a versão instalada de cada jogo e se a tradução é compatível com ela. O seletor de idioma e o botão da Steam saíram: **Restaurar original** volta ao jogo original.
 - **Dezembro de 2026 (launcher):** o launcher virou **Traduções PT-BR** (`TraducoesPTBR.exe`), com uma lista de jogos. Os arquivos do PGR ficam na pasta `PGR/` ao lado dele. Instalações feitas com o launcher anterior continuam reconhecidas.

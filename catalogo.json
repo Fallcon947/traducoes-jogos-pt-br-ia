@@ -4,6 +4,22 @@
   "jogos": {
     "pgr": [
       {
+        "traducao": "1.1",
+        "jogo": "4.9.1",
+        "conteudo": "História, eventos, afinidade, interface, missões e tutoriais (97,7% dos textos). 83 cenas com legendas. Parte das habilidades, dicas de combate e itens ainda em inglês.",
+        "tag": "pgr-v1.1",
+        "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/pgr-v1.1/PGR-v1.1.zip",
+        "tamanho": 609786030,
+        "sha256": "07e72a69086d3caa797016b3a81cd8574e04782988f53375ca273b3d8f47b104",
+        "manifest_sha256": "a046e7fdab5df1992d4bb77fb28b1bb598d6a72bfde27a4d9d1108c0a0f3b7e0",
+        "indices": {
+          "PGR_Data/StreamingAssets/document/matrix/index": "0dde4b32fab54bc05cfe65918caf4edf8356129485c9c13c79ffd5a62ea7d7b9",
+          "PGR_Data/StreamingAssets/document/launch/index": "7877d485921989be8143952e0f187570e53303a9a0fea5eafe4dd3eb392caace",
+          "PGR_Data/StreamingAssets/resource/matrix/InPkgIndex": "c7433829104f7fba2ed47b7ed6993edfa4b9a0f327c9cb9ea3a67ce2da65efa0",
+          "PGR_Data/StreamingAssets/resource/launch/index": "7b77f66246ff1ba1b35f2f7e84ac3ce803849b2d8392a514b43d9b0084d24c00"
+        }
+      },
+      {
         "traducao": "1.0",
         "jogo": "4.9.1",
         "conteudo": "História, extras, eventos e afinidade. 83 cenas com legendas. Revisão parcial.",
@@ -19,7 +35,20 @@
           "PGR_Data/StreamingAssets/resource/launch/index": "7b77f66246ff1ba1b35f2f7e84ac3ce803849b2d8392a514b43d9b0084d24c00"
         }
       }
+    ],
+    "czn": [
+      {
+        "traducao": "0.1",
+        "jogo": "build 196",
+        "conteudo": "Interface traduzida (menus, telas, missões, eventos e avisos). História, cartas e itens ainda em inglês.",
+        "tag": "czn-v0.1",
+        "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/czn-v0.1/ChaosZeroNightmare-v0.1.zip",
+        "tamanho": 14973279,
+        "sha256": "28b0a6e438a1b5f12a9fe26226af88709a8aaa8538a1fae029a48cbc48f64bc0",
+        "manifest_sha256": "2e956f5a98698d84c54efb2ef74d6d38e3aa37ae2aad29081573887faa057155",
+        "indices": {}
+      }
     ]
   },
-  "gerado_em": "2026-12-06T13:39:17"
+  "gerado_em": "2026-12-06T21:45:50"
 }
