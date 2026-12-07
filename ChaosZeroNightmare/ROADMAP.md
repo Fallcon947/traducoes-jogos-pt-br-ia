@@ -13,15 +13,15 @@ Os números das etapas (0 a 12) são fixos, porque outros arquivos podem se refe
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-06 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`ESTADO.md`](ESTADO.md).
+Atualizado em 2026-12-07 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`ESTADO.md`](ESTADO.md).
 
-**7,2% traduzido**: 12.676 de 175.741 textos (163.065 pendentes). Arquivos: 94 de 261 completos; faltam 167 (0 🔄 parciais e 167 ⬜ não iniciados).
+**7,2% traduzido**: 12.677 de 175.742 textos (163.065 pendentes). Arquivos: 94 de 261 completos; faltam 167 (0 🔄 parciais e 167 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
 | historia | 0,0% | 0 / 77.623 | 77.623 | 0 / 0 / 27 | 27 |
-| interface | 100,0% | 12.676 / 12.676 | 0 | 94 / 0 / 0 | 0 |
+| interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 <!-- estado:fim -->
 

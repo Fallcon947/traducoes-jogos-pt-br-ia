@@ -4,43 +4,43 @@
   {
    "path": "bin/appdata/cznlive/gameres/manifest.ssra",
    "source": "bin/appdata/cznlive/gameres/manifest.ssra",
-   "baseline_sha256": "fda09b1cea121ff764de53d11ec3f754402db2ed83679528ee24e83d291eb34c",
-   "original_sha256": "fda09b1cea121ff764de53d11ec3f754402db2ed83679528ee24e83d291eb34c",
-   "patched_sha256": "66b0709444d83e98740db77ce1726f0331ceeab0c49cf2d9f9230fbb9bf7de08",
-   "blob": "objects/66b0709444d83e98740db77ce1726f0331ceeab0c49cf2d9f9230fbb9bf7de08.ssra",
+   "baseline_sha256": "3848feb7eaf267e362ad279745f18448c5b86ab9eccd58fa5879e93e41891c10",
+   "original_sha256": "3848feb7eaf267e362ad279745f18448c5b86ab9eccd58fa5879e93e41891c10",
+   "patched_sha256": "2b8a2ff98586e7f46b530e813a29004dd722bef8bc2964325f39024893e29001",
+   "blob": "objects/2b8a2ff98586e7f46b530e813a29004dd722bef8bc2964325f39024893e29001.ssra",
    "size": 8169986
   },
   {
    "path": "bin/appdata/cznlive/gameres/manifest.ssra.etag",
    "source": "bin/appdata/cznlive/gameres/manifest.ssra.etag",
-   "baseline_sha256": "083c2eb636047b18b1307abd641eed56e624734eb10e0427fa46a70d3f4ac511",
-   "original_sha256": "083c2eb636047b18b1307abd641eed56e624734eb10e0427fa46a70d3f4ac511",
-   "patched_sha256": "2ed74c656885fdc6caeff21b7a29416b40f9f742e8a9eba4df37374a9eb6c676",
-   "blob": "objects/2ed74c656885fdc6caeff21b7a29416b40f9f742e8a9eba4df37374a9eb6c676.etag",
+   "baseline_sha256": "a29a9fdcbfa09ca1c6793b5a9e95b70f15838f33d27d6d04e2563e8cbe7786f2",
+   "original_sha256": "a29a9fdcbfa09ca1c6793b5a9e95b70f15838f33d27d6d04e2563e8cbe7786f2",
+   "patched_sha256": "d9e05be583a2cf1b4c6b2ad548f56d6ae15fb722c11c5969007f856c6b09d8a3",
+   "blob": "objects/d9e05be583a2cf1b4c6b2ad548f56d6ae15fb722c11c5969007f856c6b09d8a3.etag",
    "size": 182
   },
   {
    "path": "bin/appdata/cznlive/gameres/chunks/lang_en_b03_0.ssrc",
    "source": "bin/appdata/cznlive/gameres/chunks/lang_en_b03_0.ssrc",
-   "baseline_sha256": "459e3083391d3331b1ae541e067e7e4c4c67e1d4cdd156979e044b8ef4a25e2a",
-   "original_sha256": "459e3083391d3331b1ae541e067e7e4c4c67e1d4cdd156979e044b8ef4a25e2a",
-   "patched_sha256": "55e145ec4caf526ad5ff93c885f507915ade0d53231a151cdc26ca848ea36d2c",
+   "baseline_sha256": "eb766bbcd4ef59011e009860f15d96825c3423f225daeafc03c742716f9efdd9",
+   "original_sha256": "eb766bbcd4ef59011e009860f15d96825c3423f225daeafc03c742716f9efdd9",
+   "patched_sha256": "d48614d565ffdbbe812b470e52523694bc26485c8384971135a8ac604d81ee80",
    "blob": null,
-   "size": 16667264,
+   "size": 16668320,
    "ranges": [
     {
      "offset": 440128,
-     "size": 16227112,
-     "blob": "objects/b3b11464a7c277e94938a75d2bef5a5e2d121569a07e39b9772a83e660799195.bin",
-     "original_sha256": "b0ffe50fe085f005f89d061dc93bd8e2cad8f54ae80d91e94125024ee0a2bced",
-     "patched_sha256": "b3b11464a7c277e94938a75d2bef5a5e2d121569a07e39b9772a83e660799195"
+     "size": 16228162,
+     "blob": "objects/a2b5d89c2a13980cd372417315631a5d4411ffbbc21ff797995fe88cc723d0ce.bin",
+     "original_sha256": "9e5ee14cd142538c33f63fa829395895ec9e0bd0aea7a067bc1eaabd7ba965b8",
+     "patched_sha256": "a2b5d89c2a13980cd372417315631a5d4411ffbbc21ff797995fe88cc723d0ce"
     },
     {
-     "offset": 16667256,
+     "offset": 16668312,
      "size": 8,
-     "blob": "objects/3766237e7626dc0b920914880b41375b3b50b24f8a6a1d62d15c4fbb77a0a244.bin",
-     "original_sha256": "af76e0544a7ab89e5f074fd290b501236a0590f025c5e000ac5f235a0c8448de",
-     "patched_sha256": "3766237e7626dc0b920914880b41375b3b50b24f8a6a1d62d15c4fbb77a0a244"
+     "blob": "objects/337674446a453084631e195eb23480b6ccae376d8cfc17faf67f4f65b9aa0862.bin",
+     "original_sha256": "6de84f8e1e6015f33f196e0c40297fb8ff5391cc92acb5bca994bccbf90c1885",
+     "patched_sha256": "337674446a453084631e195eb23480b6ccae376d8cfc17faf67f4f65b9aa0862"
     }
    ]
   }

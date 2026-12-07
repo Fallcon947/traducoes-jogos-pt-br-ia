@@ -38,6 +38,17 @@
     ],
     "czn": [
       {
+        "traducao": "0.2",
+        "jogo": "build 198",
+        "conteudo": "Interface traduzida (menus, telas, missões, eventos e avisos). História, cartas e itens ainda em inglês.",
+        "tag": "czn-v0.2",
+        "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/czn-v0.2/ChaosZeroNightmare-v0.2.zip",
+        "tamanho": 14983353,
+        "sha256": "567da8d7ccb0eaf4c053df95ac2b6d7fe1f2071f742c5bbcf2fd656cff3257a5",
+        "manifest_sha256": "15dcc0fd65e3dddcb8e83f8be689226927cd18903cc2ba4993f0c6169117fb64",
+        "indices": {}
+      },
+      {
         "traducao": "0.1",
         "jogo": "build 196",
         "conteudo": "Interface traduzida (menus, telas, missões, eventos e avisos). História, cartas e itens ainda em inglês.",
@@ -50,5 +61,5 @@
       }
     ]
   },
-  "gerado_em": "2026-12-06T21:45:50"
+  "gerado_em": "2026-12-07T11:23:07"
 }

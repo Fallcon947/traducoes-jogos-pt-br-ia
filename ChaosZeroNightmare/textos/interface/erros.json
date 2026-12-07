@@ -42,5 +42,6 @@
   "err:available_after_time_adjust": ["Available after {0} seconds for time adjustment.", "Disponível após {0} segundos para ajuste de horário."],
   "err:time_error": ["Abnormal gameplay has been detected.<br>Please contact customer support.", "Foi detectado comportamento anormal no jogo.<br>Entre em contato com o atendimento ao cliente."],
   "err:midas_already_provided_unread": ["Network connection is unstable.<br>Please try your payment again.", "A conexão de rede está instável.<br>Tente fazer o pagamento novamente."],
-  "err:stove_iap_fetch_products_failed": ["Failed to load product information. Please check your network connection.", "Falha ao carregar as informações dos produtos. Verifique sua conexão de rede."]
+  "err:stove_iap_fetch_products_failed": ["Failed to load product information. Please check your network connection.", "Falha ao carregar as informações dos produtos. Verifique sua conexão de rede."],
+  "err:stove_iap_initialize_failed": ["Unable to connect. Please check your network connection and restart the game.", "Não foi possível conectar. Verifique sua conexão de rede e reinicie o jogo."]
 }

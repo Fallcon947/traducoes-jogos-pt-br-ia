@@ -64,7 +64,7 @@ public static class Jogos {
     public static readonly Jogo CZN = new Jogo {
         Id = "czn", Nome = "Chaos Zero Nightmare", Plataforma = "STOVE", Pasta = "ChaosZeroNightmare",
         Exe = @"bin\ucldr_ChaosZeroNightmare_GL_loader_x64.exe", Processo = "ucldr_ChaosZeroNightmare_GL_loader_x64",
-        PastaDados = @"bin\appdata\cznlive\gameres", ManifestSha256 = "2e956f5a98698d84c54efb2ef74d6d38e3aa37ae2aad29081573887faa057155",
+        PastaDados = @"bin\appdata\cznlive\gameres", ManifestSha256 = "15dcc0fd65e3dddcb8e83f8be689226927cd18903cc2ba4993f0c6169117fb64",
         BackupName = ".CZN_PTBR_Backup",
         Candidatos = Deteccao.CandidatosCZN, VersaoInstalada = Versoes.CZN
     };
@@ -578,7 +578,11 @@ public static class Installer {
             if (registered.TryGetValue(f.path, out b)) {
                 if (f.ranges != null || b.ranges != null) {
                     // Trechos: só reaplica sobre o mesmo original e os mesmos trechos; senão, restaurar antes.
-                    if (f.ranges == null || !SameRanges(b.ranges, f.ranges) || b.sha256 != f.baseline_sha256) throw new Exception("Esta versão do pacote grava outros trechos. Use Restaurar tudo antes de aplicar: " + f.path);
+                    if (f.ranges == null || !SameRanges(b.ranges, f.ranges) || b.sha256 != f.baseline_sha256) {
+                        // O jogo atualizou e trocou o arquivo pelo original novo que este pacote espera: o backup será refeito.
+                        if (f.ranges != null && b.existed && Hash(dst) == f.baseline_sha256) { updateNeeded = true; continue; }
+                        throw new Exception("Esta versão do pacote grava outros trechos. Use Restaurar tudo antes de aplicar: " + f.path);
+                    }
                     if (!BackupOk(Path.Combine(root, BackupName), b)) throw new Exception("Backup ausente ou corrompido: " + f.path);
                     string cur = Hash(dst);
                     if (cur != f.patched_sha256 && cur != f.baseline_sha256) throw new Exception("Arquivo instalado foi alterado. Restaure o original antes de reaplicar: " + f.path);
@@ -626,7 +630,28 @@ public static class Installer {
         foreach (var f in m.files) {
             BackupEntry previousBackup;
             if (registered.TryGetValue(f.path,out previousBackup)) {
-                if (f.ranges != null) { previousBackup.patched_sha256=f.patched_sha256; continue; }   // Verify já conferiu original e trechos
+                if (f.ranges != null) {
+                    if (previousBackup.sha256 != f.baseline_sha256 || !SameRanges(previousBackup.ranges, f.ranges)) {
+                        // O jogo trocou o arquivo pelo original novo (Verify conferiu o hash): refaz o backup dos trechos a partir dele.
+                        string arq = Safe(root, f.path);
+                        if (Hash(arq) != f.baseline_sha256) throw new Exception("Original incompatível ou já modificado: " + f.path);
+                        var novos = new List<Patch>(); var dados = new List<byte[]>();
+                        foreach (var r in f.ranges) {
+                            byte[] orig = ReadRange(arq, r.offset, r.size);
+                            if (HashBytes(orig) != r.original_sha256) throw new Exception("Trecho original diferente do esperado: " + f.path);
+                            novos.Add(new Patch { offset=r.offset, size=r.size, original_sha256=r.original_sha256, patched_sha256=r.patched_sha256 }); dados.Add(orig);
+                        }
+                        if (previousBackup.ranges != null)
+                            foreach (var r in previousBackup.ranges) { string velho = SavedRange(backupRoot, f.path, r); if (File.Exists(velho)) File.Delete(velho); }
+                        for (int i = 0; i < novos.Count; i++) {
+                            string saved = SavedRange(backupRoot, f.path, novos[i]); Directory.CreateDirectory(Path.GetDirectoryName(saved));
+                            File.WriteAllBytes(saved, dados[i]);
+                            if (Hash(saved) != novos[i].original_sha256) throw new Exception("Falha na verificação do backup.");
+                        }
+                        previousBackup.sha256 = f.baseline_sha256; previousBackup.ranges = novos; SaveJournal(root, j);
+                    }
+                    previousBackup.patched_sha256=f.patched_sha256; continue;
+                }
                 string cur = Safe(root, f.path);
                 if (previousBackup.existed && previousBackup.sha256 != f.baseline_sha256 && File.Exists(cur) && Hash(cur) == f.baseline_sha256) {
                     // O jogo substituiu o arquivo traduzido por um original novo: ele passa a ser o backup.
@@ -669,12 +694,13 @@ public static class Installer {
         }
         return Textos.Aplicado(Atual);
     }
-    // Entrada que a tradução registrou sem alterar (original = traduzido) e que o jogo atualizou depois:
-    // não há o que desfazer, e o arquivo atual (do jogo) fica como está.
+    // Arquivo que o jogo substituiu depois da instalação (não é mais o traduzido nem o original registrado):
+    // a tradução já não está nele e o backup é de uma versão antiga do jogo. Fica como está, sem restaurar.
     static bool AtualizadoPeloJogo(string root, BackupEntry b) {
-        if (!b.existed || b.ranges != null || b.sha256 != b.patched_sha256) return false;
         string dst = Safe(root, b.path);
-        return File.Exists(dst) && Hash(dst) != b.sha256;
+        if (!File.Exists(dst)) return false;
+        string atual = Hash(dst);
+        return atual != b.patched_sha256 && (!b.existed || atual != b.sha256);
     }
     static void RestoreFiles(string root, Journal j, bool protectChanges) {
         CheckJournalRoot(root,j);
@@ -733,7 +759,7 @@ public class ConsultaGitHub : WebClient {
     }
 }
 public static class Atualizacoes {
-    public const string VersaoAtual = "1.1";
+    public const string VersaoAtual = "1.2";
     public const string Repositorio = "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia";
     const string Api = "https://api.github.com/repos/Fallcon947/traducoes-jogos-pt-br-ia/releases?per_page=30";
     static readonly Regex Tag = new Regex(@"^v?(?<base>\d+\.\d+(?:\.\d+)?)(?:-beta(?:\.(?<beta>\d+))?)?$");

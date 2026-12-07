@@ -1,6 +1,6 @@
 # Estado da tradução — Chaos Zero Nightmare
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-06. Não edite à mão: rode o comando de novo depois de importar lotes.
+Gerado por `python extrator/lotes.py estado` em 2026-12-07. Não edite à mão: rode o comando de novo depois de importar lotes.
 
 Etiquetas: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. A coluna "Pendentes" conta textos sem PT.
 
@@ -8,13 +8,13 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## Resumo
 
-**7,2% traduzido**: 12.676 de 175.741 textos (163.065 pendentes). Arquivos: 94 de 261 completos; faltam 167 (0 🔄 parciais e 167 ⬜ não iniciados).
+**7,2% traduzido**: 12.677 de 175.742 textos (163.065 pendentes). Arquivos: 94 de 261 completos; faltam 167 (0 🔄 parciais e 167 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
 | historia | 0,0% | 0 / 77.623 | 77.623 | 0 / 0 / 27 | 27 |
-| interface | 100,0% | 12.676 / 12.676 | 0 | 94 / 0 / 0 | 0 |
+| interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 
 ## cenas
