@@ -10,11 +10,13 @@ Montado a partir de:
 O TV Tropes (403) e a wiki da Fandom (402) bloquearam acesso automatizado e não foram usados.
 A wiki é feita por fãs: em caso de conflito, vale o texto do jogo.
 
+Segue a estrutura padrão dos guias do projeto (`../AGENTS.md`, "Estrutura de cada jogo"): as mesmas seções, na mesma ordem, em todos os jogos.
+
 ---
 
 ## 1. Regras gerais
 
-1. **Preservar marcações exatamente**: `<color=#...>…</color>`, `<size=..>…</size>`, `\n`, `{0}`, `{1}`, `%s`, `%d`, `【kuroname】` (nome do jogador). Não pôr espaço dentro nem em volta das tags quando o original não tem (erro comum: `<size=60> para a Era de Ouro. </size>`).
+1. **Preservar marcações exatamente** (seção 5). O QA sinaliza (`tags`) o texto que perder, sobrar ou alterar uma marcação.
 2. **O Commandant tem gênero neutro.** O jogo usa `【kuroname】` e as wikis tratam o Commandant como "they". Não usar adjetivo ou particípio com gênero referido ao Commandant nem a forma "(o/a)"; reescrever a frase:
    - "you're more foolish than any human" → ✗ "você é mais tolo…" → ✓ "você tem menos juízo do que qualquer humano"
    - "Are you tired?" → ✗ "Está cansado?" → ✓ "O cansaço bateu?"
@@ -26,65 +28,194 @@ A wiki é feita por fãs: em caso de conflito, vale o texto do jogo.
 6. **Narração** (texto sem falante, entre `"` ou em itálico) em terceira pessoa, tempo verbal igual ao original (o jogo narra muito no presente).
 7. Manter o tom: reticências e travessões do original (`—`) podem virar `...` ou `—`, mas não sumir; interjeições se adaptam ("Ugh" → "Argh", "Huh?" → "Hã?").
 
+
 ---
 
-## 2. Glossário padronizado
+## 2. Glossário
 
-Escolha única por termo. Ao revisar, trocar as variantes pela forma da coluna PT-BR.
+O glossário segue o padrão comum aos jogos do projeto: as subseções 2.1 a 2.5 abaixo são geradas de
+`glossario.json` por `python extrator/lotes.py glossario` (o `estado` também roda) e não se editam à mão.
+No PGR, os nomes de personagens e de frames ficam em inglês; as regras próprias do jogo vêm depois da tabela.
 
-| Inglês | PT-BR (usar) | Variantes encontradas (corrigir) |
+<!-- glossario:inicio (gerado de glossario.json por lotes.py glossario; não edite à mão) -->
+### 2.1. Como usar
+
+- Cada termo tem uma só tradução. Use a coluna "PT-BR (usar)"; "(manter)" quer dizer que fica em inglês.
+- O lote mostra, na linha `#glossário`, os termos que aparecem nos textos dele.
+- O QA sinaliza o texto em que o termo do EN não aparece com a tradução padronizada (tipo `glossario`) e o texto
+  que usa uma das formas da coluna "Variantes (corrigir)" (`glossario` no CZN, `variante` no PGR). Para corrigir:
+  `lotes.py revisar <qtd> --qa <tipo>`.
+- Termos com * são propostas, ainda não aprovadas pelo usuário. Use-as, mas não as trate como definitivas.
+
+### 2.2. O que entra no glossário
+
+| Categoria (`categoria`) | O que vai nela |
+|---|---|
+| Tratamento e títulos (`tratamento`) | como os personagens chamam o protagonista; títulos e formas de tratamento |
+| Personagens (`personagem`) | todo personagem com fala ou citado: nome, gênero e quem é (uma linha) |
+| Facções, organizações e espécies (`faccao`) | facções, organizações, esquadrões, espécies e inimigos recorrentes |
+| Lugares e naves (`lugar`) | cidades, regiões, naves e estações |
+| Conceitos do mundo (`conceito`) | conceitos do mundo e da história (energias, doenças, eventos, tecnologias) |
+| Modos, menus e sistemas (`modo`) | modos de jogo, menus e sistemas |
+| Combate e efeitos (`combate`) | mecânicas, efeitos e estados de combate |
+| Cartas e classes (`carta`) | classes e tipos de carta ou de unidade |
+| Atributos (`atributo`) | atributos e estatísticas |
+| Interface (`interface`) | palavras de interface que se repetem em muitos textos |
+
+Entram também as palavras comuns que o jogo usa como termo (com `maiusculas: true`). Não entram frases
+inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial no jogo.
+
+### 2.3. Formato de cada termo (`glossario.json`)
+
+| Campo | Obrigatório | Conteúdo |
 |---|---|---|
-| Commandant | Comandante | comandante (minúsculo como título) |
-| Construct | Constructo (o) | — |
-| frame (corpo do Construct) | frame (o) | quadro, moldura, chassi |
-| Uniframe / Omniframe | Uniframe / Omniframe | — |
-| Punishing Virus | Vírus Punishing (singular) | "os Vírus Punishing", "aos Vírus Punishing" |
-| Corrupted | Corrompidos | — |
-| Ascendant(s) | Ascendente(s) (maiúscula) | ascendentes |
-| Ascension Network | Rede de Ascensão (a) | "dos Rede de Ascensão" |
-| Agent (da Ascension Network) | Agente | — |
-| Transcendant | Transcendente | transcendente |
-| M.I.N.D. | M.I.N.D. (a) | "o M.I.N.D." |
-| M.I.N.D. deviation | desvio de M.I.N.D. | "M.I.N.D. de desvios" |
-| M.I.N.D. link / connection | conexão de M.I.N.D. | — |
-| Deep M.I.N.D. | M.I.N.D. Profunda | — |
-| Mind Beacon | Farol Mental | Beacon Mente, "MÍNIMAS BEM-VINDO" |
-| Inver-Device | Dispositivo Inver | dispositivos de Inver, Dispositivo Inver (minúsculas) |
-| Iso-Device (grafia antiga) | Dispositivo Iso | — |
-| Hetero-Creature | Heterocriatura | criatura Hetero, Criaturas Hetero |
-| Hetero-Sapiens / Hetero-Humanoid | Hetero-Sapiens / Hetero-Humanoide | — |
-| Hetero-Zone / Hetero-Tower | Zona Hetero / Torre Hetero | — |
-| Inver-Hetero Tower | Torre Inver-Hetero | — |
-| Red Tide | Maré Vermelha | "Maré Corrupta ou Vermelha" |
-| Clean Zone / Dead Zone | Zona Limpa / Zona Morta | zona limpa |
-| Conservation Area | Área de Conservação | — |
-| Golden Age | Era de Ouro (a) | "do Era de Ouro", "dos Era de Ouro" |
-| Task Force | Força-Tarefa | — |
-| Purifying Force | Força Purificadora | Força de Purificação |
-| Engineering Force | Força de Engenharia | — |
-| Support Force | Força de Apoio | — |
-| Science Council | Conselho Científico | Conselho de Ciência(s) |
-| Parliament / Control Court | Parlamento / Tribunal de Controle | — |
-| World Government | Governo Mundial | — |
-| WGAA | WGAA | — |
-| Forsaken | Abandonados | Renegados |
-| The Merciful One (Ishmael) | o Misericordioso (título no masculino; o pronome continua "ela") | a Misericordiosa |
-| Chosen One (título do Comandante em Begin Anew) | o Escolhido (decisão: manter) | — |
-| Scavenger | Catador(es) | carniceiros, caxugas |
-| Church of Machina | Igreja de Machina | — |
-| Sagemachina | Sagemachina | "Sátima" |
-| Omega Weapon / Omega File | Arma Ômega / Arquivo Ômega | — |
-| Signal Orb | Orbe de Sinal | — |
-| Gravity core / zero-point reactor | núcleo gravitacional / reator de ponto zero | — |
-| Spear of F.O.S. | Lança da F.O.S. | — |
-| Polyphage | Polífago | — |
-| Phantom Tracer | Phantom Tracer | — |
-| EMP | PEM | — |
-| Co-Bot | Co-Bot | — |
-| link chamber | câmara de conexão | — |
-| squad | esquadrão | equipe (aceitável em fala informal) |
+| `termo` | sim | como aparece no EN (com a grafia do jogo) |
+| `traducao` | sim | a forma em PT-BR; igual ao `termo` quando fica em inglês |
+| `categoria` | sim | uma das categorias de 2.2 |
+| `genero` | sim | `"m"`, `"f"` ou `null`; nos personagens, o gênero da pessoa, para a concordância |
+| `notas` | sim | quem é ou o que é, plural, artigo, contexto; `""` se não houver |
+| `variantes` | sim | formas erradas já vistas no PT, que o QA aponta; `[]` se não houver |
+| `status` | sim | `"aprovado"` (decidido pelo usuário) ou `"proposta"` |
+| `traduzir` | não | `false`: fica em inglês |
+| `maiusculas` | não | `true`: casa só com a grafia exata ("Order", "Heal") e não com a palavra comum |
+
+### 2.4. Como mudar
+
+1. Edite o `glossario.json` (nunca a tabela abaixo). Termo novo entra com `"status": "proposta"`.
+2. Rode `python extrator/lotes.py glossario`: ele valida os campos e regrava esta seção.
+3. Só o usuário aprova: troque para `"aprovado"` quando ele decidir e registre a decisão no guia.
+4. Ao trocar a tradução de um termo, ponha a forma antiga em `variantes` e corrija os textos pelo QA.
+
+### 2.5. Termos
+
+91 termos (60 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+
+**Tratamento e títulos**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Chosen One | o Escolhido |  | título do Comandante em Begin Anew; decisão: manter | — |
+| Commandant | Comandante |  |  | comandante (minúsculo como título) |
+| The Merciful One | o Misericordioso |  | Ishmael; título no masculino; o pronome continua "ela" | a Misericordiosa |
+
+**Personagens**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Alpha* | (manter) | fem. | irmã de Lucia | — |
+| Asimov* | (manter) | masc. | CTO de Babylonia | — |
+| Bianca* | (manter) | fem. | Purifying Force | — |
+| Camu* | (manter) | masc. | consciência agressiva dentro de Kamui | — |
+| Changyu* | (manter) | masc. | Akdilek | — |
+| Chrome* | (manter) | masc. | capitão da Strike Hawk | — |
+| Gabriel* | (manter) | masc. | Ascendant arrogante | — |
+| Gestalt* | (manter) |  | IA central de Babylonia | — |
+| Hassen* | (manter) | masc. | presidente de Babylonia | — |
+| Huaxu* | (manter) | masc. | IA de Kowloong | — |
+| Ishmael* | (manter) | fem. | "o Misericordioso" (título no masculino; pronome "ela") | — |
+| Jamilah* | (manter) | fem. | Akdilek; negociante | — |
+| Kamui* | (manter) | masc. | Strike Hawk; animado (Camu é a consciência agressiva dentro dele) | — |
+| Karenina* | (manter) | fem. | Engineering Force | — |
+| Lamia* | (manter) | fem. | Ascendant manipuladora | — |
+| Lee* | (manter) | masc. | atirador e técnico da Gray Raven; sarcástico; irmão de Murray | — |
+| Liv* | (manter) | fem. | suporte e médica da Gray Raven; tímida e gentil | — |
+| Lucia* | (manter) | fem. | líder de campo da Gray Raven; calma, leal; irmã de Luna | — |
+| Luna* | (manter) | fem. | irmã de Lucia; Ascendant/Agent | — |
+| Murray* | (manter) | masc. | irmão de Lee | — |
+| Nanami* | (manter) | fem. | Construct alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa | — |
+| Nikola* | (manter) | masc. | comandante militar de Babylonia | — |
+| Noctis* | (manter) |  | Cerberus; brigão e orgulhoso (gênero a confirmar) | — |
+| Qu* | (manter) | fem. | Monarca de Kowloong ("Lady Qu") | — |
+| Roland* | (manter) | masc. | Ascendant teatral | — |
+| Sophia* | (manter) | fem. | Akdilek | — |
+| Teddy* | (manter) |  | vice-capitã da Engineering Force (gênero a confirmar) | — |
+| Vera* | (manter) | fem. | capitã do Cerberus; sarcástica | — |
+| Vonnegut* | (manter) | masc. | Agent | — |
+| Wanshi* | (manter) |  | Strike Hawk; preguiçoso e sonolento (gênero a confirmar) | — |
+| Watanabe* | (manter) | masc. | líder dos Forsaken | — |
+
+**Facções, organizações e espécies**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Agent | Agente |  | da Ascension Network | — |
+| Ascendant | Ascendente |  | com maiúscula; plural Ascendentes | ascendentes |
+| Ascension Network | Rede de Ascensão | fem. |  | dos Rede de Ascensão |
+| Cerberus | (manter) | masc. | esquadrão | — |
+| Church of Machina | Igreja de Machina |  |  | — |
+| Control Court | Tribunal de Controle |  |  | — |
+| Engineering Force | Força de Engenharia |  |  | — |
+| Forsaken | Abandonados |  |  | Renegados |
+| Gray Raven | (manter) | fem. | esquadrão: "a Gray Raven", "o esquadrão Gray Raven" | — |
+| Parliament | Parlamento |  |  | — |
+| Purifying Force | Força Purificadora |  |  | Força de Purificação |
+| Scavenger | Catador |  | plural Catadores | carniceiros, caxugas |
+| Science Council | Conselho Científico |  |  | Conselho de Ciência(s) |
+| squad | esquadrão |  |  | equipe (aceitável em fala informal) |
+| Strike Hawk | (manter) | fem. | esquadrão | — |
+| Support Force | Força de Apoio |  |  | — |
+| Task Force | Força-Tarefa |  |  | — |
+| Transcendant | Transcendente |  |  | transcendente |
+| WGAA | (manter) |  |  | — |
+| World Government | Governo Mundial |  |  | — |
+
+**Lugares e naves**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Babylonia | (manter) | fem. | estação orbital: "a Babylonia" | — |
+| Clean Zone | Zona Limpa |  |  | zona limpa |
+| Conservation Area | Área de Conservação |  |  | — |
+| Dead Zone | Zona Morta |  |  | zona limpa |
+| Hetero-Tower | Torre Hetero |  |  | — |
+| Hetero-Zone | Zona Hetero |  |  | — |
+| Inver-Hetero Tower | Torre Inver-Hetero |  |  | — |
+
+**Conceitos do mundo**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Co-Bot | (manter) |  |  | — |
+| Construct | Constructo | masc. |  | — |
+| Corrupted | Corrompidos |  |  | — |
+| Deep M.I.N.D. | M.I.N.D. Profunda |  |  | — |
+| EMP | PEM |  |  | — |
+| frame | (manter) | masc. | corpo do Construct | quadro, moldura, chassi |
+| Golden Age | Era de Ouro | fem. |  | do Era de Ouro, dos Era de Ouro |
+| Gravity core | núcleo gravitacional |  |  | — |
+| Hetero-Creature | Heterocriatura |  |  | criatura Hetero, Criaturas Hetero |
+| Hetero-Humanoid | Hetero-Humanoide |  |  | — |
+| Hetero-Sapiens | (manter) |  |  | — |
+| Inver-Device | Dispositivo Inver |  |  | dispositivos de Inver, Dispositivo Inver (minúsculas) |
+| Iso-Device | Dispositivo Iso |  | grafia antiga | — |
+| link chamber | câmara de conexão |  |  | — |
+| M.I.N.D. | (manter) | fem. |  | o M.I.N.D. |
+| M.I.N.D. deviation | desvio de M.I.N.D. |  |  | M.I.N.D. de desvios |
+| M.I.N.D. link | conexão de M.I.N.D. |  | também "M.I.N.D. connection" | — |
+| Mind Beacon | Farol Mental |  |  | Beacon Mente, MÍNIMAS BEM-VINDO |
+| Omega File | Arquivo Ômega |  |  | — |
+| Omega Weapon | Arma Ômega |  |  | — |
+| Omniframe | (manter) |  |  | — |
+| Phantom Tracer | (manter) |  |  | — |
+| Polyphage | Polífago |  |  | — |
+| Punishing Virus | Vírus Punishing |  | singular | os Vírus Punishing, aos Vírus Punishing |
+| Red Tide | Maré Vermelha |  |  | Maré Corrupta ou Vermelha |
+| Sagemachina | (manter) |  |  | Sátima |
+| Spear of F.O.S. | Lança da F.O.S. |  |  | — |
+| Uniframe | (manter) |  |  | — |
+| zero-point reactor | reator de ponto zero |  |  | — |
+
+**Combate e efeitos**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Signal Orb | Orbe de Sinal |  |  | — |
+<!-- glossario:fim -->
+
+### 2.6. Regras próprias do PGR
 
 Gênero dos esquadrões: "o esquadrão Gray Raven", "a Gray Raven" (forma já usada na tradução; manter), "a Strike Hawk", "o Cerberus".
+
 
 ---
 
@@ -99,9 +230,7 @@ Gênero dos esquadrões: "o esquadrão Gray Raven", "a Gray Raven" (forma já us
 - **Gestalt**: IA central de Babylonia (tem "vontade" própria e, no fim, manipula eventos). **Huaxu**: IA de Kowloong.
 - **Kurono**: organização de pesquisa/poder ligada ao Governo Mundial, por trás de projetos secretos (**Project Winter**, Cthylla, Echo).
 
----
-
-## 4. Linha do tempo da história principal (resumo)
+### 3.1. Linha do tempo da história principal (resumo)
 
 - **00 Prologue** — Lucia e o Commandant, feridos, tentam retomar a City 015. Liv e Lee chegam. Numa igreja surge **Alpha**, Construct ligada ao vírus, de movimentos idênticos aos de Lucia; poupa o grupo e "espera a escolha" de Lucia.
 - **01 Graffiti Art** — grafites feitos com fluido de Construct atraem Corrupted; o culpado é **Nozzle** (antes **Anthony**), robô pintor "iluminado" pela **Sagemachina**. Celica ajuda. Asimov se recusa a explicar as anomalias de Alpha.
@@ -135,9 +264,10 @@ Gênero dos esquadrões: "o esquadrão Gray Raven", "a Gray Raven" (forma já us
 - **29 Source Beacon** — sem resumo disponível.
 - **30 Stars Ensnared** — **Agent Zero**, **Selene** (fragmento de Luna); Luna recupera o título de Agent; trégua com o Commandant.
 
+
 ---
 
-## 5. Personagens e vozes
+## 4. Personagens e vozes
 
 Quando a fonte não descreve a fala, a orientação vem do tom das falas originais no jogo.
 
@@ -169,21 +299,31 @@ Quando a fonte não descreve a fala, a orientação vem do tom das falas origina
 | **Qu** | Monarca de Kowloong; nobre, altiva | formal, régia ("Lady Qu" pelos súditos) |
 | **Jamilah / Sophia / Changyu** | Akdilek; Jamilah negociante; Sophia leal; Changyu formal | Jamilah calculista; Changyu cortês |
 
+
 ---
 
-## 6. Erros recorrentes (alvo da revisão)
+## 5. Marcações
 
-Encontrados por amostragem nas traduções existentes:
+| Marcação | Exemplo | Regra |
+|---|---|---|
+| Cor e tamanho | `<color=#ffda58>…</color>`, `<size=60>…</size>` | manter a abertura, o conteúdo marcado e o fechamento; traduza o texto de dentro. Sem espaço dentro nem em volta da tag quando o original não tem (erro comum: `<size=60> para a Era de Ouro. </size>`) |
+| Quebra de linha | `\n` | manter a quantidade; pode mudar de posição para a frase fluir |
+| Variáveis | `{0}`, `{1}`, `%s`, `%d` | manter exatamente |
+| Nome do jogador | `【kuroname】` | manter; o nome não tem gênero (regra 2 da seção 1) |
+| Cores soltas e chaves | `#ffc259`, `Key` | não traduzir (seção 7) |
 
-1. **Termo inconsistente**: frame → quadro/moldura/chassi; Forsaken → Abandonados/Renegados; Science Council → 3 formas; Hetero-Creature → 3 formas. Seguir o glossário.
-2. **Concordância**: "Bianca podiam", "os Vírus Punishing", "dos Rede de Ascensão", "Desejos fraturou".
-3. **Sentido errado**: "Have you guys gone head-to-head with the Ascendants?" → "Já se deram bem com os ascendentes?" (correto: "Já enfrentaram os Ascendentes?"); "body-bending" → "dobrador de corpo"; "No sign of the Corrupted or Red Tide" → "Nenhum sinal da Maré Corrupta ou Vermelha"; "Sagemachina" → "Sátima"; "MIND BEACON" → "MÍNIMAS BEM-VINDO".
-4. **Tradução literal/robótica**: "Linhas e filas de Constructos", "seus Dispositivo Inver", "Uniframe A habilidade não atende…".
-5. **Frases cortadas ou com sentido perdido**: "Pode olhar para mim" (look it over for me = "dar uma olhada para mim").
-6. **Marcação alterada**: espaços inseridos dentro de `<size>`/`<color>`.
-7. **Gênero do Commandant** fixado no masculino ("mais tolo do que…").
-8. **Outros já corrigidos em massa** (atenção ao traduzir): "Corrupted" deixado em inglês (~600) ou como "Corruptos"; "criaturas heterossexuais"/"criaturas hétero-…" por Heterocriaturas; "Sinalizador Mental"/"Beacon Mind" por Farol Mental; "Polifágico" por Polífago; "Tide Vermelho"/"Marinho Vermelho" por Maré Vermelha; "Forsaken" em inglês; M.I.N.D. no masculino (~1.450, agora "a M.I.N.D."); espaços em símbolos ("> > > >", "< NOME >", "( 65% )", "SDC- 39"); texto repetido em loop ("vermelho vermelho vermelho", "bip, bip, bip…").
-9. **Rubricas omitidas**: há falas com as rubricas cortadas entre parênteses ("(Steps forward) Good night." → "Boa noite."). Não é erro grave, mas ao revisar à mão vale recolocá-las.
+O PT leva as mesmas marcas do EN, em volta dos termos equivalentes. Não acrescente marcas vazias nem soltas
+depois do ponto final para igualar a contagem (o QA acusa `marcas:enchimento`); reestruture a frase.
+
+
+---
+
+## 6. Tamanho e espaço
+
+- O PGR não tem limite de bytes: o `aplicar.py` remonta as tabelas e os bundles com o texto do tamanho que for.
+- Botões, rótulos e abas têm pouco espaço na tela: prefira formas curtas (seção 7).
+- O QA sinaliza `tamanho` quando o PT fica muito maior ou menor que o EN (possível corte ou alucinação).
+
 
 ---
 
@@ -200,13 +340,31 @@ Encontrados por amostragem nas traduções existentes:
 - Item que é só nome próprio, código ou onomatopeia: repita o EN (fica marcado como mantido em inglês).
 - Termos de interface já usados no jogo: apêndice A. Os do glossário (seção 2) têm prioridade.
 
+
 ---
 
-## 8. Onde consultar contexto
+## 8. Erros recorrentes
+
+Encontrados por amostragem nas traduções existentes:
+
+1. **Termo inconsistente**: frame → quadro/moldura/chassi; Forsaken → Abandonados/Renegados; Science Council → 3 formas; Hetero-Creature → 3 formas. Seguir o glossário.
+2. **Concordância**: "Bianca podiam", "os Vírus Punishing", "dos Rede de Ascensão", "Desejos fraturou".
+3. **Sentido errado**: "Have you guys gone head-to-head with the Ascendants?" → "Já se deram bem com os ascendentes?" (correto: "Já enfrentaram os Ascendentes?"); "body-bending" → "dobrador de corpo"; "No sign of the Corrupted or Red Tide" → "Nenhum sinal da Maré Corrupta ou Vermelha"; "Sagemachina" → "Sátima"; "MIND BEACON" → "MÍNIMAS BEM-VINDO".
+4. **Tradução literal/robótica**: "Linhas e filas de Constructos", "seus Dispositivo Inver", "Uniframe A habilidade não atende…".
+5. **Frases cortadas ou com sentido perdido**: "Pode olhar para mim" (look it over for me = "dar uma olhada para mim").
+6. **Marcação alterada**: espaços inseridos dentro de `<size>`/`<color>`.
+7. **Gênero do Commandant** fixado no masculino ("mais tolo do que…").
+8. **Outros já corrigidos em massa** (atenção ao traduzir): "Corrupted" deixado em inglês (~600) ou como "Corruptos"; "criaturas heterossexuais"/"criaturas hétero-…" por Heterocriaturas; "Sinalizador Mental"/"Beacon Mind" por Farol Mental; "Polifágico" por Polífago; "Tide Vermelho"/"Marinho Vermelho" por Maré Vermelha; "Forsaken" em inglês; M.I.N.D. no masculino (~1.450, agora "a M.I.N.D."); espaços em símbolos ("> > > >", "< NOME >", "( 65% )", "SDC- 39"); texto repetido em loop ("vermelho vermelho vermelho", "bip, bip, bip…").
+9. **Rubricas omitidas**: há falas com as rubricas cortadas entre parênteses ("(Steps forward) Good night." → "Boa noite."). Não é erro grave, mas ao revisar à mão vale recolocá-las.
+
+
+---
+
+## 9. Onde consultar contexto
 
 Quando uma fala for ambígua (gênero de quem fala, a quem se refere "frame", se é nome próprio etc.), use estas fontes antes de decidir.
 
-### 8.1 Dentro deste projeto (fonte principal: o próprio texto do jogo)
+### 9.1. Dentro deste projeto (fonte principal: o próprio texto do jogo)
 
 | O quê | Onde | Para quê |
 |---|---|---|
@@ -225,7 +383,7 @@ rg -F "texto da fala em inglês" textos/historia
 
 Cada cena é um container `assets/temp/bytes/client/movie/movies/movie<id>.tab.bytes` dentro do arquivo do capítulo, com o nome da fase em `_nome`. O prefixo do id indica a origem: `zx` história principal, `hg` afinidade, `hd` e outros eventos. Os sufixos `ba`/`ea` costumam marcar início e fim da fase.
 
-### 8.2 Fontes externas (feitas por fãs; em conflito, vale o texto do jogo)
+### 9.2. Fontes externas (feitas por fãs; em conflito, vale o texto do jogo)
 
 - **Gray Ravens Wiki**: tem um resumo por capítulo (00–30) e perfis de personagens e frames.
   - https://grayravens.com/wiki/Story_Summary
@@ -240,13 +398,14 @@ Cada cena é um container `assets/temp/bytes/client/movie/movies/movie<id>.tab.b
   - https://www.reddit.com/r/PunishingGrayRaven/
 - **Vídeos de história** no YouTube: busque "PGR story" + nome do capítulo ou evento. Servem para ver a cena montada (quem está na tela, tom da fala).
 
-As seções 3 a 5 deste guia já resumem o que foi coletado dessas fontes. Consulte-as primeiro.
+As seções 3 e 4 deste guia já resumem o que foi coletado dessas fontes. Consulte-as primeiro.
+
 
 ---
 
-## 9. Fluxo de trabalho: tradução por lotes
+## 10. Fluxo de trabalho: tradução por lotes
 
-Antes de começar, leia as seções 1 (regras), 2 (glossário), 5 (vozes) e 7 (interface).
+Antes de começar, leia as seções 1 (regras), 2 (glossário), 4 (vozes), 5 (marcações) e 7 (interface).
 
 **Ambiente**
 
@@ -267,19 +426,18 @@ Antes de começar, leia as seções 1 (regras), 2 (glossário), 5 (vozes) e 7 (i
 5. Repita. `python extrator/lotes.py resumo` mostra quanto falta em cada pasta.
 6. Ao terminar a sessão, `python extrator/lotes.py estado` atualiza o `STATUS.md` e o bloco "Progresso" do `ROADMAP.md`.
 
-Marcas: o PT leva as mesmas marcas do EN, em volta dos termos equivalentes. Não acrescente marcas vazias nem soltas depois do ponto final para igualar a contagem (o QA acusa `marcas:enchimento`); reestruture a frase.
-
 Para corrigir textos já traduzidos: `python extrator/qa.py`, depois `python extrator/lotes.py revisar 100 --qa <tipo>` (ex.: `acento`, `misto`) ou `revisar 100 <prefixo> --busca REGEX` (para acentos, acrescente `--sugerir`). O lote mostra o EN e o PT atual; grave no `_pt.json` só os ids que mudam e siga os passos 3 e 4. Para só consultar: `python extrator/lotes.py ver <prefixo> --busca REGEX`.
 
 Use um modelo forte para falas da história e um menor para erros, rótulos e itens.
 
 **Relatório final**, em poucas linhas: lotes feitos; quantos itens você traduziu e quantos a memória resolveu; problemas que não conseguiu resolver.
 
+
 ---
 
-## 10. Revisão por contexto da história
+## 11. Revisão por contexto
 
-Revisa falas já traduzidas, um capítulo por vez, na ordem da história. Antes, leia as seções 1, 2 e 5 e os resumos dos capítulos anteriores em `contexto/resumos/`. Só crie arquivos em `contexto/por_linha/` para os capítulos que lhe foram dados.
+Revisa falas já traduzidas, um capítulo por vez, na ordem da história. Antes, leia as seções 1, 2 e 4 e os resumos dos capítulos anteriores em `contexto/resumos/`. Só crie arquivos em `contexto/por_linha/` para os capítulos que lhe foram dados.
 
 **Passos**
 
@@ -313,6 +471,21 @@ Revisa falas já traduzidas, um capítulo por vez, na ordem da história. Antes,
 **Depois da revisão** (quem coordena): confere o arquivo, roda `python extrator/varredura.py` e leva as correções para `textos/` com `python extrator/lotes.py importar-por-linha "contexto/por_linha/<capítulo>"`. Depois, `python extrator/qa.py "historia/<grupo>/"` e corrige o que o QA apontar nas falas alteradas.
 
 **Relatório final**: capítulos cobertos, quantas correções gravou (itens sinalizados e extras) e padrões recorrentes que valeria corrigir de forma automática.
+
+
+---
+
+## 12. Decisões do usuário
+
+Decisões de estilo e de termos tomadas pelo usuário. Os termos aprovados ficam no glossário (seção 2, `status`
+`"aprovado"`); registre aqui as decisões que não cabem numa linha do glossário.
+
+1. "o Escolhido" (título do Comandante no evento Begin Anew) fica como está.
+2. "The Merciful One" é sempre "o Misericordioso" (título no masculino; o pronome de Ishmael continua "ela").
+3. Esquadrões: "o esquadrão Gray Raven", "a Gray Raven" (seção 2.6).
+4. Pendentes: "Iron Maiden" (hoje "Donzela de Ferro"; ficar em inglês como os outros nomes próprios?) e títulos
+   compostos com nome ("Capitão Gunnar", mantidos traduzidos).
+
 
 ---
 

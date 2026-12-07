@@ -82,7 +82,7 @@ O PGR recebe atualizações de recursos sem mudar a versão (4.9.1). Quando o la
 
 O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 
-- **Tradução por lotes (etapas 1 e 9):** `qa.py --lote L####` antes de `lotes.py importar`. Isso já faz parte do fluxo da seção 9 do `TRANSLATION_GUIDE.md`.
+- **Tradução por lotes (etapas 1 e 9):** `qa.py --lote L####` antes de `lotes.py importar`. Isso já faz parte do fluxo da seção 10 do `TRANSLATION_GUIDE.md`.
 - **Revisão por contexto (etapa 8):** depois de importar cada bloco, rode `qa.py "historia/<grupo>/"` (prefixo em `textos/`) e corrija o que o QA apontar nas falas alteradas. A revisão também corrige o glossário, as variantes e o Comandante com gênero nas falas que lê.
 - **Correções em massa (como as da etapa 5):** `qa.py` nos arquivos alterados.
 - **Antes de cada teste no jogo (etapa 3):** `qa.py` em todo `textos/`, corrigindo pelo menos **tags e placeholders**, que podem quebrar a exibição ou travar uma tela. **[pouco]**
@@ -205,7 +205,7 @@ Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem d
 
 ### 8.2 Instruções
 
-- Instruções para os agentes: seção 10 do `TRANSLATION_GUIDE.md`.
+- Instruções para os agentes: seção 11 do `TRANSLATION_GUIDE.md`.
 - Ao fim de cada bloco:
   - importe as correções;
   - rode `varredura.py` de novo;
@@ -213,7 +213,7 @@ Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem d
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-Traduzir por lotes, com QA a cada lote (seção 9 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está em [`STATUS.md`](STATUS.md) (`lotes.py estado` atualiza; rode depois de cada importação).
+Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está em [`STATUS.md`](STATUS.md) (`lotes.py estado` atualiza; rode depois de cada importação).
 
 1. ✅ Tutoriais (`tutoriais/`).
 2. 🔄 Dicas de combate (`combate/fight.json`, tabela `fighttips`: 5.888 pendentes). **[muito alto]**

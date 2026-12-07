@@ -1252,16 +1252,6 @@
   },
   {
    "arq": "combate/fight.json",
-   "chave": "assets/temp/bytes/share/fight/fightmovietalknew/movietalk000014.tab.bytes",
-   "linha": "9200137",
-   "col": "Text",
-   "en": "<<Communication Connection Lost>>",
-   "pt": "< < Ligação de comunicação perdida > >",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "combate/fight.json",
    "chave": "assets/temp/bytes/share/fight/fightmovietalknew/movietalk000017.tab.bytes",
    "linha": "969924044",
    "col": "Text",
@@ -1462,16 +1452,6 @@
   },
   {
    "arq": "historia/01 Historia principal/003 02 Journey of Torture.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx00202ba.tab.bytes",
-   "linha": "38",
-   "col": "Params[2]",
-   "en": "But according to historical records, the Suzaku commandant had been confirmed KIA a few days prior. All Constructs lost connection, and no one was recalled...",
-   "pt": "Mas os registros confirmam que o Comandante da Suzaku morreu em combate há alguns dias. Todos os Constructos perderam contato, e ninguém fez a transferência de retorno...",
-   "quem": "Liv",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/003 02 Journey of Torture.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx00205ba.tab.bytes",
    "linha": "6",
    "col": "Params[2]",
@@ -1499,16 +1479,6 @@
    "pt": "É muito possível que ele consiga transformar Constructos em outras formas, ou até fazê-los emitir sinais falsos, mantendo seus sinais vitais.",
    "quem": "Lee",
    "problema": "glossario:Ascendant"
-  },
-  {
-   "arq": "historia/01 Historia principal/005 04 Forgotten Sand.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx00407ea.tab.bytes",
-   "linha": "29",
-   "col": "Params[2]",
-   "en": "These troops cut their connections with Babylonia, and only recently surfaced again as the \"Forsaken\".",
-   "pt": "Essas tropas cortaram os laços com Babylonia e só reapareceram recentemente como os Abandonados.",
-   "quem": "Liv",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/008 07 Inver-Collapse.json",
@@ -1783,16 +1753,6 @@
   {
    "arq": "historia/01 Historia principal/014 13 Fake Ascension.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx01601ba.tab.bytes",
-   "linha": "102",
-   "col": "Params[2]",
-   "en": "I'm on it! Transfer virtual jumper... ****! Connection rejected? That's never happened before...",
-   "pt": "- Estou indo! Transfira o saltador virtual... ****! Ligação rejeitada? Isso nunca aconteceu antes...",
-   "quem": "Technician",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/014 13 Fake Ascension.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx01601ba.tab.bytes",
    "linha": "369",
    "col": "Params[2]",
    "en": "So I came up with an idea, using your M.I.N.D.s as access channels while using the military exercise version of Spear of F.O.S., a command assistant program, as your graphical interface.",
@@ -1889,16 +1849,6 @@
    "pt": "Roland balança sua arma, e o Corrupted é rapidamente dividido em duas metades.",
    "quem": "",
    "problema": "glossario:Corrupted"
-  },
-  {
-   "arq": "historia/01 Historia principal/014 13 Fake Ascension.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx01638ba.tab.bytes",
-   "linha": "280",
-   "col": "Params[2]",
-   "en": "M.I.N.D.s connection bridged. Resonance begins in five, four, three, two...",
-   "pt": "Ligação M.I.N.D.s em ponte. A ressonância começa em cinco, quatro, três, dois...",
-   "quem": "Huaxu",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/014 13 Fake Ascension.json",
@@ -1999,26 +1949,6 @@
    "pt": "Não, os sintomas do Comandante são leves. Também não pioraram durante as operações em terra, o que é bem diferente dos casos anteriores de corrupção de comandantes.",
    "quem": "Hassen",
    "problema": "glossario:Corrupted"
-  },
-  {
-   "arq": "historia/01 Historia principal/015 14 Imprisoned Sight.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx01902ba.tab.bytes",
-   "linha": "136",
-   "col": "Params[2]",
-   "en": "If 【kuroname】 keeps this up, they'll try to stop Gray Raven by claiming that they violated military orders, had a private connection with the Ascendant leader, or that they are keeping her whereabouts a secret.",
-   "pt": "Se 【kuroname】 continuar assim, tentarão deter a Gray Raven alegando desobediência às ordens militares, uma ligação secreta com a líder dos Ascendentes ou ocultação do paradeiro dela.",
-   "quem": "John",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/015 14 Imprisoned Sight.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx01902ba.tab.bytes",
-   "linha": "137",
-   "col": "Params[2]",
-   "en": "A private connection with the Ascendant leader? No commandant can do that. And I don't believe 【kuroname】 is harboring the enemy.",
-   "pt": "Uma ligação secreta com a líder dos Ascendentes? Nenhum comandante consegue fazer isso. E não acredito que 【kuroname】 esteja protegendo o inimigo.",
-   "quem": "Chrome",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/015 14 Imprisoned Sight.json",
@@ -2158,7 +2088,7 @@
    "en": "He feels as if his body is being corrupted by the Punishing Virus, which intensifies the magnitude of pain as if he is being skinned alive.",
    "pt": "Sente como se o Punishing corrompesse seu corpo, intensificando a dor como se o esfolassem vivo.",
    "quem": "",
-   "problema": "glossario:Punishing Virus"
+   "problema": "glossario:Corrupted"
   },
   {
    "arq": "historia/01 Historia principal/015 14 Imprisoned Sight.json",
@@ -2168,7 +2098,7 @@
    "en": "He feels as if his body is being corrupted by the Punishing Virus, which intensifies the magnitude of pain as if he is being skinned alive.",
    "pt": "Sente como se o Punishing corrompesse seu corpo, intensificando a dor como se o esfolassem vivo.",
    "quem": "",
-   "problema": "glossario:Corrupted"
+   "problema": "glossario:Punishing Virus"
   },
   {
    "arq": "historia/01 Historia principal/015 14 Imprisoned Sight.json",
@@ -2549,16 +2479,6 @@
    "pt": "Depois, minha equipe instalará os nós de domínio de bits ao redor da Mãe da Colmeia. Simon ajudará 【kuroname】 a estabilizar os Constructos na torre. Seus Faróis Mentais serão a única barreira contra a infecção.",
    "quem": "Hans",
    "problema": "glossario:Mind Beacon"
-  },
-  {
-   "arq": "historia/01 Historia principal/017 16 Evernight Beat.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx02210ea.tab.bytes",
-   "linha": "64",
-   "col": "Params[2]",
-   "en": "The Hive Mother is mumbling gibberish like the one did in the sewers, which confirms the connection between that one and the one before you—the Ascendant's aid.",
-   "pt": "A Mãe da Colmeia murmura coisas sem sentido, como a do esgoto, confirmando a ligação entre ambas: a ajuda do Ascendente.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/017 16 Evernight Beat.json",
@@ -2978,6 +2898,16 @@
    "en": "Leaving the conservation area in City 043, they cross past several collapsed roads and buildings attacked by the Corrupted and Hetero-Creatures until finally arriving at their destination in City 045 five and a half hours later.",
    "pt": "Após deixar a Cidade 043, atravessam estradas e prédios desabados pelos ataques, chegando ao destino cinco horas e meia depois.",
    "quem": "",
+   "problema": "glossario:Conservation Area"
+  },
+  {
+   "arq": "historia/01 Historia principal/018 17 The Surviving Lucem.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx02306ea.tab.bytes",
+   "linha": "4",
+   "col": "Params[2]",
+   "en": "Leaving the conservation area in City 043, they cross past several collapsed roads and buildings attacked by the Corrupted and Hetero-Creatures until finally arriving at their destination in City 045 five and a half hours later.",
+   "pt": "Após deixar a Cidade 043, atravessam estradas e prédios desabados pelos ataques, chegando ao destino cinco horas e meia depois.",
+   "quem": "",
    "problema": "glossario:Corrupted"
   },
   {
@@ -2989,16 +2919,6 @@
    "pt": "Após deixar a Cidade 043, atravessam estradas e prédios desabados pelos ataques, chegando ao destino cinco horas e meia depois.",
    "quem": "",
    "problema": "glossario:Hetero-Creature"
-  },
-  {
-   "arq": "historia/01 Historia principal/018 17 The Surviving Lucem.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx02306ea.tab.bytes",
-   "linha": "4",
-   "col": "Params[2]",
-   "en": "Leaving the conservation area in City 043, they cross past several collapsed roads and buildings attacked by the Corrupted and Hetero-Creatures until finally arriving at their destination in City 045 five and a half hours later.",
-   "pt": "Após deixar a Cidade 043, atravessam estradas e prédios desabados pelos ataques, chegando ao destino cinco horas e meia depois.",
-   "quem": "",
-   "problema": "glossario:Conservation Area"
   },
   {
    "arq": "historia/01 Historia principal/018 17 The Surviving Lucem.json",
@@ -3078,7 +2998,7 @@
    "en": "Driving the two rescue vehicles, Gray Raven races back to the conservation area before the barrage of Hetero-Creatures arrives.",
    "pt": "Nos dois veículos, a Gray Raven corre de volta antes da chegada da horda.",
    "quem": "",
-   "problema": "glossario:Hetero-Creature"
+   "problema": "glossario:Conservation Area"
   },
   {
    "arq": "historia/01 Historia principal/018 17 The Surviving Lucem.json",
@@ -3088,7 +3008,7 @@
    "en": "Driving the two rescue vehicles, Gray Raven races back to the conservation area before the barrage of Hetero-Creatures arrives.",
    "pt": "Nos dois veículos, a Gray Raven corre de volta antes da chegada da horda.",
    "quem": "",
-   "problema": "glossario:Conservation Area"
+   "problema": "glossario:Hetero-Creature"
   },
   {
    "arq": "historia/01 Historia principal/018 17 The Surviving Lucem.json",
@@ -3663,16 +3583,6 @@
   {
    "arq": "historia/01 Historia principal/018 17 The Surviving Lucem.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx02324ea.tab.bytes",
-   "linha": "551",
-   "col": "Params[2]",
-   "en": "You'll have to get close if you want a connection to her Deep M.I.N.D.",
-   "pt": "Precisará chegar perto para se conectar à M.I.N.D. profundo dela.",
-   "quem": "Hippocrates",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/018 17 The Surviving Lucem.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx02324ea.tab.bytes",
    "linha": "640",
    "col": "Params[2]",
    "en": "But when the Punishing Virus \"drawn\"\" by the specialized frame outpaces the rate the Omega Weapon can \"\"absorb\" it, and the infection passes your threshold...",
@@ -4008,7 +3918,7 @@
    "en": "After the two Purifying Force Constructs left, Nikola once again picks up the mission requests to investigate the traitors. They came from many departments, but only the change of location was provided by the Control Court.",
    "pt": "Depois que as duas saem, Nikola retoma os pedidos de investigação dos traidores. Vieram de vários departamentos, mas só a mudança de local partiu da Corte de Controle.",
    "quem": "",
-   "problema": "glossario:Construct"
+   "problema": "glossario:Control Court"
   },
   {
    "arq": "historia/01 Historia principal/020 19 A New Divide.json",
@@ -4028,7 +3938,7 @@
    "en": "After the two Purifying Force Constructs left, Nikola once again picks up the mission requests to investigate the traitors. They came from many departments, but only the change of location was provided by the Control Court.",
    "pt": "Depois que as duas saem, Nikola retoma os pedidos de investigação dos traidores. Vieram de vários departamentos, mas só a mudança de local partiu da Corte de Controle.",
    "quem": "",
-   "problema": "glossario:Control Court"
+   "problema": "glossario:Construct"
   },
   {
    "arq": "historia/01 Historia principal/020 19 A New Divide.json",
@@ -4418,7 +4328,7 @@
    "en": "Numerous bullets are coming from all directions. Some are fired from behind the rocks, some from the shoal... A bullet fired directly behind the Purifying Force soldier barely misses his ear to hit the nearest Hetero-Creature.",
    "pt": "Balas vêm de todas as direções, de trás das rochas e dos bancos de areia... Um tiro atrás do soldado passa rente à orelha e atinge a criatura mais próxima.",
    "quem": "",
-   "problema": "glossario:Hetero-Creature"
+   "problema": "glossario:Purifying Force"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4428,7 +4338,7 @@
    "en": "Numerous bullets are coming from all directions. Some are fired from behind the rocks, some from the shoal... A bullet fired directly behind the Purifying Force soldier barely misses his ear to hit the nearest Hetero-Creature.",
    "pt": "Balas vêm de todas as direções, de trás das rochas e dos bancos de areia... Um tiro atrás do soldado passa rente à orelha e atinge a criatura mais próxima.",
    "quem": "",
-   "problema": "glossario:Purifying Force"
+   "problema": "glossario:Hetero-Creature"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4458,7 +4368,7 @@
    "en": "It swings its tide-like arm to crush all the Hetero-Creatures in its way, then raises the arm again to aim at the Purifying Force soldiers holding torches. Their weapons are unable to tackle an enemy of this size.",
    "pt": "Ela move o braço como uma onda e esmaga as criaturas no caminho. Então mira os soldados com sinalizadores. Suas armas não conseguem enfrentar um inimigo daquele tamanho.",
    "quem": "",
-   "problema": "glossario:Hetero-Creature"
+   "problema": "glossario:Purifying Force"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4468,7 +4378,7 @@
    "en": "It swings its tide-like arm to crush all the Hetero-Creatures in its way, then raises the arm again to aim at the Purifying Force soldiers holding torches. Their weapons are unable to tackle an enemy of this size.",
    "pt": "Ela move o braço como uma onda e esmaga as criaturas no caminho. Então mira os soldados com sinalizadores. Suas armas não conseguem enfrentar um inimigo daquele tamanho.",
    "quem": "",
-   "problema": "glossario:Purifying Force"
+   "problema": "glossario:Hetero-Creature"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4508,7 +4418,7 @@
    "en": "The Purifying Force soldier shoves a flare into the Hetero-Creature's throat. Its twisted face is lit up by the burning flames.",
    "pt": "O soldado enfia um sinalizador na garganta da criatura. As chamas iluminam seu rosto retorcido.",
    "quem": "",
-   "problema": "glossario:Hetero-Creature"
+   "problema": "glossario:Purifying Force"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4518,7 +4428,7 @@
    "en": "The Purifying Force soldier shoves a flare into the Hetero-Creature's throat. Its twisted face is lit up by the burning flames.",
    "pt": "O soldado enfia um sinalizador na garganta da criatura. As chamas iluminam seu rosto retorcido.",
    "quem": "",
-   "problema": "glossario:Purifying Force"
+   "problema": "glossario:Hetero-Creature"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4538,7 +4448,7 @@
    "en": "As the fog gradually dissipates, other Hetero-Creatures also fall back to the sea. When the sea surface is peaceful again, other Purifying Force soldiers also come out from their hiding places while vigilantly searching for any remaining enemies.",
    "pt": "Com a névoa se dissipando, as outras criaturas voltam ao mar. Quando a superfície se acalma, os soldados saem dos esconderijos e procuram inimigos restantes com atenção.",
    "quem": "",
-   "problema": "glossario:Hetero-Creature"
+   "problema": "glossario:Purifying Force"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4548,16 +4458,6 @@
    "en": "As the fog gradually dissipates, other Hetero-Creatures also fall back to the sea. When the sea surface is peaceful again, other Purifying Force soldiers also come out from their hiding places while vigilantly searching for any remaining enemies.",
    "pt": "Com a névoa se dissipando, as outras criaturas voltam ao mar. Quando a superfície se acalma, os soldados saem dos esconderijos e procuram inimigos restantes com atenção.",
    "quem": "",
-   "problema": "glossario:Purifying Force"
-  },
-  {
-   "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03008ba.tab.bytes",
-   "linha": "58",
-   "col": "Params[2]",
-   "en": "Thanks to their caution, not many Purifying Force members are infected or injured, but the relentless battles over many days have made everyone's nerves extremely tense. Nonetheless, they have survived another night of Hetero-Creature attack.",
-   "pt": "Graças à cautela, poucos foram infectados ou feridos. Mas os dias de batalhas incessantes deixaram todos tensos. Ainda assim, sobreviveram a mais uma noite.",
-   "quem": "",
    "problema": "glossario:Hetero-Creature"
   },
   {
@@ -4569,6 +4469,16 @@
    "pt": "Graças à cautela, poucos foram infectados ou feridos. Mas os dias de batalhas incessantes deixaram todos tensos. Ainda assim, sobreviveram a mais uma noite.",
    "quem": "",
    "problema": "glossario:Purifying Force"
+  },
+  {
+   "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx03008ba.tab.bytes",
+   "linha": "58",
+   "col": "Params[2]",
+   "en": "Thanks to their caution, not many Purifying Force members are infected or injured, but the relentless battles over many days have made everyone's nerves extremely tense. Nonetheless, they have survived another night of Hetero-Creature attack.",
+   "pt": "Graças à cautela, poucos foram infectados ou feridos. Mas os dias de batalhas incessantes deixaram todos tensos. Ainda assim, sobreviveram a mais uma noite.",
+   "quem": "",
+   "problema": "glossario:Hetero-Creature"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4798,7 +4708,7 @@
    "en": "Good, now the Engineering Force also has a standard squad... But we need at least one more squad of Constructs.",
    "pt": "Ótimo, agora a Engenharia também tem um esquadrão padrão... Mas precisamos de ao menos mais um.",
    "quem": "Lee",
-   "problema": "glossario:Construct"
+   "problema": "glossario:Engineering Force"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4808,7 +4718,7 @@
    "en": "Good, now the Engineering Force also has a standard squad... But we need at least one more squad of Constructs.",
    "pt": "Ótimo, agora a Engenharia também tem um esquadrão padrão... Mas precisamos de ao menos mais um.",
    "quem": "Lee",
-   "problema": "glossario:Engineering Force"
+   "problema": "glossario:Construct"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4848,7 +4758,7 @@
    "en": "Vera blocks the Hetero-Creatures' attack for a few isolated Purifying Force members with her katana, then slashes one of the enemies in half.",
    "pt": "Vera bloqueia ataques com a katana para proteger membros isolados e corta um inimigo ao meio.",
    "quem": "",
-   "problema": "glossario:Hetero-Creature"
+   "problema": "glossario:Purifying Force"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4858,7 +4768,7 @@
    "en": "Vera blocks the Hetero-Creatures' attack for a few isolated Purifying Force members with her katana, then slashes one of the enemies in half.",
    "pt": "Vera bloqueia ataques com a katana para proteger membros isolados e corta um inimigo ao meio.",
    "quem": "",
-   "problema": "glossario:Purifying Force"
+   "problema": "glossario:Hetero-Creature"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4908,7 +4818,7 @@
    "en": "Just when Vera's infection level keeps rising, someone hurls a katana over, impaling the Hetero-Creature to the rock. It was the Purifying Force soldier named Issarius.",
    "pt": "Enquanto sua infecção sobe, alguém lança uma katana e prende a criatura à rocha. É Issarius.",
    "quem": "",
-   "problema": "glossario:Hetero-Creature"
+   "problema": "glossario:Purifying Force"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4918,7 +4828,7 @@
    "en": "Just when Vera's infection level keeps rising, someone hurls a katana over, impaling the Hetero-Creature to the rock. It was the Purifying Force soldier named Issarius.",
    "pt": "Enquanto sua infecção sobe, alguém lança uma katana e prende a criatura à rocha. É Issarius.",
    "quem": "",
-   "problema": "glossario:Purifying Force"
+   "problema": "glossario:Hetero-Creature"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4958,7 +4868,7 @@
    "en": "The center of the coastline is most severely damaged by the waves. The Purifying Force members have no time to respond before their positions are stormed by a sudden wave of Hetero-Creatures.",
    "pt": "O centro da costa sofre mais. Os soldados não têm tempo de reagir antes de suas posições serem invadidas por uma onda repentina de criaturas.",
    "quem": "",
-   "problema": "glossario:Hetero-Creature"
+   "problema": "glossario:Purifying Force"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -4968,7 +4878,7 @@
    "en": "The center of the coastline is most severely damaged by the waves. The Purifying Force members have no time to respond before their positions are stormed by a sudden wave of Hetero-Creatures.",
    "pt": "O centro da costa sofre mais. Os soldados não têm tempo de reagir antes de suas posições serem invadidas por uma onda repentina de criaturas.",
    "quem": "",
-   "problema": "glossario:Purifying Force"
+   "problema": "glossario:Hetero-Creature"
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
@@ -5222,16 +5132,6 @@
   },
   {
    "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03010ba.tab.bytes",
-   "linha": "195",
-   "col": "Params[2]",
-   "en": "It's okay, Commandant Simon. I won't go back to the Forsaken. Given the connection between me and the Ascendants, I would only bring danger to Watanabe.",
-   "pt": "Tudo bem, Comandante Simon. Não vou voltar aos Abandonados. Com minha ligação com os Ascendentes, eu só colocaria Watanabe em perigo.",
-   "quem": "Noan",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/021 20 Across the Ruined Sea.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx03013ea.tab.bytes",
    "linha": "30",
    "col": "Params[2]",
@@ -5273,42 +5173,12 @@
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx03203ba.tab.bytes",
-   "linha": "135",
-   "col": "Params[2]",
-   "en": "Right. A M.I.N.D. connection would synchronize the consciousness of the commandant and the Construct—at the cost of the commandant's mental stability, that is.",
-   "pt": "Sim. Ela sincroniza a consciência do Comandante e do Constructo, ao custo da estabilidade mental do Comandante.",
-   "quem": "Asimov",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03203ba.tab.bytes",
    "linha": "136",
    "col": "Params[2]",
    "en": "The effects were so detrimental... that there were a few dozen commandants who had to retire early with side effects from using remote connection during the initial phase of the Reconquista Age.",
    "pt": "Os efeitos eram tão graves que dezenas precisaram se aposentar cedo pelas sequelas na fase inicial da Era da Reconquista.",
    "quem": "Asimov",
    "problema": "glossario:Commandant"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03203ba.tab.bytes",
-   "linha": "136",
-   "col": "Params[2]",
-   "en": "The effects were so detrimental... that there were a few dozen commandants who had to retire early with side effects from using remote connection during the initial phase of the Reconquista Age.",
-   "pt": "Os efeitos eram tão graves que dezenas precisaram se aposentar cedo pelas sequelas na fase inicial da Era da Reconquista.",
-   "quem": "Asimov",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03203ba.tab.bytes",
-   "linha": "143",
-   "col": "Params[2]",
-   "en": "Why is it, then... that I'm seeing Murray's name in this name list for a remote connection test?",
-   "pt": "Então por que... vejo o nome de Murray nesta lista de testes remotos?",
-   "quem": "Lee",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
@@ -5419,16 +5289,6 @@
    "pt": "É. Não revelam nada da pesquisa, e você também deve saber pouco.",
    "quem": "Lucia",
    "problema": "glossario:Commandant"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03204ba.tab.bytes",
-   "linha": "156",
-   "col": "Params[2]",
-   "en": "You stop cold when your terminal starts ringing with a connection request.",
-   "pt": "Seu terminal toca com uma chamada.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
@@ -5703,16 +5563,6 @@
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx03206ba.tab.bytes",
-   "linha": "150",
-   "col": "Params[2]",
-   "en": "Phew, that came and went fast. I'm feeling okay now. C'mon, I'm a full-fledged commandant that passed the remote connection test.",
-   "pt": "Ufa, passou rápido. Estou bem. Sou um Comandante qualificado, aprovado no teste remoto.",
-   "quem": "Murray",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03206ba.tab.bytes",
    "linha": "151",
    "col": "Params[2]",
    "en": "Oh... but I suppose your commandant is probably more full-fledged than I am.",
@@ -5739,16 +5589,6 @@
    "pt": "Todos devem ir à plataforma para combate terrestre... Que ordem estranha.",
    "quem": "Lee",
    "problema": "glossario:Construct"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03206ba.tab.bytes",
-   "linha": "173",
-   "col": "Params[2]",
-   "en": "I know. I won't be going to the surface because I'll be using remote connection. I'll be okay.",
-   "pt": "Eu sei. Não irei à superfície. Ficarei bem.",
-   "quem": "Murray",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
@@ -5849,16 +5689,6 @@
    "pt": "Quando Nikola ia chamar a segurança, uma chamada alarmante invade o canal.",
    "quem": "",
    "problema": "glossario:Parliament"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03207ba.tab.bytes",
-   "linha": "45",
-   "col": "Params[1]",
-   "en": "Liv, how's connection looking?",
-   "pt": "Liv, como está o sinal?",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
@@ -6213,16 +6043,6 @@
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx03209ba.tab.bytes",
-   "linha": "35",
-   "col": "Params[2]",
-   "en": "I can't reach anyone through my terminal either... Just in case, I'll open the authorization of my terminal so that I can immediately pick up signals once the connection is restored! I-it's not like I'm on any important missions anyway...",
-   "pt": "Também não consigo. Vou liberar o terminal para captar qualquer sinal! N-nem estou em missão importante...",
-   "quem": "Sica",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03209ba.tab.bytes",
    "linha": "86",
    "col": "Params[2]",
    "en": "—It's the Mind Beacon contamination! You know you must quickly steady your mind...",
@@ -6523,26 +6343,6 @@
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx03211ba.tab.bytes",
-   "linha": "170",
-   "col": "Params[2]",
-   "en": "The device is functioning normally, but I'm unable to establish a connection to Babylonia's comms channel for some reason. The interrupted call with Mr. Asimov might be caused by...",
-   "pt": "O aparelho está funcionando normalmente, mas, por algum motivo, não consigo acessar o canal de comunicação de Babylonia. A ligação interrompida com o senhor Asimov pode ter sido causada por...",
-   "quem": "Liv",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03211ba.tab.bytes",
-   "linha": "172",
-   "col": "Params[2]",
-   "en": "The severed connection of Babylonia's communication channel suggests a situation that may already be spiraling beyond control there.",
-   "pt": "A interrupção do canal de comunicação de Babylonia sugere que a situação lá talvez já esteja saindo do controle.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03211ba.tab.bytes",
    "linha": "289",
    "col": "Params[2]",
    "en": "The strange electromagnetic radiation, the unknow tower, and the disordered Mind Beacons... all have merged into a chaotic tapestry, entwining within your mind.",
@@ -6683,16 +6483,6 @@
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx03213ea.tab.bytes",
-   "linha": "182",
-   "col": "Params[2]",
-   "en": "The moment the connection is shattered, once again, Lee finds himself drowning in the overwhelming flood of information caused by the M.I.N.D. overload.",
-   "pt": "Ao romper, volta a se afogar na inundação da sobrecarga.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03213ea.tab.bytes",
    "linha": "292",
    "col": "Params[2]",
    "en": "Lee still remembers his comment on Commandant's wish—\"boring.\"",
@@ -6763,26 +6553,6 @@
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx03214bb.tab.bytes",
-   "linha": "113",
-   "col": "Params[2]",
-   "en": "He uses his body to block Tifa's last strike and the Punishing Virus invades his frame through the wound. It is only thanks to the connection with Commandant's Mind Beacon that the infection level did not exceed the limit and is starting to decrease.",
-   "pt": "Bloqueou o último golpe de Tifa com o corpo, e o vírus entrou pela ferida. Só o Farol Mental do Comandante conteve a infecção, que começa a cair.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03214bb.tab.bytes",
-   "linha": "128",
-   "col": "Params[2]",
-   "en": "(My M.I.N.D. and the connection to frame control... is being blocked?)",
-   "pt": "(A ligação entre minha M.I.N.D. e o controle da estrutura está bloqueada?)",
-   "quem": "Lee",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03214bb.tab.bytes",
    "linha": "134",
    "col": "Params[2]",
    "en": "Although the speed of evacuation is severely hindered and they have been surrounded by the Corrupted several times, Gray Raven does not entertain the thought of abandoning him for even one second.",
@@ -6819,16 +6589,6 @@
    "pt": "Foi a mensagem que ouviu ao proteger o irmão do menino. Ecoou numa voz familiar em seu coração, como um pensamento próprio... ou uma mensagem através do tempo e espaço.",
    "quem": "",
    "problema": "glossario:Corrupted"
-  },
-  {
-   "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03215ec.tab.bytes",
-   "linha": "57",
-   "col": "Params[2]",
-   "en": "Murray has been enrolled in F.O.S. for some time now, this college is his best chance to establish connections with leaders of Babylonia.",
-   "pt": "Murray está matriculado na F.O.S. há algum tempo. A academia é sua melhor chance de se aproximar dos líderes de Babylonia.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/022 21 Spiral of Chronos.json",
@@ -6962,26 +6722,6 @@
   },
   {
    "arq": "historia/01 Historia principal/023 22 Renaissance du Fantastique.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03310ba.tab.bytes",
-   "linha": "61",
-   "col": "Params[2]",
-   "en": "On a personal level, she does not want to deepen her connection with this overly young commandant.",
-   "pt": "A nível pessoal, ela não quer aprofundar a sua ligação com este comandante demasiado jovem.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/023 22 Renaissance du Fantastique.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03311ea.tab.bytes",
-   "linha": "30",
-   "col": "Params[2]",
-   "en": "I have never laid eyes upon the real Kowloong. The only genuine connection I have with that place is through the physical materials used in constructing my body. Cervantes acquired them from Kowloong in the pursuit of precision and intricate details.",
-   "pt": "Nunca coloquei os olhos no Kowloong real. A única ligação genuína que tenho com aquele lugar é através dos materiais físicos utilizados na construção do meu corpo. Cervantes os adquiriu de Kowloong em busca de precisão e detalhes intrincados.",
-   "quem": "Qu",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/023 22 Renaissance du Fantastique.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx03323ba.tab.bytes",
    "linha": "44",
    "col": "Params[2]",
@@ -6999,16 +6739,6 @@
    "pt": "Juntos, construiremos nossa própria arca, guiando todos os mecanoides em direção a um refúgio de consolo e pertencimento.",
    "quem": "Arcana",
    "problema": "glossario:Construct"
-  },
-  {
-   "arq": "historia/01 Historia principal/023 22 Renaissance du Fantastique.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03323ba.tab.bytes",
-   "linha": "259",
-   "col": "Params[2]",
-   "en": "The figure who emerges is none other than the \"Hierophant\" of the Church, one of the earliest mechanoids with whom Cervantes forged a connection here. Given the plethora of monikers circulating among the members, Cervantes has come to refer to him simply as \"Hierophant\".",
-   "pt": "A figura que emerge não é outra senão o “Hierofante” da Igreja, um dos primeiros mecanoides com quem Cervantes estabeleceu aqui uma ligação. Dada a infinidade de apelidos que circulam entre os membros, Cervantes passou a se referir a ele simplesmente como \"Hierofante\".",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/023 22 Renaissance du Fantastique.json",
@@ -7049,16 +6779,6 @@
    "pt": "Uma figura longa e esguia aparece perto dos destroços não muito depois da partida do Renegado.",
    "quem": "",
    "problema": "glossario:Forsaken"
-  },
-  {
-   "arq": "historia/01 Historia principal/024 23 Wintry Shackles.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03415ba.tab.bytes",
-   "linha": "26",
-   "col": "Params[2]",
-   "en": "I was glad to see those changes in you. But they also reinforced the connection between you and the Ascension-Network.",
-   "pt": "Fiquei feliz em ver essas mudanças em você. Mas também reforçaram a ligação entre vocês e a Rede de Ascensão.",
-   "quem": "Alpha",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/025 24 Chaos Unsnarled.json",
@@ -7139,16 +6859,6 @@
    "pt": "Os gêmeos que trazem desastres, o Hetero-Humanóide Chiko, Hetero-Sapiens, anfitriões... e as Projeções da Maré Vermelha que carregam as memórias dos mortos.",
    "quem": "",
    "problema": "glossario:Hetero-Humanoid"
-  },
-  {
-   "arq": "historia/01 Historia principal/027 26 Cradle Parade.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx03908ba.tab.bytes",
-   "linha": "269",
-   "col": "Params[2]",
-   "en": "You didn't notice the hair accessory back then. But now it seems that there might be a connection between Rosa and Lithos.",
-   "pt": "Você não percebeu o acessório de cabelo naquela época. Mas agora parece que pode haver uma ligação entre Rosa e Lithos.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/027 26 Cradle Parade.json",
@@ -7839,16 +7549,6 @@
    "pt": "\"No futuro distante, quando Chiko morrer no Aquário Copperfield, sua forma hetero-humanóide será capaz de processar dados mais complexos, graças a sua intacta M.I.N.D.",
    "quem": "",
    "problema": "glossario:Hetero-Humanoid"
-  },
-  {
-   "arq": "historia/01 Historia principal/032 31 Shaper's Ripples.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx04821ba.tab.bytes",
-   "linha": "242",
-   "col": "Params[2]",
-   "en": "As if sensing the weakening connection that restrains Cradle, her kindred Hetero-Creatures, no longer held back, begin emerging from both sides of the Red Tide.",
-   "pt": "Como se sentindo a ligação enfraquecedora que detém Cradle, suas criaturas gêmeas hetero-céu, não mais se retraíram, começassem a emergir de ambos os lados da Maré Vermelha.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/032 31 Shaper's Ripples.json",
@@ -9172,36 +8872,6 @@
   },
   {
    "arq": "historia/01 Historia principal/039 38 Sightline Breach.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx06211ba.tab.bytes",
-   "linha": "514",
-   "col": "Params[2]",
-   "en": "Your father has a master's in computer science, you know. I learned all this during my doctoral studies, and I was the head of Project [Connection]. Not a bad teacher to have.",
-   "pt": "Seu pai tem mestrado em ciência da computação, sabe. Eu aprendi tudo isso durante meus estudos de doutorado, e eu era o chefe do Projeto [Connection]. Não é um mau professor para se ter.",
-   "quem": "Yan Zhen",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/039 38 Sightline Breach.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx06214ba.tab.bytes",
-   "linha": "430",
-   "col": "Params[2]",
-   "en": "I can't believe that paper was ever published. He must have had connections.",
-   "pt": "Não acredito que o jornal já foi publicado. Ele deve ter tido contatos.",
-   "quem": "Classmate A",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/039 38 Sightline Breach.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx06214ba.tab.bytes",
-   "linha": "458",
-   "col": "Params[2]",
-   "en": "Project [Connection]?",
-   "pt": "Projeto [Connection]?",
-   "quem": "Yan Zhen",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/01 Historia principal/039 38 Sightline Breach.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx06219ba.tab.bytes",
    "linha": "230",
    "col": "Params[2]",
@@ -9349,16 +9019,6 @@
    "pt": "...assediado por nossas forças terrestres, o Submisso John Doe foi levado até a borda da zona de radiação de Carthaki.",
    "quem": "Nikola",
    "problema": "glossario:Ascendant"
-  },
-  {
-   "arq": "historia/01 Historia principal/041 40 A Better Tomorrow.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx06403ba.tab.bytes",
-   "linha": "323",
-   "col": "Params[2]",
-   "en": "Connection lost... Connection lost...",
-   "pt": "Ligação perdida... Ligação perdida...",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/041 40 A Better Tomorrow.json",
@@ -9679,16 +9339,6 @@
    "pt": "O crédito vai para os Karenina e 【kuroname】, que vieram como sempre. Agora que as comunicações do Atlântico voltaram, os talentos que o TCE tem mantido em segredo estarão a caminho da linha de frente esta semana.",
    "quem": "Collins",
    "problema": "glossario:Engineering Force"
-  },
-  {
-   "arq": "historia/01 Historia principal/044 43 Anchored in Faith.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx06909ba.tab.bytes",
-   "linha": "261",
-   "col": "Params[2]",
-   "en": "Wells studies the student before him. That Helio, the one he had mentally dismissed as another family connection not long ago.",
-   "pt": "Wells estuda o aluno antes dele. Que Helio, aquele que ele tinha mentalmente demitido como outra ligação familiar não há muito tempo.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/01 Historia principal/044 43 Anchored in Faith.json",
@@ -10213,32 +9863,12 @@
   {
    "arq": "historia/02 Historia oculta/017 17 Steering By Light.json",
    "chave": "assets/temp/bytes/client/movie/movies/movieyc06804ba.tab.bytes",
-   "linha": "35",
-   "col": "Params[2]",
-   "en": "But that ends now. \"Helio\", you're finally here. The moment you used that emergency connection code, I knew. Humanity came back.",
-   "pt": "Mas isso acaba agora. \"Helio\", finalmente chegou. No momento que usou o código de emergência, eu soube. A humanidade voltou.",
-   "quem": "Abyss Passer",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/02 Historia oculta/017 17 Steering By Light.json",
-   "chave": "assets/temp/bytes/client/movie/movies/movieyc06804ba.tab.bytes",
    "linha": "120",
    "col": "Params[2]",
    "en": "That's right, Captain. What's attacking the ship right now isn't the Corrupted.",
    "pt": "Isso mesmo, Capitão. São outros inimigos que estão atacando o navio agora.",
    "quem": "Adelyde",
    "problema": "glossario:Corrupted"
-  },
-  {
-   "arq": "historia/02 Historia oculta/017 17 Steering By Light.json",
-   "chave": "assets/temp/bytes/client/movie/movies/movieyc06804ba.tab.bytes",
-   "linha": "162",
-   "col": "Params[2]",
-   "en": "...External connection established.",
-   "pt": "Ligação externa estabelecida.",
-   "quem": "System",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/02 Historia oculta/017 17 Steering By Light.json",
@@ -10753,16 +10383,6 @@
   {
    "arq": "historia/03 Floating Record/009 ER08 The Long Goodbye.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx04716ba.tab.bytes",
-   "linha": "84",
-   "col": "Params[2]",
-   "en": "What's your connection to these two Constructs?",
-   "pt": "Qual é a sua ligação com estes dois Constructos?",
-   "quem": "Staff Member",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/03 Floating Record/009 ER08 The Long Goodbye.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx04716ba.tab.bytes",
    "linha": "233",
    "col": "Params[2]",
    "en": "Listen—there was a strange Corrupted wandering around earlier. Its Punishing readings were off the charts. I think it's still nearby... This is bad. I need to get out of here fast.",
@@ -11072,26 +10692,6 @@
   },
   {
    "arq": "historia/03 Floating Record/012 ER11 Begin Anew.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx05413ba.tab.bytes",
-   "linha": "27",
-   "col": "Params[0]",
-   "en": "DEEP M.I.N.D. CONNECTION ESTABLISHED",
-   "pt": "REDE DE DEP M.I.N.D. ESTABELECEDA",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/03 Floating Record/012 ER11 Begin Anew.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx05413ba.tab.bytes",
-   "linha": "28",
-   "col": "Params[2]",
-   "en": "DEEP M.I.N.D. CONNECTION ESTABLISHED",
-   "pt": "REDE DE DEP M.I.N.D. ESTABELECEDA",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/03 Floating Record/012 ER11 Begin Anew.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx05414ba.tab.bytes",
    "linha": "60",
    "col": "Params[2]",
@@ -11289,16 +10889,6 @@
    "pt": "Vera está familiarizado com essa tecnologia emergente, e seu frame está equipado com um sistema para se conectar com os Beacons Mind, mas ela ainda se sente desconfortável - é como permitir que alguém espie em seu mundo mental, o que parece muito estranho.",
    "quem": "",
    "problema": "glossario:Mind Beacon"
-  },
-  {
-   "arq": "historia/03 Floating Record/013 ER12 Spark to Wildfire.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx05512ba.tab.bytes",
-   "linha": "57",
-   "col": "Params[2]",
-   "en": "She stopped my first incident, and now she's here to interfere with this \"finale\" too... What a fateful connection we have.",
-   "pt": "Ela parou meu primeiro incidente, e agora ela está aqui para interferir com este \"finale\" também... Que ligação fatal temos.",
-   "quem": "Haynes",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/03 Floating Record/013 ER12 Spark to Wildfire.json",
@@ -11502,16 +11092,6 @@
   },
   {
    "arq": "historia/03 Floating Record/016 ER15 The Dying Sun.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx06503ba.tab.bytes",
-   "linha": "426",
-   "col": "Params[2]",
-   "en": "Connection designated as [SU-0]. Would you like to modify this name?",
-   "pt": "Ligação designada como [SU-0 ]. Gostaria de modificar esse nome?",
-   "quem": "System",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/03 Floating Record/016 ER15 The Dying Sun.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx06509ba.tab.bytes",
    "linha": "145",
    "col": "Params[2]",
@@ -11589,16 +11169,6 @@
    "pt": "Encontraram o amigo desaparecido, mas estão cercados de corruptos, pedindo ajuda...",
    "quem": "Kamui",
    "problema": "glossario:Corrupted"
-  },
-  {
-   "arq": "historia/03 Floating Record/016 ER15 The Dying Sun.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx06520ba.tab.bytes",
-   "linha": "82",
-   "col": "Params[2]",
-   "en": "Kamui speaks softly, his tone eerily calm, as if the events he describes bear no connection to him nor to the figure standing right there, the one who occupies so much of his past.",
-   "pt": "Kamui fala suavemente, seu tom estremecemente calmo, como se os eventos que ele descreve não tivessem ligação com ele nem com a figura que está bem ali, aquele que ocupa tanto de seu passado.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/03 Floating Record/016 ER15 The Dying Sun.json",
@@ -11961,16 +11531,6 @@
    "problema": "glossario:Corrupted"
   },
   {
-   "arq": "historia/05 Historia extra/001 EX00 Frozen Darkness.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviehd00407ba.tab.bytes",
-   "linha": "21",
-   "col": "Params[2]",
-   "en": "You must have a strong connection with the Narwhal, spanning such a long distance...",
-   "pt": "Sua ligação com o Narwhal deve ser forte para funcionar a essa distância...",
-   "quem": "α",
-   "problema": "glossario:connection"
-  },
-  {
    "arq": "historia/05 Historia extra/002 EX01 Grand Blue.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx01304ba.tab.bytes",
    "linha": "48",
@@ -11999,36 +11559,6 @@
    "pt": "Sim. Pela natureza semelhante à dos Ascendentes de Camu, conforme descreveram, e por estar num estado intermediário, do outro lado de um Constructo, mas sem chegar a Ascendente.",
    "quem": "Asimov",
    "problema": "glossario:Transcendant"
-  },
-  {
-   "arq": "historia/05 Historia extra/002 EX01 Grand Blue.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx01306ba.tab.bytes",
-   "linha": "28",
-   "col": "Params[2]",
-   "en": "Through Nikola's connections, we have fortunately found a frame that syncs well with your M.I.N.D. The performance might be slightly sub-par, but your functions will be relatively stable in it—in theory.",
-   "pt": "Pelos contatos de Nikola, encontramos uma estrutura que sincroniza bem com sua M.I.N.D. O desempenho é um pouco inferior, mas suas funções serão relativamente estáveis. Em teoria.",
-   "quem": "Asimov",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/05 Historia extra/002 EX01 Grand Blue.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx01306ba.tab.bytes",
-   "linha": "65",
-   "col": "Params[2]",
-   "en": "Camu extracts the connection cable from the pod and points it at the port on his frame.",
-   "pt": "Camu retira o cabo da cápsula e o aponta para a porta de dados da estrutura.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/05 Historia extra/002 EX01 Grand Blue.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx01306ba.tab.bytes",
-   "linha": "74",
-   "col": "Params[2]",
-   "en": "Camu links the connection cable to his data port and sits on the ground, as if asleep.",
-   "pt": "Camu conecta o cabo à porta de dados e se senta no chão, como se dormisse.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/05 Historia extra/002 EX01 Grand Blue.json",
@@ -13412,16 +12942,6 @@
   },
   {
    "arq": "historia/12 Eventos festivos/006 Poisson d'Avril.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviery00108ba.tab.bytes",
-   "linha": "13",
-   "col": "Params[2]",
-   "en": "According to my calculations run on Commandant's connection status, this mansion is the center of all signals.",
-   "pt": "De acordo com meus cálculos,  Comandante Esta mansão é o centro de todos os sinais.",
-   "quem": "Ayla",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/12 Eventos festivos/006 Poisson d'Avril.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviery00109ba.tab.bytes",
    "linha": "23",
    "col": "Params[2]",
@@ -13831,16 +13351,6 @@
    "problema": "glossario:Hetero-Creature"
   },
   {
-   "arq": "historia/14 Colaboracoes/003 Lamento di Phantasma.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx05611ba.tab.bytes",
-   "linha": "94",
-   "col": "Params[2]",
-   "en": "Tell me the details about that white light from before. What connection do you have with the Hetero-Creatures?",
-   "pt": "Conte-me os detalhes sobre aquela luz branca de antes. Que ligação você tem com as Heterocriaturas?",
-   "quem": "Vanessa",
-   "problema": "glossario:connection"
-  },
-  {
    "arq": "historia/14 Colaboracoes/004 Dream of Stagnant Cycle.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviezx07006ba.tab.bytes",
    "linha": "370",
@@ -13849,16 +13359,6 @@
    "pt": "A conexão da Mente Beacon está quase estabelecida! Estaremos com você em breve!",
    "quem": "Lee",
    "problema": "glossario:Mind Beacon"
-  },
-  {
-   "arq": "historia/14 Colaboracoes/004 Dream of Stagnant Cycle.json",
-   "chave": "assets/temp/bytes/client/movie/movies/moviezx07007ba.tab.bytes",
-   "linha": "180",
-   "col": "Params[2]",
-   "en": "Mind Beacon connection with Commandant established, combat zone confirmed!",
-   "pt": "Ligação de Farol Mental com Comandante estabelecida, zona de combate confirmada!",
-   "quem": "Lucia",
-   "problema": "glossario:connection"
   },
   {
    "arq": "historia/14 Colaboracoes/004 Dream of Stagnant Cycle.json",
@@ -14963,16 +14463,6 @@
   {
    "arq": "historia/resumos.json",
    "chave": "assets/temp/bytes/client/movie/movieskipsummary.tab.bytes",
-   "linha": "ZX05519BA",
-   "col": "SummaryContent",
-   "en": "Before breaking herself once more, Vera remembers her original purpose. She recalls why she decided to help the commandant back then, and sees clearly the connection between them.\\nThis time, she willingly becomes the commandant's blade, gladly accepting to burn until nothing remains in their hands.",
-   "pt": "Antes de se despedaçar mais uma vez, Vera se lembra de seu propósito original. Recorda por que decidiu ajudar o Comandante naquela época e enxerga com clareza o laço que a une ao Comandante.\\nDesta vez, ela se torna de bom grado a lâmina do Comandante e aceita, feliz, queimar até não restar nada em suas mãos.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "historia/resumos.json",
-   "chave": "assets/temp/bytes/client/movie/movieskipsummary.tab.bytes",
    "linha": "ZX06920BA",
    "col": "SummaryContent",
    "en": "Realizing that fragments of Arius' consciousness have corrupted her teacher, Adelyde fights to bring Rusalka back to herself.",
@@ -14998,7 +14488,7 @@
    "en": "The Inver-Device is the first line of defense against the Punishing Virus for all Constructs.\\nAccording to the upgrade plan made by humans, Constructs are allowed to receive the Mind Beacons of nearby Commandants through the Inver-Device.\\nThis is also an important precondition for the current Construct/Commandant tactical system.",
    "pt": "O Inver-Device é a primeira defesa dos Constructos contra o Vírus Punishing.\\nPelo plano de aprimoramento humano, permite receber os Faróis Mentais dos Comandantes próximos.\\nÉ uma condição essencial para o atual sistema tático de Constructos e Comandantes.",
    "quem": "",
-   "problema": "glossario:Mind Beacon"
+   "problema": "glossario:Inver-Device"
   },
   {
    "arq": "interface/loading.json",
@@ -15008,17 +14498,7 @@
    "en": "The Inver-Device is the first line of defense against the Punishing Virus for all Constructs.\\nAccording to the upgrade plan made by humans, Constructs are allowed to receive the Mind Beacons of nearby Commandants through the Inver-Device.\\nThis is also an important precondition for the current Construct/Commandant tactical system.",
    "pt": "O Inver-Device é a primeira defesa dos Constructos contra o Vírus Punishing.\\nPelo plano de aprimoramento humano, permite receber os Faróis Mentais dos Comandantes próximos.\\nÉ uma condição essencial para o atual sistema tático de Constructos e Comandantes.",
    "quem": "",
-   "problema": "glossario:Inver-Device"
-  },
-  {
-   "arq": "interface/loading.json",
-   "chave": "assets/temp/bytes/client/loading/loading.tab.bytes",
-   "linha": "13",
-   "col": "Desc",
-   "en": "Akdilek Commercial Alliance originated in the Middle East with Asslam, the Eternal Engine, as its territory.\\nA distinctive train culture has been developed during its long journey. It is also known as the express moving city-state.\\nAdhering to monarchy, its trading business has been across the Eurasian continent. It also has connections with various forces on the continent.\\nAkdilek Commercial Alliance advocates interests, but it also has deeply rooted contradictions. The current leader is Akdilek IV—Akdilek Jamilah Emil.",
-   "pt": "Originária do Oriente Médio, a Aliança Comercial Akdilek tem como território Asslam, o Motor Eterno.\\nSua longa jornada criou uma cultura ferroviária própria. Também é conhecida como cidade-Estado móvel expressa.\\nMonárquica, negocia pela Eurásia e mantém laços com várias forças do continente.\\nDefende seus interesses, mas tem contradições profundas. Sua líder atual é Akdilek IV: Akdilek Jamilah Emil.",
-   "quem": "",
-   "problema": "glossario:connection"
+   "problema": "glossario:Mind Beacon"
   },
   {
    "arq": "interface/loading.json",
@@ -15093,16 +14573,6 @@
   {
    "arq": "interface/loading.json",
    "chave": "assets/temp/bytes/client/loading/loading.tab.bytes",
-   "linha": "34",
-   "col": "Desc",
-   "en": "A base located on the dark, silent surface of the moon, now managed by Norman Mining Corp—the biggest mining corporations of the Golden Age.\\nTo test how zero-point energy would perform under low gravity in space, Babylonia's zero-point reactor and the manufacture of its engine were sent to the propulsion lab on the moon during Babylonia's production.\\nUpon discovering the connection between zero-point reactors and the Punishing Virus, the reactor and the lunar base that housed it have been half-abandoned to this day.",
-   "pt": "Base na superfície escura e silenciosa da Lua, administrada pela Norman Mining Corp, a maior mineradora da Era de Ouro.\\nPara testar a energia de ponto zero em baixa gravidade, o reator e a fabricação do motor de Babylonia foram levados ao laboratório lunar de propulsão.\\nApós a descoberta da ligação entre reatores e vírus, o reator e a base ficaram parcialmente abandonados até hoje.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "interface/loading.json",
-   "chave": "assets/temp/bytes/client/loading/loading.tab.bytes",
    "linha": "37",
    "col": "Desc",
    "en": "A city designed by WGAA's famous designer Michele Vasari in later Golden Age in memory of humans' achievements in this era, carrying the meaning of \"star of gathering.\"\\nThe construction plan was suspended due to the Punishing Virus outbreak. It was reconstructed by awakened machines who left the Church of Machina and became the city we see today.",
@@ -15129,16 +14599,6 @@
    "pt": "Maior instituição de pesquisa humana desde a Era de Ouro. Sob Dominik, foi o alicerce de confiança do Governo Mundial e impulsionou a ciência. Seu atual diretor de tecnologia é Asimov.\\nSuas conquistas, como fusão a frio, Gestalt, reator de ponto zero, Babylonia e teoria dos Constructos, criaram a Era de Ouro. Sua história continua sendo escrita.",
    "quem": "",
    "problema": "glossario:Science Council"
-  },
-  {
-   "arq": "interface/loading.json",
-   "chave": "assets/temp/bytes/client/loading/loading.tab.bytes",
-   "linha": "57",
-   "col": "Desc",
-   "en": "Akdilek Commercial Alliance originated in the Middle East with Asslam, the Eternal Engine, as its territory.\\nA distinctive train culture has been developed during its long journey. It is also known as the express moving city-state.\\nAdhering to monarchy, its trading business has been across the Eurasian continent. It also has connections with various forces on the continent.\\nAkdilek Commercial Alliance advocates interests, but it also has deeply rooted contradictions. The current leader is Akdilek IV—Akdilek Jamilah Emil.",
-   "pt": "Originária do Oriente Médio, a Aliança Comercial Akdilek tem como território Asslam, o Motor Eterno.\\nSua longa jornada criou uma cultura ferroviária própria. Também é conhecida como cidade-Estado móvel expressa.\\nMonárquica, negocia pela Eurásia e mantém laços com várias forças do continente.\\nDefende seus interesses, mas tem contradições profundas. Sua líder atual é Akdilek IV: Akdilek Jamilah Emil.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "interface/loading.json",
@@ -15249,16 +14709,6 @@
    "pt": "Formada por alta concentração de Punishing, tem origem e processo desconhecidos. Nenhum detector revela sua estrutura interna. Até o exterior observado pode não ser real. Ondas gravitacionais indicam inúmeros espaços dobrados, cada vez mais evidentes em direção ao topo.",
    "quem": "",
    "problema": "glossario:Punishing Virus"
-  },
-  {
-   "arq": "interface/telas/fubenprequel.json",
-   "chave": "prefab:resource/matrix/325e86369383bca6.uab",
-   "linha": "-23453167739640892",
-   "col": "m_Text",
-   "en": "Connection",
-   "pt": "Connection",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "interface/telas/uinewbietask.json",
@@ -15943,26 +15393,6 @@
   {
    "arq": "missoes/fuben.json",
    "chave": "assets/temp/bytes/share/fuben/mainlineluosaita/mainlineluosaitadocument.tab.bytes",
-   "linha": "10",
-   "col": "Desc",
-   "en": "Dossier ID: AG-INT-ORG-007\\nIntelligence Category: Analysis of Neutral Technological Organization\\nInformation Source: Arctic scholar interview records, Foundation public project statements, alliance forces logistical technical documents\\n\\nI. Core Profile\\nA technological organization formed organically by Arctic scholars, guided by the mission of uncovering lost legacy technologies, repairing gaps in Arctic technological development, and fostering a new Arctic technology ecosystem. It currently stands as a key force in technological research and knowledge preservation within the Arctic region.\\n\\nII. Key Figure: Mina\\nThe Foundation's de facto leader, combining a scholar's technical insight with a manager's ability to coordinate resources:\\nTechnological Philosophy: Firmly believes that \"old heritage is the stepping stone to new development.\" Values the archaeological recovery of legacy Arctic Route Union technologies, such as Amalgamator tech and special alloy forging, while emphasizing adaptive modification to meet present needs, and firmly opposing pure technological revivalism.\\nResource Integration: Through years of accumulated connections and deep familiarity with Arctic ruins, Mina is able to mobilize funding, equipment, and dispersed technical personnel to drive large-scale heritage excavation and restoration projects.",
-   "pt": "ID do dossiê: AG-INT-ORG-007\\nCategoria: análise de organização tecnológica neutra\\nFonte: entrevistas com pesquisadores do Ártico, comunicados públicos da Fundação e documentos técnicos de logística das forças aliadas\\n\\nI. Perfil\\nOrganização tecnológica que nasceu da iniciativa dos próprios pesquisadores do Ártico. Sua missão é recuperar tecnologias perdidas, preencher lacunas no desenvolvimento da região e fomentar um novo ecossistema tecnológico no Ártico. Hoje é uma instituição central para a pesquisa e a preservação do conhecimento na região.\\n\\nII. Figura central: Mina\\nLíder de fato da Fundação, reúne a capacidade técnica de uma pesquisadora e a capacidade de coordenar recursos de uma gestora:\\nFilosofia tecnológica: acredita que \"o patrimônio antigo serve de base para novos avanços\". Valoriza a recuperação arqueológica de tecnologias da antiga União da Rota Ártica, como os Amalgamadores e a forja de ligas especiais. Defende adaptá-las às necessidades atuais e se opõe a simplesmente reviver a tecnologia do passado.\\nIntegração de recursos: graças aos contatos de anos e ao conhecimento profundo das ruínas árticas, Mina consegue reunir financiamento, equipamento e profissionais dispersos para conduzir grandes projetos de escavação e restauração do patrimônio.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "missoes/fuben.json",
-   "chave": "assets/temp/bytes/share/fuben/mainlineluosaita/mainlineluosaitadocument.tab.bytes",
-   "linha": "15",
-   "col": "Desc",
-   "en": "Dossier ID: AG-INT-ELT-011\\nIntelligence Category: High-Threat Enemy Ascendant Analysis\\nSource: Battle Records\\nClassification: High-Threat Surveillance\\n\\nI. Identity\\nAscendant intervening in the Arctic war, who appears to share a tactical alliance with the Frostheart Emperor. Direct perpetrator of the Hetero-Creature infestations during the war, with suspected connection to the incident of Babylonia's fall. Poses a high physical and psychological threat to alliance forces through violence.\\nII. Key Traits\\nCombat Style: A berserker who employs brute force to breach defenses and physically subdue opponents (e.g., grabbing the light sword barehanded, immobilizing Rosetta by pinning her arms). Routinely utilizes primal attacks like headbutts and exhibits formidable damage resistance.\\nIII. Key Associations\\nSophiasburgh Battlefield: Intervened in the standoff between Rumyantsev and Rosetta; summoned Hetero-Creatures to surround alliance forces and subdue Rosetta through brute force.\\nBabylonia's Fall: Voluntarily acknowledged involvement. While direct evidence is currently lacking, demonstrated hostility establishes clear suspicion. Listed as primary suspect.",
-   "pt": "ID do dossiê: AG-INT-ELT-011\\nCategoria: análise de Ascendente inimigo de alto risco\\nFonte: registros de combate\\nClassificação: vigilância de alto risco\\n\\nI. Identidade\\nAscendente que intervém na guerra do Ártico e aparentemente mantém uma aliança tática com o Imperador do Coração de Gelo. Responsável direto pelas infestações de Criaturas Hetero durante a guerra e possivelmente ligado à queda de Babylonia. Sua violência representa uma grave ameaça física e psicológica para as forças aliadas.\\nII. Características principais\\nEstilo de combate: um guerreiro feroz que usa força bruta para romper defesas e dominar adversários fisicamente. Já segurou uma espada de luz com as mãos nuas e imobilizou Rosetta prendendo seus braços. Recorre a golpes como cabeçadas e apresenta grande resistência a danos.\\nIII. Ocorrências relacionadas\\nCampo de batalha de Sophiasburgh: interveio no confronto entre Rumyantsev e Rosetta, convocou Criaturas Hetero para cercar as forças aliadas e dominou Rosetta pela força.\\nQueda de Babylonia: admitiu espontaneamente seu envolvimento. Ainda faltam provas diretas, mas a hostilidade demonstrada reforça as suspeitas. É o principal suspeito.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "missoes/fuben.json",
-   "chave": "assets/temp/bytes/share/fuben/mainlineluosaita/mainlineluosaitadocument.tab.bytes",
    "linha": "15",
    "col": "Desc",
    "en": "Dossier ID: AG-INT-ELT-011\\nIntelligence Category: High-Threat Enemy Ascendant Analysis\\nSource: Battle Records\\nClassification: High-Threat Surveillance\\n\\nI. Identity\\nAscendant intervening in the Arctic war, who appears to share a tactical alliance with the Frostheart Emperor. Direct perpetrator of the Hetero-Creature infestations during the war, with suspected connection to the incident of Babylonia's fall. Poses a high physical and psychological threat to alliance forces through violence.\\nII. Key Traits\\nCombat Style: A berserker who employs brute force to breach defenses and physically subdue opponents (e.g., grabbing the light sword barehanded, immobilizing Rosetta by pinning her arms). Routinely utilizes primal attacks like headbutts and exhibits formidable damage resistance.\\nIII. Key Associations\\nSophiasburgh Battlefield: Intervened in the standoff between Rumyantsev and Rosetta; summoned Hetero-Creatures to surround alliance forces and subdue Rosetta through brute force.\\nBabylonia's Fall: Voluntarily acknowledged involvement. While direct evidence is currently lacking, demonstrated hostility establishes clear suspicion. Listed as primary suspect.",
@@ -15979,16 +15409,6 @@
    "pt": "ID do dossiê: AG-INT-MECH-012\\nCategoria: análise das capacidades de unidade inimiga central\\nFonte: registros de combate\\nClassificação: ameaça máxima\\n\\nI. Perfil\\nComo Amalgamador Supremo, Zack domina o campo de batalha controlando máquinas, Corrompidos e Criaturas Hetero. É uma causa direta do caos em combate.\\nII. Capacidades principais\\nManipulação memética: usa a caixa-preta do chassi para emitir ordens como \"obedeçam\" e \"ataquem\". Controla máquinas árticas, Corrompidos e Criaturas Hetero, sincronizando ataques e até forçando sua autodestruição para formar barreiras. Também causa distúrbios no M.I.N.D. dos Constructos, podendo subjugá-los completamente nos casos mais graves.\\nAmalgamação do fluxo global de informações: usa meios como a aurora vermelha para manter \"vigilância invisível\" e transmitir ordens em tempo real, coordenando as unidades dominadas sem interrupção.\\nIII. Características em combate\\nControle indiscriminado: afeta máquinas da facção do Imperador do Coração de Gelo e forças aliadas. O único critério conhecido é a \"compatibilidade\". O modo exato de ativação e as condições ocultas seguem desconhecidos.",
    "quem": "",
    "problema": "glossario:Hetero-Creature"
-  },
-  {
-   "arq": "missoes/fuben.json",
-   "chave": "assets/temp/bytes/share/fuben/mainlineluosaita/mainlineluosaitadocument.tab.bytes",
-   "linha": "19",
-   "col": "Desc",
-   "en": "Dossier ID: AG-INT-CHAR-012-1\\nIntelligence Category: Enemy Core Figure Post-Battle Analysis\\nSource: Rosetta's Testimony, ARU Genealogical Fragments, On-Site Investigation\\n\\nI. Core Identity and Background Supplementation\\nLineage and Career: Descendant of the Frostheart Emperor collateral line (distant relation, outside the core succession). Served initially as an astronaut before transferring to military service.\\nMilitary Profile: Rose as a hawk-faction commander known for hardline stances and decisive command. Rapid promotion was earned through martial achievements. Cultivated significant popular support via repeated demonstrations of integrity and justice, coupled with a dignified bearing.\\nPower Ascent: During the period of civil unrest, led a rebellion of young officers, motivated by dissatisfaction with the reigning Frostheart Emperor's governance. The revolt was later suppressed by the then-Warlord Rumyantsev. The subsequent transformation of their relationship into one of sovereign and vassal remains unexplained.\\nII. Current Status\\nConfirmed deceased. Suspected connection to [—].",
-   "pt": "ID do dossiê: AG-INT-CHAR-012-1\\nCategoria: análise pós-batalha de figura central inimiga\\nFonte: depoimento de Rosetta, fragmentos genealógicos da URA e investigação no local\\n\\nI. Identidade e histórico complementar\\nLinhagem e carreira: descendente de um ramo colateral do Imperador do Coração de Gelo, distante da linha principal de sucessão. Atuou primeiro como astronauta e depois ingressou nas forças armadas.\\nPerfil militar: destacou-se como comandante de uma facção linha-dura, conhecido por posições intransigentes e decisões firmes. Subiu depressa de patente graças às conquistas em combate. Sua postura digna e as repetidas demonstrações de integridade e justiça lhe renderam amplo apoio popular.\\nAscensão ao poder: durante a revolta civil, liderou uma rebelião de jovens oficiais insatisfeitos com o governo do Imperador do Coração de Gelo. A revolta foi reprimida por Rumyantsev, então Senhor da Guerra. Ainda não se sabe como a relação dos dois passou a ser a de soberano e vassalo.\\nII. Situação atual\\nMorte confirmada. Suspeita de ligação com [—].",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "missoes/fuben.json",
@@ -16463,36 +15883,6 @@
   {
    "arq": "missoes/task.json",
    "chave": "assets/temp/bytes/share/task/task.tab.bytes",
-   "linha": "10047",
-   "col": "Desc",
-   "en": "Use Connection Severed 10 times",
-   "pt": "Use Connection Severed 10 vezes",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "missoes/task.json",
-   "chave": "assets/temp/bytes/share/task/task.tab.bytes",
-   "linha": "10056",
-   "col": "Desc",
-   "en": "Defeat 6 enemies with one Connection Severed",
-   "pt": "Derrote 6 inimigos com uma única Connection Severed",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "missoes/task.json",
-   "chave": "assets/temp/bytes/share/task/task.tab.bytes",
-   "linha": "10057",
-   "col": "Desc",
-   "en": "Trigger Connection Severed 3 times consecutively",
-   "pt": "Ative Connection Severed 3 vezes consecutivas",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "missoes/task.json",
-   "chave": "assets/temp/bytes/share/task/task.tab.bytes",
    "linha": "3000426",
    "col": "Title",
    "en": "Event: Corrupted Battlefront",
@@ -16963,46 +16353,6 @@
   {
    "arq": "personagens/audio.json",
    "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "132014",
-   "col": "CvContent[0]",
-   "en": "Just a loose connection, very common problem. Usually, I just need to kick it... Hah! See, all good.",
-   "pt": "É só mau contato, muito comum. Normalmente basta chutar... Ha! Viu? Resolvido.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "132014",
-   "col": "CvContent[1]",
-   "en": "Just a loose connection, very common problem. Usually, I just need to kick it... Hah! See, all good.",
-   "pt": "É só mau contato, muito comum. Normalmente basta chutar... Ha! Viu? Resolvido.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "132014",
-   "col": "CvContent[2]",
-   "en": "Just a loose connection, very common problem. Usually, I just need to kick it... Hah! See, all good.",
-   "pt": "É só mau contato, muito comum. Normalmente basta chutar... Ha! Viu? Resolvido.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "132014",
-   "col": "CvContent[3]",
-   "en": "Just a loose connection, very common problem. Usually, I just need to kick it... Hah! See, all good.",
-   "pt": "É só mau contato, muito comum. Normalmente basta chutar... Ha! Viu? Resolvido.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
    "linha": "134015",
    "col": "CvContent[0]",
    "en": "I have almost mastered the sword. Unlike when using the bow, I can now fight side by side with Commandant... That's really wonderful.",
@@ -17923,46 +17273,6 @@
   {
    "arq": "personagens/audio.json",
    "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "145012",
-   "col": "CvContent[0]",
-   "en": "The connection between Constructs and humans? I was asked a similar question before Nigel, and my answer remains unchanged—it's the same soul in a different vessel; old wine in a new bottle.",
-   "pt": "A ligação entre Constructos e humanos? Já me fizeram uma pergunta parecida antes de Nigel, e minha resposta continua igual: é a mesma alma em outro recipiente. Vinho velho em garrafa nova.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "145012",
-   "col": "CvContent[1]",
-   "en": "The connection between Constructs and humans? I was asked a similar question before Nigel, and my answer remains unchanged—it's the same soul in a different vessel; old wine in a new bottle.",
-   "pt": "A ligação entre Constructos e humanos? Já me fizeram uma pergunta parecida antes de Nigel, e minha resposta continua igual: é a mesma alma em outro recipiente. Vinho velho em garrafa nova.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "145012",
-   "col": "CvContent[2]",
-   "en": "The connection between Constructs and humans? I was asked a similar question before Nigel, and my answer remains unchanged—it's the same soul in a different vessel; old wine in a new bottle.",
-   "pt": "A ligação entre Constructos e humanos? Já me fizeram uma pergunta parecida antes de Nigel, e minha resposta continua igual: é a mesma alma em outro recipiente. Vinho velho em garrafa nova.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "145012",
-   "col": "CvContent[3]",
-   "en": "The connection between Constructs and humans? I was asked a similar question before Nigel, and my answer remains unchanged—it's the same soul in a different vessel; old wine in a new bottle.",
-   "pt": "A ligação entre Constructos e humanos? Já me fizeram uma pergunta parecida antes de Nigel, e minha resposta continua igual: é a mesma alma em outro recipiente. Vinho velho em garrafa nova.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
    "linha": "145032",
    "col": "CvContent[0]",
    "en": "Please visit often if you can. I'm not the only one among the Forsaken who wants to see you. Alas... You don't seem to be fully aware of your own popularity.",
@@ -18079,46 +17389,6 @@
    "pt": "Muitos gostariam que você fosse um dos Renegados, mas acredito que qualquer um que lute pela mesma causa é nosso companheiro.",
    "quem": "",
    "problema": "glossario:Forsaken"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "165034",
-   "col": "CvContent[0]",
-   "en": "I was once told I'm too vulnerable, which is fine by me. It was softness and vulnerability that made me who I am today. If we stop caring, we lose our connection to the world. And you... you're mine, my anchor in this world.",
-   "pt": "Já disseram que sou vulnerável demais, e tudo bem. Foi a delicadeza e a vulnerabilidade que me tornaram quem sou. Se deixarmos de nos importar, perdemos nossa ligação com o mundo. E você... é a minha ligação, minha âncora neste mundo.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "165034",
-   "col": "CvContent[1]",
-   "en": "I was once told I'm too vulnerable, which is fine by me. It was softness and vulnerability that made me who I am today. If we stop caring, we lose our connection to the world. And you... you're mine, my anchor in this world.",
-   "pt": "Já disseram que sou vulnerável demais, e tudo bem. Foi a delicadeza e a vulnerabilidade que me tornaram quem sou. Se deixarmos de nos importar, perdemos nossa ligação com o mundo. E você... é a minha ligação, minha âncora neste mundo.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "165034",
-   "col": "CvContent[2]",
-   "en": "I was once told I'm too vulnerable, which is fine by me. It was softness and vulnerability that made me who I am today. If we stop caring, we lose our connection to the world. And you... you're mine, my anchor in this world.",
-   "pt": "Já disseram que sou vulnerável demais, e tudo bem. Foi a delicadeza e a vulnerabilidade que me tornaram quem sou. Se deixarmos de nos importar, perdemos nossa ligação com o mundo. E você... é a minha ligação, minha âncora neste mundo.",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
-   "arq": "personagens/audio.json",
-   "chave": "assets/temp/bytes/share/audio/cv.tab.bytes",
-   "linha": "165034",
-   "col": "CvContent[3]",
-   "en": "I was once told I'm too vulnerable, which is fine by me. It was softness and vulnerability that made me who I am today. If we stop caring, we lose our connection to the world. And you... you're mine, my anchor in this world.",
-   "pt": "Já disseram que sou vulnerável demais, e tudo bem. Foi a delicadeza e a vulnerabilidade que me tornaram quem sou. Se deixarmos de nos importar, perdemos nossa ligação com o mundo. E você... é a minha ligação, minha âncora neste mundo.",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "personagens/audio.json",
@@ -18171,16 +17441,6 @@
    "problema": "glossario:Corrupted"
   },
   {
-   "arq": "personagens/character.json",
-   "chave": "assets/temp/bytes/client/character/skill/characterskillteach.tab.bytes",
-   "linha": "1031003",
-   "col": "HeadLine[0]",
-   "en": "Goddess Connection System: <color=#0d70bc>Any 3-Ping/After triggering Light Penalty 5 times</color>",
-   "pt": "Goddess Connection System: <color=#0d70bc>Qualquer 3-Ping/Após ativar a Penalidade de Luz 5 vezes</color>",
-   "quem": "",
-   "problema": "glossario:connection"
-  },
-  {
    "arq": "personagens/signboard.json",
    "chave": "assets/temp/bytes/client/signboard/signboardfeedback.tab.bytes",
    "linha": "1020314",
@@ -18189,16 +17449,6 @@
    "pt": "Corrompi este lugar inteiro enquanto você estava fora... Brincadeira.",
    "quem": "",
    "problema": "glossario:Corrupted"
-  },
-  {
-   "arq": "tutoriais/functional.json",
-   "chave": "assets/temp/bytes/client/functional/skipfunctional.tab.bytes",
-   "linha": "20216",
-   "col": "Explain",
-   "en": "Complete \"Daily Activity Connection\" event missions",
-   "pt": "Concluir as missões do evento \"Daily Activity Connection\"",
-   "quem": "",
-   "problema": "glossario:connection"
   },
   {
    "arq": "tutoriais/guide.json",
@@ -18688,7 +17938,7 @@
    "en": "It seems to be reacting to those corrupted with the Punishing Virus now.",
    "pt": "Parece estar reagindo aos infectados pelo Punishing.",
    "quem": "",
-   "problema": "glossario:Punishing Virus"
+   "problema": "glossario:Corrupted"
   },
   {
    "arq": "tutoriais/guide.json",
@@ -18698,7 +17948,7 @@
    "en": "It seems to be reacting to those corrupted with the Punishing Virus now.",
    "pt": "Parece estar reagindo aos infectados pelo Punishing.",
    "quem": "",
-   "problema": "glossario:Corrupted"
+   "problema": "glossario:Punishing Virus"
   },
   {
    "arq": "tutoriais/guide.json",

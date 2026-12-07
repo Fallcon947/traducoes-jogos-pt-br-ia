@@ -4,6 +4,7 @@ Uso:
   python extrator/lotes.py resumo                         # traduzidos e pendentes por pasta de textos/
   python extrator/lotes.py estado                         # grava STATUS.md (mapa por arquivo: ✅ 🔄 ⬜, %, pendentes)
                                                           # e o bloco "Progresso" do ROADMAP.md; rode depois de importar
+  python extrator/lotes.py glossario                      # confere o glossario.json e regrava a seção 2 do guia
   python extrator/lotes.py novo <qtd> [prefixo] [--sem-memoria]
       próximas <qtd> pendências de textos/<prefixo> (ex.: historia/, itens/item.json). A memória de
       tradução resolve o que puder; o resto é listado para o tradutor:
@@ -80,6 +81,17 @@ def estado():
                          '`python extrator/lotes.py novo <qtd> <arquivo>`.', partes, 'tabela'):
         print(linha)
     print('-> STATUS.md e bloco "Progresso" do ROADMAP.md')
+    glossario_guia()
+
+
+def glossario_guia():
+    """Confere o glossario.json (formato comum) e regrava a tabela da seção 2 do TRANSLATION_GUIDE.md."""
+    import glossario as GL
+    g = json.load(open(GL.ARQ, encoding='utf-8'))
+    for e in GL.comum.validar(g):
+        print('glossário:', e)
+    GL.comum.atualizar_guia(GL.GUIA, g)
+    print(f'-> seção 2 do TRANSLATION_GUIDE.md ({len(g)} termos)')
 
 
 def novo(qtd, prefixo='', memoria=True):
@@ -289,6 +301,8 @@ if __name__ == '__main__':
         resumo()
     elif cmd == 'estado':
         estado()
+    elif cmd == 'glossario':
+        glossario_guia()
     elif cmd == 'novo':
         args = [a for a in sys.argv[2:] if not a.startswith('--')]
         novo(int(args[0]), args[1] if len(args) > 1 else '', '--sem-memoria' not in sys.argv)

@@ -5,7 +5,9 @@ Uso (a partir de ChaosZeroNightmare/, com o Python 3.14 do projeto):
       traduzidos e pendentes por pasta (e por arquivo com --arquivos).
   python extrator/lotes.py estado
       grava STATUS.md (mapa por arquivo: ✅ completo, 🔄 parcial com %, ⬜ não iniciado) e o bloco "Progresso" do
-      ROADMAP.md. Rode depois de importar lotes.
+      ROADMAP.md. Rode depois de importar lotes. Também roda o "glossario".
+  python extrator/lotes.py glossario
+      confere o glossario.json (formato comum) e regrava a tabela da seção 2 do TRANSLATION_GUIDE.md.
   python extrator/lotes.py novo <qtd> [prefixo] [--sem-memoria]
       próximas <qtd> pendências. Sem prefixo, segue a ordem de prioridade (ORDEM): interface (ui_* antes), história principal,
       outras histórias, cenas, tabelas. Com prefixo, só textos/<prefixo> (ex.: historia/story_main_part1, interface/ui_).
@@ -233,6 +235,17 @@ def estado():
     for linha in E.gerar(T.RAIZ, c, lambda a: a.split('/')[0], 'Chaos Zero Nightmare', nota):
         print(linha)
     print('-> STATUS.md e bloco "Progresso" do ROADMAP.md')
+    glossario_guia()
+
+
+def glossario_guia():
+    """Confere o glossario.json (formato comum) e regrava a tabela da seção 2 do TRANSLATION_GUIDE.md."""
+    G, _ = glossario()
+    g = json.load(open(GLOSSARIO, encoding='utf-8'))
+    for e in G.validar(g):
+        print('glossário:', e)
+    G.atualizar_guia(os.path.join(T.RAIZ, 'TRANSLATION_GUIDE.md'), g)
+    print(f'-> seção 2 do TRANSLATION_GUIDE.md ({len(g)} termos)')
 
 
 def formatar():
@@ -345,6 +358,8 @@ if __name__ == '__main__':
         resumo('--arquivos' in sys.argv)
     elif cmd == 'estado':
         estado()
+    elif cmd == 'glossario':
+        glossario_guia()
     elif cmd == 'novo':
         args = [a for a in sys.argv[2:] if not a.startswith('--')]
         novo(int(args[0]), args[1] if len(args) > 1 else '', '--sem-memoria' not in sys.argv)

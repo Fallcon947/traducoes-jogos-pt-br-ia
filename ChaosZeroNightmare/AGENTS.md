@@ -10,7 +10,7 @@ O jogo não tem português oficial. O manifest lista `lang_pt`, mas os cinco pac
 
 - Responda e documente em **português do Brasil**. Termos técnicos, comandos e identificadores ficam no original.
 - Escopo: interface, história (`story.db`), cenas e tabelas. Os textos legados (`textos/legado/`, chaves `enact@`) não se traduzem.
-- Antes de traduzir ou revisar, leia **`TRANSLATION_GUIDE.md`**: regras, glossário aprovado, marcações, tamanho, vozes, interface, onde consultar contexto (seção 7) e o fluxo dos lotes (seção 8).
+- Antes de traduzir ou revisar, leia **`TRANSLATION_GUIDE.md`**, na estrutura padrão (`../AGENTS.md`, "Guia de tradução"): regras (seção 1), glossário (2), cenário (3), personagens e vozes (4), marcações (5), tamanho (6), interface (7), erros recorrentes (8), onde consultar contexto (9), fluxo dos lotes (10), revisão por contexto (11) e decisões do usuário (12).
 
 ## Regras de tradução (resumo; detalhes no guia)
 
@@ -106,9 +106,9 @@ O fluxo: **`textos/`** (EN + PT de cada texto, por categoria) → **lotes** para
 | `traducao.json` | Versão da tradução e último build traduzido (`build 198`, lido do cabeçalho do `manifest.ssra`). `montar.py` atualiza `jogo`; o launcher compara com o build instalado (veja `../AGENTS.md`) |
 | `manifest.json` | Arquivos do pacote, com `ranges` (trechos) para os volumes. Gerado por `montar.py`. O launcher só aceita o manifest com o SHA-256 fixo no código |
 | `pacote.json` | Resumo gerado por `montar.py`: textos por banco, folga, volumes alterados |
-| `glossario.json` | 135 termos (formato comum, `../common/glossario.py`), aprovados pelo usuário; edite à mão e registre na seção 9 do guia |
+| `glossario.json` | Glossário (formato comum, `../common/glossario.py`): 295 termos, 136 aprovados pelo usuário e o resto em proposta. É a fonte: edite à mão, rode `lotes.py glossario` para regravar a seção 2 do guia e registre as decisões na seção 12 |
 | `AGENTS.md` | Este arquivo: formato do jogo, pastas, scripts, fluxo e estado |
-| `TRANSLATION_GUIDE.md` | Regras, glossário, marcações, tamanho, vozes, interface, contexto, fluxo dos lotes e decisões do usuário |
+| `TRANSLATION_GUIDE.md` | Guia de tradução, nas 12 seções padrão |
 | `README.md` | Notas para quem usa o pacote (vai no ZIP do release como `LEIA-ME.md`) |
 | `ROADMAP.md` | Próximas etapas, em ordem de prioridade |
 | `STATUS.md` | Mapa do progresso por arquivo, gerado por `lotes.py estado` |
@@ -187,7 +187,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 
 ## Fluxo para publicar uma nova versão
 
-1. Traduza ou corrija em `textos/` por lotes (passo a passo na seção 8 do `TRANSLATION_GUIDE.md`) ou, numa correção pontual, editando só o PT.
+1. Traduza ou corrija em `textos/` por lotes (passo a passo na seção 10 do `TRANSLATION_GUIDE.md`) ou, numa correção pontual, editando só o PT.
    - Depois de importar: `python extrator/lotes.py estado` regrava `STATUS.md` e o bloco "Progresso" do `ROADMAP.md`.
    - Não crie scripts nem listas temporárias no repositório (`../AGENTS.md`, "use as ferramentas").
 2. `python extrator/qa.py` e revise `traducao/qa.json`.
@@ -209,7 +209,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 ## Estado atual (v0.2, build 198)
 
 - Interface traduzida (12.677 textos); história, cenas, cartas e itens pendentes. O mapa por arquivo está em `STATUS.md`; as etapas, no `ROADMAP.md`.
-- Glossário e tom aprovados pelo usuário (seção 9 do guia).
+- Glossário e tom aprovados pelo usuário (seção 12 do guia).
 - Pendências técnicas: TAP TO START (imagem), fonte dos tutoriais sem acentos, legado ainda não confirmado em todas as telas, textos fora do `text.db` e dos `story.db`.
 
 ## Histórico dos testes no jogo (06/12/2026)

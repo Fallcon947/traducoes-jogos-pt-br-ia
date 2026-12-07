@@ -66,7 +66,7 @@ O jogo atualiza pelo launcher da STOVE e troca o `manifest.ssra`. Quando o launc
 - `qa.py --lote L####` antes de `lotes.py importar`, revisando o que for sinalizado.
 - `qa.py` em todo `textos/` antes de cada pacote: corrigir pelo menos **marcas** (o montador recusa) e ficar de
   olho no **espaço do `text.db`** (acima de 100% da folga do legado, é preciso encurtar textos).
-- Registrar na seção 5 do guia a voz de cada personagem na primeira cena importante dele.
+- Registrar na seção 4 do guia a voz de cada personagem na primeira cena importante dele.
 
 ## 2. Testar no jogo (usuário) — [mínimo]
 
@@ -98,7 +98,7 @@ Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem prote
 - ✅ Entrada "Chaos Zero Nightmare" no launcher (aparece quando existir o pacote).
 - ✅ Preparação da tradução: guia, glossário (135 termos aprovados), lotes, QA; glossário comum em `common/`.
 - ✅ Decisões de estilo: Comandante neutro, Dados Salvos, Incursão, Aconselhamento, Epifania, palavras-chave de
-  carta, tom misto (seção 9 do guia).
+  carta, tom misto (seção 12 do guia).
 - ✅ Etapas 3 e 4: toda a interface traduzida (12.677 textos).
 - ✅ Primeiro pacote real publicado (v0.1, build 196) e adaptado ao build 198 (v0.2).
 - ✅ Launcher que reaplica e restaura mesmo depois de a STOVE trocar os arquivos (v1.2).

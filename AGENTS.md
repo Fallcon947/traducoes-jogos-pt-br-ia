@@ -33,9 +33,26 @@ Todo jogo segue o mesmo esqueleto. Os nomes de documentos são em inglês e igua
 |---|---|---|
 | `README.md` | Jogadores | Progresso (bloco gerado, com links para o roadmap e o mapa), o que está traduzido, como instalar, mudanças por versão, pontos para revisão. Vai no ZIP do release como `LEIA-ME.md`, com os links relativos trocados por endereços do GitHub |
 | `AGENTS.md` | Agentes e desenvolvedores | Seções nesta ordem: idioma e escopo; regras de tradução (resumo); como o jogo guarda os textos; arquitetura do projeto (pasta, `textos/`, outras pastas, scripts); fluxo para publicar; restrições; estado atual; histórico (testes, pesquisa) |
-| `TRANSLATION_GUIDE.md` | Quem traduz ou revisa | Regras gerais (seção 1), glossário (seção 2), vozes dos personagens, interface, onde consultar contexto, fluxo dos lotes e, se houver, revisão por contexto e apêndices (ex.: glossário de interface) |
+| `TRANSLATION_GUIDE.md` | Quem traduz ou revisa | As 12 seções padrão, na ordem de "Guia de tradução" abaixo, e apêndices, se houver (ex.: glossário de interface) |
 | `ROADMAP.md` | Todos | Etapas em ordem de prioridade; o bloco "Progresso" é gerado |
 | `STATUS.md` | Todos | Mapa do progresso por arquivo (✅ 🔄 ⬜, %), gerado por `lotes.py estado`; não edite à mão |
+
+**Guia de tradução.** O `TRANSLATION_GUIDE.md` de todo jogo tem as mesmas seções, com os mesmos números e títulos, para que um agente ache a mesma coisa no mesmo lugar em qualquer jogo. O cabeçalho diz de onde veio o material. Uma seção sem conteúdo no jogo fica com uma linha dizendo por quê (ex.: "ainda não há revisão por contexto"); o que só vale para um jogo entra como subseção (ex.: 2.6, 3.1).
+
+| Seção | Conteúdo |
+|---|---|
+| 1. Regras gerais | Regras numeradas: marcações, gênero do protagonista, concordância com quem fala, nomes próprios, tratamento, narração, tom |
+| 2. Glossário | Gerada de `glossario.json` (veja "Glossário" abaixo): como usar, o que entra, formato, como mudar e a tabela de termos |
+| 3. Cenário e premissa | Resumo do mundo, das facções e dos conceitos; subseção com a linha do tempo, se houver |
+| 4. Personagens e vozes | Tabela com a voz de cada personagem (gênero e papel ficam no glossário) |
+| 5. Marcações | Tabela das marcações do jogo (exemplo e regra) e a regra de não acrescentar marcas |
+| 6. Tamanho e espaço | Limites de bytes ou de tela e o que o QA sinaliza |
+| 7. Interface | Convenções de botões, menus, missões e mensagens |
+| 8. Erros recorrentes | Erros já vistos nas traduções, alvo da revisão |
+| 9. Onde consultar contexto | Arquivos do projeto e fontes externas (em conflito, vale o texto do jogo) |
+| 10. Fluxo de trabalho: tradução por lotes | Comandos de `lotes.py` e `qa.py`, do lote à importação, e a correção do que já foi traduzido |
+| 11. Revisão por contexto | Revisão das falas já traduzidas, capítulo a capítulo |
+| 12. Decisões do usuário | Decisões de estilo e de termos que não cabem numa linha do glossário |
 
 Não crie outros `.md` de instruções (notas, instruções por tarefa, glossários em markdown): acrescente uma seção ao documento certo acima. Arquivos `.md` que são dados (ex.: `PGR/contexto/resumos/`, resumos de capítulos) são permitidos.
 
@@ -49,8 +66,16 @@ Não crie outros `.md` de instruções (notas, instruções por tarefa, glossár
 | `extracao/` | Extração do jogo em inglês ou o registro dela (`info.json`); o que for grande fica fora do git |
 | `payload/` | Gerado pelo montador; fora do git (vai no ZIP) |
 | `manifest.json`, `traducao.json` | Pacote para o launcher e versões (seção Launcher) |
-| `glossario.json` | Glossário no formato de `common/glossario.py` |
+| `glossario.json` | Glossário no formato de `common/glossario.py` (veja "Glossário" abaixo) |
 | `icone.png` | Opcional: ícone do cartão no launcher |
+
+**Glossário.** Todo jogo segue o mesmo padrão:
+
+- `glossario.json` é a fonte. A seção 2 do `TRANSLATION_GUIDE.md` é gerada dele por `lotes.py glossario` (o `estado` também roda), entre os marcadores `<!-- glossario:inicio ... -->` e `<!-- glossario:fim -->`; não edite a tabela à mão.
+- Cada termo tem os campos `termo`, `traducao`, `categoria`, `genero` (`m`, `f` ou `null`), `notas`, `variantes` (formas erradas já vistas no PT, que o QA aponta) e `status` (`aprovado` ou `proposta`). Opcionais: `traduzir: false` (fica em inglês) e `maiusculas: true` (casa só a grafia exata). As categorias e a validação estão em `common/glossario.py`.
+- O glossário cobre: tratamento e títulos; todos os personagens com fala (nome, gênero para a concordância e quem são); facções, lugares e conceitos do mundo; modos e sistemas; combate e atributos; termos de interface que se repetem.
+- Termo novo entra como `proposta`; só o usuário o passa a `aprovado`, e a decisão vai para o guia.
+- O guia de cada jogo traz, além do glossário: regras gerais, cenário, personagens e vozes, interface, erros recorrentes, onde consultar contexto e o fluxo dos lotes.
 
 Pastas próprias de um jogo (no PGR, `contexto/`, `auditoria/` e `recursos/`; no CZN, `referencias/`) ficam documentadas na seção "Outras pastas" do `AGENTS.md` dele.
 

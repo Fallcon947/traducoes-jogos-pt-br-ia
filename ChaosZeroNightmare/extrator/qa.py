@@ -2,7 +2,7 @@
 
 Verificações por texto:
   marcas      – <...>, {...}, #xx#, [c]/[fc]/[/], %s diferentes do EN (o montador recusa esses textos)
-  glossario   – termo do glossário no EN sem a tradução padronizada no PT
+  glossario   – termo do glossário no EN sem a tradução padronizada no PT, ou uma das "variantes" (formas erradas) no PT
   genero      – "(a)", "o(a)", "/a": o protagonista é o "Comandante" de qualquer gênero; reescreva sem marcar
   tamanho     – PT muito maior ou menor que o EN (possível corte ou alucinação)
   longo       – na interface, PT com mais de 1,6x os bytes do EN (botões e menus podem não caber)
@@ -80,6 +80,8 @@ def verificar(en, pt, arq=''):
         raiz = palavra.lower()[:max(4, len(palavra) - 2)]
         if raiz not in ptl:
             p.append(f"glossario:{t['termo']}")
+    for t in G.variantes_em(pt, g):   # forma errada já vista no PT (campo "variantes" do glossário)
+        p.append(f"glossario:{t['termo']}")
     if RE_NEUTRO.search(pt):
         p.append('genero')
     limpo_en = MARCAS.sub('', en)

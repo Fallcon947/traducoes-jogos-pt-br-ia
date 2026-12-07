@@ -1,481 +1,922 @@
 [
  {
+  "termo": "Chosen One",
+  "traducao": "o Escolhido",
+  "categoria": "tratamento",
+  "genero": null,
+  "notas": "título do Comandante em Begin Anew; decisão: manter",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
   "termo": "Commandant",
   "traducao": "Comandante",
+  "categoria": "tratamento",
   "genero": null,
   "notas": "",
   "variantes": [
    "comandante (minúsculo como título)"
-  ]
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "The Merciful One",
+  "traducao": "o Misericordioso",
+  "categoria": "tratamento",
+  "genero": null,
+  "notas": "Ishmael; título no masculino; o pronome continua \"ela\"",
+  "variantes": [
+   "a Misericordiosa"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Alpha",
+  "traducao": "Alpha",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "irmã de Lucia",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Asimov",
+  "traducao": "Asimov",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "CTO de Babylonia",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Bianca",
+  "traducao": "Bianca",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Purifying Force",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Camu",
+  "traducao": "Camu",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "consciência agressiva dentro de Kamui",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Changyu",
+  "traducao": "Changyu",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "Akdilek",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Chrome",
+  "traducao": "Chrome",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "capitão da Strike Hawk",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Gabriel",
+  "traducao": "Gabriel",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "Ascendant arrogante",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Gestalt",
+  "traducao": "Gestalt",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "IA central de Babylonia",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Hassen",
+  "traducao": "Hassen",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "presidente de Babylonia",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Huaxu",
+  "traducao": "Huaxu",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "IA de Kowloong",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Ishmael",
+  "traducao": "Ishmael",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "\"o Misericordioso\" (título no masculino; pronome \"ela\")",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Jamilah",
+  "traducao": "Jamilah",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Akdilek; negociante",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Kamui",
+  "traducao": "Kamui",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "Strike Hawk; animado (Camu é a consciência agressiva dentro dele)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Karenina",
+  "traducao": "Karenina",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Engineering Force",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Lamia",
+  "traducao": "Lamia",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Ascendant manipuladora",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Lee",
+  "traducao": "Lee",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "atirador e técnico da Gray Raven; sarcástico; irmão de Murray",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Liv",
+  "traducao": "Liv",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "suporte e médica da Gray Raven; tímida e gentil",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Lucia",
+  "traducao": "Lucia",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "líder de campo da Gray Raven; calma, leal; irmã de Luna",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Luna",
+  "traducao": "Luna",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "irmã de Lucia; Ascendant/Agent",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Murray",
+  "traducao": "Murray",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "irmão de Lee",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Nanami",
+  "traducao": "Nanami",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Construct alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Nikola",
+  "traducao": "Nikola",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "comandante militar de Babylonia",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Noctis",
+  "traducao": "Noctis",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "Cerberus; brigão e orgulhoso (gênero a confirmar)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Qu",
+  "traducao": "Qu",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Monarca de Kowloong (\"Lady Qu\")",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Roland",
+  "traducao": "Roland",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "Ascendant teatral",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Sophia",
+  "traducao": "Sophia",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Akdilek",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Teddy",
+  "traducao": "Teddy",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "vice-capitã da Engineering Force (gênero a confirmar)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Vera",
+  "traducao": "Vera",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capitã do Cerberus; sarcástica",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Vonnegut",
+  "traducao": "Vonnegut",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "Agent",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Wanshi",
+  "traducao": "Wanshi",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "Strike Hawk; preguiçoso e sonolento (gênero a confirmar)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Watanabe",
+  "traducao": "Watanabe",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "líder dos Forsaken",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Agent",
+  "traducao": "Agente",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "da Ascension Network",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Ascendant",
+  "traducao": "Ascendente",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "com maiúscula; plural Ascendentes",
+  "variantes": [
+   "ascendentes"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Ascension Network",
+  "traducao": "Rede de Ascensão",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "dos Rede de Ascensão"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Cerberus",
+  "traducao": "Cerberus",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "esquadrão",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Church of Machina",
+  "traducao": "Igreja de Machina",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Control Court",
+  "traducao": "Tribunal de Controle",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Engineering Force",
+  "traducao": "Força de Engenharia",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Forsaken",
+  "traducao": "Abandonados",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "Renegados"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Gray Raven",
+  "traducao": "Gray Raven",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "esquadrão: \"a Gray Raven\", \"o esquadrão Gray Raven\"",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Parliament",
+  "traducao": "Parlamento",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Purifying Force",
+  "traducao": "Força Purificadora",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "Força de Purificação"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Scavenger",
+  "traducao": "Catador",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "plural Catadores",
+  "variantes": [
+   "carniceiros",
+   "caxugas"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Science Council",
+  "traducao": "Conselho Científico",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "Conselho de Ciência(s)"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "squad",
+  "traducao": "esquadrão",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "equipe (aceitável em fala informal)"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Strike Hawk",
+  "traducao": "Strike Hawk",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "esquadrão",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Support Force",
+  "traducao": "Força de Apoio",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Task Force",
+  "traducao": "Força-Tarefa",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Transcendant",
+  "traducao": "Transcendente",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "transcendente"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "WGAA",
+  "traducao": "WGAA",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "World Government",
+  "traducao": "Governo Mundial",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Babylonia",
+  "traducao": "Babylonia",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "estação orbital: \"a Babylonia\"",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Clean Zone",
+  "traducao": "Zona Limpa",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "zona limpa"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Conservation Area",
+  "traducao": "Área de Conservação",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Dead Zone",
+  "traducao": "Zona Morta",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "zona limpa"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Hetero-Tower",
+  "traducao": "Torre Hetero",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Hetero-Zone",
+  "traducao": "Zona Hetero",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Inver-Hetero Tower",
+  "traducao": "Torre Inver-Hetero",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Co-Bot",
+  "traducao": "Co-Bot",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
  },
  {
   "termo": "Construct",
   "traducao": "Constructo",
+  "categoria": "conceito",
   "genero": "m",
   "notas": "",
-  "variantes": []
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Corrupted",
+  "traducao": "Corrompidos",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Deep M.I.N.D.",
+  "traducao": "M.I.N.D. Profunda",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "EMP",
+  "traducao": "PEM",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
  },
  {
   "termo": "frame",
   "traducao": "frame",
+  "categoria": "conceito",
   "genero": "m",
   "notas": "corpo do Construct",
   "variantes": [
    "quadro",
    "moldura",
    "chassi"
-  ]
- },
- {
-  "termo": "Uniframe",
-  "traducao": "Uniframe",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Omniframe",
-  "traducao": "Omniframe",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Punishing Virus",
-  "traducao": "Vírus Punishing",
-  "genero": null,
-  "notas": "singular",
-  "variantes": [
-   "os Vírus Punishing",
-   "aos Vírus Punishing"
-  ]
- },
- {
-  "termo": "Corrupted",
-  "traducao": "Corrompidos",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Ascendant",
-  "traducao": "Ascendente",
-  "genero": null,
-  "notas": "s; s",
-  "variantes": [
-   "ascendentes"
-  ]
- },
- {
-  "termo": "Ascension Network",
-  "traducao": "Rede de Ascensão",
-  "genero": "f",
-  "notas": "",
-  "variantes": [
-   "dos Rede de Ascensão"
-  ]
- },
- {
-  "termo": "Agent",
-  "traducao": "Agente",
-  "genero": null,
-  "notas": "da Ascension Network",
-  "variantes": []
- },
- {
-  "termo": "Transcendant",
-  "traducao": "Transcendente",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "transcendente"
-  ]
- },
- {
-  "termo": "M.I.N.D.",
-  "traducao": "M.I.N.D.",
-  "genero": "f",
-  "notas": "",
-  "variantes": [
-   "o M.I.N.D."
-  ]
- },
- {
-  "termo": "M.I.N.D. deviation",
-  "traducao": "desvio de M.I.N.D.",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "M.I.N.D. de desvios"
-  ]
- },
- {
-  "termo": "M.I.N.D. link",
-  "traducao": "conexão de M.I.N.D.",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "connection",
-  "traducao": "conexão de M.I.N.D.",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Deep M.I.N.D.",
-  "traducao": "M.I.N.D. Profunda",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Mind Beacon",
-  "traducao": "Farol Mental",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "Beacon Mente",
-   "MÍNIMAS BEM-VINDO"
-  ]
- },
- {
-  "termo": "Inver-Device",
-  "traducao": "Dispositivo Inver",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "dispositivos de Inver",
-   "Dispositivo Inver (minúsculas)"
-  ]
- },
- {
-  "termo": "Iso-Device",
-  "traducao": "Dispositivo Iso",
-  "genero": null,
-  "notas": "grafia antiga",
-  "variantes": []
- },
- {
-  "termo": "Hetero-Creature",
-  "traducao": "Heterocriatura",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "criatura Hetero",
-   "Criaturas Hetero"
-  ]
- },
- {
-  "termo": "Hetero-Sapiens",
-  "traducao": "Hetero-Sapiens",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Hetero-Humanoid",
-  "traducao": "Hetero-Humanoide",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Hetero-Zone",
-  "traducao": "Zona Hetero",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Hetero-Tower",
-  "traducao": "Torre Hetero",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Inver-Hetero Tower",
-  "traducao": "Torre Inver-Hetero",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Red Tide",
-  "traducao": "Maré Vermelha",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "Maré Corrupta ou Vermelha"
-  ]
- },
- {
-  "termo": "Clean Zone",
-  "traducao": "Zona Limpa",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "zona limpa"
-  ]
- },
- {
-  "termo": "Dead Zone",
-  "traducao": "Zona Morta",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "zona limpa"
-  ]
- },
- {
-  "termo": "Conservation Area",
-  "traducao": "Área de Conservação",
-  "genero": null,
-  "notas": "",
-  "variantes": []
+  ],
+  "status": "aprovado",
+  "traduzir": false
  },
  {
   "termo": "Golden Age",
   "traducao": "Era de Ouro",
+  "categoria": "conceito",
   "genero": "f",
   "notas": "",
   "variantes": [
    "do Era de Ouro",
    "dos Era de Ouro"
-  ]
- },
- {
-  "termo": "Task Force",
-  "traducao": "Força-Tarefa",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Purifying Force",
-  "traducao": "Força Purificadora",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "Força de Purificação"
-  ]
- },
- {
-  "termo": "Engineering Force",
-  "traducao": "Força de Engenharia",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Support Force",
-  "traducao": "Força de Apoio",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Science Council",
-  "traducao": "Conselho Científico",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "Conselho de Ciência(s)"
-  ]
- },
- {
-  "termo": "Parliament",
-  "traducao": "Parlamento",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Control Court",
-  "traducao": "Tribunal de Controle",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "World Government",
-  "traducao": "Governo Mundial",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "WGAA",
-  "traducao": "WGAA",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Forsaken",
-  "traducao": "Abandonados",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "Renegados"
-  ]
- },
- {
-  "termo": "The Merciful One",
-  "traducao": "o Misericordioso",
-  "genero": null,
-  "notas": "Ishmael; título no masculino; o pronome continua \"ela\"",
-  "variantes": [
-   "a Misericordiosa"
-  ]
- },
- {
-  "termo": "Chosen One",
-  "traducao": "o Escolhido",
-  "genero": null,
-  "notas": "título do Comandante em Begin Anew; decisão: manter",
-  "variantes": []
- },
- {
-  "termo": "Scavenger",
-  "traducao": "Catador",
-  "genero": null,
-  "notas": "es",
-  "variantes": [
-   "carniceiros",
-   "caxugas"
-  ]
- },
- {
-  "termo": "Church of Machina",
-  "traducao": "Igreja de Machina",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Sagemachina",
-  "traducao": "Sagemachina",
-  "genero": null,
-  "notas": "",
-  "variantes": [
-   "Sátima"
-  ]
- },
- {
-  "termo": "Omega Weapon",
-  "traducao": "Arma Ômega",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Omega File",
-  "traducao": "Arquivo Ômega",
-  "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Signal Orb",
-  "traducao": "Orbe de Sinal",
-  "genero": null,
-  "notas": "",
-  "variantes": []
+  ],
+  "status": "aprovado"
  },
  {
   "termo": "Gravity core",
   "traducao": "núcleo gravitacional",
+  "categoria": "conceito",
   "genero": null,
   "notas": "",
-  "variantes": []
+  "variantes": [],
+  "status": "aprovado"
  },
  {
-  "termo": "zero-point reactor",
-  "traducao": "reator de ponto zero",
+  "termo": "Hetero-Creature",
+  "traducao": "Heterocriatura",
+  "categoria": "conceito",
   "genero": null,
   "notas": "",
-  "variantes": []
+  "variantes": [
+   "criatura Hetero",
+   "Criaturas Hetero"
+  ],
+  "status": "aprovado"
  },
  {
-  "termo": "Spear of F.O.S.",
-  "traducao": "Lança da F.O.S.",
+  "termo": "Hetero-Humanoid",
+  "traducao": "Hetero-Humanoide",
+  "categoria": "conceito",
   "genero": null,
   "notas": "",
-  "variantes": []
+  "variantes": [],
+  "status": "aprovado"
  },
  {
-  "termo": "Polyphage",
-  "traducao": "Polífago",
+  "termo": "Hetero-Sapiens",
+  "traducao": "Hetero-Sapiens",
+  "categoria": "conceito",
   "genero": null,
   "notas": "",
-  "variantes": []
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
  },
  {
-  "termo": "Phantom Tracer",
-  "traducao": "Phantom Tracer",
+  "termo": "Inver-Device",
+  "traducao": "Dispositivo Inver",
+  "categoria": "conceito",
   "genero": null,
   "notas": "",
-  "variantes": []
+  "variantes": [
+   "dispositivos de Inver",
+   "Dispositivo Inver (minúsculas)"
+  ],
+  "status": "aprovado"
  },
  {
-  "termo": "EMP",
-  "traducao": "PEM",
+  "termo": "Iso-Device",
+  "traducao": "Dispositivo Iso",
+  "categoria": "conceito",
   "genero": null,
-  "notas": "",
-  "variantes": []
- },
- {
-  "termo": "Co-Bot",
-  "traducao": "Co-Bot",
-  "genero": null,
-  "notas": "",
-  "variantes": []
+  "notas": "grafia antiga",
+  "variantes": [],
+  "status": "aprovado"
  },
  {
   "termo": "link chamber",
   "traducao": "câmara de conexão",
+  "categoria": "conceito",
   "genero": null,
   "notas": "",
-  "variantes": []
+  "variantes": [],
+  "status": "aprovado"
  },
  {
-  "termo": "squad",
-  "traducao": "esquadrão",
+  "termo": "M.I.N.D.",
+  "traducao": "M.I.N.D.",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "o M.I.N.D."
+  ],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "M.I.N.D. deviation",
+  "traducao": "desvio de M.I.N.D.",
+  "categoria": "conceito",
   "genero": null,
   "notas": "",
   "variantes": [
-   "equipe (aceitável em fala informal)"
-  ]
+   "M.I.N.D. de desvios"
+  ],
+  "status": "aprovado"
  },
  {
-  "termo": "Gray Raven",
-  "traducao": "Gray Raven",
-  "genero": "f",
-  "notas": "esquadrão: \"a Gray Raven\", \"o esquadrão Gray Raven\"",
-  "variantes": []
+  "termo": "M.I.N.D. link",
+  "traducao": "conexão de M.I.N.D.",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "também \"M.I.N.D. connection\"",
+  "variantes": [],
+  "status": "aprovado"
  },
  {
-  "termo": "Strike Hawk",
-  "traducao": "Strike Hawk",
-  "genero": "f",
-  "notas": "esquadrão",
-  "variantes": []
+  "termo": "Mind Beacon",
+  "traducao": "Farol Mental",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "Beacon Mente",
+   "MÍNIMAS BEM-VINDO"
+  ],
+  "status": "aprovado"
  },
  {
-  "termo": "Cerberus",
-  "traducao": "Cerberus",
-  "genero": "m",
-  "notas": "esquadrão",
-  "variantes": []
+  "termo": "Omega File",
+  "traducao": "Arquivo Ômega",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
  },
  {
-  "termo": "Babylonia",
-  "traducao": "Babylonia",
-  "genero": "f",
-  "notas": "estação orbital: \"a Babylonia\"",
-  "variantes": []
+  "termo": "Omega Weapon",
+  "traducao": "Arma Ômega",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Omniframe",
+  "traducao": "Omniframe",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Phantom Tracer",
+  "traducao": "Phantom Tracer",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Polyphage",
+  "traducao": "Polífago",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Punishing Virus",
+  "traducao": "Vírus Punishing",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "singular",
+  "variantes": [
+   "os Vírus Punishing",
+   "aos Vírus Punishing"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Red Tide",
+  "traducao": "Maré Vermelha",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "Maré Corrupta ou Vermelha"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Sagemachina",
+  "traducao": "Sagemachina",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [
+   "Sátima"
+  ],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Spear of F.O.S.",
+  "traducao": "Lança da F.O.S.",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Uniframe",
+  "traducao": "Uniframe",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "zero-point reactor",
+  "traducao": "reator de ponto zero",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Signal Orb",
+  "traducao": "Orbe de Sinal",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
  }
 ]

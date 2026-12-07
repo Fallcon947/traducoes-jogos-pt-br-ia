@@ -1,15 +1,17 @@
 # Guia de tradução PT-BR — Chaos Zero Nightmare
 
 Referência para traduzir e revisar os textos do CZN (história, cenas, interface e tabelas).
-Formato dos textos, extração e montagem do pacote: `AGENTS.md`. Ferramentas: seção 8.
+Formato dos textos, extração e montagem do pacote: `AGENTS.md`. Ferramentas: seção 10.
 
-> Glossário aprovado e tom definido pelo usuário em 06/12/2026 (seção 9).
+> Glossário aprovado e tom definido pelo usuário em 06/12/2026 (seção 12).
+
+Segue a estrutura padrão dos guias do projeto (`../AGENTS.md`, "Estrutura de cada jogo"): as mesmas seções, na mesma ordem, em todos os jogos.
 
 ---
 
 ## 1. Regras gerais
 
-1. **Preservar as marcações exatamente** (seção 3). O QA sinaliza e o montador recusa o texto que perder,
+1. **Preservar as marcações exatamente** (seção 5). O QA sinaliza e o montador recusa o texto que perder,
    sobrar ou alterar uma marcação.
 2. **O protagonista ("Captain") pode ser homem ou mulher.** O jogo tem as duas versões (`남주인공`/`여주인공`,
    nome do jogador em `{닉네임}`). Traduza Captain por **Comandante**, que serve aos dois gêneros, e não use
@@ -20,7 +22,7 @@ Formato dos textos, extração e montagem do pacote: `AGENTS.md`. Ferramentas: s
    - Isso vale também para **as falas do próprio protagonista** (quem fala = "Protagonista (escolha)" ou
      "Protagonista (pensamento)"): "I'm sure" → ✗ "Estou certo" → ✓ "Tenho certeza".
 3. **Concordância com quem fala**: "obrigado/obrigada" e adjetivos sobre si mesmo concordam com o falante
-   (veja a coluna "quem fala" no lote e a seção 5). Para o protagonista, use formas neutras ("valeu",
+   (veja a coluna "quem fala" no lote e a seção 4). Para o protagonista, use formas neutras ("valeu",
    "agradeço", "fico feliz").
 4. **Nomes próprios ficam como no inglês**: personagens (Renoa, Arabella, Rossweisse…), lugares e marcas
    (Protos, Edenity, Terrascion, Arkhianon, Unigram…) e a nave **Nightmare** ("a Nightmare", "a SS Nightmare").
@@ -36,45 +38,479 @@ Formato dos textos, extração e montagem do pacote: `AGENTS.md`. Ferramentas: s
 8. **Não traduzir os textos legados** (`textos/legado/`, chaves `enact@`): o jogo não os usa (teste D) e o
    montador os esvazia para ganhar espaço. Os lotes já os ignoram.
 
+
 ---
 
 ## 2. Glossário
 
-O glossário fica em `ChaosZeroNightmare/glossario.json` (formato comum, `common/glossario.py`). Cada termo
-tem `termo`, `traducao`, `categoria`, `genero`, `notas` e `status`:
+O glossário segue o padrão comum aos jogos do projeto: as subseções 2.1 a 2.5 abaixo são geradas de
+`glossario.json` por `python extrator/lotes.py glossario` (o `estado` também roda) e não se editam à mão.
+No CZN, os nomes de personagens ficam em inglês, e as decisões do usuário sobre termos vão para a seção 12.
 
-- `status: "proposta"`: tradução sugerida a partir da frequência no jogo, ainda não aprovada pelo usuário;
-  troque para `"aprovado"` ao confirmar (ou corrija a tradução);
-- `traduzir: false`: nome próprio mantido em inglês;
-- `maiusculas: true`: só casa com a grafia exata (para palavras comuns que também são termos, como
-  "Order", "Void", "Story", "Health").
+<!-- glossario:inicio (gerado de glossario.json por lotes.py glossario; não edite à mão) -->
+### 2.1. Como usar
 
-O lote mostra, na linha `#glossário`, os termos presentes nos textos dele. O QA sinaliza o texto em que o
-termo do EN não aparece com a tradução padronizada no PT.
+- Cada termo tem uma só tradução. Use a coluna "PT-BR (usar)"; "(manter)" quer dizer que fica em inglês.
+- O lote mostra, na linha `#glossário`, os termos que aparecem nos textos dele.
+- O QA sinaliza o texto em que o termo do EN não aparece com a tradução padronizada (tipo `glossario`) e o texto
+  que usa uma das formas da coluna "Variantes (corrigir)" (`glossario` no CZN, `variante` no PGR). Para corrigir:
+  `lotes.py revisar <qtd> --qa <tipo>`.
+- Termos com * são propostas, ainda não aprovadas pelo usuário. Use-as, mas não as trate como definitivas.
 
-Principais termos (lista completa no JSON; os confirmados no jogo vieram do teste C):
+### 2.2. O que entra no glossário
 
-| Inglês | PT-BR | Observação |
+| Categoria (`categoria`) | O que vai nela |
+|---|---|
+| Tratamento e títulos (`tratamento`) | como os personagens chamam o protagonista; títulos e formas de tratamento |
+| Personagens (`personagem`) | todo personagem com fala ou citado: nome, gênero e quem é (uma linha) |
+| Facções, organizações e espécies (`faccao`) | facções, organizações, esquadrões, espécies e inimigos recorrentes |
+| Lugares e naves (`lugar`) | cidades, regiões, naves e estações |
+| Conceitos do mundo (`conceito`) | conceitos do mundo e da história (energias, doenças, eventos, tecnologias) |
+| Modos, menus e sistemas (`modo`) | modos de jogo, menus e sistemas |
+| Combate e efeitos (`combate`) | mecânicas, efeitos e estados de combate |
+| Cartas e classes (`carta`) | classes e tipos de carta ou de unidade |
+| Atributos (`atributo`) | atributos e estatísticas |
+| Interface (`interface`) | palavras de interface que se repetem em muitos textos |
+
+Entram também as palavras comuns que o jogo usa como termo (com `maiusculas: true`). Não entram frases
+inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial no jogo.
+
+### 2.3. Formato de cada termo (`glossario.json`)
+
+| Campo | Obrigatório | Conteúdo |
 |---|---|---|
-| Captain | Comandante | protagonista, gênero neutro |
-| Chaos | Caos | confirmado no teste C |
-| Combatant | Combatente | confirmado no teste C |
-| Rescue | Resgate | gacha; confirmado no teste C |
-| Ark City | Cidade Ark | confirmado no teste C |
-| Story / Simulation | História / Simulação | confirmados no teste C |
-| Partner | Parceiro | |
-| Epiphany | Epifania | |
-| Save Data | Dados Salvos | mecânica do deck |
-| Distortion / Nebula | Distorção / Nebulosa | |
-| Instinct, Passion, Justice, Order, Void | Instinto, Paixão, Justiça, Ordem, Vazio | atributos |
-| Attack Card / Skill Card | Carta de Ataque / Carta de Habilidade | |
-| Exhaust / Retain / Unique | Exaurir / Reter / Única | palavras-chave de carta |
-| Draw / Discard | Comprar / Descartar | |
-| Shield / Health | Escudo / Vida | |
+| `termo` | sim | como aparece no EN (com a grafia do jogo) |
+| `traducao` | sim | a forma em PT-BR; igual ao `termo` quando fica em inglês |
+| `categoria` | sim | uma das categorias de 2.2 |
+| `genero` | sim | `"m"`, `"f"` ou `null`; nos personagens, o gênero da pessoa, para a concordância |
+| `notas` | sim | quem é ou o que é, plural, artigo, contexto; `""` se não houver |
+| `variantes` | sim | formas erradas já vistas no PT, que o QA aponta; `[]` se não houver |
+| `status` | sim | `"aprovado"` (decidido pelo usuário) ou `"proposta"` |
+| `traduzir` | não | `false`: fica em inglês |
+| `maiusculas` | não | `true`: casa só com a grafia exata ("Order", "Heal") e não com a palavra comum |
+
+### 2.4. Como mudar
+
+1. Edite o `glossario.json` (nunca a tabela abaixo). Termo novo entra com `"status": "proposta"`.
+2. Rode `python extrator/lotes.py glossario`: ele valida os campos e regrava esta seção.
+3. Só o usuário aprova: troque para `"aprovado"` quando ele decidir e registre a decisão no guia.
+4. Ao trocar a tradução de um termo, ponha a forma antiga em `variantes` e corrija os textos pelo QA.
+
+### 2.5. Termos
+
+295 termos (136 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+
+**Tratamento e títulos**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Captain | Comandante |  | o protagonista (pode ser homem ou mulher): "Comandante" serve aos dois; não use adjetivos com gênero referidos a ele | — |
+
+**Personagens**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Adelheid* | (manter) | fem. | garota que materializa contos de fadas; resgatada de piratas por Amir; fala com metáforas de contos | — |
+| Akad* | (manter) | masc. | androide doméstico que sonha em fazer parte de uma família | — |
+| Alyssa* | (manter) | fem. | fabricante de poções atrapalhada (Ironrain); alonga o fim das frases | — |
+| Amir* | (manter) | fem. | investigadora do SID; preza regras e princípios; perfeccionista | — |
+| Anika* | (manter) | fem. | líder tranquila e lógica, com um lado inquietante; fica brincalhona com quem gosta | — |
+| Arabella* | (manter) | fem. | personagem central da história (sem biografia no jogo) | — |
+| Asteria* | (manter) |  | faroleira que guia a Ark pelo espaço; o inglês usa "they": use formas neutras | — |
+| Azelante* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Beryl* | (manter) | fem. | comandante prodígio que quer parecer adulta; neta de uma soldado lendária; adora barras de chocolate | — |
+| Blanche* | (manter) | fem. | vampira enfermeira ("Rainha do Sangue") que evita sugar sangue | — |
+| Blazebell* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Bria* | (manter) | fem. | secretária de Kayron, que salvou a vida dela | — |
+| Cassius* | (manter) | masc. | mágico que quer enganar o mundo; busca a imortalidade ("o mundo é uma ilusão") | — |
+| Chizuru* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Dahlia* | (manter) | fem. | personagem central da história (sem biografia no jogo) | — |
+| Diallos | (manter) |  | divindade suprema dos Holy Crusaders | — |
+| Diana* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Elaine* | (manter) | fem. | trabalha com o Comandante no Sistema Zero | — |
+| Eloise* | (manter) | fem. | chefe da equipe técnica da Terrascion na SS Nightmare; fria por fora, admira o Comandante | — |
+| Emilie* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Euphina* | (manter) | fem. | arma biológica da Klein Bio (Peltion), com medo de ficar sem função | — |
+| Fei* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Florence* | (manter) | fem. | agente da SS Nightmare que manipula plantas; quer devolver a vida vegetal à Terra | — |
+| Gaya* | (manter) | fem. | ex-cobaia GA01; resgatada pelo Comandante, vive na SS Nightmare; procura Narja | — |
+| Haru* | (manter) | fem. | cadete naval de Clear Harbor; gentil, raramente se irrita; come muito, adora doces | — |
+| Heidemarie* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Hilde* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Hugo* | (manter) | masc. | faz-tudo da Azure Merchant Guild (Hugo's Solutions, na Caravan Ark); preguiçoso fora do trabalho | — |
+| Iris* | (manter) | fem. | controla sombras; perdeu a família num acidente e ficou muda por anos; fala pouco e curto | — |
+| Judas* | (manter) | masc. | personagem da história (sem biografia no jogo) | — |
+| Karl* | (manter) | masc. | "lobo leal" da White Altair; calado, fiel a Khalipe a ponto de exagerar | — |
+| Kayron* | (manter) | masc. | Desperto sem memória do passado; quer paz; salvou a vida de Bria | — |
+| Khalipe* | (manter) | fem. | líder da White Altair; carisma gentil, sobrecarregada pela Familia | — |
+| Kyrken* | (manter) |  | divindade de quem Rossweisse é Apóstola | — |
+| Lucas* | (manter) | masc. | aventureiro animado e atrevido; gêmeo mais velho de Luke; pinta o cabelo de vermelho | — |
+| Luche* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Luke* | (manter) | masc. | tático frio e direto, gentil por dentro; gêmeo mais novo de Lucas | — |
+| Luminus | (manter) |  | personagem da história | — |
+| Magna* | (manter) | fem. | aventureira da White Altair; busca emoção e tesouros, com alegria infantil | — |
+| Maribell* | (manter) | fem. | "Escudo que Abraça": ar distraído, cuida dos outros e abraça quem está sofrendo | — |
+| Mei Lin* | (manter) | fem. | última discípula da tribo Xiang, da Terra; segue o ensinamento de "amar a todos" | — |
+| Mika* | (manter) | fem. | estudante e combatente; detesta violência, mas luta no lugar de alguém que admirava; responsável | — |
+| Milia* | (manter) | fem. | manipula o tempo (White Altair); fala de si na 3ª pessoa por causa da Fissura Temporal | — |
+| Narja* | (manter) | fem. | ex-cobaia NA02 de Peltion; exausta e desiludida; procura Gaya | — |
+| Nia* | (manter) | fem. | autoproclamada maior estrela do rock do universo; confiante, alegre e muito curiosa | — |
+| Nine* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Olga* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Orlea* | (manter) | fem. | sacerdotisa que manipula a luz e vê o futuro; emoções contidas, aura enigmática; trabalha com Quinto | — |
+| Owen* | (manter) | masc. | garoto que treina com a lança herdada do pai para cumprir uma promessa | — |
+| Parthena* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Quinto* | (manter) |  | parceiro de trabalho de Orlea; gênero não confirmado | — |
+| Rei* | (manter) | fem. | agente jovem e animada da Terrascion, estudante da SS Edenity; excêntrica, fã da marca "Coco" | — |
+| Renoa* | (manter) | fem. | "Poetisa da Rosa Negra": agente de elite da SS Justitia, fria e de sensibilidade delicada; escreve poesia; quem mais fala na história | — |
+| Rin* | (manter) | fem. | espadachim genial que sonha com o amor destinado e quer ser uma noiva comum | — |
+| Rita* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Rossweisse* | (manter) | fem. | Apóstola de Kyrken ("a Apóstola") | — |
+| Sara* | (manter) | fem. | arqueira de força descomunal e muito medrosa (White Altair) | — |
+| Selena* | (manter) | fem. | atiradora de elite da White Altair, tão discreta que todos esquecem dela | — |
+| Seraphion | (manter) |  | chefe de Distorção da Nebulosa | — |
+| Sereniel* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Siegrune* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Sig* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Solia* | (manter) | fem. | pioneira da família Leos (Sileyma); excêntrica, gentil do seu jeito | — |
+| T350-RS* | (manter) |  | robô de combate da Ironrain, apelidado "Lata" (Tin Can); pronome "it" no inglês | — |
+| Tenebria* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Tiphera* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Tressa* | (manter) | fem. | agente da SS Nightmare perseguida pelo azar; sente culpa por envolver os outros | — |
+| Veronica* | (manter) | fem. | coelha criada por um pai rato, em crise de identidade; quer ser vilã da Black Spica, mas faz o bem | — |
+| Viadeus | (manter) |  | chefe de Distorção da Nebulosa | — |
+| Yuki* | (manter) | fem. | vice-diretora do SID; brincalhona e provocadora, séria quando precisa | — |
+| Yuri* | (manter) | fem. | pirralha da Black Spica, engenheira talentosa que só faz pegadinhas | — |
+| Zero* | (manter) |  | IA do Projeto Caos Zero que roda o Sistema Zero (no texto também aparece em "Zero In", mecânica) | — |
+
+**Facções, organizações e espécies**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Apostle* | Apóstolo | masc. | ser além do véu escolhido pelos deuses; no feminino, "Apóstola" (Rossweisse) | — |
+| Arkhianon | (manter) |  | central de operações dos Protos do Império, na Ark Trion | — |
+| Azure* | (manter) |  | espécie da Stella Familia de sangue mais puro | — |
+| Azure Merchant Guild* | Guilda Mercante Azure | fem. | guilda só da espécie Azure, sediada na Caravan Ark | — |
+| Black Spica | (manter) |  | Familia que aceita qualquer serviço que pague bem | — |
+| Chaos Expeditionary Alliance of Neutral Nations | Aliança Expedicionária do Caos das Nações Neutras | fem. |  | — |
+| Empire | Império | masc. |  | — |
+| Familia* | (manter) | fem. | cada grupo da Stella Familia ("a Familia") | — |
+| Herald* | Arauto | masc. | ser além do véu que age em nome dos deuses | — |
+| Holy Crusaders | Cruzados Sagrados | masc. |  | — |
+| Invaders | Invasores | masc. |  | — |
+| Ironrain | (manter) |  | aliança de Arks que se declarou independente do Império Xera | — |
+| Nihilum | (manter) |  | facção de monstros | — |
+| Peltion* | (manter) |  | Ark livre comandada por corporações; ex-membro da Terrascion | — |
+| Progenitor* | (manter) | masc. | ancestrais abençoados pelas estrelas, origem da Stella Familia | — |
+| Sileyma* | (manter) |  | espécie dos "Descendentes dos Deuses" | — |
+| Special Investigations Department* | Departamento de Investigações Especiais | masc. | da Terrascion; a sigla SID fica como está | — |
+| Stella Familia* | (manter) | fem. | raça descendente dos "Progenitores"; nome próprio, como Black Spica | Família Stella, Facção Stella Familia |
+| Terrascion | (manter) |  | aliança das Arks que fugiram da Terra | — |
+| Wanderer* | Andarilho | masc. | quem vaga pelo espaço sem afiliação | — |
+| White Altair* | (manter) | fem. | sindicato do crime "não letal" liderado por Khalipe; nome próprio, como Black Spica | Altair Branco |
+| Xera Empire* | Império Xera | masc. | facção mais poderosa da Galáxia do Caos, governada pelos Xeran | — |
+| Xeran* | (manter) |  | espécie que governa o Império Xera | — |
+
+**Lugares e naves**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Ark City | Cidade Ark | fem. | confirmado no teste C | — |
+| Ark Trion* | (manter) |  | Ark com a administração do Império; nos nomes próprios, "Ark" fica em inglês | — |
+| Caravan Ark* | (manter) |  | Ark da Azure Merchant Guild | — |
+| Chaos Galaxy* | Galáxia do Caos | fem. |  | — |
+| City of Mist* | Cidade da Névoa | fem. | Caos no planeta Siren | — |
+| Dellang Shop | Loja Dellang | fem. |  | — |
+| Earth* | Terra | fem. | berço da humanidade, abandonada em 36 horas por causa do Caos | — |
+| Edenity | (manter) |  | a nave escola SS Edenity | — |
+| Elvera* | (manter) |  | planeta gêmeo de Speitz | — |
+| Epione Center* | Centro Epione | masc. | centro médico de saúde mental dos agentes | — |
+| Haven | (manter) |  | Ark central dos Holy Crusaders | — |
+| Kaleidoscope Hatchery | Incubadora Caleidoscópio | fem. |  | — |
+| Laboratory 0 | Laboratório 0 | masc. |  | — |
+| Laino* | (manter) |  | planeta do sistema Poseidon, lar dos elementais | — |
+| Nightmare | (manter) | fem. | a nave (SS Nightmare): "a Nightmare" | — |
+| Silence Street* | Rua do Silêncio | fem. | Caos de pequeno porte na Terra | — |
+| Siren* | (manter) |  | planeta enevoado do sistema Poseidon | — |
+| Speitz | (manter) |  | planeta do cinturão Silk Road | — |
+| SS Justitia* | (manter) | fem. | nave de Renoa e Wilhelmina: "a SS Justitia" | — |
+| Swamp of Judgment* | Pântano do Julgamento | masc. | Caos no subterrâneo de Laino | — |
+| The Blue Pot* | o Pote Azul | masc. | Caos de pequeno porte na Terra | — |
+| The Foretold Ruin* | a Ruína Profetizada | fem. | Caos de porte ultragrande na Terra | — |
+| Theater of Illusions | Teatro das Ilusões | masc. |  | — |
+| Twin Star's Shadow* | Sombra das Estrelas Gêmeas | fem. | Caos de médio porte entre Speitz e Elvera | — |
+| Unidentified Area | Área Não Identificada | fem. |  | — |
+
+**Conceitos do mundo**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Aether | Éter | masc. |  | — |
+| Affinity | Afinidade | fem. |  | — |
+| Agent | Agente |  |  | — |
+| Ark* | Arca | fem. | as naves-cidade das facções: "a Arca", plural "Arcas" (forma que a interface já usa); nos nomes próprios fica "Ark" (Cidade Ark, Ark Trion) | — |
+| Awakened One* | Desperto | masc. |  | — |
+| Breakdown | Colapso | masc. | colapso mental | — |
+| Chaos | Caos | masc. | confirmado no teste C | — |
+| Chaos Bloom* | Expansão do Caos | fem. | o avanço do Caos a partir do núcleo | — |
+| Chaos Contamination* | Contaminação do Caos | fem. | "Chaos Contamination Level" = Nível de Contaminação do Caos | — |
+| Chaos Core | Núcleo do Caos | masc. |  | — |
+| Chaos Interior* | Interior do Caos | masc. |  | — |
+| Chaos Outskirts* | Periferia do Caos | fem. | zona de baixa contaminação | — |
+| Chaos Purge* | Expurgo do Caos | masc. |  | — |
+| Chaos Storm* | Tempestade do Caos | fem. |  | — |
+| Chaos Zero Project* | Projeto Caos Zero | masc. |  | — |
+| Combatant | Combatente |  | confirmado no teste C | — |
+| Counseling | Aconselhamento | masc. | sessões com os Combatentes | — |
+| Credits | Créditos | masc. | moeda | — |
+| Dark Star | Estrela Sombria | fem. |  | — |
+| Deep Trauma* | Trauma Profundo | masc. |  | — |
+| Distortion | Distorção | fem. |  | — |
+| Epiphany | Epifania | fem. |  | — |
+| Faint Memory | Memória Esmaecida | fem. | pontos dos Dados Salvos (lost_data); plural Memórias Esmaecidas. Não é o Desmaio do combate | Memória de Desmaio |
+| Fate | Destino | masc. |  | — |
+| Galactic Disaster | Desastre Galáctico | masc. |  | — |
+| Harmonization | Harmonização | fem. |  | — |
+| Hyperspace | Hiperespaço | masc. |  | — |
+| Life Core* | Núcleo Vital | masc. | dispositivo que traz o agente de volta à nave-mãe | — |
+| Lumen | (manter) |  |  | — |
+| Memory Fragment | Fragmento de Memória | masc. |  | — |
+| Morale | Moral | fem. |  | — |
+| Mothership* | nave-mãe | fem. |  | — |
+| Mutation | Mutação | fem. |  | — |
+| Nebula | Nebulosa | fem. |  | — |
+| Nebula Distortion | Distorção da Nebulosa | fem. |  | — |
+| Oblivion* | Esquecimento | masc. | sintoma da exposição ao Caos: perda de memória | Oblivion |
+| Partner | Parceiro | masc. |  | — |
+| Policy | Política | fem. | políticas da Cidade Ark | — |
+| Prism Module | Módulo Prisma | masc. |  | — |
+| Protos | (manter) |  | arma contra o Caos criada pelo Império; o protagonista é um Protos; invariável ("um Protos", "uma Protos") | — |
+| Rare Species | Espécie Rara | fem. |  | — |
+| Remnants | Remanescentes |  |  | — |
+| Routine Report* | Relatório de Rotina | masc. |  | — |
+| Save Data | Dados Salvos | masc. | mecânica que guarda o deck | — |
+| Singularity* | Singularidade | fem. |  | — |
+| Stress | Estresse | masc. |  | — |
+| Transmitter* | Transmissor | masc. |  | — |
+| Void | Vazio | masc. | também é atributo | — |
+| Zero System | Sistema Zero | masc. |  | — |
+
+**Modos, menus e sistemas**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Battle Mission | Missão de Batalha | fem. |  | — |
+| Captain Level | Nível de Comandante | masc. |  | — |
+| Chapter | Capítulo | masc. |  | — |
+| Codex | Códice | masc. |  | — |
+| Elite Battle | Batalha de Elite | fem. |  | — |
+| Episode | Episódio | masc. |  | — |
+| Equipment | Equipamento | masc. |  | — |
+| Event Encounter | Encontro de Evento | masc. |  | — |
+| Operation Command | Comando Operacional | masc. | confirmado no teste C | — |
+| Rescue | Resgate | masc. | gacha; confirmado no teste C | — |
+| Season* | Temporada | fem. |  | — |
+| Simulation | Simulação | fem. | confirmado no teste C | — |
+| Sortie | Incursão | fem. |  | — |
+| Story | História | fem. | confirmado no teste C | — |
+| Sub Story | História Secundária | fem. |  | — |
+| Trauma Code | Código Trauma | masc. |  | — |
+
+**Combate e efeitos**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Action Count | Contagem de Ações | fem. |  | — |
+| Action Point* | Ponto de Ação | masc. | sigla AP = PA | AP |
+| Agony | Agonia | fem. |  | — |
+| Attack | Ataque | masc. |  | — |
+| Barrier | Barreira | fem. |  | — |
+| Bind | Amarra | fem. |  | — |
+| Bleed | Sangramento | masc. |  | — |
+| Boss* | Chefe | masc. |  | — |
+| Break | Quebra | fem. |  | — |
+| Bullet* | Bala | fem. | "Handgun Bullet" = Bala de Pistola | Munição |
+| Burn | Queimadura | fem. |  | — |
+| Burning Life | Vida em Chamas | fem. |  | — |
+| Contamination* | Contaminação | fem. | também a carta de efeito negativo | — |
+| Coordinated Attack* | Ataque Coordenado | masc. |  | — |
+| Cost | Custo | masc. |  | — |
+| Counterattack | Contra-ataque | masc. |  | — |
+| Creation* | Criação | fem. |  | — |
+| Critical* | Crítico | masc. |  | — |
+| Critical Chance | Chance de Crítico | fem. |  | — |
+| Critical Damage | Dano Crítico | masc. |  | — |
+| Curse | Maldição | fem. |  | — |
+| Damage | Dano | masc. |  | — |
+| Damage Amount | Quantidade de Dano | fem. | em frases, "aumenta o dano" pode ficar mais natural | — |
+| Damage Reduction* | Redução de Dano | fem. |  | — |
+| Defense | Defesa | fem. |  | — |
+| Defense-Based Damage | Dano Baseado em Defesa | masc. |  | — |
+| Discard | Descartar |  |  | — |
+| Discard Pile | Pilha de Descarte | fem. |  | — |
+| Draw | Comprar |  | comprar cartas | — |
+| Draw Pile | Pilha de Compra | fem. |  | — |
+| Ego Point* | Ponto de Ego | masc. | sigla EP = PE | — |
+| Elite* | (manter) | fem. |  | — |
+| Evasion* | Esquiva | fem. |  | — |
+| Exhaust | Exaurir |  | palavra-chave de carta | — |
+| Exhaust Pile | Pilha de Exaustão | fem. |  | — |
+| Extra Attack | Ataque Extra | masc. |  | — |
+| Faint | Desmaio | masc. |  | — |
+| Fixed Damage | Dano Fixo | masc. |  | — |
+| Fixed Heal* | Cura Fixa | fem. |  | — |
+| Fixed Shield | Escudo Fixo | masc. |  | — |
+| Focus | Foco | masc. |  | — |
+| Fracture* | Fratura | fem. |  | — |
+| Freeze* | Congelamento | masc. |  | — |
+| Graveyard* | Cemitério | masc. |  | — |
+| Haste | Pressa | fem. |  | — |
+| Heal* | Curar | masc. | palavra-chave ($Heal$); o substantivo é "Cura" | — |
+| Health | Vida | fem. |  | — |
+| Hunger* | Fome | fem. |  | — |
+| Immunity* | Imunidade | fem. |  | — |
+| Impair* | Debilitação | fem. |  | — |
+| Inspiration* | Inspiração | fem. |  | — |
+| Linked* | Vinculado | masc. |  | — |
+| Mark* | Marca | fem. |  | — |
+| Metallization* | Metalização | fem. |  | Metallization |
+| Monster* | Monstro | masc. |  | — |
+| Poison | Veneno | masc. |  | — |
+| Protection | Proteção | fem. |  | — |
+| Quietus* | Quietude | fem. |  | — |
+| Rapid Speed* | Celeridade | fem. |  | — |
+| Ravage* | Ruína | fem. |  | — |
+| Recover* | Recuperar |  | palavra-chave ($Recover$) | — |
+| Regeneration* | Regeneração | fem. |  | — |
+| Reload* | Recarregar |  | o substantivo é "Recarga" | Reload |
+| Resolve* | Determinação | fem. | par de Morale (Moral) | — |
+| Retain | Reter |  | palavra-chave de carta | — |
+| Scorched* | Chamuscado | masc. |  | — |
+| Shield | Escudo | masc. |  | — |
+| Shock | Choque | masc. |  | — |
+| Stealth | Furtividade | fem. |  | — |
+| Stun | Atordoamento | masc. |  | — |
+| Taunt | Provocação | fem. |  | — |
+| Tenacity* | Tenacidade | fem. |  | — |
+| Tenacity Damage* | Dano de Tenacidade | masc. |  | — |
+| Unique | Única |  | palavra-chave de carta | — |
+| Voracity* | Voracidade | fem. |  | — |
+| Vulnerable | Vulnerável |  |  | — |
+| Weaken | Enfraquecer |  |  | — |
+| Weakness | Fraqueza | fem. |  | — |
+
+**Cartas e classes**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Attack Card | Carta de Ataque | fem. |  | — |
+| Basic Card | Carta Básica | fem. |  | — |
+| Common Card | Carta Comum | fem. |  | — |
+| Controller* | Controlador | masc. | classe | — |
+| Ego | (manter) | masc. |  | — |
+| Ego Skill | Habilidade de Ego | fem. |  | — |
+| Hunter* | Caçador | masc. | classe | — |
+| Monster Card* | Carta de Monstro | fem. |  | — |
+| Mutant* | Mutante |  |  | — |
+| Neutral Card* | Carta Neutra | fem. |  | — |
+| Psionic* | Psíquico | masc. | classe | — |
+| Ranger* | Patrulheiro | masc. | classe | — |
+| Signature Card | Carta Exclusiva | fem. |  | — |
+| Skill Card | Carta de Habilidade | fem. |  | — |
+| Status Ailment* | Efeito Negativo | masc. | cartas de efeito negativo | Ailmento de status, Problema de Status |
+| Striker* | Atacante |  | classe | — |
+| Upgrade Card | Carta de Aprimoramento | fem. |  | — |
+| Vanguard* | Vanguarda | fem. | classe | — |
+
+**Atributos**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Agility | Agilidade | fem. |  | — |
+| Desire | Desejo | masc. |  | — |
+| Fortitude | (manter) | fem. |  | — |
+| Imagination | Imaginação | fem. |  | — |
+| Instinct | Instinto | masc. |  | — |
+| Intelligence | Inteligência | fem. |  | — |
+| Justice | Justiça | fem. |  | — |
+| Order | Ordem | fem. |  | — |
+| Passion | Paixão | fem. |  | — |
+| Persevere | Perseverança | fem. |  | — |
+| Strength | Força | fem. |  | — |
+| Willpower | Força de Vontade | fem. |  | — |
+
+**Interface**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Unigram | (manter) |  | app de mensagens | — |
+<!-- glossario:fim -->
+
 
 ---
 
-## 3. Marcações
+## 3. Cenário e premissa
+
+Resumo do arquivo do jogo (`textos/tabelas/archive.json`, entradas `archive_universe`). Em conflito, vale o texto
+do jogo.
+
+- **Caos** (Chaos): névoa negra e miasmática que surgiu de repente e consome planetas; a humanidade abandonou a
+  Terra em 36 horas. O Caos se espalha a partir de um **Núcleo do Caos** e é medido pelo Nível de Contaminação
+  (periferia, interior e singularidades). Os vazios que ele abriu em cada galáxia se ligaram na **Galáxia do Caos**.
+- **Projeto Caos Zero**: projeto para eliminar o Caos. Dele nasceram os **Protos**, resistentes ao Caos, que
+  comandam as incursões. O **Comandante** (Captain, protagonista, homem ou mulher) é um Protos a bordo da
+  **SS Nightmare**, nave feita para o projeto.
+- **Agentes**: especialistas que entram no Caos com o Protos; os **Combatentes** lutam na linha de frente. O
+  **Núcleo Vital** traz de volta à nave-mãe quem sofre trauma grave; estresse além do limite causa **Trauma
+  Profundo**; a exposição prolongada causa **Esquecimento** (perda de memória). O Centro Epione cuida da saúde
+  mental dos agentes, e o **Código Trauma** compartilha com o Comandante os traumas de cada um.
+- **Sistema Zero**: simulação do Caos feita pela IA **Zero** com os dados das incursões, usada por Elaine e pelo
+  Comandante.
+- **Facções**:
+  - **Império Xera**: o mais poderoso, governado pelos Xeran; administração na Ark Trion, onde fica a
+    **Arkhianon**, central de operações dos Protos;
+  - **Terrascion**: aliança das Arks que fugiram da Terra (inclui o SID, de Amir e Yuki);
+  - **Ironrain**: Arks que se declararam independentes do Império;
+  - **Peltion**: Ark livre comandada por corporações, famosa por experimentos perigosos (Narja, Gaya);
+  - **Holy Crusaders**: ordem religiosa de Diallos, com sede em Haven;
+  - **Stella Familia**: raças descendentes dos Progenitores, organizadas em Familias (White Altair, Black Spica,
+    Azure Merchant Guild);
+  - **Sileyma**: os "Descendentes dos Deuses";
+  - **Andarilhos**: quem vaga sem afiliação.
+- **Arauto** (Herald) e **Apóstolo** (Apostle): seres além do véu que agem em nome dos deuses que observam a galáxia
+  (Rossweisse é a Apóstola de Kyrken).
+
+
+---
+
+## 4. Personagens e vozes
+
+Gênero e papel de cada personagem estão no glossário (seção 2, categoria Personagens). Quem mais fala na
+história e nas cenas: Renoa, Arabella, Rossweisse, Dahlia, Rei, Hilde, Olga, Heidemarie, Tenebria, Tiphera,
+Blazebell, Yuki, Mika, Beryl, Narja, Elaine, Luke, Owen, Fei, Nine, Sereniel, Orlea, Anika e Tressa.
+
+Aqui fica a voz de cada um (formal, gírias, tiques verbais). Ao traduzir a primeira cena importante de um
+personagem, registre o jeito de falar escolhido, para os lotes seguintes manterem a mesma voz. As linhas abaixo
+vêm das biografias do jogo; complete conforme a tradução avançar.
+
+| Personagem | Voz |
+|---|---|
+| Protagonista (Comandante) | falas e escolhas sem marcar gênero |
+| Renoa | fria e contida; poética quando escreve |
+| Milia | fala de si na 3ª pessoa ("Milia acha que...") |
+| Alyssa | alonga o fim das frases ("Tá bom~"): mantenha o efeito |
+| Adelheid | metáforas e imagens de contos de fadas |
+| Iris | frases curtas, poucas palavras |
+| Luke | seco e direto |
+| Lucas | animado, atrevido |
+| Yuki | brincalhona, provocadora |
+| Beryl | tenta soar adulta e militar; escapa o lado infantil |
+| Asteria | o inglês usa "they": formas neutras |
+
+
+---
+
+## 5. Marcações
 
 | Marcação | Exemplo | Regra |
 |---|---|---|
@@ -91,9 +527,12 @@ Principais termos (lista completa no JSON; os confirmados no jogo vieram do test
 Termos sublinhados (`<u>Dirge Bullet</u>`) são nomes de cartas e efeitos: traduza do mesmo jeito em todo o
 jogo. Quando o nome aparecer no glossário, siga o glossário.
 
+O PT leva as mesmas marcas do EN, em volta dos termos equivalentes. Não acrescente marcas vazias nem soltas depois do ponto final para igualar a contagem (o QA acusa `marcas:enchimento`); reestruture a frase.
+
+
 ---
 
-## 4. Tamanho e espaço
+## 6. Tamanho e espaço
 
 - **`text.db` (interface, tabelas, cenas)**: o arquivo não pode crescer. A tradução usa a folga dos textos
   legados (~917 KB). O QA mostra quanto do espaço o PT já usa; acima de 100%, é preciso encurtar textos.
@@ -102,29 +541,10 @@ jogo. Quando o nome aparecer no glossário, siga o glossário.
   Traduza com naturalidade, sem cortar conteúdo.
 - Acentos ocupam 2 bytes cada; isso já entra na conta do QA.
 
----
-
-## 5. Personagens e vozes
-
-Quem mais fala na história e nas cenas (coluna "quem fala" dos textos): Renoa, Arabella, Rossweisse, Dahlia,
-Rei, Hilde, Olga, Heidemarie, Tenebria, Tiphera, Blazebell, Yuki, Mika, Beryl, Narja, Elaine, Luke, Owen, Fei,
-Nine, Sereniel, Orlea, Anika, Tressa, Rita, Lucas, Chizuru, Adelheid, Amir, Haru, Diana, Khalipe, Veronica,
-Luche, Judas e Hugo.
-
-A voz de cada um (formal, gírias, tiques verbais) deve ser anotada aqui conforme a tradução avançar: ao
-traduzir a primeira cena importante de um personagem, registre uma linha com o jeito de falar escolhido,
-para os lotes seguintes manterem a mesma voz.
-
-| Personagem | Gênero | Voz (a preencher) |
-|---|---|---|
-| Protagonista (Comandante) | neutro | falas e escolhas sem marcar gênero |
-| Renoa | | |
-| Arabella | | |
-| Rossweisse | | |
 
 ---
 
-## 6. Interface
+## 7. Interface
 
 - Botões e títulos curtos: infinitivo ou substantivo ("Confirm" → "Confirmar", "Settings" → "Configurações").
 - Mesma tradução para a mesma palavra em toda a interface (a memória dos lotes repete o PT de textos EN
@@ -132,9 +552,27 @@ para os lotes seguintes manterem a mesma voz.
 - "TAP TO START" é imagem, não texto: não muda pela tradução.
 - Mensagens de erro (`interface/erros.json`) claras e diretas.
 
+
 ---
 
-## 7. Onde consultar contexto
+## 8. Erros recorrentes
+
+Encontrados na interface já traduzida (v0.1). As formas erradas estão na coluna "Variantes" do glossário e o QA
+as aponta; depois que o usuário decidir as propostas, corrija com `python extrator/lotes.py revisar 100 --qa
+glossario`.
+
+1. **Mesmo termo com duas traduções**: "Stella Familia" (Família Stella / Facção Stella Familia), "White Altair"
+   (Altair Branco), "Reload" (Reload / Recarregar), "Oblivion" (Oblivion / Esquecimento), "AP" (AP / PA),
+   "Metallization" (Metalização / em inglês), "Status Ailment" ("Ailmento de status" / Problema de Status).
+2. **Nome de carta deixado em inglês no meio do PT** ("Dados Salvos especializados em [Big Game Ranger]"): quando o
+   nome estiver no glossário, siga o glossário; nomes de cartas devem ter a mesma tradução em todo o jogo.
+3. **Palavra-chave entre `$` traduzida**: o jogo troca `$Shield$` pela palavra da tabela; não traduza o que está
+   entre `$` (seção 5).
+
+
+---
+
+## 9. Onde consultar contexto
 
 - **Quem fala**: terceira coluna das linhas de `textos/historia/` e `textos/cenas/` (também no lote).
 - **Cena inteira**: abra o arquivo em `textos/historia/` (falas na ordem da cena) ou `textos/cenas/`.
@@ -144,9 +582,10 @@ para os lotes seguintes manterem a mesma voz.
   entre aspas.
 - Em conflito com fontes externas, vale o texto do jogo.
 
+
 ---
 
-## 8. Fluxo de trabalho
+## 10. Fluxo de trabalho: tradução por lotes
 
 Comandos a partir de `ChaosZeroNightmare/`, com o Python do projeto (`python`, 3.14):
 
@@ -175,9 +614,19 @@ pode ser feita editando a linha com a ferramenta de edição de arquivos.
 
 Nunca mande textos para serviços externos de tradução.
 
+
 ---
 
-## 9. Decisões do usuário (06/12/2026)
+## 11. Revisão por contexto
+
+Ainda não há revisão por contexto no CZN: a história ainda está sendo traduzida (`ROADMAP.md`, etapa 11). Quando
+começar, siga o modelo do PGR (`../PGR/TRANSLATION_GUIDE.md`, seção 11): um capítulo por vez, na ordem da história,
+com um resumo por capítulo e as correções de gênero, sujeito e nomes conferidas no contexto da cena.
+
+
+---
+
+## 12. Decisões do usuário (06/12/2026)
 
 1. **Glossário aprovado** (135 termos, todos `aprovado`). Escolhas discutidas: Captain → **Comandante**;
    Save Data → **Dados Salvos**; Sortie → **Incursão**; Counseling → **Aconselhamento**; Epiphany →
@@ -185,4 +634,4 @@ Nunca mande textos para serviços externos de tradução.
    **Amarra**. Mudanças futuras: edite `glossario.json` e registre aqui.
 2. **Tom misto**: neutro na narração e na interface ("estou", "para"); nas falas, coloquial moderado conforme a
    personagem ("tô", "pra", "né" para quem fala solto; formal para militares e nobres). Registre a voz de cada
-   personagem na seção 5.
+   personagem na seção 4.

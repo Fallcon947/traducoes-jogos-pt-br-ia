@@ -9,165 +9,791 @@
   "status": "aprovado"
  },
  {
-  "termo": "Protos",
-  "traducao": "Protos",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "",
+  "termo": "Adelheid",
+  "traducao": "Adelheid",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "garota que materializa contos de fadas; resgatada de piratas por Amir; fala com metáforas de contos",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
   "traduzir": false
  },
  {
-  "termo": "Nightmare",
-  "traducao": "Nightmare",
-  "categoria": "nome",
-  "genero": "f",
-  "notas": "a nave (SS Nightmare): \"a Nightmare\"",
+  "termo": "Akad",
+  "traducao": "Akad",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "androide doméstico que sonha em fazer parte de uma família",
   "variantes": [],
-  "status": "aprovado",
-  "traduzir": false,
-  "maiusculas": true
+  "status": "proposta",
+  "traduzir": false
  },
  {
-  "termo": "Edenity",
-  "traducao": "Edenity",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "",
+  "termo": "Alyssa",
+  "traducao": "Alyssa",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "fabricante de poções atrapalhada (Ironrain); alonga o fim das frases",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Amir",
+  "traducao": "Amir",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "investigadora do SID; preza regras e princípios; perfeccionista",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Anika",
+  "traducao": "Anika",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "líder tranquila e lógica, com um lado inquietante; fica brincalhona com quem gosta",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Arabella",
+  "traducao": "Arabella",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem central da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Asteria",
+  "traducao": "Asteria",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "faroleira que guia a Ark pelo espaço; o inglês usa \"they\": use formas neutras",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Azelante",
+  "traducao": "Azelante",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Beryl",
+  "traducao": "Beryl",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "comandante prodígio que quer parecer adulta; neta de uma soldado lendária; adora barras de chocolate",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Blanche",
+  "traducao": "Blanche",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "vampira enfermeira (\"Rainha do Sangue\") que evita sugar sangue",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Blazebell",
+  "traducao": "Blazebell",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Bria",
+  "traducao": "Bria",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "secretária de Kayron, que salvou a vida dela",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Cassius",
+  "traducao": "Cassius",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "mágico que quer enganar o mundo; busca a imortalidade (\"o mundo é uma ilusão\")",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Chizuru",
+  "traducao": "Chizuru",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Dahlia",
+  "traducao": "Dahlia",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem central da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
   "traduzir": false
  },
  {
   "termo": "Diallos",
   "traducao": "Diallos",
-  "categoria": "nome",
+  "categoria": "personagem",
   "genero": null,
-  "notas": "",
+  "notas": "divindade suprema dos Holy Crusaders",
   "variantes": [],
   "status": "aprovado",
   "traduzir": false
  },
  {
-  "termo": "Speitz",
-  "traducao": "Speitz",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "",
+  "termo": "Diana",
+  "traducao": "Diana",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
   "traduzir": false
  },
  {
-  "termo": "Terrascion",
-  "traducao": "Terrascion",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "",
+  "termo": "Elaine",
+  "traducao": "Elaine",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "trabalha com o Comandante no Sistema Zero",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
   "traduzir": false
  },
  {
-  "termo": "Ironrain",
-  "traducao": "Ironrain",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "",
+  "termo": "Eloise",
+  "traducao": "Eloise",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "chefe da equipe técnica da Terrascion na SS Nightmare; fria por fora, admira o Comandante",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
   "traduzir": false
  },
  {
-  "termo": "Arkhianon",
-  "traducao": "Arkhianon",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "",
+  "termo": "Emilie",
+  "traducao": "Emilie",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
   "traduzir": false
  },
  {
-  "termo": "Unigram",
-  "traducao": "Unigram",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "app de mensagens",
+  "termo": "Euphina",
+  "traducao": "Euphina",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "arma biológica da Klein Bio (Peltion), com medo de ficar sem função",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
   "traduzir": false
  },
  {
-  "termo": "Seraphion",
-  "traducao": "Seraphion",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "",
+  "termo": "Fei",
+  "traducao": "Fei",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Florence",
+  "traducao": "Florence",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "agente da SS Nightmare que manipula plantas; quer devolver a vida vegetal à Terra",
+  "variantes": [],
+  "status": "proposta",
   "traduzir": false
  },
  {
-  "termo": "Viadeus",
-  "traducao": "Viadeus",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "",
+  "termo": "Gaya",
+  "traducao": "Gaya",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "ex-cobaia GA01; resgatada pelo Comandante, vive na SS Nightmare; procura Narja",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
   "traduzir": false
  },
  {
-  "termo": "Nihilum",
-  "traducao": "Nihilum",
-  "categoria": "nome",
-  "genero": null,
-  "notas": "",
+  "termo": "Haru",
+  "traducao": "Haru",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "cadete naval de Clear Harbor; gentil, raramente se irrita; come muito, adora doces",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Heidemarie",
+  "traducao": "Heidemarie",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Hilde",
+  "traducao": "Hilde",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Hugo",
+  "traducao": "Hugo",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "faz-tudo da Azure Merchant Guild (Hugo's Solutions, na Caravan Ark); preguiçoso fora do trabalho",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Iris",
+  "traducao": "Iris",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "controla sombras; perdeu a família num acidente e ficou muda por anos; fala pouco e curto",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Judas",
+  "traducao": "Judas",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Karl",
+  "traducao": "Karl",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "\"lobo leal\" da White Altair; calado, fiel a Khalipe a ponto de exagerar",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Kayron",
+  "traducao": "Kayron",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "Desperto sem memória do passado; quer paz; salvou a vida de Bria",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Khalipe",
+  "traducao": "Khalipe",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "líder da White Altair; carisma gentil, sobrecarregada pela Familia",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Kyrken",
+  "traducao": "Kyrken",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "divindade de quem Rossweisse é Apóstola",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Lucas",
+  "traducao": "Lucas",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "aventureiro animado e atrevido; gêmeo mais velho de Luke; pinta o cabelo de vermelho",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Luche",
+  "traducao": "Luche",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Luke",
+  "traducao": "Luke",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "tático frio e direto, gentil por dentro; gêmeo mais novo de Lucas",
+  "variantes": [],
+  "status": "proposta",
   "traduzir": false
  },
  {
   "termo": "Luminus",
   "traducao": "Luminus",
-  "categoria": "nome",
+  "categoria": "personagem",
   "genero": null,
-  "notas": "",
+  "notas": "personagem da história",
   "variantes": [],
   "status": "aprovado",
   "traduzir": false
  },
  {
-  "termo": "Lumen",
-  "traducao": "Lumen",
-  "categoria": "nome",
+  "termo": "Magna",
+  "traducao": "Magna",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "aventureira da White Altair; busca emoção e tesouros, com alegria infantil",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Maribell",
+  "traducao": "Maribell",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "\"Escudo que Abraça\": ar distraído, cuida dos outros e abraça quem está sofrendo",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Mei Lin",
+  "traducao": "Mei Lin",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "última discípula da tribo Xiang, da Terra; segue o ensinamento de \"amar a todos\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Mika",
+  "traducao": "Mika",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "estudante e combatente; detesta violência, mas luta no lugar de alguém que admirava; responsável",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Milia",
+  "traducao": "Milia",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "manipula o tempo (White Altair); fala de si na 3ª pessoa por causa da Fissura Temporal",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Narja",
+  "traducao": "Narja",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "ex-cobaia NA02 de Peltion; exausta e desiludida; procura Gaya",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Nia",
+  "traducao": "Nia",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "autoproclamada maior estrela do rock do universo; confiante, alegre e muito curiosa",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Nine",
+  "traducao": "Nine",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Olga",
+  "traducao": "Olga",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Orlea",
+  "traducao": "Orlea",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "sacerdotisa que manipula a luz e vê o futuro; emoções contidas, aura enigmática; trabalha com Quinto",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Owen",
+  "traducao": "Owen",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "garoto que treina com a lança herdada do pai para cumprir uma promessa",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Parthena",
+  "traducao": "Parthena",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Quinto",
+  "traducao": "Quinto",
+  "categoria": "personagem",
   "genero": null,
-  "notas": "",
+  "notas": "parceiro de trabalho de Orlea; gênero não confirmado",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Rei",
+  "traducao": "Rei",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "agente jovem e animada da Terrascion, estudante da SS Edenity; excêntrica, fã da marca \"Coco\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Renoa",
+  "traducao": "Renoa",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "\"Poetisa da Rosa Negra\": agente de elite da SS Justitia, fria e de sensibilidade delicada; escreve poesia; quem mais fala na história",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Rin",
+  "traducao": "Rin",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "espadachim genial que sonha com o amor destinado e quer ser uma noiva comum",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Rita",
+  "traducao": "Rita",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Rossweisse",
+  "traducao": "Rossweisse",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Apóstola de Kyrken (\"a Apóstola\")",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Sara",
+  "traducao": "Sara",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "arqueira de força descomunal e muito medrosa (White Altair)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Selena",
+  "traducao": "Selena",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "atiradora de elite da White Altair, tão discreta que todos esquecem dela",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Seraphion",
+  "traducao": "Seraphion",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "chefe de Distorção da Nebulosa",
   "variantes": [],
   "status": "aprovado",
   "traduzir": false
  },
  {
-  "termo": "Haven",
-  "traducao": "Haven",
-  "categoria": "nome",
+  "termo": "Sereniel",
+  "traducao": "Sereniel",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Siegrune",
+  "traducao": "Siegrune",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Sig",
+  "traducao": "Sig",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Solia",
+  "traducao": "Solia",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "pioneira da família Leos (Sileyma); excêntrica, gentil do seu jeito",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "T350-RS",
+  "traducao": "T350-RS",
+  "categoria": "personagem",
   "genero": null,
-  "notas": "",
+  "notas": "robô de combate da Ironrain, apelidado \"Lata\" (Tin Can); pronome \"it\" no inglês",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Tenebria",
+  "traducao": "Tenebria",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Tiphera",
+  "traducao": "Tiphera",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "personagem da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Tressa",
+  "traducao": "Tressa",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "agente da SS Nightmare perseguida pelo azar; sente culpa por envolver os outros",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Veronica",
+  "traducao": "Veronica",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "coelha criada por um pai rato, em crise de identidade; quer ser vilã da Black Spica, mas faz o bem",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Viadeus",
+  "traducao": "Viadeus",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "chefe de Distorção da Nebulosa",
   "variantes": [],
   "status": "aprovado",
   "traduzir": false
+ },
+ {
+  "termo": "Yuki",
+  "traducao": "Yuki",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "vice-diretora do SID; brincalhona e provocadora, séria quando precisa",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Yuri",
+  "traducao": "Yuri",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "pirralha da Black Spica, engenheira talentosa que só faz pegadinhas",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Zero",
+  "traducao": "Zero",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "IA do Projeto Caos Zero que roda o Sistema Zero (no texto também aparece em \"Zero In\", mecânica)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Apostle",
+  "traducao": "Apóstolo",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "ser além do véu escolhido pelos deuses; no feminino, \"Apóstola\" (Rossweisse)",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Arkhianon",
+  "traducao": "Arkhianon",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "central de operações dos Protos do Império, na Ark Trion",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Azure",
+  "traducao": "Azure",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "espécie da Stella Familia de sangue mais puro",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Azure Merchant Guild",
+  "traducao": "Guilda Mercante Azure",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "guilda só da espécie Azure, sediada na Caravan Ark",
+  "variantes": [],
+  "status": "proposta"
  },
  {
   "termo": "Black Spica",
   "traducao": "Black Spica",
-  "categoria": "nome",
+  "categoria": "faccao",
   "genero": null,
-  "notas": "",
+  "notas": "Familia que aceita qualquer serviço que pague bem",
   "variantes": [],
   "status": "aprovado",
   "traduzir": false
+ },
+ {
+  "termo": "Chaos Expeditionary Alliance of Neutral Nations",
+  "traducao": "Aliança Expedicionária do Caos das Nações Neutras",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
  },
  {
   "termo": "Empire",
@@ -179,19 +805,31 @@
   "status": "aprovado"
  },
  {
+  "termo": "Familia",
+  "traducao": "Familia",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "cada grupo da Stella Familia (\"a Familia\")",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Herald",
+  "traducao": "Arauto",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "ser além do véu que age em nome dos deuses",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
   "termo": "Holy Crusaders",
   "traducao": "Cruzados Sagrados",
   "categoria": "faccao",
   "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Chaos Expeditionary Alliance of Neutral Nations",
-  "traducao": "Aliança Expedicionária do Caos das Nações Neutras",
-  "categoria": "faccao",
-  "genero": "f",
   "notas": "",
   "variantes": [],
   "status": "aprovado"
@@ -206,6 +844,132 @@
   "status": "aprovado"
  },
  {
+  "termo": "Ironrain",
+  "traducao": "Ironrain",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "aliança de Arks que se declarou independente do Império Xera",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Nihilum",
+  "traducao": "Nihilum",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "facção de monstros",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Peltion",
+  "traducao": "Peltion",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "Ark livre comandada por corporações; ex-membro da Terrascion",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Progenitor",
+  "traducao": "Progenitor",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "ancestrais abençoados pelas estrelas, origem da Stella Familia",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Sileyma",
+  "traducao": "Sileyma",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "espécie dos \"Descendentes dos Deuses\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Special Investigations Department",
+  "traducao": "Departamento de Investigações Especiais",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "da Terrascion; a sigla SID fica como está",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Stella Familia",
+  "traducao": "Stella Familia",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "raça descendente dos \"Progenitores\"; nome próprio, como Black Spica",
+  "variantes": [
+   "Família Stella",
+   "Facção Stella Familia"
+  ],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Terrascion",
+  "traducao": "Terrascion",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "aliança das Arks que fugiram da Terra",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Wanderer",
+  "traducao": "Andarilho",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "quem vaga pelo espaço sem afiliação",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "White Altair",
+  "traducao": "White Altair",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "sindicato do crime \"não letal\" liderado por Khalipe; nome próprio, como Black Spica",
+  "variantes": [
+   "Altair Branco"
+  ],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Xera Empire",
+  "traducao": "Império Xera",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "facção mais poderosa da Galáxia do Caos, governada pelos Xeran",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Xeran",
+  "traducao": "Xeran",
+  "categoria": "faccao",
+  "genero": null,
+  "notas": "espécie que governa o Império Xera",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
   "termo": "Ark City",
   "traducao": "Cidade Ark",
   "categoria": "lugar",
@@ -215,8 +979,105 @@
   "status": "aprovado"
  },
  {
+  "termo": "Ark Trion",
+  "traducao": "Ark Trion",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "Ark com a administração do Império; nos nomes próprios, \"Ark\" fica em inglês",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Caravan Ark",
+  "traducao": "Caravan Ark",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "Ark da Azure Merchant Guild",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Chaos Galaxy",
+  "traducao": "Galáxia do Caos",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "City of Mist",
+  "traducao": "Cidade da Névoa",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "Caos no planeta Siren",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
   "termo": "Dellang Shop",
   "traducao": "Loja Dellang",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Earth",
+  "traducao": "Terra",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "berço da humanidade, abandonada em 36 horas por causa do Caos",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Edenity",
+  "traducao": "Edenity",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "a nave escola SS Edenity",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Elvera",
+  "traducao": "Elvera",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "planeta gêmeo de Speitz",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Epione Center",
+  "traducao": "Centro Epione",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "centro médico de saúde mental dos agentes",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Haven",
+  "traducao": "Haven",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "Ark central dos Holy Crusaders",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Kaleidoscope Hatchery",
+  "traducao": "Incubadora Caleidoscópio",
   "categoria": "lugar",
   "genero": "f",
   "notas": "",
@@ -233,13 +1094,93 @@
   "status": "aprovado"
  },
  {
-  "termo": "Kaleidoscope Hatchery",
-  "traducao": "Incubadora Caleidoscópio",
+  "termo": "Laino",
+  "traducao": "Laino",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "planeta do sistema Poseidon, lar dos elementais",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Nightmare",
+  "traducao": "Nightmare",
   "categoria": "lugar",
   "genero": "f",
-  "notas": "",
+  "notas": "a nave (SS Nightmare): \"a Nightmare\"",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Silence Street",
+  "traducao": "Rua do Silêncio",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "Caos de pequeno porte na Terra",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Siren",
+  "traducao": "Siren",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "planeta enevoado do sistema Poseidon",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Speitz",
+  "traducao": "Speitz",
+  "categoria": "lugar",
+  "genero": null,
+  "notas": "planeta do cinturão Silk Road",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "SS Justitia",
+  "traducao": "SS Justitia",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "nave de Renoa e Wilhelmina: \"a SS Justitia\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Swamp of Judgment",
+  "traducao": "Pântano do Julgamento",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "Caos no subterrâneo de Laino",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "The Blue Pot",
+  "traducao": "o Pote Azul",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "Caos de pequeno porte na Terra",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "The Foretold Ruin",
+  "traducao": "a Ruína Profetizada",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "Caos de porte ultragrande na Terra",
+  "variantes": [],
+  "status": "proposta"
  },
  {
   "termo": "Theater of Illusions",
@@ -251,6 +1192,15 @@
   "status": "aprovado"
  },
  {
+  "termo": "Twin Star's Shadow",
+  "traducao": "Sombra das Estrelas Gêmeas",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "Caos de médio porte entre Speitz e Elvera",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
   "termo": "Unidentified Area",
   "traducao": "Área Não Identificada",
   "categoria": "lugar",
@@ -260,28 +1210,19 @@
   "status": "aprovado"
  },
  {
-  "termo": "Chaos",
-  "traducao": "Caos",
+  "termo": "Aether",
+  "traducao": "Éter",
   "categoria": "conceito",
   "genero": "m",
-  "notas": "confirmado no teste C",
+  "notas": "",
   "variantes": [],
   "status": "aprovado"
  },
  {
-  "termo": "Combatant",
-  "traducao": "Combatente",
+  "termo": "Affinity",
+  "traducao": "Afinidade",
   "categoria": "conceito",
-  "genero": null,
-  "notas": "confirmado no teste C",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Partner",
-  "traducao": "Parceiro",
-  "categoria": "conceito",
-  "genero": "m",
+  "genero": "f",
   "notas": "",
   "variantes": [],
   "status": "aprovado"
@@ -296,8 +1237,276 @@
   "status": "aprovado"
  },
  {
+  "termo": "Ark",
+  "traducao": "Arca",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "as naves-cidade das facções: \"a Arca\", plural \"Arcas\" (forma que a interface já usa); nos nomes próprios fica \"Ark\" (Cidade Ark, Ark Trion)",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Awakened One",
+  "traducao": "Desperto",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Breakdown",
+  "traducao": "Colapso",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "colapso mental",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Chaos",
+  "traducao": "Caos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "confirmado no teste C",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Chaos Bloom",
+  "traducao": "Expansão do Caos",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "o avanço do Caos a partir do núcleo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chaos Contamination",
+  "traducao": "Contaminação do Caos",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "\"Chaos Contamination Level\" = Nível de Contaminação do Caos",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chaos Core",
+  "traducao": "Núcleo do Caos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Chaos Interior",
+  "traducao": "Interior do Caos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chaos Outskirts",
+  "traducao": "Periferia do Caos",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "zona de baixa contaminação",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chaos Purge",
+  "traducao": "Expurgo do Caos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chaos Storm",
+  "traducao": "Tempestade do Caos",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chaos Zero Project",
+  "traducao": "Projeto Caos Zero",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Combatant",
+  "traducao": "Combatente",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "confirmado no teste C",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Counseling",
+  "traducao": "Aconselhamento",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "sessões com os Combatentes",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Credits",
+  "traducao": "Créditos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "moeda",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Dark Star",
+  "traducao": "Estrela Sombria",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Deep Trauma",
+  "traducao": "Trauma Profundo",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
   "termo": "Distortion",
   "traducao": "Distorção",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Epiphany",
+  "traducao": "Epifania",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Faint Memory",
+  "traducao": "Memória Esmaecida",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "pontos dos Dados Salvos (lost_data); plural Memórias Esmaecidas. Não é o Desmaio do combate",
+  "variantes": [
+   "Memória de Desmaio"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Fate",
+  "traducao": "Destino",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Galactic Disaster",
+  "traducao": "Desastre Galáctico",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Harmonization",
+  "traducao": "Harmonização",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Hyperspace",
+  "traducao": "Hiperespaço",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Life Core",
+  "traducao": "Núcleo Vital",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "dispositivo que traz o agente de volta à nave-mãe",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Lumen",
+  "traducao": "Lumen",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
+  "termo": "Memory Fragment",
+  "traducao": "Fragmento de Memória",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Morale",
+  "traducao": "Moral",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Mothership",
+  "traducao": "nave-mãe",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Mutation",
+  "traducao": "Mutação",
   "categoria": "conceito",
   "genero": "f",
   "notas": "",
@@ -323,184 +1532,23 @@
   "status": "aprovado"
  },
  {
-  "termo": "Void",
-  "traducao": "Vazio",
+  "termo": "Oblivion",
+  "traducao": "Esquecimento",
   "categoria": "conceito",
   "genero": "m",
-  "notas": "também é atributo",
-  "variantes": [],
-  "status": "aprovado",
+  "notas": "sintoma da exposição ao Caos: perda de memória",
+  "variantes": [
+   "Oblivion"
+  ],
+  "status": "proposta",
   "maiusculas": true
  },
  {
-  "termo": "Aether",
-  "traducao": "Éter",
+  "termo": "Partner",
+  "traducao": "Parceiro",
   "categoria": "conceito",
   "genero": "m",
   "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Dark Star",
-  "traducao": "Estrela Sombria",
-  "categoria": "conceito",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Galactic Disaster",
-  "traducao": "Desastre Galáctico",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Chaos Core",
-  "traducao": "Núcleo do Caos",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Memory Fragment",
-  "traducao": "Fragmento de Memória",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Zero System",
-  "traducao": "Sistema Zero",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Epiphany",
-  "traducao": "Epifania",
-  "categoria": "conceito",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Save Data",
-  "traducao": "Dados Salvos",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "mecânica que guarda o deck",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Fate",
-  "traducao": "Destino",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Mutation",
-  "traducao": "Mutação",
-  "categoria": "conceito",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Harmonization",
-  "traducao": "Harmonização",
-  "categoria": "conceito",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Affinity",
-  "traducao": "Afinidade",
-  "categoria": "conceito",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Breakdown",
-  "traducao": "Colapso",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "colapso mental",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Stress",
-  "traducao": "Estresse",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Morale",
-  "traducao": "Moral",
-  "categoria": "conceito",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Credits",
-  "traducao": "Créditos",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "moeda",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Remnants",
-  "traducao": "Remanescentes",
-  "categoria": "conceito",
-  "genero": null,
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Hyperspace",
-  "traducao": "Hiperespaço",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Counseling",
-  "traducao": "Aconselhamento",
-  "categoria": "conceito",
-  "genero": "m",
-  "notas": "sessões com os Combatentes",
   "variantes": [],
   "status": "aprovado"
  },
@@ -523,6 +1571,16 @@
   "status": "aprovado"
  },
  {
+  "termo": "Protos",
+  "traducao": "Protos",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "arma contra o Caos criada pelo Império; o protagonista é um Protos; invariável (\"um Protos\", \"uma Protos\")",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
+ },
+ {
   "termo": "Rare Species",
   "traducao": "Espécie Rara",
   "categoria": "conceito",
@@ -532,11 +1590,158 @@
   "status": "aprovado"
  },
  {
-  "termo": "Trauma Code",
-  "traducao": "Código Trauma",
+  "termo": "Remnants",
+  "traducao": "Remanescentes",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Routine Report",
+  "traducao": "Relatório de Rotina",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Save Data",
+  "traducao": "Dados Salvos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "mecânica que guarda o deck",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Singularity",
+  "traducao": "Singularidade",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Stress",
+  "traducao": "Estresse",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Transmitter",
+  "traducao": "Transmissor",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Void",
+  "traducao": "Vazio",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "também é atributo",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Zero System",
+  "traducao": "Sistema Zero",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Battle Mission",
+  "traducao": "Missão de Batalha",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Captain Level",
+  "traducao": "Nível de Comandante",
   "categoria": "modo",
   "genero": "m",
   "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Chapter",
+  "traducao": "Capítulo",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Codex",
+  "traducao": "Códice",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Elite Battle",
+  "traducao": "Batalha de Elite",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Episode",
+  "traducao": "Episódio",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Equipment",
+  "traducao": "Equipamento",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Event Encounter",
+  "traducao": "Encontro de Evento",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Operation Command",
+  "traducao": "Comando Operacional",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "confirmado no teste C",
   "variantes": [],
   "status": "aprovado"
  },
@@ -550,19 +1755,20 @@
   "status": "aprovado"
  },
  {
+  "termo": "Season",
+  "traducao": "Temporada",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
   "termo": "Simulation",
   "traducao": "Simulação",
   "categoria": "modo",
   "genero": "f",
-  "notas": "confirmado no teste C",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Operation Command",
-  "traducao": "Comando Operacional",
-  "categoria": "modo",
-  "genero": "m",
   "notas": "confirmado no teste C",
   "variantes": [],
   "status": "aprovado"
@@ -596,8 +1802,8 @@
   "status": "aprovado"
  },
  {
-  "termo": "Episode",
-  "traducao": "Episódio",
+  "termo": "Trauma Code",
+  "traducao": "Código Trauma",
   "categoria": "modo",
   "genero": "m",
   "notas": "",
@@ -605,72 +1811,39 @@
   "status": "aprovado"
  },
  {
-  "termo": "Chapter",
-  "traducao": "Capítulo",
-  "categoria": "modo",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Event Encounter",
-  "traducao": "Encontro de Evento",
-  "categoria": "modo",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Battle Mission",
-  "traducao": "Missão de Batalha",
-  "categoria": "modo",
+  "termo": "Action Count",
+  "traducao": "Contagem de Ações",
+  "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
   "status": "aprovado"
  },
  {
-  "termo": "Elite Battle",
-  "traducao": "Batalha de Elite",
-  "categoria": "modo",
+  "termo": "Action Point",
+  "traducao": "Ponto de Ação",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "sigla AP = PA",
+  "variantes": [
+   "AP"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Agony",
+  "traducao": "Agonia",
+  "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "maiusculas": true
  },
  {
-  "termo": "Codex",
-  "traducao": "Códice",
-  "categoria": "modo",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Equipment",
-  "traducao": "Equipamento",
-  "categoria": "modo",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Captain Level",
-  "traducao": "Nível de Comandante",
-  "categoria": "modo",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Instinct",
-  "traducao": "Instinto",
-  "categoria": "atributo",
+  "termo": "Attack",
+  "traducao": "Ataque",
+  "categoria": "combate",
   "genero": "m",
   "notas": "",
   "variantes": [],
@@ -678,9 +1851,9 @@
   "maiusculas": true
  },
  {
-  "termo": "Passion",
-  "traducao": "Paixão",
-  "categoria": "atributo",
+  "termo": "Barrier",
+  "traducao": "Barreira",
+  "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
@@ -688,9 +1861,9 @@
   "maiusculas": true
  },
  {
-  "termo": "Justice",
-  "traducao": "Justiça",
-  "categoria": "atributo",
+  "termo": "Bind",
+  "traducao": "Amarra",
+  "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
@@ -698,19 +1871,9 @@
   "maiusculas": true
  },
  {
-  "termo": "Order",
-  "traducao": "Ordem",
-  "categoria": "atributo",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Desire",
-  "traducao": "Desejo",
-  "categoria": "atributo",
+  "termo": "Bleed",
+  "traducao": "Sangramento",
+  "categoria": "combate",
   "genero": "m",
   "notas": "",
   "variantes": [],
@@ -718,9 +1881,19 @@
   "maiusculas": true
  },
  {
-  "termo": "Imagination",
-  "traducao": "Imaginação",
-  "categoria": "atributo",
+  "termo": "Boss",
+  "traducao": "Chefe",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Break",
+  "traducao": "Quebra",
+  "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
@@ -728,9 +1901,21 @@
   "maiusculas": true
  },
  {
-  "termo": "Strength",
-  "traducao": "Força",
-  "categoria": "atributo",
+  "termo": "Bullet",
+  "traducao": "Bala",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "\"Handgun Bullet\" = Bala de Pistola",
+  "variantes": [
+   "Munição"
+  ],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Burn",
+  "traducao": "Queimadura",
+  "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
@@ -738,49 +1923,94 @@
   "maiusculas": true
  },
  {
-  "termo": "Agility",
-  "traducao": "Agilidade",
-  "categoria": "atributo",
+  "termo": "Burning Life",
+  "traducao": "Vida em Chamas",
+  "categoria": "combate",
   "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Contamination",
+  "traducao": "Contaminação",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "também a carta de efeito negativo",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Coordinated Attack",
+  "traducao": "Ataque Coordenado",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Cost",
+  "traducao": "Custo",
+  "categoria": "combate",
+  "genero": "m",
   "notas": "",
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
  },
  {
-  "termo": "Intelligence",
-  "traducao": "Inteligência",
-  "categoria": "atributo",
+  "termo": "Counterattack",
+  "traducao": "Contra-ataque",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Creation",
+  "traducao": "Criação",
+  "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
   "maiusculas": true
  },
  {
-  "termo": "Willpower",
-  "traducao": "Força de Vontade",
-  "categoria": "atributo",
+  "termo": "Critical",
+  "traducao": "Crítico",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Critical Chance",
+  "traducao": "Chance de Crítico",
+  "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
+  "status": "aprovado"
  },
  {
-  "termo": "Persevere",
-  "traducao": "Perseverança",
-  "categoria": "atributo",
-  "genero": "f",
+  "termo": "Critical Damage",
+  "traducao": "Dano Crítico",
+  "categoria": "combate",
+  "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
+  "status": "aprovado"
  },
  {
-  "termo": "Fortitude",
-  "traducao": "Fortitude",
-  "categoria": "atributo",
+  "termo": "Curse",
+  "traducao": "Maldição",
+  "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
@@ -806,60 +2036,13 @@
   "status": "aprovado"
  },
  {
-  "termo": "Fixed Damage",
-  "traducao": "Dano Fixo",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Defense-Based Damage",
-  "traducao": "Dano Baseado em Defesa",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Shield",
-  "traducao": "Escudo",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Fixed Shield",
-  "traducao": "Escudo Fixo",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Health",
-  "traducao": "Vida",
+  "termo": "Damage Reduction",
+  "traducao": "Redução de Dano",
   "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Attack",
-  "traducao": "Ataque",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
+  "status": "proposta"
  },
  {
   "termo": "Defense",
@@ -872,30 +2055,10 @@
   "maiusculas": true
  },
  {
-  "termo": "Cost",
-  "traducao": "Custo",
+  "termo": "Defense-Based Damage",
+  "traducao": "Dano Baseado em Defesa",
   "categoria": "combate",
   "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Draw",
-  "traducao": "Comprar",
-  "categoria": "combate",
-  "genero": null,
-  "notas": "comprar cartas",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Draw Pile",
-  "traducao": "Pilha de Compra",
-  "categoria": "combate",
-  "genero": "f",
   "notas": "",
   "variantes": [],
   "status": "aprovado"
@@ -920,6 +2083,54 @@
   "status": "aprovado"
  },
  {
+  "termo": "Draw",
+  "traducao": "Comprar",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "comprar cartas",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Draw Pile",
+  "traducao": "Pilha de Compra",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Ego Point",
+  "traducao": "Ponto de Ego",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "sigla EP = PE",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Elite",
+  "traducao": "Elite",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Evasion",
+  "traducao": "Esquiva",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
   "termo": "Exhaust",
   "traducao": "Exaurir",
   "categoria": "combate",
@@ -939,6 +2150,295 @@
   "status": "aprovado"
  },
  {
+  "termo": "Extra Attack",
+  "traducao": "Ataque Extra",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Faint",
+  "traducao": "Desmaio",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Fixed Damage",
+  "traducao": "Dano Fixo",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Fixed Heal",
+  "traducao": "Cura Fixa",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fixed Shield",
+  "traducao": "Escudo Fixo",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Focus",
+  "traducao": "Foco",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Fracture",
+  "traducao": "Fratura",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Freeze",
+  "traducao": "Congelamento",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Graveyard",
+  "traducao": "Cemitério",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Haste",
+  "traducao": "Pressa",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Heal",
+  "traducao": "Curar",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "palavra-chave ($Heal$); o substantivo é \"Cura\"",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Health",
+  "traducao": "Vida",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Hunger",
+  "traducao": "Fome",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Immunity",
+  "traducao": "Imunidade",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Impair",
+  "traducao": "Debilitação",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Inspiration",
+  "traducao": "Inspiração",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Linked",
+  "traducao": "Vinculado",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Mark",
+  "traducao": "Marca",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Metallization",
+  "traducao": "Metalização",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Metallization"
+  ],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Monster",
+  "traducao": "Monstro",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Poison",
+  "traducao": "Veneno",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Protection",
+  "traducao": "Proteção",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Quietus",
+  "traducao": "Quietude",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Rapid Speed",
+  "traducao": "Celeridade",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Ravage",
+  "traducao": "Ruína",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Recover",
+  "traducao": "Recuperar",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "palavra-chave ($Recover$)",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Regeneration",
+  "traducao": "Regeneração",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Reload",
+  "traducao": "Recarregar",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "o substantivo é \"Recarga\"",
+  "variantes": [
+   "Reload"
+  ],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Resolve",
+  "traducao": "Determinação",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "par de Morale (Moral)",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
   "termo": "Retain",
   "traducao": "Reter",
   "categoria": "combate",
@@ -947,6 +2447,84 @@
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
+ },
+ {
+  "termo": "Scorched",
+  "traducao": "Chamuscado",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Shield",
+  "traducao": "Escudo",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Shock",
+  "traducao": "Choque",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Stealth",
+  "traducao": "Furtividade",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Stun",
+  "traducao": "Atordoamento",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Taunt",
+  "traducao": "Provocação",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Tenacity",
+  "traducao": "Tenacidade",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Tenacity Damage",
+  "traducao": "Dano de Tenacidade",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
  },
  {
   "termo": "Unique",
@@ -959,13 +2537,13 @@
   "maiusculas": true
  },
  {
-  "termo": "Haste",
-  "traducao": "Pressa",
+  "termo": "Voracity",
+  "traducao": "Voracidade",
   "categoria": "combate",
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "aprovado",
+  "status": "proposta",
   "maiusculas": true
  },
  {
@@ -999,242 +2577,8 @@
   "maiusculas": true
  },
  {
-  "termo": "Counterattack",
-  "traducao": "Contra-ataque",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Extra Attack",
-  "traducao": "Ataque Extra",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Agony",
-  "traducao": "Agonia",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Bind",
-  "traducao": "Amarra",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Bleed",
-  "traducao": "Sangramento",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Burn",
-  "traducao": "Queimadura",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Poison",
-  "traducao": "Veneno",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Stun",
-  "traducao": "Atordoamento",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Shock",
-  "traducao": "Choque",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Taunt",
-  "traducao": "Provocação",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Curse",
-  "traducao": "Maldição",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Barrier",
-  "traducao": "Barreira",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Stealth",
-  "traducao": "Furtividade",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Protection",
-  "traducao": "Proteção",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Break",
-  "traducao": "Quebra",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Faint",
-  "traducao": "Desmaio",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Faint Memory",
-  "traducao": "Memória Esmaecida",
-  "categoria": "sistema",
-  "genero": "f",
-  "notas": "pontos dos Dados Salvos (lost_data); plural Memórias Esmaecidas. Não é o Desmaio do combate",
-  "variantes": [
-   "Memória de Desmaio"
-  ],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Focus",
-  "traducao": "Foco",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado",
-  "maiusculas": true
- },
- {
-  "termo": "Critical Chance",
-  "traducao": "Chance de Crítico",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Critical Damage",
-  "traducao": "Dano Crítico",
-  "categoria": "combate",
-  "genero": "m",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Action Count",
-  "traducao": "Contagem de Ações",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Burning Life",
-  "traducao": "Vida em Chamas",
-  "categoria": "combate",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
   "termo": "Attack Card",
   "traducao": "Carta de Ataque",
-  "categoria": "carta",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Skill Card",
-  "traducao": "Carta de Habilidade",
-  "categoria": "carta",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
-  "termo": "Upgrade Card",
-  "traducao": "Carta de Aprimoramento",
   "categoria": "carta",
   "genero": "f",
   "notas": "",
@@ -1251,15 +2595,6 @@
   "status": "aprovado"
  },
  {
-  "termo": "Signature Card",
-  "traducao": "Carta Exclusiva",
-  "categoria": "carta",
-  "genero": "f",
-  "notas": "",
-  "variantes": [],
-  "status": "aprovado"
- },
- {
   "termo": "Common Card",
   "traducao": "Carta Comum",
   "categoria": "carta",
@@ -1269,13 +2604,14 @@
   "status": "aprovado"
  },
  {
-  "termo": "Ego Skill",
-  "traducao": "Habilidade de Ego",
+  "termo": "Controller",
+  "traducao": "Controlador",
   "categoria": "carta",
-  "genero": "f",
-  "notas": "",
+  "genero": "m",
+  "notas": "classe",
   "variantes": [],
-  "status": "aprovado"
+  "status": "proposta",
+  "maiusculas": true
  },
  {
   "termo": "Ego",
@@ -1287,5 +2623,261 @@
   "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
+ },
+ {
+  "termo": "Ego Skill",
+  "traducao": "Habilidade de Ego",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Hunter",
+  "traducao": "Caçador",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Monster Card",
+  "traducao": "Carta de Monstro",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Mutant",
+  "traducao": "Mutante",
+  "categoria": "carta",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Neutral Card",
+  "traducao": "Carta Neutra",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Psionic",
+  "traducao": "Psíquico",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Ranger",
+  "traducao": "Patrulheiro",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Signature Card",
+  "traducao": "Carta Exclusiva",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Skill Card",
+  "traducao": "Carta de Habilidade",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Status Ailment",
+  "traducao": "Efeito Negativo",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "cartas de efeito negativo",
+  "variantes": [
+   "Ailmento de status",
+   "Problema de Status"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Striker",
+  "traducao": "Atacante",
+  "categoria": "carta",
+  "genero": null,
+  "notas": "classe",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Upgrade Card",
+  "traducao": "Carta de Aprimoramento",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Vanguard",
+  "traducao": "Vanguarda",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "classe",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Agility",
+  "traducao": "Agilidade",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Desire",
+  "traducao": "Desejo",
+  "categoria": "atributo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Fortitude",
+  "traducao": "Fortitude",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Imagination",
+  "traducao": "Imaginação",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Instinct",
+  "traducao": "Instinto",
+  "categoria": "atributo",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Intelligence",
+  "traducao": "Inteligência",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Justice",
+  "traducao": "Justiça",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Order",
+  "traducao": "Ordem",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Passion",
+  "traducao": "Paixão",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Persevere",
+  "traducao": "Perseverança",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Strength",
+  "traducao": "Força",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Willpower",
+  "traducao": "Força de Vontade",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Unigram",
+  "traducao": "Unigram",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "app de mensagens",
+  "variantes": [],
+  "status": "aprovado",
+  "traduzir": false
  }
 ]

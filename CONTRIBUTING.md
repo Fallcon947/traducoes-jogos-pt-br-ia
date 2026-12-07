@@ -45,8 +45,8 @@ Para dois colaboradores não traduzirem o mesmo trecho, **abra uma issue antes**
 
 Cada jogo tem o seu guia, e o agente deve lê-lo antes de traduzir:
 
-- PGR: `PGR/TRANSLATION_GUIDE.md` (regras, glossário, fluxo dos lotes na seção 9 e glossário de interface no apêndice A);
-- CZN: `ChaosZeroNightmare/TRANSLATION_GUIDE.md` (fluxo na seção 8) e `ChaosZeroNightmare/glossario.json`.
+- PGR: `PGR/TRANSLATION_GUIDE.md` (regras, glossário, fluxo dos lotes na seção 10 e glossário de interface no apêndice A);
+- CZN: `ChaosZeroNightmare/TRANSLATION_GUIDE.md` (fluxo na seção 10) e `ChaosZeroNightmare/glossario.json`.
 
 ## 4. O fluxo de um lote
 
@@ -67,7 +67,7 @@ Para **corrigir** o que já foi traduzido, use o mesmo fluxo com um lote de revi
 
 ### Revisão de contexto (só PGR)
 
-Além de traduzir pendências, dá para revisar falas já traduzidas capítulo a capítulo, de olho em gênero, sujeito trocado e nomes traduzidos por engano. O passo a passo está na seção 10 do `PGR/TRANSLATION_GUIDE.md`.
+Além de traduzir pendências, dá para revisar falas já traduzidas capítulo a capítulo, de olho em gênero, sujeito trocado e nomes traduzidos por engano. O passo a passo está na seção 11 do `PGR/TRANSLATION_GUIDE.md`.
 
 As correções vão para `PGR/contexto/por_linha/` e entram com `python extrator/lotes.py importar-por-linha <arquivo>`.
 
@@ -75,11 +75,11 @@ As correções vão para `PGR/contexto/por_linha/` e entram com `python extrator
 
 Abra o agente na raiz do repositório e peça, por exemplo:
 
-> Leia o `PGR/TRANSLATION_GUIDE.md`. Traduza as pendências de `itens/` em lotes de 120, seguindo o fluxo da seção 9: tire o lote, traduza, rode o QA, corrija o que for sinalizado e importe. Pare quando `lotes.py resumo` mostrar `itens/` sem pendências.
+> Leia o `PGR/TRANSLATION_GUIDE.md`. Traduza as pendências de `itens/` em lotes de 120, seguindo o fluxo da seção 10: tire o lote, traduza, rode o QA, corrija o que for sinalizado e importe. Pare quando `lotes.py resumo` mostrar `itens/` sem pendências.
 
 > Leia o `ChaosZeroNightmare/TRANSLATION_GUIDE.md`. Traduza `historia/story_main_part2` em lotes de 200 com `python extrator/lotes.py`, mantendo a voz dos personagens descrita no guia. Rode o QA de cada lote antes de importar.
 
-> Leia a seção 10 do `PGR/TRANSLATION_GUIDE.md` e revise os capítulos 13 e 14 da história principal, gravando as correções em `contexto/por_linha/`.
+> Leia a seção 11 do `PGR/TRANSLATION_GUIDE.md` e revise os capítulos 13 e 14 da história principal, gravando as correções em `contexto/por_linha/`.
 
 Dicas:
 
