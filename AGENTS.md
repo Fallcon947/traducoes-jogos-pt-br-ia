@@ -15,7 +15,7 @@ Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de u
 | `launcher/assets/` | Ícone do launcher (controle de videogame com balão "PT"): `launcher.ico`, embutido no exe, e `launcher-icon.png`, gerados por `gerar_icone.py` (Pillow: `python gerar_icone.py launcher-icon.png launcher.ico`) |
 | `PGR/` | Punishing: Gray Raven — tradução v1.1 publicada |
 | `ChaosZeroNightmare/` | Chaos Zero Nightmare — interface traduzida (v0.2); história, cartas e itens pendentes |
-| `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, pull request) |
+| `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, branch e pull request, sem fork) |
 | `common/` | Código compartilhado; migra aos poucos (`common/README.md`) |
 | `launcher/release.py` | Monta os ZIPs dos releases e assina o catálogo (seção Release) |
 | `catalogo.json`, `catalogo.sig` | Catálogo dos pacotes publicados e sua assinatura; o launcher lê os dois da branch main |
@@ -218,7 +218,8 @@ O `importar` recusa um lote com texto corrompido (`?` no lugar de acento, inclus
 - **Não testar no jogo nem ler a memória do processo.** O PGR usa o anti-cheat ACE e o CZN tem proteção própria (`ssr-stove-shield`). Quem testa é o usuário.
 - Não alterar a pasta do jogo diretamente: quem aplica é o launcher. Ler a pasta do jogo é permitido.
 - Não instalar nem executar pacotes de terceiros (ex.: `pgr-assets`, toolkits da comunidade): use as ferramentas próprias. Código de terceiros pode ser baixado só para leitura.
-- Não crie backups no projeto; para voltar atrás, use o git. Commite antes de mudanças grandes.
+- **Contribuições entram por pull request.** Colaboradores e seus agentes trabalham num branch (`traducao/<jogo>-<area>`), commitam nele e abrem o PR para a `main` (`gh pr create --base main`); não é preciso fork. Nunca commite na `main`, não envie (`git push`) para ela e não faça merge: a `main` publica direto para os jogadores, e só quem mantém o projeto mexe nela. Passo a passo em `CONTRIBUTING.md`, seção 6.
+- Não crie backups no projeto; para voltar atrás, use o git. Commite (no seu branch) antes de mudanças grandes.
 - Mude a versão de consulta ao GitHub (`Atualizacoes.VersaoAtual`) só em releases oficiais. O repositório consultado é `Fallcon947/traducoes-jogos-pt-br-ia` (constante `Atualizacoes.Repositorio`).
 - Nunca mande textos para serviços externos de tradução.
 - Não encerre o launcher do usuário: peça para ele fechar.

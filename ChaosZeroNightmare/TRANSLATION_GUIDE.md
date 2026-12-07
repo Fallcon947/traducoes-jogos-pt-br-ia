@@ -621,7 +621,21 @@ Antes de começar, leia as seções 1 (regras), 2 (glossário), 4 (vozes), 5 (ma
 7. Ao fim da sessão, `python extrator/qa.py`: auditoria geral (todos os tipos, mais o
    espaço do `text.db`, o formato de `textos/` e os arquivos soltos).
 8. `python extrator/lotes.py estado`: regrava `STATUS.md` (mapa por arquivo, ✅ 🔄 ⬜ e %), o bloco "Progresso"
-   do `ROADMAP.md`, a % nos READMEs e a seção 2 deste guia. Commite os arquivos alterados.
+   do `ROADMAP.md`, a % nos READMEs e a seção 2 deste guia.
+9. Envie por pull request (abaixo).
+
+**Enviar: sempre por pull request**
+
+A `main` publica direto para os jogadores. Quem contribui (pessoa ou agente) nunca commita nela, não envia
+(`git push`) para ela e não faz merge: o trabalho vai num branch e entra por pull request, revisado por quem mantém
+o projeto. Não é preciso fork. Passo a passo e o que entra no commit: `../CONTRIBUTING.md`, seção 6.
+
+1. Antes do primeiro lote, crie o branch: `git switch -c traducao/<jogo>-<area>` (ex.: `traducao/czn-historia`).
+2. Antes de commitar, `git branch --show-current` tem de mostrar esse branch, não `main`.
+3. Commite só `textos/` (e `contexto/por_linha/`, na revisão por contexto) e o que o `estado` regravou;
+   descarte `traducao/qa.json` (`git restore traducao/qa.json`).
+4. `git push -u origin <branch>` e `gh pr create --base main --fill`. Correções pedidas na revisão vão no mesmo
+   branch.
 
 **Corrigir o que já foi traduzido**
 
