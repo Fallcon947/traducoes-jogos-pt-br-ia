@@ -1,7 +1,7 @@
 """Glossário comum aos jogos: lista de termos {termo, traducao, genero, notas, variantes, ...} num JSON.
 
 Cada jogo tem o seu glossario.json na pasta do jogo. Este módulo só lê, procura e formata; quem gera o JSON
-é o jogo (o PGR o gera da tabela do GUIA_TRADUCAO.md; o CZN o edita direto).
+é o jogo (o PGR o gera da tabela do TRANSLATION_GUIDE.md; o CZN o edita direto).
 
     g = carregar(caminho)            # lista de termos, com 'padrao' (regex) compilado
     compilar(g)                      # compila 'padrao' numa lista já carregada

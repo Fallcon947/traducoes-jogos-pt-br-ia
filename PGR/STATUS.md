@@ -1,6 +1,6 @@
 # Estado da tradução — Punishing: Gray Raven
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-06. Não edite à mão: rode o comando de novo depois de importar lotes.
+Gerado por `python extrator/lotes.py estado` em 2026-12-07. Não edite à mão: rode o comando de novo depois de importar lotes.
 
 Etiquetas: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. A coluna "Pendentes" conta textos sem PT.
 

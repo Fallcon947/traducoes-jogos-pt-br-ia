@@ -1,7 +1,7 @@
 # Guia de tradução PT-BR — Chaos Zero Nightmare
 
 Referência para traduzir e revisar os textos do CZN (história, cenas, interface e tabelas).
-Formato dos textos, extração e montagem do pacote: `NOTAS.md`. Ferramentas: seção 8.
+Formato dos textos, extração e montagem do pacote: `AGENTS.md`. Ferramentas: seção 8.
 
 > Glossário aprovado e tom definido pelo usuário em 06/12/2026 (seção 9).
 
@@ -158,7 +158,7 @@ Comandos a partir de `ChaosZeroNightmare/`, com o Python do projeto (`python`, 3
 3. `python extrator/qa.py --lote L0001`: revise o que for sinalizado (`traducao/qa.json`).
 4. `python extrator/lotes.py importar L0001`: grava o PT em `textos/`. Recusa o lote se algum PT vier corrompido.
 5. `python extrator/qa.py`: auditoria geral, espaço do `text.db`, formato de `textos/` e arquivos soltos.
-6. `python extrator/lotes.py estado`: regrava `ESTADO.md` (mapa por arquivo, ✅ 🔄 ⬜ e %) e o bloco
+6. `python extrator/lotes.py estado`: regrava `STATUS.md` (mapa por arquivo, ✅ 🔄 ⬜ e %) e o bloco
    "Progresso" do `ROADMAP.md`. Rode ao fim de cada sessão de lotes.
 7. `python extrator/montar.py "<pasta do jogo>"`: gera o pacote; atualize o SHA no launcher e recompile.
 

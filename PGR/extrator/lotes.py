@@ -2,7 +2,7 @@
 
 Uso:
   python extrator/lotes.py resumo                         # traduzidos e pendentes por pasta de textos/
-  python extrator/lotes.py estado                         # grava ESTADO.md (mapa por arquivo: ✅ 🔄 ⬜, %, pendentes)
+  python extrator/lotes.py estado                         # grava STATUS.md (mapa por arquivo: ✅ 🔄 ⬜, %, pendentes)
                                                           # e o bloco "Progresso" do ROADMAP.md; rode depois de importar
   python extrator/lotes.py novo <qtd> [prefixo] [--sem-memoria]
       próximas <qtd> pendências de textos/<prefixo> (ex.: historia/, itens/item.json). A memória de
@@ -79,7 +79,7 @@ def estado():
                          'marca esses como "manter". Para traduzir um arquivo ou tabela: '
                          '`python extrator/lotes.py novo <qtd> <arquivo>`.', partes, 'tabela'):
         print(linha)
-    print('-> ESTADO.md e bloco "Progresso" do ROADMAP.md')
+    print('-> STATUS.md e bloco "Progresso" do ROADMAP.md')
 
 
 def novo(qtd, prefixo='', memoria=True):

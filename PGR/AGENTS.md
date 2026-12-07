@@ -8,7 +8,7 @@ Esta pasta (`PGR/`) faz parte do projeto multijogo **Traduções PT-BR** (veja `
 
 - Responda e documente em **português do Brasil**. Termos técnicos, comandos e identificadores ficam no original.
 - Escopo da tradução: **falas e legendas da história** e **textos de interface**. Outros textos (itens, arquivos de personagem etc.) estão fora do escopo, a menos que o usuário peça.
-- Antes de traduzir ou revisar, leia **`GUIA_TRADUCAO.md`**: regras, glossário, linha do tempo, vozes dos personagens, erros recorrentes e, na seção 8, **onde consultar contexto**.
+- Antes de traduzir ou revisar, leia **`TRANSLATION_GUIDE.md`**: regras, glossário, linha do tempo, vozes dos personagens, erros recorrentes, **onde consultar contexto** (seção 8), o fluxo dos lotes (seção 9) e a revisão por contexto (seção 10).
 
 ## Regras de tradução (resumo; detalhes no guia)
 
@@ -48,11 +48,12 @@ O fluxo: **`textos/`** (EN + PT de cada texto, por categoria) → **lotes** para
 |---|---|
 | `traducao.json` | Versão da tradução (`1.0`) e última versão do jogo traduzida (`4.9.1`, lida do `version.json` do jogo). `aplicar.py --gravar` atualiza `jogo`; o launcher compara com a versão instalada (veja `../AGENTS.md`) |
 | `manifest.json` | Arquivos do pacote: `path`, `source`, `baseline_sha256` (original do jogo), `patched_sha256`, `blob` e `size`; `previous_files` (hashes já publicados, para atualizar por cima) e `indexes` (índices do jogo validados). Gerado por `aplicar.py`. O launcher só aceita o manifest com o SHA-256 fixo no código |
-| `glossario.json` | Glossário gerado da seção 2 do `GUIA_TRADUCAO.md` (por `glossario.py`; não editar à mão) |
+| `glossario.json` | Glossário gerado da seção 2 do `TRANSLATION_GUIDE.md` (por `glossario.py`; não editar à mão) |
 | `AGENTS.md` | Instruções deste jogo para agentes (as gerais ficam em `../AGENTS.md`) |
-| `GUIA_TRADUCAO.md` | Guia de estilo, glossário, linha do tempo, vozes dos personagens e onde consultar contexto |
-| `LEIA-ME.md` | Notas para quem usa o pacote |
+| `TRANSLATION_GUIDE.md` | Guia de estilo, glossário, linha do tempo, vozes, onde consultar contexto, fluxo dos lotes, revisão por contexto e glossário de interface (apêndice A) |
+| `README.md` | Notas para quem usa o pacote (vai no ZIP do release como `LEIA-ME.md`) |
 | `ROADMAP.md` | Próximas etapas, em ordem de prioridade (inclui a revisão por contexto por capítulo) |
+| `STATUS.md` | Mapa do progresso por arquivo e por tabela, gerado por `lotes.py estado` |
 
 ### `textos/` — a fonte da tradução
 
@@ -90,9 +91,9 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 |---|---|
 | `payload/objects/<sha256>.<ext>` | Arquivos traduzidos que o launcher copia para o jogo (gerados por `aplicar.py`) |
 | `recursos/` | O que não é texto e entra no pacote como está: uma imagem traduzida (`.resS` de um bundle), o script do player de vídeo que mostra as legendas e um arquivo de fonte; `indice.json` diz onde cada um vai |
-| `traducao/` | `indice.json` (em que bundle está cada tabela; legendas → bundle de referência), `alvos.json` (tabelas/colunas e prefabs que se traduzem fora das cenas e da interface), `montagem.json` (impressão de cada bundle montado, para não remontar o que não mudou), `lotes/` (lotes abertos), `qa.json`, `glossario_ui.md` e `INSTRUCOES_TRADUCAO.md` |
+| `traducao/` | `indice.json` (em que bundle está cada tabela; legendas → bundle de referência), `alvos.json` (tabelas/colunas e prefabs que se traduzem fora das cenas e da interface), `montagem.json` (impressão de cada bundle montado, para não remontar o que não mudou), `atualizacao.json` (o que `atualizar.py` mudou), `lotes/` (lotes abertos) e `qa.json` |
 | `extracao/` | Extração completa do jogo em inglês (tabelas em CSV, `.lua`, textos) com `_mapa.json` (container → bundle). Fonte de contexto, do mapa de capítulos e de `atualizar.py` |
-| `contexto/` | Revisão por contexto: `varredura.json`, `generos.json`, `INSTRUCOES_REVISAO.md`, `resumos/` (resumo de cada capítulo revisado: enredo, personagens e notas de tradução) e `por_linha_parcial/` (correções dos agentes ainda não revisadas) |
+| `contexto/` | Revisão por contexto: `varredura.json`, `generos.json`, `por_linha/` (correções por capítulo), `resumos/` (resumo de cada capítulo revisado: enredo, personagens e notas de tradução) e `por_linha_parcial/` (correções dos agentes ainda não revisadas) |
 | `auditoria/` | Resultado das auditorias do jogo instalado: tabelas (`auditoria.json`) e prefabs (`auditoria_ui.json`) |
 
 ### Scripts (`extrator/`)
@@ -113,7 +114,7 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 | Arquivo | Função | Principais funções |
 |---|---|---|
 | `textos.py` | Biblioteca de `textos/`: leitura, gravação, regras de célula traduzível e categorias | `gravar`, `ler`, `todos`, `entradas`, `cenas`, `celula_alvo`, `traduzivel`, `eh_texto`, `chaves_linhas`, `ler_tabela`, `mapa_cenas` (cena → capítulo), `destino` (container → arquivo) |
-| `lotes.py` | Lotes do que falta traduzir e de revisão; consulta; mapa do progresso | `resumo`, `estado` (`ESTADO.md` e bloco do `ROADMAP.md`), `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX [--sugerir]`, `ver <prefixo>`, `importar L####` (recusa PT corrompido), `importar-por-linha <arq>` |
+| `lotes.py` | Lotes do que falta traduzir e de revisão; consulta; mapa do progresso | `resumo`, `estado` (`STATUS.md` e bloco do `ROADMAP.md`), `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX [--sugerir]`, `ver <prefixo>`, `importar L####` (recusa PT corrompido), `importar-por-linha <arq>` |
 | `memoria.py` | Memória de tradução a partir de `textos/`: exato, modelo com variáveis e "manter original" | `Memoria.sugerir(en)`, `_modelo`, `manter_original`, `nomes_proprios` |
 | `glossario.py` | Gera e carrega o glossário a partir do guia | `gerar`, `carregar`, `termos_em`, `formatar` |
 | `qa.py` | QA automático (tags, glossário, Comandante neutro, tamanho, loop, inglês; acento corrompido, inglês misturado e marcas duplicadas por `../common/integridade.py`) → `traducao/qa.json`; avisa de arquivos soltos | `verificar(en, pt)`; uso: `qa.py [prefixo]` ou `qa.py --lote L####` |
@@ -136,11 +137,11 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 ## Fluxo para publicar uma nova revisão
 
 1. Traduza ou corrija em `textos/`: à mão (só o PT) ou por lotes.
-   - `python extrator/lotes.py novo 120 <pasta>` → o tradutor grava `traducao/lotes/L####_pt.json` → `python extrator/qa.py --lote L####` → `python extrator/lotes.py importar L####` (instruções em `traducao/INSTRUCOES_TRADUCAO.md`).
+   - `python extrator/lotes.py novo 120 <pasta>` → o tradutor grava `traducao/lotes/L####_pt.json` → `python extrator/qa.py --lote L####` → `python extrator/lotes.py importar L####` (passo a passo na seção 9 do `TRANSLATION_GUIDE.md`).
    - Use um modelo forte para falas da história e um menor para erros, rótulos e itens.
    - Nunca mande textos para serviços externos de tradução (privacidade).
    - Correções de falas específicas (revisão por contexto): `python extrator/lotes.py importar-por-linha <arquivo>`.
-   - Depois de importar: `python extrator/lotes.py estado` regrava `ESTADO.md` (mapa do que falta, por arquivo e por tabela) e o bloco "Progresso" do `ROADMAP.md`.
+   - Depois de importar: `python extrator/lotes.py estado` regrava `STATUS.md` (mapa do que falta, por arquivo e por tabela) e o bloco "Progresso" do `ROADMAP.md`.
    - Os scripts imprimem só contagens e gravam os detalhes em arquivo; leia o arquivo filtrando o que precisa.
    - Não crie scripts nem listas temporárias no repositório: consulte com `lotes.py ver` e corrija com `lotes.py revisar` (veja `../AGENTS.md`, "use as ferramentas").
 2. `python extrator/qa.py` (ou com um prefixo) e revise `traducao/qa.json`.
@@ -151,7 +152,7 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 cd ..\launcher\src; C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe -nologo -target:winexe -optimize+ -codepage:65001 -win32icon:..\assets\launcher.ico -out:..\..\TraducoesPTBR.exe -r:System.Web.Extensions.dll -r:System.Windows.Forms.dll -r:System.Drawing.dll -r:System.IO.Compression.dll TraducoesPTBR.cs
 ```
 
-5. Registre a mudança no `LEIA-ME.md`.
+5. Registre a mudança no `README.md`.
 
 Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/StreamingAssets" extracao`, `atualizar.py "<jogo>" --gravar`, traduza o que voltou a ficar pendente e siga do passo 2.
 
@@ -165,7 +166,7 @@ Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/Streami
 
 ## Estado atual (v1.0, jogo 4.9.1)
 
-- `textos/`: 765.499 textos traduzidos (97,7%); 17.835 ainda em inglês, em 4 arquivos: descrições de habilidades, dicas de combate, itens e arquivos de personagens. O mapa por arquivo e por tabela está em `ESTADO.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
+- `textos/`: 765.499 textos traduzidos (97,7%); 17.835 ainda em inglês, em 4 arquivos: descrições de habilidades, dicas de combate, itens e arquivos de personagens. O mapa por arquivo e por tabela está em `STATUS.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
 - Revisão por contexto **em andamento** (`ROADMAP.md`, etapa 4): história principal, capítulos 00 a 12, revisada e importada; os resumos dos capítulos ficam em `contexto/resumos/` e devem ser lidos antes de revisar os seguintes. `varredura.py` ainda sinaliza cerca de 3 mil falas nos outros capítulos. Há 3.275 correções feitas por agentes em `contexto/por_linha_parcial/` (a–f), ainda não revisadas; depois de revisar, importe com `lotes.py importar-por-linha`. As correções em massa (nomes próprios e rótulos traduzidos por engano, verbo com "o Vírus Punishing", Yui F) já foram aplicadas.
 - Ainda não testado no jogo.
 - Decisões de estilo: "o Escolhido" (título do Comandante) fica assim; "The Merciful One" é sempre "o Misericordioso".

@@ -193,6 +193,12 @@ Encontrados por amostragem nas traduções existentes:
 - Mensagens de confirmação no imperativo/infinitivo, como o jogo faz ("Confirmar?").
 - Mensagens de erro do servidor (`codetext`, `rpcexceptioncodetext`) começam com o código numérico: manter o número e traduzir o resto.
 - Não traduzir chaves (`Key`) nem cores (`#ffc259`).
+- Missões e condições no imperativo ou infinitivo, como o jogo faz ("Conclua 3 vezes a fase 1-5" / "Concluir…").
+- "Clear" = "Concluir/Conclua" (fase), nunca "Limpar"; "Unlocks …" = "Desbloqueia …"; "Lv." fica "Lv.".
+- Siglas de atributos: ATK = ATQ, DEF = DEF, HP = PV, CRIT = CRIT, DMG = Dano. Ranks como estão (S-Rank = Rank S, SSS-Rank = Rank SSS).
+- Números e variáveis como estão, na mesma ordem do EN (a memória reaproveita traduções que só mudam números).
+- Item que é só nome próprio, código ou onomatopeia: repita o EN (fica marcado como mantido em inglês).
+- Termos de interface já usados no jogo: apêndice A. Os do glossário (seção 2) têm prioridade.
 
 ---
 
@@ -235,3 +241,240 @@ Cada cena é um container `assets/temp/bytes/client/movie/movies/movie<id>.tab.b
 - **Vídeos de história** no YouTube: busque "PGR story" + nome do capítulo ou evento. Servem para ver a cena montada (quem está na tela, tom da fala).
 
 As seções 3 a 5 deste guia já resumem o que foi coletado dessas fontes. Consulte-as primeiro.
+
+---
+
+## 9. Fluxo de trabalho: tradução por lotes
+
+Antes de começar, leia as seções 1 (regras), 2 (glossário), 5 (vozes) e 7 (interface).
+
+**Ambiente**
+
+- Python 3.14 do venv da raiz (veja `../AGENTS.md`, seção Python), com `PYTHONIOENCODING=utf-8`; rode tudo a partir de `PGR/`.
+- Não rode o jogo, não leia a memória dele e não use serviços externos de tradução.
+- Só crie ou edite os `traducao/lotes/L####_pt.json` dos seus lotes. Não edite `textos/` à mão enquanto houver lotes abertos.
+- Não crie scripts nem listas no repositório: `lotes.py` (`novo`, `revisar`, `ver`, `importar`) e `qa.py` cobrem o fluxo (`../AGENTS.md`, "use as ferramentas").
+- Grave o `_pt.json` com a ferramenta de escrita de arquivos, nunca pelo terminal (argumento, pipe, `echo`): o PowerShell troca acentos por `?`. O `importar` recusa lotes com texto corrompido.
+
+**Passos** (repita até cobrir sua parte)
+
+1. Tire um lote de pendências da pasta que lhe foi dada: `python extrator/lotes.py novo 120 itens/`.
+   - A saída traz o nome do lote (`L0001`), `#glossário` (termos presentes), `## arquivo | tabela` e linhas `id|quem fala ou coluna|EN`.
+   - O que a memória de tradução já resolve não aparece (fica gravado no próprio lote).
+2. Traduza **todas** as linhas listadas e grave `traducao/lotes/L0001_pt.json` com o objeto `{"id": "tradução", ...}` (JSON válido; o `\n` literal do jogo vira `\\n`).
+3. QA do lote: `python extrator/qa.py --lote L0001`. Grava `traducao/qa.json` e imprime contagens; leia só as linhas sinalizadas e corrija o que for erro de verdade.
+4. Importe: `python extrator/lotes.py importar L0001`.
+5. Repita. `python extrator/lotes.py resumo` mostra quanto falta em cada pasta.
+6. Ao terminar a sessão, `python extrator/lotes.py estado` atualiza o `STATUS.md` e o bloco "Progresso" do `ROADMAP.md`.
+
+Marcas: o PT leva as mesmas marcas do EN, em volta dos termos equivalentes. Não acrescente marcas vazias nem soltas depois do ponto final para igualar a contagem (o QA acusa `marcas:enchimento`); reestruture a frase.
+
+Para corrigir textos já traduzidos: `python extrator/qa.py`, depois `python extrator/lotes.py revisar 100 --qa <tipo>` (ex.: `acento`, `misto`) ou `revisar 100 <prefixo> --busca REGEX` (para acentos, acrescente `--sugerir`). O lote mostra o EN e o PT atual; grave no `_pt.json` só os ids que mudam e siga os passos 3 e 4. Para só consultar: `python extrator/lotes.py ver <prefixo> --busca REGEX`.
+
+Use um modelo forte para falas da história e um menor para erros, rótulos e itens.
+
+**Relatório final**, em poucas linhas: lotes feitos; quantos itens você traduziu e quantos a memória resolveu; problemas que não conseguiu resolver.
+
+---
+
+## 10. Revisão por contexto da história
+
+Revisa falas já traduzidas, um capítulo por vez, na ordem da história. Antes, leia as seções 1, 2 e 5 e os resumos dos capítulos anteriores em `contexto/resumos/`. Só crie arquivos em `contexto/por_linha/` para os capítulos que lhe foram dados.
+
+**Passos**
+
+1. Capítulos com itens: `python extrator/revisar.py capitulos "historia/01"` (`[x]` = já revisado).
+2. Liste um capítulo: `python extrator/revisar.py capitulo "historia/01 Historia principal/002 01 Graffiti Art.json"`.
+   - A saída vem agrupada por cena (`## cena — nome da fase`), na ordem da história. As linhas `·` são as falas vizinhas, só para contexto: `id|quem fala|EN || PT`.
+   - As linhas `>` são os itens a decidir: `id|coluna|quem fala|EN || PT «tipo: nota»`.
+   - `«sugestão: …»` é uma correção já proposta por outro agente e ainda não revisada: aceite, ajuste ou descarte.
+   - No fim, `#gêneros` traz o gênero de cada falante (F/M). Para ler a cena inteira, abra o arquivo do capítulo em `textos/historia/`.
+3. Leia o capítulo inteiro (não só os itens) e grave `contexto/resumos/<grupo>/<capítulo>.md` com o enredo por fase, uma tabela de personagens (gênero, papel, voz) e notas de tradução, no formato dos resumos existentes.
+4. Para cada item `>`, decida se o PT está errado **no contexto**; se estiver, escreva o PT corrigido inteiro. Erros claros nas linhas `·` também podem ser corrigidos (gênero, sujeito trocado, frase sem sentido, nome traduzido por engano, como "Nameless Sage" → "Salvamento Inominável"), na coluna mostrada (`Params[2]` para falas). Corrija também o que a leitura revelar e a varredura não pegou. Não reescreva por gosto.
+5. Grave as correções em `contexto/por_linha/<mesmo caminho do capítulo>`:
+   ```json
+   {"moviehd01601ba": {"36": {"Params[2]": "O que está fazendo dormindo aqui, Comandante? Muito cansaço, imagino?"}}}
+   ```
+   Grave o arquivo mesmo sem correções (`{}`): ele marca o capítulo como revisado.
+
+**Como decidir, por tipo**
+
+- **comandante** (escolha do jogador ou fala de 【kuroname】 com gênero em 1ª pessoa) e **comandante_ouvinte** (adjetivo com gênero dirigido ao Comandante): reescreva sem gênero (regra 2 da seção 1):
+  - "Obrigado" → "Agradeço", "Valeu" (tom informal) ou reestruture;
+  - "Estou preocupado com você" → "Fiquei com medo por você" / "Você me preocupa";
+  - "Está ferido?" → "Você se machucou?"; "Está cansado?" → "Precisa descansar?";
+  - "Estou pronto" → "Tudo pronto" / "Vamos lá".
+  Se o adjetivo se refere a outra pessoa, está certo.
+- **genero_falante**: se a palavra com gênero se refere a quem fala, concorde com o gênero dele (F → "obrigada", "sozinha"). Se ela se refere ao Comandante, regra neutra; a outro personagem, concorde com ele.
+- **genero_terceiro**: concorde com o gênero do personagem citado. Se o adjetivo se refere a outra coisa ("a voz de Asimov parece abafada"), está certo.
+- **tu**: use "você", salvo fala arcaica intencional (tom bíblico, ritual).
+- **frame_ela**: "frame" é masculino; o pronome é "ele/dele" (ou reestruture). Se "ela" se refere a uma personagem, está certo.
+
+**Depois da revisão** (quem coordena): confere o arquivo, roda `python extrator/varredura.py` e leva as correções para `textos/` com `python extrator/lotes.py importar-por-linha "contexto/por_linha/<capítulo>"`. Depois, `python extrator/qa.py "historia/<grupo>/"` e corrige o que o QA apontar nas falas alteradas.
+
+**Relatório final**: capítulos cobertos, quantas correções gravou (itens sinalizados e extras) e padrões recorrentes que valeria corrigir de forma automática.
+
+---
+
+## Apêndice A. Glossário de interface
+
+Termos de interface já usados no jogo, com o número de ocorrências quando o levantamento foi feito. Use as mesmas formas; os termos da seção 2 têm prioridade. "(manter)" = fica em inglês.
+
+| EN | PT | ocorrências |
+|---|---|---|
+| Complete | Concluir | 228 |
+| Tap Basic Attack | Toque em Ataque Básico | 129 |
+| Use | Usar | 123 |
+| Lucia | (manter) | 105 |
+| Advance | Avançar | 98 |
+| Tap Signature | Toque em Assinatura | 84 |
+| Kamui | (manter) | 83 |
+| Basic Attack | Ataque Básico | 77 |
+| Vera | (manter) | 72 |
+| Interlude | Interlúdio | 70 |
+| Liv | (manter) | 69 |
+| Babylonia | (manter) | 60 |
+| Core Passive | Núcleo Passivo | 60 |
+| Normal | (manter) | 58 |
+| Overclock | (manter) | 58 |
+| Special Dispatch | Despacho Especial | 55 |
+| Adaptation Fitting | Adaptação | 54 |
+| Tap Red Orb | Toque em Orbe Vermelho | 54 |
+| Circuit Connect | Conexão do Circuito | 52 |
+| Physical DMG | Dano Físico | 52 |
+| Adelyde | (manter) | 48 |
+| Get | Obter | 46 |
+| Gray Raven | (manter) | 46 |
+| Ultima Awaken | Ultima Despertar | 45 |
+| Blue Orb | Orbe Azul | 45 |
+| Tap Yellow Orb | Toque em Orbe Amarelo | 43 |
+| Lee | (manter) | 42 |
+| Luna | (manter) | 42 |
+| Teddy | (manter) | 42 |
+| Alpha | (manter) | 41 |
+| Obtained | Obtido | 40 |
+| Dawning Diary | Diário da Alvorada | 39 |
+| Tap Blue Orb | Toque em Orbe Azul | 38 |
+| Heartfelt Letter | Carta sincera | 36 |
+| Watanabe | (manter) | 35 |
+| Yellow Orb | Orbe Amarelo | 35 |
+| Ayla | (manter) | 34 |
+| Wanshi | (manter) | 33 |
+| Fragrant Whispers | Sussurros Perfumados | 32 |
+| Nirvatia | (manter) | 32 |
+| Map | Mapa | 32 |
+| Ping Red Orb | Ping Orbe Vermelho | 32 |
+| Red Orb | Orbe Vermelho | 30 |
+| Crimson Abyss | Abismo Carmesim | 29 |
+| Leia | (manter) | 29 |
+| Ping Blue Orb | Ping Orbe Azul | 29 |
+| Affectionate Melody | Melodia Afetuosa | 28 |
+| Signature Move | Movimento de Assinatura | 28 |
+| Camu | (manter) | 26 |
+| Jetavie | (manter) | 26 |
+| Simulated Siege | Cerco Simulado | 25 |
+| Total Cheer Points | Total de pontos de torcida | 25 |
+| Corrupted | Corrompido | 25 |
+| Babel Tower | Torre de Babel | 24 |
+| Radiant Comradery | Camaradagem Radiante | 24 |
+| Simulacrum Submersion | Submersão em Simulacro | 24 |
+| Decor Blueprint | Projeto de decoração | 24 |
+| Level | Nível | 23 |
+| Signal Orbs | Orbes de Sinal | 23 |
+| Ping Yellow Orb | Ping Orbe Amarelo | 23 |
+| Tap Dodge | Toque em Esquivar | 23 |
+| Rank | Patente | 21 |
+| Primal Projection | Projeção Primordial | 21 |
+| Kurono | (manter) | 20 |
+| Signal Orb | Orbe de Sinal | 20 |
+| Noan | (manter) | 19 |
+| Main Story | História principal | 18 |
+| Solitary Longings | Desejos Solitários | 18 |
+| Shrouded Requiem | Réquiem Encoberto | 18 |
+| Chrome | (manter) | 17 |
+| Gabriel | (manter) | 17 |
+| Story Stage | Palco da história | 17 |
+| Shop | Loja | 17 |
+| Memory Rescue | Resgate de memória | 16 |
+| Path of Buried Wishes | Caminho dos Desejos Enterrados | 16 |
+| Candle Light | Luz de vela | 16 |
+| Threads of Destiny | Fios do Destino | 15 |
+| Normal Story | História Normal | 14 |
+| Limit Break | Quebra de Limite | 14 |
+| Simulated Battlefield | Campo de Batalha Simulado | 14 |
+| Moon Eater | Comedor de Lua | 14 |
+| Surviving Samsara | Sobrevivendo ao Samsara | 14 |
+| Lloyd | (manter) | 14 |
+| Jagienka | (manter) | 14 |
+| Tainted Moonrise | Nascer da Lua contaminado | 13 |
+| Blazing Simulacrum | Simulacro Flamejante | 13 |
+| Stellar Witching Hour | Hora da Bruxa Estelar | 13 |
+| War Zone | Zona de Guerra | 12 |
+| Phantom Pain Cage | Jaula da Dor Fantasma | 12 |
+| Solitary Dream | Sonho Solitário | 12 |
+| Norman Revival Plan | Plano de Renascimento Normando | 12 |
+| Set | Conjunto | 12 |
+| Simulated Trial | Teste Simulado | 12 |
+| Halting Lasers | Lasers parados | 12 |
+| New Mine | Nova Mina | 11 |
+| Omniframe | (manter) | 11 |
+| Polyphage Core | Núcleo Polífago | 11 |
+| Behind the Curtain | Atrás da Cortina | 11 |
+| Untold Naraka | Naraka incontável | 11 |
+| Dream of Stagnant Cycle | Sonho com Ciclo Estagnado | 11 |
+| Tidal Wishes | Desejos da Maré | 11 |
+| Pterygota Queen | Rainha Pterigota | 11 |
+| Corrupted Battlefront | Frente de batalha corrompida | 11 |
+| Tip | Dica | 11 |
+| Release Basic Attack | Liberar Ataque Básico | 11 |
+| Tap QTE | Toque em QTE | 11 |
+| New Life | Nova Vida | 11 |
+| Thunderbolt Manual | Manual do Thunderbolt | 10 |
+| Shape of Thunder | Forma de Trovão | 10 |
+| Her Merciful Gaze | Seu olhar misericordioso | 10 |
+| Path of Unclouded Hearts | Caminho dos Corações Desnudos | 10 |
+| Joint Warfare | Guerra Conjunta | 10 |
+| Clear Stage | Limpar fase | 10 |
+| Auto Clear | Conclusão automática | 10 |
+| Desperado Clash | Confronto Desesperado | 10 |
+| Kurumi Tokisaki | (manter) | 10 |
+| Skills | Habilidades | 10 |
+| Kowloong | (manter) | 10 |
+| Deep Dive | Aprofundamento | 10 |
+| Extra DMG Reduction | Extra Dano Redução | 10 |
+| Condensing Tides | Marés Condensadas | 10 |
+| Yesterday Once More | Ontem mais uma vez | 10 |
+| Neon Dynamite | Dinamite Neon | 9 |
+| Love's Dawn | Amanhecer do Amor | 9 |
+| Night Sonata | Sonata Noturna | 9 |
+| Border Pact | Pacto de Fronteira | 9 |
+| Lingering Stars | Estrelas Persistentes | 9 |
+| Magpie's Fortune | Fortuna da pega | 9 |
+| Mirage Blades | Lâminas Miragem | 9 |
+| Cat Grab | Agarrar Gato | 9 |
+| Guild War | Guerra de Guildas | 9 |
+| Deep Realm Endgame II | Fim do Jogo do Reino Profundo II | 9 |
+| Operation Guardians | Operação Guardiões | 9 |
+| Strike Hawk | Golpe do Falcão | 9 |
+| Serum Bundle | Pacote de Soro | 9 |
+| Quick Upgrade | Aprimoramento Rápido | 9 |
+| Gray Raven Commandant | Gray Raven Comandante | 9 |
+| Floating Record | Registro Flutuante | 8 |
+| Silent Night | Noite Silenciosa | 8 |
+| Celica | (manter) | 8 |
+| Nightfall Finale | Final do anoitecer | 8 |
+| Sea of Stars | Mar de Estrelas | 8 |
+| Chessboard Realms | Reinos do tabuleiro de xadrez | 8 |
+| Base Point Neutralization I | Neutralização do ponto base I | 8 |
+| Base Point Neutralization III | Neutralização do Ponto Base III | 8 |
+| Deep Realm Endgame I | Fim do jogo do Reino Profundo | 8 |
+| Insatiable Research | Pesquisa Insaciável | 8 |
+| Command Bureau | Gabinete de Comando | 8 |
+| Life's Luminance | Brilho da Vida | 8 |
+| Uniframe | (manter) | 8 |
+| Trailblazer | Desbravador | 8 |
+| Awakening Tundra | Despertando Tundra | 8 |
+| Image Guide | Guia de imagens | 8 |
+| Event Mission | Missão do Evento | 8 |
+| Gestalt | (manter) | 8 |
+| Assault Mode | Modo de assalto | 8 |

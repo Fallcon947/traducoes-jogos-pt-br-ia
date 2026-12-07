@@ -59,7 +59,7 @@ public static class Jogos {
         Candidatos = Deteccao.CandidatosPGR, VersaoInstalada = Versoes.PGR
     };
     // Chaos Zero Nightmare: o pacote (ChaosZeroNightmare\manifest.json + payload) é gerado por
-    // ChaosZeroNightmare/extrator/montar.py; os testes A a D estão no NOTAS.md. Ao gerar um pacote novo,
+    // ChaosZeroNightmare/extrator/montar.py; os testes A a D estão no AGENTS.md. Ao gerar um pacote novo,
     // troque ManifestSha256 pelo SHA-256 que o montador imprime e recompile.
     public static readonly Jogo CZN = new Jogo {
         Id = "czn", Nome = "Chaos Zero Nightmare", Plataforma = "STOVE", Pasta = "ChaosZeroNightmare",

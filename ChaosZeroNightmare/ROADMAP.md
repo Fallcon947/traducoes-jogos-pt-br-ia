@@ -1,7 +1,7 @@
 # Roadmap — tradução PT-BR de Chaos Zero Nightmare
 
-Etapas em ordem de prioridade. Formato, testes e scripts em `NOTAS.md`; regras de estilo, glossário e fluxo
-dos lotes em `GUIA_TRADUCAO.md`.
+Etapas em ordem de prioridade. Formato, testes e scripts em `AGENTS.md`; regras de estilo, glossário e fluxo
+dos lotes em `TRANSLATION_GUIDE.md`.
 
 O roadmap tem duas partes:
 
@@ -13,7 +13,7 @@ Os números das etapas (0 a 12) são fixos, porque outros arquivos podem se refe
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-07 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`ESTADO.md`](ESTADO.md).
+Atualizado em 2026-12-07 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`STATUS.md`](STATUS.md).
 
 **7,2% traduzido**: 12.677 de 175.742 textos (163.065 pendentes). Arquivos: 94 de 261 completos; faltam 167 (0 🔄 parciais e 167 ⬜ não iniciados).
 
@@ -56,7 +56,7 @@ O jogo atualiza pelo launcher da STOVE e troca o `manifest.ssra`. Quando o launc
 3. Rever `mudancas.json` (aproveitar o PT antigo quando a mudança for pequena) e traduzir o que ficou
    pendente com os lotes. Costuma ser **[pouco]**; um evento ou capítulo novo chega a **[médio]** ou **[alto]**.
 4. Conferir se o formato mudou: o montador relê tudo e para se o `text.db`, os `story.db` ou o volume não
-   baterem. Se parar, investigar antes de forçar (ver `NOTAS.md`). **[pouco]**
+   baterem. Se parar, investigar antes de forçar (ver `AGENTS.md`). **[pouco]**
 5. Gerar o pacote (etapa 12).
 
 ## 1. QA a cada lote — [mínimo] por lote
@@ -166,11 +166,11 @@ eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Prior
   mostrou "[L]" no que foi visto).
 - Nomes de quem fala que ficaram em coreano entre aspas: resolver os que importarem (só afeta o contexto,
   não o jogo).
-- Textos fora do `text.db` e dos `story.db` (ver `NOTAS.md`): legendas `subtitle/en/*.srt`, `voice_text/en/`,
+- Textos fora do `text.db` e dos `story.db` (ver `AGENTS.md`): legendas `subtitle/en/*.srt`, `voice_text/en/`,
   `local/collapse_text/en/` e imagens com texto (`banner/lobby/en/`, `event/en/`, `disaster/en/`,
   `effect/en/`, TAP TO START). Avaliar formato e montar como os demais. **[médio]** para investigar.
 - Se o espaço do `text.db` apertar: medir com o QA e escolher entre encurtar textos e usar outro idioma como
-  hospedeiro (ver "Consequência para a tradução completa" no `NOTAS.md`).
+  hospedeiro (ver a seção "Tamanho" do `AGENTS.md`).
 
 ## 11. Revisão por contexto — [muito alto], depois da tradução
 
@@ -182,6 +182,6 @@ a história principal estiver traduzida.
 - `python extrator/montar.py "<jogo>"`, copiar o SHA impresso para `ManifestSha256` de `Jogos.CZN` em
   `../launcher/src/TraducoesPTBR.cs`, e recompilar.
 - `--jogo czn --verify` no jogo real (só leitura) e teste no jogo pelo usuário (etapa 2).
-- Escrever `ChaosZeroNightmare/LEIA-ME.md` (o release leva `manifest.json`, `payload/`,
-  `traducao.json`, o LEIA-ME e, se houver, `icone.png`). Opcional: ícone em `icone.png` (senão, vem do exe do jogo).
+- Manter o `ChaosZeroNightmare/README.md` em dia (o release leva `manifest.json`, `payload/`,
+  `traducao.json`, o README como LEIA-ME.md e, se houver, `icone.png`). Opcional: ícone em `icone.png` (senão, vem do exe do jogo).
 - `Atualizacoes.VersaoAtual` só muda em release oficial.

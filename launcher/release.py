@@ -11,7 +11,7 @@ Rode a partir da raiz do repositório, com o Python 3.14 do projeto (requirement
 
 Como funciona:
 - o pacote de cada jogo vai num release próprio do GitHub (tag "pgr-v1.0", "czn-v0.1"...), com um ZIP que
-  contém a pasta do jogo (<Pasta>/manifest.json, payload/, traducao.json, LEIA-ME.md, icone.png);
+  contém a pasta do jogo (<Pasta>/manifest.json, payload/, traducao.json, README.md como LEIA-ME.md com links para o GitHub, icone.png);
 - catalogo.json (na raiz, no git) lista para cada jogo as versões publicadas: versão da tradução, versão do
   jogo, endereço e SHA-256 do ZIP, SHA-256 do manifest e os índices do jogo que o pacote exige;
 - catalogo.sig é a assinatura RSA (PKCS#1 v1.5, SHA-256) do catalogo.json, em base64. O launcher só aceita
@@ -29,6 +29,7 @@ import hashlib
 import importlib.util
 import json
 import os
+import posixpath
 import re
 import subprocess
 import sys
@@ -50,6 +51,22 @@ def _ambiente():
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     return m
+
+
+def leia_me_para_zip(caminho, pasta=''):
+    """README.md do repositório como vai no ZIP (LEIA-ME.md): links relativos viram endereços do GitHub (fora do
+    repositório eles não abririam) e os marcadores <!-- ... --> gerados pelos scripts somem."""
+    texto = open(caminho, encoding='utf-8-sig').read()
+
+    def absoluto(m):
+        alvo = m.group(2)
+        if re.match(r'[a-z]+:|#', alvo):
+            return m.group(0)
+        caminho_repo = posixpath.normpath(posixpath.join(pasta, alvo))
+        return f'{m.group(1)}(https://github.com/{REPOSITORIO}/blob/main/{caminho_repo})'
+    texto = re.sub(r'(\[[^\]]*\])\(([^)\s]+)\)', absoluto, texto)
+    texto = re.sub(r' ?<!--.*?-->\n?', '', texto, flags=re.S)
+    return texto.encode('utf-8')
 
 
 def sha256_arquivo(caminho):
@@ -159,10 +176,12 @@ def cmd_pacote(jogo_id):
     nome = f'{pasta}-v{info["traducao"]}.zip'
     destino = os.path.join(DIST, nome)
     temp = destino + '.tmp'
-    extras = [n for n in ('manifest.json', 'traducao.json', 'LEIA-ME.md', 'icone.png') if os.path.exists(os.path.join(base, n))]
+    extras = [n for n in ('manifest.json', 'traducao.json', 'icone.png') if os.path.exists(os.path.join(base, n))]
     with zipfile.ZipFile(temp, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
         for n in extras:
             z.write(os.path.join(base, n), f'{pasta}/{n}')
+        if os.path.exists(os.path.join(base, 'README.md')):   # com nome em português e links para o GitHub
+            z.writestr(f'{pasta}/LEIA-ME.md', leia_me_para_zip(os.path.join(base, 'README.md'), pasta))
         for i, b in enumerate(sorted(blobs), 1):
             z.write(os.path.join(base, 'payload', b), f'{pasta}/payload/{b}')
             if i % 500 == 0:
@@ -204,7 +223,7 @@ def cmd_launcher():
     destino = os.path.join(DIST, nome)
     with zipfile.ZipFile(destino, 'w', zipfile.ZIP_DEFLATED) as z:
         z.write(exe, 'TraducoesPTBR.exe')
-        z.write(os.path.join(RAIZ, 'README.md'), 'LEIA-ME.md')   # no ZIP, com nome em português
+        z.writestr('LEIA-ME.md', leia_me_para_zip(os.path.join(RAIZ, 'README.md')))   # nome em português, links para o GitHub
     print(f'{nome}: {os.path.getsize(destino) / 1e6:.2f} MB (tag sugerida: v{versao_launcher()})')
 
 

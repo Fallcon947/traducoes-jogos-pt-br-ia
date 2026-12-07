@@ -1,4 +1,4 @@
-"""Glossário estruturado, gerado da tabela da seção 2 do GUIA_TRADUCAO.md.
+"""Glossário estruturado, gerado da tabela da seção 2 do TRANSLATION_GUIDE.md.
 
 Uso:  python glossario.py            # regenera glossario.json na raiz e imprime a contagem
 Como módulo:
@@ -38,7 +38,7 @@ def _limpar(s):
 
 
 def gerar():
-    linhas = open(os.path.join(RAIZ, 'GUIA_TRADUCAO.md'), encoding='utf-8').read().split('\n')
+    linhas = open(os.path.join(RAIZ, 'TRANSLATION_GUIDE.md'), encoding='utf-8').read().split('\n')
     try:
         ini = next(i for i, l in enumerate(linhas) if l.startswith('## 2.'))
     except StopIteration:
@@ -83,7 +83,7 @@ def gerar():
 
 
 def carregar():
-    if not os.path.exists(ARQ) or os.path.getmtime(ARQ) < os.path.getmtime(os.path.join(RAIZ, 'GUIA_TRADUCAO.md')):
+    if not os.path.exists(ARQ) or os.path.getmtime(ARQ) < os.path.getmtime(os.path.join(RAIZ, 'TRANSLATION_GUIDE.md')):
         g = gerar()
     else:
         g = json.load(open(ARQ, encoding='utf-8'))

@@ -1,5 +1,9 @@
 # CZN PT-BR v0.2 — tradução de Chaos Zero Nightmare (em desenvolvimento)
 
+<!-- progresso:inicio (gerado por lotes.py estado) -->
+**Progresso: 7,2% dos textos do jogo traduzidos** (12.677 de 175.742). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](STATUS.md).
+<!-- progresso:fim -->
+
 Feita para o build 198 do jogo (cliente global da STOVE). É uma versão inicial: só a interface está traduzida. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
 
 ## O que está traduzido

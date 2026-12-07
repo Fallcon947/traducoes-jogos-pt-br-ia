@@ -4,7 +4,7 @@ Uso (a partir de ChaosZeroNightmare/, com o Python 3.14 do projeto):
   python extrator/lotes.py resumo
       traduzidos e pendentes por pasta (e por arquivo com --arquivos).
   python extrator/lotes.py estado
-      grava ESTADO.md (mapa por arquivo: ✅ completo, 🔄 parcial com %, ⬜ não iniciado) e o bloco "Progresso" do
+      grava STATUS.md (mapa por arquivo: ✅ completo, 🔄 parcial com %, ⬜ não iniciado) e o bloco "Progresso" do
       ROADMAP.md. Rode depois de importar lotes.
   python extrator/lotes.py novo <qtd> [prefixo] [--sem-memoria]
       próximas <qtd> pendências. Sem prefixo, segue a ordem de prioridade (ORDEM): interface (ui_* antes), história principal,
@@ -203,7 +203,7 @@ def revisar(qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
         resolvidos = I.preencher_sugestoes(lote, vocab, os.path.join(LOTES, nome + '_pt.json'))
     json.dump(lote, open(os.path.join(LOTES, nome + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print(f'# lote de revisão {nome}: grave em traducao/lotes/{nome}_pt.json = {{id: PT corrigido}} só os ids que mudam '
-          f'(regras em GUIA_TRADUCAO.md)')
+          f'(regras em TRANSLATION_GUIDE.md)')
     if sugerir:
         print(f'# --sugerir: {len(resolvidos)} acento(s) resolvidos já estão no {nome}_pt.json (confira com qa.py --lote); '
               'abaixo, só os que faltam, com a sugestão parcial')
@@ -232,7 +232,7 @@ def estado():
             '`python extrator/lotes.py novo <qtd> <arquivo>`.')
     for linha in E.gerar(T.RAIZ, c, lambda a: a.split('/')[0], 'Chaos Zero Nightmare', nota):
         print(linha)
-    print('-> ESTADO.md e bloco "Progresso" do ROADMAP.md')
+    print('-> STATUS.md e bloco "Progresso" do ROADMAP.md')
 
 
 def formatar():
@@ -283,7 +283,7 @@ def novo(qtd, prefixo='', memoria=True):
     for x in resto.values():
         for t in G.termos_em(x['en'], g):
             termos[t['termo']] = t
-    print(f'# lote {nome}: traduza para traducao/lotes/{nome}_pt.json = {{id: PT}} (regras em GUIA_TRADUCAO.md)')
+    print(f'# lote {nome}: traduza para traducao/lotes/{nome}_pt.json = {{id: PT}} (regras em TRANSLATION_GUIDE.md)')
     if termos:
         print('#glossário: ' + '; '.join(G.formatar(termos.values())))
     ant = None

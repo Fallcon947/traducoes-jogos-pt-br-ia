@@ -68,7 +68,7 @@ def transformar_text(mapa, resumo):
             folga = len(plain) - len(db.montar(novos))
             if folga < 0:
                 raise SystemExit(f'o PT não cabe no text.db: faltam {-folga} bytes mesmo com o legado vazio. '
-                                 'Encurte textos (veja NOTAS.md, "Consequência para a tradução completa").')
+                                 'Encurte textos (veja AGENTS.md, seção "Tamanho").')
             novos[legado[0]] = ' ' * folga
             esvaziado = True
         novo = db.montar(novos)

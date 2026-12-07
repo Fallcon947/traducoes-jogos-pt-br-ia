@@ -1,12 +1,12 @@
 """Mapa do progresso da tradução, igual para todos os jogos.
 
 `gerar` recebe a contagem de textos por arquivo de `textos/` e:
-  - grava `<Jogo>/ESTADO.md`: totais, tabela por área e a lista de arquivos com a etiqueta de cada um
+  - grava `<Jogo>/STATUS.md`: totais, tabela por área e a lista de arquivos com a etiqueta de cada um
     (✅ completo, 🔄 parcial com %, ⬜ não iniciado), os que faltam primeiro;
   - atualiza o bloco "Progresso" do `<Jogo>/ROADMAP.md`, entre os marcadores abaixo (cria o bloco se faltar).
 
-As etiquetas ficam no ESTADO.md, não no nome dos arquivos: os caminhos de `textos/` são chaves usadas pelo
-extrator, pelos lotes e pelo montador. Quem chama é `python extrator/lotes.py estado`; não edite o ESTADO.md
+As etiquetas ficam no STATUS.md, não no nome dos arquivos: os caminhos de `textos/` são chaves usadas pelo
+extrator, pelos lotes e pelo montador. Quem chama é `python extrator/lotes.py estado`; não edite o STATUS.md
 nem o bloco à mão.
 """
 import collections
@@ -16,6 +16,8 @@ import re
 
 INICIO = '<!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->'
 FIM = '<!-- estado:fim -->'
+PROGRESSO_INICIO = '<!-- progresso:inicio (gerado por lotes.py estado) -->'
+PROGRESSO_FIM = '<!-- progresso:fim -->'
 COMPLETO, PARCIAL, NADA = '✅', '🔄', '⬜'
 
 
@@ -73,7 +75,7 @@ def _resumo(areas, total):
 def gerar(raiz, contagem, area, titulo, nota='', partes=None, nome_parte='parte'):
     """contagem: {arquivo de textos/: (traduzidos, pendentes)}; area(arquivo) -> nome da área.
     partes (opcional): {arquivo: {parte: (traduzidos, pendentes)}}, listadas abaixo dos arquivos que faltam
-    (no PGR, as tabelas do jogo dentro de cada arquivo). Grava ESTADO.md, atualiza o ROADMAP.md e devolve as
+    (no PGR, as tabelas do jogo dentro de cada arquivo). Grava STATUS.md, atualiza o ROADMAP.md e devolve as
     linhas do resumo."""
     hoje = datetime.date.today().isoformat()
     areas, total = _somar(contagem, area)
@@ -111,11 +113,44 @@ def gerar(raiz, contagem, area, titulo, nota='', partes=None, nome_parte='parte'
             md += ['', f'<details><summary>{COMPLETO} {len(prontos)} arquivo(s) completo(s)</summary>', '']
             md += [f'- `{x}` ({_n(contagem[x][0])})' for x in prontos]
             md += ['', '</details>']
-    with open(os.path.join(raiz, 'ESTADO.md'), 'w', encoding='utf-8', newline='\n') as f:
+    with open(os.path.join(raiz, 'STATUS.md'), 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(md) + '\n')
 
     _atualizar_roadmap(os.path.join(raiz, 'ROADMAP.md'), resumo, hoje)
+    _atualizar_readmes(raiz, total)
     return resumo
+
+
+def _atualizar_readmes(raiz, total):
+    """Põe a % traduzida no README.md do jogo (bloco entre PROGRESSO_INICIO e PROGRESSO_FIM, criado abaixo do
+    título se faltar) e na linha do jogo no README.md da raiz (célula com o marcador `<!-- progresso:<Pasta> -->`).
+    Os links são relativos; o release.py troca por endereços do GitHub ao montar os ZIPs."""
+    tot = total['trad'] + total['pend']
+    pct = _pct(total['trad'], tot)
+    caminho = os.path.join(raiz, 'README.md')
+    if os.path.exists(caminho):
+        texto = open(caminho, encoding='utf-8-sig').read()
+        bloco = (f"{PROGRESSO_INICIO}\n**Progresso: {pct} dos textos do jogo traduzidos** ({_n(total['trad'])} de "
+                 f"{_n(tot)}). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no "
+                 f"[mapa do progresso](STATUS.md).\n{PROGRESSO_FIM}")
+        if PROGRESSO_INICIO in texto and PROGRESSO_FIM in texto:
+            texto = re.sub(re.escape(PROGRESSO_INICIO) + r'.*?' + re.escape(PROGRESSO_FIM), lambda m: bloco, texto,
+                           flags=re.S)
+        else:   # primeira vez: logo depois do título
+            m = re.search(r'^# .*\n', texto, flags=re.M)
+            pos = m.end() if m else 0
+            texto = texto[:pos] + '\n' + bloco + '\n' + texto[pos:]
+        with open(caminho, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(texto)
+
+    caminho = os.path.join(os.path.dirname(raiz), 'README.md')
+    marca = f'<!-- progresso:{os.path.basename(raiz)} -->'
+    if os.path.exists(caminho):
+        texto = open(caminho, encoding='utf-8').read()
+        novo = re.sub(r'\|[^|\n]*' + re.escape(marca), lambda m: f'| {pct} {marca}', texto)
+        if novo != texto:
+            with open(caminho, 'w', encoding='utf-8', newline='\n') as f:
+                f.write(novo)
 
 
 def _atualizar_roadmap(caminho, resumo, hoje):
@@ -124,7 +159,7 @@ def _atualizar_roadmap(caminho, resumo, hoje):
     texto = open(caminho, encoding='utf-8').read()
     bloco = '\n'.join([INICIO, '## Progresso', '',
                        f'Atualizado em {hoje} por `python extrator/lotes.py estado`. Mapa por arquivo, com as '
-                       f'etiquetas {COMPLETO} {PARCIAL} {NADA}, em [`ESTADO.md`](ESTADO.md).', ''] + resumo + [FIM])
+                       f'etiquetas {COMPLETO} {PARCIAL} {NADA}, em [`STATUS.md`](STATUS.md).', ''] + resumo + [FIM])
     if INICIO in texto and FIM in texto:
         texto = re.sub(re.escape(INICIO) + r'.*?' + re.escape(FIM), lambda m: bloco, texto, flags=re.S)
     else:   # primeira vez: antes do primeiro título de seção (##)

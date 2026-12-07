@@ -1,4 +1,8 @@
-﻿# PGR PT-BR v1.1 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.1 — tradução de Punishing: Gray Raven
+
+<!-- progresso:inicio (gerado por lotes.py estado) -->
+**Progresso: 97,7% dos textos do jogo traduzidos** (765.499 de 783.334). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](STATUS.md).
+<!-- progresso:fim -->
 
 Feita para a versão 4.9.1 do jogo (Steam global). A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**. O botão **Atualizações**, na tela inicial, consulta versões novas no GitHub.
 

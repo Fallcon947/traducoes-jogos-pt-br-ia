@@ -2,6 +2,11 @@
 
 Launcher que instala traduções para o português do Brasil em vários jogos.
 
+> **Aviso:** este é um projeto de fãs, feito pela comunidade e sem fins lucrativos. Não é oficial nem tem ligação,
+> patrocínio ou aprovação das desenvolvedoras e publicadoras dos jogos (como Kuro Games, Smilegate e STOVE). Os nomes
+> e marcas dos jogos pertencem aos seus donos. A tradução altera arquivos do jogo: use por sua conta e risco,
+> guarde o backup do launcher e, se algo der errado, use **Restaurar original** antes de pedir suporte oficial.
+
 ## Como usar
 
 1. Feche o jogo.
@@ -15,12 +20,12 @@ O launcher guarda um backup dos arquivos originais dentro da pasta do jogo. Pres
 
 ## Jogos
 
-| Jogo | Estado | Detalhes |
-|---|---|---|
-| Punishing: Gray Raven (Steam global) | v1.1, para o jogo 4.9.1 | `PGR/LEIA-ME.md` |
-| Chaos Zero Nightmare (STOVE) | v0.2, para o build 198: só a interface | `ChaosZeroNightmare/LEIA-ME.md` |
+| Jogo | Versão da tradução | Traduzido | Detalhes |
+|---|---|---|---|
+| Punishing: Gray Raven (Steam global) | v1.1, para o jogo 4.9.1 | 97,7% <!-- progresso:PGR --> | [Leia-me](PGR/README.md) · [Roadmap](PGR/ROADMAP.md) · [Mapa do progresso](PGR/STATUS.md) |
+| Chaos Zero Nightmare (STOVE) | v0.2, para o build 198: só a interface | 7,2% <!-- progresso:ChaosZeroNightmare --> | [Leia-me](ChaosZeroNightmare/README.md) · [Roadmap](ChaosZeroNightmare/ROADMAP.md) · [Mapa do progresso](ChaosZeroNightmare/STATUS.md) |
 
-A última versão de cada jogo traduzida fica em `<pasta do jogo>/traducao.json`. Launcher: v1.2.
+"Traduzido" é a parte dos textos do jogo já em português, atualizada por `lotes.py estado`. O roadmap traz as próximas etapas; o mapa do progresso, o que falta em cada arquivo. A última versão de cada jogo traduzida fica em `<pasta do jogo>/traducao.json`. Launcher: v1.2.
 
 ## Contribuir
 

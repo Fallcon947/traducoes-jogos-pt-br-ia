@@ -4,7 +4,7 @@ Este projeto traduz vários jogos para o português do Brasil e instala todos pe
 Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de um jogo fica em `common/`.
 
 - Responda e documente em **português do Brasil**. Termos técnicos, comandos e identificadores ficam no original.
-- Antes de trabalhar num jogo, leia o `AGENTS.md` (ou `NOTAS.md`) da pasta dele.
+- Antes de trabalhar num jogo, leia o `AGENTS.md` e o `TRANSLATION_GUIDE.md` da pasta dele (estrutura em "Estrutura de cada jogo").
 
 ## Estrutura
 
@@ -13,9 +13,8 @@ Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de u
 | `TraducoesPTBR.exe` | Launcher compilado. Lista os jogos, detecta a pasta e a versão de cada um, baixa o pacote da tradução pelo catálogo, aplica com backup e restaura |
 | `launcher/src/TraducoesPTBR.cs` | Código do launcher (C#, WinForms, .NET 4) |
 | `launcher/assets/` | Ícone do launcher (controle de videogame com balão "PT"): `launcher.ico`, embutido no exe, e `launcher-icon.png`, gerados por `gerar_icone.py` (Pillow: `python gerar_icone.py launcher-icon.png launcher.ico`) |
-| `PGR/` | Punishing: Gray Raven — tradução v1.0 publicada (`PGR/AGENTS.md`, `PGR/GUIA_TRADUCAO.md`) |
-| `<Jogo>/ESTADO.md` | Mapa do progresso de cada jogo (✅ 🔄 ⬜ por arquivo, %, pendentes), gerado por `lotes.py estado`; o resumo vai também para o `ROADMAP.md` |
-| `ChaosZeroNightmare/` | Chaos Zero Nightmare — formato decifrado e testado no jogo, montador do pacote (`extrator/montar.py`), guia e glossário (`ChaosZeroNightmare/GUIA_TRADUCAO.md`, `NOTAS.md`); interface traduzida (v0.1), história, cartas e itens pendentes |
+| `PGR/` | Punishing: Gray Raven — tradução v1.1 publicada |
+| `ChaosZeroNightmare/` | Chaos Zero Nightmare — interface traduzida (v0.2); história, cartas e itens pendentes |
 | `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, pull request) |
 | `common/` | Código compartilhado; migra aos poucos (`common/README.md`) |
 | `launcher/release.py` | Monta os ZIPs dos releases e assina o catálogo (seção Release) |
@@ -23,6 +22,37 @@ Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de u
 
 Os scripts de cada jogo derivam os caminhos da própria pasta (`RAIZ` = pasta acima de `extrator/`).
 Rode-os a partir da pasta do jogo, por exemplo `cd PGR; python extrator/lotes.py resumo`.
+
+## Estrutura de cada jogo (padrão)
+
+Todo jogo segue o mesmo esqueleto. Os nomes de documentos são em inglês e iguais em todas as pastas; o conteúdo é em português. Um jogo novo começa por esta lista.
+
+**Documentos** (só estes cinco, todos na raiz da pasta do jogo):
+
+| Arquivo | Para quem | Conteúdo |
+|---|---|---|
+| `README.md` | Jogadores | Progresso (bloco gerado, com links para o roadmap e o mapa), o que está traduzido, como instalar, mudanças por versão, pontos para revisão. Vai no ZIP do release como `LEIA-ME.md`, com os links relativos trocados por endereços do GitHub |
+| `AGENTS.md` | Agentes e desenvolvedores | Seções nesta ordem: idioma e escopo; regras de tradução (resumo); como o jogo guarda os textos; arquitetura do projeto (pasta, `textos/`, outras pastas, scripts); fluxo para publicar; restrições; estado atual; histórico (testes, pesquisa) |
+| `TRANSLATION_GUIDE.md` | Quem traduz ou revisa | Regras gerais (seção 1), glossário (seção 2), vozes dos personagens, interface, onde consultar contexto, fluxo dos lotes e, se houver, revisão por contexto e apêndices (ex.: glossário de interface) |
+| `ROADMAP.md` | Todos | Etapas em ordem de prioridade; o bloco "Progresso" é gerado |
+| `STATUS.md` | Todos | Mapa do progresso por arquivo (✅ 🔄 ⬜, %), gerado por `lotes.py estado`; não edite à mão |
+
+Não crie outros `.md` de instruções (notas, instruções por tarefa, glossários em markdown): acrescente uma seção ao documento certo acima. Arquivos `.md` que são dados (ex.: `PGR/contexto/resumos/`, resumos de capítulos) são permitidos.
+
+**Pastas e arquivos de dados:**
+
+| Caminho | Conteúdo |
+|---|---|
+| `extrator/` | Scripts do jogo. Obrigatórios: `lotes.py` e `qa.py` (mesmos comandos nos dois jogos, tabela "use as ferramentas"), o extrator do EN e o montador do pacote |
+| `textos/` | A fonte da tradução: JSON com `[EN, PT]` por texto, em subpastas por assunto. PT `null` = pendente; PT igual ao EN = mantido em inglês |
+| `traducao/` | Dados de trabalho: `lotes/` (fora do git), `qa.json` e os relatórios do extrator e do montador |
+| `extracao/` | Extração do jogo em inglês ou o registro dela (`info.json`); o que for grande fica fora do git |
+| `payload/` | Gerado pelo montador; fora do git (vai no ZIP) |
+| `manifest.json`, `traducao.json` | Pacote para o launcher e versões (seção Launcher) |
+| `glossario.json` | Glossário no formato de `common/glossario.py` |
+| `icone.png` | Opcional: ícone do cartão no launcher |
+
+Pastas próprias de um jogo (no PGR, `contexto/`, `auditoria/` e `recursos/`; no CZN, `referencias/`) ficam documentadas na seção "Outras pastas" do `AGENTS.md` dele.
 
 ## Python
 
@@ -107,7 +137,7 @@ O catálogo vem de `https://raw.githubusercontent.com/Fallcon947/traducoes-jogos
 
 Assim, uma tradução nova sai sem recompilar o launcher: basta publicar o release e o catálogo assinado.
 
-O motor (`Installer`) é o mesmo para todos: confere o manifest, faz backup dos originais em `<jogo>/<BackupName>`, mantém um diário e copia `payload/objects/<sha256>`. Entradas com `ranges` gravam só trechos de arquivos grandes e guardam no backup só os trechos originais (usado nos volumes do CZN; veja `ChaosZeroNightmare/NOTAS.md`).
+O motor (`Installer`) é o mesmo para todos: confere o manifest, faz backup dos originais em `<jogo>/<BackupName>`, mantém um diário e copia `payload/objects/<sha256>`. Entradas com `ranges` gravam só trechos de arquivos grandes e guardam no backup só os trechos originais (usado nos volumes do CZN; veja "Gravação por trechos" em `ChaosZeroNightmare/AGENTS.md`).
 
 Linha de comando: `TraducoesPTBR.exe [--jogo <id>] --verify|--apply|--baixar|--restore|--validate-restore|--detectar <pasta> [saida]`. `--apply` e `--baixar` baixam o pacote se preciso; `--verify` usa só o que já estiver no disco.
 Sem `--jogo`, usa `pgr`. Também aceita `--consultar-atualizacoes <saida>` e `--preview` (grava `launcher-inicio.png` e um `launcher-jogo-<id>.png` por jogo ao lado do exe; ficam fora do git).
@@ -122,12 +152,13 @@ O projeto não guarda backups (nem do exe, nem do manifest, nem de `textos/`): o
 
 ### Como adicionar um jogo
 
-1. Crie a pasta `<Jogo>/` com `extrator/`, `textos/` e um `AGENTS.md` próprio.
+1. Crie a pasta `<Jogo>/` com o esqueleto de "Estrutura de cada jogo": os cinco documentos (copie as seções do `AGENTS.md` e do `TRANSLATION_GUIDE.md` de um jogo existente), `extrator/` com `lotes.py` e `qa.py`, e `textos/`. Inclua o jogo na lista do `CLAUDE.md`.
 2. Gere `<Jogo>/manifest.json` e `<Jogo>/payload/` no mesmo formato do PGR (veja `PGR/extrator/aplicar.py`). Quando dois jogos usarem a mesma função, mova-a para `common/`.
 3. Crie `<Jogo>/traducao.json` (campos acima) e faça o montador gravar `jogo` com `common/traducao.py`.
 4. Adicione `public static readonly Jogo X = new Jogo {...}` em `Jogos` e inclua-o em `Jogos.Todos`. Escreva também o `CandidatosX()` em `Deteccao` e o leitor da versão instalada em `Versoes`, no mesmo formato do campo `jogo`.
-5. Opcional: ponha um ícone quadrado em `<Jogo>/icone.png`. Sem ele, o launcher usa o ícone do executável do jogo instalado (ou as iniciais do nome).
-6. Recompile, rode `--preview` para conferir as telas e teste com `--jogo <id> --verify` (só leitura).
+5. Acrescente o jogo à tabela "Jogos" do `README.md` da raiz, no formato das linhas existentes: a célula "Traduzido" leva o marcador `<!-- progresso:<Pasta> -->`, que o `lotes.py estado` usa para gravar a %, e "Detalhes" leva os links relativos para o README, o roadmap e o mapa do progresso.
+6. Opcional: ponha um ícone quadrado em `<Jogo>/icone.png`. Sem ele, o launcher usa o ícone do executável do jogo instalado (ou as iniciais do nome).
+7. Recompile, rode `--preview` para conferir as telas e teste com `--jogo <id> --verify` (só leitura).
 
 ## Traduzir e corrigir: use as ferramentas, não escreva scripts
 
@@ -136,7 +167,7 @@ Os comandos de cada jogo cobrem o trabalho de tradução. **Não crie scripts, l
 | Para | Comando |
 |---|---|
 | Ver quanto falta | `python extrator/lotes.py resumo` (por pasta, na tela) |
-| Atualizar o mapa do progresso | `python extrator/lotes.py estado`: grava `<Jogo>/ESTADO.md` (cada arquivo de `textos/` com ✅ completo, 🔄 parcial com %, ⬜ não iniciado; no PGR também por tabela) e o bloco "Progresso" do `ROADMAP.md`. Rode depois de importar lotes e commite os dois |
+| Atualizar o mapa do progresso | `python extrator/lotes.py estado`: grava `<Jogo>/STATUS.md` (cada arquivo de `textos/` com ✅ completo, 🔄 parcial com %, ⬜ não iniciado; no PGR também por tabela) e o bloco "Progresso" do `ROADMAP.md`, e põe a % traduzida no `README.md` do jogo e na linha dele no `README.md` da raiz. Rode depois de importar lotes e commite os arquivos alterados |
 | Consultar textos (contexto, um termo, uma área) | `python extrator/lotes.py ver <prefixo ou chave> [--pendentes\|--traduzidos] [--busca REGEX]` |
 | Traduzir pendências | `lotes.py novo <qtd> <prefixo>` → grave `traducao/lotes/L####_pt.json` → `qa.py --lote L####` → `lotes.py importar L####` |
 | Corrigir o que o QA sinalizou | `python extrator/qa.py` → `lotes.py revisar <qtd> --qa <tipo>` → grave só os ids que mudam no `_pt.json` → `qa.py --lote` → `importar` |
@@ -174,7 +205,7 @@ O launcher e cada tradução saem em releases separados no GitHub. Quem monta tu
 | Release | Tag | Conteúdo |
 |---|---|---|
 | Launcher | `v<versão>` (ex.: `v1.0`) | `TraducoesPTBR-v<versão>.zip`: `TraducoesPTBR.exe` e `LEIA-ME.md` (~0,2 MB) |
-| Tradução de um jogo | `<id>-v<versão>` (ex.: `pgr-v1.0`, `czn-v0.1`) | `<Pasta>-v<versão>.zip` com a pasta do jogo: `manifest.json`, `payload/`, `traducao.json`, `LEIA-ME.md` e, se houver, `icone.png` |
+| Tradução de um jogo | `<id>-v<versão>` (ex.: `pgr-v1.0`, `czn-v0.1`) | `<Pasta>-v<versão>.zip` com a pasta do jogo: `manifest.json`, `payload/`, `traducao.json`, `LEIA-ME.md` (o `README.md` da pasta) e, se houver, `icone.png` |
 
 Passos para publicar a tradução de um jogo:
 

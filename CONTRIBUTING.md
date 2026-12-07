@@ -45,8 +45,8 @@ Para dois colaboradores não traduzirem o mesmo trecho, **abra uma issue antes**
 
 Cada jogo tem o seu guia, e o agente deve lê-lo antes de traduzir:
 
-- PGR: `PGR/GUIA_TRADUCAO.md`, `PGR/traducao/INSTRUCOES_TRADUCAO.md` e `PGR/traducao/glossario_ui.md`;
-- CZN: `ChaosZeroNightmare/GUIA_TRADUCAO.md` e `ChaosZeroNightmare/glossario.json`.
+- PGR: `PGR/TRANSLATION_GUIDE.md` (regras, glossário, fluxo dos lotes na seção 9 e glossário de interface no apêndice A);
+- CZN: `ChaosZeroNightmare/TRANSLATION_GUIDE.md` (fluxo na seção 8) e `ChaosZeroNightmare/glossario.json`.
 
 ## 4. O fluxo de um lote
 
@@ -59,7 +59,7 @@ Tudo roda **dentro da pasta do jogo**, com o Python 3.14 (`python`). Os exemplos
 3. **Conferir:** `python extrator/qa.py --lote L0001`. O QA aponta marcações diferentes do inglês, termos fora do glossário, gênero do Comandante, textos que ficaram em inglês ou com inglês misturado, acentos corrompidos e tamanho. Corrija o que for erro de verdade.
 4. **Importar:** `python extrator/lotes.py importar L0001`. O PT vai para `textos/` (só onde o inglês ainda confere) e o lote é apagado. Se algum texto vier corrompido, nada é importado: corrija o `_pt.json` e importe de novo.
 5. Repita até cobrir a área combinada.
-6. **Atualizar o mapa:** `python extrator/lotes.py estado`. Regrava o `ESTADO.md` do jogo (o que falta, arquivo por arquivo) e o bloco "Progresso" do `ROADMAP.md`. Inclua os dois no pull request.
+6. **Atualizar o mapa:** `python extrator/lotes.py estado`. Regrava o `STATUS.md` do jogo (o que falta, arquivo por arquivo) e o bloco "Progresso" do `ROADMAP.md`. Inclua os dois no pull request.
 
 Para **corrigir** o que já foi traduzido, use o mesmo fluxo com um lote de revisão: `python extrator/lotes.py revisar 100 --qa misto` (textos sinalizados pelo último `qa.py`) ou `revisar 100 <prefixo> --busca REGEX`. Para acentos corrompidos, acrescente `--sugerir`: o script já preenche o `_pt.json` com o que conseguiu resolver. Cada item vem com o EN e o PT atual; o `_pt.json` leva só os ids que mudam. Para só consultar textos, use `python extrator/lotes.py ver <prefixo> --busca REGEX`.
 
@@ -67,7 +67,7 @@ Para **corrigir** o que já foi traduzido, use o mesmo fluxo com um lote de revi
 
 ### Revisão de contexto (só PGR)
 
-Além de traduzir pendências, dá para revisar falas já traduzidas capítulo a capítulo, de olho em gênero, sujeito trocado e nomes traduzidos por engano. O passo a passo está em `PGR/contexto/INSTRUCOES_REVISAO.md`.
+Além de traduzir pendências, dá para revisar falas já traduzidas capítulo a capítulo, de olho em gênero, sujeito trocado e nomes traduzidos por engano. O passo a passo está na seção 10 do `PGR/TRANSLATION_GUIDE.md`.
 
 As correções vão para `PGR/contexto/por_linha/` e entram com `python extrator/lotes.py importar-por-linha <arquivo>`.
 
@@ -75,11 +75,11 @@ As correções vão para `PGR/contexto/por_linha/` e entram com `python extrator
 
 Abra o agente na raiz do repositório e peça, por exemplo:
 
-> Leia `PGR/traducao/INSTRUCOES_TRADUCAO.md` e o `PGR/GUIA_TRADUCAO.md`. Traduza as pendências de `itens/` em lotes de 120, seguindo o fluxo das instruções: tire o lote, traduza, rode o QA, corrija o que for sinalizado e importe. Pare quando `lotes.py resumo` mostrar `itens/` sem pendências.
+> Leia o `PGR/TRANSLATION_GUIDE.md`. Traduza as pendências de `itens/` em lotes de 120, seguindo o fluxo da seção 9: tire o lote, traduza, rode o QA, corrija o que for sinalizado e importe. Pare quando `lotes.py resumo` mostrar `itens/` sem pendências.
 
-> Leia o `ChaosZeroNightmare/GUIA_TRADUCAO.md`. Traduza `historia/story_main_part2` em lotes de 200 com `python extrator/lotes.py`, mantendo a voz dos personagens descrita no guia. Rode o QA de cada lote antes de importar.
+> Leia o `ChaosZeroNightmare/TRANSLATION_GUIDE.md`. Traduza `historia/story_main_part2` em lotes de 200 com `python extrator/lotes.py`, mantendo a voz dos personagens descrita no guia. Rode o QA de cada lote antes de importar.
 
-> Leia `PGR/contexto/INSTRUCOES_REVISAO.md` e revise os capítulos 13 e 14 da história principal, gravando as correções em `contexto/por_linha/`.
+> Leia a seção 10 do `PGR/TRANSLATION_GUIDE.md` e revise os capítulos 13 e 14 da história principal, gravando as correções em `contexto/por_linha/`.
 
 Dicas:
 

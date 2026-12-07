@@ -1,6 +1,6 @@
 # Roadmap — tradução PT-BR de Punishing: Gray Raven
 
-Etapas em ordem de prioridade. Comandos e detalhes em `AGENTS.md`; regras de estilo em `GUIA_TRADUCAO.md`.
+Etapas em ordem de prioridade. Comandos e detalhes em `AGENTS.md`; regras de estilo em `TRANSLATION_GUIDE.md`.
 
 O roadmap tem duas partes:
 
@@ -12,7 +12,7 @@ Os números das etapas (0 a 8) são fixos, porque outros arquivos se referem a e
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-06 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`ESTADO.md`](ESTADO.md).
+Atualizado em 2026-12-07 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`STATUS.md`](STATUS.md).
 
 **97,7% traduzido**: 765.499 de 783.334 textos (17.835 pendentes). Arquivos: 1259 de 1263 completos; faltam 4 (4 🔄 parciais e 0 ⬜ não iniciados).
 
@@ -82,7 +82,7 @@ O PGR recebe atualizações de recursos sem mudar a versão (4.9.1). Quando o la
 
 O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 
-- **Tradução por lotes (etapas 0, 5 e 7):** `qa.py --lote L####` antes de `lotes.py importar`. Isso já faz parte do fluxo de `traducao/INSTRUCOES_TRADUCAO.md`.
+- **Tradução por lotes (etapas 0, 5 e 7):** `qa.py --lote L####` antes de `lotes.py importar`. Isso já faz parte do fluxo da seção 9 do `TRANSLATION_GUIDE.md`.
 - **Revisão por contexto (etapa 4):** depois de importar cada bloco, rode `qa.py "historia/<grupo>/"` (prefixo em `textos/`) e corrija o que o QA apontar nas falas alteradas. A revisão também corrige o glossário, as variantes e o Comandante com gênero nas falas que lê.
 - **Correções em massa (etapa 2):** `qa.py` nos arquivos alterados.
 - **Antes de cada teste no jogo (etapa 1):** `qa.py` em todo `textos/`, corrigindo pelo menos **tags e placeholders**, que podem quebrar a exibição ou travar uma tela. **[pouco]**
@@ -100,7 +100,7 @@ O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 
 ## 8. Publicar cada revisão — [mínimo]
 
-- `aplicar.py --gravar`, `ManifestSha256` de `Jogos.PGR` em `../launcher/src/TraducoesPTBR.cs`, recompilar, `LEIA-ME.md`.
+- `aplicar.py --gravar`, `ManifestSha256` de `Jogos.PGR` em `../launcher/src/TraducoesPTBR.cs`, recompilar, `README.md`.
 - Teste no jogo pelo usuário antes de publicar. `Atualizacoes.VersaoAtual` só muda em release oficial.
 
 ---
@@ -191,7 +191,7 @@ Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem d
 
 ### 4.2 Instruções
 
-- Instruções para os agentes: `contexto/INSTRUCOES_REVISAO.md`.
+- Instruções para os agentes: seção 10 do `TRANSLATION_GUIDE.md`.
 - Ao fim de cada bloco:
   - importe as correções;
   - rode `varredura.py` de novo;
@@ -203,7 +203,7 @@ História, interface e telas sem pendências (dezembro de 2026). Novas pendênci
 
 ## 7. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-Traduzir por lotes, com QA a cada lote (`traducao/INSTRUCOES_TRADUCAO.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está em [`ESTADO.md`](ESTADO.md) (`lotes.py estado` atualiza; rode depois de cada importação).
+Traduzir por lotes, com QA a cada lote (seção 9 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está em [`STATUS.md`](STATUS.md) (`lotes.py estado` atualiza; rode depois de cada importação).
 
 1. ✅ Tutoriais (`tutoriais/`).
 2. 🔄 Dicas de combate (`combate/fight.json`, tabela `fighttips`: 5.888 pendentes). **[muito alto]**

@@ -4,7 +4,7 @@ Recebe, para cada arquivo do pacote do jogo (text.db, story.db...), uma função
 decifrado com o MESMO tamanho. Refaz o frame zstd no espaço exato do antigo, recalcula o XXH64 de cada
 volume alterado no manifest.ssra e o etag, e grava manifest.json + payload/objects no formato do launcher:
 manifest.ssra e etag inteiros; volumes (190–300 MB) só pelos trechos que mudam ("ranges").
-Regras confirmadas nos testes A–D: ver NOTAS.md.
+Regras confirmadas nos testes A–D: ver AGENTS.md.
 """
 import hashlib
 import json
