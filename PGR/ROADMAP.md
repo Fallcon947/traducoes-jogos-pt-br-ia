@@ -2,12 +2,12 @@
 
 Etapas em ordem de prioridade. Comandos e detalhes em `AGENTS.md`; regras de estilo em `TRANSLATION_GUIDE.md`.
 
-O roadmap tem duas partes:
+O roadmap tem duas partes, numeradas em sequência:
 
-- **Tarefas contínuas:** se repetem a cada atualização do jogo ou a cada revisão e nunca "acabam".
-- **Tarefas completáveis:** têm fim. Cada item feito recebe ✅; os que estão em andamento, 🔄.
+- **Tarefas contínuas (1 a 4):** se repetem a cada atualização do jogo ou a cada revisão e nunca "acabam".
+- **Tarefas completáveis (5 a 9):** têm fim; as concluídas vêm primeiro.
 
-Os números das etapas (0 a 8) são fixos, porque outros arquivos se referem a eles.
+Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado.
 
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
@@ -67,41 +67,48 @@ A revisão por contexto custa mais por item que a tradução, porque cada item v
 
 # Tarefas contínuas
 
-## 0. Acompanhar o jogo (sempre que houver atualização) — [pouco]
+## 1. Acompanhar o jogo (sempre que houver atualização) — [pouco]
 
 O PGR recebe atualizações de recursos sem mudar a versão (4.9.1). Quando o launcher acusar "Índice de recursos diferente":
 
 1. `extrair_textos.py "<jogo>/PGR_Data/StreamingAssets" extracao --todos` (lê os originais do backup do launcher onde o jogo está traduzido). **[mínimo]**
 2. `atualizar.py "<jogo>"` (diagnóstico) e depois `--gravar`. O script renova o EN, marca como pendente o que mudou, acrescenta textos novos e move para o arquivo certo as cenas cujo capítulo mudou de número ou de nome. **[mínimo]**
 3. Traduzir o que ficou pendente (`lotes.py resumo`). Costuma ser **[pouco]**; um evento grande novo pode chegar a **[médio]**.
-4. `aplicar.py --gravar`, atualizar o hash no launcher e recompilar. **[mínimo]**
+4. Publicar (etapa 4).
 
 Última vez: ✅ dezembro de 2026 (Time Trace). Foram 3 cenas novas, 1 capítulo renumerado (044 → 045) e 1 evento renomeado.
 
-## 3. QA contínuo — [mínimo] por etapa
+## 2. QA contínuo — [mínimo] por etapa
 
 O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 
-- **Tradução por lotes (etapas 0, 5 e 7):** `qa.py --lote L####` antes de `lotes.py importar`. Isso já faz parte do fluxo da seção 9 do `TRANSLATION_GUIDE.md`.
-- **Revisão por contexto (etapa 4):** depois de importar cada bloco, rode `qa.py "historia/<grupo>/"` (prefixo em `textos/`) e corrija o que o QA apontar nas falas alteradas. A revisão também corrige o glossário, as variantes e o Comandante com gênero nas falas que lê.
-- **Correções em massa (etapa 2):** `qa.py` nos arquivos alterados.
-- **Antes de cada teste no jogo (etapa 1):** `qa.py` em todo `textos/`, corrigindo pelo menos **tags e placeholders**, que podem quebrar a exibição ou travar uma tela. **[pouco]**
+- **Tradução por lotes (etapas 1 e 9):** `qa.py --lote L####` antes de `lotes.py importar`. Isso já faz parte do fluxo da seção 9 do `TRANSLATION_GUIDE.md`.
+- **Revisão por contexto (etapa 8):** depois de importar cada bloco, rode `qa.py "historia/<grupo>/"` (prefixo em `textos/`) e corrija o que o QA apontar nas falas alteradas. A revisão também corrige o glossário, as variantes e o Comandante com gênero nas falas que lê.
+- **Correções em massa (como as da etapa 5):** `qa.py` nos arquivos alterados.
+- **Antes de cada teste no jogo (etapa 3):** `qa.py` em todo `textos/`, corrigindo pelo menos **tags e placeholders**, que podem quebrar a exibição ou travar uma tela. **[pouco]**
 - Falso positivo conhecido: falas narradas entre `< >` (ex.: cap. 28 Polaris Bond) aparecem como "tags", mas são texto.
 
-## 1. Testar no jogo (usuário) — [mínimo]
+Última vez: ✅ dezembro de 2026, antes da v1.1 (acentos corrompidos, inglês misturado e marcas de enchimento corrigidos nos textos novos).
+
+## 3. Testar no jogo (usuário) — [mínimo]
 
 - Aplicar com o launcher e conferir:
-  - login sem travar;
-  - uma cena da história principal e uma de afinidade;
-  - menus e telas (equipamento, missões);
-  - descrição de item;
-  - um vídeo com legenda.
+  - ⬜ login sem travar;
+  - ⬜ uma cena da história principal e uma de afinidade;
+  - ⬜ menus e telas (equipamento, missões);
+  - ⬜ descrição de item;
+  - ⬜ um vídeo com legenda.
 - Se travar, ver o log em `%USERPROFILE%\AppData\LocalLow\kurogame\PGR\log\`.
 
-## 8. Publicar cada revisão — [mínimo]
+Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A conferência dentro do jogo ainda não foi relatada.
 
-- `aplicar.py --gravar`, `ManifestSha256` de `Jogos.PGR` em `../launcher/src/TraducoesPTBR.cs`, recompilar, `README.md`.
+## 4. Publicar cada revisão — [mínimo]
+
+- `aplicar.py --gravar`, `ManifestSha256` de `Jogos.PGR` em `../launcher/src/TraducoesPTBR.cs`, recompilar, registrar a mudança no `README.md`.
+- `python ../launcher/release.py pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - Teste no jogo pelo usuário antes de publicar. `Atualizacoes.VersaoAtual` só muda em release oficial.
+
+Última vez: ✅ v1.1 (dezembro de 2026, 97,7% dos textos), com o launcher v1.1.
 
 ---
 
@@ -109,18 +116,19 @@ O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 
 ## Já concluídas
 
-- ✅ Adaptação do pacote à atualização de dezembro de 2026 (etapa 0) e `mover_cenas` em `atualizar.py`.
-- ✅ Detecção automática da pasta do jogo no launcher. A busca passa por:
-  - Steam e `libraryfolders.vdf`;
-  - registro de desinstalação;
-  - MuiCache e firewall;
-  - pastas comuns.
-- ✅ Etapa 6 (decisões de estilo).
-- ✅ Etapa 2 (correções em massa).
-- ✅ Etapa 4, bloco 1 da história principal (capítulos 00 a 12), com resumos.
-- ✅ Etapa 5 (pendências pequenas) e etapa 7.1 (tutoriais).
+- ✅ Etapa 5 (correções em massa).
+- ✅ Etapa 6 (decisões de estilo), menos as pendências anotadas nela.
+- ✅ Etapa 7 (pendências pequenas): história, interface e telas sem pendências.
+- ✅ Etapa 8, bloco 1 da história principal (capítulos 00 a 12), com resumos.
+- ✅ Etapa 9.1 (tutoriais) e parte das habilidades e guias de personagem (v1.1).
+- ✅ Adaptação do pacote à atualização de dezembro de 2026 (etapa 1) e `mover_cenas` em `atualizar.py`.
+- ✅ Launcher multijogo com detecção automática da pasta do jogo (Steam e `libraryfolders.vdf`, registro de desinstalação, MuiCache e firewall, pastas comuns).
+- ✅ Pacote baixado pelo launcher a partir de um catálogo assinado no GitHub (launcher v1.0).
+- ✅ Restauração que não trava quando o jogo atualiza um arquivo (launcher v1.1) e reaplicação por cima de arquivos atualizados (launcher v1.2).
+- ✅ QA de integridade em `../common/integridade.py` (acento corrompido, inglês misturado, marcas duplicadas e de enchimento) e sugestão automática de acentos (`lotes.py revisar --sugerir`).
+- ✅ Mapa do progresso (`STATUS.md`, `lotes.py estado`).
 
-## 2. Correções em massa já conhecidas — ✅ concluída
+## 5. Correções em massa já conhecidas — ✅ concluída
 
 Feitas por script, com a IA conferindo só uma amostra:
 
@@ -128,16 +136,21 @@ Feitas por script, com a IA conferindo só uma amostra:
 - ✅ Nomes próprios traduzidos na narração (Troiano, Berço, Discórdia, Ofélia e outros) voltaram ao original; "Sapo" (Froggie) e "José" (Jos) corrigidos em `modos/statussyncfight.json`.
 - ✅ Verbo no singular com "o Vírus Punishing" (exceto quando há outro sujeito coordenado com "e").
 - ✅ Yui (F) na tabela `FIXOS` de `varredura.py`; varredura refeita.
+- ✅ Acentos corrompidos ("??", "?-lo", " ? " no lugar de "à"/"—") e marcas de cor de enchimento nos textos novos (dezembro de 2026).
 
 ## 6. Decisões de estilo (usuário) — ✅ concluída
 
 - ✅ "o Escolhido" (título do Comandante no evento Begin Anew) fica como está.
 - ✅ "The Merciful One" é sempre "o Misericordioso" (título no masculino; o pronome de Ishmael continua "ela"). Aplicado em todas as ocorrências.
 - Pendentes (anotados nos resumos):
-  - "Iron Maiden" está traduzido como "Donzela de Ferro" nas falas e no rótulo; falta decidir se fica em inglês, como os outros nomes próprios. **[mínimo]**
-  - Títulos compostos com nome ("Capitão Gunnar") foram mantidos traduzidos.
+  - ⬜ "Iron Maiden" está traduzido como "Donzela de Ferro" nas falas e no rótulo; falta decidir se fica em inglês, como os outros nomes próprios. **[mínimo]**
+  - ⬜ Títulos compostos com nome ("Capitão Gunnar") foram mantidos traduzidos; falta confirmar.
 
-## 4. Revisão por contexto da história, por capítulo — 🔄 em andamento, [muito alto] no total
+## 7. Pendências pequenas — ✅ concluída
+
+História, interface e telas sem pendências (dezembro de 2026). Novas pendências dessas áreas, depois de uma atualização do jogo, entram pela etapa 1.
+
+## 8. Revisão por contexto da história, por capítulo — 🔄 em andamento, [muito alto] no total
 
 Revisar capítulo por capítulo, na ordem da história, para ter o contexto contínuo: quem fala, quem é o Comandante na cena, a quem se refere cada frase.
 
@@ -149,39 +162,40 @@ Revisar capítulo por capítulo, na ordem da história, para ter o contexto cont
   - notas de tradução.
 
   Leia os resumos dos capítulos anteriores antes de começar um bloco.
+- ⬜ Revisar as 3.275 correções de agentes em `contexto/por_linha_parcial/` (a–f) e importá-las com `lotes.py importar-por-linha`. **[alto]**
 - Ordem sugerida (um agente por bloco de capítulos):
 
 | Bloco | Sinalizados | Sugestões | Consumo | Estado |
 |---|---:|---:|---|---|
 | 01 História principal (dividida abaixo) | 808 | 856 | muito alto | 🔄 bloco 1 de 12 feito |
-| Afinidade | 544 | 718 | muito alto | |
-| 12 Eventos festivos | 448 | 492 | muito alto | |
-| 03 Floating Record | 429 | 427 | muito alto | |
-| 11 Eventos | 347 | 425 | muito alto | |
-| 07 Interlúdios | 105 | 0 | médio | |
-| 17 Multiversal Chronicles | 83 | 40 | médio | |
-| Demais grupos (oculta, extras, colaborações, outros) | 256 | 314 | muito alto | |
+| Afinidade | 544 | 718 | muito alto | ⬜ |
+| 12 Eventos festivos | 448 | 492 | muito alto | ⬜ |
+| 03 Floating Record | 429 | 427 | muito alto | ⬜ |
+| 11 Eventos | 347 | 425 | muito alto | ⬜ |
+| 07 Interlúdios | 105 | 0 | médio | ⬜ |
+| 17 Multiversal Chronicles | 83 | 40 | médio | ⬜ |
+| Demais grupos (oculta, extras, colaborações, outros) | 256 | 314 | muito alto | ⬜ |
 
 Os grupos **muito alto** devem ser divididos em blocos de capítulos, como a história principal abaixo.
 
-### 4.1 História principal, por capítulo
+### 8.1 História principal, por capítulo
 
 Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem da história; um agente por bloco, um capítulo por vez.
 
 | Bloco | Capítulos | Sinalizados | Sugestões | Consumo | Estado |
 |---|---|---:|---:|---|---|
 | 1 | 00 Prologue a 12 Kowloong Metropolis | 23 | 12 | pouco | ✅ 24 falas corrigidas; resumos em `contexto/resumos/01 Historia principal/` |
-| 2 | 13 Fake Ascension a 16 Evernight Beat | 58 | 105 | médio | |
-| 3 | 17 The Surviving Lucem a 21 Spiral of Chronos | 40 | 23 | pouco | |
-| 4 | 22 Renaissance du Fantastique a 24 Chaos Unsnarled | 80 | 90 | médio | |
-| 5 | 25 Everglowing Justice a 28 Polaris Bond | 93 | 16 | médio | |
-| 6 | 29 Source Beacon a 31 Shaper's Ripples | 86 | 56 | médio | |
-| 7 | 32 To the Galaxies a 34 Dream till the Timeless End | 88 | 84 | médio | |
-| 8 | 35 Echoes Adrift a 38 Sightline Breach | 84 | 70 | médio | |
-| 9 | 39 Withering Crown a 41 Homecoming Voyage | 113 | 100 | alto | |
-| 10 | 42 Steering By Light | 48 | 87 | médio | |
-| 11 | 43 Anchored in Faith | 49 | 125 | médio | |
-| 12 | 44 A Comet's Afterglow | 46 | 88 | médio | |
+| 2 | 13 Fake Ascension a 16 Evernight Beat | 58 | 105 | médio | ⬜ |
+| 3 | 17 The Surviving Lucem a 21 Spiral of Chronos | 40 | 23 | pouco | ⬜ |
+| 4 | 22 Renaissance du Fantastique a 24 Chaos Unsnarled | 80 | 90 | médio | ⬜ |
+| 5 | 25 Everglowing Justice a 28 Polaris Bond | 93 | 16 | médio | ⬜ |
+| 6 | 29 Source Beacon a 31 Shaper's Ripples | 86 | 56 | médio | ⬜ |
+| 7 | 32 To the Galaxies a 34 Dream till the Timeless End | 88 | 84 | médio | ⬜ |
+| 8 | 35 Echoes Adrift a 38 Sightline Breach | 84 | 70 | médio | ⬜ |
+| 9 | 39 Withering Crown a 41 Homecoming Voyage | 113 | 100 | alto | ⬜ |
+| 10 | 42 Steering By Light | 48 | 87 | médio | ⬜ |
+| 11 | 43 Anchored in Faith | 49 | 125 | médio | ⬜ |
+| 12 | 44 A Comet's Afterglow | 46 | 88 | médio | ⬜ |
 
 - Comando de cada capítulo: `python extrator/revisar.py capitulo "historia/01 Historia principal/<arquivo>"`. Andamento: `revisar.py capitulos "historia/01"`.
 - Leia o capítulo inteiro (não só os itens sinalizados), escreva o resumo e só então corrija. No bloco 1, isso achou erros que a varredura não pegou: Comandante com gênero na narração, "corrupto" por Corrompido, "estrutura" por frame, "força tarefa".
@@ -189,7 +203,7 @@ Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem d
 - Importe ao fim de cada bloco, para que a varredura do bloco seguinte já parta do texto corrigido.
 - Bloco 5: a narração em 2ª pessoa do cap. 28 (Polaris Bond, cenas `moviezx04230*`) trata o Comandante no masculino ("o deixa", "encostado", "muito bom"). Reescreva na forma neutra.
 
-### 4.2 Instruções
+### 8.2 Instruções
 
 - Instruções para os agentes: seção 10 do `TRANSLATION_GUIDE.md`.
 - Ao fim de cada bloco:
@@ -197,11 +211,7 @@ Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem d
   - rode `varredura.py` de novo;
   - confira se os padrões repetidos pedem uma correção em massa. **[pouco]**
 
-## 5. Pendências pequenas — ✅ concluída
-
-História, interface e telas sem pendências (dezembro de 2026). Novas pendências dessas áreas, depois de uma atualização do jogo, entram pela etapa 0.
-
-## 7. Textos ainda em inglês — 🔄 em andamento, [muito alto]
+## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
 Traduzir por lotes, com QA a cada lote (seção 9 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está em [`STATUS.md`](STATUS.md) (`lotes.py estado` atualiza; rode depois de cada importação).
 
