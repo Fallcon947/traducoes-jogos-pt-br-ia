@@ -669,19 +669,29 @@ public static class Installer {
         }
         return Textos.Aplicado(Atual);
     }
+    // Entrada que a tradução registrou sem alterar (original = traduzido) e que o jogo atualizou depois:
+    // não há o que desfazer, e o arquivo atual (do jogo) fica como está.
+    static bool AtualizadoPeloJogo(string root, BackupEntry b) {
+        if (!b.existed || b.ranges != null || b.sha256 != b.patched_sha256) return false;
+        string dst = Safe(root, b.path);
+        return File.Exists(dst) && Hash(dst) != b.sha256;
+    }
     static void RestoreFiles(string root, Journal j, bool protectChanges) {
         CheckJournalRoot(root,j);
         string backupRoot=Path.Combine(root,BackupName);
+        var restaurar = new List<BackupEntry>();
         foreach (var b in j.files) {
+            if (AtualizadoPeloJogo(root, b)) continue;
             if (!BackupOk(backupRoot,b)) throw new Exception("Backup ausente ou alterado: " + b.path);
             string dst=Safe(root,b.path);
             if (protectChanges && File.Exists(dst)) {
                 string actual=Hash(dst);
                 if (actual!=b.patched_sha256 && (!b.existed || actual!=b.sha256)) throw new Exception("O jogo atualizou ou o arquivo mudou após a instalação. O backup foi preservado; não vou sobrescrever: " + b.path);
             }
+            restaurar.Add(b);
         }
         j.complete=false;SaveJournal(root,j);
-        foreach (var b in j.files) RestoreOne(backupRoot,root,b);
+        foreach (var b in restaurar) RestoreOne(backupRoot,root,b);
         string archive=Path.Combine(root,BackupName+"-restaurado-"+DateTime.Now.ToString("yyyyMMdd-HHmmss-fff"));
         Directory.Move(backupRoot,archive);
     }
@@ -691,6 +701,7 @@ public static class Installer {
         CheckJournalRoot(root,j);
         string backupRoot=Path.Combine(root,BackupName);
         foreach (var b in j.files) {
+            if (AtualizadoPeloJogo(root, b)) continue;
             if (!BackupOk(backupRoot,b)) throw new Exception("Backup ausente ou alterado: " + b.path);
             string dst=Safe(root,b.path);
             if (protectChanges && File.Exists(dst)) {
