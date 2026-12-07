@@ -113,10 +113,10 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 | Arquivo | Função | Principais funções |
 |---|---|---|
 | `textos.py` | Biblioteca de `textos/`: leitura, gravação, regras de célula traduzível e categorias | `gravar`, `ler`, `todos`, `entradas`, `cenas`, `celula_alvo`, `traduzivel`, `eh_texto`, `chaves_linhas`, `ler_tabela`, `mapa_cenas` (cena → capítulo), `destino` (container → arquivo) |
-| `lotes.py` | Lotes do que falta traduzir | `resumo`, `novo <qtd> [prefixo]`, `importar L####`, `importar-por-linha <arq>` |
+| `lotes.py` | Lotes do que falta traduzir e de revisão; consulta; mapa do progresso | `resumo`, `estado` (`ESTADO.md` e bloco do `ROADMAP.md`), `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX [--sugerir]`, `ver <prefixo>`, `importar L####` (recusa PT corrompido), `importar-por-linha <arq>` |
 | `memoria.py` | Memória de tradução a partir de `textos/`: exato, modelo com variáveis e "manter original" | `Memoria.sugerir(en)`, `_modelo`, `manter_original`, `nomes_proprios` |
 | `glossario.py` | Gera e carrega o glossário a partir do guia | `gerar`, `carregar`, `termos_em`, `formatar` |
-| `qa.py` | QA automático (tags, glossário, Comandante neutro, tamanho, loop, inglês) → `traducao/qa.json` | `verificar(en, pt)`; uso: `qa.py [prefixo]` ou `qa.py --lote L####` |
+| `qa.py` | QA automático (tags, glossário, Comandante neutro, tamanho, loop, inglês; acento corrompido, inglês misturado e marcas duplicadas por `../common/integridade.py`) → `traducao/qa.json`; avisa de arquivos soltos | `verificar(en, pt)`; uso: `qa.py [prefixo]` ou `qa.py --lote L####` |
 
 **Pacote**
 
@@ -140,7 +140,9 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
    - Use um modelo forte para falas da história e um menor para erros, rótulos e itens.
    - Nunca mande textos para serviços externos de tradução (privacidade).
    - Correções de falas específicas (revisão por contexto): `python extrator/lotes.py importar-por-linha <arquivo>`.
+   - Depois de importar: `python extrator/lotes.py estado` regrava `ESTADO.md` (mapa do que falta, por arquivo e por tabela) e o bloco "Progresso" do `ROADMAP.md`.
    - Os scripts imprimem só contagens e gravam os detalhes em arquivo; leia o arquivo filtrando o que precisa.
+   - Não crie scripts nem listas temporárias no repositório: consulte com `lotes.py ver` e corrija com `lotes.py revisar` (veja `../AGENTS.md`, "use as ferramentas").
 2. `python extrator/qa.py` (ou com um prefixo) e revise `traducao/qa.json`.
 3. `python extrator/aplicar.py "<pasta do jogo>"` (simulação) e depois `--gravar`. Só os bundles que mudaram são remontados; a primeira vez (ou `--tudo`) leva uns 30 min: rode em segundo plano.
 4. O launcher confere o SHA-256 do `manifest.json` com um valor fixo no código. Atualize `ManifestSha256` em `Jogos.PGR` (`../launcher/src/TraducoesPTBR.cs`) e recompile (veja `../AGENTS.md`):
@@ -163,7 +165,7 @@ Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/Streami
 
 ## Estado atual (v1.0, jogo 4.9.1)
 
-- `textos/`: 752.363 textos traduzidos (células de tabela e textos de telas); 30.961 ainda em inglês (`lotes.py resumo`), quase todos descrições de habilidades, tutoriais, dicas de combate, conteúdos de funções, lore de itens e arquivos de personagens (~760 mil palavras). A história está toda traduzida, menos 2 textos legais do servidor JP.
+- `textos/`: 765.499 textos traduzidos (97,7%); 17.835 ainda em inglês, em 4 arquivos: descrições de habilidades, dicas de combate, itens e arquivos de personagens. O mapa por arquivo e por tabela está em `ESTADO.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
 - Revisão por contexto **em andamento** (`ROADMAP.md`, etapa 4): história principal, capítulos 00 a 12, revisada e importada; os resumos dos capítulos ficam em `contexto/resumos/` e devem ser lidos antes de revisar os seguintes. `varredura.py` ainda sinaliza cerca de 3 mil falas nos outros capítulos. Há 3.275 correções feitas por agentes em `contexto/por_linha_parcial/` (a–f), ainda não revisadas; depois de revisar, importe com `lotes.py importar-por-linha`. As correções em massa (nomes próprios e rótulos traduzidos por engano, verbo com "o Vírus Punishing", Yui F) já foram aplicadas.
 - Ainda não testado no jogo.
 - Decisões de estilo: "o Escolhido" (título do Comandante) fica assim; "The Merciful One" é sempre "o Misericordioso".

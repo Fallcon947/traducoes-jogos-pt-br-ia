@@ -10,6 +10,8 @@ quando o segundo jogo precisa dela. Até lá, ela fica no jogo onde nasceu.
 | `ambiente.py`: `pasta(variavel, argumento)` e leitura do `.env` da raiz (configuração local, fora do git) | CZN (`extrator/config_jogo.py`) |
 | `traducao.py`: `ler` e `registrar_jogo` (`traducao.json`: versão da tradução e última versão do jogo traduzida) | PGR (`extrator/aplicar.py`) e CZN (`extrator/montar.py`, via `config_jogo.traducao()`) |
 | `glossario.py`: `carregar`, `compilar`, `termos_em`, `formatar` (formato do `glossario.json`) | PGR (`PGR/extrator/glossario.py` gera o JSON do guia e usa o resto daqui) e CZN (`lotes.py`, `qa.py`) |
+| `integridade.py`: `corrompido` (acento trocado por `?`, mojibake, controle), `verificar` (mais inglês misturado, `acento?`, marcas duplicadas e de enchimento), `sugerir_acentos` e `preencher_sugestoes` (`revisar --sugerir`), `ler_pt` e `recusar_corrompidos` (leitura e trava do `_pt.json` no `importar`), `avisar_soltos` (arquivos fora do git na pasta do jogo) | `lotes.py` e `qa.py` dos dois jogos (pelo `sys.path`, acrescentado no fim para não encobrir os módulos do jogo) |
+| `estado.py`: `gerar` (grava `<Jogo>/ESTADO.md` com o mapa por arquivo, ✅ 🔄 ⬜ e %, e atualiza o bloco "Progresso" do `ROADMAP.md` entre os marcadores `<!-- estado:... -->`) | `lotes.py estado` dos dois jogos |
 
 Como os módulos dos jogos têm o mesmo nome, carregue pelo caminho (`importlib.util.spec_from_file_location`),
 como em `PGR/extrator/glossario.py` e `ChaosZeroNightmare/extrator/lotes.py`.

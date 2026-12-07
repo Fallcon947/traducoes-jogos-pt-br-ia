@@ -8,7 +8,7 @@
     "-8295086606261765072": {"m_Text": ["Cancel", "Cancelar"]},
     "-7936401459244167897": {"m_Text": ["Cancel", "Cancelar"]},
     "-7481887548519503117": {"m_Text": ["Affix", "Afixo"]},
-    "-6875107746345029337": {"m_Text": ["Placeholder text", null]},
+    "-6875107746345029337": {"m_Text": ["Placeholder text", "Placeholder text"]},
     "-4620345440802135922": {"m_Text": ["Current", "Atual"]},
     "-4412262054240473153": {"m_Text": ["Stationed characters cannot be deployed in this stage", "Personagens estacionados não podem ser implantados neste estágio"]},
     "-4061272016394135298": {"m_Text": ["Save", "Salvar"]},
@@ -20,6 +20,6 @@
     "7321806344414048027": {"m_Text": ["Current", "Atual"]},
     "7664846889017809042": {"m_Text": ["Affix", "Afixo"]},
     "8159619265368868680": {"m_Text": ["Skill", "Habilidade"]},
-    "8629727465150129675": {"m_Text": ["Placeholder text", null]}
+    "8629727465150129675": {"m_Text": ["Placeholder text", "Placeholder text"]}
   }
 }

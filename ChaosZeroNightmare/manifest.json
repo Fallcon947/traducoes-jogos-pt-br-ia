@@ -1,0 +1,49 @@
+{
+ "indexes": [],
+ "files": [
+  {
+   "path": "bin/appdata/cznlive/gameres/manifest.ssra",
+   "source": "bin/appdata/cznlive/gameres/manifest.ssra",
+   "baseline_sha256": "fda09b1cea121ff764de53d11ec3f754402db2ed83679528ee24e83d291eb34c",
+   "original_sha256": "fda09b1cea121ff764de53d11ec3f754402db2ed83679528ee24e83d291eb34c",
+   "patched_sha256": "66b0709444d83e98740db77ce1726f0331ceeab0c49cf2d9f9230fbb9bf7de08",
+   "blob": "objects/66b0709444d83e98740db77ce1726f0331ceeab0c49cf2d9f9230fbb9bf7de08.ssra",
+   "size": 8169986
+  },
+  {
+   "path": "bin/appdata/cznlive/gameres/manifest.ssra.etag",
+   "source": "bin/appdata/cznlive/gameres/manifest.ssra.etag",
+   "baseline_sha256": "083c2eb636047b18b1307abd641eed56e624734eb10e0427fa46a70d3f4ac511",
+   "original_sha256": "083c2eb636047b18b1307abd641eed56e624734eb10e0427fa46a70d3f4ac511",
+   "patched_sha256": "2ed74c656885fdc6caeff21b7a29416b40f9f742e8a9eba4df37374a9eb6c676",
+   "blob": "objects/2ed74c656885fdc6caeff21b7a29416b40f9f742e8a9eba4df37374a9eb6c676.etag",
+   "size": 182
+  },
+  {
+   "path": "bin/appdata/cznlive/gameres/chunks/lang_en_b03_0.ssrc",
+   "source": "bin/appdata/cznlive/gameres/chunks/lang_en_b03_0.ssrc",
+   "baseline_sha256": "459e3083391d3331b1ae541e067e7e4c4c67e1d4cdd156979e044b8ef4a25e2a",
+   "original_sha256": "459e3083391d3331b1ae541e067e7e4c4c67e1d4cdd156979e044b8ef4a25e2a",
+   "patched_sha256": "55e145ec4caf526ad5ff93c885f507915ade0d53231a151cdc26ca848ea36d2c",
+   "blob": null,
+   "size": 16667264,
+   "ranges": [
+    {
+     "offset": 440128,
+     "size": 16227112,
+     "blob": "objects/b3b11464a7c277e94938a75d2bef5a5e2d121569a07e39b9772a83e660799195.bin",
+     "original_sha256": "b0ffe50fe085f005f89d061dc93bd8e2cad8f54ae80d91e94125024ee0a2bced",
+     "patched_sha256": "b3b11464a7c277e94938a75d2bef5a5e2d121569a07e39b9772a83e660799195"
+    },
+    {
+     "offset": 16667256,
+     "size": 8,
+     "blob": "objects/3766237e7626dc0b920914880b41375b3b50b24f8a6a1d62d15c4fbb77a0a244.bin",
+     "original_sha256": "af76e0544a7ab89e5f074fd290b501236a0590f025c5e000ac5f235a0c8448de",
+     "patched_sha256": "3766237e7626dc0b920914880b41375b3b50b24f8a6a1d62d15c4fbb77a0a244"
+    }
+   ]
+  }
+ ],
+ "previous_files": []
+}

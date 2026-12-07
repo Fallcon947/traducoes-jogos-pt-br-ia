@@ -1157,6 +1157,18 @@
   "maiusculas": true
  },
  {
+  "termo": "Faint Memory",
+  "traducao": "Memória Esmaecida",
+  "categoria": "sistema",
+  "genero": "f",
+  "notas": "pontos dos Dados Salvos (lost_data); plural Memórias Esmaecidas. Não é o Desmaio do combate",
+  "variantes": [
+   "Memória de Desmaio"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
   "termo": "Focus",
   "traducao": "Foco",
   "categoria": "combate",

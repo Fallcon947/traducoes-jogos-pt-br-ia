@@ -2349,7 +2349,7 @@
     "189": {"_tipo": "302", "Params[1]": ["Liv and Lee still joined me, though the squad captain was another Construct.", "Liv e Lee ainda se juntaram a mim, embora o capitão do esquadrão fosse outro Constructo."]},
     "190": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Who's that?", "Quem é esse?"]},
     "191": {"_tipo": "302", "Params[1]": ["...Have you heard of Emma Copperfield?", "... Já ouviu falar de Emma Copperfield?"]},
-    "194": {"_tipo": "109", "Params[1]": ["<size=80>Emma Copperfield</size>", null]},
+    "194": {"_tipo": "109", "Params[1]": ["<size=80>Emma Copperfield</size>", "<size=80>Emma Copperfield</size>"]},
     "196": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I have. She's the Copperfield's heiress. We saw records of her childhood when we fought that butler mechanoid guarding the Copperfield Estate, right?", "Eu já. Ela é herdeira do Copperfield. Vimos registros da infância dela quando lutamos contra o mordomo mecanóide protegendo a propriedade Copperfield, certo?"]},
     "197": {"_tipo": "302", "Params[1]": ["Yeah, that's her.", "Sim, é ela."]},
     "198": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Why did you choose her?", "Por que você a escolheu?"]},

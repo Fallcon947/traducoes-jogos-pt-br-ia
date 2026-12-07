@@ -1,7 +1,7 @@
 {
   "prefab:resource/matrix/01a130754bc00213.uab": {
     "_nome": "assets/product/ui/prefab/uimusicgame/uiarrangementgame/uiarrangementgamemain.prefab",
-    "-8483724107217062028": {"m_Text": ["Configuration text", null]},
+    "-8483724107217062028": {"m_Text": ["Configuration text", "Configuration text"]},
     "-8457465279412137296": {"m_Text": ["Next", "Próximo"]},
     "-7403951178232904100": {"m_Text": ["Main", "Principal"]},
     "-6958277485410825287": {"m_Text": ["Previous", "Anterior"]},
@@ -33,7 +33,7 @@
     "3952291122097485793": {"m_Text": ["Back", "Voltar"]},
     "5267051955111882208": {"m_Text": ["Main", "Principal"]},
     "5429507500349921315": {"m_Text": ["Main", "Principal"]},
-    "5541815268650501899": {"m_Text": ["Configuration text", null]},
+    "5541815268650501899": {"m_Text": ["Configuration text", "Configuration text"]},
     "5962330727082960922": {"m_Text": ["Back", "Voltar"]},
     "6198454285742945070": {"m_Text": ["Back", "Voltar"]},
     "6512377920464439190": {"m_Text": ["Confirm", "Confirmar"]},

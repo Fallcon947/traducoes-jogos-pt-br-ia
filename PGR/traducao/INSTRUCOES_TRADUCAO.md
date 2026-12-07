@@ -14,6 +14,8 @@ Leia:
 - Rode tudo a partir da raiz do projeto.
 - Não rode o jogo, não leia a memória dele e não use serviços externos de tradução.
 - Só crie ou edite os arquivos `traducao/lotes/L####_pt.json` dos seus lotes. Não edite `textos/` à mão enquanto houver lotes abertos.
+- Não crie scripts nem listas no repositório: `lotes.py` (`novo`, `revisar`, `ver`, `importar`) e `qa.py` cobrem o fluxo (veja `../AGENTS.md`, "use as ferramentas").
+- Grave o `_pt.json` com a ferramenta de escrita de arquivos, nunca pelo terminal (argumento, pipe, `echo`): o PowerShell troca acentos por `?`. O `importar` recusa lotes com texto corrompido.
 
 ## Fluxo (repita até cobrir sua parte)
 
@@ -27,6 +29,11 @@ Leia:
 3. Rode o QA do lote: `python extrator/qa.py --lote L0001`. Ele grava `traducao/qa.json` e imprime contagens. Leia só as linhas sinalizadas e corrija o que for erro de verdade.
 4. Importe o lote para `textos/`: `python extrator/lotes.py importar L0001`.
 5. Repita. `python extrator/lotes.py resumo` mostra quanto falta em cada pasta.
+6. Ao terminar a sessão, `python extrator/lotes.py estado` atualiza o `ESTADO.md` (o que falta, por arquivo e por tabela) e o bloco "Progresso" do `ROADMAP.md`.
+
+Marcas: o PT leva as mesmas marcas do EN, em volta dos termos equivalentes. Não acrescente marcas vazias nem soltas depois do ponto final para igualar a contagem (o QA acusa `marcas:enchimento`); reestruture a frase.
+
+Para corrigir textos já traduzidos: `python extrator/qa.py`, depois `python extrator/lotes.py revisar 100 --qa <tipo>` (ex.: `acento`, `misto`) ou `revisar 100 <prefixo> --busca REGEX` (para acentos, acrescente `--sugerir`). O lote mostra o EN e o PT atual; grave no `_pt.json` só os ids que mudam e siga os passos 3 e 4. Para só consultar: `python extrator/lotes.py ver <prefixo> --busca REGEX`.
 
 ## Regras de tradução
 

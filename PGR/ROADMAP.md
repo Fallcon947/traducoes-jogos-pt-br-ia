@@ -9,6 +9,46 @@ O roadmap tem duas partes:
 
 Os números das etapas (0 a 8) são fixos, porque outros arquivos se referem a eles.
 
+<!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
+## Progresso
+
+Atualizado em 2026-12-06 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`ESTADO.md`](ESTADO.md).
+
+**97,7% traduzido**: 765.499 de 783.334 textos (17.835 pendentes). Arquivos: 1259 de 1263 completos; faltam 4 (4 🔄 parciais e 0 ⬜ não iniciados).
+
+| Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
+|---|---:|---:|---:|---:|---:|
+| arquivo | 100,0% | 9.049 / 9.049 | 0 | 1 / 0 / 0 | 0 |
+| combate | 73,9% | 16.654 / 22.542 | 5.888 | 0 / 1 / 0 | 1 |
+| historia/01 Historia principal | 100,0% | 147.231 / 147.231 | 0 | 45 / 0 / 0 | 0 |
+| historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
+| historia/03 Floating Record | 100,0% | 68.678 / 68.678 | 0 | 17 / 0 / 0 | 0 |
+| historia/04 Arcade Anima | 100,0% | 5.878 / 5.878 | 0 | 6 / 0 / 0 | 0 |
+| historia/05 Historia extra | 100,0% | 11.453 / 11.453 | 0 | 6 / 0 / 0 | 0 |
+| historia/06 Extra oculta | 100,0% | 4.736 / 4.736 | 0 | 5 / 0 / 0 | 0 |
+| historia/07 Interludios | 100,0% | 17.705 / 17.705 | 0 | 31 / 0 / 0 | 0 |
+| historia/09 Golden Vortex | 100,0% | 1.441 / 1.441 | 0 | 4 / 0 / 0 | 0 |
+| historia/10 Border Pact | 100,0% | 1.712 / 1.712 | 0 | 8 / 0 / 0 | 0 |
+| historia/11 Eventos | 100,0% | 29.859 / 29.859 | 0 | 36 / 0 / 0 | 0 |
+| historia/12 Eventos festivos | 100,0% | 34.528 / 34.528 | 0 | 34 / 0 / 0 | 0 |
+| historia/13 Adaptation Fitting | 100,0% | 715 / 715 | 0 | 2 / 0 / 0 | 0 |
+| historia/14 Colaboracoes | 100,0% | 7.232 / 7.232 | 0 | 4 / 0 / 0 | 0 |
+| historia/15 Interpretacao alternativa | 100,0% | 3.949 / 3.949 | 0 | 4 / 0 / 0 | 0 |
+| historia/16 Palette Clash | 100,0% | 1.885 / 1.885 | 0 | 5 / 0 / 0 | 0 |
+| historia/17 Multiversal Chronicles | 100,0% | 16.191 / 16.191 | 0 | 2 / 0 / 0 | 0 |
+| historia/Afinidade | 100,0% | 56.554 / 56.554 | 0 | 135 / 0 / 0 | 0 |
+| historia/Outras | 100,0% | 4.072 / 4.072 | 0 | 16 / 0 / 0 | 0 |
+| historia/Sem capitulo | 100,0% | 3.762 / 3.762 | 0 | 8 / 0 / 0 | 0 |
+| historia/resumos.json | 100,0% | 4.541 / 4.541 | 0 | 1 / 0 / 0 | 0 |
+| interface | 100,0% | 13.708 / 13.708 | 0 | 7 / 0 / 0 | 0 |
+| interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
+| itens | 90,4% | 24.583 / 27.207 | 2.624 | 10 / 1 / 0 | 1 |
+| missoes | 100,0% | 80.764 / 80.764 | 0 | 8 / 0 / 0 | 0 |
+| modos | 100,0% | 22.413 / 22.413 | 0 | 32 / 0 / 0 | 0 |
+| personagens | 89,5% | 79.270 / 88.593 | 9.323 | 8 / 2 / 0 | 2 |
+| tutoriais | 100,0% | 41.763 / 41.763 | 0 | 3 / 0 / 0 | 0 |
+<!-- estado:fim -->
+
 ## Consumo de tokens
 
 Cada etapa tem uma etiqueta com o consumo estimado de tokens de IA:
@@ -78,6 +118,7 @@ O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 - ✅ Etapa 6 (decisões de estilo).
 - ✅ Etapa 2 (correções em massa).
 - ✅ Etapa 4, bloco 1 da história principal (capítulos 00 a 12), com resumos.
+- ✅ Etapa 5 (pendências pequenas) e etapa 7.1 (tutoriais).
 
 ## 2. Correções em massa já conhecidas — ✅ concluída
 
@@ -156,19 +197,16 @@ Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem d
   - rode `varredura.py` de novo;
   - confira se os padrões repetidos pedem uma correção em massa. **[pouco]**
 
-## 5. Pendências pequenas — [médio]
+## 5. Pendências pequenas — ✅ concluída
 
-- Por lotes (`lotes.py novo 120 <pasta>`):
-  - história (69) **[pouco]**;
-  - interface (11) **[mínimo]**;
-  - telas (398) **[médio]**: textos curtos; muitos são marcadores que ficam em inglês.
-- A memória marca nomes e onomatopeias como "manter".
+História, interface e telas sem pendências (dezembro de 2026). Novas pendências dessas áreas, depois de uma atualização do jogo, entram pela etapa 0.
 
-## 7. Textos ainda em inglês (~760 mil palavras) — [muito alto]
+## 7. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-Traduzir por lotes, com QA a cada lote (`traducao/INSTRUCOES_TRADUCAO.md`), do mais visível ao menos visível. É a etapa mais cara: divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos.
+Traduzir por lotes, com QA a cada lote (`traducao/INSTRUCOES_TRADUCAO.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está em [`ESTADO.md`](ESTADO.md) (`lotes.py estado` atualiza; rode depois de cada importação).
 
-1. Tutoriais e dicas de combate (`tutoriais/`, 12.151). **[muito alto]**
-2. Habilidades dos personagens (`personagens/`, 9.783). **[muito alto]**: textos longos e cheios de tags.
-3. Itens (`itens/`, 2.624). **[alto]**
-4. Lore e arquivos dos personagens. **[muito alto]**: os textos mais longos do jogo.
+1. ✅ Tutoriais (`tutoriais/`).
+2. 🔄 Dicas de combate (`combate/fight.json`, tabela `fighttips`: 5.888 pendentes). **[muito alto]**
+3. 🔄 Habilidades dos personagens (`personagens/character.json`: 7.831 pendentes, quase todas em `characterskillupgradedetail` e `enhanceskillupgradedes`). **[muito alto]**: textos longos e cheios de tags.
+4. 🔄 Arquivos dos personagens (`personagens/trust.json`: 1.492 pendentes, em `characterstrangenews` e `characterinformation`). **[alto]**: textos longos.
+5. 🔄 Itens (`itens/item.json`: 2.624 pendentes). **[alto]**

@@ -153,11 +153,25 @@ Comandos a partir de `ChaosZeroNightmare/`, com o Python do projeto (`python`, 3
 1. `python extrator/lotes.py resumo`: traduzidos e pendentes por pasta (`--arquivos` detalha por arquivo).
 2. `python extrator/lotes.py novo 300 [prefixo]`: próximo lote. Sem prefixo, segue a prioridade:
    interface (`ui_*` primeiro), história principal, outras histórias, cenas, tabelas.
-   Traduza para `traducao/lotes/L0001_pt.json` = `{id: PT}`.
+   Traduza para `traducao/lotes/L0001_pt.json` = `{id: PT}`, gravado com a ferramenta de escrita de arquivos
+   (nunca pelo terminal: o PowerShell troca acentos por `?`).
 3. `python extrator/qa.py --lote L0001`: revise o que for sinalizado (`traducao/qa.json`).
-4. `python extrator/lotes.py importar L0001`: grava o PT em `textos/`.
-5. `python extrator/qa.py`: auditoria geral e espaço do `text.db`.
-6. `python extrator/montar.py "<pasta do jogo>"`: gera o pacote; atualize o SHA no launcher e recompile.
+4. `python extrator/lotes.py importar L0001`: grava o PT em `textos/`. Recusa o lote se algum PT vier corrompido.
+5. `python extrator/qa.py`: auditoria geral, espaço do `text.db`, formato de `textos/` e arquivos soltos.
+6. `python extrator/lotes.py estado`: regrava `ESTADO.md` (mapa por arquivo, ✅ 🔄 ⬜ e %) e o bloco
+   "Progresso" do `ROADMAP.md`. Rode ao fim de cada sessão de lotes.
+7. `python extrator/montar.py "<pasta do jogo>"`: gera o pacote; atualize o SHA no launcher e recompile.
+
+Para corrigir o que já foi traduzido:
+
+- `python extrator/lotes.py revisar 100 --qa misto` (ou `acento`, `cifrao`, `glossario`...): lote com o EN e o PT
+  atual dos textos sinalizados no último `qa.py`. Grave no `_pt.json` só os ids que mudam e importe.
+- `python extrator/lotes.py revisar 50 interface/ --busca "Agentee"` ou `--chaves k1,k2`: o mesmo, por busca ou chave.
+- `python extrator/lotes.py ver interface/friendship --traduzidos`: só consulta (contexto, termos, uma área).
+
+Não crie scripts nem listas nesta pasta para traduzir, consultar ou corrigir: os comandos acima cobrem o fluxo
+(veja `../AGENTS.md`, "use as ferramentas"). Não grave em `textos/` por fora do `lotes.py`; uma correção pontual
+pode ser feita editando a linha com a ferramenta de edição de arquivos.
 
 Nunca mande textos para serviços externos de tradução.
 

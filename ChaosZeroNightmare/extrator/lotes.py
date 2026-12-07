@@ -3,6 +3,9 @@
 Uso (a partir de ChaosZeroNightmare/, com o Python 3.14 do projeto):
   python extrator/lotes.py resumo
       traduzidos e pendentes por pasta (e por arquivo com --arquivos).
+  python extrator/lotes.py estado
+      grava ESTADO.md (mapa por arquivo: ✅ completo, 🔄 parcial com %, ⬜ não iniciado) e o bloco "Progresso" do
+      ROADMAP.md. Rode depois de importar lotes.
   python extrator/lotes.py novo <qtd> [prefixo] [--sem-memoria]
       próximas <qtd> pendências. Sem prefixo, segue a ordem de prioridade (ORDEM): interface (ui_* antes), história principal,
       outras histórias, cenas, tabelas. Com prefixo, só textos/<prefixo> (ex.: historia/story_main_part1, interface/ui_).
@@ -11,9 +14,26 @@ Uso (a partir de ChaosZeroNightmare/, com o Python 3.14 do projeto):
         ## arquivo
         id|quem fala ou chave|EN                (com «antes: …» em falas curtas da história e das cenas)
       Grava traducao/lotes/L0001.json. O tradutor grava traducao/lotes/L0001_pt.json = {id: PT}.
+  python extrator/lotes.py revisar <qtd> [prefixo] [--qa TIPO] [--busca REGEX] [--chaves k1,k2] [--sugerir]
+      lote de textos JÁ traduzidos, para corrigir: os sinalizados pelo último qa.py (--qa acento, --qa misto...),
+      os que casam com a expressão (no EN ou no PT) ou as chaves dadas. Cada item mostra o EN e o PT atual
+      ("  PT: ..."). O tradutor grava em L0001_pt.json só os ids que mudam; os outros ficam como estão.
+      --sugerir (para --qa acento/acento?): troca os '?' pela palavra acentuada mais comum de textos/ e os '?'
+      soltos por "à", "—" ou "é" conforme o contexto, e já grava no L0001_pt.json os textos resolvidos por
+      inteiro; lista só os que faltam. Confira o L0001_pt.json antes de importar (ex.: "dá"/"dê").
   python extrator/lotes.py importar L0001
       leva o PT do lote (memória + L0001_pt.json) para textos/, só onde o EN ainda confere, e apaga o lote.
+      Recusa o lote inteiro se o L0001_pt.json não for UTF-8/JSON válido ou se algum PT vier corrompido
+      ("?" no lugar de acento, mojibake): corrija o arquivo e importe de novo.
+  python extrator/lotes.py ver <prefixo ou chave> [--pendentes|--traduzidos] [--busca REGEX] [--limite N]
+      lista arq|chave|EN|PT sem gravar nada (para consultar contexto, conferir uma área ou achar um termo).
+  python extrator/lotes.py formatar
+      regrava textos/ no formato do projeto (UTF-8, uma linha por texto, LF), se algo foi gravado por fora.
 Antes de importar, rode "python extrator/qa.py --lote L0001" e revise o que for sinalizado.
+
+Não escreva scripts para traduzir, consultar ou corrigir textos: estes comandos cobrem o fluxo. O PT do lote vai
+num arquivo JSON gravado pela ferramenta de escrita de arquivos do agente, nunca por argumento, pipe ou echo no
+terminal (o PowerShell troca acentos por "?").
 
 O legado (textos/legado/, chaves enact@) não entra em lotes: o jogo não usa esses textos (teste D).
 """
@@ -25,8 +45,12 @@ import re
 import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import textos as T  # noqa: E402
+sys.path.append(os.path.join(os.path.dirname(T.RAIZ), 'common'))   # no fim: não encobre os módulos do jogo
+import integridade as I  # noqa: E402
+import estado as E  # noqa: E402
 
 LOTES = os.path.join(T.TRADUCAO, 'lotes')
 GLOSSARIO = os.path.join(T.RAIZ, 'glossario.json')
@@ -98,6 +122,132 @@ class Memoria:
         return None, None
 
 
+def _proximo_nome():
+    os.makedirs(LOTES, exist_ok=True)
+    n = 1 + max([int(os.path.basename(p)[1:5]) for p in glob.glob(os.path.join(LOTES, 'L[0-9][0-9][0-9][0-9]*.json'))] + [0])
+    return f'L{n:04d}'
+
+
+def _linha(s):
+    return (s or '').replace('\n', '\\n')
+
+
+def ver(alvo, estado='', busca='', limite=200):
+    """Lista arq|chave|EN|PT de um prefixo de textos/ (ou de uma chave exata), sem gravar nada."""
+    rx = re.compile(busca, re.I) if busca else None
+    n = 0
+    arqs = _arquivos(alvo) or _arquivos()
+    for arq in arqs:
+        for chave, v in T.ler(arq).items():
+            if not arq.startswith(alvo) and chave != alvo:
+                continue
+            if (estado == 'pendentes' and v[1] is not None) or (estado == 'traduzidos' and v[1] is None):
+                continue
+            if rx and not (rx.search(v[0] or '') or rx.search(v[1] or '')):
+                continue
+            quem = f' ({v[2]})' if len(v) > 2 and v[2] else ''
+            print(f'{arq}|{chave}{quem}|{_linha(v[0])}|{_linha(v[1]) if v[1] is not None else "(pendente)"}')
+            n += 1
+            if n >= limite:
+                print(f'# parou em {limite} (use --limite N)')
+                return
+    print(f'# {n} texto(s)')
+
+
+def revisar(qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
+    """Lote de textos já traduzidos para correção (do qa.json, de uma busca ou de chaves)."""
+    abertos = _abertos()
+    problemas = {}
+    if qa:
+        caminho = os.path.join(T.TRADUCAO, 'qa.json')
+        if not os.path.exists(caminho):
+            sys.exit('rode antes: python extrator/qa.py')
+        for tipo, lst in json.load(open(caminho, encoding='utf-8')).items():
+            if tipo == qa or tipo.split(':')[0] == qa:
+                for x in lst:
+                    problemas.setdefault((x['arq'], x['chave']), x['problema'])
+        if not problemas:
+            print(f'nada com o tipo "{qa}" no último qa.json')
+            return
+    rx = re.compile(busca, re.I) if busca else None
+    lista = set(c.strip() for c in chaves.split(',') if c.strip())
+    itens = []
+    for arq in _arquivos(prefixo):
+        for chave, v in T.ler(arq).items():
+            if v[1] is None or (arq, chave) in abertos:
+                continue
+            if qa and (arq, chave) not in problemas:
+                continue
+            if rx and not (rx.search(v[0] or '') or rx.search(v[1])):
+                continue
+            if lista and chave not in lista:
+                continue
+            if not (qa or rx or lista):
+                continue
+            itens.append(dict(arq=arq, chave=chave, en=v[0], pt=v[1], quem=v[2] if len(v) > 2 else '',
+                              revisao=problemas.get((arq, chave), 'revisao')))
+            if len(itens) >= qtd:
+                break
+        if len(itens) >= qtd:
+            break
+    if not (qa or rx or lista):
+        sys.exit('diga o que revisar: --qa TIPO, --busca REGEX ou --chaves k1,k2')
+    if not itens:
+        print('nada para revisar com esses filtros')
+        return
+    nome = _proximo_nome()
+    lote = {str(i): x for i, x in enumerate(itens, 1)}
+    resolvidos = {}
+    if sugerir:
+        vocab = I.vocabulario(v[1] for a in _arquivos() for v in T.ler(a).values())
+        resolvidos = I.preencher_sugestoes(lote, vocab, os.path.join(LOTES, nome + '_pt.json'))
+    json.dump(lote, open(os.path.join(LOTES, nome + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    print(f'# lote de revisão {nome}: grave em traducao/lotes/{nome}_pt.json = {{id: PT corrigido}} só os ids que mudam '
+          f'(regras em GUIA_TRADUCAO.md)')
+    if sugerir:
+        print(f'# --sugerir: {len(resolvidos)} acento(s) resolvidos já estão no {nome}_pt.json (confira com qa.py --lote); '
+              'abaixo, só os que faltam, com a sugestão parcial')
+    ant = None
+    for i, x in lote.items():
+        if i in resolvidos:
+            continue
+        if x['arq'] != ant:
+            print(f"## {x['arq']}")
+            ant = x['arq']
+        motivo = f"  [{x['revisao']}]" if x['revisao'] != 'revisao' else ''
+        sug = f"\n  SUGESTÃO: {_linha(x['sugestao'])}" if 'sugestao' in x else ''
+        print(f"{i}|{x['quem'] or x['chave']}|{_linha(x['en'])}{motivo}\n  PT: {_linha(x['pt'])}{sug}")
+    print(f'#contagem: {len(lote) - len(resolvidos)} para revisar')
+
+
+def estado():
+    c = {}
+    for arq in T.arquivos():
+        if arq.startswith(IGNORAR):
+            continue
+        vs = list(T.ler(arq).values())
+        trad = sum(v[1] is not None for v in vs)
+        c[arq] = (trad, len(vs) - trad)
+    nota = ('O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: '
+            '`python extrator/lotes.py novo <qtd> <arquivo>`.')
+    for linha in E.gerar(T.RAIZ, c, lambda a: a.split('/')[0], 'Chaos Zero Nightmare', nota):
+        print(linha)
+    print('-> ESTADO.md e bloco "Progresso" do ROADMAP.md')
+
+
+def formatar():
+    n = 0
+    for arq in T.arquivos():
+        caminho = os.path.join(T.TEXTOS, arq)
+        bruto = open(caminho, 'rb').read()
+        dados = json.loads(bruto.decode('utf-8-sig'))
+        if bruto != T.formatar(dados).encode('utf-8'):
+            T.gravar(caminho, dados)
+            n += 1
+            print('regravado:', arq)
+    print(f'{n} arquivo(s) regravado(s)')
+
+
 def novo(qtd, prefixo='', memoria=True):
     abertos = _abertos()
     itens = []
@@ -114,9 +264,7 @@ def novo(qtd, prefixo='', memoria=True):
     if not itens:
         print('nada pendente em textos/' + prefixo)
         return
-    os.makedirs(LOTES, exist_ok=True)
-    n = 1 + max([int(os.path.basename(p)[1:5]) for p in glob.glob(os.path.join(LOTES, 'L[0-9][0-9][0-9][0-9]*.json'))] + [0])
-    nome = f'L{n:04d}'
+    nome = _proximo_nome()
     lote = {str(i): x for i, x in enumerate(itens, 1)}
     cont = collections.Counter()
     if memoria:
@@ -153,7 +301,7 @@ def itens_com_pt(nome):
     """Itens do lote com o PT (memória ou do tradutor)."""
     lote = json.load(open(os.path.join(LOTES, nome + '.json'), encoding='utf-8'))
     p = os.path.join(LOTES, nome + '_pt.json')
-    pts = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    pts = I.ler_pt(p, lote) if os.path.exists(p) else {}
     r = []
     for i, x in lote.items():
         pt = pts.get(i, x.get('pt'))
@@ -163,8 +311,10 @@ def itens_com_pt(nome):
 
 
 def importar(nome):
+    itens = itens_com_pt(nome)
+    I.recusar_corrompidos(nome, itens)
     por_arq = collections.defaultdict(list)
-    for x in itens_com_pt(nome):
+    for x in itens:
         por_arq[x['arq']].append(x)
     cont = collections.Counter()
     for arq, lst in por_arq.items():
@@ -193,10 +343,31 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'resumo'
     if cmd == 'resumo':
         resumo('--arquivos' in sys.argv)
+    elif cmd == 'estado':
+        estado()
     elif cmd == 'novo':
         args = [a for a in sys.argv[2:] if not a.startswith('--')]
         novo(int(args[0]), args[1] if len(args) > 1 else '', '--sem-memoria' not in sys.argv)
     elif cmd == 'importar':
         importar(sys.argv[2])
+    elif cmd in ('ver', 'revisar'):
+        args, opc = [], {}
+        it = iter(sys.argv[2:])
+        for a in it:
+            if a in ('--pendentes', '--traduzidos'):
+                opc['estado'] = a[2:]
+            elif a == '--sugerir':
+                opc['sugerir'] = True
+            elif a.startswith('--'):
+                opc[a[2:]] = next(it, '')
+            else:
+                args.append(a)
+        if cmd == 'ver':
+            ver(args[0] if args else '', opc.get('estado', ''), opc.get('busca', ''), int(opc.get('limite', 200)))
+        else:
+            revisar(int(args[0]), args[1] if len(args) > 1 else '', opc.get('qa', ''), opc.get('busca', ''),
+                    opc.get('chaves', ''), 'sugerir' in opc)
+    elif cmd == 'formatar':
+        formatar()
     else:
         print(__doc__)

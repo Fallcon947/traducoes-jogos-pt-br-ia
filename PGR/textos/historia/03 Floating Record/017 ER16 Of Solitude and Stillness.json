@@ -441,7 +441,7 @@
     "348": {"_quem": "", "_tipo": "301", "Params[2]": ["That is where every memory is kept. That is where all the hurt and all the feeling come from. It is the old web Helentine left behind in her past.", "É onde todas as lembranças são guardadas. É daí que vem toda a dor e todo o sentimento. É a velha teia que Helentine deixou no passado."]},
     "349": {"_quem": "", "_tipo": "301", "Params[2]": ["Here, cause and consequence, recollection and impression, weave together into an inextricable net.", "Aqui, causa e consequência, lembrança e impressão, tecem juntos em uma rede inextricável."]},
     "350": {"_quem": "", "_tipo": "301", "Params[2]": ["Helentine stands among the dead. On her terminal screen, a mail icon blinks silently.", "Helentine está entre os mortos. Na tela terminal, um ícone de e-mail pisca silenciosamente."]},
-    "351": {"_tipo": "307", "Params[0]": ["<b><i>Sender: Ophelia.</i></b>", null]},
+    "351": {"_tipo": "307", "Params[0]": ["<b><i>Sender: Ophelia.</i></b>", "<b><i>Remetente: Ophelia.</i></b>"]},
     "352": {"_quem": "", "_tipo": "301", "Params[2]": ["Sender: Ophelia.", "Ophelia."]},
     "355": {"_quem": "Helentine", "_tipo": "301", "Params[2]": ["Is it... really you?", "É... Você realmente?"]},
     "356": {"_quem": "", "_tipo": "301", "Params[2]": ["She stares at the name on the screen, suspended between hope and doubt.", "Ela olha para o nome na tela, suspenso entre esperança e dúvida."]},

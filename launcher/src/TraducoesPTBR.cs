@@ -54,7 +54,7 @@ public static class Jogos {
     public static readonly Jogo PGR = new Jogo {
         Id = "pgr", Nome = "Punishing: Gray Raven", Plataforma = "Steam", Pasta = "PGR",
         Exe = "PGR.exe", Processo = "PGR", PastaDados = "PGR_Data",
-        ManifestSha256 = "c6b85d39512f6148d872485554576c7d49bf8647ddf9988471088912f8eb1e3b",
+        ManifestSha256 = "a046e7fdab5df1992d4bb77fb28b1bb598d6a72bfde27a4d9d1108c0a0f3b7e0",
         BackupName = ".PGR_PTBR_Backup_v4.9",
         Candidatos = Deteccao.CandidatosPGR, VersaoInstalada = Versoes.PGR
     };
@@ -64,7 +64,7 @@ public static class Jogos {
     public static readonly Jogo CZN = new Jogo {
         Id = "czn", Nome = "Chaos Zero Nightmare", Plataforma = "STOVE", Pasta = "ChaosZeroNightmare",
         Exe = @"bin\ucldr_ChaosZeroNightmare_GL_loader_x64.exe", Processo = "ucldr_ChaosZeroNightmare_GL_loader_x64",
-        PastaDados = @"bin\appdata\cznlive\gameres", ManifestSha256 = "0000000000000000000000000000000000000000000000000000000000000000",
+        PastaDados = @"bin\appdata\cznlive\gameres", ManifestSha256 = "2e956f5a98698d84c54efb2ef74d6d38e3aa37ae2aad29081573887faa057155",
         BackupName = ".CZN_PTBR_Backup",
         Candidatos = Deteccao.CandidatosCZN, VersaoInstalada = Versoes.CZN
     };

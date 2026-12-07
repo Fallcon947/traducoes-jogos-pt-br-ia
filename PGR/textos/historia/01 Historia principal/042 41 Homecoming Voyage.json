@@ -745,7 +745,7 @@
     "1018": {"_tipo": "109", "Params[1]": ["<size=40>Elianna Leon, faculty member, <color=#ff4e4eff>confirmed KIA</color>.</size>", "<size=40>Elianna Leon, membro da faculdade, <color=#ff4e4eff>confirmou KIA</color>.</size>"]},
     "1019": {"_tipo": "109", "Params[1]": ["<size=40>Survivors: <color=#47f57fff>89</color>.</size>", "<size=40>Sobreviventes: <color=#47f57fff>89</color>.</size>"]},
     "1020": {"_tipo": "109", "Params[1]": ["<size=40>Wounded: <color=#47f57fff>33</color>.</size>", "<size=40>Feridos: <color=#47f57fff>33</color>.</size>"]},
-    "1021": {"_tipo": "109", "Params[1]": ["<size=40>KIA: <color=#ff4e4eff>41</color>.</size>", null]},
+    "1021": {"_tipo": "109", "Params[1]": ["<size=40>KIA: <color=#ff4e4eff>41</color>.</size>", "<size=40>Baixas: <color=#ff4e4eff>41</color>.</size>"]},
     "1022": {"_tipo": "309", "Params[1]": ["Elianna Leon, faculty member, confirmed KIA.\\nSurvivors: 89. Wounded: 33. KIA: 41.", "Elianna Leon, membro da faculdade, confirmou a KIA. \\n Sobreviventes: 89. Ferido: 33. KIA: 41."]},
     "1030": {"_quem": "Vanessa", "_tipo": "301", "Params[2]": ["...Alright. Enough standing around. Move.", "- Tudo bem. Chega de ficar parado. Mexa-se."]},
     "1031": {"_quem": "Vanessa", "_tipo": "301", "Params[2]": ["No clearance? Pry the damn cabinets open. Don't know how to sort supplies? Pile it all up.", "Sem autorização? Abram os armários. Não sabe como separar suprimentos? Empilhe tudo."]},

@@ -1,7 +1,7 @@
 {
   "prefab:resource/matrix/67e5456b864e250e.uab": {
     "_nome": "assets/product/ui/prefab/uitheatre3quantumtipreward.prefab",
-    "-7750874817442996739": {"m_Text": ["Configured Text", null]},
+    "-7750874817442996739": {"m_Text": ["Configured Text", "Configured Text"]},
     "-7183255054146257935": {"m_Text": ["Item Name", "Nome do item"]},
     "-5149137248705960078": {"m_Text": ["Rewards Obtained", "Recompensas obtidas"]},
     "6904417447465102335": {"m_Text": ["Tips", "Dicas"]},

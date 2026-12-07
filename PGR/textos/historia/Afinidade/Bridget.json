@@ -570,7 +570,7 @@
     "97": {"_quem": "Bridget", "_tipo": "301", "Params[2]": ["Huh?", "Hein?"]},
     "98": {"_tipo": "302", "Params[1]": ["Waltz—you've told me before.", "Waltz, você já me disse antes."]},
     "100": {"_quem": "", "_tipo": "301", "Params[2]": ["A faint smile appears on her lips.", "Um sorriso fraco aparece em seus lábios."]},
-    "102": {"_quem": "Bridget", "_tipo": "301", "Params[2]": ["Hahaha, hahahaha...", null]},
+    "102": {"_quem": "Bridget", "_tipo": "301", "Params[2]": ["Hahaha, hahahaha...", "Hahaha, hahahaha..."]},
     "103": {"_quem": "", "_tipo": "301", "Params[2]": ["Her laughter grows louder and louder.", "Seu riso cresce cada vez mais alto."]},
     "104": {"_quem": "Bridget", "_tipo": "301", "Params[2]": ["Some of those rumors about you will surely include me from now on.", "Alguns desses rumores sobre você certamente me incluirão a partir de agora."]},
     "105": {"_quem": "Bridget", "_tipo": "301", "Params[2]": ["Alright, let's dance!", "Certo, vamos dançar!"]},

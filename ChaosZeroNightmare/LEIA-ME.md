@@ -1,0 +1,24 @@
+# CZN PT-BR v0.1 — tradução de Chaos Zero Nightmare (em desenvolvimento)
+
+Feita para o build 196 do jogo (cliente global da STOVE). É uma versão inicial: só a interface está traduzida. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
+
+## O que está traduzido
+
+- **Interface:** menus, botões, avisos e mensagens de erro, missões, eventos, loja, gacha, afinidade, Cidade Ark, Dados Salvos, arquivos de pesquisa e descrições das áreas do Caos (cerca de 12 mil textos).
+- **Ainda em inglês:** a história e as cenas, os nomes e descrições de cartas, tooltips, itens, personagens e encontros. Por isso, algumas telas misturam os dois idiomas: as palavras-chave de carta (como "Exhaust" e "Retain") vêm dessas tabelas e continuam em inglês mesmo dentro de textos já traduzidos.
+- Ficam no original os nomes próprios: personagens, cartas, habilidades e títulos de temporada.
+
+## Como instalar
+
+1. Feche o jogo e o launcher da STOVE.
+2. Abra **TraducoesPTBR.exe** e escolha **Chaos Zero Nightmare** na lista de jogos.
+3. Confira a pasta do jogo e clique em **Aplicar tradução**. Na primeira vez, o launcher baixa o pacote (cerca de 23 MB) do GitHub e confere a integridade dele.
+
+No jogo, mantenha o idioma em **inglês**: a tradução substitui os textos em inglês.
+
+O launcher guarda um backup dos arquivos originais; preserve-o para poder usar **Restaurar original**. Quando o jogo atualizar, a tela inicial avisa em amarelo. Restaure o original antes de atualizar pela STOVE, se ela reclamar dos arquivos, e espere a versão da tradução adaptada ao build novo.
+
+## Pontos para revisão
+
+- Tradução feita por agentes de IA, com glossário e QA automático; falta a revisão por contexto.
+- Teste no jogo: confirme se algum texto ficou cortado em botões e menus.

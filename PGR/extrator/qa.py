@@ -7,6 +7,13 @@ Verificações:
   tamanho     – PT muito maior ou menor que o EN (possível corte ou alucinação)
   repeticao   – trecho repetido em loop
   ingles      – PT igual ao EN sem ser caso de "manter original"
+  acento      – '?' no lugar de letra acentuada ("voc?", "ap?s", " ? "): o texto passou por um terminal sem UTF-8
+  acento?     – suspeita mais fraca do mesmo defeito ("est? ali")
+  mojibake    – UTF-8 lido como Latin-1 ("Ã©") ou U+FFFD; controle: caractere de controle que o EN não tem
+  misto       – palavras do inglês no meio do PT ("the", "will"... fora de nomes): retraduza a frase inteira
+  marcas      – a mesma tag de abertura repetida em sequência
+As verificações de codificação e de inglês misturado ficam em common/integridade.py (as mesmas no CZN).
+Para corrigir o que foi sinalizado: python extrator/lotes.py revisar <qtd> --qa <tipo>.
 
 Uso:
   python extrator/qa.py                 # todos os textos traduzidos de textos/
@@ -20,6 +27,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import glossario
 from memoria import manter_original
 import textos as T
+sys.path.append(os.path.join(os.path.dirname(T.RAIZ), 'common'))   # no fim: não encobre os módulos do jogo
+import integridade as I
 
 RE_TAG = re.compile(r'<[^<>]+>|\{\d+\}|%[sd]|【[^】]*】|\\n')
 RE_NEUTRO = re.compile(r'\b\w+\((?:a|as|o|os)\)|\b\w+[oa]/[ao]s?\b')
@@ -67,7 +76,7 @@ def verificar(en, pt, fala=''):
         p.append('repeticao')
     if pt == en and not manter_original(en) and re.search(r'[a-z]{3,}\s+[a-z]{3,}', en):
         p.append('ingles')
-    return p
+    return p + I.verificar(en, pt)
 
 
 def _rodar(itens, saida):
@@ -89,6 +98,8 @@ def main():
         itens = [dict(arq=arq, chave=c, linha=k, col=col, en=en, pt=pt, quem=lin.get('_quem', ''))
                  for arq, c, k, col, en, pt, lin in T.entradas() if pt and arq.startswith(a)]
     _rodar(itens, os.path.join(T.TRADUCAO, 'qa.json'))
+    if a != '--lote':
+        I.avisar_soltos(T.RAIZ)
 
 
 if __name__ == '__main__':

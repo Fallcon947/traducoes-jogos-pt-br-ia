@@ -138,7 +138,7 @@
   "prefab:resource/matrix/2cb345728cf0085f.uab": {
     "_nome": "assets/product/ui/prefab/uieffect/uifightlevelmusicgame/fxuifightlevelmusicgamebeatblue.prefab",
     "-7561384289047728984": {"m_Text": ["Event Info", "Informações do evento"]},
-    "4733790113747814862": {"m_Text": ["New Text", null]},
+    "4733790113747814862": {"m_Text": ["New Text", "New Text"]},
     "7497879944255739280": {"m_Text": ["Based on the axis point's associated position, tap the bottom of the screen to confirm.", "Com base na posição associada ao ponto do eixo, toque na parte inferior da tela para confirmar."]}
   },
   "prefab:resource/matrix/3255b48a582786be.uab": {
@@ -467,7 +467,7 @@
     "-771041037673255230": {"m_Text": ["Event Mission", "Missão do Evento"]},
     "431353023127268950": {"m_Text": ["Main", "Início"]},
     "1248163279271802547": {"m_Text": ["Not selected", "Não selecionado"]},
-    "1566010348309548397": {"m_Text": ["Placeholder text", null]},
+    "1566010348309548397": {"m_Text": ["Placeholder text", "Placeholder text"]},
     "2847689957987835094": {"m_Text": ["Remaining Time:", "Tempo restante:"]},
     "2959132933918550780": {"m_Text": ["Back", "Voltar"]},
     "3128877756958171497": {"m_Text": ["Main", "Início"]},
@@ -631,7 +631,7 @@
     "_nome": "assets/product/ui/prefab/uieffect/uitheatre4/fxuitheatre4settlementcornerbluel.prefab",
     "-3582089519403030145": {"m_Text": ["Arrive at Journey's End", "Chegando ao fim da jornada"]},
     "-730083063016149325": {"m_Text": ["Commandant Name 678", "Comandante Nome 678"]},
-    "-327787603628391473": {"m_Text": ["Placeholder text", null]},
+    "-327787603628391473": {"m_Text": ["Placeholder text", "Placeholder text"]},
     "1537826865166214296": {"m_Text": ["Commandant", "Comandante"]},
     "1558982690989515592": {"m_Text": ["Act 3 Scene 6", "Ato 3 Cena 6"]},
     "2411750278288730895": {"m_Text": ["You wake up from a dream. Despite the unfamiliar surroundings, you feel someone is calling you: the reward of time.", "Você acorda de um sonho. Apesar do ambiente desconhecido, você sente que alguém está te chamando: a recompensa do tempo."]},

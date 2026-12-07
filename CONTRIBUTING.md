@@ -55,10 +55,15 @@ Tudo roda **dentro da pasta do jogo**, com o Python 3.14 (`python`). Os exemplos
 1. **Tirar um lote:** `python extrator/lotes.py novo 120 itens/`.
    - O script grava `traducao/lotes/L0001.json`.
    - Ele lista só o que a memória de tradução não resolveu, com os termos do glossário presentes e, nas falas curtas da história, a fala anterior.
-2. **Traduzir:** o agente grava `traducao/lotes/L0001_pt.json` no formato `{"id": "tradução", ...}`, com todas as linhas do lote.
-3. **Conferir:** `python extrator/qa.py --lote L0001`. O QA aponta marcações diferentes do inglês, termos fora do glossário, gênero do Comandante, textos que ficaram em inglês e tamanho. Corrija o que for erro de verdade.
-4. **Importar:** `python extrator/lotes.py importar L0001`. O PT vai para `textos/` (só onde o inglês ainda confere) e o lote é apagado.
+2. **Traduzir:** o agente grava `traducao/lotes/L0001_pt.json` no formato `{"id": "tradução", ...}`, com todas as linhas do lote. O arquivo é gravado pela ferramenta de escrita de arquivos do agente, nunca por comando no terminal (argumento, pipe, `echo`): no Windows, o terminal troca os acentos por `?`.
+3. **Conferir:** `python extrator/qa.py --lote L0001`. O QA aponta marcações diferentes do inglês, termos fora do glossário, gênero do Comandante, textos que ficaram em inglês ou com inglês misturado, acentos corrompidos e tamanho. Corrija o que for erro de verdade.
+4. **Importar:** `python extrator/lotes.py importar L0001`. O PT vai para `textos/` (só onde o inglês ainda confere) e o lote é apagado. Se algum texto vier corrompido, nada é importado: corrija o `_pt.json` e importe de novo.
 5. Repita até cobrir a área combinada.
+6. **Atualizar o mapa:** `python extrator/lotes.py estado`. Regrava o `ESTADO.md` do jogo (o que falta, arquivo por arquivo) e o bloco "Progresso" do `ROADMAP.md`. Inclua os dois no pull request.
+
+Para **corrigir** o que já foi traduzido, use o mesmo fluxo com um lote de revisão: `python extrator/lotes.py revisar 100 --qa misto` (textos sinalizados pelo último `qa.py`) ou `revisar 100 <prefixo> --busca REGEX`. Para acentos corrompidos, acrescente `--sugerir`: o script já preenche o `_pt.json` com o que conseguiu resolver. Cada item vem com o EN e o PT atual; o `_pt.json` leva só os ids que mudam. Para só consultar textos, use `python extrator/lotes.py ver <prefixo> --busca REGEX`.
+
+**Não crie scripts nem listas** (`.py`, `.txt`, dumps) no repositório para traduzir, consultar ou corrigir: os comandos acima cobrem o fluxo. Se faltar alguma função, abra uma issue propondo a mudança no `lotes.py` ou no `qa.py`. O `qa.py` completo avisa de arquivos soltos na pasta do jogo.
 
 ### Revisão de contexto (só PGR)
 
@@ -84,7 +89,7 @@ Dicas:
 
 ## 6. Mandar o pull request
 
-1. Confira se não sobrou lote aberto: `traducao/lotes/` deve estar sem arquivos seus.
+1. Confira se não sobrou lote aberto (`traducao/lotes/`, fora do git) nem arquivo solto: `git status` deve mostrar só `textos/` (e, na revisão de contexto, `contexto/por_linha/`).
 2. Coloque no commit **só** os textos: `textos/` e, na revisão de contexto, `contexto/por_linha/`. Descarte os arquivos que os scripts regravam, como `traducao/qa.json`:
 
    ```powershell

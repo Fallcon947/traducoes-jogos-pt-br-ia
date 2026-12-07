@@ -2,11 +2,11 @@
   "prefab:resource/matrix/e153eca5060547fc.uab": {
     "_nome": "assets/product/ui/prefab/uifightcommoninterbtnlist.prefab",
     "-4664647654883850587": {"m_Text": ["Option Content Description PlaceholderOption Content Description Placeholder", "Placeholder da descrição do conteúdo da opçãoPlaceholder da descrição do conteúdo da opção"]},
-    "-599155641272536853": {"m_Text": ["Button", null]},
+    "-599155641272536853": {"m_Text": ["Button", "Button"]},
     "342744177640919062": {"m_Text": ["Option Content Description PlaceholderOption Content Description Placeholder", "Placeholder da descrição do conteúdo da opçãoPlaceholder da descrição do conteúdo da opção"]},
     "4058092229451088504": {"m_Text": ["Switch", "Alternar"]},
     "5163437385524734287": {"m_Text": ["Option Content Description PlaceholderOption Content Description Placeholder", "Placeholder da descrição do conteúdo da opçãoPlaceholder da descrição do conteúdo da opção"]},
-    "6444125000506735515": {"m_Text": ["Button", null]},
+    "6444125000506735515": {"m_Text": ["Button", "Button"]},
     "8989271131578047951": {"m_Text": ["Option Content Description PlaceholderOption Content Description Placeholder", "Placeholder da descrição do conteúdo da opçãoPlaceholder da descrição do conteúdo da opção"]}
   }
 }

@@ -12,7 +12,7 @@
     "-2507698679546415932": {"m_Text": ["Energy Cost: 99900", "Custo de energia: 99900"]},
     "-1147194378663322030": {"m_Text": ["Energy Type", "Tipo de energia"]},
     "-719161424446225565": {"m_Text": ["Action Turn", "Turno de Ação"]},
-    "128969245173295386": {"m_Text": ["Name", null]},
+    "128969245173295386": {"m_Text": ["Name", "Nome"]},
     "1156210240516539720": {"m_Text": ["Fire a Flame Projectile, explode and make the area burning, adding Burn state to enemies in the area and dealing Fire DMG to other enemies affected.", "Dispara um Projétil de Chama que explode e incendeia a área, aplicando o estado de Queimadura aos inimigos na área e causando Dano de Fogo aos demais inimigos afetados."]},
     "2133059915207854627": {"m_Text": ["Bursts and burns a certain area, which adds burning effect to the area, and deals Fire DMG to the remaining enemies.", "Explode e queima uma certa área, adicionando efeito de queimadura à área e causando Dano de Fogo aos inimigos restantes."]},
     "2219870239252116734": {"m_Text": ["Highest Record: 99999666", "Registro mais alto: 99999666"]},

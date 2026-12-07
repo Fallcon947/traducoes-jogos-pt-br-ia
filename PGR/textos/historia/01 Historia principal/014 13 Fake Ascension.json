@@ -1639,7 +1639,7 @@
     "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["What are these things?", "O que são essas coisas?"]},
     "8": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Looks like the fused Corrupted on the train.", "Parece que o fusionado Corrompido no trem."]},
     "9": {"_tipo": "302", "Params[1]": ["Does this have anything to do with the Red Tide?", "Isso tem algo a ver com a Maré Vermelha?"]},
-    "10": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["We still don't have enough intel. Lee, can you use the Spear of F.O.S. to restore their memory?", "Ainda não temos informações suficientes. Lee, pode usar a Lança de FOS? para restaurar a memória deles?"]},
+    "10": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["We still don't have enough intel. Lee, can you use the Spear of F.O.S. to restore their memory?", "Ainda não temos informações suficientes. Lee, pode usar a Lança da F.O.S. para restaurar a memória deles?"]},
     "11": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["I'm trying.", "Estou tentando."]},
     "12": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["I can pick up their data, but it can't be deciphered.", "Posso pegar os dados deles, mas não pode ser decifrado."]},
     "13": {"_tipo": "302", "Params[1]": ["Are there any other clues?", "Há alguma outra pista?"]},

@@ -21825,16 +21825,6 @@
    "problema": "tags"
   },
   {
-   "arq": "interface/telas/uidrawbuyvoucher.json",
-   "chave": "prefab:resource/matrix/40978db041021a39.uab",
-   "linha": "8982482217848644386",
-   "col": "m_Text",
-   "en": "Pay <color=#0f70bc>260</color> 【name】 to purchase <color=#0f70bc>20</color>x 【name】?",
-   "pt": "Pague <color=#0f70bc>260</color> 【nome】 para comprar <color=#0f70bc>20</color>x 【nome】?",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
    "arq": "interface/telas/uitheatre6.json",
    "chave": "prefab:resource/matrix/697097ecd80be2b9.uab",
    "linha": "7426218645485282080",
@@ -21921,6 +21911,16 @@
    "col": "m_Text",
    "en": "使用【拼刀技能】后触发：\n· 获得2层<color=#516797><<Icon=IconBlock|45|45|0.5/>格挡></color>。",
    "pt": "Ativa após usar a [Habilidade de Parry]:\n· Recebe 2 acúmulos de <color=#516797><<Icon=IconBlock|45|45|0.5/>Bloqueio></color>.",
+   "quem": "",
+   "problema": "tags"
+  },
+  {
+   "arq": "interface/text.json",
+   "chave": "assets/temp/bytes/client/text/text.tab.bytes",
+   "linha": "Capitaldecisionmethod",
+   "col": "Text",
+   "en": "資金決済法に基づく表示（黒パスについて）\\n\\n◆前払式支払手段発行者\\n株式会社ヒーローエンタテインメント\\n\\n◆支払可能額等\\n上限はございません。\\nただし、未成年者は黒パスの購入（利用（消費）を含みます）にあたり、事前に法定代理人の同意が必要です。\\n※1黒パス=2円となっておりますが、黒パスの日本円換算は、為替や経済情勢の影響などにより、変動する可能性があります。\\n\\n◆有効期間\\n有効期間の定めはございません。\\n契約が解除された場合は、未使用の黒パスは失効します。\\nまた、当社は、最終のアクセスから1年間以上経過しているアカウントを、あらかじめお客様に通知することなく削除することができます。この場合、未使用の黒パスは失効します。\\n詳しくは、利用規約をご覧ください。\\n\\n◆お問い合わせ先(事務所所在地及び連絡先)\\n事務所所在地：大阪市生野区小路東四丁目１４番１７－１０１\\n連絡先：cs@grayraven.jp\\n【業務内容についてのお問い合わせ】bd@yingxiong.com \\n※本アドレスは業務連絡用のみです。\\n\\n◆利用場所\\nお使いの端末のオペレーションシステムに対応するアプリ「パニシング：グレイレイヴン」サービス内でご利用いただけます。\\n\\n◆利用上の注意\\n資金決済に関する法律に基づき払戻しが認められる場合を除き、原則として、「パニシング：グレイレイヴン」のゲーム内通貨である黒パスの払戻しはいたしません。\\n詳しくは、利用規約をご覧ください。\\n\\n◆未利用残高の確認方法\\nアプリ「パニシング：グレイレイヴン」内の黒パスアイコンよりご確認いただけます。\\n\\n◆利用規約\\n詳しくは、利用規約をご覧ください。\\n利用規約は公式サイト下部のリンクまたは下記のURLからご確認いただけます。\\nhttps://grayraven.jp/m/info/2020/0731/2609.html\\n\\n◆利用者資金の保全方法\\n当社は、前払式支払手段の保有者の保護のために、資金決済に関する法律第14条第1項の規定に基づき、基準日未使用残高（毎年3月31日及び9月30日時点における未使用残高で、資金決済に関する法律第3条第2項の規定に基づき算出したものをいいます）の2分の1以上の額の発行保証金を供託所に供託することにより資産保全を行っております。\\n※必ずしも全額保全が図られているわけではございません。\\n\\n当社の経営破綻により前払式支払手段が利用できなくなった場合、前払式支払手段の保有者は、資金決済に関する法律第31条の規定に基づき、あらかじめ保全された発行保証金について、他の債権者に先立ち弁済を受けることができます。\\n\\n◆補償方針\\n前払式支払手段に関して、第三者による不正利用に伴う被害が生じた場合、当社に帰責事由がある場合を除き、当社はその責任を負いません。ただし、特別な事情があると当社が認める場合には、当社の判断により補償を行うことがあります。",
+   "pt": "Aviso com base na Lei de Serviços de Pagamento (sobre Cartões Negros)\\n\\n◆ Emissor de Instrumento de Pagamento Pré-pago\\nHero Entertainment Co., Ltd.\\n\\n◆ Limite de Pagamento\\nNão há limite máximo.\\nContudo, menores de idade precisam do consentimento prévio de um responsável legal para adquirir (incluindo usar/consumir) Cartões Negros.\\n※ A taxa de conversão é de 1 Cartão Negro = 2 ienes, podendo variar conforme o câmbio e a situação econômica.\\n\\n◆ Período de Validade\\nNão há prazo de validade definido.\\nCaso o contrato seja rescindido, os Cartões Negros não utilizados serão invalidados.\\nAlém disso, poderemos excluir, sem aviso prévio, contas que estejam há mais de 1 ano sem acesso. Nesse caso, os Cartões Negros não utilizados também serão invalidados.\\nPara mais detalhes, consulte os Termos de Uso.\\n\\n◆ Contato (Endereço do Escritório e Contato)\\nEndereço: 4-14-17-101 Shojihigashi, Ikuno-ku, Osaka\\nContato: cs@grayraven.jp\\n【Contato para assuntos comerciais】bd@yingxiong.com\\n※ Este endereço é exclusivo para contatos comerciais.\\n\\n◆ Local de Uso\\nDisponível no aplicativo \"Punishing: Gray Raven\" compatível com o sistema operacional do seu dispositivo.\\n\\n◆ Observações de Uso\\nSalvo nos casos em que o reembolso seja permitido pela Lei de Serviços de Pagamento, em princípio não reembolsamos os Cartões Negros, moeda interna de \"Punishing: Gray Raven\".\\nPara mais detalhes, consulte os Termos de Uso.\\n\\n◆ Como Verificar o Saldo Não Utilizado\\nVocê pode verificar pelo ícone de Cartão Negro dentro do aplicativo \"Punishing: Gray Raven\".\\n\\n◆ Termos de Uso\\nPara mais detalhes, consulte os Termos de Uso.\\nOs Termos de Uso podem ser acessados pelo link no rodapé do site oficial ou pela URL abaixo:\\nhttps://grayraven.jp/m/info/2020/0731/2609.html\\n\\n◆ Proteção dos Fundos dos Usuários\\nCom base no Artigo 14, Parágrafo 1 da Lei de Serviços de Pagamento, protegemos os ativos depositando em custódia uma garantia de emissão equivalente a pelo menos metade do saldo não utilizado nas datas de referência (calculado nos termos do Artigo 3, Parágrafo 2 da mesma lei em 31 de março e 30 de setembro de cada ano).\\n※ Isso não garante necessariamente a proteção integral do saldo.\\n\\nCaso o instrumento de pagamento pré-pago não possa mais ser utilizado devido à falência da empresa, os detentores terão prioridade sobre outros credores para receber o pagamento a partir da garantia de emissão previamente depositada, conforme o Artigo 31 da Lei de Serviços de Pagamento.\\n\\n◆ Política de Indenização\\nEm caso de danos decorrentes de uso indevido por terceiros em relação ao instrumento de pagamento pré-pago, não assumimos responsabilidade, salvo quando houver culpa atribuível à empresa. Contudo, caso a empresa reconheça circunstâncias especiais, poderá conceder indenização a seu critério.",
    "quem": "",
    "problema": "tags"
   },
@@ -33533,416 +33533,6 @@
    "pt": "< Icon=IconIngredienteM, 35, 35, 0.5 / > Jazz Note Tempo de ordem - {0} %",
    "quem": "",
    "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2007.tab.bytes",
-   "linha": "1700001",
-   "col": "InteractOptionTexts[0]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2007.tab.bytes",
-   "linha": "1700001",
-   "col": "InteractOptionTexts[1]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2007.tab.bytes",
-   "linha": "1700001",
-   "col": "InteractOptionTexts[2]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2007.tab.bytes",
-   "linha": "1700001",
-   "col": "InteractOptionTexts[3]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500001",
-   "col": "InteractOptionTexts[0]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500001",
-   "col": "InteractOptionTexts[1]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500002",
-   "col": "InteractOptionTexts[0]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500002",
-   "col": "InteractOptionTexts[1]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500002",
-   "col": "InteractOptionTexts[2]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500002",
-   "col": "InteractOptionTexts[3]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500002",
-   "col": "InteractOptionTexts[4]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500003",
-   "col": "InteractOptionTexts[0]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500003",
-   "col": "InteractOptionTexts[1]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500003",
-   "col": "InteractOptionTexts[2]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500003",
-   "col": "InteractOptionTexts[3]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500003",
-   "col": "InteractOptionTexts[4]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500004",
-   "col": "InteractOptionTexts[0]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500004",
-   "col": "InteractOptionTexts[1]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500004",
-   "col": "InteractOptionTexts[2]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500004",
-   "col": "InteractOptionTexts[3]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500004",
-   "col": "InteractOptionTexts[4]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500004",
-   "col": "InteractOptionTexts[5]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes",
-   "linha": "3500004",
-   "col": "InteractOptionTexts[6]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2017.tab.bytes",
-   "linha": "3800001",
-   "col": "InteractOptionTexts[0]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2017.tab.bytes",
-   "linha": "3800001",
-   "col": "InteractOptionTexts[1]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2017.tab.bytes",
-   "linha": "3800001",
-   "col": "InteractOptionTexts[2]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2017.tab.bytes",
-   "linha": "3800001",
-   "col": "InteractOptionTexts[3]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2017.tab.bytes",
-   "linha": "3800001",
-   "col": "InteractOptionTexts[4]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2018.tab.bytes",
-   "linha": "4400001",
-   "col": "InteractOptionTexts[0]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2018.tab.bytes",
-   "linha": "4400001",
-   "col": "InteractOptionTexts[1]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2018.tab.bytes",
-   "linha": "4400001",
-   "col": "InteractOptionTexts[2]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2018.tab.bytes",
-   "linha": "4400001",
-   "col": "InteractOptionTexts[3]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2018.tab.bytes",
-   "linha": "4400001",
-   "col": "InteractOptionTexts[4]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2018.tab.bytes",
-   "linha": "4400001",
-   "col": "InteractOptionTexts[5]",
-   "en": "【NpcName】",
-   "pt": "【NomeNpc】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1001.tab.bytes",
-   "linha": "900001",
-   "col": "InteractOptionTexts[0]",
-   "en": "【SoName】",
-   "pt": "【SoNome】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1001.tab.bytes",
-   "linha": "900001",
-   "col": "InteractOptionTexts[1]",
-   "en": "【SoName】",
-   "pt": "【SoNome】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1001.tab.bytes",
-   "linha": "900001",
-   "col": "InteractOptionTexts[2]",
-   "en": "【SoName】",
-   "pt": "【SoNome】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1001.tab.bytes",
-   "linha": "900003",
-   "col": "InteractOptionTexts[0]",
-   "en": "【SoName】",
-   "pt": "【SoNome】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1001.tab.bytes",
-   "linha": "900006",
-   "col": "InteractOptionTexts[0]",
-   "en": "【SoName】",
-   "pt": "【SoNome】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1001.tab.bytes",
-   "linha": "900005",
-   "col": "InteractOptionTexts[0]",
-   "en": "【SoName】",
-   "pt": "【SoNome】",
-   "quem": "",
-   "problema": "tags"
-  },
-  {
-   "arq": "modos/statussyncfight.json",
-   "chave": "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1001.tab.bytes",
-   "linha": "900007",
-   "col": "InteractOptionTexts[0]",
-   "en": "【SoName】",
-   "pt": "【SoNome】",
-   "quem": "",
-   "problema": "tags"
   }
  ],
  "tamanho": [
@@ -36729,6 +36319,538 @@
    "problema": "comandante:definido"
   }
  ],
+ "misto": [
+  {
+   "arq": "combate/fight.json",
+   "chave": "assets/temp/bytes/share/fight/fightmovietalknew/movietalk000014.tab.bytes",
+   "linha": "9200193",
+   "col": "Text",
+   "en": "Will is merely a burden, and freedom is just ignorance. Come, let us revel in this dream of ours.",
+   "pt": "Will é apenas um fardo, e liberdade é apenas ignorância. Venha, vamos nos divertir neste nosso sonho.",
+   "quem": "",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "combate/fight.json",
+   "chave": "assets/temp/bytes/share/fight/fightmovietalknew/movietalk000014.tab.bytes",
+   "linha": "9200333",
+   "col": "Text",
+   "en": "Will is merely a burden, and freedom is just ignorance. Come, let us revel in this dream of ours.",
+   "pt": "Will é apenas um fardo, e liberdade é apenas ignorância. Venha, vamos nos divertir neste nosso sonho.",
+   "quem": "",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/014 13 Fake Ascension.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviefz01602bc.tab.bytes",
+   "linha": "46",
+   "col": "Params[2]",
+   "en": "The shell does not matter. \"I\" am the other Will, distinct from you, but we represent the same thing.",
+   "pt": "A concha não importa. \"Eu\" sou o outro Will, distinto de você, mas representamos a mesma coisa.",
+   "quem": "???",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/014 13 Fake Ascension.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviefz01602bc.tab.bytes",
+   "linha": "50",
+   "col": "Params[2]",
+   "en": "The other Will wishes that the individual Nanami would realize the path that she should take.",
+   "pt": "O outro Will deseja que o indivíduo Nanami perceba o caminho que ela deve seguir.",
+   "quem": "???",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/014 13 Fake Ascension.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviefz01602bc.tab.bytes",
+   "linha": "64",
+   "col": "Params[2]",
+   "en": "Huaxu has already completed the simulation for how human civilization ends. The other Will has also done so.",
+   "pt": "Huaxu já completaram a simulação de como a civilização humana termina. O outro Will também fez isso.",
+   "quem": "???",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/028 27 Aeon Reforged.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx04122ba.tab.bytes",
+   "linha": "120",
+   "col": "Params[2]",
+   "en": "Isn't a M.I.N.D. connection just plug-and-play?",
+   "pt": "Uma conexão M.I.N.D. não é só plug-and-play?",
+   "quem": "Zong",
+   "problema": "misto:and"
+  },
+  {
+   "arq": "historia/01 Historia principal/030 29 Source Beacon.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx04314ba.tab.bytes",
+   "linha": "220",
+   "col": "Params[2]",
+   "en": "Whether it's \"Dominik\"\" or the \"\"Will of the Red Tide\" we're facing.",
+   "pt": "Seja \"Dominik\" ou \"Will of the Maré Vermelha\" que estamos enfrentando.",
+   "quem": "Teddy",
+   "problema": "misto:of the"
+  },
+  {
+   "arq": "historia/01 Historia principal/030 29 Source Beacon.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx04315ba.tab.bytes",
+   "linha": "50",
+   "col": "Params[2]",
+   "en": "The Red Tide keeps chasing us with a clear purpose, likely driven by that \"Will\" called Cradle.",
+   "pt": "A Maré Vermelha continua nos perseguindo com um propósito claro, provavelmente conduzido por aquele \"Will\" chamado Cradle.",
+   "quem": "Liv",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/031 30 Stars Ensnared.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx04411ea.tab.bytes",
+   "linha": "74",
+   "col": "Params[2]",
+   "en": "This is how the deepest layer of the Ascension-Network looks—a fragment of its so-called... will.",
+   "pt": "É assim que a camada mais profunda dos Rede de Ascensão parece - um fragmento de seu chamado... Will.",
+   "quem": "Luna",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/036 35 Echoes Adrift.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx05710ba.tab.bytes",
+   "linha": "161",
+   "col": "Params[2]",
+   "en": "Of course, the biggest wild card...",
+   "pt": "Claro, o maior card selvagem...",
+   "quem": "",
+   "problema": "misto:card"
+  },
+  {
+   "arq": "historia/01 Historia principal/039 38 Sightline Breach.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx06211ba.tab.bytes",
+   "linha": "756",
+   "col": "Params[2]",
+   "en": "Sigh... And what about you, Ms. Doom-and-Gloom?",
+   "pt": "Suspiro... E quanto a você, Srta. Doom-and-Gloom?",
+   "quem": "Teddy",
+   "problema": "misto:and"
+  },
+  {
+   "arq": "historia/01 Historia principal/042 41 Homecoming Voyage.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx06606ba.tab.bytes",
+   "linha": "33",
+   "col": "Params[2]",
+   "en": "Stop. It has to stop. She has to stop. Keep using the [Crown's] power like this, and F.O.S. will...",
+   "pt": "Pare. Tem que parar. Ela tem que parar. Continue usando o poder [do Crown] assim, e FOS. Will...",
+   "quem": "",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/043 42 Steering By Light.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx06808ba.tab.bytes",
+   "linha": "267",
+   "col": "Params[2]",
+   "en": "Faith doesn't have a body. Will doesn't have mass. But the ocean is vast and real. We can't save everyone. Not with what we have.",
+   "pt": "A fé não tem corpo. Will não tem massa. Mas o oceano é vasto e real. Não podemos salvar todos. Não com o que temos.",
+   "quem": "Cordelia",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/043 42 Steering By Light.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx06808ba.tab.bytes",
+   "linha": "295",
+   "col": "Params[2]",
+   "en": "...What exactly are we supposed to keep these people alive with? Will? Faith?",
+   "pt": "Com o que exatamente devemos manter essas pessoas vivas? Will? Fé?",
+   "quem": "Lieutenant Junior Grade Lyndae",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/043 42 Steering By Light.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx06808ba.tab.bytes",
+   "linha": "359",
+   "col": "Params[2]",
+   "en": "Faith was weightless, and will was no magic, yet somehow they could drive the human frame past every boundary.",
+   "pt": "A fé era sem peso, e o Will não era mágico, mas de alguma forma eles poderiam conduzir o frame humano através de cada limite.",
+   "quem": "",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/043 42 Steering By Light.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx06812ba.tab.bytes",
+   "linha": "197",
+   "col": "Params[2]",
+   "en": "I thought you said will was no magic.",
+   "pt": "Pensei que você disse que Will não era mágica.",
+   "quem": "Larsen",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/01 Historia principal/044 43 Anchored in Faith.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx06904ba.tab.bytes",
+   "linha": "148",
+   "col": "Params[2]",
+   "en": "Following \"The Atlantic Eye: Foundations of Engineering\", Adelyde rigs up a makeshift suspension point. She hoists the cross cannon with a chain, then slowly works it up to the right height before shouldering it.",
+   "pt": "Após \"The Atlantic Eye: Fundations of Engineering\", Adelyde prepara um ponto de suspensão improvisado. Ela iça o canhão cruzado com uma corrente, e lentamente o trabalha até a altura certa antes de o ombro.",
+   "quem": "",
+   "problema": "misto:of"
+  },
+  {
+   "arq": "historia/01 Historia principal/044 43 Anchored in Faith.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx06905ba.tab.bytes",
+   "linha": "94",
+   "col": "Params[2]",
+   "en": "Third, they underestimated will.",
+   "pt": "Terceiro, subestimaram o Will.",
+   "quem": "Rusalka",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/02 Historia oculta/004 04 Forgotten Sand.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movieyc00404ba.tab.bytes",
+   "linha": "9",
+   "col": "Params[2]",
+   "en": "Zack... will... send Emma... back to... Copperfield...",
+   "pt": "Zack... Will... Mande Emma... De volta para... Copperfield...",
+   "quem": "Zack",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/03 Floating Record/004 ER03 Left Unsaid.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx03113ba.tab.bytes",
+   "linha": "4",
+   "col": "Params[2]",
+   "en": "Will... not... allow...",
+   "pt": "Will... Não... Permita...",
+   "quem": "Mother",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/03 Floating Record/008 ER07 Soaring Beyond.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx04601ba.tab.bytes",
+   "linha": "324",
+   "col": "Params[2]",
+   "en": "SHE//THEY rise together, higher and higher...",
+   "pt": "Ela/they se levantar juntos, cada vez mais alto...",
+   "quem": "",
+   "problema": "misto:they"
+  },
+  {
+   "arq": "historia/03 Floating Record/009 ER08 The Long Goodbye.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx04707ba.tab.bytes",
+   "linha": "232",
+   "col": "Params[2]",
+   "en": "Birth year, date... all correct. The Punishing outburst happened, and my mother brought me to Babylonia... Due to severe illness and complications, I stayed in Star of Life's pediatric ward... rehabilitation...",
+   "pt": "Ano de nascimento, data... Tudo certo. A explosão de punição aconteceu, e minha mãe me trouxe para Babylonia... Devido a graves doenças e complicações, fiquei na enfermaria pediátrica da Star of Life... Reabilitação...",
+   "quem": "Wanshi",
+   "problema": "misto:of"
+  },
+  {
+   "arq": "historia/03 Floating Record/013 ER12 Spark to Wildfire.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx05521ba.tab.bytes",
+   "linha": "46",
+   "col": "Params[2]",
+   "en": "This should be your first time in Star of Life's intensive care unit—little do you know this will become a peculiar sort of normal in the future.",
+   "pt": "Esta deve ser a sua primeira vez na unidade de terapia intensiva da Star of Life. Pouco você sabe que isso vai se tornar um tipo peculiar de normal no futuro.",
+   "quem": "",
+   "problema": "misto:of"
+  },
+  {
+   "arq": "historia/04 Arcade Anima/002 On the Brink of Abyss.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviejs00204ea.tab.bytes",
+   "linha": "43",
+   "col": "Params[2]",
+   "en": "It sucks that Will wouldn't come with us. He was the best at this kind of thing.",
+   "pt": "É uma droga que Will não venha conosco. Ele era o melhor nesse tipo de coisa.",
+   "quem": "Clarence",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/04 Arcade Anima/002 On the Brink of Abyss.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviejs00204ea.tab.bytes",
+   "linha": "48",
+   "col": "Params[2]",
+   "en": "I bet you took the chance to settle a score, didn't you? Because Will was...",
+   "pt": "Aposto que você se arriscou a acertar contas, não foi? Porque Will estava...",
+   "quem": "Walker",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/04 Arcade Anima/002 On the Brink of Abyss.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviejs00204ea.tab.bytes",
+   "linha": "53",
+   "col": "Params[2]",
+   "en": "Chad's shouts were to no avail. He lost his authority as the captain the moment he decided to desert and turned a blind eye to the attack on Will.",
+   "pt": "Os gritos de Chad não foram suficientes. Ele perdeu a autoridade como capitão no momento em que decidiu desertar e fez vista grossa ao ataque ao Will.",
+   "quem": "",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/04 Arcade Anima/002 On the Brink of Abyss.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviejs00204ea.tab.bytes",
+   "linha": "76",
+   "col": "Params[2]",
+   "en": "The hatred he felt and the strange thrill he got from allowing Will's death got Chad through what Roland called \"the first round of the filtering.\" He does not want to give up his chance now just to start a petty fight.",
+   "pt": "O ódio que sentia e a estranha emoção que sentia ao permitir a morte de Will, fizeram com que o Chad passasse pelo que Roland chamou de \"a primeira rodada da filtragem\". Ele não quer desistir da chance agora só para começar uma briga.",
+   "quem": "",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/04 Arcade Anima/003 Come Play!.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviejs00301ea.tab.bytes",
+   "linha": "42",
+   "col": "Params[2]",
+   "en": "And I feel the need to voice my disagreement with your statement \"Sage is just gaming,\" Lazer.",
+   "pt": "E sinto a necessidade de expressar meu desentendimento com sua declaração \"Sage is just gaming\", Lazer.",
+   "quem": "Zavier",
+   "problema": "misto:is"
+  },
+  {
+   "arq": "historia/06 Extra oculta/002 EX02 Firn Night.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movieyc01401ba.tab.bytes",
+   "linha": "34",
+   "col": "Params[2]",
+   "en": "I mean... We're bionic machines, but that doesn't mean we converse through these... poses... And please, stop with the HAs too.",
+   "pt": "Quero dizer... Somos máquinas biônicas, mas isso não significa que conversemos através dessas... poses... E por favor, pare com os HAs também.",
+   "quem": "???",
+   "problema": "misto:has"
+  },
+  {
+   "arq": "historia/06 Extra oculta/005 EX05 Inscription of Labyrinth.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movieyc02009ea.tab.bytes",
+   "linha": "10",
+   "col": "Params[2]",
+   "en": "I... will... judge... again...",
+   "pt": "Eu... Will... Juiz... De novo...",
+   "quem": "Voodoo",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/07 Interludios/028 A Great Show.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviejz12306ba.tab.bytes",
+   "linha": "165",
+   "col": "Params[2]",
+   "en": "This actually sounds pretty catchy. I'm sure a remix would top the charts for at least a week. The title of the album may be \"Roland and His Friends among the Scrapheap\" or something like that.",
+   "pt": "Isso parece bem cativante. Tenho certeza que um remix seria o melhor por pelo menos uma semana. O título do álbum pode ser \"Roland and His Friends attroin the Scrapheap\" ou algo assim.",
+   "quem": "Roland",
+   "problema": "misto:the"
+  },
+  {
+   "arq": "historia/07 Interludios/030 Song of Flowers.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviejz12502ba.tab.bytes",
+   "linha": "87",
+   "col": "Params[2]",
+   "en": "Will... Prospero hear it too?",
+   "pt": "Will... Próspero também ouviu?",
+   "quem": "Girl",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/11 Eventos/301 Path of Stars.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movierg00208ba.tab.bytes",
+   "linha": "26",
+   "col": "Params[2]",
+   "en": "It's a place called \"Monastery of Purity\" near Camp B.",
+   "pt": "É um lugar chamado \"Monastery of Puity\" perto do acampamento B.",
+   "quem": "Celica",
+   "problema": "misto:of"
+  },
+  {
+   "arq": "historia/11 Eventos/302 Legend of the Executor - GR.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movierg00301ba.tab.bytes",
+   "linha": "109",
+   "col": "Params[2]",
+   "en": "Starting... Loading game—Le*end...of...H*ro...X",
+   "pt": "Começando... Carregando jogo - Le*end...of...H*ro...X",
+   "quem": "System",
+   "problema": "misto:of"
+  },
+  {
+   "arq": "historia/12 Eventos festivos/014 Dumplings and Dragons.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviehd01505ba.tab.bytes",
+   "linha": "126",
+   "col": "Params[2]",
+   "en": "The soldier rolls a Will check... Critical failure. He jumps over and disappears in the crack, following his sword.",
+   "pt": "O soldado rola um cheque de Will... Falha crítica. Ele pula e desaparece na fenda, seguindo sua espada.",
+   "quem": "Dungeon Master Ayla",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/12 Eventos festivos/017 Operation Happy-Go-Lucky.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviehd01102ba.tab.bytes",
+   "linha": "462",
+   "col": "Params[2]",
+   "en": "Liv and Nanami are holding several jack-in-the-boxes in their hands, and miniature musicians all spring out to perform. Your face was hit by one of the band members earlier.",
+   "pt": "Liv e Nanami estão segurando vários Jack-in-the-boxes em suas mãos, e músicos miniaturas todos saem para se apresentar. Seu rosto foi atingido por um dos membros da banda mais cedo.",
+   "quem": "",
+   "problema": "misto:the"
+  },
+  {
+   "arq": "historia/14 Colaboracoes/001 Untold Naraka.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviehd00602ba.tab.bytes",
+   "linha": "121",
+   "col": "Params[2]",
+   "en": "We. Will. Stop. Somewhere.",
+   "pt": "Nós. Will. Pare. Em algum lugar.",
+   "quem": "???",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/17 Multiversal Chronicles/001 The Godfall Revelation.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movierg01007ba.tab.bytes",
+   "linha": "438",
+   "col": "Params[2]",
+   "en": "Sanctuary, will... Execute!",
+   "pt": "Santuário, Will... Executar!",
+   "quem": "\"Angel\"",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/17 Multiversal Chronicles/001 The Godfall Revelation.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movierg01406ea.tab.bytes",
+   "linha": "895",
+   "col": "Params[1]",
+   "en": "<i>Nel suo profondo vidi che s'interna,\\nIn the heart of that light, I saw a new ending.\\n\\nlegato con amore in un volume,\\nIt is love that binds everything scattered across the stars.\\n\\nciò che per l'universo si squaderna.\\nAnd as you turn each page, I will be right there with you.</i>",
+   "pt": "<i>Nel suo profondo vidi che s'interna, \\n No coração dessa luz, vi um novo final. \\n \\n legado con amore em um volume, \\n É o amor que liga tudo espalhado pelas estrelas. \\n \\n ciò che per l'universo si szesterna. \\n E enquanto você vira cada página, eu estarei lá com você.</i>",
+   "quem": "",
+   "problema": "misto:per"
+  },
+  {
+   "arq": "historia/17 Multiversal Chronicles/002 Shrouded Requiem.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movierg01905ba.tab.bytes",
+   "linha": "417",
+   "col": "Params[2]",
+   "en": "\"Kamui... end your... rebellion... and come back... now. Obey... Mother's... will.\"",
+   "pt": "Kamui... Acabar com seu... Rebeldia... e voltar... Agora. Obedeça... Mãe... Will.\"",
+   "quem": "Catrayv",
+   "problema": "misto:will"
+  },
+  {
+   "arq": "historia/Afinidade/Nanami.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviehg15004ba.tab.bytes",
+   "linha": "300",
+   "col": "Params[2]",
+   "en": "The stall is filled with all sorts of game cartridges, comic books, sweet star-shaped cookies, and quirky jack-in-the-boxes, bringing endless delight to the children gathered around.",
+   "pt": "A barraca está cheia de cartuchos de jogos, quadrinhos, biscoitos em forma de estrela, e jack-in-the-boxes peculiares, trazendo prazer infinito para as crianças reunidas ao redor.",
+   "quem": "",
+   "problema": "misto:the"
+  },
+  {
+   "arq": "historia/Sem capitulo/ys.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movieys01101ea.tab.bytes",
+   "linha": "45",
+   "col": "Params[2]",
+   "en": "Do you think I'd say that? Lo... Commandant over there!",
+   "pt": "Achou que eu ia dizer isso? Per... Comandante aí!",
+   "quem": "Cottie",
+   "problema": "misto:per"
+  },
+  {
+   "arq": "interface/text.json",
+   "chave": "assets/temp/bytes/share/text/codetext.tab.bytes",
+   "linha": "20206104",
+   "col": "Text",
+   "en": "Ally chess upgrade configuration not found",
+   "pt": "Configuração de atualização do Ally Chess não encontrada",
+   "quem": "",
+   "problema": "misto:ally"
+  },
+  {
+   "arq": "itens/equip.json",
+   "chave": "assets/temp/bytes/share/equip/equipsuit.tab.bytes",
+   "linha": "1619",
+   "col": "SkillDescription[3]",
+   "en": "After entering annihilation state, the aphotic DMG increases by 30%. DMG of End is Nigh increases by 30%. Gain extra 10 Energy after the annihilation orb is eliminated.",
+   "pt": "Após entrar no estado de aniquilação, o Dano afótico aumenta em 30%. O Dano de End is Nigh aumenta em 30%. Recebe 10 de Energia extra após o orbe de aniquilação ser eliminado.",
+   "quem": "",
+   "problema": "misto:is"
+  },
+  {
+   "arq": "missoes/condition.json",
+   "chave": "assets/temp/bytes/share/condition/condition.tab.bytes",
+   "linha": "1050348",
+   "col": "Desc",
+   "en": "Roguelike 5 PVE Female Protagonist Stage 3 - Death of \"Gray Raven\"",
+   "pt": "Roguelike 5 PVE Protagonista Feminina Fase 3 - Death of \"Gray Raven\"",
+   "quem": "",
+   "problema": "misto:of"
+  },
+  {
+   "arq": "missoes/task.json",
+   "chave": "assets/temp/bytes/share/task/task.tab.bytes",
+   "linha": "20103",
+   "col": "Desc",
+   "en": "Complete challenge Dream with you! (Normal)",
+   "pt": "Concluir o desafio Dream with you! (Normal)",
+   "quem": "",
+   "problema": "misto:with you"
+  },
+  {
+   "arq": "missoes/task.json",
+   "chave": "assets/temp/bytes/share/task/task.tab.bytes",
+   "linha": "20113",
+   "col": "Desc",
+   "en": "Dream with you! (Hard) reaches A",
+   "pt": "Dream with you! (Difícil) atinge A",
+   "quem": "",
+   "problema": "misto:with you"
+  },
+  {
+   "arq": "tutoriais/functional.json",
+   "chave": "assets/temp/bytes/client/functional/skipfunctional.tab.bytes",
+   "linha": "20315",
+   "col": "Explain",
+   "en": "Coating Set Trial_The Godfall Revelation_Watanabe_Hell Sing",
+   "pt": "Teste de Conjunto de Revestimento_The Godfall Revelation_Watanabe_Hell Sing",
+   "quem": "",
+   "problema": "misto:the"
+  },
+  {
+   "arq": "tutoriais/functional.json",
+   "chave": "assets/temp/bytes/client/functional/skipfunctional.tab.bytes",
+   "linha": "20316",
+   "col": "Explain",
+   "en": "Coating Set Trial_The Godfall Revelation_Vera_Hollow Crown",
+   "pt": "Teste de Conjunto de Revestimento_The Godfall Revelation_Vera_Hollow Crown",
+   "quem": "",
+   "problema": "misto:the"
+  },
+  {
+   "arq": "tutoriais/functional.json",
+   "chave": "assets/temp/bytes/client/functional/skipfunctional.tab.bytes",
+   "linha": "20317",
+   "col": "Explain",
+   "en": "Coating Set Trial_The Godfall Revelation_Lilith_Roulette of Stolen Time",
+   "pt": "Teste de Conjunto de Revestimento_The Godfall Revelation_Lilith_Roulette of Stolen Time",
+   "quem": "",
+   "problema": "misto:the"
+  },
+  {
+   "arq": "tutoriais/functional.json",
+   "chave": "assets/temp/bytes/client/functional/skipfunctional.tab.bytes",
+   "linha": "20318",
+   "col": "Explain",
+   "en": "Coating Set Trial_The Godfall Revelation_Wanshi_Infernal Deliverance",
+   "pt": "Teste de Conjunto de Revestimento_The Godfall Revelation_Wanshi_Infernal Deliverance",
+   "quem": "",
+   "problema": "misto:the"
+  },
+  {
+   "arq": "tutoriais/guide.json",
+   "chave": "assets/temp/bytes/client/guide/guidetext.tab.bytes",
+   "linha": "50401006",
+   "col": "Content",
+   "en": "Complete <color=#57f0fb>target</color> missions to earn Black Cards, <color=#57f0fb>one of the game's key currencies</color>.",
+   "pt": "Complete missões <color=#57f0fb>target</color> para ganhar Cartões Negros, <color=#57f0fb>uma das principais moedas do jogo</color>.",
+   "quem": "",
+   "problema": "misto:target"
+  },
+  {
+   "arq": "tutoriais/guide.json",
+   "chave": "assets/temp/bytes/client/guide/guidetext.tab.bytes",
+   "linha": "63701141",
+   "col": "Content",
+   "en": "Cubes with the same number can merge into one. Upgrade the board after combining the <color=#57f0fb>target cube - Constellation Analysis</color>.",
+   "pt": "Cubos com o mesmo número podem ser mesclados em um só. Atualize o tabuleiro depois de combinar o <color=#57f0fb>target cube - Constellation Analysis</color>.",
+   "quem": "",
+   "problema": "misto:target"
+  }
+ ],
  "repeticao": [
   {
    "arq": "combate/fight.json",
@@ -36913,12 +37035,382 @@
    "problema": "ingles"
   },
   {
+   "arq": "historia/03 Floating Record/014 ER13 Woven Prologue.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviezx05909ba.tab.bytes",
+   "linha": "438",
+   "col": "Params[1]",
+   "en": "<color=#000000ff><size=35>Atiel van Wilmont Strazo</size></color>",
+   "pt": "<color=#000000ff><size=35>Atiel van Wilmont Strazo</size></color>",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
    "arq": "historia/11 Eventos/323 Amour Concerto.json",
    "chave": "assets/temp/bytes/client/movie/movies/moviehd04312ba.tab.bytes",
    "linha": "93",
    "col": "Params[2]",
    "en": "Dong dong...",
    "pt": "Dong dong...",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "historia/12 Eventos festivos/017 Operation Happy-Go-Lucky.json",
+   "chave": "assets/temp/bytes/client/movie/movies/moviehd01102ba.tab.bytes",
+   "linha": "378",
+   "col": "Params[2]",
+   "en": "Brrr brrr! Brrr brrr!",
+   "pt": "Brrr brrr! Brrr brrr!",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "historia/17 Multiversal Chronicles/001 The Godfall Revelation.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movierg01000ea.tab.bytes",
+   "linha": "304",
+   "col": "Params[1]",
+   "en": "<color=#FFFF00><size=60>Per me si va ne l'etterno dolore</size></color>",
+   "pt": "<color=#FFFF00><size=60>Per me si va ne l'etterno dolore</size></color>",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "historia/17 Multiversal Chronicles/001 The Godfall Revelation.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movierg01303ba.tab.bytes",
+   "linha": "539",
+   "col": "Params[1]",
+   "en": "<color=#FFFF00><size=60>Per me si va ne l'etterno dolore</size></color>",
+   "pt": "<color=#FFFF00><size=60>Per me si va ne l'etterno dolore</size></color>",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "historia/17 Multiversal Chronicles/001 The Godfall Revelation.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movierg01303ba.tab.bytes",
+   "linha": "569",
+   "col": "Params[1]",
+   "en": "<color=#FFFF00><size=60>Lasciate ogne speranza, voi ch'intrate</size></color>",
+   "pt": "<color=#FFFF00><size=60>Lasciate ogne speranza, voi ch'intrate</size></color>",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "historia/17 Multiversal Chronicles/001 The Godfall Revelation.json",
+   "chave": "assets/temp/bytes/client/movie/movies/movierg01402ba.tab.bytes",
+   "linha": "6",
+   "col": "Params[1]",
+   "en": "<i>Venite qui: qui son presso i gradini,</i>",
+   "pt": "<i>Venite qui: qui son presso i gradini,</i>",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/0ffbe02d0baf6ffa.uab",
+   "linha": "7231020974315326932",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/12625a4beda86c67.uab",
+   "linha": "7170540420192392557",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/1f8cd0735624de7d.uab",
+   "linha": "-787006292746225324",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/465b83b26c260aa1.uab",
+   "linha": "-1898280237929673048",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/465b83b26c260aa1.uab",
+   "linha": "-1496089692538152046",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/465b83b26c260aa1.uab",
+   "linha": "-322764294742741751",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/465b83b26c260aa1.uab",
+   "linha": "7993387246403005942",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "-8537504230975572859",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "-7838252537601739417",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "-7530741001970066150",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "-7476798150810074523",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "-6015676957565743402",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "-5796067183668368073",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "-3509325528589621666",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "1675784389248059491",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "5335864138644036941",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "5635346254445312538",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "5955913917182411866",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/50b678157e250183.uab",
+   "linha": "7404626562415824518",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/57b37a2d4640d830.uab",
+   "linha": "-9087298824672880519",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/57b37a2d4640d830.uab",
+   "linha": "-3047219450456427546",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/61abc89b1a8f0e8d.uab",
+   "linha": "-180189524908464955",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/61abc89b1a8f0e8d.uab",
+   "linha": "5095495189259023315",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/7876fa48b800e71d.uab",
+   "linha": "-4277280641961564068",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/847d11d52a2fc5c8.uab",
+   "linha": "-2993303409055590800",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/847d11d52a2fc5c8.uab",
+   "linha": "-1862763896884987656",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/91f5360c2a2c3080.uab",
+   "linha": "-1587502290636694941",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/91f5360c2a2c3080.uab",
+   "linha": "-795512527193017751",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/91f5360c2a2c3080.uab",
+   "linha": "8584273031651078342",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/efb2e9a75e60a625.uab",
+   "linha": "-4995354041939918085",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/bigworld.json",
+   "chave": "prefab:resource/matrix/f2fead5af0af1b37.uab",
+   "linha": "1525105726796033640",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
    "quem": "",
    "problema": "ingles"
   },
@@ -36949,6 +37441,16 @@
    "col": "m_Text",
    "en": "Stringer that Nobody Is Watching",
    "pt": "Stringer that Nobody Is Watching",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/fxui.json",
+   "chave": "prefab:resource/matrix/b38080f5488d3dfd.uab",
+   "linha": "4474080585214847972",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
    "quem": "",
    "problema": "ingles"
   },
@@ -37023,6 +37525,76 @@
    "problema": "ingles"
   },
   {
+   "arq": "interface/telas/uicloudgaming.json",
+   "chave": "prefab:resource/matrix/83088684ea1909af.uab",
+   "linha": "-1621007979888511114",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uieffect.json",
+   "chave": "prefab:resource/matrix/865a9ab92df87db5.uab",
+   "linha": "1566010348309548397",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uieffect.json",
+   "chave": "prefab:resource/matrix/ec01ab59bfe452e0.uab",
+   "linha": "-327787603628391473",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uifightdlc.json",
+   "chave": "prefab:resource/matrix/a5816e26d6730f6a.uab",
+   "linha": "-7866243006989044757",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uifightdlc.json",
+   "chave": "prefab:resource/matrix/a5816e26d6730f6a.uab",
+   "linha": "-5259810444821430639",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uifightdlc.json",
+   "chave": "prefab:resource/matrix/a5816e26d6730f6a.uab",
+   "linha": "-2376997770014915196",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uifightdlc.json",
+   "chave": "prefab:resource/matrix/a5816e26d6730f6a.uab",
+   "linha": "1831690744287062577",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
    "arq": "interface/telas/uigachalifu405.json",
    "chave": "prefab:document/matrix/94eab88f7d8a4ee3.uab",
    "linha": "-7769702562460430219",
@@ -37033,12 +37605,382 @@
    "problema": "ingles"
   },
   {
+   "arq": "interface/telas/uimusicgame.json",
+   "chave": "prefab:resource/matrix/01a130754bc00213.uab",
+   "linha": "-8483724107217062028",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uimusicgame.json",
+   "chave": "prefab:resource/matrix/01a130754bc00213.uab",
+   "linha": "5541815268650501899",
+   "col": "m_Text",
+   "en": "Configuration text",
+   "pt": "Configuration text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uirace.json",
+   "chave": "prefab:resource/matrix/68f1fdf367a8242a.uab",
+   "linha": "-5679603113075173899",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uirace.json",
+   "chave": "prefab:resource/matrix/68f1fdf367a8242a.uab",
+   "linha": "-339667820772824213",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uirace.json",
+   "chave": "prefab:resource/matrix/68f1fdf367a8242a.uab",
+   "linha": "4000298979990125746",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uirace.json",
+   "chave": "prefab:resource/matrix/c7ca818f0dff262f.uab",
+   "linha": "2558531029555649704",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
    "arq": "interface/telas/uirestaurant.json",
    "chave": "prefab:document/matrix/4fef3bd7ba3545b0.uab",
    "linha": "8580707078178440846",
    "col": "m_Text",
    "en": "Vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield",
    "pt": "Vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield vegetable yield",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uisocial.json",
+   "chave": "prefab:resource/matrix/38360db76fb61684.uab",
+   "linha": "746328975687984396",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uisocial.json",
+   "chave": "prefab:resource/matrix/38360db76fb61684.uab",
+   "linha": "5608468740970173582",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uisucceedboss.json",
+   "chave": "prefab:resource/matrix/8379cdd189b6d4cb.uab",
+   "linha": "-8672731895310749598",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uisucceedbosspopupchoosegarrison.json",
+   "chave": "prefab:resource/matrix/317b35f480410f28.uab",
+   "linha": "-8097322313536852717",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uisucceedbosspopupchooseweakness.json",
+   "chave": "prefab:resource/matrix/553973535ccdf0af.uab",
+   "linha": "-6505016090559745761",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uisucceedbosspopupskill.json",
+   "chave": "prefab:resource/matrix/0151744faa7f41d9.uab",
+   "linha": "-6875107746345029337",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uisucceedbosspopupskill.json",
+   "chave": "prefab:resource/matrix/0151744faa7f41d9.uab",
+   "linha": "8629727465150129675",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/2337948d4beb24a2.uab",
+   "linha": "-8951549270197391261",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/2337948d4beb24a2.uab",
+   "linha": "-5473960849754720339",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/2337948d4beb24a2.uab",
+   "linha": "-4803534143198106789",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/2337948d4beb24a2.uab",
+   "linha": "-3041711617119372371",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/2337948d4beb24a2.uab",
+   "linha": "1266855166833289841",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/2337948d4beb24a2.uab",
+   "linha": "5990505680672524227",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/77fc698461b21629.uab",
+   "linha": "-4473573821395910696",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/8daa258b1d5a204c.uab",
+   "linha": "-6617339022418430003",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "-6632975221643406853",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "-4752233301396609645",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "-4713790297452298210",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "-4708105657130393492",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "-3875105362415666899",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "1083382171530719089",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "1500158477913916123",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "2530372982304874723",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "2569608227100401684",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "3968419425815022131",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "4558358345772515466",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "4825886850430156913",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "4841651503404025017",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "6060405966943914869",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "6728933287684968467",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
+   "quem": "",
+   "problema": "ingles"
+  },
+  {
+   "arq": "interface/telas/uitheatre4.json",
+   "chave": "prefab:resource/matrix/b250fbba952713e5.uab",
+   "linha": "8522876949886119348",
+   "col": "m_Text",
+   "en": "Placeholder text",
+   "pt": "Placeholder text",
    "quem": "",
    "problema": "ingles"
   },

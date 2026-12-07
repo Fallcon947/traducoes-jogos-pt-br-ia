@@ -2,7 +2,7 @@
   "prefab:resource/matrix/002dafab91f4a958.uab": {
     "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkguidetipstypetips.prefab",
     "-2567000492735795232": {"m_Text": ["Boss Skill", "Habilidade do Chefe"]},
-    "3834231892648547061": {"m_Text": ["Placeholder Text", null]}
+    "3834231892648547061": {"m_Text": ["Placeholder Text", "Placeholder Text"]}
   },
   "prefab:resource/matrix/0c5f3714e8c44cb9.uab": {
     "_nome": "assets/product/ui/prefab/uifightdlc/uitheatre5/theatre5paneltimer.prefab",
@@ -40,11 +40,11 @@
   },
   "prefab:resource/matrix/a5816e26d6730f6a.uab": {
     "_nome": "assets/product/ui/componentprefab/uifightdlc/common/interact/panelinteract.prefab",
-    "-7866243006989044757": {"m_Text": ["Placeholder text", null]},
-    "-5259810444821430639": {"m_Text": ["Placeholder text", null]},
+    "-7866243006989044757": {"m_Text": ["Placeholder text", "Placeholder text"]},
+    "-5259810444821430639": {"m_Text": ["Placeholder text", "Placeholder text"]},
     "-4647493509310209992": {"m_Text": ["System Notice", "Aviso do Sistema"]},
-    "-2376997770014915196": {"m_Text": ["Placeholder text", null]},
-    "1831690744287062577": {"m_Text": ["Placeholder text", null]},
+    "-2376997770014915196": {"m_Text": ["Placeholder text", "Placeholder text"]},
+    "1831690744287062577": {"m_Text": ["Placeholder text", "Placeholder text"]},
     "4323028761302980742": {"m_Text": ["[Enemy Toughness Break]", "[Quebra de Resistência do Inimigo]"]}
   },
   "prefab:resource/matrix/ad584a9cbdb2b6b0.uab": {
@@ -98,7 +98,7 @@
     "-2809273673323443724": {"m_Text": ["Package Description", "Descrição do pacote"]},
     "-2736071172119489152": {"m_Text": ["Discard", "Descartar"]},
     "-2566637950332539945": {"m_Text": ["Freeze", "Freeze"]},
-    "-2301658019335888451": {"m_Text": ["Name", null]},
+    "-2301658019335888451": {"m_Text": ["Name", "Nome"]},
     "-2231897639619126543": {"m_Text": ["Sell", "Vender"]},
     "-1779189212590128108": {"m_Text": ["Unfreeze", "Descongelar"]},
     "-1730640659876474482": {"m_Text": ["Unfreeze", "Descongelar"]},
@@ -122,7 +122,7 @@
     "2904414989205650564": {"m_Text": ["Package Description", "Descrição do pacote"]},
     "3029992143669944327": {"m_Text": ["Player Name", "Nome do jogador"]},
     "3482213093580066592": {"m_Text": ["Exit", "Sair"]},
-    "3755051423692153464": {"m_Text": ["Name", null]},
+    "3755051423692153464": {"m_Text": ["Name", "Nome"]},
     "3872323346739081317": {"m_Text": ["Sell", "Vender"]},
     "4240611910933293479": {"m_Text": ["Auto Mode on", "Modo automático ativado"]},
     "4361628290889311360": {"m_Text": ["Attack", "Ataque"]},

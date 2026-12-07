@@ -7,7 +7,7 @@
     "_nome": "assets/product/ui/prefab/uisucceedbosschapter.prefab",
     "-9045214902516563388": {"m_Text": ["Normal", "Normal"]},
     "-8828256166191928408": {"m_Text": ["Station", "Estação"]},
-    "-8672731895310749598": {"m_Text": ["Placeholder text", null]},
+    "-8672731895310749598": {"m_Text": ["Placeholder text", "Placeholder text"]},
     "-8594264473747107800": {"m_Text": ["Main", "Início"]},
     "-8517702893012316552": {"m_Text": ["Back", "Voltar"]},
     "-7727241655366447532": {"m_Text": ["Auto Clear available when Points ≥xxx", "Limpeza automática disponível quando pontos ≥xxx"]},

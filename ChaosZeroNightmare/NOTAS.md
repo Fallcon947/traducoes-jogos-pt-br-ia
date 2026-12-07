@@ -113,8 +113,8 @@ Regras, glossário e fluxo completo: `GUIA_TRADUCAO.md`.
 | Arquivo | O que faz |
 |---|---|
 | `glossario.json` | 135 termos (formato comum, `common/glossario.py`), aprovados pelo usuário em 06/12/2026 |
-| `extrator/lotes.py` | `resumo`, `novo <qtd> [prefixo]`, `importar L0001`; ignora o legado; memória repete PT de EN idêntico e resolve textos sem nada a traduzir |
-| `extrator/qa.py` | marcações, glossário, gênero do protagonista, tamanho, inglês, repetição; `--lote L0001`; mostra o espaço usado no `text.db` |
+| `extrator/lotes.py` | `resumo`, `estado` (`ESTADO.md` e bloco do `ROADMAP.md`), `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L0001` (recusa PT corrompido), `formatar`; ignora o legado; memória repete PT de EN idêntico e resolve textos sem nada a traduzir |
+| `extrator/qa.py` | marcações, glossário, gênero do protagonista, tamanho, inglês, repetição, `$palavra-chave$` com verbo repetido; acento corrompido, inglês misturado e marcas duplicadas (`../common/integridade.py`); `--lote L0001`; mostra o espaço usado no `text.db`, arquivos de `textos/` fora do formato e arquivos soltos |
 
 Testado numa cópia de `textos/`: lote da interface e da história, QA do lote, importação e resumo.
 

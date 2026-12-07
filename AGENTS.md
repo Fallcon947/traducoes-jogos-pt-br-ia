@@ -14,7 +14,8 @@ Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de u
 | `launcher/src/TraducoesPTBR.cs` | Código do launcher (C#, WinForms, .NET 4) |
 | `launcher/assets/` | Ícone do launcher (controle de videogame com balão "PT"): `launcher.ico`, embutido no exe, e `launcher-icon.png`, gerados por `gerar_icone.py` (Pillow: `python gerar_icone.py launcher-icon.png launcher.ico`) |
 | `PGR/` | Punishing: Gray Raven — tradução v1.0 publicada (`PGR/AGENTS.md`, `PGR/GUIA_TRADUCAO.md`) |
-| `ChaosZeroNightmare/` | Chaos Zero Nightmare — formato decifrado, testes C e D confirmados no jogo (lobby e história em PT), montador do pacote pronto (`extrator/montar.py`), guia, glossário e lotes prontos (`ChaosZeroNightmare/GUIA_TRADUCAO.md`), textos extraídos em `textos/` (história com quem fala), tradução não iniciada (`ChaosZeroNightmare/NOTAS.md`) |
+| `<Jogo>/ESTADO.md` | Mapa do progresso de cada jogo (✅ 🔄 ⬜ por arquivo, %, pendentes), gerado por `lotes.py estado`; o resumo vai também para o `ROADMAP.md` |
+| `ChaosZeroNightmare/` | Chaos Zero Nightmare — formato decifrado e testado no jogo, montador do pacote (`extrator/montar.py`), guia e glossário (`ChaosZeroNightmare/GUIA_TRADUCAO.md`, `NOTAS.md`); interface traduzida (v0.1), história, cartas e itens pendentes |
 | `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, pull request) |
 | `common/` | Código compartilhado; migra aos poucos (`common/README.md`) |
 | `launcher/release.py` | Monta os ZIPs dos releases e assina o catálogo (seção Release) |
@@ -127,6 +128,34 @@ O projeto não guarda backups (nem do exe, nem do manifest, nem de `textos/`): o
 4. Adicione `public static readonly Jogo X = new Jogo {...}` em `Jogos` e inclua-o em `Jogos.Todos`. Escreva também o `CandidatosX()` em `Deteccao` e o leitor da versão instalada em `Versoes`, no mesmo formato do campo `jogo`.
 5. Opcional: ponha um ícone quadrado em `<Jogo>/icone.png`. Sem ele, o launcher usa o ícone do executável do jogo instalado (ou as iniciais do nome).
 6. Recompile, rode `--preview` para conferir as telas e teste com `--jogo <id> --verify` (só leitura).
+
+## Traduzir e corrigir: use as ferramentas, não escreva scripts
+
+Os comandos de cada jogo cobrem o trabalho de tradução. **Não crie scripts, listas ou dumps** (`.py`, `.ps1`, `.txt`, `.json` avulsos) no repositório para traduzir, consultar ou corrigir textos. Uso, a partir da pasta do jogo:
+
+| Para | Comando |
+|---|---|
+| Ver quanto falta | `python extrator/lotes.py resumo` (por pasta, na tela) |
+| Atualizar o mapa do progresso | `python extrator/lotes.py estado`: grava `<Jogo>/ESTADO.md` (cada arquivo de `textos/` com ✅ completo, 🔄 parcial com %, ⬜ não iniciado; no PGR também por tabela) e o bloco "Progresso" do `ROADMAP.md`. Rode depois de importar lotes e commite os dois |
+| Consultar textos (contexto, um termo, uma área) | `python extrator/lotes.py ver <prefixo ou chave> [--pendentes\|--traduzidos] [--busca REGEX]` |
+| Traduzir pendências | `lotes.py novo <qtd> <prefixo>` → grave `traducao/lotes/L####_pt.json` → `qa.py --lote L####` → `lotes.py importar L####` |
+| Corrigir o que o QA sinalizou | `python extrator/qa.py` → `lotes.py revisar <qtd> --qa <tipo>` → grave só os ids que mudam no `_pt.json` → `qa.py --lote` → `importar` |
+| Corrigir acentos corrompidos | `lotes.py revisar <qtd> --qa acento --sugerir` (ou `--busca REGEX --sugerir`): a ferramenta já grava no `_pt.json` o que resolveu ("Puni??o" → "Punição", " ? " → "à", "—" ou "é"); confira, corrija à mão só o que ela listar e importe |
+| Corrigir textos já traduzidos por busca | `lotes.py revisar <qtd> [prefixo] --busca REGEX` (no CZN também `--chaves k1,k2`) |
+| Corrigir um texto só | edite a linha em `textos/` com a ferramenta de edição de arquivos (o EN nunca) e rode `qa.py` |
+| Consertar o formato de `textos/` (CZN) | `python extrator/lotes.py formatar` |
+
+Se faltar uma função, não contorne com um script: proponha a mudança no `lotes.py`/`qa.py` (ou em `common/`), documentada aqui, para valer para todos. Uma verificação descartável, se for inevitável, fica na pasta temporária do sistema, fora do repositório, e é apagada ao final. O `qa.py` completo avisa de arquivos soltos (fora do git) na pasta do jogo. Termine com `git status` mostrando só o que você quis mudar.
+
+**Acentos.** O terminal do Windows troca acentos por `?` quando o texto passa por ele. Por isso:
+
+- nunca passe texto em português por argumento, pipe, `echo` ou here-string;
+- grave o `_pt.json` (e qualquer arquivo com PT) com a ferramenta de escrita de arquivos do agente, em UTF-8;
+- no PowerShell, rode antes `$env:PYTHONUTF8=1; $env:PYTHONIOENCODING='utf-8'` para ler a saída dos scripts.
+
+O `importar` recusa um lote com texto corrompido (`?` no lugar de acento, inclusive "??" e "?-lo", mojibake) ou um `_pt.json` fora de UTF-8. O `qa.py` sinaliza ainda `misto` (inglês no meio do PT), `acento?`, `marcas:dupla` e `marcas:enchimento`. As checagens ficam em `common/integridade.py`.
+
+**Marcas.** O PT leva as mesmas marcas do EN, envolvendo os termos equivalentes. Não acrescente marcas vazias (`<color=#ffda58> </color>`) nem soltas depois do ponto final só para igualar a contagem: reestruture a frase.
 
 ## Restrições (valem para todos os jogos)
 

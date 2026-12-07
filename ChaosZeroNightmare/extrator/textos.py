@@ -66,13 +66,17 @@ def ler(rel, base=None):
         return json.load(f)
 
 
-def gravar(path, dados):
-    """Uma linha por texto, para diffs legíveis."""
-    os.makedirs(os.path.dirname(path), exist_ok=True)
+def formatar(dados):
+    """Conteúdo de um arquivo de textos/: uma linha por texto, para diffs legíveis."""
     linhas = ['  %s: %s' % (json.dumps(k, ensure_ascii=False), json.dumps(v, ensure_ascii=False))
               for k, v in dados.items()]
+    return '{\n' + ',\n'.join(linhas) + '\n}\n'
+
+
+def gravar(path, dados):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8', newline='\n') as f:
-        f.write('{\n' + ',\n'.join(linhas) + '\n}\n')
+        f.write(formatar(dados))
 
 
 def espaco(rel):
