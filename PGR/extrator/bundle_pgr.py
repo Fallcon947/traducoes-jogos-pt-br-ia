@@ -1,17 +1,18 @@
 """Utilitários para abrir bundles do PGR (cabeçalho Kuro + UnityFS + UnityCN)."""
-import importlib.util
 import os
+import sys
 
 import UnityPy
+
+_RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+if _RAIZ_REPO not in sys.path:
+    sys.path.append(_RAIZ_REPO)
 
 
 def _ambiente():
     """common/ambiente.py (lê o .env da raiz do repositório)."""
-    caminho = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'common', 'ambiente.py')
-    spec = importlib.util.spec_from_file_location('common_ambiente', caminho)
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    return m
+    from common import ambiente
+    return ambiente
 
 
 # Chave UnityCN do cliente (>= 3.4). Não fica no repositório: vem de PGR_CHAVE_UNITYCN (.env).

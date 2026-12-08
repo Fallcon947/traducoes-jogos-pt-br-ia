@@ -11,13 +11,15 @@ Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de u
 | Caminho | Função |
 |---|---|
 | `TraducoesPTBR.exe` | Launcher compilado. Lista os jogos, detecta a pasta e a versão de cada um, baixa o pacote da tradução pelo catálogo, aplica com backup e restaura |
-| `launcher/src/TraducoesPTBR.cs` | Código do launcher (C#, WinForms, .NET 4) |
+| `launcher/src/` | Código do launcher (C#, WinForms, .NET 4), um arquivo por assunto: `Modelo.cs` (manifest, diário, `Jogo`), `Jogos.cs` (jogos e leitura da versão instalada), `Situacao.cs` (estado de cada jogo e textos da tela), `Catalogo.cs` (catálogo assinado e chave pública), `Pacotes.cs`, `Installer.cs` (aplicar, backup, restaurar), `Atualizacoes.cs` (`VersaoAtual`), `Deteccao.cs`, `Visual.cs` (cores, botões, cartões) e `TraducoesPTBR.cs` (janela e linha de comando) |
 | `launcher/assets/` | Ícone do launcher (controle de videogame com balão "PT"): `launcher.ico`, embutido no exe, e `launcher-icon.png`, gerados por `gerar_icone.py` (Pillow: `python gerar_icone.py launcher-icon.png launcher.ico`) |
-| `PGR/` | Punishing: Gray Raven — tradução v1.1 publicada |
-| `ChaosZeroNightmare/` | Chaos Zero Nightmare — interface traduzida (v0.2); história, cartas e itens pendentes |
+| `PGR/` | Punishing: Gray Raven — tradução v1.2 publicada (98,8%) |
+| `ChaosZeroNightmare/` | Chaos Zero Nightmare — interface e história principal traduzidas (v0.3); outras histórias, cartas e itens pendentes |
 | `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, branch e pull request, sem fork) |
-| `common/` | Código compartilhado; migra aos poucos (`common/README.md`) |
-| `launcher/release.py` | Monta os ZIPs dos releases e assina o catálogo (seção Release) |
+| `common/` | Código compartilhado: o motor dos lotes e do QA, memória de tradução, glossário, integridade, estado e a verificação dos PRs (`common/README.md`) |
+| `tests/` | Testes automáticos (`python -m unittest discover -s tests`, só biblioteca padrão) |
+| `.github/` | Verificação automática dos pull requests (`workflows/verificar-pr.yml`) e o modelo de descrição do PR |
+| `launcher/release.py` | Compila o launcher, confere e monta os ZIPs dos releases e assina o catálogo (seção Release) |
 | `catalogo.json`, `catalogo.sig` | Catálogo dos pacotes publicados e sua assinatura; o launcher lê os dois da branch main |
 
 Os scripts de cada jogo derivam os caminhos da própria pasta (`RAIZ` = pasta acima de `extrator/`).
@@ -62,7 +64,7 @@ Não crie outros `.md` de instruções (notas, instruções por tarefa, glossár
 |---|---|
 | `extrator/` | Scripts do jogo. Obrigatórios: `lotes.py` e `qa.py` (mesmos comandos nos dois jogos, tabela "use as ferramentas"), o extrator do EN e o montador do pacote |
 | `textos/` | A fonte da tradução: JSON com `[EN, PT]` por texto, em subpastas por assunto. PT `null` = pendente; PT igual ao EN = mantido em inglês |
-| `traducao/` | Dados de trabalho: `lotes/` (fora do git), `qa.json` e os relatórios do extrator e do montador |
+| `traducao/` | Dados de trabalho: `lotes/` e `qa.json` (fora do git) e os relatórios do extrator e do montador |
 | `extracao/` | Extração do jogo em inglês ou o registro dela (`info.json`); o que for grande fica fora do git |
 | `payload/` | Gerado pelo montador; fora do git (vai no ZIP) |
 | `manifest.json`, `traducao.json` | Pacote para o launcher e versões (seção Launcher) |
@@ -150,7 +152,7 @@ Clicar num cartão abre a tela do jogo, com:
 
 O launcher procura o pacote de cada jogo em três lugares (`Pacotes.Candidatos`):
 
-1. **Pasta ao lado do exe** (`<Pasta>/manifest.json`, como no repositório ou num ZIP completo). Vale se o SHA-256 do manifest for o fixado em `Jogo.ManifestSha256` ou um dos publicados no catálogo.
+1. **Pasta ao lado do exe** (`<Pasta>/manifest.json`, como no repositório ou num ZIP completo). Vale se o SHA-256 do manifest estiver no catálogo baixado ou no `catalogo.json` assinado ao lado do exe (o do repositório, regravado por `release.py pacote`). `Jogo.ManifestSha256` é só uma reserva e não precisa mudar a cada release: depois do `pacote`, o launcher do repositório já aceita o pacote novo, sem recompilar.
 2. **Pacote já baixado**, em `%LocalAppData%\TraducoesPTBR\pacotes\<id>\<versão>\`. Fica só a versão mais recente de cada jogo.
 3. **Entrada do catálogo ainda não baixada.** **Aplicar tradução** baixa o ZIP do release, confere tamanho e SHA-256, extrai só dentro da pasta de cache e confere o manifest.
 
@@ -169,23 +171,23 @@ O motor (`Installer`) é o mesmo para todos: confere o manifest, faz backup dos 
 Linha de comando: `TraducoesPTBR.exe [--jogo <id>] --verify|--apply|--baixar|--restore|--validate-restore|--detectar <pasta> [saida]`. `--apply` e `--baixar` baixam o pacote se preciso; `--verify` usa só o que já estiver no disco.
 Sem `--jogo`, usa `pgr`. Também aceita `--consultar-atualizacoes <saida>` e `--preview` (grava `launcher-inicio.png` e um `launcher-jogo-<id>.png` por jogo ao lado do exe; ficam fora do git).
 
-Para compilar:
+Para compilar (todos os `launcher/src/*.cs`, com o `csc.exe` do .NET Framework 4 que vem no Windows):
 
 ```powershell
-cd launcher\src; C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe -nologo -target:winexe -optimize+ -codepage:65001 -win32icon:..\assets\launcher.ico -out:..\..\TraducoesPTBR.exe -r:System.Web.Extensions.dll -r:System.Windows.Forms.dll -r:System.Drawing.dll -r:System.IO.Compression.dll TraducoesPTBR.cs
+python launcher/release.py compilar
 ```
 
 O projeto não guarda backups (nem do exe, nem do manifest, nem de `textos/`): o histórico do git cumpre esse papel. O único backup é o que o launcher faz dos originais dentro da pasta do jogo, necessário para restaurar.
 
 ### Como adicionar um jogo
 
-1. Crie a pasta `<Jogo>/` com o esqueleto de "Estrutura de cada jogo": os cinco documentos (copie as seções do `AGENTS.md` e do `TRANSLATION_GUIDE.md` de um jogo existente), `extrator/` com `lotes.py` e `qa.py`, e `textos/`. Inclua o jogo na lista do `CLAUDE.md`.
+1. Crie a pasta `<Jogo>/` com o esqueleto de "Estrutura de cada jogo": os cinco documentos (copie as seções do `AGENTS.md` e do `TRANSLATION_GUIDE.md` de um jogo existente), `extrator/` com `lotes.py` e `qa.py`, e `textos/`. O `lotes.py` é uma subclasse de `common.lotes.Jogo` (como ler, gravar e listar os textos; veja os dois jogos) e o `qa.py` chama `common.qa.main` com as checagens próprias. Inclua o jogo na lista do `CLAUDE.md` e um passo para ele em `.github/workflows/verificar-pr.yml`.
 2. Gere `<Jogo>/manifest.json` e `<Jogo>/payload/` no mesmo formato do PGR (veja `PGR/extrator/aplicar.py`). Quando dois jogos usarem a mesma função, mova-a para `common/`.
 3. Crie `<Jogo>/traducao.json` (campos acima) e faça o montador gravar `jogo` com `common/traducao.py`.
 4. Adicione `public static readonly Jogo X = new Jogo {...}` em `Jogos` e inclua-o em `Jogos.Todos`. Escreva também o `CandidatosX()` em `Deteccao` e o leitor da versão instalada em `Versoes`, no mesmo formato do campo `jogo`.
 5. Acrescente o jogo à tabela "Jogos" do `README.md` da raiz, no formato das linhas existentes: a célula "Traduzido" leva o marcador `<!-- progresso:<Pasta> -->`, que o `lotes.py estado` usa para gravar a %, e "Detalhes" leva os links relativos para o README, o roadmap e o mapa do progresso.
 6. Opcional: ponha um ícone quadrado em `<Jogo>/icone.png`. Sem ele, o launcher usa o ícone do executável do jogo instalado (ou as iniciais do nome).
-7. Recompile, rode `--preview` para conferir as telas e teste com `--jogo <id> --verify` (só leitura).
+7. Recompile (`release.py compilar`), rode `--preview` para conferir as telas e teste com `--jogo <id> --verify` (só leitura).
 
 ## Traduzir e corrigir: use as ferramentas, não escreva scripts
 
@@ -199,11 +201,16 @@ Os comandos de cada jogo cobrem o trabalho de tradução. **Não crie scripts, l
 | Traduzir pendências | `lotes.py novo <qtd> <prefixo>` → grave `traducao/lotes/L####_pt.json` → `qa.py --lote L####` → `lotes.py importar L####` |
 | Corrigir o que o QA sinalizou | `python extrator/qa.py` → `lotes.py revisar <qtd> --qa <tipo>` → grave só os ids que mudam no `_pt.json` → `qa.py --lote` → `importar` |
 | Corrigir acentos corrompidos | `lotes.py revisar <qtd> --qa acento --sugerir` (ou `--busca REGEX --sugerir`): a ferramenta já grava no `_pt.json` o que resolveu ("Puni??o" → "Punição", " ? " → "à", "—" ou "é"); confira, corrija à mão só o que ela listar e importe |
-| Corrigir textos já traduzidos por busca | `lotes.py revisar <qtd> [prefixo] --busca REGEX` (no CZN também `--chaves k1,k2`) |
+| Corrigir textos já traduzidos por busca | `lotes.py revisar <qtd> [prefixo] --busca REGEX` (ou `--chaves k1,k2`) |
 | Corrigir um texto só | edite a linha em `textos/` com a ferramenta de edição de arquivos (o EN nunca) e rode `qa.py` |
-| Consertar o formato de `textos/` (CZN) | `python extrator/lotes.py formatar` |
+| Consertar o formato de `textos/` | `python extrator/lotes.py formatar` |
+| Conferir o branch antes do PR | `python ../common/verificar_pr.py`: a mesma verificação que roda no PR (abaixo) |
 
-Se faltar uma função, não contorne com um script: proponha a mudança no `lotes.py`/`qa.py` (ou em `common/`), documentada aqui, para valer para todos. Uma verificação descartável, se for inevitável, fica na pasta temporária do sistema, fora do repositório, e é apagada ao final. O `qa.py` completo avisa de arquivos soltos (fora do git) na pasta do jogo. Termine com `git status` mostrando só o que você quis mudar.
+Os comandos e as mensagens são os mesmos em todos os jogos: o motor fica em `common/lotes.py` e `common/qa.py`, e o `lotes.py` de cada jogo só descreve como ele guarda os textos (um adaptador, `L.Jogo`); o `qa.py` do jogo só tem as checagens próprias (marcações, regras de gênero, espaço).
+
+**Branch.** O `importar` recusa gravar na branch `main` (crie antes um branch `traducao/<jogo>-<area>`), e o `novo`, o `revisar` e o `importar` avisam quando o branch está atrás da `origin/main` (rode `git fetch origin` e `git merge origin/main`; se o branch já entrou na `main`, crie outro a partir dela). Quem mantém o projeto libera a `main` com `$env:TRADUCOES_PERMITIR_MAIN=1`.
+
+Se faltar uma função, não contorne com um script: proponha a mudança em `common/lotes.py` ou `common/qa.py` (ou no adaptador do jogo), documentada aqui, para valer para todos. Uma verificação descartável, se for inevitável, fica na pasta temporária do sistema, fora do repositório, e é apagada ao final. O `qa.py` completo avisa de arquivos soltos (fora do git) na pasta do jogo. Termine com `git status` mostrando só o que você quis mudar.
 
 **Acentos.** O terminal do Windows troca acentos por `?` quando o texto passa por ele. Por isso:
 
@@ -214,6 +221,18 @@ Se faltar uma função, não contorne com um script: proponha a mudança no `lot
 O `importar` recusa um lote com texto corrompido (`?` no lugar de acento, inclusive "??" e "?-lo", mojibake) ou um `_pt.json` fora de UTF-8. O `qa.py` sinaliza ainda `misto` (inglês no meio do PT), `acento?`, `marcas:dupla` e `marcas:enchimento`. As checagens ficam em `common/integridade.py`.
 
 **Marcas.** O PT leva as mesmas marcas do EN, envolvendo os termos equivalentes. Não acrescente marcas vazias (`<color=#ffda58> </color>`) nem soltas depois do ponto final só para igualar a contagem: reestruture a frase.
+
+## Verificação dos pull requests
+
+Todo PR para a `main` passa pelo GitHub Actions (`.github/workflows/verificar-pr.yml`), que roda os testes de `tests/` e, em cada jogo, `common/verificar_pr.py` contra a `main`. O PR fica vermelho se um arquivo de `textos/` alterado:
+
+- não for JSON em UTF-8 ou estiver fora do formato do projeto;
+- ganhar ou perder textos, ou tiver o EN ou quem fala alterados (só o extrator do mantenedor muda isso);
+- tiver PT novo com acento trocado por `?`, mojibake ou caractere de controle.
+
+Também fica vermelho com lotes ou `qa.json` no commit e com o `STATUS.md` desatualizado. O QA do jogo roda só nos PT novos ou alterados e aparece no resumo da verificação como aviso, sem bloquear: quem revisa decide. Rode o mesmo antes de enviar, da pasta do jogo: `python ../common/verificar_pr.py` (ele regrava o `STATUS.md`; commite o que mudar).
+
+A `main` é protegida no GitHub: só recebe mudanças por pull request, com a verificação passando. O mantenedor (administrador do repositório) pode enviar direto, como no commit do catálogo de um release.
 
 ## Restrições (valem para todos os jogos)
 
@@ -237,12 +256,15 @@ O launcher e cada tradução saem em releases separados no GitHub. Quem monta tu
 
 Passos para publicar a tradução de um jogo:
 
-1. Monte o pacote (`aplicar.py --gravar` no PGR, `montar.py` no CZN). Confira `traducao.json`: a versão da tradução muda à mão.
-2. `python launcher/release.py pacote <id>`: grava `dist/<Pasta>-v<versão>.zip`, acrescenta a entrada em `catalogo.json` e assina (`catalogo.sig`).
-3. `python launcher/release.py publicar <id>`: cria o release `<id>-v<versão>` com o ZIP, pelo `gh`.
-4. Commite e envie `catalogo.json` e `catalogo.sig`. Só depois disso os launchers já instalados enxergam a versão nova.
+1. Monte o pacote (`aplicar.py --gravar` no PGR, `montar.py` no CZN).
+2. `python launcher/release.py preparar <id> --versao <nova>`: troca a versão no `traducao.json` e confere o que falta (versão nova no catálogo, manifest e payload completos, pacote montado depois da última mudança em `textos/`, título e mudanças da versão no `README.md` do jogo, linha do jogo no `README.md` da raiz, `textos/` commitado). Corrija o que ele apontar e rode de novo, sem `--versao`, até dar "pronto".
+3. `python launcher/release.py pacote <id>`: grava `dist/<Pasta>-v<versão>.zip`, acrescenta a entrada em `catalogo.json` e assina (`catalogo.sig`). A partir daqui, o launcher do repositório já aceita o pacote novo (teste com `--preview` ou `--jogo <id> --verify`).
+4. `python launcher/release.py publicar <id>`: cria o release `<id>-v<versão>` com o ZIP, pelo `gh`.
+5. Commite e envie `catalogo.json` e `catalogo.sig`. Só depois disso os launchers já instalados enxergam a versão nova.
 
-Para o launcher: compile, rode `python launcher/release.py launcher` e publique o ZIP com a tag `v<versão>`. O botão **Atualizações** compara essa tag com `Atualizacoes.VersaoAtual`.
+Não é preciso mexer no código do launcher nem recompilar para publicar uma tradução.
+
+Para o launcher: `python launcher/release.py compilar`, depois `python launcher/release.py launcher`, e publique o ZIP com a tag `v<versão>`. O botão **Atualizações** compara essa tag com `Atualizacoes.VersaoAtual`.
 
 A chave privada do catálogo fica fora do repositório, no caminho de `CATALOGO_CHAVE_PRIVADA` (`.env`; padrão `%USERPROFILE%\.traducoes-ptbr\catalogo_privada.pem`). Sem ela não dá para publicar versões que os launchers aceitem: guarde uma cópia segura. Se ela vazar, gere outra (`release.py chave`, depois de apagar a antiga), recompile e publique um launcher novo. Os antigos deixam de aceitar o catálogo.
 

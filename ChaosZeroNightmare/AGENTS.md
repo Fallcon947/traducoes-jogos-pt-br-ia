@@ -163,8 +163,8 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 
 | Arquivo | Função |
 |---|---|
-| `lotes.py` | `resumo`, `estado` (`STATUS.md` e bloco do `ROADMAP.md`), `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L0001` (recusa PT corrompido), `formatar`; ignora o legado; a memória repete o PT de EN idêntico e resolve textos sem nada a traduzir |
-| `qa.py` | Marcações, glossário, gênero do protagonista, tamanho, inglês, repetição, `$palavra-chave$` com verbo repetido; acento corrompido, inglês misturado e marcas duplicadas (`../common/integridade.py`); `--lote L0001`; mostra o espaço usado no `text.db`, arquivos de `textos/` fora do formato e arquivos soltos |
+| `lotes.py` | Adaptador do CZN para o motor comum (`../common/lotes.py`): formato plano de `textos/`, ordem de prioridade (`ORDEM`) e o legado fora (`IGNORAR`). Comandos: `resumo`, `estado` (`STATUS.md` e bloco do `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L0001` (recusa PT corrompido e a branch `main`), `formatar`; a memória repete o PT de EN idêntico e resolve textos sem nada a traduzir |
+| `qa.py` | Checagens próprias do CZN (marcações, gênero do protagonista, `longo` na interface, `$palavra-chave$` com verbo repetido) sobre o motor de `../common/qa.py` (glossário, tamanho, inglês, repetição, integridade); `--lote L0001`; mostra o espaço usado no `text.db`, arquivos de `textos/` fora do formato e arquivos soltos |
 
 **Pacote**
 
@@ -192,8 +192,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
    - Não crie scripts nem listas temporárias no repositório (`../AGENTS.md`, "use as ferramentas").
 2. `python extrator/qa.py` e revise `traducao/qa.json`.
 3. `python extrator/montar.py` (usa `CZN_JOGO`, ou passe a pasta do jogo).
-4. Troque `ManifestSha256` de `Jogos.CZN` em `../launcher/src/TraducoesPTBR.cs` pelo SHA-256 impresso e recompile (comando em `../AGENTS.md`).
-5. Mude a versão em `traducao.json` e registre a mudança no `README.md`. Publique pelo `../launcher/release.py` (`../AGENTS.md`, seção Release).
+4. Registre a mudança no `README.md` e publique pelo `../launcher/release.py` (`preparar czn --versao <nova>`, `pacote czn`, `publicar czn`; `../AGENTS.md`, seção Release). Não é preciso mexer no launcher: ele aceita o pacote pelo catálogo assinado.
 
 **Gravação por trechos.** Os volumes têm 190–300 MB. Para não levar GBs no pacote, as entradas do `manifest.json` têm `ranges` (`offset`, `size`, `blob`, `original_sha256`, `patched_sha256`): o launcher confere o arquivo inteiro (`baseline_sha256`), guarda só os trechos originais em `.CZN_PTBR_Backup/original/<caminho>.range-<offset>`, grava os trechos novos e confere o `patched_sha256`. A restauração grava os trechos originais de volta. Os trechos de um volume são o frame de cada arquivo alterado e os 8 bytes finais do rodapé (XXH64). Quando o jogo atualiza por cima da tradução, o launcher (v1.2+) refaz o backup dos trechos a partir dos arquivos novos.
 

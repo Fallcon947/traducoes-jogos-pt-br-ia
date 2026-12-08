@@ -210,7 +210,8 @@ def ler_pt(caminho, lote):
     import sys
     nome = os.path.basename(caminho)
     try:
-        pts = json.loads(open(caminho, 'rb').read().decode('utf-8-sig'))
+        with open(caminho, 'rb') as f:
+            pts = json.loads(f.read().decode('utf-8-sig'))
     except UnicodeDecodeError as e:
         sys.exit(f'{nome} não está em UTF-8 ({e}). Grave o arquivo com a ferramenta de escrita de arquivos do agente.')
     except ValueError as e:

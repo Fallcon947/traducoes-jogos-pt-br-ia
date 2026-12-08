@@ -1,0 +1,99 @@
+"""Testes das peças de cada jogo que não dependem do jogo instalado.
+
+Rode da raiz do repositório:  python -m unittest discover -s tests
+"""
+import importlib
+import os
+import struct
+import sys
+import unittest
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _modulo(jogo, nome):
+    """Importa extrator/<nome>.py de um jogo (os dois jogos têm módulos com o mesmo nome)."""
+    pasta = os.path.join(RAIZ, jogo, 'extrator')
+    for n in ('textos', 'lotes', 'qa', 'memoria', 'config_jogo', nome):
+        sys.modules.pop(n, None)
+    sys.path.insert(0, pasta)
+    try:
+        return importlib.import_module(nome)
+    finally:
+        sys.path.remove(pasta)
+
+
+class TabelaBinariaPGR(unittest.TestCase):
+    def setUp(self):
+        self.TB = _modulo('PGR', 'tabela_binaria')
+
+    def test_leb128_e_negativos(self):
+        L = self.TB.Leitor(bytes([0x05, 0xE5, 0x8E, 0x26, 0xFF, 0xFF, 0xFF, 0xFF, 0x0F]))
+        self.assertEqual(L.int(), 5)
+        self.assertEqual(L.int(), 624485)
+        self.assertEqual(L.int(), -1)          # 0xFFFFFFFF como i32
+
+    def test_string_terminada_em_zero_e_i32(self):
+        L = self.TB.Leitor('Olá'.encode() + b'\x00' + struct.pack('<i', -7) + b'\x01')
+        self.assertEqual(L.str(pool=False), 'Olá')
+        self.assertEqual(L.i32(), -7)
+        self.assertTrue(L.bool())
+
+    def test_float(self):
+        self.assertEqual(self.TB.Leitor(bytes([0x00])).float(), 0.0)
+        self.assertEqual(self.TB.Leitor(bytes([0x90, 0x4E])).float(), 1.0)   # 10000 / 10000
+
+
+class FormatoTextosPGR(unittest.TestCase):
+    def test_formatar_poe_informacao_antes_das_colunas(self):
+        T = _modulo('PGR', 'textos')
+        s = T.formatar({'c': {'1': {'Text': ['Hi', 'Oi'], '_quem': 'Lee'}}})
+        self.assertEqual(s, '{\n  "c": {\n    "1": {"_quem": "Lee", "Text": ["Hi", "Oi"]}\n  }\n}\n')
+
+
+class FormatoTextosCZN(unittest.TestCase):
+    def test_uma_linha_por_texto(self):
+        T = _modulo('ChaosZeroNightmare', 'textos')
+        self.assertEqual(T.formatar({'k': ['Hi', None, 'Lee']}), '{\n  "k": ["Hi", null, "Lee"]\n}\n')
+
+
+class XXH64CZN(unittest.TestCase):
+    def setUp(self):
+        os.environ.setdefault('CZN_CHAVE_XOR', '00' * 256)   # o teste não decifra nada
+        self.S = _modulo('ChaosZeroNightmare', 'ssra')
+
+    def test_vetores_conhecidos(self):
+        self.assertEqual(self.S.xxh64(b''), 0xEF46DB3751D8E999)
+        self.assertEqual(self.S.xxh64(b'a'), 0xD24EC4F1A98C6E5B)
+        self.assertEqual(self.S.xxh64(b'abc'), 0x44BC2CF5AD770999)
+
+    def test_entrada_longa_usa_os_quatro_acumuladores(self):
+        d = bytes(range(256)) * 4
+        self.assertEqual(self.S.xxh64(d), self.S.xxh64(bytearray(d)))
+        self.assertNotEqual(self.S.xxh64(d), self.S.xxh64(d, seed=1))
+
+
+class QAJogos(unittest.TestCase):
+    """As regras próprias de cada jogo no qa.py (sem ler textos/)."""
+
+    def test_pgr_tags_e_comandante(self):
+        Q = _modulo('PGR', 'qa')
+        Q._G = []
+        self.assertIn('tags', Q.verificar('Hit {0} times', 'Acerte vezes'))
+        self.assertEqual(Q.verificar('<phonetic=Ka>Ka</phonetic>', '<phonetic=Cá>Ka</phonetic>'), [])
+        self.assertIn('comandante:(a)', Q.verificar('Thanks', 'Obrigado(a)'))
+        self.assertIn('comandante:cansado',
+                      Q.verificar('The Commandant looks tired', 'O Comandante parece cansado'))
+
+    def test_czn_marcas_cifrao_longo(self):
+        Q = _modulo('ChaosZeroNightmare', 'qa')
+        Q._G = []
+        self.assertIn('marcas', Q.verificar('Deal #dmg# damage', 'Causa dano'))
+        self.assertIn('cifrao', Q.verificar('$use$ a card', 'usar $use$ uma carta'))
+        self.assertIn('longo', Q.verificar('OK', 'Confirmar agora mesmo', dict(arq='interface/ui.json')))
+        self.assertNotIn('longo', Q.verificar('OK', 'Confirmar agora mesmo', dict(arq='historia/x.json')))
+        self.assertIn('genero', Q.verificar('Thanks', 'Obrigado(a)'))
+
+
+if __name__ == '__main__':
+    unittest.main()

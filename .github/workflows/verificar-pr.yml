@@ -1,0 +1,49 @@
+# Confere cada pull request para a main: testes de common/ e dos jogos, e os textos alterados contra a base
+# (EN e quem fala intactos, formato, acentos corrompidos, STATUS.md atualizado; QA dos PT novos como aviso).
+# Só lê o repositório: não usa segredos nem a chave do catálogo.
+name: Verificar PR
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verificar-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # O repositório usa o formato SHA-256 do git, que o actions/checkout não busca: baixa com o git direto
+      # (repositório público, sem credenciais), com o histórico inteiro para comparar com a base.
+      - name: Baixar o repositório
+        env:
+          REPO: ${{ github.server_url }}/${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          BASE: ${{ github.base_ref }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "$REPO"
+          git fetch -q origin "+refs/heads/$BASE:refs/remotes/origin/$BASE" "+refs/pull/$PR/head:refs/remotes/pr/head"
+          git checkout -q --detach pr/head
+          git log --oneline -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+
+      - name: Testes
+        run: python -m unittest discover -s tests -v
+
+      - name: Textos do PGR
+        working-directory: PGR
+        run: python ../common/verificar_pr.py origin/${{ github.base_ref }}
+
+      - name: Textos do Chaos Zero Nightmare
+        working-directory: ChaosZeroNightmare
+        run: python ../common/verificar_pr.py origin/${{ github.base_ref }}

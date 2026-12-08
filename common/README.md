@@ -1,34 +1,37 @@
 # common/
 
-Código compartilhado entre os jogos. A migração é gradual: uma peça sai da pasta de um jogo e vem para cá
-quando o segundo jogo precisa dela. Até lá, ela fica no jogo onde nasceu.
+Código compartilhado entre os jogos. É um pacote Python (`common/__init__.py`): os scripts põem a raiz do
+repositório no `sys.path` e importam `from common import lotes`, sem carregar arquivos pelo caminho.
 
 ## O que já está aqui
 
 | Peça | Usada por |
 |---|---|
-| `ambiente.py`: `pasta(variavel, argumento)` e leitura do `.env` da raiz (configuração local, fora do git) | CZN (`extrator/config_jogo.py`) |
-| `traducao.py`: `ler` e `registrar_jogo` (`traducao.json`: versão da tradução e última versão do jogo traduzida) | PGR (`extrator/aplicar.py`) e CZN (`extrator/montar.py`, via `config_jogo.traducao()`) |
-| `glossario.py`: formato do `glossario.json` (campos e categorias na docstring); `carregar`, `compilar`, `termos_em`, `variantes_em`, `formatar`, `validar`, `tabela` e `atualizar_guia` (gera a seção 2 do guia entre `<!-- glossario:... -->`) | `lotes.py glossario`/`estado` e `qa.py` dos dois jogos (no PGR, por `PGR/extrator/glossario.py`) |
-| `integridade.py`: `corrompido` (acento trocado por `?`, mojibake, controle), `verificar` (mais inglês misturado, `acento?`, marcas duplicadas e de enchimento), `sugerir_acentos` e `preencher_sugestoes` (`revisar --sugerir`), `ler_pt` e `recusar_corrompidos` (leitura e trava do `_pt.json` no `importar`), `avisar_soltos` (arquivos fora do git na pasta do jogo) | `lotes.py` e `qa.py` dos dois jogos (pelo `sys.path`, acrescentado no fim para não encobrir os módulos do jogo) |
+| `lotes.py`: o motor dos lotes (`resumo`, `estado`, `glossario`, `novo`, `revisar`, `importar`, `ver`, `formatar`), as travas de branch (`conferir_branch`: recusa `importar` na `main`, avisa de branch atrás da `origin/main`) e a classe `Jogo`, o adaptador que cada jogo preenche (como ler, gravar e listar os textos; ordem de prioridade; o que fica de fora) | `extrator/lotes.py` dos dois jogos (subclasses `PGR` e `CZN`) |
+| `qa.py`: o motor do QA (`main`, `rodar`) e as checagens comuns (`glossario`, `variantes`, `neutro`, `tamanho`, `repeticao`, `ingles`) | `extrator/qa.py` dos dois jogos, que só acrescentam as checagens próprias |
+| `memoria.py`: memória de tradução (`exato`, `manter`, `modelo`), com a regra de "manter" e as variáveis passadas pelo jogo | lotes dos dois jogos (no PGR, com as regras de `PGR/extrator/memoria.py`) |
+| `glossario.py`: formato do `glossario.json` (campos e categorias na docstring); `carregar`, `compilar`, `termos_em`, `variantes_em`, `formatar`, `validar`, `tabela` e `atualizar_guia` (gera a seção 2 do guia entre `<!-- glossario:... -->`) | `lotes.py glossario`/`estado` e `qa.py` dos dois jogos |
+| `integridade.py`: `corrompido` (acento trocado por `?`, mojibake, controle), `verificar` (mais inglês misturado, `acento?`, marcas duplicadas e de enchimento), `sugerir_acentos` e `preencher_sugestoes` (`revisar --sugerir`), `ler_pt` e `recusar_corrompidos` (leitura e trava do `_pt.json` no `importar`), `avisar_soltos` (arquivos fora do git na pasta do jogo) | lotes, QA e `verificar_pr.py` |
 | `estado.py`: `gerar` (grava `<Jogo>/STATUS.md` com o mapa por arquivo, ✅ 🔄 ⬜ e %, e atualiza o bloco "Progresso" do `ROADMAP.md` entre os marcadores `<!-- estado:... -->`; grava a % traduzida no `README.md` do jogo, entre `<!-- progresso:... -->`, e na linha do jogo no `README.md` da raiz) | `lotes.py estado` dos dois jogos |
+| `verificar_pr.py`: compara os `textos/` do branch com a base (EN, quem fala, formato, acentos, lotes no commit, `STATUS.md`) e roda o QA do jogo só nos PT alterados | GitHub Actions (`.github/workflows/verificar-pr.yml`) e quem envia um PR |
+| `ambiente.py`: `pasta(variavel, argumento)` e leitura do `.env` da raiz (configuração local, fora do git) | CZN (`extrator/config_jogo.py`), PGR (`extrator/bundle_pgr.py`) e `launcher/release.py` |
+| `traducao.py`: `ler` e `registrar_jogo` (`traducao.json`: versão da tradução e última versão do jogo traduzida) | PGR (`extrator/aplicar.py`) e CZN (`extrator/montar.py`, via `config_jogo.traducao()`) |
 
-Como os módulos dos jogos têm o mesmo nome, carregue pelo caminho (`importlib.util.spec_from_file_location`),
-como em `PGR/extrator/glossario.py` e `ChaosZeroNightmare/extrator/lotes.py`.
+Os testes ficam em `tests/` na raiz (`python -m unittest discover -s tests`); `tests/test_common.py` testa os
+lotes com um jogo de mentira, sem precisar dos textos de nenhum jogo.
 
-## O que deve migrar
+## O que pode migrar
 
 | Peça | Hoje em | Quando migrar |
 |---|---|---|
-| QA de tags e placeholders (`【...】`, `<color>`, `{0}`) | `PGR/extrator/qa.py` e `ChaosZeroNightmare/extrator/qa.py` (marcações diferentes) | Quando as regras comuns (tamanho, repetição, inglês, gênero) valerem a pena unificar. |
-| Lotes e memória de tradução (`lotes.py`) | um por jogo (formatos de `textos/` diferentes: aninhado no PGR, plano no CZN) | Quando os dois formatos convergirem. |
-| Formato dos textos `[EN, PT]` (`textos.py`) | `PGR/extrator/` | Junto com os lotes. |
-| Formato de `manifest.json` + `payload/` | `PGR/extrator/aplicar.py` | Quando o montador do CZN existir. |
+| Formato de `manifest.json` + `payload/` | `PGR/extrator/aplicar.py` e `ChaosZeroNightmare/extrator/pacote.py` | Quando um terceiro jogo precisar. |
+| Regras de "manter original" e de variáveis da memória | `PGR/extrator/memoria.py` (o CZN usa só marcações e números) | Se o CZN passar a usar modelos com variáveis. |
 
-O launcher (motor de aplicar, restaurar e fazer backup, catálogo e download dos pacotes) já é comum e fica em `launcher/`, com o `release.py`, que monta os releases.
+O launcher (motor de aplicar, restaurar e fazer backup, catálogo e download dos pacotes) já é comum e fica em `launcher/`, com o `release.py`, que compila o launcher e monta os releases.
 
 ## Regras
 
-- Scripts daqui não podem conter caminhos de um jogo específico: recebem a raiz do jogo como argumento
-  ou por variável.
-- Antes de mover um script, confira se os comandos documentados em `<Jogo>/AGENTS.md` continuam funcionando.
+- Scripts daqui não podem conter caminhos de um jogo específico: recebem a raiz do jogo (ou o adaptador
+  `Jogo`) como argumento.
+- Antes de mudar o motor, rode os testes e confira se os comandos documentados em `<Jogo>/AGENTS.md` continuam
+  funcionando nos dois jogos.

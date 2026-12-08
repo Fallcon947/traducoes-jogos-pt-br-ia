@@ -97,10 +97,11 @@ Dicas:
    - `textos/` (e, na revisão de contexto, `contexto/por_linha/`);
    - os arquivos que o `lotes.py estado` regrava: `STATUS.md`, `ROADMAP.md`, os `README.md` e a seção 2 do `TRANSLATION_GUIDE.md`.
 
-   Descarte o resto que os scripts regravam, como `traducao/qa.json`:
+   O `qa.json` e os lotes ficam fora do git. Antes de commitar, rode a mesma verificação que o PR roda no
+   GitHub, da pasta do jogo, e só siga com `ok`:
 
    ```powershell
-   git restore PGR/traducao/qa.json
+   python ../common/verificar_pr.py
    ```
 
 4. Commite e envie o branch, e abra o PR para a `main`:
@@ -113,9 +114,11 @@ Dicas:
    gh pr create --base main --fill
    ```
 
-   Sem o `gh`, abra o PR pelo link que o `git push` mostra. Na descrição, diga o jogo, a área, o agente usado e quantos lotes foram feitos.
+   Sem o `gh`, abra o PR pelo link que o `git push` mostra. A descrição já vem com um modelo: diga o jogo, a área, o agente usado e quantos lotes foram feitos, e marque o que conferiu.
 
-5. Para corrigir o que o revisor pedir, commite no mesmo branch e envie de novo: o PR se atualiza sozinho.
+5. O GitHub roda a verificação do PR sozinho (testes e textos: EN intacto, formato, acentos, `STATUS.md`). Se ela ficar vermelha, abra o resumo da verificação no PR, corrija no mesmo branch e envie de novo. Os avisos do QA aparecem no mesmo resumo e não bloqueiam.
+
+6. Para corrigir o que o revisor pedir, commite no mesmo branch e envie de novo: o PR se atualiza sozinho.
 
 O PR é revisado por amostragem. Depois que ele entra, quem mantém o projeto monta o pacote, testa no jogo e publica a versão nova pelo launcher.
 
@@ -127,7 +130,8 @@ O PR é revisado por amostragem. Depois que ele entra, quem mantém o projeto mo
 - **Não instale nem execute ferramentas de terceiros** para extrair ou modificar os arquivos dos jogos.
 - **Não ponha no repositório** arquivos do jogo, chaves, caminhos da sua máquina, nomes ou e-mails.
 - **Não edite `textos/` à mão** com lotes abertos: o `importar` confere o inglês e pode recusar o que mudou.
-- **Nada vai direto para a `main`:** trabalhe num branch e mande um pull request (seção 6).
+- **Nada vai direto para a `main`:** trabalhe num branch e mande um pull request (seção 6). A `main` é protegida no GitHub, e o `lotes.py importar` recusa gravar nela.
+- **Comece cada trabalho novo de um branch novo,** criado da `main` atualizada (`git fetch origin` e `git switch -c traducao/<jogo>-<area> origin/main`). Um branch que já entrou na `main` não serve para o próximo PR: os lotes avisam quando o branch está atrás da `origin/main`.
 - **Respeite as decisões dos guias** (glossário, nomes em inglês, Comandante com gênero neutro), mesmo que você prefira outra forma. Para propor uma mudança de padrão, abra uma issue.
 
 Dúvidas e sugestões: abra uma issue no repositório.

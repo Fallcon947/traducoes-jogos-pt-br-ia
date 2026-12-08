@@ -12,7 +12,9 @@ def _carregar_env():
     caminho = os.path.join(RAIZ, '.env')
     if not os.path.exists(caminho):
         return
-    for linha in open(caminho, encoding='utf-8'):
+    with open(caminho, encoding='utf-8') as f:
+        linhas = f.read().splitlines()
+    for linha in linhas:
         linha = linha.strip()
         if not linha or linha.startswith('#') or '=' not in linha:
             continue

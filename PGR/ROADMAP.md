@@ -104,8 +104,8 @@ Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A confer�
 
 ## 4. Publicar cada revisão — [mínimo]
 
-- `aplicar.py --gravar`, `ManifestSha256` de `Jogos.PGR` em `../launcher/src/TraducoesPTBR.cs`, recompilar, registrar a mudança no `README.md`.
-- `python ../launcher/release.py pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
+- `aplicar.py --gravar` e registrar a mudança no `README.md`.
+- `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - Teste no jogo pelo usuário antes de publicar. `Atualizacoes.VersaoAtual` só muda em release oficial.
 
 Última vez: ✅ v1.1 (dezembro de 2026, 97,7% dos textos), com o launcher v1.1.
