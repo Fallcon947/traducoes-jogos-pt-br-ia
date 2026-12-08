@@ -8,7 +8,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## Resumo
 
-**98,8% traduzido**: 773.667 de 783.334 textos (9.667 pendentes). Arquivos: 1260 de 1263 completos; faltam 3 (3 🔄 parciais e 0 ⬜ não iniciados).
+**98,8% traduzido**: 774.011 de 783.334 textos (9.323 pendentes). Arquivos: 1261 de 1263 completos; faltam 2 (2 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -36,7 +36,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | historia/resumos.json | 100,0% | 4.541 / 4.541 | 0 | 1 / 0 / 0 | 0 |
 | interface | 100,0% | 13.708 / 13.708 | 0 | 7 / 0 / 0 | 0 |
 | interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
-| itens | 98,7% | 26.863 / 27.207 | 344 | 10 / 1 / 0 | 1 |
+| itens | 100,0% | 27.207 / 27.207 | 0 | 11 / 0 / 0 | 0 |
 | missoes | 100,0% | 80.764 / 80.764 | 0 | 8 / 0 / 0 | 0 |
 | modos | 100,0% | 22.413 / 22.413 | 0 | 32 / 0 / 0 | 0 |
 | personagens | 89,5% | 79.270 / 88.593 | 9.323 | 8 / 2 / 0 | 2 |
@@ -140,24 +140,7 @@ Todos os 804 arquivos completos.
 
 ## itens
 
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `itens/item.json` | 96,0% | 344 | 8.657 |
-
-<details><summary>✅ 10 arquivo(s) completo(s)</summary>
-
-- `itens/draw.json` (12.463)
-- `itens/drawticket.json` (28)
-- `itens/equip.json` (4.784)
-- `itens/gacha.json` (406)
-- `itens/lotto.json` (161)
-- `itens/mailcollectionbox.json` (451)
-- `itens/passport.json` (132)
-- `itens/purchase.json` (69)
-- `itens/scoretitle.json` (7)
-- `itens/shop.json` (49)
-
-</details>
+Todos os 11 arquivos completos.
 
 ## missoes
 
