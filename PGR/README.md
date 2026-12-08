@@ -1,4 +1,4 @@
-# PGR PT-BR v1.1 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.2 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 98,8% dos textos do jogo traduzidos** (774.011 de 783.334). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](STATUS.md).
@@ -12,7 +12,8 @@ Feita para a versão 4.9.1 do jogo (Steam global). A tela inicial do launcher mo
 - **Interface:** menus, mensagens, erros do servidor e textos fixos das telas.
 - **Outros textos:** missões, conquistas, condições, eventos, resumos de capítulo, nomes e descrições de itens. Ficam no original os nomes próprios, os títulos de capítulos e eventos e os marcadores de editor ("New Text", "Placeholder text"), que o jogo substitui em tempo de execução.
 - **Tutoriais:** passos dos tutoriais e guias de personagem.
-- **Ainda em inglês (cerca de 2% dos textos):** parte das descrições de habilidades, das dicas de combate, da lore dos itens e dos arquivos dos personagens.
+- **Combate e itens:** dicas, objetivos e mensagens das fases de combate; nomes, descrições e lore de todos os itens.
+- **Ainda em inglês (cerca de 1% dos textos):** parte dos arquivos dos personagens.
 
 ## Como instalar
 
@@ -22,6 +23,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.2):** combate e itens concluídos, com cerca de 8.500 textos novos: dicas e mensagens das fases de combate, lore e descrições dos itens (98,8% dos textos do jogo traduzidos).
 - **Dezembro de 2026 (v1.1, launcher v1.1):** cerca de 13 mil textos novos: tutoriais, guias de personagem e parte das habilidades (97,7% dos textos do jogo traduzidos). Acentos e marcações de cor corrigidos nesses textos. O launcher passou a restaurar o original mesmo quando o jogo atualizou um arquivo que a tradução não alterava.
 - **Dezembro de 2026 (launcher v1.0):** o pacote da tradução passou a ser baixado pelo launcher a partir de um catálogo assinado no GitHub. O ZIP do launcher ficou com menos de 1 MB.
 - **Dezembro de 2026 (v1.0):** a tradução passou a se chamar v1.0 e o launcher, v1.0. A tela inicial mostra a versão instalada de cada jogo e se a tradução é compatível com ela. O seletor de idioma e o botão da Steam saíram: **Restaurar original** volta ao jogo original.

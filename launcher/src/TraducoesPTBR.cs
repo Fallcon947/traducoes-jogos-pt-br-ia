@@ -54,7 +54,7 @@ public static class Jogos {
     public static readonly Jogo PGR = new Jogo {
         Id = "pgr", Nome = "Punishing: Gray Raven", Plataforma = "Steam", Pasta = "PGR",
         Exe = "PGR.exe", Processo = "PGR", PastaDados = "PGR_Data",
-        ManifestSha256 = "a046e7fdab5df1992d4bb77fb28b1bb598d6a72bfde27a4d9d1108c0a0f3b7e0",
+        ManifestSha256 = "09e7a98f64feb22d1dc5fa34ab2d285be1ceeb7f12e483a4c994349df15e75e4",
         BackupName = ".PGR_PTBR_Backup_v4.9",
         Candidatos = Deteccao.CandidatosPGR, VersaoInstalada = Versoes.PGR
     };

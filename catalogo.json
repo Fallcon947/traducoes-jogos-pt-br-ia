@@ -4,6 +4,23 @@
   "jogos": {
     "pgr": [
       {
+        "traducao": "1.2",
+        "jogo": "4.9.1",
+        "atualizado_em": "2026-12-08",
+        "conteudo": "História, eventos, afinidade, interface, missões, tutoriais, combate e itens (98,8% dos textos). 83 cenas com legendas. Parte dos arquivos dos personagens ainda em inglês.",
+        "tag": "pgr-v1.2",
+        "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/pgr-v1.2/PGR-v1.2.zip",
+        "tamanho": 610058043,
+        "sha256": "2c845818e39625de6bb471f94ca49843bc139b8b3f4c2e1a0c1a7c5711b7b1f9",
+        "manifest_sha256": "09e7a98f64feb22d1dc5fa34ab2d285be1ceeb7f12e483a4c994349df15e75e4",
+        "indices": {
+          "PGR_Data/StreamingAssets/document/matrix/index": "0dde4b32fab54bc05cfe65918caf4edf8356129485c9c13c79ffd5a62ea7d7b9",
+          "PGR_Data/StreamingAssets/document/launch/index": "7877d485921989be8143952e0f187570e53303a9a0fea5eafe4dd3eb392caace",
+          "PGR_Data/StreamingAssets/resource/matrix/InPkgIndex": "c7433829104f7fba2ed47b7ed6993edfa4b9a0f327c9cb9ea3a67ce2da65efa0",
+          "PGR_Data/StreamingAssets/resource/launch/index": "7b77f66246ff1ba1b35f2f7e84ac3ce803849b2d8392a514b43d9b0084d24c00"
+        }
+      },
+      {
         "traducao": "1.1",
         "jogo": "4.9.1",
         "atualizado_em": "2026-12-06",
@@ -77,5 +94,5 @@
       }
     ]
   },
-  "gerado_em": "2026-12-08T11:08:08"
+  "gerado_em": "2026-12-08T12:24:29"
 }
