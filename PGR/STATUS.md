@@ -1,6 +1,6 @@
 # Estado da tradução — Punishing: Gray Raven
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-07. Não edite à mão: rode o comando de novo depois de importar lotes.
+Gerado por `python extrator/lotes.py estado` em 2026-12-08. Não edite à mão: rode o comando de novo depois de importar lotes.
 
 Etiquetas: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. A coluna "Pendentes" conta textos sem PT.
 
@@ -8,12 +8,12 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## Resumo
 
-**97,7% traduzido**: 765.499 de 783.334 textos (17.835 pendentes). Arquivos: 1259 de 1263 completos; faltam 4 (4 🔄 parciais e 0 ⬜ não iniciados).
+**98,8% traduzido**: 774.011 de 783.334 textos (9.323 pendentes). Arquivos: 1261 de 1263 completos; faltam 2 (2 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | arquivo | 100,0% | 9.049 / 9.049 | 0 | 1 / 0 / 0 | 0 |
-| combate | 73,9% | 16.654 / 22.542 | 5.888 | 0 / 1 / 0 | 1 |
+| combate | 100,0% | 22.542 / 22.542 | 0 | 1 / 0 / 0 | 0 |
 | historia/01 Historia principal | 100,0% | 147.231 / 147.231 | 0 | 45 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
 | historia/03 Floating Record | 100,0% | 68.678 / 68.678 | 0 | 17 / 0 / 0 | 0 |
@@ -36,7 +36,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | historia/resumos.json | 100,0% | 4.541 / 4.541 | 0 | 1 / 0 / 0 | 0 |
 | interface | 100,0% | 13.708 / 13.708 | 0 | 7 / 0 / 0 | 0 |
 | interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
-| itens | 90,4% | 24.583 / 27.207 | 2.624 | 10 / 1 / 0 | 1 |
+| itens | 100,0% | 27.207 / 27.207 | 0 | 11 / 0 / 0 | 0 |
 | missoes | 100,0% | 80.764 / 80.764 | 0 | 8 / 0 / 0 | 0 |
 | modos | 100,0% | 22.413 / 22.413 | 0 | 32 / 0 / 0 | 0 |
 | personagens | 89,5% | 79.270 / 88.593 | 9.323 | 8 / 2 / 0 | 2 |
@@ -48,17 +48,7 @@ Todos os 1 arquivos completos.
 
 ## combate
 
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `combate/fight.json` | 73,9% | 5.888 | 22.542 |
-
-<details><summary><code>combate/fight.json</code>: 1 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `fighttips.tab.bytes` | 39,8% | 5.888 | 9.784 |
-
-</details>
+Todos os 1 arquivos completos.
 
 ## historia/01 Historia principal
 
@@ -150,24 +140,7 @@ Todos os 804 arquivos completos.
 
 ## itens
 
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `itens/item.json` | 69,7% | 2.624 | 8.657 |
-
-<details><summary>✅ 10 arquivo(s) completo(s)</summary>
-
-- `itens/draw.json` (12.463)
-- `itens/drawticket.json` (28)
-- `itens/equip.json` (4.784)
-- `itens/gacha.json` (406)
-- `itens/lotto.json` (161)
-- `itens/mailcollectionbox.json` (451)
-- `itens/passport.json` (132)
-- `itens/purchase.json` (69)
-- `itens/scoretitle.json` (7)
-- `itens/shop.json` (49)
-
-</details>
+Todos os 11 arquivos completos.
 
 ## missoes
 

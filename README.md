@@ -22,7 +22,7 @@ O launcher guarda um backup dos arquivos originais dentro da pasta do jogo. Pres
 
 | Jogo | Versão da tradução | Traduzido | Detalhes |
 |---|---|---|---|
-| Punishing: Gray Raven (Steam global) | v1.1, para o jogo 4.9.1 | 97,7% <!-- progresso:PGR --> | [Leia-me](PGR/README.md) · [Roadmap](PGR/ROADMAP.md) · [Mapa do progresso](PGR/STATUS.md) |
+| Punishing: Gray Raven (Steam global) | v1.1, para o jogo 4.9.1 | 98,8% <!-- progresso:PGR --> | [Leia-me](PGR/README.md) · [Roadmap](PGR/ROADMAP.md) · [Mapa do progresso](PGR/STATUS.md) |
 | Chaos Zero Nightmare (STOVE) | v0.3, para o build 198: interface e história principal | 19,7% <!-- progresso:ChaosZeroNightmare --> | [Leia-me](ChaosZeroNightmare/README.md) · [Roadmap](ChaosZeroNightmare/ROADMAP.md) · [Mapa do progresso](ChaosZeroNightmare/STATUS.md) |
 
 "Traduzido" é a parte dos textos do jogo já em português, atualizada por `lotes.py estado`. O roadmap traz as próximas etapas; o mapa do progresso, o que falta em cada arquivo. A última versão de cada jogo traduzida fica em `<pasta do jogo>/traducao.json`. Launcher: v1.3 (mostra a data da última atualização de cada tradução).
