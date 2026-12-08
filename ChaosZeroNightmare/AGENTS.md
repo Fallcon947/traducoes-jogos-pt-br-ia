@@ -144,7 +144,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 | Pasta | Função |
 |---|---|
 | `payload/objects/<sha256>` | Trechos traduzidos que o launcher grava no jogo (gerados por `montar.py`; fora do git) |
-| `traducao/` | `lotes/` (lotes abertos), `qa.json`, `mudancas.json` (PT antigo de textos cujo EN mudou) e `removidos.json` (chaves que sumiram do jogo) |
+| `traducao/` | `lotes/` (lotes abertos) e `qa.json`, os dois fora do git; `mudancas.json` (PT antigo de textos cujo EN mudou) e `removidos.json` (chaves que sumiram do jogo) |
 | `extracao/` | `info.json`: build, volume, tamanhos e SHA-256 das fontes da última extração |
 | `referencias/` | Código de terceiros, só para leitura (fora do git) |
 

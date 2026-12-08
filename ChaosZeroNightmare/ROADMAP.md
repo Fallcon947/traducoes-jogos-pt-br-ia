@@ -78,7 +78,7 @@ A cada pacote novo, aplicar pelo launcher e conferir:
 - acentos e símbolos (já confirmados nos testes C e D, mas vale olhar fontes de outras telas).
 
 - ✅ Testes C e D (lobby e história em PT, acentos, gravação por trechos).
-- ⬜ Conferência da interface traduzida (v0.1/v0.2) no jogo, ainda não relatada.
+- ⬜ Conferência da interface e da história principal traduzidas (v0.1 a v0.3) no jogo, ainda não relatada.
 
 Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem proteção própria (`ssr-stove-shield`).
 
@@ -101,8 +101,11 @@ Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem prote
   carta, tom misto (seção 12 do guia).
 - ✅ Etapas 3 e 4: toda a interface traduzida (12.677 textos).
 - ✅ Primeiro pacote real publicado (v0.1, build 196) e adaptado ao build 198 (v0.2).
+- ✅ História principal no pacote (v0.3, build 198).
 - ✅ Launcher que reaplica e restaura mesmo depois de a STOVE trocar os arquivos (v1.2).
 - ✅ QA de integridade comum (`../common/integridade.py`) e mapa do progresso (`STATUS.md`, `lotes.py estado`).
+- ✅ Data da última atualização da tradução no launcher (v1.3).
+- ✅ Motor comum dos lotes e do QA (`../common/lotes.py`, `../common/qa.py`), verificação automática dos pull requests e testes (`../tests/`).
 
 ## 3. Interface principal (`interface/ui_*`) — ✅ concluída
 
@@ -119,7 +122,7 @@ base para a memória (os mesmos rótulos se repetem em tabelas e cenas).
 aconselhamento, cidade. Dividir por arquivo (`lotes.py resumo --arquivos`). Os de jogabilidade (popup, toast,
 erros, battle, card) antes dos de conteúdo (sns, talk, counseling).
 
-## 5. História principal (`historia/story_main_*`) — 🔄 [muito alto], dividir por parte
+## 5. História principal (`historia/story_main_*`) — 🔄 só falta decidir o `part1`
 
 24.570 falas, ~224 mil palavras. Traduzir parte por parte, na ordem, com o contexto contínuo (quem fala, fala
 anterior). Um agente ou sessão por bloco de ~1.000 falas.
@@ -131,8 +134,8 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 | `story_main_part2` | 2.102 | ✅ |
 | `story_main_part3` | 3.179 | ✅ |
 | `story_main_part4` | 3.774 | ✅ |
-| `story_main_part5` | 4.098 | 🔄 |
-| `story_main_part6` | 5.357 | ⬜ |
+| `story_main_part5` | 4.098 | ✅ |
+| `story_main_part6` | 5.357 | ✅ |
 
 - ⬜ **Antes de começar:** descobrir se o jogo usa `part1`, `part1new` ou os dois (só 191 falas em comum; o
   `new` parece ser o prólogo refeito). Se só um for usado, o outro sai da fila. **[pouco]** + teste no jogo.
@@ -196,4 +199,4 @@ a história principal estiver traduzida.
 - `python ../launcher/release.py pacote czn` e `publicar czn`; commitar `catalogo.json` e `catalogo.sig`.
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v0.2 (dezembro de 2026, build 198), com o launcher v1.2.
+Última vez: ✅ v0.3 (dezembro de 2026, build 198, história principal), com o launcher v1.3.

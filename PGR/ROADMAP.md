@@ -88,7 +88,7 @@ O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 - **Antes de cada teste no jogo (etapa 3):** `qa.py` em todo `textos/`, corrigindo pelo menos **tags e placeholders**, que podem quebrar a exibição ou travar uma tela. **[pouco]**
 - Falso positivo conhecido: falas narradas entre `< >` (ex.: cap. 28 Polaris Bond) aparecem como "tags", mas são texto.
 
-Última vez: ✅ dezembro de 2026, antes da v1.1 (acentos corrompidos, inglês misturado e marcas de enchimento corrigidos nos textos novos).
+Última vez: ✅ dezembro de 2026, antes da v1.2 (textos de combate e itens). Desde então, o QA dos PT novos ou alterados também roda na verificação automática de cada pull request (`../common/verificar_pr.py`).
 
 ## 3. Testar no jogo (usuário) — [mínimo]
 
@@ -108,7 +108,7 @@ Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A confer�
 - `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - Teste no jogo pelo usuário antes de publicar. `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v1.1 (dezembro de 2026, 97,7% dos textos), com o launcher v1.1.
+Última vez: ✅ v1.2 (dezembro de 2026, 98,8% dos textos), com o launcher v1.3.
 
 ---
 
@@ -121,12 +121,15 @@ Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A confer�
 - ✅ Etapa 7 (pendências pequenas): história, interface e telas sem pendências.
 - ✅ Etapa 8, bloco 1 da história principal (capítulos 00 a 12), com resumos.
 - ✅ Etapa 9.1 (tutoriais) e parte das habilidades e guias de personagem (v1.1).
+- ✅ Etapas 9.2 e 9.3: combate e itens (v1.2).
 - ✅ Adaptação do pacote à atualização de dezembro de 2026 (etapa 1) e `mover_cenas` em `atualizar.py`.
 - ✅ Launcher multijogo com detecção automática da pasta do jogo (Steam e `libraryfolders.vdf`, registro de desinstalação, MuiCache e firewall, pastas comuns).
 - ✅ Pacote baixado pelo launcher a partir de um catálogo assinado no GitHub (launcher v1.0).
 - ✅ Restauração que não trava quando o jogo atualiza um arquivo (launcher v1.1) e reaplicação por cima de arquivos atualizados (launcher v1.2).
 - ✅ QA de integridade em `../common/integridade.py` (acento corrompido, inglês misturado, marcas duplicadas e de enchimento) e sugestão automática de acentos (`lotes.py revisar --sugerir`).
 - ✅ Mapa do progresso (`STATUS.md`, `lotes.py estado`).
+- ✅ Data da última atualização da tradução na tela inicial e na do jogo (launcher v1.3).
+- ✅ Motor comum dos lotes e do QA (`../common/lotes.py`, `../common/qa.py`), verificação automática dos pull requests e testes (`../tests/`).
 
 ## 5. Correções em massa já conhecidas — ✅ concluída
 
@@ -216,7 +219,7 @@ Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem d
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está em [`STATUS.md`](STATUS.md) (`lotes.py estado` atualiza; rode depois de cada importação).
 
 1. ✅ Tutoriais (`tutoriais/`).
-2. 🔄 Dicas de combate (`combate/fight.json`, tabela `fighttips`: 5.888 pendentes). **[muito alto]**
-3. 🔄 Habilidades dos personagens (`personagens/character.json`: 7.831 pendentes, quase todas em `characterskillupgradedetail` e `enhanceskillupgradedes`). **[muito alto]**: textos longos e cheios de tags.
-4. 🔄 Arquivos dos personagens (`personagens/trust.json`: 1.492 pendentes, em `characterstrangenews` e `characterinformation`). **[alto]**: textos longos.
-5. 🔄 Itens (`itens/item.json`: 2.624 pendentes). **[alto]**
+2. ✅ Dicas de combate (`combate/`, v1.2).
+3. ✅ Itens (`itens/`, v1.2).
+4. 🔄 Habilidades dos personagens (`personagens/character.json`: 7.831 pendentes, em `characterskillupgradedetail` 5.226, `enhanceskillupgradedes` 2.282 e `characterskillteach` 323). **[muito alto]**: textos longos e cheios de tags.
+5. 🔄 Arquivos dos personagens (`personagens/trust.json`: 1.492 pendentes, em `characterstrangenews` 983 e `characterinformation` 509). **[alto]**: textos longos.
