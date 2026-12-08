@@ -13,14 +13,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado.
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-07 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`STATUS.md`](STATUS.md).
+Atualizado em 2026-12-08 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`STATUS.md`](STATUS.md).
 
-**7,2% traduzido**: 12.677 de 175.742 textos (163.065 pendentes). Arquivos: 94 de 261 completos; faltam 167 (0 🔄 parciais e 167 ⬜ não iniciados).
+**19,7% traduzido**: 34.603 de 175.742 textos (141.139 pendentes). Arquivos: 100 de 261 completos; faltam 161 (0 🔄 parciais e 161 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
-| historia | 0,0% | 0 / 77.623 | 77.623 | 0 / 0 / 27 | 27 |
+| historia | 28,2% | 21.926 / 77.623 | 55.697 | 6 / 0 / 21 | 21 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 <!-- estado:fim -->
@@ -119,7 +119,7 @@ base para a memória (os mesmos rótulos se repetem em tabelas e cenas).
 aconselhamento, cidade. Dividir por arquivo (`lotes.py resumo --arquivos`). Os de jogabilidade (popup, toast,
 erros, battle, card) antes dos de conteúdo (sns, talk, counseling).
 
-## 5. História principal (`historia/story_main_*`) — ⬜ [muito alto], dividir por parte
+## 5. História principal (`historia/story_main_*`) — 🔄 [muito alto], dividir por parte
 
 24.570 falas, ~224 mil palavras. Traduzir parte por parte, na ordem, com o contexto contínuo (quem fala, fala
 anterior). Um agente ou sessão por bloco de ~1.000 falas.
@@ -127,11 +127,11 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 | Parte | Falas | Estado |
 |---|---:|---|
 | `story_main_part1` | 2.644 | ⬜ |
-| `story_main_part1new` | 3.416 | ⬜ |
-| `story_main_part2` | 2.102 | ⬜ |
-| `story_main_part3` | 3.179 | ⬜ |
-| `story_main_part4` | 3.774 | ⬜ |
-| `story_main_part5` | 4.098 | ⬜ |
+| `story_main_part1new` | 3.416 | ✅ |
+| `story_main_part2` | 2.102 | ✅ |
+| `story_main_part3` | 3.179 | ✅ |
+| `story_main_part4` | 3.774 | ✅ |
+| `story_main_part5` | 4.098 | 🔄 |
 | `story_main_part6` | 5.357 | ⬜ |
 
 - ⬜ **Antes de começar:** descobrir se o jogo usa `part1`, `part1new` ou os dois (só 191 falas em comum; o
