@@ -12,14 +12,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado.
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-07 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`STATUS.md`](STATUS.md).
+Atualizado em 2026-12-08 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`STATUS.md`](STATUS.md).
 
-**98,1% traduzido**: 768.739 de 783.334 textos (14.595 pendentes). Arquivos: 1259 de 1263 completos; faltam 4 (4 🔄 parciais e 0 ⬜ não iniciados).
+**98,8% traduzido**: 773.667 de 783.334 textos (9.667 pendentes). Arquivos: 1260 de 1263 completos; faltam 3 (3 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | arquivo | 100,0% | 9.049 / 9.049 | 0 | 1 / 0 / 0 | 0 |
-| combate | 88,3% | 19.894 / 22.542 | 2.648 | 0 / 1 / 0 | 1 |
+| combate | 100,0% | 22.542 / 22.542 | 0 | 1 / 0 / 0 | 0 |
 | historia/01 Historia principal | 100,0% | 147.231 / 147.231 | 0 | 45 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
 | historia/03 Floating Record | 100,0% | 68.678 / 68.678 | 0 | 17 / 0 / 0 | 0 |
@@ -42,7 +42,7 @@ Atualizado em 2026-12-07 por `python extrator/lotes.py estado`. Mapa por arquivo
 | historia/resumos.json | 100,0% | 4.541 / 4.541 | 0 | 1 / 0 / 0 | 0 |
 | interface | 100,0% | 13.708 / 13.708 | 0 | 7 / 0 / 0 | 0 |
 | interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
-| itens | 90,4% | 24.583 / 27.207 | 2.624 | 10 / 1 / 0 | 1 |
+| itens | 98,7% | 26.863 / 27.207 | 344 | 10 / 1 / 0 | 1 |
 | missoes | 100,0% | 80.764 / 80.764 | 0 | 8 / 0 / 0 | 0 |
 | modos | 100,0% | 22.413 / 22.413 | 0 | 32 / 0 / 0 | 0 |
 | personagens | 89,5% | 79.270 / 88.593 | 9.323 | 8 / 2 / 0 | 2 |
