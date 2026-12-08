@@ -16,7 +16,7 @@ Feita para o build 198 do jogo (cliente global da STOVE). Estão traduzidas a in
 ## Como instalar
 
 1. Feche o jogo e o launcher da STOVE.
-2. Abra **TraducoesPTBR.exe** e escolha **Chaos Zero Nightmare** na lista de jogos.
+2. Abra **TraducoesPTBR.exe** (o launcher, baixado da página de [releases](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases), no release com a tag `v<versão>`) e escolha **Chaos Zero Nightmare** na lista de jogos.
 3. Confira a pasta do jogo e clique em **Aplicar tradução**. Na primeira vez, o launcher baixa o pacote (cerca de 19 MB) do GitHub e confere a integridade dele.
 
 No jogo, mantenha o idioma em **inglês**: a tradução substitui os textos em inglês.

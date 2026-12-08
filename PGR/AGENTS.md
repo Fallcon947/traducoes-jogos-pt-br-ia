@@ -157,9 +157,9 @@ Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/Streami
 - Não crie backups no projeto (nem do manifest, nem do exe): use o git para voltar atrás.
 - Mudar a versão de consulta ao GitHub (`Atualizacoes.VersaoAtual`) só em releases oficiais.
 
-## Estado atual (v1.0, jogo 4.9.1)
+## Estado atual (v1.2, jogo 4.9.1)
 
-- `textos/`: 765.499 textos traduzidos (97,7%); 17.835 ainda em inglês, em 4 arquivos: descrições de habilidades, dicas de combate, itens e arquivos de personagens. O mapa por arquivo e por tabela está em `STATUS.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
+- `textos/`: 774.011 textos traduzidos (98,8%); 9.323 ainda em inglês, todos em `personagens/` (arquivos dos personagens). Combate, itens e tutoriais estão concluídos. O mapa por arquivo e por tabela está em `STATUS.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
 - Revisão por contexto **em andamento** (`ROADMAP.md`, etapa 8): história principal, capítulos 00 a 12, revisada e importada; os resumos dos capítulos ficam em `contexto/resumos/` e devem ser lidos antes de revisar os seguintes. `varredura.py` ainda sinaliza cerca de 3 mil falas nos outros capítulos. Há 3.275 correções feitas por agentes em `contexto/por_linha_parcial/` (a–f), ainda não revisadas; depois de revisar, importe com `lotes.py importar-por-linha`. As correções em massa (nomes próprios e rótulos traduzidos por engano, verbo com "o Vírus Punishing", Yui F) já foram aplicadas.
 - Ainda não testado no jogo.
 - Decisões de estilo: "o Escolhido" (título do Comandante) fica assim; "The Merciful One" é sempre "o Misericordioso".
