@@ -102,7 +102,7 @@ public static class Versoes {
 public enum Compatibilidade { SemPacote, SemPasta, Desconhecida, Compativel, Incompativel }
 public class Situacao {
     public Compatibilidade Estado;
-    public string Instalada, Feita, Traducao;
+    public string Instalada, Feita, Traducao, AtualizadaEm;   // AtualizadaEm: data da última atualização da tradução (aaaa-mm-dd)
     public bool Aplicada, IndicesMudaram;
     public Pacote Pacote;                  // pacote escolhido para a versão instalada (null: nenhum conhecido)
 
@@ -117,6 +117,7 @@ public class Situacao {
         var info = j.Info;
         s.Feita = s.Pacote != null ? s.Pacote.JogoVersao : info.jogo;
         s.Traducao = (s.Pacote != null ? s.Pacote.Traducao : info.traducao) ?? "?";
+        s.AtualizadaEm = s.Pacote != null ? s.Pacote.AtualizadoEm : info.atualizado_em;
         if (s.Pacote == null) s.Estado = Compatibilidade.SemPacote;
         else if (!temPasta) s.Estado = Compatibilidade.SemPasta;
         else if (string.IsNullOrEmpty(s.Instalada) || string.IsNullOrEmpty(s.Feita)) s.Estado = Compatibilidade.Desconhecida;
@@ -129,8 +130,12 @@ public class Situacao {
         return s;
     }
 
-    // Duas linhas para o cartão da tela inicial.
+    // Linhas do cartão da tela inicial: a situação, o detalhe e, se houver, a data da última atualização da tradução.
     public string Cartao(Jogo j) {
+        string data = Pacote != null || Traducao != "?" ? Textos.Data(AtualizadaEm, "\nAtualizada em ", "") : "";
+        return Situacao2(j) + data;
+    }
+    string Situacao2(Jogo j) {
         switch (Estado) {
             case Compatibilidade.SemPacote:
                 return "Tradução em desenvolvimento\n" + (Traducao != "?" ? "v" + Traducao + " · " : "") + (Instalada != null ? "jogo instalado: " + Instalada : "ainda sem pacote");
@@ -176,7 +181,15 @@ public class Situacao {
 public static class Textos {
     public static string Subtitulo(Jogo j, Situacao s) {
         if (s.Pacote == null && s.Traducao == "?") return "Tradução PT-BR em desenvolvimento · cliente " + j.Plataforma;
-        return "Tradução PT-BR v" + s.Traducao + " · cliente " + j.Plataforma + " · última versão do jogo traduzida: " + (s.Feita ?? "?");
+        return "Tradução PT-BR v" + s.Traducao + Data(s.AtualizadaEm, " (atualizada em ", ")") + " · cliente " + j.Plataforma +
+               " · última versão do jogo traduzida: " + (s.Feita ?? "?");
+    }
+    // "2026-12-08" -> "08/12/2026", entre o prefixo e o sufixo; vazio se a data faltar ou não for reconhecida.
+    public static string Data(string iso, string antes, string depois) {
+        DateTime d;
+        if (string.IsNullOrEmpty(iso) || !DateTime.TryParseExact(iso, "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture,
+                                                                  System.Globalization.DateTimeStyles.None, out d)) return "";
+        return antes + d.ToString("dd/MM/yyyy") + depois;
     }
     public static string Detalhes(Jogo j, Situacao s) {
         string conteudo = s.Pacote != null ? s.Pacote.Conteudo : j.Info.conteudo;
@@ -201,7 +214,7 @@ public static class Textos {
 // ---- Catálogo de pacotes (catalogo.json + catalogo.sig na branch main do repositório; launcher/release.py gera).
 // O launcher só aceita um catálogo assinado pela chave privada do projeto; a pública fica abaixo.
 public class EntradaCatalogo {
-    public string traducao, jogo, conteudo, tag, url, sha256, manifest_sha256;
+    public string traducao, jogo, atualizado_em, conteudo, tag, url, sha256, manifest_sha256;
     public long tamanho;
     public Dictionary<string, string> indices;
 }
@@ -290,7 +303,7 @@ public static class Catalogos {
 // Pacote de tradução de um jogo: a pasta com manifest.json e payload/ (local ou baixada) ou uma entrada do
 // catálogo ainda não baixada (Pasta == null).
 public class Pacote {
-    public string Pasta, ManifestSha256, Traducao, JogoVersao, Conteudo;
+    public string Pasta, ManifestSha256, Traducao, JogoVersao, AtualizadoEm, Conteudo;
     public bool Local;                    // pasta ao lado do exe (ZIP completo ou repositório)
     public EntradaCatalogo Entrada;       // de onde veio, se veio do catálogo
     public Dictionary<string, string> Indices;
@@ -325,7 +338,7 @@ public static class Pacotes {
         if (local != null && (local == j.ManifestSha256 || entradas.Any(e => e.manifest_sha256 == local))) {
             var info = j.Info;
             lista.Add(new Pacote { Pasta = j.Base, ManifestSha256 = local, Local = true, Traducao = info.traducao, JogoVersao = info.jogo,
-                                   Conteudo = info.conteudo, Indices = IndicesDoManifest(j.Base),
+                                   AtualizadoEm = info.atualizado_em, Conteudo = info.conteudo, Indices = IndicesDoManifest(j.Base),
                                    Entrada = entradas.FirstOrDefault(e => e.manifest_sha256 == local) });
         }
         // 2) entradas do catálogo, já baixadas ou não
@@ -334,7 +347,8 @@ public static class Pacotes {
             string pasta = PastaBaixada(j, e);
             bool baixado = HashArquivo(Path.Combine(pasta, "manifest.json")) == e.manifest_sha256;
             lista.Add(new Pacote { Pasta = baixado ? pasta : null, ManifestSha256 = e.manifest_sha256, Traducao = e.traducao,
-                                   JogoVersao = e.jogo, Conteudo = e.conteudo, Entrada = e, Indices = e.indices });
+                                   JogoVersao = e.jogo, AtualizadoEm = e.atualizado_em ?? (baixado ? InfoTraducao.Ler(pasta).atualizado_em : null),
+                                   Conteudo = e.conteudo, Entrada = e, Indices = e.indices });
         }
         return lista;
     }
@@ -759,7 +773,7 @@ public class ConsultaGitHub : WebClient {
     }
 }
 public static class Atualizacoes {
-    public const string VersaoAtual = "1.2";
+    public const string VersaoAtual = "1.3";
     public const string Repositorio = "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia";
     const string Api = "https://api.github.com/repos/Fallcon947/traducoes-jogos-pt-br-ia/releases?per_page=30";
     static readonly Regex Tag = new Regex(@"^v?(?<base>\d+\.\d+(?:\.\d+)?)(?:-beta(?:\.(?<beta>\d+))?)?$");
@@ -1103,7 +1117,10 @@ public class CartaoJogo : Control {
                 g.DrawString(linhas[0], f, b, new RectangleF(12, 208, Width - 24, 22), fmt);
             if (linhas.Length > 1)
                 using (var f = new Font("Segoe UI", 9f)) using (var b = new SolidBrush(Visual.TextoFraco))
-                    g.DrawString(linhas[1], f, b, new RectangleF(12, 232, Width - 24, 40), fmt);
+                    g.DrawString(linhas[1], f, b, new RectangleF(12, 231, Width - 24, linhas.Length > 2 ? 20 : 40), fmt);
+            if (linhas.Length > 2)   // data da última atualização da tradução
+                using (var f = new Font("Segoe UI", 8.5f)) using (var b = new SolidBrush(Visual.TextoFraco))
+                    g.DrawString(linhas[2], f, b, new RectangleF(12, 252, Width - 24, 20), fmt);
         }
     }
 }
