@@ -1,6 +1,6 @@
 # Estado da tradução — Chaos Zero Nightmare
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-07. Não edite à mão: rode o comando de novo depois de importar lotes.
+Gerado por `python extrator/lotes.py estado` em 2026-12-08. Não edite à mão: rode o comando de novo depois de importar lotes.
 
 Etiquetas: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. A coluna "Pendentes" conta textos sem PT.
 
@@ -8,12 +8,12 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## Resumo
 
-**7,2% traduzido**: 12.677 de 175.742 textos (163.065 pendentes). Arquivos: 94 de 261 completos; faltam 167 (0 🔄 parciais e 167 ⬜ não iniciados).
+**19,7% traduzido**: 34.603 de 175.742 textos (141.139 pendentes). Arquivos: 100 de 261 completos; faltam 161 (0 🔄 parciais e 161 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
-| historia | 0,0% | 0 / 77.623 | 77.623 | 0 / 0 / 27 | 27 |
+| historia | 28,2% | 21.926 / 77.623 | 55.697 | 6 / 0 / 21 | 21 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 
@@ -63,15 +63,9 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `historia/story_counseling.json` | 0,0% | 13.813 | 13.813 |
 | ⬜ | `historia/story_etc.json` | 0,0% | 9.005 | 9.005 |
 | ⬜ | `historia/story_friendship.json` | 0,0% | 5.369 | 5.369 |
-| ⬜ | `historia/story_main_part6.json` | 0,0% | 5.357 | 5.357 |
 | ⬜ | `historia/story_char_messenger_chat.json` | 0,0% | 4.716 | 4.716 |
-| ⬜ | `historia/story_main_part5.json` | 0,0% | 4.098 | 4.098 |
-| ⬜ | `historia/story_main_part4.json` | 0,0% | 3.774 | 3.774 |
 | ⬜ | `historia/story_visit.json` | 0,0% | 3.747 | 3.747 |
-| ⬜ | `historia/story_main_part1new.json` | 0,0% | 3.416 | 3.416 |
-| ⬜ | `historia/story_main_part3.json` | 0,0% | 3.179 | 3.179 |
 | ⬜ | `historia/story_main_part1.json` | 0,0% | 2.644 | 2.644 |
-| ⬜ | `historia/story_main_part2.json` | 0,0% | 2.102 | 2.102 |
 | ⬜ | `historia/story_sub_part1.json` | 0,0% | 1.962 | 1.962 |
 | ⬜ | `historia/story_trauma_code_1041.json` | 0,0% | 1.801 | 1.801 |
 | ⬜ | `historia/story_sub_part6.json` | 0,0% | 1.636 | 1.636 |
@@ -87,6 +81,17 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `historia/story_sub_part3.json` | 0,0% | 448 | 448 |
 | ⬜ | `historia/story_live_event.json` | 0,0% | 436 | 436 |
 | ⬜ | `historia/story_counseling_memoryerase.json` | 0,0% | 3 | 3 |
+
+<details><summary>✅ 6 arquivo(s) completo(s)</summary>
+
+- `historia/story_main_part1new.json` (3.416)
+- `historia/story_main_part2.json` (2.102)
+- `historia/story_main_part3.json` (3.179)
+- `historia/story_main_part4.json` (3.774)
+- `historia/story_main_part5.json` (4.098)
+- `historia/story_main_part6.json` (5.357)
+
+</details>
 
 ## interface
 

@@ -13,7 +13,7 @@ Como funciona:
 - o pacote de cada jogo vai num release próprio do GitHub (tag "pgr-v1.0", "czn-v0.1"...), com um ZIP que
   contém a pasta do jogo (<Pasta>/manifest.json, payload/, traducao.json, README.md como LEIA-ME.md com links para o GitHub, icone.png);
 - catalogo.json (na raiz, no git) lista para cada jogo as versões publicadas: versão da tradução, versão do
-  jogo, endereço e SHA-256 do ZIP, SHA-256 do manifest e os índices do jogo que o pacote exige;
+  jogo, data da última atualização da tradução (atualizado_em, do traducao.json), endereço e SHA-256 do ZIP, SHA-256 do manifest e os índices do jogo que o pacote exige;
 - catalogo.sig é a assinatura RSA (PKCS#1 v1.5, SHA-256) do catalogo.json, em base64. O launcher só aceita
   um catálogo com assinatura válida pela chave pública embutida nele, e só aceita um pacote baixado cujo
   ZIP e manifest batem com o catálogo;
@@ -192,6 +192,7 @@ def cmd_pacote(jogo_id):
     entrada = {
         'traducao': info['traducao'],
         'jogo': info.get('jogo'),
+        'atualizado_em': info.get('atualizado_em'),
         'conteudo': info.get('conteudo', ''),
         'tag': tag,
         'url': f'https://github.com/{REPOSITORIO}/releases/download/{tag}/{nome}',

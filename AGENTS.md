@@ -133,10 +133,12 @@ A tela inicial mostra um cartão por jogo, em ordem alfabética, com:
 
 - o ícone (`<Pasta>/icone.png` ou o do exe do jogo instalado);
 - a versão instalada do jogo;
-- a compatibilidade com a tradução: em verde, se a versão instalada é a de `traducao.json` e os índices de recursos conferem com o `manifest.json`; em amarelo, se o jogo mudou e é preciso esperar uma nova versão da tradução.
+- a compatibilidade com a tradução: em verde, se a versão instalada é a de `traducao.json` e os índices de recursos conferem com o `manifest.json`; em amarelo, se o jogo mudou e é preciso esperar uma nova versão da tradução;
+- a data da última atualização da tradução ("Atualizada em 08/12/2026"), do `atualizado_em` do pacote.
 
 Clicar num cartão abre a tela do jogo, com:
 
+- a versão da tradução e a data da última atualização dela ("v0.3 (atualizada em 08/12/2026)"): o `atualizado_em` do `traducao.json`, que o catálogo repete em cada entrada;
 - a pasta;
 - o que está traduzido;
 - os botões **Aplicar tradução**, **Restaurar original** e **Ajuda**;
