@@ -19,9 +19,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+      # O repositório usa o formato SHA-256 do git, que o actions/checkout não busca: baixa com o git direto
+      # (repositório público, sem credenciais), com o histórico inteiro para comparar com a base.
+      - name: Baixar o repositório
+        env:
+          REPO: ${{ github.server_url }}/${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          BASE: ${{ github.base_ref }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "$REPO"
+          git fetch -q origin "+refs/heads/$BASE:refs/remotes/origin/$BASE" "+refs/pull/$PR/head:refs/remotes/pr/head"
+          git checkout -q --detach pr/head
+          git log --oneline -1
 
       - uses: actions/setup-python@v5
         with:
