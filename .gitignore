@@ -30,7 +30,7 @@ ChaosZeroNightmare/referencias/
 
 # Lotes em andamento (apagados pelo importar; nunca vão para o git)
 */traducao/lotes/
-ChaosZeroNightmare/traducao/qa.json
+*/traducao/qa.json
 
 # Temporários de scripts e editores
 *.tmp

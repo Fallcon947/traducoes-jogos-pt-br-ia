@@ -199,10 +199,15 @@ def tabela(g):
 
 def atualizar_guia(caminho, g):
     """Regrava a tabela entre GUIA_INICIO e GUIA_FIM no guia (os marcadores precisam existir)."""
-    texto = open(caminho, encoding='utf-8').read()
+    texto = _ler(caminho, encoding='utf-8')
     if GUIA_INICIO not in texto or GUIA_FIM not in texto:
         raise SystemExit(f'{caminho}: faltam os marcadores do glossário ({GUIA_INICIO} ... {GUIA_FIM})')
     bloco = '\n'.join([GUIA_INICIO] + tabela(g) + [GUIA_FIM])
     texto = re.sub(re.escape(GUIA_INICIO) + r'.*?' + re.escape(GUIA_FIM), lambda m: bloco, texto, flags=re.S)
     with open(caminho, 'w', encoding='utf-8', newline='\n') as f:
         f.write(texto)
+
+
+def _ler(caminho, encoding):
+    with open(caminho, encoding=encoding) as f:
+        return f.read()

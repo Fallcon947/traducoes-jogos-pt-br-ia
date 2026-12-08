@@ -1,11 +1,11 @@
 """Pasta do jogo nesta máquina: argumento ou variável CZN_JOGO (veja common/ambiente.py e .env.example)."""
-import importlib.util
 import os
+import sys
 
 _RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-_spec = importlib.util.spec_from_file_location('common_ambiente', os.path.join(_RAIZ_REPO, 'common', 'ambiente.py'))
-_ambiente = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(_ambiente)
+if _RAIZ_REPO not in sys.path:
+    sys.path.append(_RAIZ_REPO)
+from common import ambiente as _ambiente  # noqa: E402
 
 
 def jogo(argumento=None):
@@ -25,7 +25,5 @@ def gameres(argumento=None):
 
 def traducao():
     """common/traducao.py (traducao.json: versão da tradução e última versão do jogo traduzida)."""
-    spec = importlib.util.spec_from_file_location('common_traducao', os.path.join(_RAIZ_REPO, 'common', 'traducao.py'))
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
+    from common import traducao as m
     return m

@@ -188,8 +188,8 @@ a história principal estiver traduzida.
 
 ## 12. Publicar cada versão — [mínimo]
 
-- `python extrator/montar.py "<jogo>"`, copiar o SHA impresso para `ManifestSha256` de `Jogos.CZN` em
-  `../launcher/src/TraducoesPTBR.cs`, e recompilar.
+- `python extrator/montar.py "<jogo>"` e `python ../launcher/release.py preparar czn --versao <nova>` (o launcher aceita o
+  pacote pelo catálogo assinado, sem recompilar).
 - `--jogo czn --verify` no jogo real (só leitura) e teste no jogo pelo usuário (etapa 2).
 - Manter o `ChaosZeroNightmare/README.md` em dia (o release leva `manifest.json`, `payload/`,
   `traducao.json`, o README como LEIA-ME.md e, se houver, `icone.png`). Opcional: ícone em `icone.png` (senão, vem do exe do jogo).

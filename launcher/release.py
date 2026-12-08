@@ -3,6 +3,9 @@
 Rode a partir da raiz do repositório, com o Python 3.14 do projeto (requirements.txt):
 
   python launcher/release.py chave              # cria o par de chaves (uma vez) e grava a pública no launcher
+  python launcher/release.py compilar           # compila launcher/src/*.cs em TraducoesPTBR.exe (csc do .NET 4)
+  python launcher/release.py preparar pgr [--versao 1.3]
+                                                # confere o que falta antes de "pacote" (e troca a versão)
   python launcher/release.py pacote pgr         # dist/PGR-v<versão>.zip + entrada em catalogo.json (assinado)
   python launcher/release.py launcher           # dist/TraducoesPTBR-v<versão>.zip (exe + LEIA-ME)
   python launcher/release.py assinar            # assina de novo o catalogo.json (depois de editá-lo à mão)
@@ -20,13 +23,15 @@ Como funciona:
 - a chave privada fica fora do repositório, no caminho de CATALOGO_CHAVE_PRIVADA (.env). Sem ela não dá para
   publicar versões novas: guarde uma cópia em lugar seguro.
 
+O launcher aceita o pacote ao lado do exe se o SHA-256 do manifest estiver no catalogo.json ao lado dele (assinado)
+ou no catálogo baixado: depois de "pacote", o launcher do repositório já aplica a versão nova, sem recompilar.
+
 Depois de "pacote" e "publicar", commite e envie catalogo.json e catalogo.sig: o launcher lê o catálogo da
 branch main do GitHub.
 """
 import base64
 import datetime
 import hashlib
-import importlib.util
 import json
 import os
 import posixpath
@@ -39,7 +44,10 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(RAIZ, 'dist')
 CATALOGO = os.path.join(RAIZ, 'catalogo.json')
 ASSINATURA = os.path.join(RAIZ, 'catalogo.sig')
-FONTE_LAUNCHER = os.path.join(RAIZ, 'launcher', 'src', 'TraducoesPTBR.cs')
+FONTES_LAUNCHER = os.path.join(RAIZ, 'launcher', 'src')
+FONTE_CHAVE = os.path.join(FONTES_LAUNCHER, 'Catalogo.cs')          # Catalogos.ChavePublica
+FONTE_VERSAO = os.path.join(FONTES_LAUNCHER, 'Atualizacoes.cs')     # Atualizacoes.VersaoAtual
+CSC = r'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 REPOSITORIO = 'Fallcon947/traducoes-jogos-pt-br-ia'
 # id do launcher -> pasta do jogo no repositório (a mesma de Jogo.Pasta)
 JOGOS = {'pgr': 'PGR', 'czn': 'ChaosZeroNightmare'}
@@ -47,10 +55,10 @@ MARCA_INICIO, MARCA_FIM = '// <chave-publica>', '// </chave-publica>'
 
 
 def _ambiente():
-    spec = importlib.util.spec_from_file_location('common_ambiente', os.path.join(RAIZ, 'common', 'ambiente.py'))
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    return m
+    if RAIZ not in sys.path:
+        sys.path.append(RAIZ)
+    from common import ambiente
+    return ambiente
 
 
 def leia_me_para_zip(caminho, pasta=''):
@@ -95,12 +103,12 @@ def xml_publica(chave):
 
 
 def gravar_publica_no_launcher(chave):
-    s = open(FONTE_LAUNCHER, encoding='utf-8', newline='').read()
+    s = open(FONTE_CHAVE, encoding='utf-8', newline='').read()
     ini, fim = s.index(MARCA_INICIO), s.index(MARCA_FIM)
     nl = '\r\n' if '\r\n' in s else '\n'
     linha = f'{MARCA_INICIO}{nl}    public const string ChavePublica = "{xml_publica(chave)}";{nl}    '
     s = s[:ini] + linha + s[fim:]
-    open(FONTE_LAUNCHER, 'w', encoding='utf-8', newline='').write(s)
+    open(FONTE_CHAVE, 'w', encoding='utf-8', newline='').write(s)
 
 
 def cmd_chave():
@@ -115,7 +123,7 @@ def cmd_chave():
         f.write(chave.export_key('PEM'))
     gravar_publica_no_launcher(chave.publickey())
     print('chave privada criada em', destino, '(fora do repositório; guarde uma cópia)')
-    print('chave pública gravada em launcher/src/TraducoesPTBR.cs: recompile o launcher')
+    print('chave pública gravada em launcher/src/Catalogo.cs: recompile o launcher (release.py compilar)')
 
 
 def ler_catalogo():
@@ -211,8 +219,76 @@ def cmd_pacote(jogo_id):
 
 
 def versao_launcher():
-    m = re.search(r'VersaoAtual\s*=\s*"([^"]+)"', open(FONTE_LAUNCHER, encoding='utf-8').read())
+    m = re.search(r'VersaoAtual\s*=\s*"([^"]+)"', open(FONTE_VERSAO, encoding='utf-8').read())
     return m.group(1)
+
+
+def cmd_compilar():
+    """Compila todos os launcher/src/*.cs em TraducoesPTBR.exe, na raiz."""
+    if not os.path.exists(CSC):
+        raise SystemExit(f'compilador não encontrado: {CSC} (vem com o .NET Framework 4 do Windows)')
+    fontes = sorted(n for n in os.listdir(FONTES_LAUNCHER) if n.endswith('.cs'))
+    cmd = [CSC, '-nologo', '-target:winexe', '-optimize+', '-codepage:65001',
+           '-win32icon:' + os.path.join('..', 'assets', 'launcher.ico'), '-out:' + os.path.join(RAIZ, 'TraducoesPTBR.exe'),
+           '-r:System.Web.Extensions.dll', '-r:System.Windows.Forms.dll', '-r:System.Drawing.dll',
+           '-r:System.IO.Compression.dll'] + fontes
+    r = subprocess.run(cmd, cwd=FONTES_LAUNCHER)
+    if r.returncode:
+        raise SystemExit('a compilação falhou')
+    print(f'TraducoesPTBR.exe compilado ({len(fontes)} arquivos, launcher v{versao_launcher()})')
+
+
+def cmd_preparar(jogo_id, versao=None):
+    """Confere o que falta para publicar a tradução de um jogo; com --versao, troca a versão no traducao.json."""
+    pasta = JOGOS.get(jogo_id) or sys.exit(f'jogo desconhecido: {jogo_id} (conhecidos: {", ".join(JOGOS)})')
+    base = os.path.join(RAIZ, pasta)
+    caminho_info = os.path.join(base, 'traducao.json')
+    info = json.load(open(caminho_info, encoding='utf-8'))
+    if versao:
+        info['traducao'] = versao
+        with open(caminho_info, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(json.dumps(info, ensure_ascii=False, indent=2) + '\n')
+        print(f'{pasta}/traducao.json: versão da tradução = {versao}')
+    v = info['traducao']
+    publicadas = [e['traducao'] for e in ler_catalogo()['jogos'].get(jogo_id, [])]
+    ok = True
+
+    def item(certo, texto, dica=''):
+        nonlocal ok
+        ok &= bool(certo)
+        print(('  [ok]    ' if certo else '  [falta] ') + texto + ('' if certo or not dica else f' -> {dica}'))
+
+    print(f'{pasta} v{v} (jogo {info.get("jogo")}, atualizado em {info.get("atualizado_em")}):')
+    maior = max(publicadas, key=versao_chave) if publicadas else None
+    item(not maior or versao_chave(v) > versao_chave(maior) or v == maior,
+         f'versão nova (no catálogo: {", ".join(publicadas) or "nenhuma"})', 'use --versao <nova>')
+    if v in publicadas:
+        print(f'  [aviso] a v{v} já está no catálogo: "pacote" substitui a entrada (republicação da mesma versão)')
+    man_p = os.path.join(base, 'manifest.json')
+    item(os.path.exists(man_p), 'manifest.json montado', 'aplicar.py --gravar (PGR) ou montar.py (CZN)')
+    if os.path.exists(man_p):
+        man = json.load(open(man_p, encoding='utf-8'))
+        blobs = {r['blob'] for f in man['files'] for r in f.get('ranges') or []} | \
+                {f.get('blob') or f['path'] for f in man['files'] if not f.get('ranges')}
+        falta = [b for b in blobs if not os.path.exists(os.path.join(base, 'payload', b))]
+        item(not falta, f'payload completo ({len(blobs)} arquivos)', 'monte o pacote de novo')
+        idade = os.path.getmtime(man_p)
+        textos = [os.path.join(r, n) for r, _, ns in os.walk(os.path.join(base, 'textos')) for n in ns]
+        mais_novo = max((os.path.getmtime(t) for t in textos), default=0)
+        item(mais_novo <= idade, 'pacote montado depois da última mudança em textos/', 'monte o pacote de novo')
+    leia = open(os.path.join(base, 'README.md'), encoding='utf-8').read()
+    item(f'v{v}' in leia.split('\n', 1)[0], f'título do {pasta}/README.md com v{v}')
+    item(f'v{v})' in leia or f'v{v}:' in leia, f'mudanças da v{v} no {pasta}/README.md')
+    raiz = open(os.path.join(RAIZ, 'README.md'), encoding='utf-8').read()
+    linha = next((l for l in raiz.splitlines() if f'progresso:{pasta}' in l), '')
+    item(f'v{v},' in linha, f'linha do jogo no README.md da raiz com v{v}')
+    item(bool(info.get('conteudo')), 'campo "conteudo" do traducao.json preenchido')
+    sujo = subprocess.run(['git', 'status', '--porcelain', '--', pasta + '/textos'], cwd=RAIZ,
+                          capture_output=True, text=True).stdout.strip()
+    item(not sujo, 'textos/ sem mudanças fora do git', 'commite antes de publicar')
+    print('pronto: rode "pacote", depois "publicar", e commite catalogo.json e catalogo.sig' if ok
+          else 'corrija o que falta e rode "preparar" de novo')
+    return ok
 
 
 def cmd_launcher():
@@ -266,6 +342,11 @@ def main():
         cmd_pacote(args[1])
     elif cmd == 'launcher':
         cmd_launcher()
+    elif cmd == 'compilar':
+        cmd_compilar()
+    elif cmd == 'preparar' and len(args) >= 2:
+        v = args[args.index('--versao') + 1] if '--versao' in args else None
+        sys.exit(0 if cmd_preparar(args[1], v) else 1)
     elif cmd == 'assinar':
         assinar(open(CATALOGO, 'rb').read())
     elif cmd == 'conferir':

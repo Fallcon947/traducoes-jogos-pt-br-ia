@@ -1,0 +1,274 @@
+"""Testes de common/: integridade, glossário, memória, QA comum e lotes (com um jogo de mentira).
+
+Rode da raiz do repositório:  python -m unittest discover -s tests
+Só usa a biblioteca padrão; não precisa do jogo instalado nem do .env.
+"""
+import io
+import json
+import os
+import re
+import shutil
+import sys
+import tempfile
+import unittest
+from contextlib import redirect_stdout
+from unittest import mock
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, RAIZ)
+
+from common import glossario as G  # noqa: E402
+from common import integridade as I  # noqa: E402
+from common import lotes as L  # noqa: E402
+from common import qa as Q  # noqa: E402
+from common.memoria import Memoria  # noqa: E402
+
+
+class Integridade(unittest.TestCase):
+    def test_acento_trocado_por_interrogacao(self):
+        self.assertIn('acento', I.corrompido('No', 'N?o'))
+        self.assertIn('acento', I.corrompido('Punishment', 'Puni??o'))
+        self.assertIn('acento', I.corrompido('Activate it', 'Ativ?-lo'))
+        self.assertIn('acento', I.corrompido('who is he', 'quem ? ele'))
+
+    def test_pergunta_legitima_nao_e_acento(self):
+        self.assertEqual(I.corrompido('Are you okay?', 'Você está bem?'), [])
+        self.assertEqual(I.corrompido('Why? What?', 'Por quê? O quê?'), [])
+
+    def test_mojibake_e_controle(self):
+        self.assertIn('mojibake', I.corrompido('Done', 'ConcluÃ­do'))
+        self.assertIn('mojibake', I.corrompido('x', 'a�b'))
+        self.assertIn('controle', I.corrompido('ok', 'o\x07k'))
+        self.assertEqual(I.corrompido('a\x07b', 'c\x07d'), [])   # o EN já tem
+
+    def test_ingles_misturado(self):
+        p = I.verificar('Moving cards to the top', 'moving cartas para the top')
+        self.assertTrue(any(x.startswith('misto:') for x in p))
+        # nome próprio copiado do EN não conta
+        self.assertEqual(I.ingles_no_pt('Shadow of the Moon awaits', 'Shadow of the Moon espera'), [])
+
+    def test_marcas_duplas_e_enchimento(self):
+        self.assertIn('marcas:dupla', I.verificar('<b>x</b>', '<b><b>x</b>'))
+        self.assertIn('marcas:enchimento', I.verificar('Hit.', 'Golpe.<color=#ff0000> </color>'))
+
+    def test_sugerir_acentos(self):
+        vocab = I.vocabulario(['Não sei', 'não quero', 'Punição justa'])
+        s = I.sugerir_acentos('N?o sei da Puni??o', vocab)
+        self.assertIn('Não', s)
+        self.assertIn('Punição', s)
+
+
+class Glossario(unittest.TestCase):
+    def setUp(self):
+        self.g = G.compilar([
+            dict(termo='Construct', traducao='Construto', categoria='conceito', genero='m', notas='',
+                 variantes=['Constructo'], status='aprovado'),
+            dict(termo='Memory', traducao='Memória', categoria='modo', genero='f', notas='',
+                 variantes=[], status='aprovado'),
+            dict(termo='Faint', traducao='Desmaio', categoria='combate', genero=None, notas='',
+                 variantes=[], status='aprovado'),
+            dict(termo='Faint Memory', traducao='Memória Tênue', categoria='modo', genero='f', notas='',
+                 variantes=[], status='proposta'),
+        ])
+
+    def test_plural_e_flexao(self):
+        self.assertEqual([t['termo'] for t in G.termos_em('Two Constructs', self.g)], ['Construct'])
+        self.assertEqual([t['termo'] for t in G.termos_em('all memories', self.g)], ['Memory'])
+
+    def test_termo_mais_longo_vence(self):
+        nomes = {t['termo'] for t in G.termos_em('A Faint Memory', self.g)}
+        self.assertIn('Faint Memory', nomes)
+        self.assertNotIn('Faint', nomes)
+
+    def test_formatar(self):
+        self.assertEqual(G.formatar([self.g[0]]), ['Construct = Construto (masc.)'])
+        self.assertTrue(G.formatar([self.g[3]])[0].endswith('{proposta}'))
+
+    def test_validar(self):
+        self.assertEqual(G.validar(self.g), [])
+        self.assertTrue(G.validar([dict(termo='x', categoria='nada')]))
+
+    def test_variantes(self):
+        self.assertEqual([t['termo'] for t in G.variantes_em('Um Constructo', self.g)], ['Construct'])
+        self.assertEqual(G.variantes_em('Um Construto', self.g), [])
+
+    def test_tabela_tem_cabecalho_e_termos(self):
+        t = '\n'.join(G.tabela(self.g))
+        self.assertIn('Construct', t)
+        self.assertIn('Construto', t)
+
+
+class QAComum(unittest.TestCase):
+    def setUp(self):
+        self.g = G.compilar([
+            dict(termo='Construct', traducao='Construto', categoria='conceito', genero='m', notas='',
+                 variantes=['Constructo'], status='aprovado'),
+            dict(termo='Gray Raven', traducao='Gray Raven', categoria='faccao', genero='f', notas='',
+                 variantes=[], status='aprovado'),
+        ])
+
+    def test_glossario(self):
+        self.assertEqual(Q.glossario('A Construct', 'Um Construto', self.g), [])
+        self.assertEqual(Q.glossario('A Construct', 'Um robô', self.g), ['glossario:Construct'])
+        self.assertEqual(Q.glossario('Gray Raven squad', 'esquadrão Corvo', self.g), ['glossario:Gray Raven'])
+        self.assertEqual(Q.glossario('Gray Raven squad', 'esquadrão Corvo', self.g, exigir_mantidos=False), [])
+        self.assertEqual(Q.glossario('A Construct', 'Um robô', self.g, pular=lambda t, en: True), [])
+
+    def test_variantes_neutro_tamanho_repeticao(self):
+        self.assertEqual([v for t, v in Q.variantes('Um Constructo', self.g)], ['Constructo'])
+        self.assertTrue(Q.neutro('Obrigado(a)'))
+        self.assertFalse(Q.neutro('Agradeço'))
+        self.assertTrue(Q.tamanho('This sentence is long enough to count', 'Curta'))
+        self.assertFalse(Q.tamanho('Short', 'Uma frase muito mais longa que o EN'))
+        self.assertTrue(Q.repeticao('Run', 'corra corra corra corra corra corra'))
+        self.assertTrue(Q.ingles('Hello there friend', 'Hello there friend'))
+        self.assertFalse(Q.ingles('Lucia', 'Lucia'))
+
+
+class MemoriaTraducao(unittest.TestCase):
+    def test_exato_manter_modelo(self):
+        m = Memoria([('Get 10 coins', 'Ganhe 10 moedas'), ('Hello', 'Olá'), ('Hello', 'Oi'), ('Hello', 'Olá')],
+                    manter=lambda en: en.strip('!. ') == '', variaveis=re.compile(r'\d+'))
+        self.assertEqual(m.sugerir('Hello'), ('exato', 'Olá'))       # a mais votada
+        self.assertEqual(m.sugerir('...'), ('manter', '...'))
+        self.assertEqual(m.sugerir('Get 25 coins'), ('modelo', 'Ganhe 25 moedas'))
+        self.assertEqual(m.sugerir('Something new'), (None, None))
+
+    def test_sem_variaveis_nao_usa_modelo(self):
+        m = Memoria([('Get 10 coins', 'Ganhe 10 moedas')])
+        self.assertEqual(m.sugerir('Get 25 coins'), (None, None))
+
+
+class JogoDeTeste(L.Jogo):
+    """Jogo de mentira no formato do CZN: arquivo > chave = [EN, PT, quem]."""
+    NOME = 'Jogo de Teste'
+    CAMPOS = ('chave',)
+    IGNORAR = ('legado/',)
+    ORDEM = ('interface/',)
+
+    def __init__(self, raiz):
+        self.RAIZ = raiz
+
+    def formatar(self, dados):
+        return '{\n' + ',\n'.join(f'  {json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)}'
+                                  for k, v in dados.items()) + '\n}\n'
+
+    def gravar(self, arq, dados):
+        p = os.path.join(self.TEXTOS, arq)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(self.formatar(dados))
+
+    def celulas(self, arq, dados=None):
+        return [dict(arq=arq, chave=k, en=v[0], pt=v[1], quem=v[2]) for k, v in (dados or self.ler(arq)).items()]
+
+    def valor(self, dados, x):
+        return dados.get(x['chave'])
+
+
+class Lotes(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.jogo = JogoDeTeste(self.tmp)
+        self.jogo.gravar('historia/cap1.json', {
+            'a': ['Hello there.', None, 'Lucia'],
+            'b': ['Yes?', None, 'Lee'],
+            'c': ['Thanks.', 'Valeu.', 'Lucia'],
+        })
+        self.jogo.gravar('interface/menu.json', {'ok': ['Confirm', None, ''], 'x': ['<b>', None, '']})
+        self.jogo.gravar('legado/velho.json', {'z': ['Old', None, '']})
+        with open(self.jogo.GLOSSARIO, 'w', encoding='utf-8') as f:
+            json.dump([], f)
+        # fora de um repositório git: conferir_branch não faz nada
+        self.git = mock.patch.object(L, '_git', return_value=None)
+        self.git.start()
+
+    def tearDown(self):
+        self.git.stop()
+        shutil.rmtree(self.tmp)
+
+    def _rodar(self, f, *a, **k):
+        out = io.StringIO()
+        with redirect_stdout(out):
+            f(*a, **k)
+        return out.getvalue()
+
+    def test_ordem_e_ignorados(self):
+        self.assertEqual(self.jogo.arquivos(), ['interface/menu.json', 'historia/cap1.json'])
+        saida = self._rodar(L.resumo, self.jogo)
+        self.assertIn('(ignorados 1)', saida)
+        self.assertIn('total: traduzidos 1 | pendentes 4', saida)
+
+    def test_novo_importar(self):
+        saida = self._rodar(L.novo, self.jogo, 10, 'historia/')
+        self.assertIn('# lote L0001', saida)
+        self.assertIn('2|Lee|Yes?  «antes: Hello there.»', saida)     # fala curta mostra a anterior
+        with open(os.path.join(self.jogo.LOTES, 'L0001_pt.json'), 'w', encoding='utf-8') as f:
+            json.dump({'1': 'Olá.', '2': 'Sim?'}, f, ensure_ascii=False)
+        saida = self._rodar(L.importar, self.jogo, 'L0001')
+        self.assertIn("'gravados': 2", saida)
+        self.assertEqual(self.jogo.ler('historia/cap1.json')['a'][1], 'Olá.')
+        self.assertFalse(os.listdir(self.jogo.LOTES))
+
+    def test_memoria_resolve_marcas(self):
+        self._rodar(L.novo, self.jogo, 10, 'interface/')
+        with open(os.path.join(self.jogo.LOTES, 'L0001.json'), encoding='utf-8') as f:
+            lote = json.load(f)
+        # sem regra de "manter" no jogo de teste, nada é resolvido sozinho
+        self.assertTrue(all(x['pt'] is None for x in lote.values()))
+
+    def test_importar_recusa_acento_corrompido(self):
+        self._rodar(L.novo, self.jogo, 1, 'historia/')
+        with open(os.path.join(self.jogo.LOTES, 'L0001_pt.json'), 'w', encoding='utf-8') as f:
+            json.dump({'1': 'Ol? voc?'}, f)
+        with self.assertRaises(SystemExit):
+            self._rodar(L.importar, self.jogo, 'L0001')
+        self.assertIsNone(self.jogo.ler('historia/cap1.json')['a'][1])
+
+    def test_importar_nao_grava_se_o_en_mudou(self):
+        self._rodar(L.novo, self.jogo, 1, 'historia/')
+        dados = self.jogo.ler('historia/cap1.json')
+        dados['a'][0] = 'Hello again.'
+        self.jogo.gravar('historia/cap1.json', dados)
+        with open(os.path.join(self.jogo.LOTES, 'L0001_pt.json'), 'w', encoding='utf-8') as f:
+            json.dump({'1': 'Olá.'}, f, ensure_ascii=False)
+        self.assertIn('EN mudou', self._rodar(L.importar, self.jogo, 'L0001'))
+
+    def test_revisar_por_busca_e_ver(self):
+        saida = self._rodar(L.revisar, self.jogo, 5, '', busca='Valeu')
+        self.assertIn('PT: Valeu.', saida)
+        saida = self._rodar(L.ver, self.jogo, 'historia/', 'pendentes')
+        self.assertIn('historia/cap1.json|a (Lucia)|Hello there.|(pendente)', saida)
+        self.assertIn('# 2 texto(s)', saida)
+        self.assertIn('# 1 texto(s)', self._rodar(L.ver, self.jogo, 'ok'))   # chave exata
+
+    def test_formatar(self):
+        p = os.path.join(self.jogo.TEXTOS, 'interface', 'menu.json')
+        with open(p, 'w', encoding='utf-8') as f:
+            json.dump({'ok': ['Confirm', None, '']}, f, indent=4)
+        self.assertEqual(L.fora_do_formato(self.jogo), ['interface/menu.json'])
+        self._rodar(L.formatar, self.jogo)
+        self.assertEqual(L.fora_do_formato(self.jogo), [])
+
+    def test_trava_da_main(self):
+        respostas = {('rev-parse', '--abbrev-ref', 'HEAD'): 'main'}
+        with mock.patch.object(L, '_git', side_effect=lambda raiz, *a: respostas.get(a)), \
+                mock.patch.dict(os.environ, {'TRADUCOES_PERMITIR_MAIN': ''}):
+            with self.assertRaises(SystemExit):
+                L.conferir_branch(self.jogo, 'importar')
+        with mock.patch.object(L, '_git', side_effect=lambda raiz, *a: respostas.get(a)), \
+                mock.patch.dict(os.environ, {'TRADUCOES_PERMITIR_MAIN': '1'}):
+            L.conferir_branch(self.jogo, 'importar')   # quem mantém o projeto libera
+
+    def test_aviso_de_branch_atrasado(self):
+        respostas = {('rev-parse', '--abbrev-ref', 'HEAD'): 'traducao/x', ('rev-parse', '--verify', '-q', 'origin/main'): 'abc',
+                     ('rev-list', '--count', 'HEAD..origin/main'): '3'}
+        err = io.StringIO()
+        with mock.patch.object(L, '_git', side_effect=lambda raiz, *a: respostas.get(a)), \
+                mock.patch.object(sys, 'stderr', err):
+            L.conferir_branch(self.jogo, 'novo')
+        self.assertIn('3 commit(s) atrás', err.getvalue())
+
+
+if __name__ == '__main__':
+    unittest.main()

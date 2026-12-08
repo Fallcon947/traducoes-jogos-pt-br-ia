@@ -2,8 +2,8 @@
 
 Uso: python extrator/montar.py "<pasta do jogo>" [--textos <pasta>] [--saida <pasta>] [--ignorar-qa]
 
-Gera, por padrão em ChaosZeroNightmare/: manifest.json, payload/objects/ e pacote.json (resumo). Depois,
-atualize ManifestSha256 de Jogos.CZN em launcher/src/TraducoesPTBR.cs com o SHA-256 impresso e recompile.
+Gera, por padrão em ChaosZeroNightmare/: manifest.json, payload/objects/ e pacote.json (resumo). Depois, publique
+pelo launcher/release.py (preparar, pacote, publicar): o launcher aceita o pacote pelo catálogo assinado.
 
 O que entra:
 - text/en/text.db: os textos de interface/, tabelas/ e cenas/ com PT diferente do EN. O arquivo precisa manter
@@ -154,7 +154,7 @@ def main():
     print(f'pacote em {saida}')
     if os.path.abspath(saida) == os.path.abspath(T.RAIZ):
         config_jogo.traducao().registrar_jogo(T.RAIZ, f'build {M.build}')
-    print(f'atualize ManifestSha256 de Jogos.CZN em launcher/src/TraducoesPTBR.cs para {h} e recompile')
+    print(f'manifest.json sha256: {h} (próximo passo: python ../launcher/release.py preparar czn --versao <nova>)')
 
 
 if __name__ == '__main__':

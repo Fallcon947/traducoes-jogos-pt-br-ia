@@ -1,0 +1,532 @@
+"""Lotes de tradução sobre textos/, comuns a todos os jogos.
+
+O que falta (PT null) sai em lotes, o tradutor devolve o PT e o lote volta. Cada jogo descreve os seus textos
+num adaptador (classe com os atributos e métodos de `Jogo`, abaixo) e chama `main(jogo)` no seu
+`extrator/lotes.py`. Os comandos, as mensagens e o formato dos lotes são os mesmos em todos os jogos.
+
+Uso (a partir da pasta do jogo, com o Python do projeto):
+  python extrator/lotes.py resumo [--arquivos]
+      traduzidos e pendentes por pasta (ou por arquivo) e os lotes abertos.
+  python extrator/lotes.py estado
+      grava STATUS.md (mapa por arquivo: ✅ completo, 🔄 parcial com %, ⬜ não iniciado), o bloco "Progresso" do
+      ROADMAP.md e a % dos README. Rode depois de importar lotes. Também roda o "glossario".
+  python extrator/lotes.py glossario
+      confere o glossario.json (formato comum) e regrava a tabela da seção 2 do TRANSLATION_GUIDE.md.
+  python extrator/lotes.py novo <qtd> [prefixo] [--sem-memoria]
+      próximas <qtd> pendências de textos/<prefixo> (sem prefixo, na ordem de prioridade do jogo). A memória de
+      tradução resolve o que puder; o resto é listado para o tradutor:
+        #glossário: termos do glossário presentes no lote ("EN = PT (gênero) [notas]")
+        ## grupo (arquivo, ou arquivo | container)
+        id|quem fala ou coluna|EN            (com «antes: …» em falas curtas)
+      Grava traducao/lotes/L0001.json (o lote). O tradutor grava traducao/lotes/L0001_pt.json = {id: PT}.
+  python extrator/lotes.py revisar <qtd> [prefixo] [--qa TIPO] [--busca REGEX] [--chaves k1,k2] [--sugerir]
+      lote de textos JÁ traduzidos, para corrigir: os sinalizados pelo último qa.py (--qa acento, --qa misto...),
+      os que casam com a expressão (no EN ou no PT) ou as chaves dadas. Cada item mostra o EN e o PT atual
+      ("  PT: ..."). O tradutor grava em L0001_pt.json só os ids que mudam; os outros ficam como estão.
+      --sugerir (para --qa acento/acento?): troca os '?' pela palavra acentuada mais comum de textos/ e os '?'
+      soltos por "à", "—" ou "é" conforme o contexto, e já grava no L0001_pt.json os textos resolvidos por
+      inteiro; lista só os que faltam. Confira o L0001_pt.json antes de importar (ex.: "dá"/"dê").
+  python extrator/lotes.py importar L0001
+      leva o PT do lote (memória + L0001_pt.json) para textos/, só onde o EN ainda confere, e apaga o lote.
+      Recusa o lote inteiro se o L0001_pt.json não for UTF-8/JSON válido ou se algum PT vier corrompido
+      ("?" no lugar de acento, mojibake): corrija o arquivo e importe de novo. Recusa também na branch main
+      (trabalhe num branch traducao/<jogo>-<area>; quem mantém o projeto libera com TRADUCOES_PERMITIR_MAIN=1).
+  python extrator/lotes.py ver <prefixo ou chave> [--pendentes|--traduzidos] [--busca REGEX] [--limite N]
+      lista arquivo|chave|...|EN|PT sem gravar nada (para consultar contexto, conferir uma área ou achar um termo).
+  python extrator/lotes.py formatar
+      regrava textos/ no formato do projeto, se algo foi gravado por fora.
+Antes de importar, rode "python extrator/qa.py --lote L0001" e revise só o que for sinalizado.
+
+Não escreva scripts para traduzir, consultar ou corrigir textos: estes comandos cobrem o fluxo. O PT do lote vai
+num arquivo JSON gravado pela ferramenta de escrita de arquivos do agente, nunca por argumento, pipe ou echo no
+terminal (o PowerShell troca acentos por "?").
+"""
+import collections
+import glob
+import json
+import os
+import re
+import subprocess
+import sys
+
+from common import estado as E
+from common import glossario as G
+from common import integridade as I
+
+
+class Jogo:
+    """Adaptador de um jogo. Os jogos herdam desta classe e preenchem o que for diferente.
+
+    Um texto ("célula") é um dict com arq, os campos de `CAMPOS`, en, pt e quem. É o mesmo formato dos itens
+    dos lotes (traducao/lotes/L####.json) e do qa.json.
+    """
+    NOME = ''                 # título do STATUS.md
+    RAIZ = ''                 # pasta do jogo
+    CAMPOS = ('chave',)       # o que identifica um texto dentro do arquivo
+    IGNORAR = ()              # prefixos de textos/ fora dos lotes e do QA (contam como "ignorados" no resumo)
+    ORDEM = ()                # prioridade dos lotes sem prefixo (prefixos de textos/)
+    NOTA_ESTADO = ''          # nota do STATUS.md
+    NOME_PARTE = 'parte'      # subdivisão do STATUS.md (se `parte` devolver algo)
+
+    @property
+    def TEXTOS(self):
+        return os.path.join(self.RAIZ, 'textos')
+
+    @property
+    def TRADUCAO(self):
+        return os.path.join(self.RAIZ, 'traducao')
+
+    @property
+    def LOTES(self):
+        return os.path.join(self.TRADUCAO, 'lotes')
+
+    @property
+    def GLOSSARIO(self):
+        return os.path.join(self.RAIZ, 'glossario.json')
+
+    @property
+    def GUIA(self):
+        return os.path.join(self.RAIZ, 'TRANSLATION_GUIDE.md')
+
+    # ---- leitura e gravação de textos/ (obrigatórios)
+    def todos_arquivos(self):
+        """Arquivos de textos/ (relativos, com /), em ordem alfabética."""
+        return sorted(os.path.relpath(p, self.TEXTOS).replace('\\', '/')
+                      for p in glob.glob(os.path.join(self.TEXTOS, '**', '*.json'), recursive=True))
+
+    def ler(self, arq):
+        with open(os.path.join(self.TEXTOS, arq), encoding='utf-8') as f:
+            return json.load(f)
+
+    def gravar(self, arq, dados):
+        raise NotImplementedError
+
+    def formatar(self, dados):
+        """Conteúdo do arquivo no formato do projeto (o que `gravar` escreve)."""
+        raise NotImplementedError
+
+    def celulas(self, arq, dados=None):
+        """Textos de um arquivo, em ordem (dicts como descrito na classe)."""
+        raise NotImplementedError
+
+    def valor(self, dados, item):
+        """A lista [EN, PT, ...] de `item` dentro de `dados` (para gravar o PT), ou None."""
+        raise NotImplementedError
+
+    # ---- apresentação (opcionais)
+    def area(self, arq):
+        return arq.split('/')[0]
+
+    def grupo(self, x):
+        """Cabeçalho "## ..." dos lotes; a fala anterior («antes») não passa de um grupo para outro."""
+        return x['arq']
+
+    def rotulo(self, x):
+        return x.get('quem') or x['chave']
+
+    def parte(self, x):
+        """Subdivisão do arquivo no STATUS.md (ex.: tabela), ou None."""
+        return None
+
+    def memoria(self):
+        """Objeto com sugerir(en) -> (tipo, pt) ou (None, None)."""
+        from common.memoria import Memoria
+        return Memoria(self.pares())
+
+    # ---- derivados
+    def arquivos(self, prefixo=''):
+        """Arquivos que entram em lotes e no QA: os do prefixo, ou todos na ordem de prioridade."""
+        arqs = [a for a in self.todos_arquivos() if not a.startswith(self.IGNORAR)] if self.IGNORAR \
+            else self.todos_arquivos()
+        if prefixo:
+            return [a for a in arqs if a.startswith(prefixo)]
+        if not self.ORDEM:
+            return arqs
+        return sorted(arqs, key=lambda a: (next((i for i, p in enumerate(self.ORDEM) if a.startswith(p)),
+                                                len(self.ORDEM)), a))
+
+    def entradas(self, prefixo=''):
+        for arq in self.arquivos(prefixo):
+            yield from self.celulas(arq)
+
+    def pares(self):
+        """(EN, PT) de tudo o que já está traduzido (PT diferente do EN)."""
+        for x in self.entradas():
+            if x['pt'] and x['pt'] != x['en']:
+                yield x['en'], x['pt']
+
+    def id(self, x):
+        return (x['arq'],) + tuple(str(x[c]) for c in self.CAMPOS)
+
+    def carregar_glossario(self):
+        return G.carregar(self.GLOSSARIO)
+
+
+def linha(s):
+    return (s or '').replace('\n', '\\n')
+
+
+# ------------------------------------------------------------------ git: em que branch se está trabalhando
+
+def _git(raiz, *args):
+    try:
+        r = subprocess.run(['git', '-C', raiz, *args], capture_output=True, text=True, timeout=20)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return r.stdout.strip() if r.returncode == 0 else None
+
+
+def conferir_branch(jogo, acao):
+    """Na main, recusa gravar (acao='importar'); fora dela, avisa se o branch está atrás da origin/main."""
+    branch = _git(jogo.RAIZ, 'rev-parse', '--abbrev-ref', 'HEAD')
+    if branch is None:
+        return
+    if branch == 'main' and os.environ.get('TRADUCOES_PERMITIR_MAIN') != '1':
+        if acao == 'importar':
+            sys.exit('recusado: você está na branch main. Crie um branch antes de importar:\n'
+                     '  git switch -c traducao/<jogo>-<area>\n'
+                     'e envie por pull request (CONTRIBUTING.md, seção 6). O lote continua em traducao/lotes/.')
+        print('# AVISO: você está na branch main; crie um branch (git switch -c traducao/<jogo>-<area>) antes '
+              'de importar.', file=sys.stderr)
+        return
+    if _git(jogo.RAIZ, 'rev-parse', '--verify', '-q', 'origin/main') is None:
+        return
+    atras = _git(jogo.RAIZ, 'rev-list', '--count', 'HEAD..origin/main')
+    if atras and atras != '0':
+        print(f'# AVISO: o branch {branch} está {atras} commit(s) atrás da origin/main (última vez que você '
+              'buscou). Rode "git fetch origin" e "git merge origin/main" antes de continuar; se o branch já '
+              'entrou na main, crie um novo a partir dela.', file=sys.stderr)
+
+
+# ------------------------------------------------------------------ lotes
+
+def abertos(jogo):
+    """Textos que já estão em lotes não importados: {id}."""
+    r = set()
+    for p in glob.glob(os.path.join(jogo.LOTES, 'L[0-9][0-9][0-9][0-9].json')):
+        with open(p, encoding='utf-8') as f:
+            for x in json.load(f).values():
+                r.add(jogo.id(x))
+    return r
+
+
+def proximo_nome(jogo):
+    os.makedirs(jogo.LOTES, exist_ok=True)
+    n = 1 + max([int(os.path.basename(p)[1:5])
+                 for p in glob.glob(os.path.join(jogo.LOTES, 'L[0-9][0-9][0-9][0-9]*.json'))] + [0])
+    return f'L{n:04d}'
+
+
+def _curto(x):
+    """Fala curta (ou que termina em "..."/"?"): mostra a anterior como contexto."""
+    en = x['en'] or ''
+    return bool(x['antes'] and x['quem'] and (len(en) < 45 or en.endswith(('...', '?')) and len(en) < 70))
+
+
+def resumo(jogo, por_arquivo=False):
+    c = collections.defaultdict(collections.Counter)
+    for arq in jogo.todos_arquivos():
+        pasta = arq if por_arquivo else jogo.area(arq)
+        ignorado = bool(jogo.IGNORAR) and arq.startswith(jogo.IGNORAR)
+        for x in jogo.celulas(arq):
+            c[pasta]['ignorado' if ignorado else ('traduzido' if x['pt'] is not None else 'pendente')] += 1
+    for p in sorted(c):
+        extra = f"  (ignorados {c[p]['ignorado']})" if c[p]['ignorado'] else ''
+        print(f"{p:45} traduzidos {c[p]['traduzido']:7}  pendentes {c[p]['pendente']:7}{extra}")
+    print('total: traduzidos', sum(v['traduzido'] for v in c.values()),
+          '| pendentes', sum(v['pendente'] for v in c.values()))
+    lotes = glob.glob(os.path.join(jogo.LOTES, 'L[0-9][0-9][0-9][0-9].json'))
+    if lotes:
+        print('lotes abertos:', ' '.join(sorted(os.path.basename(p)[:-5] for p in lotes)))
+
+
+def estado(jogo):
+    c = collections.defaultdict(lambda: [0, 0])
+    partes = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0]))
+    for x in jogo.entradas():
+        c[x['arq']][x['pt'] is None] += 1
+        p = jogo.parte(x)
+        if p is not None:
+            partes[x['arq']][p][x['pt'] is None] += 1
+    partes = {a: {p: tuple(v) for p, v in d.items()} for a, d in partes.items()} or None
+    for ln in E.gerar(jogo.RAIZ, {a: tuple(v) for a, v in c.items()}, jogo.area, jogo.NOME, jogo.NOTA_ESTADO,
+                      partes, jogo.NOME_PARTE):
+        print(ln)
+    print('-> STATUS.md e bloco "Progresso" do ROADMAP.md')
+    glossario_guia(jogo)
+
+
+def glossario_guia(jogo):
+    """Confere o glossario.json (formato comum) e regrava a tabela da seção 2 do TRANSLATION_GUIDE.md."""
+    with open(jogo.GLOSSARIO, encoding='utf-8') as f:
+        g = json.load(f)
+    for e in G.validar(g):
+        print('glossário:', e)
+    G.atualizar_guia(jogo.GUIA, g)
+    print(f'-> seção 2 do TRANSLATION_GUIDE.md ({len(g)} termos)')
+
+
+def novo(jogo, qtd, prefixo='', memoria=True):
+    conferir_branch(jogo, 'novo')
+    ab = abertos(jogo)
+    itens = []
+    for arq in jogo.arquivos(prefixo):
+        antes, grupo = '', None
+        for x in jogo.celulas(arq):
+            if jogo.grupo(x) != grupo:
+                antes, grupo = '', jogo.grupo(x)
+            if x['pt'] is None and jogo.id(x) not in ab:
+                itens.append(dict(x, antes=antes))
+            antes = x['en']
+            if len(itens) >= qtd:
+                break
+        if len(itens) >= qtd:
+            break
+    if not itens:
+        print('nada pendente em textos/' + prefixo)
+        return
+    nome = proximo_nome(jogo)
+    lote = {str(i): x for i, x in enumerate(itens, 1)}
+    cont = collections.Counter()
+    if memoria:
+        m = jogo.memoria()
+        for x in lote.values():
+            t, pt = m.sugerir(x['en'])
+            if t:
+                x['pt'] = pt
+                x['memoria'] = t
+                cont[t] += 1
+    with open(os.path.join(jogo.LOTES, nome + '.json'), 'w', encoding='utf-8') as f:
+        json.dump({i: {k: v for k, v in x.items() if k != 'antes'} for i, x in lote.items()}, f,
+                  ensure_ascii=False, indent=0)
+    resto = {i: x for i, x in lote.items() if x['pt'] is None}
+    g = jogo.carregar_glossario()
+    termos = {}
+    for x in resto.values():
+        for t in G.termos_em(x['en'], g):
+            termos[t['termo']] = t
+    print(f'# lote {nome}: traduza para traducao/lotes/{nome}_pt.json = {{id: PT}} (regras em TRANSLATION_GUIDE.md)')
+    if termos:
+        print('#glossário: ' + '; '.join(G.formatar(termos.values())))
+    ant = None
+    for i, x in resto.items():
+        if jogo.grupo(x) != ant:
+            ant = jogo.grupo(x)
+            print(f'## {ant}')
+        ctx = f"  «antes: {x['antes'][:160]}»" if _curto(x) else ''
+        print(f"{i}|{jogo.rotulo(x)}|{x['en']}{ctx}".replace('\n', '\\n'))
+    print(f'#contagem: {len(resto)} para traduzir; memória resolveu {sum(cont.values())} {dict(cont)}')
+
+
+def ver(jogo, alvo='', estado='', busca='', limite=200):
+    """Lista arquivo|chave|...|EN|PT de um prefixo de textos/ (ou de uma chave exata), sem gravar nada."""
+    rx = re.compile(busca, re.I) if busca else None
+    n = 0
+    for arq in jogo.arquivos(alvo) or jogo.arquivos():
+        for x in jogo.celulas(arq):
+            if not arq.startswith(alvo) and x['chave'] != alvo:
+                continue
+            if (estado == 'pendentes' and x['pt'] is not None) or (estado == 'traduzidos' and x['pt'] is None):
+                continue
+            if rx and not (rx.search(x['en'] or '') or rx.search(x['pt'] or '')):
+                continue
+            quem = f" ({x['quem']})" if x.get('quem') else ''
+            ident = '|'.join(str(x[c]) for c in jogo.CAMPOS)
+            pt = linha(x['pt']) if x['pt'] is not None else '(pendente)'
+            print(f"{arq}|{ident}{quem}|{linha(x['en'])}|{pt}")
+            n += 1
+            if n >= limite:
+                print(f'# parou em {limite} (use --limite N)')
+                return
+    print(f'# {n} texto(s)')
+
+
+def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
+    """Lote de textos já traduzidos para correção (do último qa.json, de uma busca ou de chaves)."""
+    lista = set(c.strip() for c in chaves.split(',') if c.strip())
+    if not (qa or busca or lista):
+        sys.exit('diga o que revisar: --qa TIPO, --busca REGEX ou --chaves k1,k2')
+    conferir_branch(jogo, 'revisar')
+    problemas = {}
+    if qa:
+        caminho = os.path.join(jogo.TRADUCAO, 'qa.json')
+        if not os.path.exists(caminho):
+            sys.exit('rode antes: python extrator/qa.py')
+        with open(caminho, encoding='utf-8') as f:
+            for tipo, lst in json.load(f).items():
+                if tipo == qa or tipo.split(':')[0] == qa:
+                    for x in lst:
+                        problemas.setdefault(jogo.id(x), x['problema'])
+        if not problemas:
+            print(f'nada com o tipo "{qa}" no último qa.json')
+            return
+    rx = re.compile(busca, re.I) if busca else None
+    ab = abertos(jogo)
+    itens = []
+    for x in jogo.entradas(prefixo):
+        i = jogo.id(x)
+        if x['pt'] is None or i in ab:
+            continue
+        if qa and i not in problemas:
+            continue
+        if rx and not (rx.search(x['en'] or '') or rx.search(x['pt'])):
+            continue
+        if lista and x['chave'] not in lista:
+            continue
+        itens.append(dict(x, revisao=problemas.get(i, 'revisao')))
+        if len(itens) >= qtd:
+            break
+    if not itens:
+        print('nada para revisar com esses filtros')
+        return
+    nome = proximo_nome(jogo)
+    lote = {str(i): x for i, x in enumerate(itens, 1)}
+    resolvidos = {}
+    if sugerir:
+        vocab = I.vocabulario(x['pt'] for x in jogo.entradas())
+        resolvidos = I.preencher_sugestoes(lote, vocab, os.path.join(jogo.LOTES, nome + '_pt.json'))
+    with open(os.path.join(jogo.LOTES, nome + '.json'), 'w', encoding='utf-8') as f:
+        json.dump(lote, f, ensure_ascii=False, indent=0)
+    print(f'# lote de revisão {nome}: grave em traducao/lotes/{nome}_pt.json = {{id: PT corrigido}} só os ids que '
+          'mudam (regras em TRANSLATION_GUIDE.md)')
+    if sugerir:
+        print(f'# --sugerir: {len(resolvidos)} acento(s) resolvidos já estão no {nome}_pt.json (confira com qa.py '
+              '--lote); abaixo, só os que faltam, com a sugestão parcial')
+    ant = None
+    for i, x in lote.items():
+        if i in resolvidos:
+            continue
+        if jogo.grupo(x) != ant:
+            ant = jogo.grupo(x)
+            print(f'## {ant}')
+        motivo = f"  [{x['revisao']}]" if x['revisao'] != 'revisao' else ''
+        sug = f"\n  SUGESTÃO: {linha(x['sugestao'])}" if 'sugestao' in x else ''
+        print(f"{i}|{jogo.rotulo(x)}|{linha(x['en'])}{motivo}\n  PT: {linha(x['pt'])}{sug}")
+    print(f'#contagem: {len(lote) - len(resolvidos)} para revisar')
+
+
+def itens_com_pt(jogo, nome):
+    """Itens do lote com o PT (memória ou do tradutor)."""
+    with open(os.path.join(jogo.LOTES, nome + '.json'), encoding='utf-8') as f:
+        lote = json.load(f)
+    p = os.path.join(jogo.LOTES, nome + '_pt.json')
+    pts = I.ler_pt(p, lote) if os.path.exists(p) else {}
+    r = []
+    for i, x in lote.items():
+        pt = pts.get(i, x.get('pt'))
+        if pt is not None:
+            r.append(dict(x, pt=pt, id=i))
+    return r
+
+
+def gravar_mudancas(jogo, itens, conferir_en=True):
+    """Grava o PT de cada item (dict com arq, CAMPOS, en e pt) onde o EN ainda confere. Devolve as contagens."""
+    cont = collections.Counter()
+    por_arq = collections.defaultdict(list)
+    for x in itens:
+        por_arq[x['arq']].append(x)
+    for arq, lst in por_arq.items():
+        dados = jogo.ler(arq)
+        for x in lst:
+            v = jogo.valor(dados, x)
+            if v is None or (conferir_en and v[0] != x['en']):
+                cont['EN mudou ou texto não existe'] += 1
+                continue
+            if v[1] != x['pt']:
+                v[1] = x['pt']
+                cont['gravados'] += 1
+            else:
+                cont['iguais'] += 1
+        jogo.gravar(arq, dados)
+    return cont
+
+
+def importar(jogo, nome):
+    conferir_branch(jogo, 'importar')
+    itens = itens_com_pt(jogo, nome)
+    I.recusar_corrompidos(nome, itens)
+    cont = gravar_mudancas(jogo, itens)
+    with open(os.path.join(jogo.LOTES, nome + '.json'), encoding='utf-8') as f:
+        sem_pt = len(json.load(f)) - len(itens)
+    if sem_pt:
+        cont['sem PT'] = sem_pt
+    print(nome, dict(cont))
+    for suf in ('.json', '_pt.json'):
+        p = os.path.join(jogo.LOTES, nome + suf)
+        if os.path.exists(p):
+            os.remove(p)
+
+
+def fora_do_formato(jogo):
+    """Arquivos de textos/ fora do formato de `jogo.gravar` (UTF-8, uma linha por texto, LF)."""
+    ruins = []
+    for arq in jogo.todos_arquivos():
+        with open(os.path.join(jogo.TEXTOS, arq), 'rb') as f:
+            bruto = f.read()
+        try:
+            certo = jogo.formatar(json.loads(bruto.decode('utf-8'))).encode('utf-8')
+        except ValueError:   # inclui UnicodeDecodeError
+            ruins.append(arq + ' (UTF-8 ou JSON inválido)')
+            continue
+        if bruto != certo:
+            ruins.append(arq)
+    return ruins
+
+
+def formatar(jogo):
+    n = 0
+    for arq in fora_do_formato(jogo):
+        if arq.endswith(')'):
+            print('não dá para regravar (conserte à mão):', arq)
+            continue
+        with open(os.path.join(jogo.TEXTOS, arq), 'rb') as f:
+            jogo.gravar(arq, json.loads(f.read().decode('utf-8-sig')))
+        n += 1
+        print('regravado:', arq)
+    print(f'{n} arquivo(s) regravado(s)')
+
+
+# ------------------------------------------------------------------ linha de comando
+
+def _opcoes(argv):
+    args, opc = [], {}
+    it = iter(argv)
+    for a in it:
+        if a in ('--pendentes', '--traduzidos'):
+            opc['estado'] = a[2:]
+        elif a in ('--sugerir', '--sem-memoria', '--arquivos'):
+            opc[a[2:]] = True
+        elif a.startswith('--'):
+            opc[a[2:]] = next(it, '')
+        else:
+            args.append(a)
+    return args, opc
+
+
+def main(jogo, extras=None, doc=None):
+    """Roda o comando de sys.argv. `extras` = {comando: função(argumentos)} próprios do jogo."""
+    for s in (sys.stdout, sys.stderr):
+        s.reconfigure(encoding='utf-8')
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'resumo'
+    args, opc = _opcoes(sys.argv[2:])
+    if extras and cmd in extras:
+        extras[cmd](sys.argv[2:])
+    elif cmd == 'resumo':
+        resumo(jogo, 'arquivos' in opc)
+    elif cmd == 'estado':
+        estado(jogo)
+    elif cmd == 'glossario':
+        glossario_guia(jogo)
+    elif cmd == 'novo' and args:
+        novo(jogo, int(args[0]), args[1] if len(args) > 1 else '', 'sem-memoria' not in opc)
+    elif cmd == 'importar' and args:
+        importar(jogo, args[0])
+    elif cmd == 'ver':
+        ver(jogo, args[0] if args else '', opc.get('estado', ''), opc.get('busca', ''), int(opc.get('limite', 200)))
+    elif cmd == 'revisar' and args:
+        revisar(jogo, int(args[0]), args[1] if len(args) > 1 else '', opc.get('qa', ''), opc.get('busca', ''),
+                opc.get('chaves', ''), 'sugerir' in opc)
+    elif cmd == 'formatar':
+        formatar(jogo)
+    else:
+        print(doc or __doc__)

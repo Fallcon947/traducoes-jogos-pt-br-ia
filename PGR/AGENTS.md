@@ -114,10 +114,9 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 | Arquivo | Função | Principais funções |
 |---|---|---|
 | `textos.py` | Biblioteca de `textos/`: leitura, gravação, regras de célula traduzível e categorias | `gravar`, `ler`, `todos`, `entradas`, `cenas`, `celula_alvo`, `traduzivel`, `eh_texto`, `chaves_linhas`, `ler_tabela`, `mapa_cenas` (cena → capítulo), `destino` (container → arquivo) |
-| `lotes.py` | Lotes do que falta traduzir e de revisão; consulta; mapa do progresso | `resumo`, `estado` (`STATUS.md` e bloco do `ROADMAP.md`), `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX [--sugerir]`, `ver <prefixo>`, `importar L####` (recusa PT corrompido), `importar-por-linha <arq>` |
-| `memoria.py` | Memória de tradução a partir de `textos/`: exato, modelo com variáveis e "manter original" | `Memoria.sugerir(en)`, `_modelo`, `manter_original`, `nomes_proprios` |
-| `glossario.py` | Carrega o `glossario.json` com as funções de `common/glossario.py` | `carregar`, `termos_em`, `formatar`, `comum` |
-| `qa.py` | QA automático (tags, glossário, Comandante neutro, tamanho, loop, inglês; acento corrompido, inglês misturado e marcas duplicadas por `../common/integridade.py`) → `traducao/qa.json`; avisa de arquivos soltos | `verificar(en, pt)`; uso: `qa.py [prefixo]` ou `qa.py --lote L####` |
+| `lotes.py` | Adaptador do PGR para o motor comum (`../common/lotes.py`): como ler e gravar `textos/` (arquivo > container > linha > coluna), grupos e áreas do mapa. Comandos: `resumo`, `estado` (`STATUS.md` e bloco do `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L####` (recusa PT corrompido e a branch `main`), `formatar`, e o próprio do PGR `importar-por-linha <arq>` | classe `PGR(L.Jogo)`, `JOGO`, `itens_com_pt` |
+| `memoria.py` | Regras do PGR para a memória comum (`../common/memoria.py`: exato, modelo, manter): o que é variável e o que fica em inglês | `Memoria(pares)`, `manter_original`, `nomes_proprios` |
+| `qa.py` | Checagens próprias do PGR (tags, Comandante neutro, glossário sem os termos genéricos, inglês) sobre o motor de `../common/qa.py` → `traducao/qa.json` (fora do git); avisa de arquivos soltos e de `textos/` fora do formato | `verificar(en, pt, x)`; uso: `qa.py [prefixo]` ou `qa.py --lote L####` |
 
 **Pacote**
 
@@ -146,13 +145,7 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
    - Não crie scripts nem listas temporárias no repositório: consulte com `lotes.py ver` e corrija com `lotes.py revisar` (veja `../AGENTS.md`, "use as ferramentas").
 2. `python extrator/qa.py` (ou com um prefixo) e revise `traducao/qa.json`.
 3. `python extrator/aplicar.py "<pasta do jogo>"` (simulação) e depois `--gravar`. Só os bundles que mudaram são remontados; a primeira vez (ou `--tudo`) leva uns 30 min: rode em segundo plano.
-4. O launcher confere o SHA-256 do `manifest.json` com um valor fixo no código. Atualize `ManifestSha256` em `Jogos.PGR` (`../launcher/src/TraducoesPTBR.cs`) e recompile (veja `../AGENTS.md`):
-
-```powershell
-cd ..\launcher\src; C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe -nologo -target:winexe -optimize+ -codepage:65001 -win32icon:..\assets\launcher.ico -out:..\..\TraducoesPTBR.exe -r:System.Web.Extensions.dll -r:System.Windows.Forms.dll -r:System.Drawing.dll -r:System.IO.Compression.dll TraducoesPTBR.cs
-```
-
-5. Registre a mudança no `README.md`.
+4. Registre a mudança no `README.md` e publique pelo `../launcher/release.py` (`preparar pgr --versao <nova>`, `pacote pgr`, `publicar pgr`; `../AGENTS.md`, seção Release). Não é preciso mexer no launcher: ele aceita o pacote pelo catálogo assinado.
 
 Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/StreamingAssets" extracao`, `atualizar.py "<jogo>" --gravar`, traduza o que voltou a ficar pendente e siga do passo 2.
 

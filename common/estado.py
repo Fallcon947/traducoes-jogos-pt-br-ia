@@ -129,7 +129,7 @@ def _atualizar_readmes(raiz, total):
     pct = _pct(total['trad'], tot)
     caminho = os.path.join(raiz, 'README.md')
     if os.path.exists(caminho):
-        texto = open(caminho, encoding='utf-8-sig').read()
+        texto = _ler(caminho, encoding='utf-8-sig')
         bloco = (f"{PROGRESSO_INICIO}\n**Progresso: {pct} dos textos do jogo traduzidos** ({_n(total['trad'])} de "
                  f"{_n(tot)}). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no "
                  f"[mapa do progresso](STATUS.md).\n{PROGRESSO_FIM}")
@@ -146,7 +146,7 @@ def _atualizar_readmes(raiz, total):
     caminho = os.path.join(os.path.dirname(raiz), 'README.md')
     marca = f'<!-- progresso:{os.path.basename(raiz)} -->'
     if os.path.exists(caminho):
-        texto = open(caminho, encoding='utf-8').read()
+        texto = _ler(caminho, encoding='utf-8')
         novo = re.sub(r'\|[^|\n]*' + re.escape(marca), lambda m: f'| {pct} {marca}', texto)
         if novo != texto:
             with open(caminho, 'w', encoding='utf-8', newline='\n') as f:
@@ -156,7 +156,7 @@ def _atualizar_readmes(raiz, total):
 def _atualizar_roadmap(caminho, resumo, hoje):
     if not os.path.exists(caminho):
         return
-    texto = open(caminho, encoding='utf-8').read()
+    texto = _ler(caminho, encoding='utf-8')
     bloco = '\n'.join([INICIO, '## Progresso', '',
                        f'Atualizado em {hoje} por `python extrator/lotes.py estado`. Mapa por arquivo, com as '
                        f'etiquetas {COMPLETO} {PARCIAL} {NADA}, em [`STATUS.md`](STATUS.md).', ''] + resumo + [FIM])
@@ -168,3 +168,8 @@ def _atualizar_roadmap(caminho, resumo, hoje):
         texto = texto[:pos] + bloco + '\n\n' + texto[pos:]
     with open(caminho, 'w', encoding='utf-8', newline='\n') as f:
         f.write(texto)
+
+
+def _ler(caminho, encoding):
+    with open(caminho, encoding=encoding) as f:
+        return f.read()

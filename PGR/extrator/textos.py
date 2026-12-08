@@ -218,9 +218,8 @@ def nome_tela(containers):
 
 # ---------------------------------------------------------------- leitura e gravação
 
-def gravar(caminho, dados):
-    """Grava com uma linha do jogo por linha do arquivo (fácil de ler e de comparar)."""
-    os.makedirs(os.path.dirname(caminho), exist_ok=True)
+def formatar(dados):
+    """Conteúdo de um arquivo de textos/: uma linha do jogo por linha do arquivo (fácil de ler e de comparar)."""
     d = lambda x: json.dumps(x, ensure_ascii=False)
     partes = []
     for chave, cont in dados.items():
@@ -228,9 +227,14 @@ def gravar(caminho, dados):
             if isinstance(v, dict) else v      # informação (_quem, _tipo) antes das colunas
         linhas = [f'    {d(k)}: {d(primeiro(v))}' for k, v in cont.items()]
         partes.append(f'  {d(chave)}: {{\n' + ',\n'.join(linhas) + '\n  }')
+    return '{\n' + ',\n'.join(partes) + '\n}\n'
+
+
+def gravar(caminho, dados):
+    os.makedirs(os.path.dirname(caminho), exist_ok=True)
     tmp = caminho + '.tmp'
     with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
-        f.write('{\n' + ',\n'.join(partes) + '\n}\n')
+        f.write(formatar(dados))
     os.replace(tmp, caminho)
 
 

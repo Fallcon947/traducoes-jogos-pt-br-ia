@@ -447,10 +447,12 @@ o projeto. Não é preciso fork. Passo a passo e o que entra no commit: `../CONT
 
 1. Antes do primeiro lote, crie o branch: `git switch -c traducao/<jogo>-<area>` (ex.: `traducao/pgr-itens`).
 2. Antes de commitar, `git branch --show-current` tem de mostrar esse branch, não `main`.
-3. Commite só `textos/` (e `contexto/por_linha/`, na revisão por contexto) e o que o `estado` regravou;
-   descarte `traducao/qa.json` (`git restore traducao/qa.json`).
-4. `git push -u origin <branch>` e `gh pr create --base main --fill`. Correções pedidas na revisão vão no mesmo
-   branch.
+3. Commite só `textos/` (e `contexto/por_linha/`, na revisão por contexto) e o que o `estado` regravou
+   (o `qa.json` e os lotes ficam fora do git).
+4. Rode `python ../common/verificar_pr.py`: é a mesma verificação que o PR roda no GitHub (EN intacto, formato,
+   acentos, `STATUS.md`). Só envie com `ok`.
+5. `git push -u origin <branch>` e `gh pr create --base main --fill`. Correções pedidas na revisão vão no mesmo
+   branch. O `lotes.py importar` recusa a branch `main` e avisa se o branch está atrás da `origin/main`.
 
 **Corrigir o que já foi traduzido**
 

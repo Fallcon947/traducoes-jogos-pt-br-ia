@@ -15,7 +15,7 @@ Para cada bundle com textos (traducao/indice.json diz onde está cada tabela; pr
 Só os bundles cujo original ou textos mudaram são remontados (traducao/montagem.json guarda a impressão).
 Só lê a pasta do jogo; nunca grava nela.
 """
-import collections, hashlib, importlib.util, json, os, re, shutil, sys
+import collections, hashlib, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import textos as T
 
@@ -39,11 +39,10 @@ def versao_jogo(jogo):
 
 def _traducao():
     """common/traducao.py (traducao.json da pasta do jogo no repositório)."""
-    caminho = os.path.join(os.path.dirname(T.RAIZ), 'common', 'traducao.py')
-    spec = importlib.util.spec_from_file_location('common_traducao', caminho)
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    return m
+    if os.path.dirname(T.RAIZ) not in sys.path:
+        sys.path.append(os.path.dirname(T.RAIZ))
+    from common import traducao
+    return traducao
 
 
 def original(jogo, path, nossos):
@@ -259,7 +258,7 @@ def main():
         _traducao().registrar_jogo(T.RAIZ, v)
     else:
         print('aviso: version.json não lido; atualize "jogo" em traducao.json à mão')
-    print('manifest.json sha256:', sha(dados), '(atualize ManifestSha256 de Jogos.PGR em launcher/src/TraducoesPTBR.cs e recompile)')
+    print('manifest.json sha256:', sha(dados), '(próximo passo: python ../launcher/release.py preparar pgr --versao <nova>)')
 
 
 if __name__ == '__main__':
