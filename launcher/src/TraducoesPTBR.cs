@@ -64,7 +64,7 @@ public static class Jogos {
     public static readonly Jogo CZN = new Jogo {
         Id = "czn", Nome = "Chaos Zero Nightmare", Plataforma = "STOVE", Pasta = "ChaosZeroNightmare",
         Exe = @"bin\ucldr_ChaosZeroNightmare_GL_loader_x64.exe", Processo = "ucldr_ChaosZeroNightmare_GL_loader_x64",
-        PastaDados = @"bin\appdata\cznlive\gameres", ManifestSha256 = "15dcc0fd65e3dddcb8e83f8be689226927cd18903cc2ba4993f0c6169117fb64",
+        PastaDados = @"bin\appdata\cznlive\gameres", ManifestSha256 = "b14881c0aec220925e1af95d31919e57e579cdc4f2f6e8b8ce6d40738c91bee5",
         BackupName = ".CZN_PTBR_Backup",
         Candidatos = Deteccao.CandidatosCZN, VersaoInstalada = Versoes.CZN
     };
