@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Este projeto traduz vários jogos para PT-BR, todos instalados pelo mesmo launcher. As instruções gerais estão em `AGENTS.md`, importado abaixo. As de cada jogo ficam na pasta dele, sempre com os mesmos documentos (`AGENTS.md`, `TRANSLATION_GUIDE.md`, `ROADMAP.md`, `STATUS.md` e `README.md`; veja "Estrutura de cada jogo" no `AGENTS.md`):
+Este projeto traduz vários jogos para PT-BR, todos instalados pelo mesmo launcher. As instruções gerais estão em `AGENTS.md`, importado abaixo. As de cada jogo ficam na pasta dele, sempre com os mesmos documentos (`AGENTS.md`, `TRANSLATION_GUIDE.md`, `ROADMAP.md` e `README.md`; veja "Estrutura de cada jogo" no `AGENTS.md`):
 
 - `PGR/`: Punishing: Gray Raven;
 - `ChaosZeroNightmare/`: Chaos Zero Nightmare.

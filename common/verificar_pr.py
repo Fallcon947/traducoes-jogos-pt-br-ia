@@ -7,7 +7,7 @@ Compara cada arquivo de textos/ alterado no branch com a versão da base e falha
   - um texto foi acrescentado ou removido, ou o EN ou quem fala mudaram (só o extrator do mantenedor muda isso);
   - um PT novo ou alterado vem corrompido (acento trocado por "?", mojibake, caractere de controle);
   - há lotes (traducao/lotes/) ou o qa.json no commit;
-  - o STATUS.md não foi regravado depois da mudança (rode "lotes.py estado" e commite o que ele mudar).
+  - o progresso do ROADMAP.md não foi regravado depois da mudança (rode "lotes.py estado" e commite o que ele mudar).
 Também roda o QA do jogo só nos PT novos ou alterados e lista o que ele sinalizar, sem falhar: o QA tem falsos
 positivos, e quem revisa o PR decide.
 """
@@ -93,7 +93,7 @@ def main():
                 sinalizados.append(f'{arq}|{ident}|{prob}|{L.linha(n["en"])[:70]}|{L.linha(n["pt"])[:70]}')
 
     if textos:
-        status = os.path.join(PASTA, 'STATUS.md')
+        status = os.path.join(PASTA, 'ROADMAP.md')
         antes = open(status, encoding='utf-8').read() if os.path.exists(status) else ''
         import io
         from contextlib import redirect_stdout
@@ -102,7 +102,7 @@ def main():
         depois = open(status, encoding='utf-8').read() if os.path.exists(status) else ''
         sem_data = lambda s: re.sub(r'\d{4}-\d{2}-\d{2}|\d{2}/\d{2}/\d{4}', '', s)
         if sem_data(antes) != sem_data(depois):
-            erros.append('STATUS.md desatualizado: rode "python extrator/lotes.py estado" e commite o que ele mudar')
+            erros.append('Progresso do ROADMAP.md desatualizado: rode "python extrator/lotes.py estado" e commite o que ele mudar')
 
     print(f'{JOGO.NOME}: {len(textos)} arquivo(s) de textos/ alterado(s), {total_novos} PT novo(s) ou alterado(s)')
     if sinalizados:

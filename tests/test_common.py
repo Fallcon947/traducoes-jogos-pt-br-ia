@@ -17,6 +17,7 @@ from unittest import mock
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RAIZ)
 
+from common import estado as E  # noqa: E402
 from common import glossario as G  # noqa: E402
 from common import integridade as I  # noqa: E402
 from common import lotes as L  # noqa: E402
@@ -56,6 +57,39 @@ class Integridade(unittest.TestCase):
         s = I.sugerir_acentos('N?o sei da Puni??o', vocab)
         self.assertIn('Não', s)
         self.assertIn('Punição', s)
+
+
+class Estado(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.dir)
+        self.raiz = os.path.join(self.dir, 'Jogo')
+        os.mkdir(self.raiz)
+        with open(os.path.join(self.raiz, 'ROADMAP.md'), 'w', encoding='utf-8') as f:
+            f.write('# Roadmap\n\nTexto à mão.\n\n## 5. Interface\n\n<!-- etapa: interface/ --><!-- /etapa -->\n\n'
+                    '## 6. Resto\n\n<!-- etapa: historia/ !historia/main --><!-- /etapa -->\n')
+        self.contagem = {'interface/a.json': (10, 0), 'historia/main1.json': (5, 5), 'historia/sub.json': (0, 8)}
+
+    def _gerar(self):
+        E.gerar(self.raiz, self.contagem, lambda a: a.split('/')[0], 'Jogo')
+        with open(os.path.join(self.raiz, 'ROADMAP.md'), encoding='utf-8') as f:
+            return f.read()
+
+    def test_roadmap_com_progresso_etapas_e_mapa(self):
+        r = self._gerar()
+        self.assertIn('Texto à mão.', r)
+        self.assertLess(r.index('## Progresso'), r.index('## 5. Interface'))      # progresso antes das etapas
+        self.assertIn('<!-- etapa: interface/ -->**Progresso:** ✅ 100% (10 textos em 1 arquivo(s)).', r)
+        self.assertIn('**Progresso:** 0,0% (0 de 8 textos); 8 pendentes em 1 de 1 arquivo(s).', r)   # exclui main
+        mapa = r[r.index('# Mapa por arquivo'):]
+        self.assertGreater(r.index('# Mapa por arquivo'), r.index('## 6. Resto'))   # mapa no fim
+        self.assertIn('## historia', mapa)
+        self.assertNotIn('## interface', mapa)                                     # área completa fica de fora
+        self.assertLess(mapa.index('`historia/sub.json`'), mapa.index('`historia/main1.json`'))   # ⬜ antes de 🔄
+        self.contagem['historia/sub.json'] = (8, 0)
+        r = self._gerar()                                                          # regravar não duplica
+        self.assertEqual((r.count('## Progresso'), r.count('# Mapa por arquivo')), (1, 1))
+        self.assertIn('-->**Progresso:** ✅ 100% (8 textos em 1 arquivo(s)).<!--', r)
 
 
 class Glossario(unittest.TestCase):

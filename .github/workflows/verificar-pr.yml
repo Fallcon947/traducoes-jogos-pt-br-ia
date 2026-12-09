@@ -1,5 +1,5 @@
 # Confere cada pull request para a main: testes de common/ e dos jogos, e os textos alterados contra a base
-# (EN e quem fala intactos, formato, acentos corrompidos, STATUS.md atualizado; QA dos PT novos como aviso).
+# (EN e quem fala intactos, formato, acentos corrompidos, progresso do ROADMAP.md atualizado; QA dos PT novos como aviso).
 # Só lê o repositório: não usa segredos nem a chave do catálogo.
 name: Verificar PR
 

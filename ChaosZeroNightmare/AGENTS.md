@@ -110,8 +110,7 @@ O fluxo: **`textos/`** (EN + PT de cada texto, por categoria) → **lotes** para
 | `AGENTS.md` | Este arquivo: formato do jogo, pastas, scripts, fluxo e estado |
 | `TRANSLATION_GUIDE.md` | Guia de tradução, nas 12 seções padrão |
 | `README.md` | Notas para quem usa o pacote (vai no ZIP do release como `LEIA-ME.md`) |
-| `ROADMAP.md` | Próximas etapas, em ordem de prioridade |
-| `STATUS.md` | Mapa do progresso por arquivo, gerado por `lotes.py estado` |
+| `ROADMAP.md` | Etapas em ordem de prioridade, o progresso de cada uma e o mapa por arquivo (as partes de progresso são geradas por `lotes.py estado`) |
 
 ### `textos/` — a fonte da tradução
 
@@ -163,7 +162,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 
 | Arquivo | Função |
 |---|---|
-| `lotes.py` | Adaptador do CZN para o motor comum (`../common/lotes.py`): formato plano de `textos/`, ordem de prioridade (`ORDEM`) e o legado fora (`IGNORAR`). Comandos: `resumo`, `estado` (`STATUS.md` e bloco do `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L0001` (recusa PT corrompido e a branch `main`), `formatar`; a memória repete o PT de EN idêntico e resolve textos sem nada a traduzir |
+| `lotes.py` | Adaptador do CZN para o motor comum (`../common/lotes.py`): formato plano de `textos/`, ordem de prioridade (`ORDEM`) e o legado fora (`IGNORAR`). Comandos: `resumo`, `estado` (progresso e mapa no `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L0001` (recusa PT corrompido e a branch `main`), `formatar`; a memória repete o PT de EN idêntico e resolve textos sem nada a traduzir |
 | `qa.py` | Checagens próprias do CZN (marcações, gênero do protagonista, `longo` na interface, `$palavra-chave$` com verbo repetido) sobre o motor de `../common/qa.py` (glossário, tamanho, inglês, repetição, integridade); `--lote L0001`; mostra o espaço usado no `text.db`, arquivos de `textos/` fora do formato e arquivos soltos |
 
 **Pacote**
@@ -188,7 +187,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 ## Fluxo para publicar uma nova versão
 
 1. Traduza ou corrija em `textos/` por lotes (passo a passo na seção 10 do `TRANSLATION_GUIDE.md`) ou, numa correção pontual, editando só o PT.
-   - Depois de importar: `python extrator/lotes.py estado` regrava `STATUS.md` e o bloco "Progresso" do `ROADMAP.md`.
+   - Depois de importar: `python extrator/lotes.py estado` regrava o progresso e o mapa por arquivo no `ROADMAP.md`.
    - Não crie scripts nem listas temporárias no repositório (`../AGENTS.md`, "use as ferramentas").
 2. `python extrator/qa.py` e revise `traducao/qa.json`.
 3. `python extrator/montar.py` (usa `CZN_JOGO`, ou passe a pasta do jogo).
@@ -207,7 +206,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 
 ## Estado atual (v0.3, build 198)
 
-- Interface (12.677 textos) e história principal, partes 1 a 6 (cerca de 22 mil falas), traduzidas: 34.603 textos, 19,7% do jogo. Outras histórias, cenas, cartas, itens e tabelas pendentes. O mapa por arquivo está em `STATUS.md`; as etapas, no `ROADMAP.md`.
+- Interface (12.677 textos) e história principal, partes 1 a 6 (cerca de 22 mil falas), traduzidas: 34.603 textos, 19,7% do jogo. Outras histórias, cenas, cartas, itens e tabelas pendentes. As etapas e o mapa por arquivo estão no `ROADMAP.md`.
 - Glossário e tom aprovados pelo usuário (seção 12 do guia).
 - Pendências técnicas: TAP TO START (imagem), fonte dos tutoriais sem acentos, legado ainda não confirmado em todas as telas, textos fora do `text.db` e dos `story.db`.
 
