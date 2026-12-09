@@ -1,6 +1,6 @@
 # Estado da tradução — Chaos Zero Nightmare
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-08. Não edite à mão: rode o comando de novo depois de importar lotes.
+Gerado por `python extrator/lotes.py estado` em 2026-12-09. Não edite à mão: rode o comando de novo depois de importar lotes.
 
 Etiquetas: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. A coluna "Pendentes" conta textos sem PT.
 
@@ -8,12 +8,12 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## Resumo
 
-**19,7% traduzido**: 34.603 de 175.742 textos (141.139 pendentes). Arquivos: 100 de 261 completos; faltam 161 (0 🔄 parciais e 161 ⬜ não iniciados).
+**20,5% traduzido**: 35.953 de 175.742 textos (139.789 pendentes). Arquivos: 100 de 261 completos; faltam 161 (1 🔄 parciais e 160 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
-| historia | 28,2% | 21.926 / 77.623 | 55.697 | 6 / 0 / 21 | 21 |
+| historia | 30,0% | 23.276 / 77.623 | 54.347 | 6 / 1 / 20 | 21 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 
@@ -66,7 +66,6 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `historia/story_char_messenger_chat.json` | 0,0% | 4.716 | 4.716 |
 | ⬜ | `historia/story_visit.json` | 0,0% | 3.747 | 3.747 |
 | ⬜ | `historia/story_main_part1.json` | 0,0% | 2.644 | 2.644 |
-| ⬜ | `historia/story_sub_part1.json` | 0,0% | 1.962 | 1.962 |
 | ⬜ | `historia/story_trauma_code_1041.json` | 0,0% | 1.801 | 1.801 |
 | ⬜ | `historia/story_sub_part6.json` | 0,0% | 1.636 | 1.636 |
 | ⬜ | `historia/story_sub_part1new.json` | 0,0% | 1.601 | 1.601 |
@@ -81,6 +80,7 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `historia/story_sub_part3.json` | 0,0% | 448 | 448 |
 | ⬜ | `historia/story_live_event.json` | 0,0% | 436 | 436 |
 | ⬜ | `historia/story_counseling_memoryerase.json` | 0,0% | 3 | 3 |
+| 🔄 | `historia/story_sub_part1.json` | 68,8% | 612 | 1.962 |
 
 <details><summary>✅ 6 arquivo(s) completo(s)</summary>
 
