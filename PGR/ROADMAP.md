@@ -189,7 +189,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 | Bloco | Capítulos principais | Histórias ocultas | Sinalizados (principal + oculta) | Sugestões (principal + oculta) | Consumo | Estado |
 |---|---|---|---:|---:|---|---|
-| 1 | 00 Prologue a 12 Kowloong Metropolis | 01 a 12 (1.502 textos) | 23 + 10 | 12 + 19 | pouco + médio | ✅ principal: 24 falas corrigidas, resumos em `contexto/resumos/01 Historia principal/`; ✅ ocultas: 818 textos corrigidos (falas, narração e rótulos), resumos em `contexto/resumos/02 Historia oculta/` |
+| 1 | 00 Prologue a 12 Kowloong Metropolis | 01 a 12 (1.502 textos) | 23 + 10 | 12 + 19 | pouco + médio | ✅ principal: 24 falas corrigidas, resumos em `contexto/resumos/01 Historia principal/`; ✅ ocultas: 817 textos corrigidos (falas, narração e rótulos), resumos em `contexto/resumos/02 Historia oculta/` |
 | 2 | 13 Fake Ascension a 16 Evernight Beat | 14 a 16 (3.572 textos) | 58 + 16 | 105 + 23 | médio + alto | ⬜ |
 | 3 | 17 The Surviving Lucem a 21 Spiral of Chronos | — | 40 | 23 | pouco | ⬜ |
 | 4 | 22 Renaissance du Fantastique a 24 Chaos Unsnarled | — | 80 | 90 | médio | ⬜ |
