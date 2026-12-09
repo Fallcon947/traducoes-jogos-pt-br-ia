@@ -30,9 +30,28 @@ h1 { margin: 0; font-size: 2.3rem; line-height: 1.15; }
 .passo p { margin: 0; color: var(--fraco); font-size: .93rem; }
 
 .secao { margin: 36px 0 14px; font-size: 1.4rem; }
-.jogos { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.card { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "icone nome" "icone pct" "data data";
+  gap: 4px 16px; align-items: center; background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px;
+  padding: 18px; color: var(--texto); text-decoration: none; transition: border-color .15s, background .15s, transform .15s; }
+.card:hover, .card:focus-visible { border-color: var(--destaque); background: var(--cartao-sobre); transform: translateY(-2px); }
+.card-icone { grid-area: icone; }
+.card-icone, .detalhe-icone { width: 72px; height: 72px; border-radius: 16px; overflow: hidden; flex: none; background: var(--cartao-sobre);
+  display: grid; place-items: center; font-weight: 700; font-size: 1.4rem; color: var(--destaque-sobre); }
+.card-icone img, .detalhe-icone img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card-nome { grid-area: nome; font-weight: 600; font-size: 1.08rem; line-height: 1.25; }
+.card-nome small, .card-pct small { display: block; color: var(--fraco); font-weight: 400; font-size: .85rem; }
+.card-pct { grid-area: pct; font-size: 1.9rem; font-weight: 700; color: var(--ok); line-height: 1.1; }
+.card-pct small { display: inline; margin-left: 6px; }
+.card-data { grid-area: data; color: var(--fraco); font-size: .9rem; border-top: 1px solid var(--borda); padding-top: 10px; margin-top: 10px; }
+
+.detalhe { margin-top: 28px; }
+.voltar { display: inline-block; margin-bottom: 14px; text-decoration: none; font-weight: 600; }
+.jogo-titulo { flex: 1; min-width: 0; }
+.jogo-titulo h2 { margin: 0; font-size: 1.5rem; }
+.jogo-titulo .plataforma { margin-left: 0; }
 .jogo { background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px; padding: 22px; }
-.jogo-topo { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+.jogo-topo { display: flex; gap: 16px; align-items: center; }
 .jogo h3 { margin: 0; font-size: 1.3rem; }
 .plataforma { color: var(--fraco); font-size: .95rem; margin-left: 6px; font-weight: 400; }
 .pct { font-size: 1.8rem; font-weight: 700; color: var(--ok); }
@@ -73,4 +92,7 @@ td.num, th.num { text-align: right; white-space: nowrap; }
   .topo-conteudo { flex-direction: column; align-items: flex-start; padding-top: 32px; }
   .passos { grid-template-columns: 1fr; }
   h1 { font-size: 1.9rem; }
+  .jogo-topo { flex-wrap: wrap; }
+  .jogo-topo .pct { width: 100%; }
+  .detalhe-icone { width: 56px; height: 56px; }
 }
