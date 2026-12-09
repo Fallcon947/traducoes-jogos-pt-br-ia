@@ -105,7 +105,7 @@
     "14": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["If we can work on it together... I'm sure it won't be long...", "Se pudermos trabalhar juntos... Tenho certeza que não vai demorar..."]},
     "17": {"_quem": "", "_tipo": "301", "Params[2]": ["BOOM!", "BUM!"]},
     "20": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["What was that?!", "O que foi isso?!"]},
-    "21": {"_quem": "Forsaken Construct", "_tipo": "301", "Params[1]": ["Forsaken Construct", "Constructo dos Abandonados"], "Params[2]": ["Sir! A group of Corrupted spotted in the west! They launched an attack!", "Senhor! Um grupo de corruptos no oeste! Eles lançaram um ataque!"]},
+    "21": {"_quem": "Forsaken Construct", "_tipo": "301", "Params[1]": ["Forsaken Construct", "Constructo dos Abandonados"], "Params[2]": ["Sir! A group of Corrupted spotted in the west! They launched an attack!", "Senhor! Um grupo de Corrompidos avistado a oeste! Eles atacaram!"]},
     "24": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Dammit, not now!", "Droga, agora não!"]},
     "25": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["You...", "(Desperta os Corrompidos sob a areia) Você..."]},
     "26": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["You stay right here! Don't get any closer!", "Fique aqui! Não chegue mais perto!"]}
@@ -180,7 +180,7 @@
   "assets/temp/bytes/client/movie/movies/moviehg10804bs.tab.bytes": {
     "_nome": "Watanabe: Astral IV",
     "4": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Battle's over!", "A batalha acabou!"]},
-    "6": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["We can't relax yet. Based on what we've detected, several Corrupted have been patrolling around here—I'm afraid there are going to be more than just one wave of enemies.", "Não podemos relaxar ainda. Baseado no que detectamos, vários corruptos patrulham por aqui, receio que haverá mais de uma onda de inimigos."]},
+    "6": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["We can't relax yet. Based on what we've detected, several Corrupted have been patrolling around here—I'm afraid there are going to be more than just one wave of enemies.", "Ainda não podemos relaxar. Pelo que detectamos, vários Corrompidos estão patrulhando por aqui. Receio que vá haver mais de uma onda de inimigos."]},
     "8": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["A new variant?", "Uma nova variante?"]},
     "10": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Possibly.", "Possivelmente."]},
     "11": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["It wouldn't have picked this time to attack otherwise.", "Não teria escolhido desta vez para atacar de outra forma."]},
@@ -391,7 +391,7 @@
     "219": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["We've tried persuading civilians to leave the \"Resisters\", but they are completely brainwashed by their leader. They don't believe the Forsaken are working for peace, and violent suppression would only sow more seeds of chaos.", "Tentamos persuadir civis a deixar os \"Resisters\", mas eles são completamente lavagem cerebral por seu líder. Eles não acreditam que os Abandonados estão trabalhando pela paz, e a repressão violenta só semearia mais sementes do caos."]},
     "220": {"_tipo": "302", "Params[1]": ["So, you need a \"third party\" from Babylonia?", "Então, você precisa de um \"terceiro\" de Babylonia?"]},
     "221": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["And this person must have some popularity, but not too much power, to prevent the suspicion of collusion between Babylonia and the Forsaken.", "E essa pessoa deve ter alguma popularidade, mas não muito poder, para evitar a suspeita de conluio entre Babylonia e o Abandonado."]},
-    "222": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Only someone in that position can convince the people that the conservation area system is the best way to peace.", "Só alguém nessa posição pode convencer as pessoas de que o sistema de conservação é a melhor maneira de paz."]},
+    "222": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Only someone in that position can convince the people that the conservation area system is the best way to peace.", "Só alguém nessa posição pode convencer as pessoas de que o sistema de Áreas de Conservação é o melhor caminho para a paz."]},
     "223": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["So, this role can only be filled by you—【kuroname】, the Gray Raven Commandant and the people's \"hero.\"", "Então, este papel só pode ser preenchido por você- 【kuroname】, o Comandante da Gray Raven e o povo \"herói\"."]},
     "224": {"_tipo": "302", "Params[1]": ["Is this your way of coming back at my earlier tease?", "É sua maneira de voltar ao meu antes?"]},
     "226": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe chuckles softly, seemingly amused by his overly passionate speech.", "Watanabe risinhos suavemente, aparentemente divertidos por seu discurso excessivamente apaixonado."]},

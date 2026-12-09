@@ -86,7 +86,7 @@
     "28": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["But the Purifying Force doesn't need this kind of mercy.", "Mas a Força Purificadora não precisa desse tipo de misericórdia."]},
     "29": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["That's just me.", "Sou eu."]},
     "30": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Do you know what they call me in the Purifying Force, Commandant?", "Sabe como me chamam na Força Purificadora, Comandante?"]},
-    "31": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Fence sitter That's what they say.", "É o que dizem."]}
+    "31": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Fence sitter That's what they say.", "Em cima do muro. É o que dizem."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehg10405ba.tab.bytes": {
     "_nome": "Bianca: Zero V",
@@ -113,7 +113,7 @@
     "34": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Of course not, seeing that I'm also part of the Purifying Force. We can give it a shot right now—Purifying Force versus Purifying Force.", "Claro que não, já que também faço parte da Força Purificadora. Podemos tentar agora, Força Purificadora contra Força Purificadora."]},
     "35": {"_quem": "Purifying Force Member", "_tipo": "301", "Params[1]": ["Purifying Force Member", "Membro da Força Purificadora"]},
     "36": {"_quem": "Purifying Force Member", "_tipo": "301", "Params[1]": ["Purifying Force Member", "Membro da Força Purificadora"], "Params[2]": ["...Tch. Goddamn fence sitter.", "...Tch. Maldita babá de cerca."]},
-    "37": {"_quem": "Purifying Force Member", "_tipo": "301", "Params[1]": ["Purifying Force Member", "Membro da Força Purificadora"], "Params[2]": ["That's why you're on a regular Task Force instead of fully here with us, isn't it? Fence sitter.", "Por isso está numa força tarefa normal, em vez de estar aqui conosco, não é? - A babá da cerca."]},
+    "37": {"_quem": "Purifying Force Member", "_tipo": "301", "Params[1]": ["Purifying Force Member", "Membro da Força Purificadora"], "Params[2]": ["That's why you're on a regular Task Force instead of fully here with us, isn't it? Fence sitter.", "É por isso que você está numa Força-Tarefa comum em vez de estar aqui de vez conosco, não é? Indeciso."]},
     "38": {"_tipo": "302", "Params[1]": ["Take it back.", "Retire o que disse."], "Params[3]": ["Do you feel proud attacking one of your own?", "Sente orgulho em atacar um dos seus?"]},
     "41": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["That's alright, Commandant. They're not going to do anything after we clarify the Purifying Force's stance.", "Está tudo bem, Comandante. Não farão nada depois de esclarecermos a posição da Força Purificadora."]},
     "42": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["So please follow my lead and be patient.", "Então, por favor, siga meu exemplo e seja paciente."]}

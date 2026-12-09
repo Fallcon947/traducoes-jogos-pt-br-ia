@@ -127,7 +127,7 @@
     "304": {"_quem": "Deerbear", "_tipo": "301", "Params[1]": ["Deerbear", "Deerbear"], "Params[2]": ["Huh? You recognized your own voice already. Do I really need to explain? Come on, you know exactly what I am!", "Huh? Você já reconheceu sua própria voz. Eu realmente preciso explicar? Vamos, você sabe exatamente o que eu sou!"]},
     "306": {"_quem": "Teddy", "_tipo": "301", "Params[2]": ["How was I supposed to know Cyber Counterpunch would trigger this fast...", "Como eu ia saber que Cyber Counterpunch iria acionar tão rápido..."]},
     "308": {"_quem": "", "_tipo": "301", "Params[2]": ["Teddy mutters to herself as she flips through her memory logs, tracing back to earlier that morning.", "Teddy murmuradores para si mesma enquanto ela revira seus registros de memória, rastreando de volta para o início da manhã."]},
-    "314": {"_tipo": "107", "Params[0]": ["Engineering Force Laboratory", "Laboratório de Engenharia."], "Params[1]": ["Three hours earlier", "Três horas antes"]},
+    "314": {"_tipo": "107", "Params[0]": ["Engineering Force Laboratory", "Laboratório da Força de Engenharia"], "Params[1]": ["Three hours earlier", "Três horas antes"]},
     "315": {"_quem": "", "_tipo": "301", "Params[2]": ["3 hours earlier, Engineering Force laboratory.", "3 horas antes, Laboratório da Força de Engenharia."]},
     "318": {"_quem": "Teddy", "_tipo": "301", "Params[2]": ["Did Karenina head back?", "Karenina voltaram?"]},
     "320": {"_quem": "", "_tipo": "301", "Params[2]": ["As the repair pod finishes its cycle, Teddy opens her eyes.", "Quando a cápsula de reparo termina seu ciclo, Teddy abre seus olhos."]},

@@ -422,7 +422,8 @@
   "variantes": [
    "Renegados"
   ],
-  "status": "aprovado"
+  "status": "aprovado",
+  "maiusculas": true
  },
  {
   "termo": "Gray Raven",
@@ -631,7 +632,8 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "maiusculas": true
  },
  {
   "termo": "Corrupted",
@@ -640,7 +642,8 @@
   "genero": null,
   "notas": "",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "maiusculas": true
  },
  {
   "termo": "Deep M.I.N.D.",

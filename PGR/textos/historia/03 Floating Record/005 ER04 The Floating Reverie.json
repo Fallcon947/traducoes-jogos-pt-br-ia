@@ -1095,7 +1095,7 @@
     "135": {"_quem": "", "_tipo": "301", "Params[2]": ["The Cradle freezes in his grin.", "O berço congela em seu sorriso."]},
     "136": {"_quem": "Cradle", "_tipo": "301", "Params[1]": ["Cradle", "Cradle"], "Params[2]": ["Huh?", "Hein?"]},
     "137": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["I am not a machine that lives for revenge. You are.", "Não sou uma máquina que vive por vingança. Você é."]},
-    "138": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["Get this—you're dying a lonesome death with a heart full of regrets.", "Está morrendo de tristeza."]},
+    "138": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["Get this—you're dying a lonesome death with a heart full of regrets.", "Escuta só: você está morrendo uma morte solitária, com o coração cheio de arrependimentos."]},
     "139": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["And that is my revenge against you.", "E essa é minha vingança contra você."]},
     "140": {"_quem": "Cradle", "_tipo": "301", "Params[1]": ["Cradle", "Cradle"]},
     "141": {"_quem": "Cradle", "_tipo": "301", "Params[1]": ["Cradle", "Cradle"], "Params[2]": ["Wonderful. Wonderful indeed.", "Maravilhoso. Maravilhoso, de fato."]},

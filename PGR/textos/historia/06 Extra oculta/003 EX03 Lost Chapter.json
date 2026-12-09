@@ -215,7 +215,7 @@
     "92": {"_quem": "Palex", "_tipo": "301", "Params[1]": ["Palex", "Palex"], "Params[2]": ["I'm in position. Finished with the pre-calibration? If so, send it on over.", "Estou em posição. Terminou com a pré-calibração? Se sim, mande-o."]},
     "93": {"_quem": "Norwell", "_tipo": "301", "Params[2]": ["Seven pre-calibrated locations and two hot zones transmitted to your terminal. I just have one problem...", "Sete locais pré-calibrados e duas zonas quentes transmitidas para o seu terminal. Eu só tenho um problema..."]},
     "94": {"_quem": "Palex", "_tipo": "301", "Params[1]": ["Palex", "Palex"], "Params[2]": ["Well, spit it out.", "Bem, desembuche."]},
-    "95": {"_quem": "Norwell", "_tipo": "301", "Params[2]": ["Why send two Babylonia task forces on independent missions to New Murmansk?", "Por que enviar dois?  Babylonia  Forças-tarefa em missões independentes para New Murmansk?"]},
+    "95": {"_quem": "Norwell", "_tipo": "301", "Params[2]": ["Why send two Babylonia task forces on independent missions to New Murmansk?", "Por que mandar duas Forças-Tarefa de Babylonia em missões independentes para Nova Murmansk?"]},
     "96": {"_quem": "Palex", "_tipo": "301", "Params[1]": ["Palex", "Palex"], "Params[2]": ["You should know when to keep your mouth shut... Don't you know who we take orders from?", "Você deveria saber quando ficar de boca fechada... Não sabe de quem recebemos ordens?"]},
     "97": {"_quem": "Norwell", "_tipo": "301", "Params[2]": ["Commander Nikola, no?", "Comandante Nikola, não?"]},
     "98": {"_quem": "Palex", "_tipo": "301", "Params[1]": ["Palex", "Palex"], "Params[2]": ["Alright then. There's your answer.", "Tudo bem, então. Aí está sua resposta."]},

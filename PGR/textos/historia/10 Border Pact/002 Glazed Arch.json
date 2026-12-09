@@ -89,7 +89,7 @@
     "77": {"_quem": "Bunshiro", "_tipo": "301", "Params[2]": ["Aha! You have finally shown yourself, scoundrel!", "Aha! Você finalmente se mostrou, canalha!"]},
     "78": {"_quem": "Bunshiro", "_tipo": "301", "Params[2]": ["Thou hath pilfer'd lives sixteen surnamed Bun, now thy ghasts besiege towns of folk by the million!", "Você tem pilfer'd vidas dezesseis sobrenome Bun, agora seu medonho cerco cidades de povo por milhões!"]},
     "79": {"_quem": "Bunshiro", "_tipo": "301", "Params[2]": ["Heaven may be blind, yet I—Bunshiro—am not!", "O céu pode ser cego, mas eu... Bunshiro... não sou!"]},
-    "80": {"_quem": "Bunshiro", "_tipo": "301", "Params[2]": ["On, on, on, on, on! Hear, hear, forces of Bun! We fight till our death today! Bring the ghasts their second death!", "Vamos, vamos, vamos, vamos, vamos! Ouçam, ouçam, forças de Bun! Lutaremos até nossa morte hoje! Traga os horrores sua segunda morte!"]}
+    "80": {"_quem": "Bunshiro", "_tipo": "301", "Params[2]": ["On, on, on, on, on! Hear, hear, forces of Bun! We fight till our death today! Bring the ghasts their second death!", "Avante, avante, avante, avante, avante! Ouçam, ouçam, forças de Bun! Hoje lutaremos até a morte! Deem aos espectros a sua segunda morte!"]}
   },
   "assets/temp/bytes/client/movie/movies/moviebj00105ea.tab.bytes": {
     "_nome": "Dream Terrace",
@@ -113,7 +113,7 @@
   "assets/temp/bytes/client/movie/movies/moviebj00106ba.tab.bytes": {
     "_nome": "Cloud Passage",
     "5": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Ugh, getting up here was surprisingly hard.", "Subir aqui foi surpreendentemente difícil."]},
-    "6": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Looks like there are some more Corrupted wandering around the place. Perhaps they used to be glass cleaners before the pandemic.", "Parece que há mais corruptos vagando pelo lugar. Talvez eles fossem limpadores de vidro antes da pandemia."]},
+    "6": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Looks like there are some more Corrupted wandering around the place. Perhaps they used to be glass cleaners before the pandemic.", "Parece que há mais alguns Corrompidos vagando por aqui. Talvez fossem limpadores de vidro antes da pandemia."]},
     "7": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Hey, Ayla said people would light firecrackers after plays like this ended.", "Ayla pessoas acenderiam fogos de artifício depois de jogar assim."]},
     "8": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I've got the perfect thing for that.", "Tenho a coisa perfeita para isso."]},
     "9": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["You'd better not smash the glass. The curtain call is still going.", "É melhor não quebrar o vidro. A chamada da cortina ainda está acontecendo."]}

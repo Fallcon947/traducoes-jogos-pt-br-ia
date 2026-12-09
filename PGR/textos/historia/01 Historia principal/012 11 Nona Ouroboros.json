@@ -20,7 +20,7 @@
     "39": {"_quem": "Aston", "_tipo": "301", "Params[2]": ["We will do all we can to help find your commandant.", "Faremos tudo para encontrar seu comandante."]},
     "40": {"_quem": "Aston", "_tipo": "301", "Params[2]": ["By the way, may I inquire as to the whereabouts of Miss Bianca? Could it be possible that she and your commandant left on some urgent business?", "Aliás, onde está a senhorita Bianca? Será que ela e o Comandante saíram para algum assunto urgente?"]},
     "43": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant would never leave us without notice. As for Bianca, she returned to Babylonia yesterday for another mission.", "O Comandante nunca nos deixaria sem avisar. Bianca voltou ontem a Babylonia para outra missão."]},
-    "44": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["So Bianca's departure does not coincide with the time Commandant went missing.", "Então a partida dela não coincide com o desaparecimento."]},
+    "44": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["So Bianca's departure does not coincide with the time Commandant went missing.", "Então a partida de Bianca não coincide com o momento em que o Comandante desapareceu."]},
     "48": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["...It wouldn't be those rebels, would it? That damn Ashlar's vanished as well.", "...Não seriam aqueles rebeldes? O maldito Ashlar também sumiu."]},
     "52": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["The signals from Commandant's Mind Beacon is fading...", "Os sinais do Farol Mental do Comandante estão enfraquecendo..."]},
     "53": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Calm your M.I.N.D., Liv.", "Acalme sua M.I.N.D., Liv."]},

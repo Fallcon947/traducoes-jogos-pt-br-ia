@@ -223,7 +223,7 @@
     "58": {"_quem": "Comms", "_tipo": "301", "Params[1]": ["Comms", "Comunicações"], "Params[2]": ["Miss Bianca... Can you hear me...", "Senhorita Bianca... Você pode me ouvir..."]},
     "59": {"_quem": "", "_tipo": "301", "Params[2]": ["Bianca was alerted after hearing the voice in the comms channel.", "Bianca foram alertados após ouvir a voz no canal de comunicação."]},
     "61": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["What is it?", "O que é isso?"]},
-    "63": {"_quem": "Comms", "_tipo": "301", "Params[1]": ["Comms", "Comunicações"], "Params[2]": ["Lots of Corrupted are approaching your location!", "Muitos corruptos estão se aproximando de sua localização!"]},
+    "63": {"_quem": "Comms", "_tipo": "301", "Params[1]": ["Comms", "Comunicações"], "Params[2]": ["Lots of Corrupted are approaching your location!", "Muitos Corrompidos estão se aproximando da sua posição!"]},
     "64": {"_quem": "Comms", "_tipo": "301", "Params[1]": ["Comms", "Comunicações"], "Params[2]": ["I have contacted other squads... But there is still a massive amount of signals heading your way!", "Eu contatei outros esquadrões... Mas ainda há uma enorme quantidade de sinais vindo em sua direção!"]},
     "65": {"_quem": "Comms", "_tipo": "301", "Params[1]": ["Comms", "Comunicações"], "Params[2]": ["It is impossible for one Construct to face them.", "É impossível para um Constructo enfrentar eles."]},
     "69": {"_quem": "Comms", "_tipo": "301", "Params[1]": ["Comms", "Comunicações"], "Params[2]": ["S-sorry. I should have been more proactive and worked with you. You could have escaped...", "Desculpe. Eu deveria ter sido mais proativa e trabalhado com você. Você poderia ter escapado..."]},

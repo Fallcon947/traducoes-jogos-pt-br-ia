@@ -72,7 +72,7 @@
     "105": {"_quem": "", "_tipo": "301", "Params[2]": ["Investigating where they spent the most time is the easiest way.", "Investigar onde passavam mais tempo é o caminho mais fácil."]},
     "109": {"_quem": "", "_tipo": "301", "Params[2]": ["Going through the warehouse, you see the elevator bay ahead of you.", "Passando pelo armazém, você vê o compartimento do elevador à sua frente."]},
     "111": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant, Hetero-Creatures spotted.", "Comandante, Heterocriaturas avistadas."]},
-    "112": {"_quem": "", "_tipo": "301", "Params[2]": ["Two medium-sized Hetero-Creatures are wandering near the elevator bay.", "Duas criaturas de tamanho médio estão vagando perto da baía do elevador."]},
+    "112": {"_quem": "", "_tipo": "301", "Params[2]": ["Two medium-sized Hetero-Creatures are wandering near the elevator bay.", "Duas Heterocriaturas de porte médio vagam perto do poço do elevador."]},
     "113": {"_tipo": "302", "Params[1]": ["Let's go—I'll take the left. You take the right.", "Vamos, eu vou pela esquerda. Você vai pela direita."]},
     "114": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Roger!", "Rogério!"]},
     "117": {"_quem": "", "_tipo": "301", "Params[2]": ["The Hetero-Creatures turn to the three of you, roaring. They have definitely picked up your traces.", "As Heterocriaturas se voltam para vocês três, rugindo. Eles definitivamente pegaram seus rastros."]},

@@ -1144,7 +1144,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviezx03113ba.tab.bytes": {
     "_nome": "Words Left in Dream",
-    "4": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Will... not... allow...", "Will... Não... Permita..."]},
+    "4": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Will... not... allow...", "Não... vou... permitir..."]},
     "8": {"_quem": "", "_tipo": "301", "Params[2]": ["The large caretaker mechanoid falls down, the last trace of her discontent dissipating in the dark basement as her digital voice turns silent.", "O grande mecanóide de zelador cai, o último vestígio de seu descontentamento dissipando-se no porão escuro enquanto sua voz digital fica silenciosa."]},
     "9": {"_quem": "", "_tipo": "301", "Params[2]": ["Finally defeating the enemy, Bambinata loses the will to hold on. Only then does Vanessa realize that her frame is heavily damaged. She should have avoided fighting in a way that further damaged her body when she could.", "Finalmente derrotando o inimigo, Bambinata perde a vontade de se manter. Só então Vanessa percebem que o frame dela está muito danificado. Ela deveria ter evitado lutar de uma forma que ainda mais danificou seu corpo quando pôde."]},
     "11": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Some of the vital fluid tubings are torn and require immediate attention. Her leg mounting plates need to be replaced as well.", "Algumas das tubagens vitais de fluidos estão rasgadas e requerem atenção imediata. As placas de montagem da perna dela também precisam ser substituídas."]},

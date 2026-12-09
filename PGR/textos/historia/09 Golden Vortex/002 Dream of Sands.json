@@ -183,7 +183,7 @@
     "18": {"_quem": "", "_tipo": "301", "Params[2]": ["Grotesque, corroded Corrupted crawl out of the sand.", "Grotesco, corroído, Corrompido, rastejando para fora da areia."]},
     "21": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Uh... Oh! I know something's wrong with you! You wouldn't have asked for help otherwise, would you?", "Uh... Oh! Sei que tem algo errado com você! Você não teria pedido ajuda, teria?"]},
     "22": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"]},
-    "25": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["(Takes a look at the gold dust flowing past him in the air) You're... you're so dead.", "Você é... Você está tão morto."]},
+    "25": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["(Takes a look at the gold dust flowing past him in the air) You're... you're so dead.", "(Olha a poeira dourada que passa flutuando por ele) Você... você está muito morto."]},
     "26": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["When did you get so... down?", "Quando você ficou tão... -Abaixou?"]},
     "27": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["You've been solid as a rock for so long... but now you're here, you're falling apart.", "Você tem sido firme como uma rocha por tanto tempo... Mas agora que está aqui, está desmoronando."]},
     "28": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["(Looks up) Huh? What are you looking at? Is it... the gold dust? Oh, I think I get it...", "Huh? O que está olhando? É... O pó de ouro? Acho que entendi..."]},
