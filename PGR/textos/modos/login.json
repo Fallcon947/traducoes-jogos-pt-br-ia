@@ -1,0 +1,28 @@
+{
+  "assets/temp/bytes/client/login/loginprotect.tab.bytes": {
+    "1": {"Hint": ["Login failed. Please try again.", null]},
+    "2": {"Hint": ["Login failed. Wait for about 10s and try again.", null]},
+    "3": {"Hint": ["Login failed. Wait for about 5 min and try again.", null]},
+    "4": {"Hint": ["Login failed. Wait for about 10 min and try again.", null]}
+  },
+  "assets/temp/bytes/share/login/logincode.tab.bytes": {
+    "1": {"Msg": ["Server is not yet available (201)", null]},
+    "2": {"Msg": ["Registration closed (202)", null]},
+    "3": {"Msg": ["Registration has reached the limit (203)", null]},
+    "4": {"Msg": ["Login verification failed (204)", null]},
+    "5": {"Msg": ["Login verification connection failed (205)", null]},
+    "6": {"Msg": ["Invalid user ID (206)", null]},
+    "7": {"Msg": ["Invalid login (207)", null]},
+    "8": {"Msg": ["Network error. Try again later. (208)", null]},
+    "9": {"Msg": ["Server is full, please try again later. (209)", null]},
+    "10": {"Msg": ["Internal server error, please try again later. (210)", null]},
+    "11": {"Msg": ["Player ID: %s\\nReason for Ban: %s\\nBan Ending at: %s\\nThis account is banned from the game for inappropriate behavior. Please contact the customer support team should you have any questions. (211)", null]},
+    "12": {"Msg": ["Player ID: %s\\nReason for Ban: %s\\nBan Ending at: %s\\nThis account is banned from the game for inappropriate behavior. Please contact the customer support team should you have any questions. (212)", null]},
+    "13": {"Msg": ["Invalid login (213)", null]},
+    "14": {"Msg": ["Invalid login (214)", null]},
+    "15": {"Msg": ["As your account is not the invited account for the current Pioneer Testing, you cannot enter the game. Please look forward to the next round of testing. (215)", null]},
+    "16": {"Msg": ["Invalid Login Gateway (216)", null]},
+    "17": {"Msg": ["Logging in... Please do not perform the same operation again. (217)", null]},
+    "18": {"Msg": ["This device has been temporarily frozen. Registration is currently unavailable. If you have any enquiries, please contact customer services. (218)", null]}
+  }
+}

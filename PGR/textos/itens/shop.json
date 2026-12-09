@@ -27,5 +27,22 @@
     "601": {"TypeName": ["Shop", "Loja"], "Desc": ["Circuit Connect Shop", "Loja de conexão de circuito"]},
     "602": {"TypeName": ["Event", "Evento"], "Desc": ["Tree of Life", "Árvore da Vida"]},
     "801": {"TypeName": ["Operation Uniframe", "Operação Uniframe"], "Desc": ["Unipower Module Shop", "Loja de módulos Unipower"]}
+  },
+  "assets/temp/bytes/client/shop/goodsbuyprioritydesc.tab.bytes": {
+    "145312": {"Desc": ["Unlocked after purchasing all items in Speed Party", null]}
+  },
+  "assets/temp/bytes/client/shop/shopgroup.tab.bytes": {
+    "101": {"TagName": ["Decor Coin Shop", null]},
+    "102": {"TagName": ["Black Card Shop", null]},
+    "103": {"TagName": ["Dispatch Shop", null]},
+    "200": {"TagName": ["Coating Shop", null]},
+    "300": {"TagName": ["Exchange Shop", null]},
+    "400": {"TagName": ["Recycle Shop", null]},
+    "500": {"TagName": ["Shard Shop", null]},
+    "600": {"TagName": ["Phantom Pain Shop", null]},
+    "700": {"TagName": ["Voucher Exchange", null]},
+    "800": {"TagName": ["Bureau Shop", null]},
+    "900": {"TagName": ["Accumulated Top-up Choice", null]},
+    "1000": {"TagName": ["Service Shop", null]}
   }
 }

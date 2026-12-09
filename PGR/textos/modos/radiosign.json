@@ -1,0 +1,20 @@
+{
+  "assets/temp/bytes/client/radiosign/radiosignclientconfig.tab.bytes": {
+    "1": {"EndText": ["Gray Raven Commandant, I'm about to issue you a top priority order... well, I just felt like sounding important for a second.\\nBut first, let me say this: thank you for your hard work. Because of you and your team, we've claimed victory after victory, and now you've helped pull off something truly extraordinary.\\nSo after some discussion, the military has decided to hold an award ceremony for you and the others soon. Oh, and you're the star of this ceremony, so don't be late.\\n— Celica", null]},
+    "2": {"EndText": ["Commandant, if you're free, want to go on a date with me?\\nI'm on a mission in ■■■, and whenever I get a break, I wander around a bit. Turns out I don't know this place at all. I even get lost sometimes...\\nIt'd be great if you came with me and showed me around. And while we're at it, you could tell me about what you were like back in school. Yeah, that sounds really nice!\\nSo, Commandant, do you have time to keep me company?\\n— Kamui", null]},
+    "3": {"EndText": ["\"You look suspicious. Where did you come from?\"\\n\"I don't owe you an explanation.\"\\n\"Talk tough while you still can... Once I bring the Gray Raven Commandant over, you'll regret it!\"\\n(In the attached image, you can vaguely make out a Kuroro arguing with a familiar white figure.)\\n— Unknown Signal Source", null]},
+    "4": {"EndText": ["Let's install the Scan Vision module on that Commandant's terminal... Worried? We've run plenty of tests. Nothing should go wrong.\\nAlright. I need to make a trip to ■■■ next. I'll leave the rest to you.\\n—Asimov", null]},
+    "5": {"EndText": ["Conductor, have you had the chance to try everything in the Commercial District yet? Now that things have quieted down for a while, I'd like to invite you to the art gallery and experience the new event we've prepared together.\\nAs I write this message, I find myself thinking of all those letters we exchanged, the ones that reached so deeply into each other's hearts... and that duet we were finally able to continue.\\nSo, Conductor, would you grant me this little wish?\\n— Your Iris", null]},
+    "6": {"EndText": ["Commandant, things in this region still haven't settled down, so a few of us will be staying here for a while longer to carry out our missions.\\nComing back to this old place has stirred up a lot of buried memories. Come to think of it, Commandant, you must have used the training grounds on the second floor before.\\nThat terminal there... no, this isn't the right place to get into all that. I'll tell you the rest when we meet in ■■■.\\n— Chrome", null]},
+    "7": {"EndText": ["...There's really not much for me to add. Just use that old passage for the introduction to F.O.S.\\nThe wording may be old and dated, but every word in it is sincere. That's more than enough to inspire these clueless new recruits.\\n— Vanessa", null]}
+  },
+  "assets/temp/bytes/share/radiosign/radiosigncontent.tab.bytes": {
+    "1": {"Tip": ["There seems to be a signal around 50 MHz", null], "Text": ["Message from a Terminal", null], "Tab": ["Message I", null]},
+    "2": {"Tip": ["You may find something in the higher frequency range", null], "Text": ["Message Marked with a Sun Symbol", null], "Tab": ["Message II", null]},
+    "3": {"Tip": ["Detected a signal below 90 MHz", null], "Text": ["An Unclear Message", null], "Tab": ["Message III", null]},
+    "4": {"Tip": ["Signal frequency below 50 MHz", null], "Text": ["An Accidental Recording", null], "Tab": ["Message IV", null]},
+    "5": {"Tip": ["Signal detected at 100 MHz", null], "Text": ["Message Marked with an Iris", null], "Tab": ["Message V", null]},
+    "6": {"Tip": ["Signal fluctuations detected in the mid-low frequency range", null], "Text": ["A Neatly Formatted Message", null], "Tab": ["Message VI", null]},
+    "7": {"Tip": ["Signal fluctuations detected in the mid-high frequency range", null], "Text": ["A Message Sent Earlier", null], "Tab": ["Message VII", null]}
+  }
+}

@@ -14,12 +14,12 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado.
 
 Atualizado em 2026-12-08 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`STATUS.md`](STATUS.md).
 
-**98,8% traduzido**: 774.011 de 783.334 textos (9.323 pendentes). Arquivos: 1261 de 1263 completos; faltam 2 (2 🔄 parciais e 0 ⬜ não iniciados).
+**86,7% traduzido**: 774.011 de 892.469 textos (118.458 pendentes). Arquivos: 1196 de 1307 completos; faltam 111 (67 🔄 parciais e 44 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
-| arquivo | 100,0% | 9.049 / 9.049 | 0 | 1 / 0 / 0 | 0 |
-| combate | 100,0% | 22.542 / 22.542 | 0 | 1 / 0 / 0 | 0 |
+| arquivo | 66,8% | 9.049 / 13.552 | 4.503 | 0 / 1 / 0 | 1 |
+| combate | 84,2% | 22.542 / 26.765 | 4.223 | 0 / 1 / 0 | 1 |
 | historia/01 Historia principal | 100,0% | 147.231 / 147.231 | 0 | 45 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
 | historia/03 Floating Record | 100,0% | 68.678 / 68.678 | 0 | 17 / 0 / 0 | 0 |
@@ -39,14 +39,14 @@ Atualizado em 2026-12-08 por `python extrator/lotes.py estado`. Mapa por arquivo
 | historia/Afinidade | 100,0% | 56.554 / 56.554 | 0 | 135 / 0 / 0 | 0 |
 | historia/Outras | 100,0% | 4.072 / 4.072 | 0 | 16 / 0 / 0 | 0 |
 | historia/Sem capitulo | 100,0% | 3.762 / 3.762 | 0 | 8 / 0 / 0 | 0 |
-| historia/resumos.json | 100,0% | 4.541 / 4.541 | 0 | 1 / 0 / 0 | 0 |
-| interface | 100,0% | 13.708 / 13.708 | 0 | 7 / 0 / 0 | 0 |
+| historia/resumos.json | 70,0% | 4.541 / 6.487 | 1.946 | 0 / 1 / 0 | 1 |
+| interface | 95,5% | 13.708 / 14.356 | 648 | 2 / 5 / 0 | 5 |
 | interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
-| itens | 100,0% | 27.207 / 27.207 | 0 | 11 / 0 / 0 | 0 |
-| missoes | 100,0% | 80.764 / 80.764 | 0 | 8 / 0 / 0 | 0 |
-| modos | 100,0% | 22.413 / 22.413 | 0 | 32 / 0 / 0 | 0 |
-| personagens | 89,5% | 79.270 / 88.593 | 9.323 | 8 / 2 / 0 | 2 |
-| tutoriais | 100,0% | 41.763 / 41.763 | 0 | 3 / 0 / 0 | 0 |
+| itens | 90,8% | 27.207 / 29.959 | 2.752 | 0 / 11 / 0 | 11 |
+| missoes | 78,9% | 80.764 / 102.406 | 21.642 | 1 / 7 / 0 | 7 |
+| modos | 25,5% | 22.413 / 87.936 | 65.523 | 0 / 32 / 44 | 76 |
+| personagens | 84,0% | 79.270 / 94.393 | 15.123 | 3 / 7 / 0 | 7 |
+| tutoriais | 95,2% | 41.763 / 43.861 | 2.098 | 1 / 2 / 0 | 2 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -218,8 +218,12 @@ Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem d
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está em [`STATUS.md`](STATUS.md) (`lotes.py estado` atualiza; rode depois de cada importação).
 
-1. ✅ Tutoriais (`tutoriais/`).
-2. ✅ Dicas de combate (`combate/`, v1.2).
-3. ✅ Itens (`itens/`, v1.2).
-4. 🔄 Habilidades dos personagens (`personagens/character.json`: 7.831 pendentes, em `characterskillupgradedetail` 5.226, `enhanceskillupgradedes` 2.282 e `characterskillteach` 323). **[muito alto]**: textos longos e cheios de tags.
-5. 🔄 Arquivos dos personagens (`personagens/trust.json`: 1.492 pendentes, em `characterstrangenews` 983 e `characterinformation` 509). **[alto]**: textos longos.
+Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas com texto exibido que não estavam em `traducao/alvos.json`: descrições, lore, eventos e mensagens de tabelas que só tinham o nome extraído, e tabelas inteiras de modos de jogo. Elas entraram em `alvos.json` (1.885 tabelas, 2.651 colunas; ficaram de fora as colunas internas, como anotações, parâmetros e chaves, e as tabelas de comportamento e mapas do combate) e o `atualizar.py` acrescentou **109.135 textos** a `textos/`, com PT `null`. Parte pode ser de eventos antigos que não aparecem mais; o teste no jogo confirma.
+
+1. ✅ Tutoriais, dicas de combate e itens (v1.1 e v1.2), menos os textos novos abaixo.
+2. 🔄 Modos de jogo (`modos/`: 65.523 pendentes): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
+3. 🔄 Missões e fases (`missoes/`: 21.642 pendentes, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
+4. 🔄 Personagens (`personagens/`: 15.123 pendentes): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
+5. 🔄 Arquivo (`arquivo/archive.json`: 4.503 pendentes: lore de memórias, armas, CUBs, CGs e cartas). **[alto]**
+6. 🔄 Combate (`combate/fight.json`: 4.223 pendentes, frases exibidas em combate e diálogos de fase). **[alto]**
+7. 🔄 Itens (`itens/`: 2.752 pendentes, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais (2.098), resumos da história (1.946) e interface (648). **[alto]**

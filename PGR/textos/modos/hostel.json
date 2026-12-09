@@ -1,0 +1,60 @@
+{
+  "assets/temp/bytes/client/hostel/furnitureviewangle.tab.bytes": {
+    "1": {"MinorName": ["Floor", null]},
+    "2": {"MinorName": ["Wall", null]},
+    "3": {"MinorName": ["Ceiling", null]},
+    "4": {"MinorName": ["Large", null]},
+    "5": {"MinorName": ["Small", null]},
+    "6": {"MinorName": ["Accessory", null]},
+    "7": {"MinorName": ["Pet", null]},
+    "8": {"MinorName": ["Blocking Wall", null]}
+  },
+  "assets/temp/bytes/client/hostel/hosteldevicenode.tab.bytes": {
+    "1": {"Name": ["Mainframe", null]},
+    "2": {"Name": ["Particle Generator", null]},
+    "3": {"Name": ["Factory", null]},
+    "4": {"Name": ["HQ Facility", null]},
+    "5": {"Name": ["HQ Shop", null]},
+    "201": {"Name": ["Power Slot 1", null]},
+    "202": {"Name": ["Power Slot 2", null]},
+    "203": {"Name": ["Power Slot 3", null]},
+    "301": {"Name": ["Factory Slot 1", null]},
+    "302": {"Name": ["Factory Slot 2", null]},
+    "303": {"Name": ["Factory Slot 3", null]},
+    "304": {"Name": ["Factory Slot 4", null]},
+    "305": {"Name": ["Factory Slot 5", null]},
+    "306": {"Name": ["Factory Slot 6", null]}
+  },
+  "assets/temp/bytes/client/hostel/hostelroomnode.tab.bytes": {
+    "1": {"Name": ["Server Room", null]},
+    "2": {"Name": ["Power Plant", null]},
+    "3": {"Name": ["Factory", null]},
+    "4": {"Name": ["HQ Facility", null]}
+  },
+  "assets/temp/bytes/share/hostel/functiondevice.tab.bytes": {
+    "101": {"Name": ["Connection System", null], "Des": ["Connects the Garden of Eden to the core system of Gray Raven's HQ, which is essential to HQ's operation.", null]},
+    "102": {"Name": ["Connection System", null], "Des": ["Connects the Garden of Eden to the core system of Gray Raven's HQ, which is essential to HQ's operation.", null]},
+    "103": {"Name": ["Connection System", null], "Des": ["Connects the Garden of Eden to the core system of Gray Raven's HQ, which is essential to HQ's operation.", null]},
+    "104": {"Name": ["Connection System", null], "Des": ["Connects the Garden of Eden to the core system of Gray Raven's HQ, which is essential to HQ's operation.", null]},
+    "105": {"Name": ["Connection System", null], "Des": ["Connects the Garden of Eden to the core system of Gray Raven's HQ, which is essential to HQ's operation.", null]},
+    "201": {"Name": ["Particle Generator", null], "Des": ["An electronic device which is necessary for HQ's operation. It generates particles automatically and generates even more under the monitor of staff.", null]},
+    "202": {"Name": ["Particle Generator", null], "Des": ["An electronic device which is necessary for HQ's operation. It generates particles automatically and generates even more under the monitor of staff.", null]},
+    "20001": {"Name": ["Power Slot 1", null], "Des": ["Appoint a Construct to manage the particle generator to gain more particles.", null]},
+    "20002": {"Name": ["Power Slot 2", null], "Des": ["Appoint a Construct to manage the particle generator to gain more particles.", null]},
+    "20003": {"Name": ["Power Slot 3", null], "Des": ["Appoint a Construct to manage the particle generator to gain more particles.", null]},
+    "301": {"Name": ["Factory", null], "Des": ["A factory that recycles waste for production. It needs to be monitored by staff.", null]},
+    "302": {"Name": ["Factory", null], "Des": ["A factory that recycles waste for production. It needs to be monitored by staff.", null]},
+    "30001": {"Name": ["Factory Slot 1", null], "Des": ["Factory Slot 1", null]},
+    "30002": {"Name": ["Factory Slot 2", null], "Des": ["Factory Slot 2", null]},
+    "30003": {"Name": ["Factory Slot 3", null], "Des": ["Factory Slot 3", null]},
+    "30004": {"Name": ["Factory Slot 4", null], "Des": ["Factory Slot 4", null]},
+    "30005": {"Name": ["Factory Slot 5", null], "Des": ["Factory Slot 5", null]},
+    "30006": {"Name": ["Factory Slot 6", null], "Des": ["Factory Slot 6", null]}
+  },
+  "assets/temp/bytes/share/hostel/hostelrest.tab.bytes": {
+    "1": {"Name": ["Floor 1", null], "AreaName": ["Temporary Rest Zone", null]},
+    "2": {"Name": ["Floor 2", null], "AreaName": ["Intermediate Rest Zone", null]},
+    "3": {"Name": ["Floor 3", null], "AreaName": ["Electronics Zone", null]},
+    "4": {"Name": ["Foundations Floor", null], "AreaName": ["Underground Foundations Floor", null]}
+  }
+}

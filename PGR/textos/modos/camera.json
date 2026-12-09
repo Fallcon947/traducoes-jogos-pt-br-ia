@@ -1,0 +1,11 @@
+{
+  "assets/temp/bytes/client/camera/cameraparam.tab.bytes": {
+    "UIdomitory": {"Desc": ["Testing Function Room", null]},
+    "Room": {"Desc": ["Room", null]},
+    "room1": {"Desc": ["Guild Dormitory Hall", null]},
+    "Scene03405": {"Desc": ["Scene03405 Spring Festival Atmosphere Guild", null]},
+    "BlackRockChess": {"Desc": ["BLACK★ROCK SHOOTER Chess 3D Camera", null]},
+    "Scene03804": {"Desc": ["Scene03804v2.6 Summer Vibe Guild", null]},
+    "Zhiwuyuan": {"Desc": ["Zhiwuyuan", null]}
+  }
+}

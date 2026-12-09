@@ -1,0 +1,16 @@
+{
+  "assets/temp/bytes/share/mentorship/manifestotag.tab.bytes": {
+    "1": {"Tab": ["Casual Monthly Pass holder", null]},
+    "2": {"Tab": ["Phantom Pain Cage highscore", null]},
+    "3": {"Tab": ["Dominate the War Zone", null]},
+    "4": {"Tab": ["Play for story", null]},
+    "5": {"Tab": ["Play for characters", null]}
+  },
+  "assets/temp/bytes/share/mentorship/onlinetag.tab.bytes": {
+    "1": {"Tab": ["Morning", null]},
+    "2": {"Tab": ["Noon", null]},
+    "3": {"Tab": ["Afternoon", null]},
+    "4": {"Tab": ["Evening", null]},
+    "5": {"Tab": ["All day", null]}
+  }
+}

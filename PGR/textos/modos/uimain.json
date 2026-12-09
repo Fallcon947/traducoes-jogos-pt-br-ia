@@ -1,0 +1,33 @@
+{
+  "assets/temp/bytes/client/uimain/activitybtn.tab.bytes": {
+    "1": {"Name": ["Happy Birthday", null], "NameEN": ["HAPPY BIRTHDAY", null]},
+    "4": {"Name": ["Welcome Back", null]},
+    "5": {"Name": ["Preload", null], "NameEN": ["PRE DOWNLOAD", null]},
+    "6": {"Name": ["Whispers of Admiration", null], "NameEN": ["Dearest Whispers", null]},
+    "7": {"Name": ["Pulao's Desserts", null], "NameEN": ["PULAO'S DESSERTS", null]},
+    "8": {"Name": ["Tidal Twirl", null], "NameEN": ["Tidal Twirl", null]},
+    "9": {"Name": ["Heavenly Tailwind", null], "NameEN": ["Heavenly Tailwind", null]},
+    "10": {"Name": ["Neon Tidings", null], "NameEN": ["Luminous Tidesong", null]},
+    "11": {"Name": ["Sweet Express", null], "NameEN": ["Sweet Express", null]},
+    "12": {"Name": ["Stellar Glow Supply", null]},
+    "13": {"Name": ["Thunderbolt Manual", null]},
+    "15": {"Name": ["Homeward-Bound Voyage", null], "NameEN": ["WELCOME BACK", null]},
+    "16": {"Name": ["Starlit Dreams", null], "NameEN": ["Starlit Dreams", null]},
+    "17": {"Name": ["Insatiable Research", null]},
+    "18": {"Name": ["Passage of the Past", null], "NameEN": ["Passage of the Past", null]},
+    "19": {"Name": ["Spring's First Moon", null], "NameEN": ["Blissful Gift", null]},
+    "20": {"Name": ["Fresh Dawning", null], "NameEN": ["FRESH DAWNING", null]},
+    "21": {"Name": ["Fresh Dawning", null], "NameEN": ["FRESH DAWNING", null]},
+    "22": {"Name": ["Novice Arsenal", null], "NameEN": ["Novice Arsenal", null]},
+    "23": {"Name": ["Christmas Bliss", null], "NameEN": ["Christmas Bliss", null]},
+    "24": {"Name": ["Auspicious Treasury", null], "NameEN": ["Auspicious Treasury", null]},
+    "25": {"Name": ["Wishing Target", null], "NameEN": ["Wishing Target", null]},
+    "26": {"Name": ["Strings Workshop", null], "NameEN": ["Strings Workshop", null]},
+    "27": {"Name": ["Visitor from Afar", null]},
+    "28": {"Name": ["Welcome Back", null], "NameEN": ["WELCOME BACK", null]},
+    "29": {"Name": ["Homeward-Bound Voyage", null], "NameEN": ["WELCOME BACK", null]}
+  },
+  "assets/temp/bytes/client/uimain/activitytoasthall.tab.bytes": {
+    "1": {"Content": ["[One Heart, One Hertz] Global Online Concert is now live! Catch the show directly in the in-game Chat or jump in via the [Dimensional Tuner] event page!", null]}
+  }
+}

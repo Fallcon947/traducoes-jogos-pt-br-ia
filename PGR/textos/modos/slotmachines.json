@@ -1,13 +1,25 @@
 {
   "assets/temp/bytes/share/slotmachines/slotmachinesrules.tab.bytes": {
-    "1": {"Title": ["Draw Instructions", "Instruções do sorteio"]},
-    "2": {"Title": ["Obtain Tokens", "Obter tokens"]},
-    "3": {"Title": ["Point Exchange", "Troca de pontos"]},
-    "5": {"Title": ["Draw Rate", "Taxa de empate"]},
-    "6": {"Title": ["Draw Instructions", "Instruções do sorteio"]},
-    "7": {"Title": ["Obtain Token", "Obter token"]},
-    "8": {"Title": ["Point Exchange", "Troca de pontos"]},
-    "9": {"Title": ["Point Exchange", "Troca de pontos"]},
-    "10": {"Title": ["Draw Rate", "Taxa de empate"]}
+    "1": {"Title": ["Draw Instructions", "Instruções do sorteio"], "Desc": ["Receive at least one Secret Version for every [10] Detections.", null]},
+    "2": {"Title": ["Obtain Tokens", "Obter tokens"], "Desc": ["The Tidal Shells required for detection can be acquired through event missions.", null]},
+    "3": {"Title": ["Point Exchange", "Troca de pontos"], "Desc": ["Summer Specials:\\n [Wanshi] [Lee]: 120 Pts\\n [Lucia] [Hanying] [Teddy]: 120 Pts\\n [Shark-speare]: 250 Pts\\n Coast Exclusive:\\n [Wanshi] [Lee]: 250 Pts\\n [Lucia] [Hanying] [Teddy]: 250 Pts\\n [Shark-speare]: 400 Pts.", null]},
+    "5": {"Title": ["Draw Rate", "Taxa de empate"], "Desc": ["All Mystery Box draw rates are equal.", null]},
+    "6": {"Title": ["Draw Instructions", "Instruções do sorteio"], "Desc": ["One hidden ice drink [Shark Ice] guaranteed every [10 orders].", null]},
+    "7": {"Title": ["Obtain Token", "Obter token"], "Desc": ["The [Dessert Coupons] required for orders can be acquired through event missions.", null]},
+    "8": {"Title": ["Point Exchange", "Troca de pontos"], "Desc": ["Shark-Shaved Ice Cart:\\n250 Points: [Shark Ice]\\n120 Points: [Milk Ice], [Coffee Ice],\\n[Watermelon Ice], [Honeydew Ice], [Mint Ice]", null]},
+    "9": {"Title": ["Point Exchange", "Troca de pontos"], "Desc": ["Special Ice Cart:\\n400 Points: [Shark Ice]\\n250 Points: [Milk Ice], [Coffee Ice],\\n[Watermelon Ice], [Honeydew Ice], [Mint Ice]", null]},
+    "10": {"Title": ["Draw Rate", "Taxa de empate"], "Desc": ["All ice drink draw rates are equal.", null]}
+  },
+  "assets/temp/bytes/share/slotmachines/slotmachines.tab.bytes": {
+    "1": {"Name": ["Summer Specials", null], "NextMachineBtnText": ["Coast Exclusive", null]},
+    "2": {"Name": ["Coast Exclusive", null], "NextMachineBtnText": ["Summer Specials", null]},
+    "3": {"Name": ["Thanksgiving Special Detector", null], "NextMachineBtnText": ["Special Ice Cart", null], "UnlockTips": ["One hidden item [Shark Ice - 250 Points] guaranteed every 10 orders", null]},
+    "4": {"Name": ["Energy Detector", null], "NextMachineBtnText": ["Shark-Shaved Ice Cart", null], "LockTips": ["Unlocks after the previous ice cart reaches max points.", null], "UnlockTips": ["One hidden item [Shark Ice - 400 Points] guaranteed every 10 orders", null]},
+    "5": {"Name": ["Common Detector", null], "NextMachineBtnText": ["Wide-Range Detector", null]},
+    "6": {"Name": ["Wide-Range Detector", null], "NextMachineBtnText": ["Common Detector", null]},
+    "7": {"Name": ["Summer Specials", null], "NextMachineBtnText": ["Summer Specials", null]},
+    "8": {"Name": ["Coast Exclusive", null], "NextMachineBtnText": ["Coast Exclusive", null]},
+    "9": {"Name": ["Shark-Shaved Ice Cart", null], "NextMachineBtnText": ["Special Ice Cart", null], "UnlockTips": ["One hidden item [Shark Ice - 250 Points] guaranteed every 10 orders", null]},
+    "10": {"Name": ["Special Ice Cart", null], "NextMachineBtnText": ["Shark-Shaved Ice Cart", null], "LockTips": ["Unlocks after the previous ice cart reaches max points.", null], "UnlockTips": ["One hidden item [Shark Ice - 400 Points] guaranteed every 10 orders", null]}
   }
 }

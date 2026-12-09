@@ -1,0 +1,20 @@
+{
+  "assets/temp/bytes/share/team/teamprefabtag.tab.bytes": {
+    "1": {"Text": ["Phantom Pain Cage", null]},
+    "2": {"Text": ["War Zone", null]},
+    "3": {"Text": ["Other", null]},
+    "4": {"Text": ["Physical", null]},
+    "5": {"Text": ["Fire", null]},
+    "6": {"Text": ["Ice", null]},
+    "7": {"Text": ["Lightning", null]},
+    "8": {"Text": ["Dark", null]},
+    "9": {"Text": ["Nihil", null]},
+    "10": {"Text": ["Ultima Slash", null]},
+    "11": {"Text": ["Ignition", null]},
+    "12": {"Text": ["Glaciation", null]},
+    "13": {"Text": ["Plasma Beam", null]},
+    "14": {"Text": ["Darkflow", null]},
+    "15": {"Text": ["Disruption", null]},
+    "16": {"Text": ["Raydiance", null]}
+  }
+}

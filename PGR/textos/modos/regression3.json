@@ -1,15 +1,47 @@
 {
   "assets/temp/bytes/client/regression3/regression3clientconfig.tab.bytes": {
-    "InvitationContent": {"Values[0]": ["Commandant %s", "Comandante %s"], "Values[1]": ["I went through the records today and found the last time when we were \\ntogether was <color=#e27b44>%s.</color>", "Revisei os registros hoje e descobri que a última vez que estivemos \\njuntos foi em <color=#e27b44>%s.</color>"], "Values[2]": ["We want to tell you everything that happened during the <color=#e27b44>%s</color> you were not here.", "Queremos contar tudo o que aconteceu durante os <color=#e27b44>%s</color> em que você esteve fora."]},
-    "TaskEndTime": {"Values[0]": ["Remaining: <color=#0e70bd>%s</color>%s", "Restante: <color=#0e70bd>%s</color>%s"], "Values[1]": ["Unlock <color=#0e70bd>%s</color>%s", "Desbloqueia em <color=#0e70bd>%s</color>%s"]},
-    "SignDaysDesc": {"Values[0]": ["Total Sign-in Days: <color=#0f70bc><size=40>%s</size></color>", "Total de dias de login: <color=#0f70bc><size=40>%s</size></color>"], "Values[1]": ["Day %s", "Dia %s"]},
-    "StopPayPassportTips": {"Values[0]": ["Insufficient time left. Cannot purchase Special Tea Voucher Manual.", "Não há tempo suficiente. Não é possível comprar o Manual Especial de Cupons de Chá."]},
-    "NoRewardAvailableTips": {"Values[0]": ["No claimable rewards", "Nenhuma recompensa disponível para resgate"]},
-    "ActivityNotOpenTips": {"Values[0]": ["New content under construction. Please stay tuned.", "Novo conteúdo em desenvolvimento. Aguarde novidades."]},
-    "TipRewardTitle": {"Values[0]": ["    Reward Details", "    Detalhes da recompensa"]},
-    "RepeatSignTips": {"Values[0]": ["Signed in. Cannot sign in again.", "Login já registrado. Não é possível registrá-lo novamente."]},
-    "ShopSellOutTips": {"Values[0]": ["Item sold out", "Item esgotado"]},
-    "SurveyDesc": {"Values[0]": ["Survey Title", "Título da pesquisa"], "Values[1]": ["Welcome back, Commandant. Give us a new order, and Gray Raven will hit the road once again!", "Bem-vindo de volta, Comandante. Dê uma nova ordem, e a Gray Raven partirá mais uma vez!"]},
-    "SurveyAchievedTips": {"Values[0]": ["Survey completed", "Pesquisa concluída"]}
+    "InvitationContent": {"Values[0]": ["Commandant %s", "Comandante %s"], "Values[1]": ["I went through the records today and found the last time when we were \\ntogether was <color=#e27b44>%s.</color>", "Revisei os registros hoje e descobri que a última vez que estivemos \\njuntos foi em <color=#e27b44>%s.</color>"], "Values[2]": ["We want to tell you everything that happened during the <color=#e27b44>%s</color> you were not here.", "Queremos contar tudo o que aconteceu durante os <color=#e27b44>%s</color> em que você esteve fora."], "Desc": ["Invitation Content", null]},
+    "TaskEndTime": {"Values[0]": ["Remaining: <color=#0e70bd>%s</color>%s", "Restante: <color=#0e70bd>%s</color>%s"], "Values[1]": ["Unlock <color=#0e70bd>%s</color>%s", "Desbloqueia em <color=#0e70bd>%s</color>%s"], "Desc": ["Mission end time description", null]},
+    "SignDaysDesc": {"Values[0]": ["Total Sign-in Days: <color=#0f70bc><size=40>%s</size></color>", "Total de dias de login: <color=#0f70bc><size=40>%s</size></color>"], "Values[1]": ["Day %s", "Dia %s"], "Desc": ["Sign-in Days Description", null]},
+    "StopPayPassportTips": {"Values[0]": ["Insufficient time left. Cannot purchase Special Tea Voucher Manual.", "Não há tempo suficiente. Não é possível comprar o Manual Especial de Cupons de Chá."], "Desc": ["Insufficient time to unlock Advanced Battle Pass.", null]},
+    "NoRewardAvailableTips": {"Values[0]": ["No claimable rewards", "Nenhuma recompensa disponível para resgate"], "Desc": ["No claimable reward tip", null]},
+    "ActivityNotOpenTips": {"Values[0]": ["New content under construction. Please stay tuned.", "Novo conteúdo em desenvolvimento. Aguarde novidades."], "Desc": ["Event not available tip", null]},
+    "TipRewardTitle": {"Values[0]": ["    Reward Details", "    Detalhes da recompensa"], "Desc": ["Window Title (Do Not Delete Spaces)", null]},
+    "RepeatSignTips": {"Values[0]": ["Signed in. Cannot sign in again.", "Login já registrado. Não é possível registrá-lo novamente."], "Desc": ["Repeated sign-in tip", null]},
+    "ShopSellOutTips": {"Values[0]": ["Item sold out", "Item esgotado"], "Desc": ["Item sold out", null]},
+    "SurveyDesc": {"Values[0]": ["Survey Title", "Título da pesquisa"], "Values[1]": ["Welcome back, Commandant. Give us a new order, and Gray Raven will hit the road once again!", "Bem-vindo de volta, Comandante. Dê uma nova ordem, e a Gray Raven partirá mais uma vez!"], "Desc": ["Survey Description, 1: Title, 2: Main Body", null]},
+    "SurveyAchievedTips": {"Values[0]": ["Survey completed", "Pesquisa concluída"]},
+    "SignPreviewRewardId": {"Desc": ["Sign-in Preview Reward", null]}
+  },
+  "assets/temp/bytes/client/regression3/regression3activityoverview.tab.bytes": {
+    "1": {"Name": ["Homecoming Par-Tea", null]},
+    "2": {"Name": ["Attendance Sign-ins", null]},
+    "3": {"Name": ["Tea Party", null]},
+    "4": {"Name": ["Return Mission", null]},
+    "5": {"Name": ["Supply Exchange", null]},
+    "6": {"Name": ["Teatime News", null]},
+    "7": {"Name": ["Return Survey", null]},
+    "8": {"Name": ["Exclusive Pack", null]}
+  },
+  "assets/temp/bytes/client/regression3/regression3newcontent.tab.bytes": {
+    "1": {"Name": ["Recitativo di Fantasia", null], "Tips": ["Unlocked when Commandant reaches Lv.40", null]},
+    "2": {"Name": ["Voucher Shop", null], "Tips": ["Voucher Shop is still locked", null]},
+    "3": {"Name": ["Leap/Uniframe System", null], "Tips": ["Unlocked when Commandant reaches Lv.52", null]},
+    "4": {"Name": ["Phantom Pain Cage Level Up", null], "Tips": ["Clear Main Story 5-7 to unlock", null]},
+    "5": {"Name": ["Norman Revival Plan Adjustment", null], "Tips": ["Unlocked when Commandant reaches Lv.60", null]},
+    "6": {"Name": ["Cursed Waves", null], "Tips": ["Unlocked when Commandant reaches Lv.70", null]},
+    "7": {"Name": ["For Beginning Player", null], "Tips": ["Clear Main Story 1-6 to unlock", null]},
+    "8": {"Name": ["F.O.S. Rating Committee", null], "Tips": ["Clear Main Story 2-4 to unlock", null]}
+  },
+  "assets/temp/bytes/share/regression3/regression3passportactivity.tab.bytes": {
+    "1": {"Name": ["Tea Party", null]}
+  },
+  "assets/temp/bytes/share/regression3/regression3passporttypeinfo.tab.bytes": {
+    "1": {"Name": ["Tea Coupon", null]},
+    "2": {"Name": ["Special Tea Coupon", null], "BuyDesc": ["Use %s Rainbow Cards to purchase <color=#00bdff>Special Tea Coupon</color> Manual?\\n<size=30>Available until <color=#00bdff>%s minutes</color> before the event ends.</size>", null]}
+  },
+  "assets/temp/bytes/share/regression3/regression3survey.tab.bytes": {
+    "1": {"LockTips": ["Unlocks on the 1st day after returning.", null]},
+    "2": {"LockTips": ["Unlocks on the 7th day after returning.", null]}
   }
 }

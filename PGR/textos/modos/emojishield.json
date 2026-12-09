@@ -1,0 +1,15 @@
+{
+  "assets/temp/bytes/share/emojishield/emojiunicodeconfig.tab.bytes": {
+    "1": {"Desc": ["Miscellaneous Symbols and Pictographs", null]},
+    "2": {"Desc": ["Emojis", null]},
+    "3": {"Desc": ["Transport and Map Symbols", null]},
+    "4": {"Desc": ["Miscellaneous Symbols", null]},
+    "5": {"Desc": ["Decorative Symbols", null]},
+    "6": {"Desc": ["Supplemental Symbols and Pictographs", null]},
+    "7": {"Desc": ["Symbols and Pictographs Extended - A", null]},
+    "8": {"Desc": ["Emoji Modifiers", null]},
+    "9": {"Desc": ["Emoji Modifier Base", null]},
+    "10": {"Desc": ["Line Feed", null]},
+    "11": {"Desc": ["Carriage Return", null]}
+  }
+}

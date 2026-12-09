@@ -1,0 +1,11 @@
+{
+  "assets/temp/bytes/client/calendar/activitycalendar.tab.bytes": {
+    "8": {"Name": ["Monochrome Corridor", null], "ActivityDesc": ["Event Info:\\n1. Complete event missions to obtain [Unknown Item].\\n2. Spend [Unknown Item] to unlock puzzle pieces.\\n3. Put puzzle pieces in the right positions to unlock area rewards.", null]},
+    "9": {"Name": ["Lingering Stars", null], "ActivityDesc": ["Event Info:\\nPlay poker guessing to win commemorative coins! Invite your companions to a trip to the Shopping Street.", null]},
+    "10": {"Name": ["Preview Stage", null], "ActivityDesc": ["Event Info:\\nPlay poker guessing to win commemorative coins! Invite your companions to a trip to the Shopping Street.", null]},
+    "11": {"Name": ["Connection Stage", null], "ActivityDesc": ["Event Info:\\nPlay poker guessing to win commemorative coins! Invite your companions to a trip to the Shopping Street.", null]},
+    "12": {"Name": ["Mine Sweeper", null], "ActivityDesc": ["Event Info:\\nPlay poker guessing to win commemorative coins! Invite your companions to a trip to the Shopping Street.", null]},
+    "13": {"Name": ["Puzzle 2", null], "ActivityDesc": ["Event Info:\\nPlay poker guessing to win commemorative coins! Invite your companions to a trip to the Shopping Street.", null]},
+    "14": {"Name": ["Three in One", null], "ActivityDesc": ["Event Info:\\nPlay poker guessing to win commemorative coins! Invite your companions to a trip to the Shopping Street.", null]}
+  }
+}

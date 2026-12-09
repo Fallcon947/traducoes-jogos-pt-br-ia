@@ -1,0 +1,12 @@
+{
+  "assets/temp/bytes/client/achievement/achievementtypeinfo.tab.bytes": {
+    "1": {"Name": ["Main Battle", null]},
+    "2": {"Name": ["Phantom Pain Cage", null]},
+    "3": {"Name": ["War Zone", null]},
+    "4": {"Name": ["Others", null]},
+    "5": {"Name": ["Member", null]},
+    "6": {"Name": ["Equipment", null]},
+    "8": {"Name": ["Commandant Career", null]},
+    "9": {"Name": ["Member Affection", null]}
+  }
+}

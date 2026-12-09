@@ -144,5 +144,12 @@
     "252": {"GroupName": ["Mysterious Mechanoid", "Mecanóide Misterioso"]},
     "253": {"GroupName": ["Mysterious Mechanoid", "Mecanóide Misterioso"]},
     "254": {"GroupName": ["Mysterious Mechanoid", "Mecanóide Misterioso"]}
+  },
+  "assets/temp/bytes/client/exhibition/exhibitionlevel.tab.bytes": {
+    "1": {"Desc": ["The default status of a member.", null]},
+    "2": {"Desc": ["Awakens new appearance and coating.", null]},
+    "3": {"Desc": ["Awakens new appearance and coating.", null]},
+    "4": {"Desc": ["Awakens Ultima skill: get 3 Signal Orbs at start.", null]},
+    "5": {"Desc": ["Awaken to enhance the Halo device, customize the Orb color, and allow the member to be stationed in Sequence Pact.", null]}
   }
 }

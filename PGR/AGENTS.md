@@ -7,7 +7,7 @@ Esta pasta (`PGR/`) faz parte do projeto multijogo **Traduções PT-BR** (veja `
 ## Idioma e escopo
 
 - Responda e documente em **português do Brasil**. Termos técnicos, comandos e identificadores ficam no original.
-- Escopo da tradução: **falas e legendas da história** e **textos de interface**. Outros textos (itens, arquivos de personagem etc.) estão fora do escopo, a menos que o usuário peça.
+- Escopo da tradução: todo texto exibido no jogo (história, interface, itens, personagens, modos, combate). As colunas que se traduzem fora das cenas e da interface estão em `traducao/alvos.json`; colunas internas (anotações, parâmetros, chaves) ficam de fora.
 - Antes de traduzir ou revisar, leia **`TRANSLATION_GUIDE.md`**, na estrutura padrão (`../AGENTS.md`, "Guia de tradução"): regras (seção 1), glossário (2), cenário (3), personagens e vozes (4), marcações (5), tamanho (6), interface (7), erros recorrentes (8), onde consultar contexto (9), fluxo dos lotes (10), revisão por contexto (11) e decisões do usuário (12).
 
 ## Regras de tradução (resumo; detalhes no guia)
@@ -159,7 +159,7 @@ Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/Streami
 
 ## Estado atual (v1.2, jogo 4.9.1)
 
-- `textos/`: 774.011 textos traduzidos (98,8%); 9.323 ainda em inglês, todos em `personagens/` (arquivos dos personagens). Combate, itens e tutoriais estão concluídos. O mapa por arquivo e por tabela está em `STATUS.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
+- `textos/`: 774.011 textos traduzidos (86,7%); 118.458 ainda em inglês. A v1.2 saiu com 98,8%; depois dela, 109.135 textos de colunas que faltavam em `traducao/alvos.json` entraram com PT `null` (`ROADMAP.md`, etapa 9), a maior parte em `modos/`, `missoes/` e `personagens/`. O mapa por arquivo e por tabela está em `STATUS.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
 - Revisão por contexto **em andamento** (`ROADMAP.md`, etapa 8): história principal, capítulos 00 a 12, revisada e importada; os resumos dos capítulos ficam em `contexto/resumos/` e devem ser lidos antes de revisar os seguintes. `varredura.py` ainda sinaliza cerca de 3 mil falas nos outros capítulos. Há 3.275 correções feitas por agentes em `contexto/por_linha_parcial/` (a–f), ainda não revisadas; depois de revisar, importe com `lotes.py importar-por-linha`. As correções em massa (nomes próprios e rótulos traduzidos por engano, verbo com "o Vírus Punishing", Yui F) já foram aplicadas.
 - Ainda não testado no jogo.
 - Decisões de estilo: "o Escolhido" (título do Comandante) fica assim; "The Merciful One" é sempre "o Misericordioso".
