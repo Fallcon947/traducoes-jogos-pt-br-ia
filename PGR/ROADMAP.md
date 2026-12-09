@@ -170,37 +170,41 @@ Revisar capítulo por capítulo, na ordem da história, para ter o contexto cont
 
 | Bloco | Sinalizados | Sugestões | Consumo | Estado |
 |---|---:|---:|---|---|
-| 01 História principal (dividida abaixo) | 808 | 856 | muito alto | 🔄 bloco 1 de 12 feito |
+| 01 História principal e 02 História oculta (divididas abaixo) | 843 | 919 | muito alto | 🔄 bloco 1 de 12 feito, sem as ocultas |
 | Afinidade | 544 | 718 | muito alto | ⬜ |
 | 12 Eventos festivos | 448 | 492 | muito alto | ⬜ |
 | 03 Floating Record | 429 | 427 | muito alto | ⬜ |
 | 11 Eventos | 347 | 425 | muito alto | ⬜ |
 | 07 Interlúdios | 105 | 0 | médio | ⬜ |
 | 17 Multiversal Chronicles | 83 | 40 | médio | ⬜ |
-| Demais grupos (oculta, extras, colaborações, outros) | 256 | 314 | muito alto | ⬜ |
+| Demais grupos (extras e extras ocultas, colaborações, outros) | 221 | 251 | muito alto | ⬜ |
+
+As histórias ocultas acompanham a história a que pertencem: as da `02 Historia oculta` entram na tabela 8.1, logo depois do capítulo principal de mesmo nome, e as da `06 Extra oculta` (EX01 a EX05) se revisam logo depois da história extra de mesmo código, na `05 Historia extra`.
 
 Os grupos **muito alto** devem ser divididos em blocos de capítulos, como a história principal abaixo.
 
-### 8.1 História principal, por capítulo
+### 8.1 História principal e histórias ocultas, por capítulo
 
-Arquivos em `textos/historia/01 Historia principal/`. Os blocos seguem a ordem da história; um agente por bloco, um capítulo por vez.
+Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Historia oculta/`. Os blocos seguem a ordem da história; um agente por bloco, um capítulo por vez. Cada capítulo principal que tem história oculta é seguido dela: revise o capítulo principal, depois a oculta de mesmo nome (ex.: `01 Graffiti Art` e, em seguida, a oculta `01 Graffiti Art`), com o resumo do capítulo principal já escrito. As ocultas 17 e 18 pertencem aos capítulos principais 42 e 43; o capítulo 13 não tem oculta.
 
-| Bloco | Capítulos | Sinalizados | Sugestões | Consumo | Estado |
-|---|---|---:|---:|---|---|
-| 1 | 00 Prologue a 12 Kowloong Metropolis | 23 | 12 | pouco | ✅ 24 falas corrigidas; resumos em `contexto/resumos/01 Historia principal/` |
-| 2 | 13 Fake Ascension a 16 Evernight Beat | 58 | 105 | médio | ⬜ |
-| 3 | 17 The Surviving Lucem a 21 Spiral of Chronos | 40 | 23 | pouco | ⬜ |
-| 4 | 22 Renaissance du Fantastique a 24 Chaos Unsnarled | 80 | 90 | médio | ⬜ |
-| 5 | 25 Everglowing Justice a 28 Polaris Bond | 93 | 16 | médio | ⬜ |
-| 6 | 29 Source Beacon a 31 Shaper's Ripples | 86 | 56 | médio | ⬜ |
-| 7 | 32 To the Galaxies a 34 Dream till the Timeless End | 88 | 84 | médio | ⬜ |
-| 8 | 35 Echoes Adrift a 38 Sightline Breach | 84 | 70 | médio | ⬜ |
-| 9 | 39 Withering Crown a 41 Homecoming Voyage | 113 | 100 | alto | ⬜ |
-| 10 | 42 Steering By Light | 48 | 87 | médio | ⬜ |
-| 11 | 43 Anchored in Faith | 49 | 125 | médio | ⬜ |
-| 12 | 44 A Comet's Afterglow | 46 | 88 | médio | ⬜ |
+| Bloco | Capítulos principais | Histórias ocultas | Sinalizados (principal + oculta) | Sugestões (principal + oculta) | Consumo | Estado |
+|---|---|---|---:|---:|---|---|
+| 1 | 00 Prologue a 12 Kowloong Metropolis | 01 a 12 (1.502 textos) | 23 + 10 | 12 + 19 | pouco + médio | ✅ principal: 24 falas corrigidas, resumos em `contexto/resumos/01 Historia principal/`; ⬜ ocultas 01 a 12 |
+| 2 | 13 Fake Ascension a 16 Evernight Beat | 14 a 16 (3.572 textos) | 58 + 16 | 105 + 23 | médio + alto | ⬜ |
+| 3 | 17 The Surviving Lucem a 21 Spiral of Chronos | — | 40 | 23 | pouco | ⬜ |
+| 4 | 22 Renaissance du Fantastique a 24 Chaos Unsnarled | — | 80 | 90 | médio | ⬜ |
+| 5 | 25 Everglowing Justice a 28 Polaris Bond | — | 93 | 16 | médio | ⬜ |
+| 6 | 29 Source Beacon a 31 Shaper's Ripples | — | 86 | 56 | médio | ⬜ |
+| 7 | 32 To the Galaxies a 34 Dream till the Timeless End | — | 88 | 84 | médio | ⬜ |
+| 8 | 35 Echoes Adrift a 38 Sightline Breach | — | 84 | 70 | médio | ⬜ |
+| 9 | 39 Withering Crown a 41 Homecoming Voyage | — | 113 | 100 | alto | ⬜ |
+| 10 | 42 Steering By Light | 17 Steering By Light (786 textos) | 48 + 6 | 87 + 13 | médio | ⬜ |
+| 11 | 43 Anchored in Faith | 18 Anchored in Faith (535 textos) | 49 + 3 | 125 + 8 | médio | ⬜ |
+| 12 | 44 A Comet's Afterglow | — | 46 | 88 | médio | ⬜ |
 
-- Comando de cada capítulo: `python extrator/revisar.py capitulo "historia/01 Historia principal/<arquivo>"`. Andamento: `revisar.py capitulos "historia/01"`.
+- Comando de cada capítulo: `python extrator/revisar.py capitulo "historia/01 Historia principal/<arquivo>"` e, para a oculta, `python extrator/revisar.py capitulo "historia/02 Historia oculta/<arquivo>"`. Andamento: `revisar.py capitulos "historia/01"` e `revisar.py capitulos "historia/02"`.
+- As ocultas sem nenhum item sinalizado (01, 03 a 06, 08, 09 e 11) também se leem inteiras: a varredura não pega tudo.
+- Resumo de cada oculta em `contexto/resumos/02 Historia oculta/<capítulo>.md`, no mesmo formato, citando o capítulo principal a que ela pertence.
 - Leia o capítulo inteiro (não só os itens sinalizados), escreva o resumo e só então corrija. No bloco 1, isso achou erros que a varredura não pegou: Comandante com gênero na narração, "corrupto" por Corrompido, "estrutura" por frame, "força tarefa".
 - Os capítulos com mais itens (13, 22, 31, 40 a 44) concentram as sugestões dos agentes: confira-as com cuidado antes de aceitar.
 - Importe ao fim de cada bloco, para que a varredura do bloco seguinte já parta do texto corrigido.
