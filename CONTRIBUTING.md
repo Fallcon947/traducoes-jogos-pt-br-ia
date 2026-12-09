@@ -106,7 +106,7 @@ Troque o que está entre `< >`:
 > 3. Dentro da pasta do jogo, traduza em lotes de `<150>`: `python extrator/lotes.py novo <150> <prefixo>`, grave o `traducao/lotes/L####_pt.json` com a sua ferramenta de escrita de arquivos (nunca pelo terminal), rode `python extrator/qa.py --lote L####`, corrija o que for erro de verdade e importe com `python extrator/lotes.py importar L####`.
 > 4. Para contexto de uma fala, use `python extrator/lotes.py ver`; não crie scripts nem arquivos avulsos.
 > 5. Pare quando `python extrator/lotes.py ver <prefixo> --pendentes` mostrar `# 0 texto(s)` `<ou: depois de N lotes>`.
-> 6. No fim, rode `python extrator/lotes.py estado` e `python ../common/verificar_pr.py` (só siga com `ok`), commite no branch e abra o pull request para a `main` com `gh pr create --base main --fill`, preenchendo o modelo da descrição. Não faça merge nem envie nada para a `main`.
+> 6. No fim, rode `python extrator/lotes.py estado` e `python ../common/verificar_pr.py` (só siga com `ok`), commite no branch e abra o pull request para a `main` com `gh pr create --base main --fill`, preenchendo o modelo da descrição, com `Closes #<número da issue>` para ela fechar no merge. Não faça merge nem envie nada para a `main`.
 > 7. Me diga quantos textos traduziu, a % da etapa depois do `estado`, os avisos do QA que deixou de propósito (e por quê), as falas em que ficou em dúvida e os termos que não estavam no glossário.
 
 ### Variações curtas

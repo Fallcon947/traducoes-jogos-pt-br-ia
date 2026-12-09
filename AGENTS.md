@@ -253,6 +253,7 @@ A `main` é protegida no GitHub: só recebe mudanças por pull request, com a ve
 - Não alterar a pasta do jogo diretamente: quem aplica é o launcher. Ler a pasta do jogo é permitido.
 - Não instalar nem executar pacotes de terceiros (ex.: `pgr-assets`, toolkits da comunidade): use as ferramentas próprias. Código de terceiros pode ser baixado só para leitura.
 - **Contribuições entram por pull request.** Colaboradores e seus agentes trabalham num branch (`traducao/<jogo>-<area>`), commitam nele e abrem o PR para a `main` (`gh pr create --base main`); não é preciso fork. Nunca commite na `main`, não envie (`git push`) para ela e não faça merge: a `main` publica direto para os jogadores, e só quem mantém o projeto mexe nela. Passo a passo em `CONTRIBUTING.md`, seção 6.
+- **PR que resolve uma issue a fecha sozinho.** Ponha na descrição a palavra-chave do GitHub, em inglês, com o número: `Closes #16` (ou `Fixes #16`, `Resolves #16`; uma linha por issue). Só assim a issue fecha no merge e mostra o PR que a resolveu; "Fecha #16" vira só uma menção. Quem mantém o projeto confere essa linha antes do merge e a acrescenta se faltar. Se uma issue já foi fechada à mão, comente nela o PR que a resolveu.
 - Não crie backups no projeto; para voltar atrás, use o git. Commite (no seu branch) antes de mudanças grandes.
 - Mude a versão de consulta ao GitHub (`Atualizacoes.VersaoAtual`) só em releases oficiais. O repositório consultado é `Fallcon947/traducoes-jogos-pt-br-ia` (constante `Atualizacoes.Repositorio`).
 - Nunca mande textos para serviços externos de tradução.

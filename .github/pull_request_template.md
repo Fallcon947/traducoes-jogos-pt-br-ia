@@ -2,6 +2,9 @@
 
 <!-- Jogo e área (ex.: PGR, personagens/audio.json) e quantos textos foram traduzidos ou corrigidos. -->
 
+<!-- Issue que este PR resolve, com a palavra-chave em inglês para ela fechar no merge (ex.: Closes #16). Apague a linha se não houver issue. -->
+Closes #
+
 ## Conferido antes de enviar
 
 - [ ] Trabalhei num branch `traducao/<jogo>-<area>` criado a partir da `main` atualizada (nada na `main`).
