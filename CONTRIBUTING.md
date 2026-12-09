@@ -40,12 +40,20 @@ Ao imprimir textos do jogo no terminal, defina `PYTHONIOENCODING=utf-8`.
 
 ## 3. Escolher uma área
 
-Para dois colaboradores não traduzirem o mesmo trecho, **abra uma issue antes** dizendo o jogo e a área (por exemplo: "PGR: `itens/`" ou "CZN: `historia/story_main_part2`"). Veja quanto falta em cada área:
+O `ROADMAP.md` de cada jogo diz o que falta e em que ordem. As partes são as mesmas nos dois jogos:
 
-| Jogo | Pasta | Comando (dentro da pasta do jogo) |
+- **Progresso**, no topo: a % de cada área;
+- **as etapas**, em ordem de prioridade: cada uma traz os caminhos de `textos/` que cobre, a % já traduzida, o consumo estimado de tokens ([pouco] a [muito alto]) e as observações para quem traduz;
+- **Mapa por arquivo**, no fim: os arquivos com pendências de cada área (no PGR, também as tabelas), os maiores primeiro.
+
+| Jogo | Roadmap | Mapa do que falta |
 |---|---|---|
-| Punishing: Gray Raven | `PGR/` | `python extrator/lotes.py resumo` |
-| Chaos Zero Nightmare | `ChaosZeroNightmare/` | `python extrator/lotes.py resumo` |
+| Punishing: Gray Raven | [`PGR/ROADMAP.md`](PGR/ROADMAP.md) | [mapa por arquivo e por tabela](PGR/ROADMAP.md#mapa-por-arquivo) |
+| Chaos Zero Nightmare | [`ChaosZeroNightmare/ROADMAP.md`](ChaosZeroNightmare/ROADMAP.md) | [mapa por arquivo](ChaosZeroNightmare/ROADMAP.md#mapa-por-arquivo) |
+
+Escolha uma etapa com ⬜ ou 🔄 e, no mapa, os arquivos dela. O caminho de cada arquivo (ex.: `modos/theatre5.json`) é o prefixo que vai no pedido ao agente e no `lotes.py novo`. Prefira as etapas de cima e, numa etapa **[muito alto]**, peça um arquivo ou um grupo pequeno de arquivos por vez. Na tela, `python extrator/lotes.py resumo --arquivos` (dentro da pasta do jogo) mostra o mesmo.
+
+Para dois colaboradores não traduzirem o mesmo trecho, **abra uma issue antes** dizendo o jogo, a etapa e os arquivos (por exemplo: "PGR, etapa 9: `itens/`" ou "CZN, etapa 10: `historia/story_visit.json`").
 
 Cada jogo tem o seu guia, e o agente deve lê-lo antes de traduzir:
 
@@ -63,7 +71,7 @@ Tudo roda **dentro da pasta do jogo**, com o Python 3.14 (`python`). Os exemplos
 3. **Conferir:** `python extrator/qa.py --lote L0001`. O QA aponta marcações diferentes do inglês, termos fora do glossário, gênero do Comandante, textos que ficaram em inglês ou com inglês misturado, acentos corrompidos e tamanho. Corrija o que for erro de verdade.
 4. **Importar:** `python extrator/lotes.py importar L0001`. O PT vai para `textos/` (só onde o inglês ainda confere) e o lote é apagado. Se algum texto vier corrompido, nada é importado: corrija o `_pt.json` e importe de novo.
 5. Repita até cobrir a área combinada.
-6. **Atualizar o mapa:** `python extrator/lotes.py estado`. Regrava o `STATUS.md` do jogo (o que falta, arquivo por arquivo) e o bloco "Progresso" do `ROADMAP.md`. Inclua os dois no pull request.
+6. **Atualizar o mapa:** `python extrator/lotes.py estado`. Regrava no `ROADMAP.md` do jogo o progresso (geral e de cada etapa) e o mapa do que falta, arquivo por arquivo. Inclua o `ROADMAP.md` e os `README.md` que ele mudar no pull request.
 
 Para **corrigir** o que já foi traduzido, use o mesmo fluxo com um lote de revisão: `python extrator/lotes.py revisar 100 --qa misto` (textos sinalizados pelo último `qa.py`) ou `revisar 100 <prefixo> --busca REGEX`. Para acentos corrompidos, acrescente `--sugerir`: o script já preenche o `_pt.json` com o que conseguiu resolver. Cada item vem com o EN e o PT atual; o `_pt.json` leva só os ids que mudam. Para só consultar textos, use `python extrator/lotes.py ver <prefixo> --busca REGEX`.
 
@@ -79,7 +87,7 @@ As correções vão para `PGR/contexto/por_linha/` e entram com `python extrator
 
 Abra o agente na raiz do repositório. O agente já lê o `AGENTS.md` (ou o `CLAUDE.md`) sozinho; o pedido só precisa dizer o que fazer, onde parar e como entregar. Um bom pedido tem sempre:
 
-1. **o jogo e a área**, com o prefixo de `textos/` (o mesmo da issue que você abriu);
+1. **o jogo, a etapa do roadmap e a área**, com o prefixo de `textos/` tirado do mapa por arquivo (o mesmo da issue que você abriu);
 2. **o branch**, criado a partir da `main` atualizada;
 3. **o guia** a ler antes de começar;
 4. **o tamanho dos lotes** e o fluxo (lote → tradução → QA → importar);
@@ -91,15 +99,15 @@ Abra o agente na raiz do repositório. O agente já lê o `AGENTS.md` (ou o `CLA
 
 Troque o que está entre `< >`:
 
-> Vamos traduzir `<prefixo, ex.: personagens/audio.json>` do `<PGR | ChaosZeroNightmare>`.
+> Vamos traduzir `<prefixo, ex.: personagens/audio.json>` do `<PGR | ChaosZeroNightmare>`, da etapa `<N>` do roadmap.
 >
 > 1. Rode `git fetch origin` e crie o branch `traducao/<jogo>-<area>` a partir da `origin/main`. Não trabalhe na `main`.
-> 2. Leia o `AGENTS.md` e o `TRANSLATION_GUIDE.md` da pasta do jogo, principalmente as regras gerais (seção 1), o glossário (seção 2), as vozes dos personagens (seção 4), as marcações (seção 5) e o fluxo dos lotes (seção 10).
+> 2. Leia o `AGENTS.md` e o `TRANSLATION_GUIDE.md` da pasta do jogo, principalmente as regras gerais (seção 1), o glossário (seção 2), as vozes dos personagens (seção 4), as marcações (seção 5) e o fluxo dos lotes (seção 10). No `ROADMAP.md` do jogo, leia a etapa `<N>` (observações e prioridades dela) e, no "Mapa por arquivo", a área do prefixo; não precisa ler o mapa inteiro.
 > 3. Dentro da pasta do jogo, traduza em lotes de `<150>`: `python extrator/lotes.py novo <150> <prefixo>`, grave o `traducao/lotes/L####_pt.json` com a sua ferramenta de escrita de arquivos (nunca pelo terminal), rode `python extrator/qa.py --lote L####`, corrija o que for erro de verdade e importe com `python extrator/lotes.py importar L####`.
 > 4. Para contexto de uma fala, use `python extrator/lotes.py ver`; não crie scripts nem arquivos avulsos.
 > 5. Pare quando `python extrator/lotes.py ver <prefixo> --pendentes` mostrar `# 0 texto(s)` `<ou: depois de N lotes>`.
 > 6. No fim, rode `python extrator/lotes.py estado` e `python ../common/verificar_pr.py` (só siga com `ok`), commite no branch e abra o pull request para a `main` com `gh pr create --base main --fill`, preenchendo o modelo da descrição. Não faça merge nem envie nada para a `main`.
-> 7. Me diga quantos textos traduziu, os avisos do QA que deixou de propósito (e por quê), as falas em que ficou em dúvida e os termos que não estavam no glossário.
+> 7. Me diga quantos textos traduziu, a % da etapa depois do `estado`, os avisos do QA que deixou de propósito (e por quê), as falas em que ficou em dúvida e os termos que não estavam no glossário.
 
 ### Variações curtas
 
@@ -119,14 +127,14 @@ Um jogo novo exige o jogo instalado e passa por quem mantém o projeto: **abra u
 >
 > Regras: leia o `AGENTS.md` da raiz ("Estrutura de cada jogo", "Como adicionar um jogo" e "Restrições"). Só leia a pasta do jogo: não altere nada nela, não rode o jogo, não leia a memória do processo e não instale nem execute ferramentas de terceiros (código de terceiros, só para leitura). Chaves e caminhos da minha máquina vão no `.env`, nunca no repositório. Trabalhe no branch `traducao/<sigla>-pesquisa`, criado a partir da `origin/main`.
 >
-> Etapa 1, só pesquisa (ainda sem extrator nem textos): descubra onde e como o jogo guarda os textos em inglês (formato dos arquivos, compressão ou cifra, como os textos se ligam às telas e às falas), como ler a versão instalada e o que precisaria ser regravado para trocar os textos. Use como referência o `PGR/AGENTS.md` e o `ChaosZeroNightmare/AGENTS.md` (seções "Como o jogo guarda os textos", "Estado atual" e o histórico dos testes). Crie a pasta `<Jogo>/` só com o `AGENTS.md` (seções do padrão, com o que você descobriu na de "como o jogo guarda os textos" e o que falta descobrir no "Estado atual") e o `ROADMAP.md` com as etapas. Me mostre o plano antes de abrir o pull request.
+> Etapa 1, só pesquisa (ainda sem extrator nem textos): descubra onde e como o jogo guarda os textos em inglês (formato dos arquivos, compressão ou cifra, como os textos se ligam às telas e às falas), como ler a versão instalada e o que precisaria ser regravado para trocar os textos. Use como referência o `PGR/AGENTS.md` e o `ChaosZeroNightmare/AGENTS.md` (seções "Como o jogo guarda os textos", "Estado atual" e o histórico dos testes). Crie a pasta `<Jogo>/` só com o `AGENTS.md` (seções do padrão, com o que você descobriu na de "como o jogo guarda os textos" e o que falta descobrir no "Estado atual") e o `ROADMAP.md` com as etapas, nas partes padrão ("Roadmap" no `AGENTS.md` da raiz; use o `ChaosZeroNightmare/ROADMAP.md` como modelo). Me mostre o plano antes de abrir o pull request.
 
-As etapas seguintes saem do roadmap aprovado, uma por pull request: o extrator e `textos/` com os cinco documentos e o adaptador dos lotes (`lotes.py` e `qa.py` sobre `common/`); depois o montador do pacote e a entrada no launcher. Cada uma segue o passo a passo de "Como adicionar um jogo" no `AGENTS.md`.
+As etapas seguintes saem do roadmap aprovado, uma por pull request: o extrator e `textos/` com os quatro documentos e o adaptador dos lotes (`lotes.py` e `qa.py` sobre `common/`); depois o montador do pacote e a entrada no launcher. Cada uma segue o passo a passo de "Como adicionar um jogo" no `AGENTS.md`.
 
 ### Dicas
 
 - **Lotes de 100 a 300 linhas** funcionam bem. Lotes grandes demais fazem o agente pular linhas ou perder o estilo.
-- **Peça uma área de cada vez** e confira o resultado antes de pedir a próxima. Para áreas grandes, um modelo mais forte nas falas da história e um menor em interface e itens.
+- **Peça uma área de cada vez**, na ordem das etapas do roadmap, e confira o resultado antes de pedir a próxima. Para áreas grandes, um modelo mais forte nas falas da história e um menor em interface e itens.
 - **Leia uma amostra** do que foi importado (`git diff textos/`). Os agentes erram com mais frequência em gênero, tom dos personagens e nomes próprios, que ficam em inglês: personagens, frames, lugares e eventos.
 - **Se o agente parar no meio**, peça para continuar do último lote: os lotes abertos aparecem no `lotes.py resumo` e não se repetem.
 
@@ -136,7 +144,7 @@ As etapas seguintes saem do roadmap aprovado, uma por pull request: o extrator e
 2. Confira se não sobrou lote aberto (`traducao/lotes/`, fora do git) nem arquivo solto (`git status`).
 3. Coloque no commit só:
    - `textos/` (e, na revisão de contexto, `contexto/por_linha/`);
-   - os arquivos que o `lotes.py estado` regrava: `STATUS.md`, `ROADMAP.md`, os `README.md` e a seção 2 do `TRANSLATION_GUIDE.md`.
+   - os arquivos que o `lotes.py estado` regrava: `ROADMAP.md`, os `README.md` e a seção 2 do `TRANSLATION_GUIDE.md`.
 
    O `qa.json` e os lotes ficam fora do git. Antes de commitar, rode a mesma verificação que o PR roda no
    GitHub, da pasta do jogo, e só siga com `ok`:
@@ -157,7 +165,7 @@ As etapas seguintes saem do roadmap aprovado, uma por pull request: o extrator e
 
    Sem o `gh`, abra o PR pelo link que o `git push` mostra. A descrição já vem com um modelo: diga o jogo, a área, o agente usado e quantos lotes foram feitos, e marque o que conferiu.
 
-5. O GitHub roda a verificação do PR sozinho (testes e textos: EN intacto, formato, acentos, `STATUS.md`). Se ela ficar vermelha, abra o resumo da verificação no PR, corrija no mesmo branch e envie de novo. Os avisos do QA aparecem no mesmo resumo e não bloqueiam.
+5. O GitHub roda a verificação do PR sozinho (testes e textos: EN intacto, formato, acentos, progresso do `ROADMAP.md`). Se ela ficar vermelha, abra o resumo da verificação no PR, corrija no mesmo branch e envie de novo. Os avisos do QA aparecem no mesmo resumo e não bloqueiam.
 
 6. Para corrigir o que o revisor pedir, commite no mesmo branch e envie de novo: o PR se atualiza sozinho.
 

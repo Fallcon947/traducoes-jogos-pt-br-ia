@@ -8,8 +8,8 @@ Uso (a partir da pasta do jogo, com o Python do projeto):
   python extrator/lotes.py resumo [--arquivos]
       traduzidos e pendentes por pasta (ou por arquivo) e os lotes abertos.
   python extrator/lotes.py estado
-      grava STATUS.md (mapa por arquivo: ✅ completo, 🔄 parcial com %, ⬜ não iniciado), o bloco "Progresso" do
-      ROADMAP.md e a % dos README. Rode depois de importar lotes. Também roda o "glossario".
+      regrava no ROADMAP.md o bloco "Progresso", a linha de progresso de cada etapa e o "Mapa por arquivo"
+      (🔄 parcial com %, ⬜ não iniciado) e a % dos README. Rode depois de importar lotes. Também roda o "glossario".
   python extrator/lotes.py glossario
       confere o glossario.json (formato comum) e regrava a tabela da seção 2 do TRANSLATION_GUIDE.md.
   python extrator/lotes.py novo <qtd> [prefixo] [--sem-memoria]
@@ -64,13 +64,13 @@ class Jogo:
     Um texto ("célula") é um dict com arq, os campos de `CAMPOS`, en, pt e quem. É o mesmo formato dos itens
     dos lotes (traducao/lotes/L####.json) e do qa.json.
     """
-    NOME = ''                 # título do STATUS.md
+    NOME = ''                 # nome do jogo (título de um ROADMAP.md novo)
     RAIZ = ''                 # pasta do jogo
     CAMPOS = ('chave',)       # o que identifica um texto dentro do arquivo
     IGNORAR = ()              # prefixos de textos/ fora dos lotes e do QA (contam como "ignorados" no resumo)
     ORDEM = ()                # prioridade dos lotes sem prefixo (prefixos de textos/)
-    NOTA_ESTADO = ''          # nota do STATUS.md
-    NOME_PARTE = 'parte'      # subdivisão do STATUS.md (se `parte` devolver algo)
+    NOTA_ESTADO = ''          # nota do mapa por arquivo (ROADMAP.md)
+    NOME_PARTE = 'parte'      # subdivisão no mapa por arquivo (se `parte` devolver algo)
 
     @property
     def TEXTOS(self):
@@ -129,7 +129,7 @@ class Jogo:
         return x.get('quem') or x['chave']
 
     def parte(self, x):
-        """Subdivisão do arquivo no STATUS.md (ex.: tabela), ou None."""
+        """Subdivisão do arquivo no mapa por arquivo do ROADMAP.md (ex.: tabela), ou None."""
         return None
 
     def memoria(self):
@@ -256,7 +256,7 @@ def estado(jogo):
     for ln in E.gerar(jogo.RAIZ, {a: tuple(v) for a, v in c.items()}, jogo.area, jogo.NOME, jogo.NOTA_ESTADO,
                       partes, jogo.NOME_PARTE):
         print(ln)
-    print('-> STATUS.md e bloco "Progresso" do ROADMAP.md')
+    print('-> ROADMAP.md (Progresso, progresso de cada etapa e Mapa por arquivo) e % dos README.md')
     glossario_guia(jogo)
 
 

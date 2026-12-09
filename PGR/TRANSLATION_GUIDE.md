@@ -439,8 +439,8 @@ Antes de começar, leia as seções 1 (regras), 2 (glossário), 4 (vozes), 5 (ma
 6. Volte ao passo 2.
 7. Ao fim da sessão, `python extrator/qa.py`: auditoria geral (todos os tipos, mais os
    arquivos soltos). Leva minutos: rode em segundo plano.
-8. `python extrator/lotes.py estado`: regrava `STATUS.md` (mapa por arquivo, ✅ 🔄 ⬜ e %), o bloco "Progresso"
-   do `ROADMAP.md`, a % nos READMEs e a seção 2 deste guia.
+8. `python extrator/lotes.py estado`: regrava no `ROADMAP.md` o bloco "Progresso", o progresso de cada
+   etapa e o mapa por arquivo (✅ 🔄 ⬜ e %), a % nos READMEs e a seção 2 deste guia.
 9. Envie por pull request (abaixo).
 
 **Enviar: sempre por pull request**
@@ -454,7 +454,7 @@ o projeto. Não é preciso fork. Passo a passo e o que entra no commit: `../CONT
 3. Commite só `textos/` (e `contexto/por_linha/`, na revisão por contexto) e o que o `estado` regravou
    (o `qa.json` e os lotes ficam fora do git).
 4. Rode `python ../common/verificar_pr.py`: é a mesma verificação que o PR roda no GitHub (EN intacto, formato,
-   acentos, `STATUS.md`). Só envie com `ok`.
+   acentos, progresso do `ROADMAP.md`). Só envie com `ok`.
 5. `git push -u origin <branch>` e `gh pr create --base main --fill`. Correções pedidas na revisão vão no mesmo
    branch. O `lotes.py importar` recusa a branch `main` e avisa se o branch está atrás da `origin/main`.
 

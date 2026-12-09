@@ -52,8 +52,7 @@ O fluxo: **`textos/`** (EN + PT de cada texto, por categoria) → **lotes** para
 | `AGENTS.md` | Instruções deste jogo para agentes (as gerais ficam em `../AGENTS.md`) |
 | `TRANSLATION_GUIDE.md` | Guia de tradução, nas 12 seções padrão (com a linha do tempo em 3.1), e o glossário de interface (apêndice A) |
 | `README.md` | Notas para quem usa o pacote (vai no ZIP do release como `LEIA-ME.md`) |
-| `ROADMAP.md` | Próximas etapas, em ordem de prioridade (inclui a revisão por contexto por capítulo) |
-| `STATUS.md` | Mapa do progresso por arquivo e por tabela, gerado por `lotes.py estado` |
+| `ROADMAP.md` | Etapas em ordem de prioridade (inclui a revisão por contexto por capítulo), o progresso de cada uma e o mapa por arquivo e por tabela (as partes de progresso são geradas por `lotes.py estado`) |
 
 ### `textos/` — a fonte da tradução
 
@@ -114,7 +113,7 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 | Arquivo | Função | Principais funções |
 |---|---|---|
 | `textos.py` | Biblioteca de `textos/`: leitura, gravação, regras de célula traduzível e categorias | `gravar`, `ler`, `todos`, `entradas`, `cenas`, `celula_alvo`, `traduzivel`, `eh_texto`, `chaves_linhas`, `ler_tabela`, `mapa_cenas` (cena → capítulo), `destino` (container → arquivo) |
-| `lotes.py` | Adaptador do PGR para o motor comum (`../common/lotes.py`): como ler e gravar `textos/` (arquivo > container > linha > coluna), grupos e áreas do mapa. Comandos: `resumo`, `estado` (`STATUS.md` e bloco do `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L####` (recusa PT corrompido e a branch `main`), `formatar`, e o próprio do PGR `importar-por-linha <arq>` | classe `PGR(L.Jogo)`, `JOGO`, `itens_com_pt` |
+| `lotes.py` | Adaptador do PGR para o motor comum (`../common/lotes.py`): como ler e gravar `textos/` (arquivo > container > linha > coluna), grupos e áreas do mapa. Comandos: `resumo`, `estado` (progresso e mapa no `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L####` (recusa PT corrompido e a branch `main`), `formatar`, e o próprio do PGR `importar-por-linha <arq>` | classe `PGR(L.Jogo)`, `JOGO`, `itens_com_pt` |
 | `memoria.py` | Regras do PGR para a memória comum (`../common/memoria.py`: exato, modelo, manter): o que é variável e o que fica em inglês | `Memoria(pares)`, `manter_original`, `nomes_proprios` |
 | `qa.py` | Checagens próprias do PGR (tags, Comandante neutro, glossário sem os termos genéricos, inglês) sobre o motor de `../common/qa.py` → `traducao/qa.json` (fora do git); avisa de arquivos soltos e de `textos/` fora do formato | `verificar(en, pt, x)`; uso: `qa.py [prefixo]` ou `qa.py --lote L####` |
 
@@ -140,7 +139,7 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
    - Use um modelo forte para falas da história e um menor para erros, rótulos e itens.
    - Nunca mande textos para serviços externos de tradução (privacidade).
    - Correções de falas específicas (revisão por contexto): `python extrator/lotes.py importar-por-linha <arquivo>`.
-   - Depois de importar: `python extrator/lotes.py estado` regrava `STATUS.md` (mapa do que falta, por arquivo e por tabela) e o bloco "Progresso" do `ROADMAP.md`.
+   - Depois de importar: `python extrator/lotes.py estado` regrava o progresso e o mapa do que falta (por arquivo e por tabela) no `ROADMAP.md`.
    - Os scripts imprimem só contagens e gravam os detalhes em arquivo; leia o arquivo filtrando o que precisa.
    - Não crie scripts nem listas temporárias no repositório: consulte com `lotes.py ver` e corrija com `lotes.py revisar` (veja `../AGENTS.md`, "use as ferramentas").
 2. `python extrator/qa.py` (ou com um prefixo) e revise `traducao/qa.json`.
@@ -159,7 +158,7 @@ Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/Streami
 
 ## Estado atual (v1.2, jogo 4.9.1)
 
-- `textos/`: 774.011 textos traduzidos (86,7%); 118.458 ainda em inglês. A v1.2 saiu com 98,8%; depois dela, 109.135 textos de colunas que faltavam em `traducao/alvos.json` entraram com PT `null` (`ROADMAP.md`, etapa 9), a maior parte em `modos/`, `missoes/` e `personagens/`. O mapa por arquivo e por tabela está em `STATUS.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
+- `textos/`: 774.011 textos traduzidos (86,7%); 118.458 ainda em inglês. A v1.2 saiu com 98,8%; depois dela, 109.135 textos de colunas que faltavam em `traducao/alvos.json` entraram com PT `null` (`ROADMAP.md`, etapa 9), a maior parte em `modos/`, `missoes/` e `personagens/`. O mapa por arquivo e por tabela está no fim do `ROADMAP.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
 - Revisão por contexto **em andamento** (`ROADMAP.md`, etapa 8): história principal, capítulos 00 a 12, e as histórias ocultas 01 a 12 revisadas e importadas (cada oculta se revisa junto com o capítulo principal de mesmo nome; as ocultas tinham muito mais erros que a varredura apontava: frases traduzidas palavra por palavra, verbos no plural para uma pessoa, rótulos fora do padrão); os resumos dos capítulos ficam em `contexto/resumos/` e devem ser lidos antes de revisar os seguintes. `varredura.py` ainda sinaliza cerca de 3 mil falas nos outros capítulos. Há 3.275 correções feitas por agentes em `contexto/por_linha_parcial/` (a–f), ainda não revisadas; depois de revisar, importe com `lotes.py importar-por-linha`. As correções em massa (nomes próprios e rótulos traduzidos por engano, verbo com "o Vírus Punishing", Yui F) já foram aplicadas.
 - Ainda não testado no jogo.
 - Decisões de estilo: "o Escolhido" (título do Comandante) fica assim; "The Merciful One" é sempre "o Misericordioso".

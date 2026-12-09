@@ -29,15 +29,14 @@ Rode-os a partir da pasta do jogo, por exemplo `cd PGR; python extrator/lotes.py
 
 Todo jogo segue o mesmo esqueleto. Os nomes de documentos são em inglês e iguais em todas as pastas; o conteúdo é em português. Um jogo novo começa por esta lista.
 
-**Documentos** (só estes cinco, todos na raiz da pasta do jogo):
+**Documentos** (só estes quatro, todos na raiz da pasta do jogo):
 
 | Arquivo | Para quem | Conteúdo |
 |---|---|---|
 | `README.md` | Jogadores | Progresso (bloco gerado, com links para o roadmap e o mapa), o que está traduzido, como instalar, mudanças por versão, pontos para revisão. Vai no ZIP do release como `LEIA-ME.md`, com os links relativos trocados por endereços do GitHub |
 | `AGENTS.md` | Agentes e desenvolvedores | Seções nesta ordem: idioma e escopo; regras de tradução (resumo); como o jogo guarda os textos; arquitetura do projeto (pasta, `textos/`, outras pastas, scripts); fluxo para publicar; restrições; estado atual; histórico (testes, pesquisa) |
 | `TRANSLATION_GUIDE.md` | Quem traduz ou revisa | As 12 seções padrão, na ordem de "Guia de tradução" abaixo, e apêndices, se houver (ex.: glossário de interface) |
-| `ROADMAP.md` | Todos | Etapas em ordem de prioridade; o bloco "Progresso" é gerado |
-| `STATUS.md` | Todos | Mapa do progresso por arquivo (✅ 🔄 ⬜, %), gerado por `lotes.py estado`; não edite à mão |
+| `ROADMAP.md` | Todos | Etapas em ordem de prioridade e o progresso da tradução: o bloco "Progresso", a linha de progresso de cada etapa e o "Mapa por arquivo" (✅ 🔄 ⬜, %) são gerados por `lotes.py estado`. Mesmas seções nos dois jogos ("Roadmap" abaixo) |
 
 **Guia de tradução.** O `TRANSLATION_GUIDE.md` de todo jogo tem as mesmas seções, com os mesmos números e títulos, para que um agente ache a mesma coisa no mesmo lugar em qualquer jogo. O cabeçalho diz de onde veio o material. Uma seção sem conteúdo no jogo fica com uma linha dizendo por quê (ex.: "ainda não há revisão por contexto"); o que só vale para um jogo entra como subseção (ex.: 2.6, 3.1).
 
@@ -55,6 +54,19 @@ Todo jogo segue o mesmo esqueleto. Os nomes de documentos são em inglês e igua
 | 10. Fluxo de trabalho: tradução por lotes | Comandos de `lotes.py` e `qa.py`, do lote à importação, e a correção do que já foi traduzido |
 | 11. Revisão por contexto | Revisão das falas já traduzidas, capítulo a capítulo |
 | 12. Decisões do usuário | Decisões de estilo e de termos que não cabem numa linha do glossário |
+
+**Roadmap.** O `ROADMAP.md` de todo jogo tem as mesmas partes, na mesma ordem. Ele junta as etapas (escritas à mão) e o progresso (gerado por `lotes.py estado`; não edite à mão):
+
+| Parte | Conteúdo |
+|---|---|
+| Cabeçalho | Título, "Como usar" (escolher uma etapa e os arquivos dela no mapa; pedir a um agente pelo `CONTRIBUTING.md`, seção 5), as partes geradas e as etiquetas |
+| `## Progresso` | Gerado, entre `<!-- estado:inicio ... -->` e `<!-- estado:fim -->`: % total e a tabela por área |
+| `## Consumo de tokens` | Escala [mínimo] a [muito alto], igual nos dois jogos |
+| `# Tarefas contínuas` | Sempre estas, com estes números: 1. Acompanhar o jogo, 2. QA contínuo, 3. Testar no jogo (usuário), 4. Publicar cada versão |
+| `# Tarefas completáveis` | `## Já concluídas` e as etapas do jogo a partir da 5, cada uma com "título (caminhos) — estado [consumo]" |
+| `# Mapa por arquivo` | Gerado, entre `<!-- mapa:inicio ... -->` e `<!-- mapa:fim -->`, no fim: cada área com pendências e seus arquivos (no PGR, também as tabelas), os maiores primeiro |
+
+Cada etapa de tradução tem, logo abaixo do título, uma linha de progresso: `<!-- etapa: <prefixos> --><!-- /etapa -->`, com os caminhos de `textos/` que ela cobre, separados por espaço (`!caminho` exclui). O `estado` preenche entre os dois marcadores a % e os pendentes desses arquivos. Uma etapa nova de tradução já entra com essa linha.
 
 Não crie outros `.md` de instruções (notas, instruções por tarefa, glossários em markdown): acrescente uma seção ao documento certo acima. Arquivos `.md` que são dados (ex.: `PGR/contexto/resumos/`, resumos de capítulos) são permitidos.
 
@@ -181,7 +193,7 @@ O projeto não guarda backups (nem do exe, nem do manifest, nem de `textos/`): o
 
 ### Como adicionar um jogo
 
-1. Crie a pasta `<Jogo>/` com o esqueleto de "Estrutura de cada jogo": os cinco documentos (copie as seções do `AGENTS.md` e do `TRANSLATION_GUIDE.md` de um jogo existente), `extrator/` com `lotes.py` e `qa.py`, e `textos/`. O `lotes.py` é uma subclasse de `common.lotes.Jogo` (como ler, gravar e listar os textos; veja os dois jogos) e o `qa.py` chama `common.qa.main` com as checagens próprias. Inclua o jogo na lista do `CLAUDE.md` e um passo para ele em `.github/workflows/verificar-pr.yml`.
+1. Crie a pasta `<Jogo>/` com o esqueleto de "Estrutura de cada jogo": os quatro documentos (copie as seções do `AGENTS.md`, do `TRANSLATION_GUIDE.md` e do `ROADMAP.md` de um jogo existente), `extrator/` com `lotes.py` e `qa.py`, e `textos/`. O `lotes.py` é uma subclasse de `common.lotes.Jogo` (como ler, gravar e listar os textos; veja os dois jogos) e o `qa.py` chama `common.qa.main` com as checagens próprias. Inclua o jogo na lista do `CLAUDE.md` e um passo para ele em `.github/workflows/verificar-pr.yml`.
 2. Gere `<Jogo>/manifest.json` e `<Jogo>/payload/` no mesmo formato do PGR (veja `PGR/extrator/aplicar.py`). Quando dois jogos usarem a mesma função, mova-a para `common/`.
 3. Crie `<Jogo>/traducao.json` (campos acima) e faça o montador gravar `jogo` com `common/traducao.py`.
 4. Adicione `public static readonly Jogo X = new Jogo {...}` em `Jogos` e inclua-o em `Jogos.Todos`. Escreva também o `CandidatosX()` em `Deteccao` e o leitor da versão instalada em `Versoes`, no mesmo formato do campo `jogo`.
@@ -196,7 +208,7 @@ Os comandos de cada jogo cobrem o trabalho de tradução. **Não crie scripts, l
 | Para | Comando |
 |---|---|
 | Ver quanto falta | `python extrator/lotes.py resumo` (por pasta, na tela) |
-| Atualizar o mapa do progresso | `python extrator/lotes.py estado`: grava `<Jogo>/STATUS.md` (cada arquivo de `textos/` com ✅ completo, 🔄 parcial com %, ⬜ não iniciado; no PGR também por tabela) e o bloco "Progresso" do `ROADMAP.md`, e põe a % traduzida no `README.md` do jogo e na linha dele no `README.md` da raiz. Rode depois de importar lotes e commite os arquivos alterados |
+| Atualizar o mapa do progresso | `python extrator/lotes.py estado`: regrava no `<Jogo>/ROADMAP.md` o bloco "Progresso", a linha de progresso de cada etapa e o "Mapa por arquivo" (cada arquivo de `textos/` com pendências, 🔄 parcial com % ou ⬜ não iniciado; no PGR também por tabela), e põe a % traduzida no `README.md` do jogo e na linha dele no `README.md` da raiz. Rode depois de importar lotes e commite os arquivos alterados |
 | Consultar textos (contexto, um termo, uma área) | `python extrator/lotes.py ver <prefixo ou chave> [--pendentes\|--traduzidos] [--busca REGEX]` |
 | Traduzir pendências | `lotes.py novo <qtd> <prefixo>` → grave `traducao/lotes/L####_pt.json` → `qa.py --lote L####` → `lotes.py importar L####` |
 | Corrigir o que o QA sinalizou | `python extrator/qa.py` → `lotes.py revisar <qtd> --qa <tipo>` → grave só os ids que mudam no `_pt.json` → `qa.py --lote` → `importar` |
@@ -230,7 +242,7 @@ Todo PR para a `main` passa pelo GitHub Actions (`.github/workflows/verificar-pr
 - ganhar ou perder textos, ou tiver o EN ou quem fala alterados (só o extrator do mantenedor muda isso);
 - tiver PT novo com acento trocado por `?`, mojibake ou caractere de controle.
 
-Também fica vermelho com lotes ou `qa.json` no commit e com o `STATUS.md` desatualizado. O QA do jogo roda só nos PT novos ou alterados e aparece no resumo da verificação como aviso, sem bloquear: quem revisa decide. Rode o mesmo antes de enviar, da pasta do jogo: `python ../common/verificar_pr.py` (ele regrava o `STATUS.md`; commite o que mudar).
+Também fica vermelho com lotes ou `qa.json` no commit e com o progresso do `ROADMAP.md` desatualizado. O QA do jogo roda só nos PT novos ou alterados e aparece no resumo da verificação como aviso, sem bloquear: quem revisa decide. Rode o mesmo antes de enviar, da pasta do jogo: `python ../common/verificar_pr.py` (ele regrava o `ROADMAP.md`; commite o que mudar).
 
 A `main` é protegida no GitHub: só recebe mudanças por pull request, com a verificação passando. O mantenedor (administrador do repositório) pode enviar direto, como no commit do catálogo de um release.
 
