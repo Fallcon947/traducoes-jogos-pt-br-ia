@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-09 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**86,8% traduzido**: 774.659 de 892.469 textos (117.810 pendentes). Arquivos: 1201 de 1307 completos; faltam 106 (62 🔄 parciais e 44 ⬜ não iniciados).
+**87,0% traduzido**: 776.757 de 892.469 textos (115.712 pendentes). Arquivos: 1203 de 1307 completos; faltam 104 (60 🔄 parciais e 44 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -52,7 +52,7 @@ Atualizado em 2026-12-09 por `python extrator/lotes.py estado`. O que falta, arq
 | missoes | 78,9% | 80.764 / 102.406 | 21.642 | 1 / 7 / 0 | 7 |
 | modos | 25,5% | 22.413 / 87.936 | 65.523 | 0 / 32 / 44 | 76 |
 | personagens | 84,0% | 79.270 / 94.393 | 15.123 | 3 / 7 / 0 | 7 |
-| tutoriais | 95,2% | 41.763 / 43.861 | 2.098 | 1 / 2 / 0 | 2 |
+| tutoriais | 100,0% | 43.861 / 43.861 | 0 | 3 / 0 / 0 | 0 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -230,7 +230,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 70,9% (287.549 de 405.359 textos); 117.810 pendentes em 106 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 71,5% (289.647 de 405.359 textos); 115.712 pendentes em 104 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -249,7 +249,7 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
    <!-- etapa: combate/ -->**Progresso:** 84,2% (22.542 de 26.765 textos); 4.223 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
 7. 🔄 Itens (`itens/`, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais e resumos da história. **[alto]**
    - `itens/`: <!-- etapa: itens/ -->**Progresso:** 90,8% (27.207 de 29.959 textos); 2.752 pendentes em 11 de 11 arquivo(s).<!-- /etapa -->
-   - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** 95,2% (41.763 de 43.861 textos); 2.098 pendentes em 2 de 3 arquivo(s).<!-- /etapa -->
+   - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** ✅ 100% (43.861 textos em 3 arquivo(s)).<!-- /etapa -->
    - `historia/resumos.json`: <!-- etapa: historia/resumos.json -->**Progresso:** 70,0% (4.541 de 6.487 textos); 1.946 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
 
 ## 10. Legendas dos vídeos (`textos/legendas/`) — 🔄 em andamento, [alto]
@@ -2759,35 +2759,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `exhibitionlevel.tab.bytes` | 0,0% | 5 | 5 |
-
-</details>
-
-## tutoriais
-
-95,2% traduzido · 2.098 pendentes · 2 arquivo(s) faltando (2 🔄, 0 ⬜) e 1 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `tutoriais/guide.json` | 96,1% | 1.387 | 35.936 |
-| 🔄 | `tutoriais/functional.json` | 89,6% | 711 | 6.824 |
-
-<details><summary><code>tutoriais/guide.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `guidecomplete.tab.bytes` | 0,0% | 694 | 694 |
-| ⬜ | `guidegroup.tab.bytes` | 0,0% | 693 | 693 |
-
-</details>
-
-<details><summary><code>tutoriais/functional.json</code>: 4 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `functionalinitiativecommunication.tab.bytes` | 25,9% | 361 | 487 |
-| ⬜ | `functionalopen.tab.bytes` | 0,0% | 287 | 287 |
-| 🔄 | `functionalcommunication.tab.bytes` | 54,8% | 61 | 135 |
-| ⬜ | `functionalentranceconfig.tab.bytes` | 0,0% | 2 | 2 |
 
 </details>
 <!-- mapa:fim -->
