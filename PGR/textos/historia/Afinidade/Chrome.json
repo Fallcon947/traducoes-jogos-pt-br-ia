@@ -495,7 +495,7 @@
     "118": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["Sweet Montague, be true.", "Doce Montague, seja verdade."]},
     "119": {"_tipo": "302", "Params[1]": ["By my soul I swear.", "Juro por minha alma."]},
     "120": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["Parting is such sweet sorrow... That I shall say good night till it be morrow.", "A despedida é uma doce tristeza... Que eu diga boa noite até amanhã."]},
-    "121": {"_tipo": "302", "Params[1]": ["(Steps forward) Good night.", "Boa noite."]},
+    "121": {"_tipo": "302", "Params[1]": ["(Steps forward) Good night.", "(Dá um passo à frente) Boa noite."]},
     "123": {"_quem": "", "_tipo": "301", "Params[2]": ["Chrome reaches his hand down toward 【kuroname】 from the window.", "Chrome alcança a mão para baixo, em direção a 【kuroname】 da janela."]},
     "124": {"_quem": "", "_tipo": "301", "Params[2]": ["At that moment, pink billowing smoke rises from down the stage, accompanied by the pungent smell of gunpowder and crackles from beneath the stage floor.", "Naquele momento, a fumaça rosada sobe do palco, acompanhada pelo cheiro pungente de pólvora e crepitações de baixo do chão do palco."]},
     "128": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["W-wait!", "E-espere!"]},

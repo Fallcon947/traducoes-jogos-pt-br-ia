@@ -93,7 +93,7 @@
     "385": {"_quem": "", "_tipo": "301", "Params[2]": ["A pink-haired woman watches you with a soft smile.", "Uma mulher de cabelo rosa te observa com um sorriso suave."]},
     "386": {"_tipo": "302", "Params[1]": ["I'm sorry. You are...?", "Sinto muito. Você é...?"]},
     "387": {"_quem": "", "_tipo": "301", "Params[2]": ["She seems to have been waiting for your question.", "Ela parece estar esperando sua pergunta."]},
-    "388": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["Long time no see, Gray Raven... Commandant. I'm Ishmael from the Control Court.", "Há quanto tempo, Gray Raven... Comandante. Sou Ishmael da Corte de Controle."]},
+    "388": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["Long time no see, Gray Raven... Commandant. I'm Ishmael from the Control Court.", "Há quanto tempo, Gray Raven... Comandante. Sou Ishmael, do Tribunal de Controle."]},
     "389": {"_tipo": "302", "Params[1]": ["Excuse me... Have we met before?", "Com licença... Já nos conhecemos?"], "Params[3]": ["(It's been a while?)", "Já faz um tempo?"]},
     "390": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["This is the first time \"you\" and I are meeting.", "É a primeira vez que nos encontramos."]},
     "391": {"_tipo": "302", "Params[1]": ["This is our first meeting, isn't it?", "É nosso primeiro encontro, não é?"]},

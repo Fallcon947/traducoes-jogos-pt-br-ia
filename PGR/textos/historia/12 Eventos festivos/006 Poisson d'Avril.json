@@ -78,7 +78,7 @@
     "13": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Likely. But we have a bigger problem now. I'm afraid the connection is about to be cut off.", "-Provavelmente. Mas temos um problema maior agora. Receio que a conexão esteja prestes a ser cortada."]},
     "14": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'm not sure if it's a problem on my side or yours, but I think you're safe for the time being.", "Não sei se é um problema do meu lado ou do seu, mas acho que está segura por enquanto."]},
     "15": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["After disconnecting, I'll continue my search and tell as many as possible to expand their search area.", "Depois de desconectar, continuarei minha busca e direi ao máximo para expandir sua área de busca."]},
-    "18": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["…——…Commandan——", "...------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"]},
+    "18": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["…——…Commandan——", "…——…Comandan——"]},
     "19": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant, I'll do my best to find you soon!", "Comandante, farei o meu melhor para encontrá-lo em breve!"]},
     "20": {"_quem": "System", "_tipo": "301", "Params[1]": ["System", "Sistema"], "Params[2]": ["Connection ended.", "Conexão terminada."]},
     "22": {"_quem": "System", "_tipo": "301", "Params[1]": ["System", "Sistema"], "Params[2]": ["...Searching for next target to connect...", "...Procurando o próximo alvo para se conectar..."]}
@@ -273,7 +273,7 @@
     "20": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["...And that will damage our relationship. Isn't that your true purpose?", "E isso vai prejudicar nossa relação. Não é esse o seu verdadeiro propósito?"]},
     "21": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Not entirely... But if you say so, that means my plan has at least partially worked, don't you think?", "Não inteiramente... Mas se você diz isso, significa que meu plano funcionou, não acha?"]},
     "22": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Not in the slightest.", "Nem um pouco."]},
-    "23": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Are you kidding? The commandant you are protecting right now was attacking you, a \"Corrupted\", with no mercy.", "Está brincando? O comandante que está protegendo agora estava atacando você, um \"corrupto\", sem piedade."]},
+    "23": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Are you kidding? The commandant you are protecting right now was attacking you, a \"Corrupted\", with no mercy.", "Está brincando? O comandante que você está protegendo agora estava atacando você, uma \"Corrompida\", sem piedade."]},
     "24": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["The same commandant who was hesitating during the last question.", "O mesmo comandante que estava hesitando durante a última pergunta."]},
     "25": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Are you sure such a person is worth your protection and trust?", "Tem certeza que tal pessoa vale sua proteção e confiança?"]},
     "26": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["At first, when Commandant thought I was a Corrupted and could not hear my words...", "No começo, quando Comandante pensavam que eu era um Corrompido e não podia ouvir minhas palavras..."]},

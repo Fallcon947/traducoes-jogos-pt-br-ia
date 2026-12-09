@@ -92,7 +92,7 @@
     "9": {"_quem": "Old Man", "_tipo": "301", "Params[1]": ["Old Man", "Velho"]},
     "10": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Grandpa... I promise you.", "Vovô... Eu prometo."]},
     "11": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["But I also won't leave you here.", "Mas também não vou deixá-lo aqui."]},
-    "12": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I don't care what those damned Corrupted think they are. I'll show them what the Queen of the streets can do!", "Não me importa o que aqueles malditos corruptos pensam que são. Vou mostrar-lhes o que a Rainha das ruas pode fazer!"]},
+    "12": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I don't care what those damned Corrupted think they are. I'll show them what the Queen of the streets can do!", "Não me importa o que esses malditos Corrompidos pensam que são. Vou mostrar a eles do que a Rainha das ruas é capaz!"]},
     "16": {"_quem": "Search Party", "_tipo": "301", "Params[1]": ["Search Party", "Equipe de busca"], "Params[2]": ["It's no use, the professor's already...", "Não adianta, o professor já..."]},
     "18": {"_quem": "Researcher", "_tipo": "301", "Params[1]": ["Researcher", "Pesquisador"], "Params[2]": ["The scientist who was once the pioneer of Construct Tech, my mentor.", "O cientista que foi pioneiro em Constructo Tech, meu mentor."]},
     "19": {"_quem": "Researcher", "_tipo": "301", "Params[1]": ["Researcher", "Pesquisador"], "Params[2]": ["Disappeared one day due to the overwhelming stress... Who would've thought, in a place like this...", "Desapareceu um dia devido ao estresse... Quem diria, em um lugar como este..."]},

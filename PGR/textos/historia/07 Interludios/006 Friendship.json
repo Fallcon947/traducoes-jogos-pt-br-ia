@@ -208,7 +208,7 @@
     "26": {"_quem": "Scavenger A", "_tipo": "301", "Params[1]": ["Scavenger A", "Catador A"], "Params[2]": ["W-what's happening?", "O que está acontecendo?"]},
     "27": {"_quem": "Scavenger B", "_tipo": "301", "Params[1]": ["Scavenger B", "Catador B"], "Params[2]": ["An e-earthquake?", "Um terremoto?"]},
     "34": {"_quem": "Fortress", "_tipo": "301", "Params[1]": ["Fortress", "Fortaleza"]},
-    "35": {"_quem": "Scavenger A", "_tipo": "301", "Params[1]": ["Scavenger A", "Catador A"], "Params[2]": ["A military-grade Corrupted? This big?!", "Um militar corrupto? - Deste tamanho?"]},
+    "35": {"_quem": "Scavenger A", "_tipo": "301", "Params[1]": ["Scavenger A", "Catador A"], "Params[2]": ["A military-grade Corrupted? This big?!", "Um Corrompido de nível militar? Deste tamanho?!"]},
     "36": {"_quem": "Scavenger B", "_tipo": "301", "Params[1]": ["Scavenger B", "Catador B"], "Params[2]": ["Wha-wh-why is it here?!", "Por que está aqui?"]},
     "37": {"_quem": "Scavenger A", "_tipo": "301", "Params[1]": ["Scavenger A", "Catador A"], "Params[2]": ["...From the hunting grounds... the pit... there's a hole there!", "...Das terras de caça... O poço... Tem um buraco lá!"]},
     "38": {"_quem": "Scavenger A", "_tipo": "301", "Params[1]": ["Scavenger A", "Catador A"], "Params[2]": ["Is this our... punishment...?", "É o nosso... - Castigo...?"]},

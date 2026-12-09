@@ -157,7 +157,7 @@
     "48": {"_quem": "Mark", "_tipo": "301", "Params[1]": ["Mark", "Mark"], "Params[2]": ["So that's how the device works? Wait a minute... I have one on my head...", "Então é assim que o dispositivo funciona? Espere um minuto... Tenho uma na cabeça..."]},
     "49": {"_quem": "", "_tipo": "301", "Params[2]": ["A crisp \"Pop!\" interrupts him. You can see another balloon flying up on the other side of the road.", "Um \"papai\"! Interrompe-o. Dá para ver outro balão voando do outro lado da estrada."]},
     "50": {"_quem": "", "_tipo": "301", "Params[2]": ["Since Mark is so much lighter than the wall, he quickly disappears into the air after the acceleration device kicks in.", "Como Mark é muito mais leve que a parede, ele desaparece rapidamente no ar após o dispositivo de aceleração disparar."]},
-    "51": {"_quem": "Mark", "_tipo": "301", "Params[1]": ["Mark", "Mark"], "Params[2]": ["AAAAAAAAAAAAAAAAAHHHHHHHHHH...", "AAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH..."]},
+    "51": {"_quem": "Mark", "_tipo": "301", "Params[1]": ["Mark", "Mark"], "Params[2]": ["AAAAAAAAAAAAAAAAAHHHHHHHHHH...", "AAAAAAAAAAAAAAAAAHHHHHHHHHH..."]},
     "54": {"_quem": "Mark", "_tipo": "301", "Params[1]": ["Mark", "Mark"]},
     "55": {"_quem": "Mark", "_tipo": "301", "Params[1]": ["Mark", "Mark"], "Params[2]": ["\"Range exceeded. Comms disconnected.\"", "\"Alarga ultrapassada. Comunicações desconectadas.\""]},
     "56": {"_tipo": "302", "Params[1]": ["Pequod? We have another retrieval target for you...", "Pequod? Temos outro alvo de resgate para você..."]},

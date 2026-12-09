@@ -1,7 +1,8 @@
 """QA automático do PGR (EN -> PT). Só as linhas sinalizadas voltam para revisão.
 
 O motor e as checagens comuns ficam em ../common/qa.py (as mesmas no CZN). Verificações:
-  tags        – tags, placeholders ({0}, %s, 【kuroname】) e \\n literais diferentes do EN
+  tags        – tags, placeholders ({0}, %s, 【kuroname】) e \\n literais diferentes do EN, ou, na ênfase da
+                narração (<figura>, traduzida), "<" e ">" a mais ou a menos ou com espaço novo ("< Zayin >")
   glossario   – termo do glossário no EN sem a tradução padronizada no PT
   variante    – forma errada do glossário (campo "variantes") no PT
   comandante  – "(a)", "o(a)", "/a" ou particípio/adjetivo com gênero referido ao Comandante
@@ -33,7 +34,13 @@ from lotes import JOGO  # noqa: E402
 from memoria import manter_original  # noqa: E402
 from common import qa as Q  # noqa: E402
 
-RE_TAG = re.compile(r'<[^<>]+>|\{\d+\}|%[sd]|【[^】]*】|\\n')
+# Marcas de verdade (rich text do Unity e <Icon=...>), placeholders e \n literais. "<figura>" e "<GO JOIN THEM>" na
+# narração são ênfase do texto e são traduzidos; os colchetes 【】 de textos em chinês ou japonês também.
+RE_TAG = re.compile(r'</?(?:b|i|u|s|size|color|material|quad|sprite|icon|phonetic|sup|sub|mark|align|alpha|font|voffset|'
+                    r'link|br|nobr|lowercase|uppercase|smallcaps|cspace|mspace|space|indent|line-height|pos|width|'
+                    r'margin|rotate|style|gradient)(?=[=/>]|\s+\w+=)[^<>]*>|\{\d+\}|%[sd]|【[A-Za-z_]+】|\\n', re.I)
+# Na ênfase, o PT mantém os sinais do EN: quantos "<" e ">" e nenhum espaço novo junto deles ("< Zayin >", "< < ... > >")
+RE_ESPACO = re.compile(r'<\s+[^\s<>]|[^\s<>]\s+>')
 # Comandante + (verbo de ligação) + palavra com gênero
 RE_CMD = re.compile(r'\bComandante\b(?:,\s+você)?\s+(?:\w+\s+){0,2}?(?:está|estava|esteve|parece|parecia|ficou|fica|foi|é|era|'
                     r'anda|continua|permanece|se sente|sentiu-se)\s+(?:muito\s+|tão\s+|bem\s+)?'
@@ -46,7 +53,9 @@ _G = None
 
 def _tags(s):
     # o valor de <phonetic=...> é traduzido de propósito: compara só o nome da tag
-    return collections.Counter(re.sub(r'^<phonetic=.*', '<phonetic>', t.lower()) for t in RE_TAG.findall(s))
+    c = collections.Counter(re.sub(r'^<phonetic=.*', '<phonetic>', t.lower()) for t in RE_TAG.findall(s))
+    c.update({'#<': s.count('<'), '#>': s.count('>'), '#espaço': len(RE_ESPACO.findall(s))})
+    return c
 
 
 def verificar(en, pt, x=None):
