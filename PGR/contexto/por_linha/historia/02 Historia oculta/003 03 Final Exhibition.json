@@ -1,0 +1,29 @@
+{
+ "movieyc00302ba": {
+  "6": {"Params[2]": "Vou ter que desativá-la, para não incomodar a Srta. Luna."}
+ },
+ "movieyc00303ba": {
+  "5": {"Params[2]": "A Srta. Luna está seguindo a Gray Raven de perto. Logo chegará aí."},
+  "6": {"Params[2]": "Se você recebê-los com tudo nesse estado, a Srta. Luna vai ficar muito decepcionada."},
+  "10": {"Params[2]": "Ah, você me pegou..."},
+  "17": {"Params[2]": "Ah, aquele... Além de não ter nervos, não tem nem senso de humor..."}
+ },
+ "movieyc00304ba": {
+  "4": {"Params[1]": "Líder dos Constructos", "Params[2]": "Os rastros dos Ascendentes chegam até aqui!"},
+  "7": {"Params[2]": "Líder, tem certeza de que podemos avançar tanto?"},
+  "8": {"Params[1]": "Líder dos Constructos", "Params[2]": "Esta é a nossa missão. Se não conseguirmos informações, nossas forças, que já são poucas, não poderão ser mobilizadas com eficácia."},
+  "9": {"Params[1]": "Líder dos Constructos", "Params[2]": "Se houver algum perigo, serei o último a fazer o recall da consciência e vou manter todos vocês em segurança!"},
+  "10": {"Params[2]": "Entendido, Líder!"}
+ },
+ "movieyc00306ba": {
+  "4": {"Params[2]": "Ora, ora, enfim cheguei."},
+  "5": {"Params[1]": "Mordomo da propriedade", "Params[2]": "O estrago que você causou no caminho até aqui... é uma mancha nesta propriedade..."},
+  "6": {"Params[1]": "Mordomo da propriedade"},
+  "7": {"Params[2]": "Sr. Mordomo, se acha isso tão imperdoável, por que não apareceu antes para me impedir?"},
+  "8": {"Params[1]": "Mordomo da propriedade"},
+  "10": {"Params[2]": "Proteger a si mesmo: essa é a última ordem do seu mestre, não é?"},
+  "11": {"Params[1]": "Mordomo da propriedade"},
+  "13": {"Params[2]": "Os humanos são simples até certo ponto. Que tédio."},
+  "14": {"Params[2]": "Apareça. Deixe-me testar sua fibra. Talvez ainda me seja útil."}
+ }
+}

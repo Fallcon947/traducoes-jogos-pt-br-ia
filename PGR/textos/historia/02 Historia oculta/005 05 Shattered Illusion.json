@@ -3,66 +3,66 @@
     "_nome": "Destination",
     "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Liv, we're here.", "Liv, estamos aqui."]},
     "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["This is...", "Isto é..."]},
-    "10": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["This is a M.I.N.D. testing site from the old world. We'll have to reach the core area of this building.", "Este é um local de teste M.I.N.D. do velho mundo. Teremos que chegar à área central deste prédio."]},
+    "10": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["This is a M.I.N.D. testing site from the old world. We'll have to reach the core area of this building.", "Este é um local de testes de M.I.N.D. do velho mundo. Precisamos chegar à área central deste prédio."]},
     "11": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["I'll deal with the enemies nearby. Meanwhile, you only have to protect yourself.", "Eu cuido dos inimigos por perto. Enquanto isso, você só precisa se proteger."]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00502ba.tab.bytes": {
     "_nome": "Tracing",
-    "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["In a survey mission, a few Forsaken squads wandered in here by accident.", "Em uma missão de pesquisa, alguns esquadrões abandonados vieram aqui por acidente."]},
-    "5": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["And their consciousness ended up being imprisoned by the Corrupted.", "E sua consciência acabou sendo aprisionada pelos Corrompidos."]},
-    "8": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["The more we send here, the more we lose...", "Quanto mais enviamos aqui, mais perdemos..."]},
-    "9": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["Because our M.I.N.D. technology is extremely outdated...", "Porque nossa tecnologia M.I.N.D. é extremamente antiquada..."]},
-    "12": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["That's why you need me...", "Por isso precisa de mim..."]},
+    "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["In a survey mission, a few Forsaken squads wandered in here by accident.", "Numa missão de reconhecimento, alguns esquadrões dos Abandonados entraram aqui por acidente."]},
+    "5": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["And their consciousness ended up being imprisoned by the Corrupted.", "E a consciência deles acabou aprisionada pelos Corrompidos."]},
+    "8": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["The more we send here, the more we lose...", "Quanto mais enviamos aqui, mais perdemos..."]},
+    "9": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["Because our M.I.N.D. technology is extremely outdated...", "Porque a nossa tecnologia de M.I.N.D. é antiquada demais..."]},
+    "12": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["That's why you need me...", "Por isso vocês precisam de mim..."]},
     "15": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Correct.", "Correto."]},
-    "18": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["So... what do you want me to do next?", "Então... O que quer que eu faça agora?"]}
+    "18": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["So... what do you want me to do next?", "Então... o que querem que eu faça agora?"]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00503ba.tab.bytes": {
     "_nome": "Split Road",
-    "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["You're doing very well... Thank you, Liv, most of the consciousnesses of our comrades are saved.", "Você está indo muito bem... Obrigado, Liv, a maioria das consciências de nossos camaradas são salvas."]},
+    "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["You're doing very well... Thank you, Liv, most of the consciousnesses of our comrades are saved.", "Você está indo muito bem... Obrigado, Liv. A maior parte da consciência dos nossos companheiros foi salva."]},
     "5": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Just a little more and...", "Só um pouco mais e..."]},
-    "8": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["The central container's activity is rising!", "A atividade do contêiner central está aumentando!"]},
-    "9": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["It's creating another consciousness of Miss Liv!", "Está criando outra consciência da Srta. Liv!"]}
+    "8": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["The central container's activity is rising!", "A atividade do contêiner central está aumentando!"]},
+    "9": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["It's creating another consciousness of Miss Liv!", "Está criando outra consciência da Liv!"]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00504ba.tab.bytes": {
     "_nome": "Brawling",
-    "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Liv, hold on! We'll... find a way to...", "Liv, espere! Nós vamos... encontrar um jeito de..."]},
-    "5": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Before that, you mustn't allow yourself to be captured by that pseudo-consciousness. Or else, you'll be taken and imprisoned.", "Antes disso, não deve permitir que seja capturado por essa pseudoconsciência. Ou então, você será levado e preso."]},
-    "6": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["And it will usurp your M.I.N.D.", "E vai usurpar suas M.I.N.D."]},
+    "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Liv, hold on! We'll... find a way to...", "Liv, aguente firme! Nós vamos... dar um jeito de..."]},
+    "5": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Before that, you mustn't allow yourself to be captured by that pseudo-consciousness. Or else, you'll be taken and imprisoned.", "Até lá, não deixe que essa pseudoconsciência capture você. Senão, vai ser levada e aprisionada."]},
+    "6": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["And it will usurp your M.I.N.D.", "E ela vai usurpar a sua M.I.N.D."]},
     "9": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Okay... I'll try holding on longer...", "Certo... Vou tentar aguentar mais tempo..."]},
     "12": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Damn it!", "Droga!"]},
-    "15": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"]}
+    "15": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00505ba.tab.bytes": {
     "_nome": "Lost",
-    "4": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["According to the data report, Miss Liv has already left her M.I.N.D.", "De acordo com o relatório de dados, a Srta. Liv já deixou M.I.N.D."]},
-    "5": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["How can we make her come back?", "Como podemos fazê-la voltar?"]},
-    "8": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Only if she could find her way back to her M.I.N.D...", "Só se ela pudesse encontrar o caminho de volta para suas M.I.N.D..."]},
-    "9": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Liv helped us.", "Liv nos ajudaram."]},
-    "10": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Now there's only us to help her navigate back to her M.I.N.D. We cannot allow any mistakes.", "Agora só há nós para ajudá-la a navegar de volta para suas M.I.N.D. Não podemos permitir erros."]},
-    "13": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["Roger that!", "Muito bem!"]}
+    "4": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["According to the data report, Miss Liv has already left her M.I.N.D.", "Segundo o relatório de dados, a Liv já saiu da própria M.I.N.D."]},
+    "5": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["How can we make her come back?", "Como podemos fazê-la voltar?"]},
+    "8": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Only if she could find her way back to her M.I.N.D...", "Só se ela conseguisse achar o caminho de volta para a própria M.I.N.D..."]},
+    "9": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Liv helped us.", "A Liv nos ajudou."]},
+    "10": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Now there's only us to help her navigate back to her M.I.N.D. We cannot allow any mistakes.", "Agora só nós podemos guiá-la de volta para a M.I.N.D. dela. Não podemos errar."]},
+    "13": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["Roger that!", "Entendido!"]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00506ba.tab.bytes": {
     "_nome": "Swallowed",
-    "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Liv, you're nearing your goal!", "Liv, você está chegando ao seu objetivo!"]},
-    "5": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Just pass through another M.I.N.D.", "Apenas passe por mais M.I.N.D."]},
+    "4": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Liv, you're nearing your goal!", "Liv, você está quase lá!"]},
+    "5": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Just pass through another M.I.N.D.", "Só falta passar por mais uma M.I.N.D."]},
     "8": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Understood.", "Entendido."]},
-    "11": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["Watanabe! The reaction before... It's appearing again!", "Watanabe! A reação antes... Está aparecendo de novo!"]},
-    "12": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["It's the pseudo-consciousness of Miss Liv!", "É a pseudo-consciência da Srta. Liv!"]},
+    "11": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["Watanabe! The reaction before... It's appearing again!", "Watanabe! Aquela reação de antes... está aparecendo de novo!"]},
+    "12": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["It's the pseudo-consciousness of Miss Liv!", "É a pseudoconsciência da Liv!"]},
     "15": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["It's blocking Liv's path...", "Está bloqueando o caminho de Liv..."]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00506ea.tab.bytes": {
     "_nome": "Swallowed",
-    "4": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Ha... ha... finally...", "Ha... Ha... Finalmente..."]},
-    "7": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["The entrance to the M.I.N.D. is open.", "A entrada para a M.I.N.D. está aberta."]},
-    "10": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Liv, get through there, quickly!", "Liv, passar por lá, rápido!"]},
+    "4": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Ha... ha... finally...", "Ha... ha... finalmente..."]},
+    "7": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["The entrance to the M.I.N.D. is open.", "A entrada para a M.I.N.D. está aberta."]},
+    "10": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Liv, get through there, quickly!", "Liv, passe por ali, rápido!"]},
     "13": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Okay!", "Ok!"]},
     "14": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Ah!", "Ah!"]},
-    "17": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["What? It appeared again?", "O quê? Apareceu de novo?"]},
-    "18": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["The pseudo-consciousness of Liv reforms itself, and attempts to close off the M.I.N.D. entrance...!", "A pseudoconsciência de Liv reformas em si, e tenta fechar a entrada M.I.N.D....!"]},
-    "21": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Use all your Inver-Devices and computing power! Keep the entrance open!", "Use todos os seus Dispositivos Inver e poder de computação! Mantenha a entrada aberta!"]},
-    "24": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["Roger!", "Rogério!"]},
+    "17": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["What? It appeared again?", "O quê? Apareceu de novo?"]},
+    "18": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["The pseudo-consciousness of Liv reforms itself, and attempts to close off the M.I.N.D. entrance...!", "A pseudoconsciência da Liv se refaz e tenta fechar a entrada da M.I.N.D....!"]},
+    "21": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Use all your Inver-Devices and computing power! Keep the entrance open!", "Usem todos os Dispositivos Inver e todo o poder de processamento! Mantenham a entrada aberta!"]},
+    "24": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["Roger!", "Entendido!"]},
     "29": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Ah!", "Ah!"]},
-    "32": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado abandonado"], "Params[2]": ["No... we failed... Miss Liv's...", "Não... Nós falhamos... Miss Liv..."]},
+    "32": {"_quem": "Forsaken Soldier", "_tipo": "301", "Params[1]": ["Forsaken Soldier", "Soldado dos Abandonados"], "Params[2]": ["No... we failed... Miss Liv's...", "Não... falhamos... A Liv..."]},
     "35": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Darn it!", "Droga!"]}
   }
 }

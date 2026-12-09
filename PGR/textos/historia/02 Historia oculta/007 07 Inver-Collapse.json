@@ -1,85 +1,85 @@
 {
   "assets/temp/bytes/client/movie/movies/movieyc00701ba.tab.bytes": {
     "_nome": "Recurrence",
-    "4": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["This is Rohacchi's memory data I copied from the ruins. Now rendering it into visual data for replay.", "São os dados de memória de Rohacchi que copiei das ruínas. Agora, tornando-o em dados visuais para repetição."]},
+    "4": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["This is Rohacchi's memory data I copied from the ruins. Now rendering it into visual data for replay.", "São os dados de memória de Rohacchi que copiei nas ruínas. Estou convertendo tudo em dados visuais para reproduzir."]},
     "5": {"_tipo": "302", "Params[1]": ["It was a bit reluctant at the time...", "Estava um pouco relutante na época..."]},
-    "6": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Yes. Which is why I've been extra careful to not cause any harm to it.", "Sim. Por isso tenho cuidado para não causar nenhum dano a ele."]},
-    "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["According to what Rohacchi said, their model type was sent into the ruins a long time ago to search for buried treasure.", "De acordo com o que Rohacchi disse, seu modelo foi enviado para as ruínas há muito tempo atrás para procurar por tesouros enterrados."]},
-    "8": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["And what we saw proved that, indeed, those rumors weren't lies. There really is something buried beneath the ruins.", "E o que vimos provou que, de fato, esses rumores não eram mentiras. Há algo enterrado sob as ruínas."]},
-    "9": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Simulation complete. Playing the video now, Commandant.", "Simulação completa. Tocando o vídeo agora, Comandante."]}
+    "6": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Yes. Which is why I've been extra careful to not cause any harm to it.", "Sim. Por isso tomei um cuidado extra para não causar nenhum dano a ele."]},
+    "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["According to what Rohacchi said, their model type was sent into the ruins a long time ago to search for buried treasure.", "Segundo Rohacchi, o modelo dele foi enviado às ruínas há muito tempo para procurar um tesouro enterrado."]},
+    "8": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["And what we saw proved that, indeed, those rumors weren't lies. There really is something buried beneath the ruins.", "E o que vimos provou que esses boatos não eram mentira. Existe mesmo algo enterrado sob as ruínas."]},
+    "9": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Simulation complete. Playing the video now, Commandant.", "Simulação concluída. Vou reproduzir o vídeo agora, Comandante."]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00702ba.tab.bytes": {
     "_nome": "Defense",
-    "5": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Shiny. Commotion. Investigate.", "Brilhante. - Comoção. Investigar."]},
-    "6": {"_quem": "???", "_tipo": "301", "Params[2]": ["Efficiency requires improvement. The digging speed isn't enough.", "Eficiência requer melhoria. A velocidade de escavação não é suficiente."]},
-    "7": {"_quem": "???", "_tipo": "301", "Params[2]": ["We bear the wishes of our master.", "Nós suportamos os desejos de nosso mestre."]},
-    "8": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["They. Are. Destroying.", "Eles. - São. Destruindo."]},
+    "5": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Shiny. Commotion. Investigate.", "Brilho. Agitação. Investigar."]},
+    "6": {"_quem": "???", "_tipo": "301", "Params[2]": ["Efficiency requires improvement. The digging speed isn't enough.", "A eficiência precisa melhorar. A velocidade da escavação não é suficiente."]},
+    "7": {"_quem": "???", "_tipo": "301", "Params[2]": ["We bear the wishes of our master.", "Carregamos os desejos do nosso mestre."]},
+    "8": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["They. Are. Destroying.", "Eles. Estão. Destruindo."]},
     "9": {"_quem": "???", "_tipo": "301", "Params[2]": ["A peeping rat?", "Um rato espiando?"]},
-    "10": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Found. Out.", "Encontrado. Fora."]},
-    "11": {"_quem": "???", "_tipo": "301", "Params[2]": ["A machine not connected to the Ascension-Network? Good, we need more workforce.", "Uma máquina não conectada aos Rede de Ascensão? Bom, precisamos de mais força de trabalho."]},
+    "10": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Found. Out.", "Fui. Descoberto."]},
+    "11": {"_quem": "???", "_tipo": "301", "Params[2]": ["A machine not connected to the Ascension-Network? Good, we need more workforce.", "Uma máquina que não está conectada à Rede de Ascensão? Ótimo, precisamos de mais mão de obra."]},
     "12": {"_quem": "???", "_tipo": "301", "Params[2]": ["I'll ask the master for permission to grant you Ascnet access.", "Pedirei permissão ao mestre para lhe conceder acesso à Ascnet."]},
-    "13": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Never. I. Have. Sagemachina. Guidance.", "Nunca. Eu. - Sim. Sagemachina. Orientação."]},
+    "13": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Never. I. Have. Sagemachina. Guidance.", "Nunca. Eu. Tenho. Orientação. Sagemachina."]},
     "14": {"_quem": "???", "_tipo": "301", "Params[2]": ["You don't have a choice in the matter.", "Você não tem escolha."]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00702ea.tab.bytes": {
     "_nome": "Defense",
-    "4": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Very. Strong. Cannot. Win.", "Muito. Forte. Não posso. Vencer."]},
-    "5": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Run. Inside. Cannot. Be. Caught.", "Corra. Lá dentro. Não posso. Seja. Peguei."]},
+    "4": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Very. Strong. Cannot. Win.", "Muito. Forte. Não. Posso. Vencer."]},
+    "5": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Run. Inside. Cannot. Be. Caught.", "Correr. Para dentro. Não. Posso. Ser. Pego."]},
     "6": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["But. Running.", "Mas. Correndo."]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00703ba.tab.bytes": {
     "_nome": "Kindred",
-    "4": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Other. Similar. Ones. Nearby.", "Outro. - Similar. - Um. Perto."]},
-    "5": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["You. Are. Me?", "Você. - São. Eu?"]},
-    "6": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Remembered. Were. Looking. For. Treasure.", "Lembrado. - Eram. Olhando. Por. Tesouro."]},
-    "7": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Ignored. Me.", "Ignorado. Meu."]},
-    "8": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Go. Close. And. Look.", "Vá. Quase. E aí? Olhe."]}
+    "4": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Other. Similar. Ones. Nearby.", "Outros. Iguais. A mim. Perto."]},
+    "5": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["You. Are. Me?", "Vocês. São. Eu?"]},
+    "6": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Remembered. Were. Looking. For. Treasure.", "Lembrei. Estavam. Procurando. Tesouro."]},
+    "7": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Ignored. Me.", "Me. Ignoraram."]},
+    "8": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Go. Close. And. Look.", "Chegar. Perto. E. Olhar."]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00703ea.tab.bytes": {
     "_nome": "Kindred",
-    "4": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Angry. Companions. Not. Friendly.", "Zangado. Companheiros. Não. Amigável."]},
-    "5": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["So. Retaliate. Shoot. Head.", "Então. Retalize. Droga. Cabeça."]},
-    "6": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Someone. Else. Maybe. I. Once. More.", "Alguém. -Outro. Talvez. Eu. Uma vez. Mais."]}
+    "4": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Angry. Companions. Not. Friendly.", "Bravos. Companheiros. Nada. Amigáveis."]},
+    "5": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["So. Retaliate. Shoot. Head.", "Então. Revidar. Atirar. Cabeça."]},
+    "6": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Someone. Else. Maybe. I. Once. More.", "Outro. Alguém. Talvez. Eu. Mais. Uma. Vez."]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00704ba.tab.bytes": {
     "_nome": "Friends",
-    "5": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Ah, Nanami's all spent! I'm done playing!", "Nanami é tudo gasto! Cansei de jogar!"]},
-    "6": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["You. No. Fight. I. No. Fight.", "Você. Não, briga. Eu. Não, briga."]},
-    "8": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Ehehe, I've been checking you out from the side. You seem different from the others, so I've been curious.", "Ehehe, eu estive te olhando de lado. Você parece diferente dos outros, então eu tenho sido curioso."]},
+    "5": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Ah, Nanami's all spent! I'm done playing!", "Ah, a Nanami está esgotada! Cansei de brincar!"]},
+    "6": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["You. No. Fight. I. No. Fight.", "Você. Não. Luta. Eu. Não. Luto."]},
+    "8": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Ehehe, I've been checking you out from the side. You seem different from the others, so I've been curious.", "Ehehe, fiquei te observando de canto. Você parece diferente dos outros, então fiquei curiosa."]},
     "10": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["What's your name?", "Qual é o seu nome?"]},
-    "12": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Name. I. Name. Do. Not. Know.", "Nome. Eu. Nome. Faça. Não. Saber."]},
-    "13": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["You don't know your name? Lemme see, you have some numbers on your body, IX-68...", "Não sabe o seu nome? Deixe-me ver, você tem alguns números em seu corpo, IX-68..."]},
-    "14": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Then Nanami will call you Rohacchi, fits just around Nanami!", "Então Nanami vai chamá-lo Rohacchi, cabe apenas cerca de Nanami!"]},
-    "15": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Roha. Chi. Nana. Mi?", "Roha. Chi. Vovó. Mi?"]},
-    "17": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["It's Rohacchi! It means six, eight and \"dachi\"—friend!", "É Rohacchi! Significa seis, oito e \"dachi\" - amigo!"]},
+    "12": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Name. I. Name. Do. Not. Know.", "Nome. Eu. Nome. Não. Sei."]},
+    "13": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["You don't know your name? Lemme see, you have some numbers on your body, IX-68...", "Não sabe o seu nome? Deixa eu ver, você tem uns números no corpo, IX-68..."]},
+    "14": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Then Nanami will call you Rohacchi, fits just around Nanami!", "Então a Nanami vai te chamar de Rohacchi, combina direitinho com a Nanami!"]},
+    "15": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Roha. Chi. Nana. Mi?", "Roha. Chi. Nana. Mi?"]},
+    "17": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["It's Rohacchi! It means six, eight and \"dachi\"—friend!", "É Rohacchi! Quer dizer seis, oito e \"dachi\"... amigo!"]},
     "18": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Friend?", "Amigo?"]},
-    "19": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Rohacchi and Nanami are best friends now!", "Rohacchi e Nanami são melhores amigos agora!"]},
-    "20": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Friends. Companion. I. Like.", "Amigos. Companheiro. Eu. Como."]},
-    "22": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["What are you doing here on yourself, Rohacchi?", "O que está fazendo aqui, Rohacchi?"]},
-    "23": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["I. Find. Treasure. Mural. Sagemachina. Guidance.", "Eu. Encontre. Tesouro. Mural. Sagemachina. Orientação."]},
-    "24": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["You're finding something? Then Nanami will help you find it!", "Está encontrando algo? Então Nanami vão ajudá-lo a encontrá-lo!"]},
-    "25": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Bad. Guys. Up. There. Nanami. Might. Hurt.", "Ruim. Pessoal. Levante-se. Pronto. Nanami. Talvez. Doeu."]},
-    "26": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Bad guys? Then just yeet them all to space!", "Caras maus? Então, apenas os leve para o espaço!"]},
-    "27": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Yeet?", "Já?"]},
-    "29": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["That means to send them all to infinity and beyond.", "Isso significa mandá-los para o infinito e além."]},
+    "19": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Rohacchi and Nanami are best friends now!", "Agora Rohacchi e Nanami são melhores amigos!"]},
+    "20": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Friends. Companion. I. Like.", "Amigos. Companheiro. Eu. Gosto."]},
+    "22": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["What are you doing here on yourself, Rohacchi?", "O que você está fazendo aqui sozinho, Rohacchi?"]},
+    "23": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["I. Find. Treasure. Mural. Sagemachina. Guidance.", "Eu. Procuro. Tesouro. Mural. Orientação. Sagemachina."]},
+    "24": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["You're finding something? Then Nanami will help you find it!", "Está procurando alguma coisa? Então a Nanami vai te ajudar a achar!"]},
+    "25": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Bad. Guys. Up. There. Nanami. Might. Hurt.", "Caras. Maus. Lá. Em cima. Nanami. Pode. Se machucar."]},
+    "26": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Bad guys? Then just yeet them all to space!", "Caras maus? Então é só mandar todos eles pro espaço!"]},
+    "27": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Yeet?", "Espaço?"]},
+    "29": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["That means to send them all to infinity and beyond.", "Quer dizer mandar todos eles para o infinito e além."]},
     "31": {"_quem": "Rohacchi", "_tipo": "301", "Params[2]": ["Infinity. Nice.", "Infinito. Ótimo."]},
-    "33": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Let's go let's go. Nanami can't wait to see the treasure!", "Vamos. Nanami mal posso esperar para ver o tesouro!"]}
+    "33": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Let's go let's go. Nanami can't wait to see the treasure!", "Vamos, vamos. A Nanami mal pode esperar para ver o tesouro!"]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00705ba.tab.bytes": {
     "_nome": "Treasure Hunt",
     "4": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Looks like Rohacchi's awakening has something to do with that mysterious mural.", "Parece que o despertar de Rohacchi tem algo a ver com aquele mural misterioso."]},
     "5": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["They mentioned the term \"Sagemachina\" several times.", "Mencionaram o termo \"Sagemachina\" várias vezes."]},
-    "6": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["If only we could find and research that actual mural.", "Se pudéssemos encontrar e pesquisar esse mural de verdade."]},
+    "6": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["If only we could find and research that actual mural.", "Se ao menos pudéssemos encontrar e estudar esse mural de verdade."]},
     "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I'll continue the analysis, maybe we can find some important information.", "Vou continuar a análise, talvez possamos encontrar algumas informações importantes."]},
-    "8": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Commandant, I'll count on you to keep an eye out.", "Comandante, contarei com você para ficar de olho."]}
+    "8": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Commandant, I'll count on you to keep an eye out.", "Comandante, conto com você para ficar de olho."]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00706ba.tab.bytes": {
     "_nome": "Fantasy",
-    "4": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["In the end, we couldn't find any relevant information about the murals.", "No final, não conseguimos encontrar nenhuma informação relevante sobre os murais."]},
-    "5": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It's a bit of a let-off, but at least we found a sizable amount of useful information.", "É um pouco de uma desistência, mas pelo menos encontramos uma quantidade considerável de informações úteis."]},
-    "6": {"_tipo": "302", "Params[1]": ["I'm sure it will.", "Tenho certeza que sim."]},
-    "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["This deciphered data will be uploaded and shared. Other squads might find the battle data inside useful.", "Esses dados decifrados serão enviados e compartilhados. Outros esquadrões podem achar os dados de batalha úteis."]},
+    "4": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["In the end, we couldn't find any relevant information about the murals.", "No fim, não encontramos nenhuma informação relevante sobre os murais."]},
+    "5": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It's a bit of a let-off, but at least we found a sizable amount of useful information.", "É um pouco decepcionante, mas pelo menos encontramos uma boa quantidade de informações úteis."]},
+    "6": {"_tipo": "302", "Params[1]": ["I'm sure it will.", "Tenho certeza de que vão."]},
+    "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["This deciphered data will be uploaded and shared. Other squads might find the battle data inside useful.", "Estes dados decifrados serão enviados e compartilhados. Os dados de batalha que eles contêm podem ser úteis para outros esquadrões."]},
     "9": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I hope this helps.", "Espero que isso ajude."]},
-    "10": {"_tipo": "302", "Params[1]": ["Will do!", "Vou servir!"]}
+    "10": {"_tipo": "302", "Params[1]": ["Will do!", "Pode deixar!"]}
   }
 }

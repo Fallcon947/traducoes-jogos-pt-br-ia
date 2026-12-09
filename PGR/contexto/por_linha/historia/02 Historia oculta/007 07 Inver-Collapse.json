@@ -1,0 +1,66 @@
+{
+ "movieyc00701ba": {
+  "4": {"Params[2]": "São os dados de memória de Rohacchi que copiei nas ruínas. Estou convertendo tudo em dados visuais para reproduzir."},
+  "6": {"Params[2]": "Sim. Por isso tomei um cuidado extra para não causar nenhum dano a ele."},
+  "7": {"Params[2]": "Segundo Rohacchi, o modelo dele foi enviado às ruínas há muito tempo para procurar um tesouro enterrado."},
+  "8": {"Params[2]": "E o que vimos provou que esses boatos não eram mentira. Existe mesmo algo enterrado sob as ruínas."},
+  "9": {"Params[2]": "Simulação concluída. Vou reproduzir o vídeo agora, Comandante."}
+ },
+ "movieyc00702ba": {
+  "5": {"Params[2]": "Brilho. Agitação. Investigar."},
+  "6": {"Params[2]": "A eficiência precisa melhorar. A velocidade da escavação não é suficiente."},
+  "7": {"Params[2]": "Carregamos os desejos do nosso mestre."},
+  "8": {"Params[2]": "Eles. Estão. Destruindo."},
+  "10": {"Params[2]": "Fui. Descoberto."},
+  "11": {"Params[2]": "Uma máquina que não está conectada à Rede de Ascensão? Ótimo, precisamos de mais mão de obra."},
+  "13": {"Params[2]": "Nunca. Eu. Tenho. Orientação. Sagemachina."}
+ },
+ "movieyc00702ea": {
+  "4": {"Params[2]": "Muito. Forte. Não. Posso. Vencer."},
+  "5": {"Params[2]": "Correr. Para dentro. Não. Posso. Ser. Pego."},
+  "6": {"Params[2]": "Mas. Correndo."}
+ },
+ "movieyc00703ba": {
+  "4": {"Params[2]": "Outros. Iguais. A mim. Perto."},
+  "5": {"Params[2]": "Vocês. São. Eu?"},
+  "6": {"Params[2]": "Lembrei. Estavam. Procurando. Tesouro."},
+  "7": {"Params[2]": "Me. Ignoraram."},
+  "8": {"Params[2]": "Chegar. Perto. E. Olhar."}
+ },
+ "movieyc00703ea": {
+  "4": {"Params[2]": "Bravos. Companheiros. Nada. Amigáveis."},
+  "5": {"Params[2]": "Então. Revidar. Atirar. Cabeça."},
+  "6": {"Params[2]": "Outro. Alguém. Talvez. Eu. Mais. Uma. Vez."}
+ },
+ "movieyc00704ba": {
+  "5": {"Params[2]": "Ah, a Nanami está esgotada! Cansei de brincar!"},
+  "6": {"Params[2]": "Você. Não. Luta. Eu. Não. Luto."},
+  "8": {"Params[2]": "Ehehe, fiquei te observando de canto. Você parece diferente dos outros, então fiquei curiosa."},
+  "12": {"Params[2]": "Nome. Eu. Nome. Não. Sei."},
+  "13": {"Params[2]": "Não sabe o seu nome? Deixa eu ver, você tem uns números no corpo, IX-68..."},
+  "14": {"Params[2]": "Então a Nanami vai te chamar de Rohacchi, combina direitinho com a Nanami!"},
+  "15": {"Params[2]": "Roha. Chi. Nana. Mi?"},
+  "17": {"Params[2]": "É Rohacchi! Quer dizer seis, oito e \"dachi\"... amigo!"},
+  "19": {"Params[2]": "Agora Rohacchi e Nanami são melhores amigos!"},
+  "20": {"Params[2]": "Amigos. Companheiro. Eu. Gosto."},
+  "22": {"Params[2]": "O que você está fazendo aqui sozinho, Rohacchi?"},
+  "23": {"Params[2]": "Eu. Procuro. Tesouro. Mural. Orientação. Sagemachina."},
+  "24": {"Params[2]": "Está procurando alguma coisa? Então a Nanami vai te ajudar a achar!"},
+  "25": {"Params[2]": "Caras. Maus. Lá. Em cima. Nanami. Pode. Se machucar."},
+  "26": {"Params[2]": "Caras maus? Então é só mandar todos eles pro espaço!"},
+  "27": {"Params[2]": "Espaço?"},
+  "29": {"Params[2]": "Quer dizer mandar todos eles para o infinito e além."},
+  "33": {"Params[2]": "Vamos, vamos. A Nanami mal pode esperar para ver o tesouro!"}
+ },
+ "movieyc00705ba": {
+  "6": {"Params[2]": "Se ao menos pudéssemos encontrar e estudar esse mural de verdade."},
+  "8": {"Params[2]": "Comandante, conto com você para ficar de olho."}
+ },
+ "movieyc00706ba": {
+  "4": {"Params[2]": "No fim, não encontramos nenhuma informação relevante sobre os murais."},
+  "5": {"Params[2]": "É um pouco decepcionante, mas pelo menos encontramos uma boa quantidade de informações úteis."},
+  "6": {"Params[1]": "Tenho certeza de que vão."},
+  "7": {"Params[2]": "Estes dados decifrados serão enviados e compartilhados. Os dados de batalha que eles contêm podem ser úteis para outros esquadrões."},
+  "10": {"Params[1]": "Pode deixar!"}
+ }
+}
