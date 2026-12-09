@@ -252,6 +252,18 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
    - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** 95,2% (41.763 de 43.861 textos); 2.098 pendentes em 2 de 3 arquivo(s).<!-- /etapa -->
    - `historia/resumos.json`: <!-- etapa: historia/resumos.json -->**Progresso:** 70,0% (4.541 de 6.487 textos); 1.946 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
 
+## 10. Legendas dos vídeos (`textos/legendas/`) — 🔄 em andamento, [alto]
+
+97 dos 485 vídeos da `VideoConfig` têm legenda em PT (83 desde a v1.0; 14 vindas do PGR Localizer, do colaborador DridTy, na issue #18). As legendas ficam fora dos lotes e da % do progresso; o formato e o `Id` certo estão em "Vídeos e legendas" no `AGENTS.md`.
+
+O jogo não tem o texto das falas dos vídeos: uma legenda nova exige **transcrever o áudio** (ou o inglês gravado na imagem) com os tempos, traduzir e conferir no jogo. Por isso é trabalho de quem joga, não dos lotes. A auditoria de dezembro de 2026 (títulos da `VideoConfig`, sem assistir aos vídeos) separou os 388 vídeos sem legenda: a maioria é de habilidades, finalizações, telas de login e abertura de fases, em geral sem fala. Os candidatos com mais chance de ter fala, para conferir primeiro:
+
+- História e CGs de versão: `10065` e `10066` (Bambinata), `10071` (Lee: Hyperreal), `10072` (3º aniversário, Ayla), `10076` (Alpha: Crimson Weave, batalha entre as Lucias), `10082` (No. 21: Feral), `10104` (BLACK★ROCK SHOOTER), `10117` (Qu), `10128` (Luna), `10135` e `10136` (Hanying, fases 4 e 5), `10191` (Bianca: Light and Shadow), `10195` e `10196` (Liv divina, transições do chefe), `1017301` (Lilith, entrada do chefe).
+- PVs e telas: `20004` (PV do roguelike 5), `20009` (PV da Árvore da Vida, v4.5), `20011` (PV do roguelike 6), `10153` e `1015301` (CG do banner da Alpha), `31000` (Relink), `10020` (fase da Vera no evento de verão).
+- Mundo aberto (`bigworldvideoconfig`, 14 vídeos) e concerto (`concertvideoconfig`, 1).
+
+Para cada vídeo com fala: gravar `textos/legendas/<Id>.tsv`, pôr no `traducao/indice.json`, rodar `qa.py legendas`, testar no jogo e, com o vídeo conferido, tirar o `Id` da lista acima.
+
 ---
 
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->

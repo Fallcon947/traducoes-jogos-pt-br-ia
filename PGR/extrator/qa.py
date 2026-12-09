@@ -14,6 +14,9 @@ O motor e as checagens comuns ficam em ../common/qa.py (as mesmas no CZN). Verif
   mojibake    – UTF-8 lido como Latin-1 ("Ã©") ou U+FFFD; controle: caractere de controle que o EN não tem
   misto       – palavras do inglês no meio do PT ("the", "will"... fora de nomes): retraduza a frase inteira
   marcas      – a mesma tag de abertura repetida em sequência
+  legenda     – TSV de textos/legendas/ fora do formato (cabeçalho e id da VideoConfig, colunas, tempos em ordem e
+                sem sobreposição, CRLF/BOM), com texto corrompido ou variante do glossário, ou fora do indice.json
+                (só na verificação completa ou com o prefixo "legendas")
 Para corrigir o que foi sinalizado: python extrator/lotes.py revisar <qtd> --qa <tipo>.
 
 Uso:
@@ -24,6 +27,7 @@ Grava traducao/qa.json ({tipo: [{arq, chave, linha, col, en, pt, quem, problema}
 Imprime só as contagens; os detalhes vão para o arquivo.
 """
 import collections
+import json
 import os
 import re
 import sys
@@ -33,6 +37,7 @@ sys.path.insert(1, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspa
 from lotes import JOGO  # noqa: E402
 from memoria import manter_original  # noqa: E402
 from common import qa as Q  # noqa: E402
+from common import integridade as I  # noqa: E402
 
 # Marcas de verdade (rich text do Unity e <Icon=...>), placeholders e \n literais. "<figura>" e "<GO JOIN THEM>" na
 # narração são ênfase do texto e são traduzidos; os colchetes 【】 de textos em chinês ou japonês também.
@@ -82,5 +87,99 @@ def verificar(en, pt, x=None):
     return p
 
 
+RE_CABECALHO = re.compile(r'^# PGR PT-BR \| .+ \| VideoConfig (\d+)$')
+
+
+def legendas(pasta=None, indice=None):
+    """Confere os TSVs de textos/legendas/ (fora dos lotes, sem EN ao lado). Devolve [{arq, linha, pt, problema}].
+
+    Formato: UTF-8 sem BOM, quebra LF, cabeçalho "# PGR PT-BR | <título> | VideoConfig <id>" com o id do nome do
+    arquivo (o id da tabela VideoConfig, não o número do .usm) e linhas "início<TAB>fim<TAB>texto" em segundos,
+    com início < fim, em ordem e sem sobreposição. O texto passa pela integridade (acentos, mojibake, inglês) e pelas
+    variantes do glossário. Cada TSV precisa estar em traducao/indice.json ("legendas") e vice-versa.
+    """
+    global _G
+    if _G is None:
+        _G = JOGO.carregar_glossario()
+    pasta = pasta or os.path.join(JOGO.TEXTOS, 'legendas')
+    if indice is None:
+        with open(os.path.join(JOGO.TRADUCAO, 'indice.json'), encoding='utf-8') as f:
+            indice = json.load(f).get('legendas', {})
+    res = []
+
+    def prob(arq, linha, problema, pt=''):
+        res.append(dict(arq='legendas/' + arq, chave=arq, linha=str(linha), col='', en='', pt=pt, quem='',
+                        problema=problema))
+
+    nomes = sorted(n for n in os.listdir(pasta) if n.endswith('.tsv')) if os.path.isdir(pasta) else []
+    for n in nomes:
+        with open(os.path.join(pasta, n), 'rb') as f:
+            dados = f.read()
+        try:
+            txt = dados.decode('utf-8')
+        except UnicodeDecodeError:
+            prob(n, 0, 'legenda:utf8')
+            continue
+        if txt.startswith('﻿'):
+            prob(n, 1, 'legenda:bom')
+        if '\r' in txt:
+            prob(n, 0, 'legenda:crlf')
+        linhas = txt.lstrip('﻿').replace('\r\n', '\n').split('\n')
+        m = RE_CABECALHO.match(linhas[0]) if linhas else None
+        if not m:
+            prob(n, 1, 'legenda:cabecalho', linhas[0] if linhas else '')
+        elif m.group(1) + '.tsv' != n:
+            prob(n, 1, 'legenda:id', linhas[0])
+        fim_ant, ini_ant = 0.0, -1.0
+        for i, l in enumerate(linhas[1:], 2):
+            if not l.strip():
+                continue
+            partes = l.split('\t')
+            if len(partes) != 3:
+                prob(n, i, 'legenda:colunas', l)
+                continue
+            try:
+                ini, fim = float(partes[0]), float(partes[1])
+            except ValueError:
+                prob(n, i, 'legenda:tempo', l)
+                continue
+            texto = partes[2]
+            if not texto.strip():
+                prob(n, i, 'legenda:vazia', l)
+            if not ini < fim:
+                prob(n, i, 'legenda:intervalo', l)
+            if ini < ini_ant:
+                prob(n, i, 'legenda:ordem', l)
+            elif ini < fim_ant - 1e-6:
+                prob(n, i, 'legenda:sobreposta', l)
+            ini_ant, fim_ant = ini, max(fim, fim_ant)
+            for p in I.verificar('', texto):
+                prob(n, i, 'legenda:' + p, texto)
+            for t, v in Q.variantes(texto, _G, minimo=5, pular={'frame'}):
+                prob(n, i, f'legenda:variante:{v}', texto)
+    for n in sorted(set(nomes) - set(indice)):
+        prob(n, 0, 'legenda:fora_do_indice')
+    for n in sorted(set(indice) - set(nomes)):
+        prob(n, 0, 'legenda:sem_arquivo')
+    return res
+
+
+def depois():
+    """Na verificação completa, junta as legendas ao qa.json (tipo "legenda")."""
+    caminho = os.path.join(JOGO.TRADUCAO, 'qa.json')
+    res = {}
+    if os.path.exists(caminho):
+        with open(caminho, encoding='utf-8') as f:
+            res = json.load(f)
+    achados = legendas()
+    res['legenda'] = achados
+    if not achados:
+        res.pop('legenda')
+    with open(caminho, 'w', encoding='utf-8') as f:
+        json.dump(res, f, ensure_ascii=False, indent=1)
+    n = len([x for x in os.listdir(os.path.join(JOGO.TEXTOS, 'legendas')) if x.endswith('.tsv')])
+    print(f'legendas: {n} arquivo(s) | sinalizadas: {len(achados)} -> traducao/qa.json (tipo "legenda")')
+
+
 if __name__ == '__main__':
-    Q.main(JOGO, verificar)
+    Q.main(JOGO, verificar, depois)

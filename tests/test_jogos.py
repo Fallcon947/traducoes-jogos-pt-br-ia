@@ -95,5 +95,33 @@ class QAJogos(unittest.TestCase):
         self.assertIn('genero', Q.verificar('Thanks', 'Obrigado(a)'))
 
 
+class LegendasPGR(unittest.TestCase):
+    def _rodar(self, arquivos, indice):
+        import tempfile
+        Q = _modulo('PGR', 'qa')
+        with tempfile.TemporaryDirectory() as d:
+            for nome, dados in arquivos.items():
+                with open(os.path.join(d, nome), 'wb') as f:
+                    f.write(dados.encode('utf-8'))
+            return sorted((x['chave'], x['problema']) for x in Q.legendas(d, indice))
+
+    def test_formato_certo_passa(self):
+        ok = '# PGR PT-BR | Accept | VideoConfig 10010\n2.63\t5.13\tÉ você...\n7.16\t8.23\tSó existe...\n'
+        self.assertEqual(self._rodar({'10010.tsv': ok}, {'10010.tsv': 'x'}), [])
+
+    def test_defeitos(self):
+        ruim = ('# PGR PT-BR | Accept | VideoConfig 10008\r\n'
+                '5.0\t4.0\tFim antes do início\r\n'
+                '3.0\t6.0\tFora de ordem\r\n'
+                '7.0\t9.0\tVoc? chegou\r\n'
+                '8.0\t10.0\tSobreposta\r\n'
+                '11.0\t12.0\r\n')
+        r = self._rodar({'10010.tsv': ruim}, {'99.tsv': 'x'})
+        tipos = {p for _, p in r}
+        for t in ('legenda:crlf', 'legenda:id', 'legenda:intervalo', 'legenda:ordem', 'legenda:acento',
+                  'legenda:sobreposta', 'legenda:colunas', 'legenda:fora_do_indice', 'legenda:sem_arquivo'):
+            self.assertIn(t, tipos)
+
+
 if __name__ == '__main__':
     unittest.main()

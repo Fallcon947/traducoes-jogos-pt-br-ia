@@ -36,6 +36,7 @@ Esta pasta (`PGR/`) faz parte do projeto multijogo **Traduções PT-BR** (veja `
 | `document/matrix/02f838de0589d267.uab` | Interface: `share/text/codetext` e `rpcexceptioncodetext` |
 
 - Colunas traduzíveis das cenas (`Type`/coluna): 301/`Params[2]` (fala; `Params[1]` = quem fala), 302/`Params[1,3,5]` (opções), 304/0, 307/0, 309/0-1, 310/0, 109/1, 107/0,1,3,4, 102/0,1.
+- **Vídeos e legendas.** Os vídeos (`.usm`) ficam na tabela `client/video/videoconfig` (mais `bigworldvideoconfig` e `concertvideoconfig`), com `Id`, título e caminho do vídeo. O jogo não traz legenda em texto para eles: a fala está no áudio ou gravada na imagem, em inglês. As legendas em PT são nossas: um `textos/legendas/<Id>.tsv` por vídeo, que o player de `recursos/xuivideoplayer.lua.bytes` mostra pelo relógio do vídeo, lendo `PGR-PTBR/Legendas/`. O nome do arquivo é o **`Id` da `VideoConfig`, não o número do `.usm`**: a cena "Accept" usa `Movie10008.usm`, mas o arquivo é `10010.tsv`, e com o número do vídeo a legenda não aparece. Para achar o `Id`, procure o `.usm` na coluna `VideoUrlPc` de `extracao/.../videoconfig.csv`.
 - Strings em inglês também podem ser **chaves internas** em outras colunas (ex.: `Key` do `codetext` tem "Success"). Trocar uma chave faz o jogo travar logo após o login. Por isso a tradução é aplicada **por célula** (linha + coluna), nunca por valor. Para diagnosticar travamentos, leia o log do jogo em `%USERPROFILE%\AppData\LocalLow\kurogame\PGR\log\` (é só um arquivo em disco) e procure `XCode Key:... 不存在` e `XTextManager GetText error`.
 
 ## Arquitetura do projeto
@@ -82,7 +83,7 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 | `interface/` | Tabelas de interface (`text.json`: menus, mensagens, erros do servidor) e `telas/<grupo>.json` (textos fixos das telas, por grupo de prefab) |
 | `personagens/`, `itens/`, `missoes/`, `combate/`, `tutoriais/`, `arquivo/` | Tabelas do jogo por assunto (um arquivo por pasta do jogo: `itens/item.json`, `missoes/task.json`…) |
 | `modos/` | Eventos e modos de jogo (teatros, mundo aberto, dormitório…) |
-| `legendas/*.tsv` | Legendas dos vídeos (início, fim, texto), instaladas em `PGR-PTBR/Legendas/` |
+| `legendas/<Id>.tsv` | Legendas dos vídeos, uma por `Id` da `VideoConfig` (veja "Vídeos e legendas"), instaladas em `PGR-PTBR/Legendas/`. UTF-8 com quebra LF; a 1ª linha é `# PGR PT-BR \| <título> \| VideoConfig <Id>` e as demais `início<TAB>fim<TAB>texto`, em segundos, em ordem e sem sobreposição. Ficam fora dos lotes (não há EN ao lado): edite o TSV com a ferramenta de edição de arquivos, sem mexer nos tempos, e ponha cada arquivo novo em `traducao/indice.json` ("legendas"). O `qa.py` completo (ou `qa.py legendas`) confere formato, tempos, índice, acentos e variantes do glossário (tipo `legenda`) |
 
 ### Outras pastas
 
