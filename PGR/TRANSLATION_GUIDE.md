@@ -489,6 +489,8 @@ problemas que não conseguiu resolver.
 
 Revisa falas já traduzidas, um capítulo por vez, na ordem da história. Antes, leia as seções 1, 2 e 4 e os resumos dos capítulos anteriores em `contexto/resumos/`. Só crie arquivos em `contexto/por_linha/` para os capítulos que lhe foram dados.
 
+Um capítulo principal que tem história oculta (`historia/02 Historia oculta/`, mesmo nome do capítulo) é revisado junto com ela: primeiro o principal, depois a oculta, que continua a mesma trama. As histórias extras ocultas (`06 Extra oculta`) seguem a extra de mesmo código. A correspondência está na tabela 8.1 do `ROADMAP.md`.
+
 **Passos**
 
 1. Capítulos com itens: `python extrator/revisar.py capitulos "historia/01"` (`[x]` = já revisado).
