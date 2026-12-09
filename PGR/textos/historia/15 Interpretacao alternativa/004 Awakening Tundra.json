@@ -976,8 +976,8 @@
     "422": {"_tipo": "304", "Params[0]": ["<i>The data reference points to an empty set.</i>", "<i>A referência de dados aponta para um conjunto vazio.</i>"]},
     "424": {"_tipo": "109", "Params[1]": ["<color=#ff4e4eff><size=60><b>TARGET LOST\\nFOLDER NOT FOUND……</b></size>", "<color=#ff4e4eff><size=60><b>TARGET PERDIDO \\n FOLDER NÃO ENCONTRADO...</b></size>"]},
     "425": {"_quem": "", "_tipo": "301", "Params[2]": ["TARGET LOST\\nFOLDER NOT FOUND……", "O alvo perdeu \\n FOLDER NÃO ENCONTRADO..."]},
-    "426": {"_tipo": "109", "Params[1]": ["<color=#ff4e4eff><size=60><b><FILE NOT FOUND>Current game session has been completely deleted.</b></size>", "<color=#ff4e4eff><size=60><b><ARQUIVO NÃO ENCONTRADO> A sessão de jogo atual foi completamente deletada.</b></size>"]},
-    "427": {"_quem": "", "_tipo": "301", "Params[2]": ["<FILE NOT FOUND>Current game session has been completely deleted.", "<FILE NÃO ENCONTRADO> A sessão de jogo atual foi completamente deletada."]}
+    "426": {"_tipo": "109", "Params[1]": ["<color=#ff4e4eff><size=60><b><FILE NOT FOUND>Current game session has been completely deleted.</b></size>", "<color=#ff4e4eff><size=60><b><ARQUIVO NÃO ENCONTRADO>A sessão de jogo atual foi completamente excluída.</b></size>"]},
+    "427": {"_quem": "", "_tipo": "301", "Params[2]": ["<FILE NOT FOUND>Current game session has been completely deleted.", "<ARQUIVO NÃO ENCONTRADO>A sessão de jogo atual foi completamente excluída."]}
   },
   "assets/temp/bytes/client/movie/movies/movierg00902ba.tab.bytes": {
     "_nome": "Breaking the Cocoon",

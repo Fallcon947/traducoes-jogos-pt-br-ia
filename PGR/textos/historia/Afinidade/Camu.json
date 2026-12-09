@@ -105,7 +105,7 @@
     "197": {"_quem": "Camu", "_tipo": "301", "Params[2]": ["Ugh...", "Ufa..."]},
     "198": {"_quem": "Camu", "_tipo": "301", "Params[2]": ["I won't show you any mercy!", "Não vou mostrar misericórdia!"]},
     "200": {"_quem": "System Voice", "_tipo": "301", "Params[1]": ["System Voice", "Voz do Sistema"], "Params[2]": ["Warning: M.I.N.D. Overload?.", "Aviso: M.I.N.D. Sobrecarga?"]},
-    "201": {"_quem": "System Voice", "_tipo": "301", "Params[1]": ["System Voice", "Voz do Sistema"], "Params[2]": ["Loading failed, reestablishing connection. System update countdown: 25%>>65%>>…", "O carregamento falhou, restabelecendo a conexão. Contagem regressiva da atualização do sistema: 25% >> 65% >>..."]},
+    "201": {"_quem": "System Voice", "_tipo": "301", "Params[1]": ["System Voice", "Voz do Sistema"], "Params[2]": ["Loading failed, reestablishing connection. System update countdown: 25%>>65%>>…", "Falha no carregamento, restabelecendo a conexão. Contagem da atualização do sistema: 25%>>65%>>…"]},
     "202": {"_quem": "System Voice", "_tipo": "301", "Params[1]": ["System Voice", "Voz do Sistema"]},
     "203": {"_quem": "System Voice", "_tipo": "301", "Params[1]": ["System Voice", "Voz do Sistema"], "Params[2]": ["...Connection failed... Preparing for reset. Loading...", "...a conexão falhou... Preparando para reiniciar. Carregando..."]},
     "207": {"_quem": "???", "_tipo": "301", "Params[2]": ["...Commandant!", "(Puxa você para dentro da aeronave) Comandante!"]},

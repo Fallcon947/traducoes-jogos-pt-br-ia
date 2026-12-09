@@ -664,7 +664,7 @@
     "80": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["You are Lucia's commandant, and have also linked with Luna without much emotional influence. You are the best candidate for an observer.", "Você é o comandante de Lucia, e também tem ligação com Luna sem muita influência emocional. Você é o melhor candidato para um observador."]},
     "81": {"_tipo": "302", "Params[1]": ["Alright.", "Tudo bem."]},
     "82": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["Well then, let's go.", "Bem, então vamos."]},
-    "85": {"_quem": "", "_tipo": "301", "Params[2]": ["Loading<<<<Consciousness link detected<<<<", "Carregando <<<< Ligação de consciência detectada <<<<"]},
+    "85": {"_quem": "", "_tipo": "301", "Params[2]": ["Loading<<<<Consciousness link detected<<<<", "Carregando<<<<Ligação de consciência detectada<<<<"]},
     "89": {"_quem": "", "_tipo": "301", "Params[2]": ["You open your eyes to find yourself in a long corridor.", "Você abre os olhos para se encontrar em um longo corredor."]},
     "91": {"_quem": "???", "_tipo": "301", "Params[2]": ["Sis, what are you doing?", "Irmã, o que está fazendo?"]},
     "92": {"_quem": "", "_tipo": "301", "Params[2]": ["A small blonde girl materializes out of thin air next to you. She raises her head, looking at you and beaming with a warm smile.", "Uma loura se materializa do nada ao seu lado. Ela levanta a cabeça, olhando para você e sorrindo com um sorriso caloroso."]},
