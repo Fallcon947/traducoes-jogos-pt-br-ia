@@ -1,25 +1,25 @@
 {
   "assets/temp/bytes/client/ui/uimainsubmenu.tab.bytes": {
     "1": {"Title": ["Resource Download", "Download de recursos"]},
-    "2": {"Title": ["Kuro Street", "Rua Kuro"], "Desc": ["To Kuro Street", null]},
-    "3": {"Desc": ["Preload", null]}
+    "2": {"Title": ["Kuro Street", "Rua Kuro"], "Desc": ["To Kuro Street", "Para a Rua Kuro"]},
+    "3": {"Desc": ["Preload", "Pré-carregamento"]}
   },
   "assets/temp/bytes/client/ui/sailikaanim.tab.bytes": {
-    "1": {"Name": ["Idle 1", null], "CvContent": ["Celica: No motivations? How about when you finish your work,\\nI give you a <color=#34AFF8>little present</color>?", null]},
-    "2": {"Name": ["Greeting upon Login", null], "CvContent": ["Celica: I've already had today's work arranged for you!\\nA 9.5-page paperwork. Should be a breeze to you!", null]},
-    "3": {"Name": ["Enter System", null], "CvContent": ["Celica: Let's go!", null]},
-    "4": {"Name": ["Reward Reminder", null], "CvContent": ["Celica: You have <color=#34AFF8>rewards</color> that can be claimed.\\nI'm gonna charge you overtime fees if you need me to claim them for you.", null]},
-    "5": {"Name": ["Single Tap", null], "CvContent": ["Celica: Ha! Phew... It's you.\\nI was thinking about moving a mission to tomorrow since you are busy.\\nBut I've changed my mind right now.", null]},
-    "6": {"Name": ["Quick Tap", null], "CvContent": ["Celica: Don't even think about getting home on time today...", null]},
-    "7": {"Name": ["Reminder that it is locked", null], "CvContent": ["Celica: No, you have to <color=#34AFF8>complete previous</color> missions\\nbefore unlocking the missions here.\\nHurry only makes worry!", null]},
-    "8": {"Name": ["Completed Mission Rewards", null], "CvContent": ["Celica: You've really impressed me by completing all the missions\\nin such a short time!\\nI expect you can be even faster, right?\\nCan't wait to see it!", null]},
-    "9": {"Name": ["Idle 3", null], "CvContent": ["Celica: The <color=#34AFF8>Progress Rewards</color> below are quite <color=#34AFF8>valuable</color>. \\nJust so you know I'm not a complete demon!", null]},
-    "10": {"Name": ["Idle 2", null], "CvContent": ["Celica: Wanna know the gossip about\\nPresident Hassen and Commander Nikola?\\nBack? What's behind my...", null]}
+    "1": {"Name": ["Idle 1", "Ocioso 1"], "CvContent": ["Celica: No motivations? How about when you finish your work,\\nI give you a <color=#34AFF8>little present</color>?", "Celica: Sem motivação? Que tal, quando você terminar seu trabalho,\\neu te dar um <color=#34AFF8>presentinho</color>?"]},
+    "2": {"Name": ["Greeting upon Login", "Saudação ao Entrar"], "CvContent": ["Celica: I've already had today's work arranged for you!\\nA 9.5-page paperwork. Should be a breeze to you!", "Celica: Já deixei o trabalho de hoje organizado para você!\\nPapelada de 9,5 páginas. Pra você, deve ser moleza!"]},
+    "3": {"Name": ["Enter System", "Entrar no Sistema"], "CvContent": ["Celica: Let's go!", "Celica: Vamos lá!"]},
+    "4": {"Name": ["Reward Reminder", "Lembrete de Recompensa"], "CvContent": ["Celica: You have <color=#34AFF8>rewards</color> that can be claimed.\\nI'm gonna charge you overtime fees if you need me to claim them for you.", "Celica: Você tem <color=#34AFF8>recompensas</color> para resgatar.\\nVou te cobrar hora extra se precisar que eu resgate por você."]},
+    "5": {"Name": ["Single Tap", "Toque Simples"], "CvContent": ["Celica: Ha! Phew... It's you.\\nI was thinking about moving a mission to tomorrow since you are busy.\\nBut I've changed my mind right now.", "Celica: Ha! Ufa... É você.\\nEu estava pensando em passar uma missão para amanhã, já que você tem muito o que fazer.\\nMas mudei de ideia agora."]},
+    "6": {"Name": ["Quick Tap", "Toque Rápido"], "CvContent": ["Celica: Don't even think about getting home on time today...", "Celica: Nem pense em chegar em casa na hora hoje..."]},
+    "7": {"Name": ["Reminder that it is locked", "Aviso de que está bloqueado"], "CvContent": ["Celica: No, you have to <color=#34AFF8>complete previous</color> missions\\nbefore unlocking the missions here.\\nHurry only makes worry!", "Celica: Não, você precisa <color=#34AFF8>concluir as missões anteriores</color>\\nantes de desbloquear as missões daqui.\\nPressa só traz preocupação!"]},
+    "8": {"Name": ["Completed Mission Rewards", "Recompensas de Missão Concluída"], "CvContent": ["Celica: You've really impressed me by completing all the missions\\nin such a short time!\\nI expect you can be even faster, right?\\nCan't wait to see it!", "Celica: Você me impressionou de verdade concluindo todas as missões\\nnum tempo tão curto!\\nAposto que consegue ser ainda mais rápido, certo?\\nMal posso esperar para ver!"]},
+    "9": {"Name": ["Idle 3", "Ocioso 3"], "CvContent": ["Celica: The <color=#34AFF8>Progress Rewards</color> below are quite <color=#34AFF8>valuable</color>. \\nJust so you know I'm not a complete demon!", "Celica: As <color=#34AFF8>Recompensas de Progresso</color> abaixo são bem <color=#34AFF8>valiosas</color>. \\nSó para você saber que não sou um demônio completo!"]},
+    "10": {"Name": ["Idle 2", "Ocioso 2"], "CvContent": ["Celica: Wanna know the gossip about\\nPresident Hassen and Commander Nikola?\\nBack? What's behind my...", "Celica: Quer saber as fofocas sobre\\no presidente Hassen e o comandante Nikola?\\nVoltar? O que está por trás do meu..."]}
   },
   "assets/temp/bytes/client/ui/uigoodslabel.tab.bytes": {
-    "8983056": {"Description": ["<color=#e65f65><size=24>Place in the Dormitory to summon </size>[Azukisan]</color>", null]},
-    "2712": {"Description": ["<color=#000000>Place the Decor in the Dormitory after successful modification to summon</color> [Azukisan].", null]},
-    "8983208": {"Description": ["<color=#e65f65><size=24>Place the Decor in the Dormitory to summon</size> [Aya].</color>", null]},
-    "2864": {"Description": ["<color=#000000>Place the Decor in the Dormitory after successful modification to summon</color> [Aya].", null]}
+    "8983056": {"Description": ["<color=#e65f65><size=24>Place in the Dormitory to summon </size>[Azukisan]</color>", "<color=#e65f65><size=24>Coloque no Dormitório para invocar </size>[Azukisan]</color>"]},
+    "2712": {"Description": ["<color=#000000>Place the Decor in the Dormitory after successful modification to summon</color> [Azukisan].", "<color=#000000>Coloque a Decoração no Dormitório após uma modificação bem-sucedida para invocar</color> [Azukisan]."]},
+    "8983208": {"Description": ["<color=#e65f65><size=24>Place the Decor in the Dormitory to summon</size> [Aya].</color>", "<color=#e65f65><size=24>Coloque a Decoração no Dormitório para invocar</size> [Aya].</color>"]},
+    "2864": {"Description": ["<color=#000000>Place the Decor in the Dormitory after successful modification to summon</color> [Aya].", "<color=#000000>Coloque a Decoração no Dormitório após uma modificação bem-sucedida para invocar</color> [Aya]."]}
   }
 }

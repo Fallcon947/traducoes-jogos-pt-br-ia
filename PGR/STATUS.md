@@ -1,6 +1,6 @@
 # Estado da tradução — Punishing: Gray Raven
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-08. Não edite à mão: rode o comando de novo depois de importar lotes.
+Gerado por `python extrator/lotes.py estado` em 2026-12-09. Não edite à mão: rode o comando de novo depois de importar lotes.
 
 Etiquetas: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. A coluna "Pendentes" conta textos sem PT.
 
@@ -8,7 +8,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## Resumo
 
-**86,7% traduzido**: 774.011 de 892.469 textos (118.458 pendentes). Arquivos: 1196 de 1307 completos; faltam 111 (67 🔄 parciais e 44 ⬜ não iniciados).
+**86,8% traduzido**: 774.659 de 892.469 textos (117.810 pendentes). Arquivos: 1201 de 1307 completos; faltam 106 (62 🔄 parciais e 44 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -34,7 +34,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | historia/Outras | 100,0% | 4.072 / 4.072 | 0 | 16 / 0 / 0 | 0 |
 | historia/Sem capitulo | 100,0% | 3.762 / 3.762 | 0 | 8 / 0 / 0 | 0 |
 | historia/resumos.json | 70,0% | 4.541 / 6.487 | 1.946 | 0 / 1 / 0 | 1 |
-| interface | 95,5% | 13.708 / 14.356 | 648 | 2 / 5 / 0 | 5 |
+| interface | 100,0% | 14.356 / 14.356 | 0 | 7 / 0 / 0 | 0 |
 | interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
 | itens | 90,8% | 27.207 / 29.959 | 2.752 | 0 / 11 / 0 | 11 |
 | missoes | 78,9% | 80.764 / 102.406 | 21.642 | 1 / 7 / 0 | 7 |
@@ -208,71 +208,7 @@ Todos os 8 arquivos completos.
 
 ## interface
 
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `interface/chat.json` | 55,4% | 437 | 980 |
-| 🔄 | `interface/subpackage.json` | 1,1% | 88 | 89 |
-| 🔄 | `interface/photomode.json` | 32,5% | 54 | 80 |
-| 🔄 | `interface/keyset.json` | 89,0% | 43 | 390 |
-| 🔄 | `interface/ui.json` | 7,1% | 26 | 28 |
-
-<details><summary><code>interface/chat.json</code>: 4 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `emoji.tab.bytes` | 59,8% | 353 | 878 |
-| ⬜ | `keywordeffect.tab.bytes` | 0,0% | 44 | 44 |
-| 🔄 | `chatboard.tab.bytes` | 37,5% | 30 | 48 |
-| ⬜ | `emojipack.tab.bytes` | 0,0% | 10 | 10 |
-
-</details>
-
-<details><summary><code>interface/subpackage.json</code>: 5 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `dlclist.tab.bytes` | 0,0% | 50 | 50 |
-| ⬜ | `subpackage.tab.bytes` | 0,0% | 26 | 26 |
-| ⬜ | `uidownloadpreviewcontrol.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `chapterdownloadconfig.tab.bytes` | 0,0% | 3 | 3 |
-| 🔄 | `subpackagegroup.tab.bytes` | 25,0% | 3 | 4 |
-
-</details>
-
-<details><summary><code>interface/photomode.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `background.tab.bytes` | 33,8% | 51 | 77 |
-| ⬜ | `shareinfo.tab.bytes` | 0,0% | 3 | 3 |
-
-</details>
-
-<details><summary><code>interface/keyset.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `keycodedisplay.tab.bytes` | 0,0% | 29 | 29 |
-| ⬜ | `inputmap.tab.bytes` | 0,0% | 14 | 14 |
-
-</details>
-
-<details><summary><code>interface/ui.json</code>: 3 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `sailikaanim.tab.bytes` | 0,0% | 20 | 20 |
-| ⬜ | `uigoodslabel.tab.bytes` | 0,0% | 4 | 4 |
-| 🔄 | `uimainsubmenu.tab.bytes` | 50,0% | 2 | 4 |
-
-</details>
-
-<details><summary>✅ 2 arquivo(s) completo(s)</summary>
-
-- `interface/loading.json` (245)
-- `interface/text.json` (12.544)
-
-</details>
+Todos os 7 arquivos completos.
 
 ## interface/telas
 
