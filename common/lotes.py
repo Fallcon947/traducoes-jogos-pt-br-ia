@@ -25,7 +25,9 @@ Uso (a partir da pasta do jogo, com o Python do projeto):
   python extrator/lotes.py revisar <qtd> [prefixo] [--qa TIPO] [--busca REGEX] [--chaves k1,k2] [--sugerir]
       lote de textos JÁ traduzidos, para corrigir: os sinalizados pelo último qa.py (--qa acento, --qa misto...),
       os que casam com a expressão (no EN ou no PT) ou as chaves dadas. Cada item mostra o EN e o PT atual
-      ("  PT: ..."). O tradutor grava em L0001_pt.json só os ids que mudam; os outros ficam como estão.
+      ("  PT: ..."). O tradutor grava em L0001_pt.json só os ids que mudam; os outros ficam como estão. Um EN
+      repetido (com o mesmo quem fala) aparece uma vez, com "(×N)": a correção gravada para ele vale para as
+      repetições (um id gravado à parte fica com o PT próprio).
       --sugerir (para --qa acento/acento?): troca os '?' pela palavra acentuada mais comum de textos/ e os '?'
       soltos por "à", "—" ou "é" conforme o contexto, e já grava no L0001_pt.json os textos resolvidos por
       inteiro; lista só os que faltam. Confira o L0001_pt.json antes de importar (ex.: "dá"/"dê").
@@ -337,13 +339,15 @@ def so_pontuacao(en):
     return bool(en and en.strip()) and not re.search(r'\w', en)
 
 
-def marcar_repetidos(lote):
+def marcar_repetidos(lote, revisao=False):
     """Marca com "igual": <id> cada item sem PT cujo EN (e quem fala) repete o de um item anterior do lote: só o
-    primeiro é listado para o tradutor, e o importar copia o PT dele para os outros. Devolve {id do primeiro: cópias}."""
+    primeiro é listado para o tradutor, e o importar copia o PT dele para os outros. Num lote de revisão
+    (`revisao=True`) vale também para os itens com PT: a correção gravada para o primeiro vale para as repetições.
+    Devolve {id do primeiro: cópias}."""
     primeiro = {}
     copias = collections.Counter()
     for i, x in lote.items():
-        if x.get('pt') is not None:
+        if x.get('pt') is not None and not revisao:
             continue
         chave = (x['en'], x.get('quem') or '')
         if chave in primeiro:
@@ -421,6 +425,7 @@ def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
     if sugerir:
         vocab = I.vocabulario(x['pt'] for x in jogo.entradas())
         resolvidos = I.preencher_sugestoes(lote, vocab, os.path.join(jogo.LOTES, nome + '_pt.json'))
+    repetidos = {} if sugerir else marcar_repetidos(lote, revisao=True)
     with open(os.path.join(jogo.LOTES, nome + '.json'), 'w', encoding='utf-8') as f:
         json.dump(lote, f, ensure_ascii=False, indent=0)
     print(f'# lote de revisão {nome}: grave em traducao/lotes/{nome}_pt.json = {{id: PT corrigido}} só os ids que '
@@ -430,15 +435,18 @@ def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
               '--lote); abaixo, só os que faltam, com a sugestão parcial')
     ant = None
     for i, x in lote.items():
-        if i in resolvidos:
+        if i in resolvidos or 'igual' in x:
             continue
         if jogo.grupo(x) != ant:
             ant = jogo.grupo(x)
             print(f'## {ant}')
         motivo = f"  [{x['revisao']}]" if x['revisao'] != 'revisao' else ''
+        vezes = f'  (×{repetidos[i] + 1})' if repetidos.get(i) else ''
         sug = f"\n  SUGESTÃO: {linha(x['sugestao'])}" if 'sugestao' in x else ''
-        print(f"{i}|{jogo.rotulo(x)}|{linha(x['en'])}{motivo}\n  PT: {linha(x['pt'])}{sug}")
-    print(f'#contagem: {len(lote) - len(resolvidos)} para revisar')
+        print(f"{i}|{jogo.rotulo(x)}|{linha(x['en'])}{motivo}{vezes}\n  PT: {linha(x['pt'])}{sug}")
+    n_rep = sum(repetidos.values())
+    print(f'#contagem: {len(lote) - len(resolvidos) - n_rep} para revisar' +
+          (f'; {n_rep} repetido(s) no lote (a correção do primeiro vale para eles)' if n_rep else ''))
 
 
 def itens_com_pt(jogo, nome):
@@ -452,9 +460,11 @@ def itens_com_pt(jogo, nome):
     r = []
     trocados = []
     for i, x in lote.items():
-        pt = pts.get(i, x.get('pt'))
-        if pt is None and x.get('igual') in lote:
-            pt = pts.get(x['igual'], lote[x['igual']].get('pt'))
+        pt = pts.get(i)
+        if pt is None and x.get('igual') in lote:   # repetido: o PT gravado para o primeiro
+            pt = pts.get(x['igual'])
+        if pt is None:   # o PT do próprio item (memória ou, na revisão, o atual)
+            pt = x.get('pt')
         if pt is not None and so_pontuacao(x['en']) and re.search(r'\w', pt):
             trocados.append(i)
         if pt is not None:

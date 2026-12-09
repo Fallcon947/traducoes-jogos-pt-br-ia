@@ -265,6 +265,23 @@ class Lotes(unittest.TestCase):
         dados = self.jogo.ler('historia/cap2.json')
         self.assertEqual([dados[k][1] for k in 'abcd'], ['Obrigada.', 'Obrigado.', 'Obrigada.', 'Valeu.'])
 
+    def test_revisar_repetidos(self):
+        self.jogo.gravar('historia/cap4.json', {
+            'a': ['Thank you.', 'Obrigado errado.', 'Lucia'],
+            'b': ['Thank you.', 'Obrigado errado.', 'Lucia'],   # repete "a": recebe a correção dele
+            'c': ['Thank you.', 'Outro PT.', 'Lucia'],          # repete "a", mas o tradutor dá um PT próprio
+            'd': ['Thank you.', 'Valeu.', 'Lee'],               # outro quem fala: listado à parte, fica como está
+        })
+        saida = self._rodar(L.revisar, self.jogo, 10, 'historia/cap4', busca='Thank')
+        self.assertIn('1|Lucia|Thank you.  (×3)', saida)
+        self.assertNotIn('\n2|', saida)
+        self.assertIn('2 para revisar; 2 repetido(s)', saida)
+        with open(os.path.join(self.jogo.LOTES, 'L0001_pt.json'), 'w', encoding='utf-8') as f:
+            json.dump({'1': 'Obrigada.', '3': 'Grata.'}, f, ensure_ascii=False)
+        self._rodar(L.importar, self.jogo, 'L0001')
+        dados = self.jogo.ler('historia/cap4.json')
+        self.assertEqual([dados[k][1] for k in 'abcd'], ['Obrigada.', 'Obrigada.', 'Grata.', 'Valeu.'])
+
     def test_so_pontuacao(self):
         self.jogo.gravar('historia/cap3.json', {
             'a': ['...', None, 'Lucia'],
