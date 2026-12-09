@@ -1,4 +1,4 @@
-# PGR PT-BR v1.4 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.5 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 86,8% dos textos do jogo traduzidos** (774.659 de 892.469). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -23,6 +23,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.5):** 14 vídeos novos com legenda em PT (97 no total), vindas do PGR Localizer, do colaborador DridTy: finais de fase da Luna, Hanying, Lucia (Fogo), Lilith, Selena, Vera e Nanami, CGs da Liv e a animação da história da Alpha.
 - **Dezembro de 2026 (v1.4):** cerca de 3 mil textos corrigidos pelo QA. Os ícones do modo Skytower e as marcações quebradas de outros 190 textos voltaram a funcionar. Os termos do glossário voltaram às falas da história principal, dos eventos e da interface: Corrompidos, Heterocriaturas, Constructos, Ascendentes, Farol Mental, Maré Vermelha, Tribunal de Controle, Conselho Científico, Força-Tarefa e outros. Cerca de 230 falas que estavam resumidas demais ou cortadas foram traduzidas por inteiro. O interlúdio de Watanabe (aeroporto e voo) foi revisado por um colaborador.
 - **Dezembro de 2026 (v1.3):** interface concluída (cerca de 650 textos: carimbos e molduras do chat, nomes de teclas, cenários do modo foto, pacotes de download e falas da Celica), com correções de revisão na interface. Histórias ocultas 01 a 12 revisadas por contexto, com cerca de 800 textos corrigidos (frases sem sentido, concordância, gênero de quem fala, rótulos). A porcentagem passou a contar 109 mil textos encontrados depois da v1.2, ainda em inglês (cerca de 87% do total traduzido).
 - **Dezembro de 2026 (v1.2):** combate e itens concluídos, com cerca de 8.500 textos novos: dicas e mensagens das fases de combate, lore e descrições dos itens (98,8% dos textos do jogo traduzidos).
