@@ -18,6 +18,8 @@ Uso (a partir da pasta do jogo, com o Python do projeto):
         #glossário: termos do glossário presentes no lote ("EN = PT (gênero) [notas]")
         ## grupo (arquivo, ou arquivo | container)
         id|quem fala ou coluna|EN            (com «antes: …» em falas curtas)
+      Um EN que se repete no lote (com o mesmo quem fala) aparece uma vez só, com "(×N)" no fim: traduza uma vez,
+      e o importar copia o PT para as outras N-1 ocorrências (gravar o id de uma delas no _pt.json vale mais).
       Grava traducao/lotes/L0001.json (o lote). O tradutor grava traducao/lotes/L0001_pt.json = {id: PT}.
   python extrator/lotes.py revisar <qtd> [prefixo] [--qa TIPO] [--busca REGEX] [--chaves k1,k2] [--sugerir]
       lote de textos JÁ traduzidos, para corrigir: os sinalizados pelo último qa.py (--qa acento, --qa misto...),
@@ -296,10 +298,11 @@ def novo(jogo, qtd, prefixo='', memoria=True):
                 x['pt'] = pt
                 x['memoria'] = t
                 cont[t] += 1
+    repetidos = marcar_repetidos(lote)
     with open(os.path.join(jogo.LOTES, nome + '.json'), 'w', encoding='utf-8') as f:
         json.dump({i: {k: v for k, v in x.items() if k != 'antes'} for i, x in lote.items()}, f,
                   ensure_ascii=False, indent=0)
-    resto = {i: x for i, x in lote.items() if x['pt'] is None}
+    resto = {i: x for i, x in lote.items() if x['pt'] is None and 'igual' not in x}
     g = jogo.carregar_glossario()
     termos = {}
     for x in resto.values():
@@ -314,8 +317,27 @@ def novo(jogo, qtd, prefixo='', memoria=True):
             ant = jogo.grupo(x)
             print(f'## {ant}')
         ctx = f"  «antes: {x['antes'][:160]}»" if _curto(x) else ''
-        print(f"{i}|{jogo.rotulo(x)}|{x['en']}{ctx}".replace('\n', '\\n'))
-    print(f'#contagem: {len(resto)} para traduzir; memória resolveu {sum(cont.values())} {dict(cont)}')
+        vezes = f'  (×{repetidos[i] + 1})' if repetidos.get(i) else ''
+        print(f"{i}|{jogo.rotulo(x)}|{x['en']}{ctx}{vezes}".replace('\n', '\\n'))
+    print(f'#contagem: {len(resto)} para traduzir; {sum(repetidos.values())} repetido(s) no lote (recebem o PT '
+          f'do primeiro); memória resolveu {sum(cont.values())} {dict(cont)}')
+
+
+def marcar_repetidos(lote):
+    """Marca com "igual": <id> cada item sem PT cujo EN (e quem fala) repete o de um item anterior do lote: só o
+    primeiro é listado para o tradutor, e o importar copia o PT dele para os outros. Devolve {id do primeiro: cópias}."""
+    primeiro = {}
+    copias = collections.Counter()
+    for i, x in lote.items():
+        if x.get('pt') is not None:
+            continue
+        chave = (x['en'], x.get('quem') or '')
+        if chave in primeiro:
+            x['igual'] = primeiro[chave]
+            copias[primeiro[chave]] += 1
+        else:
+            primeiro[chave] = i
+    return copias
 
 
 def ver(jogo, alvo='', estado='', busca='', limite=200):
@@ -406,7 +428,8 @@ def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
 
 
 def itens_com_pt(jogo, nome):
-    """Itens do lote com o PT (memória ou do tradutor)."""
+    """Itens do lote com o PT (memória ou do tradutor). Um item marcado "igual" (repetido no lote) recebe o PT do
+    primeiro, a menos que o tradutor tenha gravado um PT para o próprio id."""
     with open(os.path.join(jogo.LOTES, nome + '.json'), encoding='utf-8') as f:
         lote = json.load(f)
     p = os.path.join(jogo.LOTES, nome + '_pt.json')
@@ -414,6 +437,8 @@ def itens_com_pt(jogo, nome):
     r = []
     for i, x in lote.items():
         pt = pts.get(i, x.get('pt'))
+        if pt is None and x.get('igual') in lote:
+            pt = pts.get(x['igual'], lote[x['igual']].get('pt'))
         if pt is not None:
             r.append(dict(x, pt=pt, id=i))
     return r

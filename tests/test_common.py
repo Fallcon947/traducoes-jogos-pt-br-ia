@@ -210,6 +210,27 @@ class Lotes(unittest.TestCase):
         self.assertEqual(self.jogo.ler('historia/cap1.json')['a'][1], 'Olá.')
         self.assertFalse(os.listdir(self.jogo.LOTES))
 
+    def test_repetidos_no_lote(self):
+        self.jogo.gravar('historia/cap2.json', {
+            'a': ['Thank you.', None, 'Lucia'],
+            'b': ['Thank you.', None, 'Lee'],      # outro quem fala: listado à parte (concordância)
+            'c': ['Thank you.', None, 'Lucia'],    # repete "a"
+            'd': ['Thank you.', None, 'Lucia'],    # repete "a", mas o tradutor dá um PT próprio
+        })
+        saida = self._rodar(L.novo, self.jogo, 10, 'historia/cap2')
+        self.assertIn('1|Lucia|Thank you.  (×3)', saida)
+        self.assertIn('2|Lee|Thank you.', saida)
+        self.assertNotIn('3|', saida)
+        self.assertIn('2 repetido(s) no lote', saida)
+        with open(os.path.join(self.jogo.LOTES, 'L0001.json'), encoding='utf-8') as f:
+            self.assertEqual(json.load(f)['3']['igual'], '1')
+        with open(os.path.join(self.jogo.LOTES, 'L0001_pt.json'), 'w', encoding='utf-8') as f:
+            json.dump({'1': 'Obrigada.', '2': 'Obrigado.', '4': 'Valeu.'}, f, ensure_ascii=False)
+        self.assertEqual(len(L.itens_com_pt(self.jogo, 'L0001')), 4)    # o QA do lote também vê as cópias
+        self.assertIn("'gravados': 4", self._rodar(L.importar, self.jogo, 'L0001'))
+        dados = self.jogo.ler('historia/cap2.json')
+        self.assertEqual([dados[k][1] for k in 'abcd'], ['Obrigada.', 'Obrigado.', 'Obrigada.', 'Valeu.'])
+
     def test_memoria_resolve_marcas(self):
         self._rodar(L.novo, self.jogo, 10, 'interface/')
         with open(os.path.join(self.jogo.LOTES, 'L0001.json'), encoding='utf-8') as f:
