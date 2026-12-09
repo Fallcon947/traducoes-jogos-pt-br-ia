@@ -429,6 +429,8 @@ Antes de começar, leia as seções 1 (regras), 2 (glossário), 4 (vozes), 5 (ma
    - O que a memória de tradução já resolve não aparece (fica gravado no próprio lote).
    - Um EN repetido no lote, com o mesmo quem fala, aparece uma vez só, com `(×N)` no fim: traduza uma vez, e o
      `importar` copia o PT para as outras ocorrências. Se uma delas pedir outra tradução, grave o id dela também.
+   - Um EN só de pontuação ("...", "!?", "—") já sai com o PT igual ao EN e não é listado. O `importar` recusa o
+     lote se um desses receber um PT com palavras: é sinal de ids trocados no `_pt.json`.
 3. Traduza **todas** as linhas listadas e grave `traducao/lotes/L0001_pt.json` = `{"id": "tradução", ...}` (JSON
    válido; o `\n` literal do jogo vira `\\n`).
 4. `python extrator/qa.py --lote L0001`: grava `traducao/qa.json` e imprime as contagens. Leia só as linhas

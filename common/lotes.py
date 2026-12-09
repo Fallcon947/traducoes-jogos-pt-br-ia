@@ -20,6 +20,7 @@ Uso (a partir da pasta do jogo, com o Python do projeto):
         id|quem fala ou coluna|EN            (com «antes: …» em falas curtas)
       Um EN que se repete no lote (com o mesmo quem fala) aparece uma vez só, com "(×N)" no fim: traduza uma vez,
       e o importar copia o PT para as outras N-1 ocorrências (gravar o id de uma delas no _pt.json vale mais).
+      Um EN só de pontuação ("...", "!?", "—") já sai com o PT igual ao EN e não é listado.
       Grava traducao/lotes/L0001.json (o lote). O tradutor grava traducao/lotes/L0001_pt.json = {id: PT}.
   python extrator/lotes.py revisar <qtd> [prefixo] [--qa TIPO] [--busca REGEX] [--chaves k1,k2] [--sugerir]
       lote de textos JÁ traduzidos, para corrigir: os sinalizados pelo último qa.py (--qa acento, --qa misto...),
@@ -31,7 +32,8 @@ Uso (a partir da pasta do jogo, com o Python do projeto):
   python extrator/lotes.py importar L0001
       leva o PT do lote (memória + L0001_pt.json) para textos/, só onde o EN ainda confere, e apaga o lote.
       Recusa o lote inteiro se o L0001_pt.json não for UTF-8/JSON válido ou se algum PT vier corrompido
-      ("?" no lugar de acento, mojibake): corrija o arquivo e importe de novo. Recusa também na branch main
+      ("?" no lugar de acento, mojibake) ou se um EN só de pontuação ("...") recebeu um PT com palavras (ids
+      trocados no _pt.json): corrija o arquivo e importe de novo. Recusa também na branch main
       (trabalhe num branch traducao/<jogo>-<area>; quem mantém o projeto libera com TRADUCOES_PERMITIR_MAIN=1).
   python extrator/lotes.py ver <prefixo ou chave> [--pendentes|--traduzidos] [--busca REGEX] [--limite N]
       lista arquivo|chave|...|EN|PT sem gravar nada (para consultar contexto, conferir uma área ou achar um termo).
@@ -290,9 +292,16 @@ def novo(jogo, qtd, prefixo='', memoria=True):
     nome = proximo_nome(jogo)
     lote = {str(i): x for i, x in enumerate(itens, 1)}
     cont = collections.Counter()
+    for x in lote.values():
+        if so_pontuacao(x['en']):    # "...", "!?", "—": o PT é o próprio EN, sem passar pelo tradutor
+            x['pt'] = x['en']
+            x['memoria'] = 'pontuacao'
+            cont['pontuacao'] += 1
     if memoria:
         m = jogo.memoria()
         for x in lote.values():
+            if x['pt'] is not None:
+                continue
             t, pt = m.sugerir(x['en'])
             if t:
                 x['pt'] = pt
@@ -321,6 +330,11 @@ def novo(jogo, qtd, prefixo='', memoria=True):
         print(f"{i}|{jogo.rotulo(x)}|{x['en']}{ctx}{vezes}".replace('\n', '\\n'))
     print(f'#contagem: {len(resto)} para traduzir; {sum(repetidos.values())} repetido(s) no lote (recebem o PT '
           f'do primeiro); memória resolveu {sum(cont.values())} {dict(cont)}')
+
+
+def so_pontuacao(en):
+    """EN sem nenhuma letra ou número ("...", "!?", "……", "—"): não tem o que traduzir."""
+    return bool(en and en.strip()) and not re.search(r'\w', en)
 
 
 def marcar_repetidos(lote):
@@ -429,18 +443,26 @@ def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
 
 def itens_com_pt(jogo, nome):
     """Itens do lote com o PT (memória ou do tradutor). Um item marcado "igual" (repetido no lote) recebe o PT do
-    primeiro, a menos que o tradutor tenha gravado um PT para o próprio id."""
+    primeiro, a menos que o tradutor tenha gravado um PT para o próprio id. Recusa o lote se um EN só de
+    pontuação ("...") recebeu um PT com palavras: é sinal de ids trocados no _pt.json (a fala de outro item)."""
     with open(os.path.join(jogo.LOTES, nome + '.json'), encoding='utf-8') as f:
         lote = json.load(f)
     p = os.path.join(jogo.LOTES, nome + '_pt.json')
     pts = I.ler_pt(p, lote) if os.path.exists(p) else {}
     r = []
+    trocados = []
     for i, x in lote.items():
         pt = pts.get(i, x.get('pt'))
         if pt is None and x.get('igual') in lote:
             pt = pts.get(x['igual'], lote[x['igual']].get('pt'))
+        if pt is not None and so_pontuacao(x['en']) and re.search(r'\w', pt):
+            trocados.append(i)
         if pt is not None:
             r.append(dict(x, pt=pt, id=i))
+    if trocados:
+        raise SystemExit(f'{nome}: {len(trocados)} texto(s) só de pontuação receberam um PT com palavras (ids '
+                         f'{", ".join(trocados[:20])}). Provavelmente os ids do {nome}_pt.json estão trocados: confira '
+                         'esses itens e os vizinhos, deixe o PT deles igual ao EN (ou apague o id) e rode de novo.')
     return r
 
 
