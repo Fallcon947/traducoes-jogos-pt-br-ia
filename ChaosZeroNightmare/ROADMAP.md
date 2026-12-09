@@ -20,12 +20,12 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-09 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**24,2% traduzido**: 42.549 de 175.742 textos (133.193 pendentes). Arquivos: 107 de 261 completos; faltam 154 (0 🔄 parciais e 154 ⬜ não iniciados).
+**26,3% traduzido**: 46.296 de 175.742 textos (129.446 pendentes). Arquivos: 108 de 261 completos; faltam 153 (0 🔄 parciais e 153 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
-| historia | 38,5% | 29.872 / 77.623 | 47.751 | 13 / 0 / 14 | 14 |
+| historia | 43,3% | 33.619 / 77.623 | 44.004 | 14 / 0 / 13 | 13 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 <!-- estado:fim -->
@@ -183,7 +183,7 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 10. Histórias secundárias (`historia/` fora de `story_main`) — 🔄 [muito alto], dividir por arquivo
 
-<!-- etapa: historia/ !historia/story_main -->**Progresso:** 15,0% (7.946 de 53.053 textos); 45.107 pendentes em 13 de 20 arquivo(s).<!-- /etapa -->
+<!-- etapa: historia/ !historia/story_main -->**Progresso:** 22,0% (11.693 de 53.053 textos); 41.360 pendentes em 12 de 20 arquivo(s).<!-- /etapa -->
 
 | Arquivo | Falas | Estado |
 |---|---:|---|
@@ -273,7 +273,7 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## historia
 
-38,5% traduzido · 47.751 pendentes · 14 arquivo(s) faltando (0 🔄, 14 ⬜) e 13 ✅ completo(s).
+43,3% traduzido · 44.004 pendentes · 13 arquivo(s) faltando (0 🔄, 13 ⬜) e 14 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -281,7 +281,6 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `historia/story_etc.json` | 0,0% | 9.005 | 9.005 |
 | ⬜ | `historia/story_friendship.json` | 0,0% | 5.369 | 5.369 |
 | ⬜ | `historia/story_char_messenger_chat.json` | 0,0% | 4.716 | 4.716 |
-| ⬜ | `historia/story_visit.json` | 0,0% | 3.747 | 3.747 |
 | ⬜ | `historia/story_main_part1.json` | 0,0% | 2.644 | 2.644 |
 | ⬜ | `historia/story_trauma_code_1041.json` | 0,0% | 1.801 | 1.801 |
 | ⬜ | `historia/story_trauma_code_30134.json` | 0,0% | 1.580 | 1.580 |
