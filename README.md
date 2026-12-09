@@ -12,7 +12,7 @@ Launcher que instala traduções para o português do Brasil em vários jogos.
 | Jogo | Versão da tradução | Traduzido | Detalhes |
 |---|---|---|---|
 | Punishing: Gray Raven (Steam global) | v1.2, para o jogo 4.9.1 | 86,8% <!-- progresso:PGR --> | [Leia-me](PGR/README.md) · [Roadmap](PGR/ROADMAP.md) · [Mapa do progresso](PGR/STATUS.md) |
-| Chaos Zero Nightmare (STOVE) | v0.3, para o build 198: interface e história principal | 19,7% <!-- progresso:ChaosZeroNightmare --> | [Leia-me](ChaosZeroNightmare/README.md) · [Roadmap](ChaosZeroNightmare/ROADMAP.md) · [Mapa do progresso](ChaosZeroNightmare/STATUS.md) |
+| Chaos Zero Nightmare (STOVE) | v0.3, para o build 198: interface e história principal | 24,2% <!-- progresso:ChaosZeroNightmare --> | [Leia-me](ChaosZeroNightmare/README.md) · [Roadmap](ChaosZeroNightmare/ROADMAP.md) · [Mapa do progresso](ChaosZeroNightmare/STATUS.md) |
 
 "Traduzido" é a parte dos textos do jogo já em português. O leia-me de cada jogo diz o que está traduzido e o que mudou em cada versão; o roadmap traz as próximas etapas; o mapa do progresso, o que falta em cada arquivo.
 
