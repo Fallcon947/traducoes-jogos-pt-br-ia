@@ -2,6 +2,8 @@
 
 Launcher que instala traduções para o português do Brasil em vários jogos.
 
+Acompanhe o progresso de cada jogo e baixe o launcher na página do projeto: **[fallcon947.github.io/traducoes-jogos-pt-br-ia](https://fallcon947.github.io/traducoes-jogos-pt-br-ia/)**.
+
 > **Aviso:** este é um projeto de fãs, feito pela comunidade e sem fins lucrativos. Não é oficial nem tem ligação,
 > patrocínio ou aprovação das desenvolvedoras e publicadoras dos jogos (como Kuro Games, Smilegate e STOVE). Os nomes
 > e marcas dos jogos pertencem aos seus donos. A tradução altera arquivos do jogo: use por sua conta e risco,
