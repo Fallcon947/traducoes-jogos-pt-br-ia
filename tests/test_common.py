@@ -231,6 +231,31 @@ class Lotes(unittest.TestCase):
         dados = self.jogo.ler('historia/cap2.json')
         self.assertEqual([dados[k][1] for k in 'abcd'], ['Obrigada.', 'Obrigado.', 'Obrigada.', 'Valeu.'])
 
+    def test_so_pontuacao(self):
+        self.jogo.gravar('historia/cap3.json', {
+            'a': ['...', None, 'Lucia'],
+            'b': ['Wait!', None, 'Lucia'],
+            'c': ['...', None, 'Lee'],
+            'd': ['!?', None, 'Lee'],
+        })
+        saida = self._rodar(L.novo, self.jogo, 10, 'historia/cap3')
+        self.assertIn('2|Lucia|Wait!', saida)    # só a fala com palavras vai para o tradutor
+        self.assertNotIn('1|', saida)
+        self.assertIn("'pontuacao': 3", saida)
+        # ids trocados: a fala de "Wait!" foi parar no "..." -> o lote é recusado, nada é gravado
+        with open(os.path.join(self.jogo.LOTES, 'L0001_pt.json'), 'w', encoding='utf-8') as f:
+            json.dump({'1': 'Espere!', '2': '...'}, f, ensure_ascii=False)
+        with self.assertRaises(SystemExit):
+            self._rodar(L.importar, self.jogo, 'L0001')
+        self.assertIsNone(self.jogo.ler('historia/cap3.json')['a'][1])
+        with open(os.path.join(self.jogo.LOTES, 'L0001_pt.json'), 'w', encoding='utf-8') as f:
+            json.dump({'2': 'Espere!'}, f, ensure_ascii=False)
+        self._rodar(L.importar, self.jogo, 'L0001')
+        dados = self.jogo.ler('historia/cap3.json')
+        self.assertEqual([dados[k][1] for k in 'abcd'], ['...', 'Espere!', '...', '!?'])
+        self.assertFalse(L.so_pontuacao('') or L.so_pontuacao('Hm...') or L.so_pontuacao('  '))
+        self.assertTrue(L.so_pontuacao('……') and L.so_pontuacao('—'))
+
     def test_memoria_resolve_marcas(self):
         self._rodar(L.novo, self.jogo, 10, 'interface/')
         with open(os.path.join(self.jogo.LOTES, 'L0001.json'), encoding='utf-8') as f:

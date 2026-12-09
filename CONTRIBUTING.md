@@ -58,7 +58,7 @@ Tudo roda **dentro da pasta do jogo**, com o Python 3.14 (`python`). Os exemplos
 
 1. **Tirar um lote:** `python extrator/lotes.py novo 120 itens/`.
    - O script grava `traducao/lotes/L0001.json`.
-   - Ele lista só o que a memória de tradução não resolveu, com os termos do glossário presentes e, nas falas curtas da história, a fala anterior. Um texto repetido no lote aparece uma vez só, com `(×N)`: o agente traduz uma vez, e o `importar` copia a tradução para as repetições.
+   - Ele lista só o que a memória de tradução não resolveu, com os termos do glossário presentes e, nas falas curtas da história, a fala anterior. Um texto repetido no lote aparece uma vez só, com `(×N)`: o agente traduz uma vez, e o `importar` copia a tradução para as repetições. Textos só de pontuação ("...", "!?") já saem com a tradução igual ao original e não são listados.
 2. **Traduzir:** o agente grava `traducao/lotes/L0001_pt.json` no formato `{"id": "tradução", ...}`, com todas as linhas do lote. O arquivo é gravado pela ferramenta de escrita de arquivos do agente, nunca por comando no terminal (argumento, pipe, `echo`): no Windows, o terminal troca os acentos por `?`.
 3. **Conferir:** `python extrator/qa.py --lote L0001`. O QA aponta marcações diferentes do inglês, termos fora do glossário, gênero do Comandante, textos que ficaram em inglês ou com inglês misturado, acentos corrompidos e tamanho. Corrija o que for erro de verdade.
 4. **Importar:** `python extrator/lotes.py importar L0001`. O PT vai para `textos/` (só onde o inglês ainda confere) e o lote é apagado. Se algum texto vier corrompido, nada é importado: corrija o `_pt.json` e importe de novo.
