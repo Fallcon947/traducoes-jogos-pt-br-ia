@@ -17,7 +17,7 @@ Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de u
 | `ChaosZeroNightmare/` | Chaos Zero Nightmare — interface e história principal traduzidas (v0.3); outras histórias, cartas e itens pendentes |
 | `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, branch e pull request, sem fork) |
 | `common/` | Código compartilhado: o motor dos lotes e do QA, memória de tradução, glossário, integridade, estado e a verificação dos PRs (`common/README.md`) |
-| `docs/` | Página do projeto no GitHub Pages (`https://fallcon947.github.io/traducoes-jogos-pt-br-ia/`, servida da pasta `docs/` da `main`): botão de download do launcher e, por jogo, % traduzida, versão, novidades, etapas e progresso por área. Sem build: o `app.js` lê na hora o `README.md` da raiz (tabela "Jogos"), o `catalogo.json`, o `ROADMAP.md` e o `README.md` de cada jogo, e a API de releases (tag `v*`). Um jogo novo aparece sozinho pela linha dele na tabela "Jogos". Teste local: sirva a raiz e abra `docs/index.html?base=/` |
+| `docs/` | Página do projeto no GitHub Pages (`https://fallcon947.github.io/traducoes-jogos-pt-br-ia/`, servida da pasta `docs/` da `main`): botão de download do launcher e um card por jogo, em ordem alfabética, com o ícone (`<Pasta>/icone.png`), a % traduzida e a data da última atualização; clicar no card troca os cards pelo detalhe do jogo (endereço `#<Pasta>`): versão, novidades, etapas, progresso por área e versões publicadas. Sem build: o `app.js` lê na hora o `README.md` da raiz (tabela "Jogos"), o `catalogo.json`, o `ROADMAP.md` e o `README.md` de cada jogo, e a API de releases (tag `v*`). Um jogo novo aparece sozinho pela linha dele na tabela "Jogos". Teste local: sirva a raiz e abra `docs/index.html?base=/` |
 | `tests/` | Testes automáticos (`python -m unittest discover -s tests`, só biblioteca padrão) |
 | `.github/` | Verificação automática dos pull requests (`workflows/verificar-pr.yml`) e o modelo de descrição do PR |
 | `launcher/release.py` | Compila o launcher, confere e monta os ZIPs dos releases e assina o catálogo (seção Release) |
@@ -82,7 +82,7 @@ Não crie outros `.md` de instruções (notas, instruções por tarefa, glossár
 | `payload/` | Gerado pelo montador; fora do git (vai no ZIP) |
 | `manifest.json`, `traducao.json` | Pacote para o launcher e versões (seção Launcher) |
 | `glossario.json` | Glossário no formato de `common/glossario.py` (veja "Glossário" abaixo) |
-| `icone.png` | Opcional: ícone do cartão no launcher |
+| `icone.png` | Ícone do jogo, quadrado: no cartão do launcher e na página do projeto. PGR e CZN usam o ícone embutido no executável do jogo |
 
 **Glossário.** Todo jogo segue o mesmo padrão:
 

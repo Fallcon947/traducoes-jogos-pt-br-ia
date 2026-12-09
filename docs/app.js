@@ -78,7 +78,25 @@ function barraEtapa(texto) {
   return `<div class="mini${p < 100 ? ' parcial' : ''}"><i style="width:${p}%"></i></div>`;
 }
 
-function cartao(j, versoes, roadmap, mudancas) {
+// Ícone do jogo (<Pasta>/icone.png); sem ele, as iniciais do nome.
+function icone(j, classe) {
+  const iniciais = esc(j.nome.split(/\s+/).filter(p => /^[A-Z0-9]/i.test(p)).slice(0, 2).map(p => p[0]).join('').toUpperCase());
+  return `<span class="${classe}"><img src="${BASE}${j.pasta}/icone.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'${iniciais}'}))"></span>`;
+}
+
+// Card da tela inicial: ícone, nome, % atual e data da última atualização. Abre o detalhe (#<Pasta>).
+function card(j) {
+  const v = j.versoes[0];
+  return `<a class="card" href="#${encodeURIComponent(j.pasta)}">
+    ${icone(j, 'card-icone')}
+    <span class="card-nome">${esc(j.nome)}<small>${esc(j.plataforma)}</small></span>
+    <span class="card-pct">${esc(j.pct)}<small>traduzido</small></span>
+    <span class="card-data">${v ? `Atualizada em ${data(v.atualizado_em)}` : 'Ainda sem versão publicada'}</span>
+  </a>`;
+}
+
+function detalhe(j) {
+  const { versoes, roadmap, mudancas } = j;
   const v = versoes[0];
   const pct = numero(j.pct);
   const etiquetas = v ? [`Tradução v${v.traducao}`, `Jogo ${v.jogo}`, `Atualizada em ${data(v.atualizado_em)}`] : [j.resumo];
@@ -91,21 +109,51 @@ function cartao(j, versoes, roadmap, mudancas) {
   const areas = roadmap.areas.map(a => `<tr><td>${esc(a.area)}</td><td class="num">${esc(a.pct)}</td>` +
     `<td class="num">${esc(a.textos)}</td><td class="num">${esc(a.pend)}</td></tr>`).join('');
   const historico = versoes.map(x => `<li><b>v${esc(x.traducao)}</b> · ${data(x.atualizado_em)} · jogo ${esc(x.jogo)}</li>`).join('');
-  return `<article class="jogo">
-    <div class="jogo-topo"><h3>${esc(j.nome)}<span class="plataforma">${esc(j.plataforma)}</span></h3>
-      <span class="pct">${esc(j.pct)}</span></div>
+  const lista = itens => `<ul class="mudancas">${itens.map(m => `<li>${inline(m, j.pasta)}</li>`).join('')}</ul>`;
+  return `<a class="voltar" href="#">← Todos os jogos</a>
+  <article class="jogo">
+    <div class="jogo-topo">
+      ${icone(j, 'detalhe-icone')}
+      <div class="jogo-titulo"><h2>${esc(j.nome)}</h2><span class="plataforma">${esc(j.plataforma)}</span></div>
+      <span class="pct">${esc(j.pct)}</span>
+    </div>
     <div class="barra" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Traduzido"><i style="width:${pct}%"></i></div>
     <div class="versao">${etiquetas.map(t => `<span class="etiqueta">${esc(t)}</span>`).join('')}</div>
     ${v ? `<p class="conteudo">${esc(v.conteudo)}</p>` : ''}
-    ${mudancas.length ? `<details open><summary>Novidades</summary><ul class="mudancas">${mudancas.slice(0, 3).map(m => `<li>${inline(m, j.pasta)}</li>`).join('')}</ul>
-      ${mudancas.length > 3 ? `<details><summary>Versões anteriores</summary><ul class="mudancas">${mudancas.slice(3).map(m => `<li>${inline(m, j.pasta)}</li>`).join('')}</ul></details>` : ''}</details>` : ''}
-    ${etapas ? `<details><summary>Etapas da tradução</summary><ul class="etapas">${etapas}</ul></details>` : ''}
+    ${mudancas.length ? `<details open><summary>Novidades</summary>${lista(mudancas.slice(0, 3))}
+      ${mudancas.length > 3 ? `<details><summary>Versões anteriores</summary>${lista(mudancas.slice(3))}</details>` : ''}</details>` : ''}
+    ${etapas ? `<details open><summary>Etapas da tradução</summary><ul class="etapas">${etapas}</ul></details>` : ''}
     ${areas ? `<details><summary>Progresso por área</summary><div class="tabela"><table><thead><tr><th>Área</th><th class="num">%</th><th class="num">Traduzidos / total</th><th class="num">Pendentes</th></tr></thead><tbody>${areas}</tbody></table></div></details>` : ''}
     ${historico ? `<details><summary>Versões publicadas</summary><ul class="mudancas">${historico}</ul></details>` : ''}
     <div class="links"><a href="${GITHUB}/blob/main/${j.pasta}/README.md">Leia-me</a>
       <a href="${GITHUB}/blob/main/${j.pasta}/ROADMAP.md">Roadmap</a>
       <a href="${GITHUB}/blob/main/${j.pasta}/ROADMAP.md#mapa-por-arquivo">O que falta, arquivo por arquivo</a></div>
   </article>`;
+}
+
+let JOGOS = null;
+
+// Sem "#<Pasta>" no endereço: os cards. Com ele: só o detalhe daquele jogo (o botão Voltar do navegador volta aos cards).
+function mostrar() {
+  const lista = document.getElementById('lista');
+  const det = document.getElementById('detalhe');
+  if (!JOGOS) return;
+  const pasta = decodeURIComponent(location.hash.slice(1));
+  const j = JOGOS.find(x => x.pasta === pasta);
+  if (j) {
+    det.innerHTML = detalhe(j);
+    lista.hidden = true;
+    det.hidden = false;
+    document.title = `${j.nome} — Traduções PT-BR`;
+    det.scrollIntoView({ block: 'start' });
+  } else {
+    const vindoDoDetalhe = !det.hidden;
+    lista.hidden = false;
+    det.hidden = true;
+    if (vindoDoDetalhe) document.getElementById('jogos').scrollIntoView({ block: 'center' });
+    det.innerHTML = '';
+    document.title = 'Traduções PT-BR — jogos traduzidos para o português do Brasil';
+  }
 }
 
 async function carregarJogos() {
@@ -119,21 +167,24 @@ async function carregarJogos() {
         (porPasta[pasta] ||= []).push(e);
       }
     }
-    const jogos = lerJogos(readme);
-    const cartoes = await Promise.all(jogos.map(async j => {
-      const [roadmap, leia] = await Promise.all([
+    JOGOS = await Promise.all(lerJogos(readme).map(async j => {
+      const [roadmap, mudancas] = await Promise.all([
         texto(`${j.pasta}/ROADMAP.md`).then(lerRoadmap).catch(() => ({ areas: [], etapas: [] })),
         texto(`${j.pasta}/README.md`).then(lerMudancas).catch(() => []),
       ]);
       const versoes = (porPasta[j.pasta] || []).sort((a, b) => b.atualizado_em.localeCompare(a.atualizado_em) || numero(b.traducao) - numero(a.traducao));
-      return cartao(j, versoes, roadmap, leia);
+      return { ...j, versoes, roadmap, mudancas };
     }));
-    alvo.innerHTML = cartoes.join('') || '<p class="fraco">Nenhum jogo encontrado.</p>';
+    JOGOS.sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+    alvo.innerHTML = JOGOS.map(card).join('') || '<p class="fraco">Nenhum jogo encontrado.</p>';
     document.getElementById('atualizado').textContent = `Dados lidos do repositório em ${new Date().toLocaleString('pt-BR')}`;
+    mostrar();
   } catch (e) {
     alvo.innerHTML = `<p class="erro">Não foi possível carregar o progresso agora (${esc(e.message)}). Veja no <a href="${GITHUB}">GitHub</a>.</p>`;
   }
 }
+
+window.addEventListener('hashchange', mostrar);
 
 async function carregarLauncher() {
   const botao = document.getElementById('baixar');
