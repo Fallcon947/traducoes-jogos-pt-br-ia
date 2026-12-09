@@ -1,4 +1,4 @@
-# PGR PT-BR v1.2 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.3 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 86,8% dos textos do jogo traduzidos** (774.659 de 892.469). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](STATUS.md).
@@ -23,6 +23,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.3):** interface concluída (cerca de 650 textos: carimbos e molduras do chat, nomes de teclas, cenários do modo foto, pacotes de download e falas da Celica), com correções de revisão na interface. Histórias ocultas 01 a 12 revisadas por contexto, com cerca de 800 textos corrigidos (frases sem sentido, concordância, gênero de quem fala, rótulos). A porcentagem passou a contar 109 mil textos encontrados depois da v1.2, ainda em inglês (cerca de 87% do total traduzido).
 - **Dezembro de 2026 (v1.2):** combate e itens concluídos, com cerca de 8.500 textos novos: dicas e mensagens das fases de combate, lore e descrições dos itens (98,8% dos textos do jogo traduzidos).
 - **Dezembro de 2026 (v1.1, launcher v1.1):** cerca de 13 mil textos novos: tutoriais, guias de personagem e parte das habilidades (97,7% dos textos do jogo traduzidos). Acentos e marcações de cor corrigidos nesses textos. O launcher passou a restaurar o original mesmo quando o jogo atualizou um arquivo que a tradução não alterava.
 - **Dezembro de 2026 (launcher v1.0):** o pacote da tradução passou a ser baixado pelo launcher a partir de um catálogo assinado no GitHub. O ZIP do launcher ficou com menos de 1 MB.
