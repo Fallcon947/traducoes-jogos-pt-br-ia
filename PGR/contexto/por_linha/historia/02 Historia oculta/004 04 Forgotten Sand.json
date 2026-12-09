@@ -1,0 +1,37 @@
+{
+ "movieyc00401ba": {
+  "6": {"Params[2]": "Sim. Conexão estabelecida. O nível de corrupção não é grave."},
+  "8": {"Params[2]": "Esse grandão é incrível mesmo."},
+  "10": {"Params[2]": "Se possível, vamos ler parte das memórias dele e procurar informações que valha a pena relatar."}
+ },
+ "movieyc00402ba": {
+  "4": {"Params[2]": "Zack, você acha que o coelho tem razão? Ou o burro?"},
+  "6": {"Params[2]": "...Zack... Zack acha que..."},
+  "8": {"Params[1]": "Mordomo da propriedade", "Params[2]": "Senhorita, está na hora."},
+  "10": {"Params[2]": "Emma pulou de cima de Zack e caiu direto nos braços do mordomo."},
+  "12": {"Params[1]": "Mordomo da propriedade"}
+ },
+ "movieyc00403ba": {
+  "4": {"Params[1]": "Mordomo da propriedade"},
+  "6": {"Params[1]": "Mordomo da propriedade"},
+  "7": {"Params[2]": "E as defesas, todas ligadas?"},
+  "8": {"Params[1]": "Mordomo da propriedade", "Params[2]": "Estão todas ligadas, mas devem durar no máximo quarenta minutos."},
+  "10": {"Params[1]": "Mordomo da propriedade"},
+  "11": {"Params[1]": "Mordomo da propriedade"}
+ },
+ "movieyc00404ba": {
+  "8": {"Params[2]": "Zack... é forte... Mais forte que... o inimigo..."},
+  "9": {"Params[2]": "Zack... vai... levar Emma... de volta para... Copperfield..."}
+ },
+ "movieyc00405ba": {
+  "6": {"Params[1]": "Mordomo da propriedade", "Params[2]": "Pois bem. Mestre, senhorita. Desejo a vocês dois uma boa viagem."},
+  "8": {"Params[2]": "Emma, a entrada em Babylonia é limitada..."},
+  "9": {"Params[1]": "Mordomo da propriedade", "Params[2]": "Não se preocupe, senhorita. O Mestre já fez backup dos nossos dados. Estaremos com você de outra forma em Babylonia."}
+ },
+ "movieyc00406ba": {
+  "4": {"Params[1]": "Mordomo da propriedade"},
+  "5": {"Params[2]": "O mordomo observa o último avião deixar o jardim interno."},
+  "6": {"Params[2]": "Atrás dele, uma horda de frames Corrompidos e Zack, já corrompido."},
+  "7": {"Params[1]": "Mordomo da propriedade", "Params[2]": "Pois bem. Mestre, senhorita. Desejo a vocês dois uma boa viagem."}
+ }
+}

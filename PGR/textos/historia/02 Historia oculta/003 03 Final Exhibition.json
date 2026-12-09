@@ -11,7 +11,7 @@
     "_nome": "Vintage Taste",
     "4": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["So this is the entrance...", "Então esta é a entrada..."]},
     "5": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Defensive mechanisms all over the place... There should be a control center in here somewhere...", "Mecanismos de defesa por toda parte... Deve haver uma central de controle em algum lugar aqui..."]},
-    "6": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["I'll have to turn it off, lest it perturbs Miss Luna.", "Vou ter que desativá-la para não incomodar a senhorita Luna."]},
+    "6": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["I'll have to turn it off, lest it perturbs Miss Luna.", "Vou ter que desativá-la, para não incomodar a Srta. Luna."]},
     "7": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"]},
     "8": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["...Not a single welcome? Alright.", "...Nenhuma recepção? Está bem."]},
     "9": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Then I'll help myself.", "Então vou entrar por conta própria."]}
@@ -19,39 +19,39 @@
   "assets/temp/bytes/client/movie/movies/movieyc00303ba.tab.bytes": {
     "_nome": "Enjoyment",
     "4": {"_quem": "", "_tipo": "301", "Params[2]": ["Connecting—", "Conectando—"]},
-    "5": {"_quem": "Gabriel", "_tipo": "301", "Params[2]": ["Miss Luna is following the Gray Ravens tightly. She will be there soon.", "A senhorita Luna está seguindo a Gray Raven de perto. Logo chegará aí."]},
-    "6": {"_quem": "Gabriel", "_tipo": "301", "Params[2]": ["If you greet them with this current setup, Miss Luna will be sorely disappointed.", "Se você recebê-los com tudo nesse estado, a senhorita Luna vai ficar muito decepcionada."]},
+    "5": {"_quem": "Gabriel", "_tipo": "301", "Params[2]": ["Miss Luna is following the Gray Ravens tightly. She will be there soon.", "A Srta. Luna está seguindo a Gray Raven de perto. Logo chegará aí."]},
+    "6": {"_quem": "Gabriel", "_tipo": "301", "Params[2]": ["If you greet them with this current setup, Miss Luna will be sorely disappointed.", "Se você recebê-los com tudo nesse estado, a Srta. Luna vai ficar muito decepcionada."]},
     "7": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["I know, I know. I'm working on it.", "Eu sei, eu sei. Estou cuidando disso."]},
     "8": {"_quem": "Gabriel", "_tipo": "301", "Params[2]": ["You seem to be enjoying yourself a little too much.", "Você parece estar se divertindo um pouco demais."]},
     "9": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"]},
-    "10": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Aha, you got me...", "Você me pegou..."]},
+    "10": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Aha, you got me...", "Ah, você me pegou..."]},
     "12": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Well, Mr. Gabriel, you need to learn to calm your nerves from time to time, you know?", "Bem, Sr. Gabriel, você precisa aprender a acalmar seus nervos de vez em quando, sabe?"]},
     "13": {"_quem": "Gabriel", "_tipo": "301", "Params[2]": ["I don't have \"nerves.\"", "Não tenho \"nervos\"."]},
     "14": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"]},
     "15": {"_quem": "Gabriel", "_tipo": "301", "Params[2]": ["I don't know why you find it funny. Anyhow, do not disappoint Miss Luna.", "Não sei por que acha engraçado. De qualquer forma, não desaponte a Srta. Luna."]},
     "16": {"_quem": "", "_tipo": "301", "Params[2]": ["Disconnected—", "Desconectado—"]},
-    "17": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Ah, that little... Not just without nerves, he doesn't even have a sense of humor...", "Ah, aquele pequeno... Não só sem nervos, ele nem tem senso de humor..."]}
+    "17": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Ah, that little... Not just without nerves, he doesn't even have a sense of humor...", "Ah, aquele... Além de não ter nervos, não tem nem senso de humor..."]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00304ba.tab.bytes": {
     "_nome": "Smiling Devil",
-    "4": {"_quem": "Construct Leader", "_tipo": "301", "Params[1]": ["Construct Leader", "Constructo Líder"], "Params[2]": ["Ascendant trails extended all the way here!", "As trilhas Ascendentes se estenderam até aqui!"]},
-    "7": {"_quem": "Construct Soldier", "_tipo": "301", "Params[1]": ["Construct Soldier", "Soldado Constructo"], "Params[2]": ["Leader, is it really okay for us to go in this deep?", "Líder, está tudo bem se formos tão fundo?"]},
-    "8": {"_quem": "Construct Leader", "_tipo": "301", "Params[1]": ["Construct Leader", "Constructo Líder"], "Params[2]": ["This is our mission. If we don't manage to provide intel, then our already scarce military cannot be deployed effectively.", "Esta é a nossa missão. Se não conseguirmos fornecer informações, nossos militares já escassos não podem ser implantados de forma eficaz."]},
-    "9": {"_quem": "Construct Leader", "_tipo": "301", "Params[1]": ["Construct Leader", "Constructo Líder"], "Params[2]": ["If there are any dangers, I'll be the last to recall my consciousness, and I'll keep you all safe!", "Se houver algum perigo, serei o último a lembrar minha consciência, e vou mantê-los todos seguros!"]},
-    "10": {"_quem": "Construct Soldier", "_tipo": "301", "Params[1]": ["Construct Soldier", "Soldado Constructo"], "Params[2]": ["Understood! Leader!", "Entendido! Líder!"]}
+    "4": {"_quem": "Construct Leader", "_tipo": "301", "Params[1]": ["Construct Leader", "Líder dos Constructos"], "Params[2]": ["Ascendant trails extended all the way here!", "Os rastros dos Ascendentes chegam até aqui!"]},
+    "7": {"_quem": "Construct Soldier", "_tipo": "301", "Params[1]": ["Construct Soldier", "Soldado Constructo"], "Params[2]": ["Leader, is it really okay for us to go in this deep?", "Líder, tem certeza de que podemos avançar tanto?"]},
+    "8": {"_quem": "Construct Leader", "_tipo": "301", "Params[1]": ["Construct Leader", "Líder dos Constructos"], "Params[2]": ["This is our mission. If we don't manage to provide intel, then our already scarce military cannot be deployed effectively.", "Esta é a nossa missão. Se não conseguirmos informações, nossas forças, que já são poucas, não poderão ser mobilizadas com eficácia."]},
+    "9": {"_quem": "Construct Leader", "_tipo": "301", "Params[1]": ["Construct Leader", "Líder dos Constructos"], "Params[2]": ["If there are any dangers, I'll be the last to recall my consciousness, and I'll keep you all safe!", "Se houver algum perigo, serei o último a fazer o recall da consciência e vou manter todos vocês em segurança!"]},
+    "10": {"_quem": "Construct Soldier", "_tipo": "301", "Params[1]": ["Construct Soldier", "Soldado Constructo"], "Params[2]": ["Understood! Leader!", "Entendido, Líder!"]}
   },
   "assets/temp/bytes/client/movie/movies/movieyc00306ba.tab.bytes": {
     "_nome": "Taming",
-    "4": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Well well, I am here at last.", "Bem, bem, eu estou aqui finalmente."]},
-    "5": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["The dismay you caused on your path here... Is a stain on this estate...", "O desânimo que causou em seu caminho aqui... É uma mancha nesta propriedade..."]},
-    "6": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"], "Params[2]": ["Unforgivable...", "Imperdoável..."]},
-    "7": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Mr. Butler, if you truly find this unforgivable, why didn't you step out earlier to stop me?", "Sr. Butler, se realmente acha isso imperdoável, por que não saiu antes para me impedir?"]},
-    "8": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"]},
+    "4": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Well well, I am here at last.", "Ora, ora, enfim cheguei."]},
+    "5": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo da propriedade"], "Params[2]": ["The dismay you caused on your path here... Is a stain on this estate...", "O estrago que você causou no caminho até aqui... é uma mancha nesta propriedade..."]},
+    "6": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo da propriedade"], "Params[2]": ["Unforgivable...", "Imperdoável..."]},
+    "7": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Mr. Butler, if you truly find this unforgivable, why didn't you step out earlier to stop me?", "Sr. Mordomo, se acha isso tão imperdoável, por que não apareceu antes para me impedir?"]},
+    "8": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo da propriedade"]},
     "9": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["I see...", "Entendo..."]},
-    "10": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Protecting yourself, that is the very last order of your master, yes?", "Proteger-se, é a última ordem do seu mestre, não é?"]},
-    "11": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo imobiliário"]},
+    "10": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Protecting yourself, that is the very last order of your master, yes?", "Proteger a si mesmo: essa é a última ordem do seu mestre, não é?"]},
+    "11": {"_quem": "Estate Butler", "_tipo": "301", "Params[1]": ["Estate Butler", "Mordomo da propriedade"]},
     "12": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Just like Tifa in the beginning...", "Assim como Tifa no início..."]},
-    "13": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Humans, simple to a point. How boring.", "Humanos, simples até certo ponto. Que chato."]},
-    "14": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Come out. Let me test your mettle. You might still be useful.", "Saia. Deixe-me testar sua coragem. Você ainda pode ser útil."]}
+    "13": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Humans, simple to a point. How boring.", "Os humanos são simples até certo ponto. Que tédio."]},
+    "14": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Come out. Let me test your mettle. You might still be useful.", "Apareça. Deixe-me testar sua fibra. Talvez ainda me seja útil."]}
   }
 }

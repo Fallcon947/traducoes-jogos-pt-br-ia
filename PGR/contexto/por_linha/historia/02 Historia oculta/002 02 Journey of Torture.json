@@ -1,0 +1,29 @@
+{
+ "movieyc00201ba": {
+  "10": {"Params[2]": "Estou pronta."}
+ },
+ "movieyc00202ba": {
+  "8": {"Params[2]": "Sua modificação foi concluída com sucesso, Srta. Tifa."},
+  "14": {"Params[2]": "Você só precisa se familiarizar com o poder do vírus. Acredite, logo vai passar a gostar do seu novo corpo..."},
+  "15": {"Params[2]": "Mas devo lhe dizer que, neste lugar... você não é a única especial..."}
+ },
+ "movieyc00203ea": {
+  "5": {"Params[2]": "Ela arranca a cabeça de Musashi IX com facilidade e a ergue."},
+  "9": {"Params[2]": "Tifa encara hipnotizada a cabeça mecanoide. Parece imersa no próprio mundo..."},
+  "13": {"Params[2]": "...sobrevivi..."}
+ },
+ "movieyc00206ba": {
+  "8": {"Params[2]": "Um monstro cheio de espinhos... hã... parece bem... assustador..."},
+  "19": {"Params[2]": "O quê? Você... (Suspiro) Aguente firme até eu chegar!"},
+  "20": {"Params[2]": "Pode deixar, Capitão!"},
+  "24": {"Params[2]": "Hã, só de passagem, vim saber desse tal de \"Ascendente\" de que tanto falam."},
+  "26": {"Params[2]": "Hã, não exatamente! Só estamos tentando encontrar os Ascendentes e... dar uma boa surra neles!"}
+ },
+ "movieyc00206ea": {
+  "6": {"Params[2]": "Opa, esta ponte... não vai aguentar!"},
+  "11": {"Params[2]": "Principalmente aquele Roland. Um dia... eu vou..."},
+  "13": {"Params[2]": "Ei, que nome você disse? Não entendi! Pode repetir?"},
+  "16": {"Params[2]": "Tifa ignora Kamui e vai embora antes que a ponte desabe por completo."},
+  "19": {"Params[2]": "Ei! Capitão, ouviu isso? O alvo recuou!"}
+ }
+}

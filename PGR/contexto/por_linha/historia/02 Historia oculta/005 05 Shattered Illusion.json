@@ -1,0 +1,48 @@
+{
+ "movieyc00501ba": {
+  "10": {"Params[2]": "Este é um local de testes de M.I.N.D. do velho mundo. Precisamos chegar à área central deste prédio."}
+ },
+ "movieyc00502ba": {
+  "4": {"Params[2]": "Numa missão de reconhecimento, alguns esquadrões dos Abandonados entraram aqui por acidente."},
+  "5": {"Params[2]": "E a consciência deles acabou aprisionada pelos Corrompidos."},
+  "8": {"Params[1]": "Soldado dos Abandonados"},
+  "9": {"Params[1]": "Soldado dos Abandonados", "Params[2]": "Porque a nossa tecnologia de M.I.N.D. é antiquada demais..."},
+  "12": {"Params[2]": "Por isso vocês precisam de mim..."},
+  "18": {"Params[2]": "Então... o que querem que eu faça agora?"}
+ },
+ "movieyc00503ba": {
+  "4": {"Params[2]": "Você está indo muito bem... Obrigado, Liv. A maior parte da consciência dos nossos companheiros foi salva."},
+  "8": {"Params[1]": "Soldado dos Abandonados"},
+  "9": {"Params[1]": "Soldado dos Abandonados", "Params[2]": "Está criando outra consciência da Liv!"}
+ },
+ "movieyc00504ba": {
+  "4": {"Params[2]": "Liv, aguente firme! Nós vamos... dar um jeito de..."},
+  "5": {"Params[2]": "Até lá, não deixe que essa pseudoconsciência capture você. Senão, vai ser levada e aprisionada."},
+  "6": {"Params[2]": "E ela vai usurpar a sua M.I.N.D."},
+  "15": {"Params[1]": "Soldado dos Abandonados"}
+ },
+ "movieyc00505ba": {
+  "4": {"Params[1]": "Soldado dos Abandonados", "Params[2]": "Segundo o relatório de dados, a Liv já saiu da própria M.I.N.D."},
+  "5": {"Params[1]": "Soldado dos Abandonados"},
+  "8": {"Params[2]": "Só se ela conseguisse achar o caminho de volta para a própria M.I.N.D..."},
+  "9": {"Params[2]": "A Liv nos ajudou."},
+  "10": {"Params[2]": "Agora só nós podemos guiá-la de volta para a M.I.N.D. dela. Não podemos errar."},
+  "13": {"Params[1]": "Soldado dos Abandonados", "Params[2]": "Entendido!"}
+ },
+ "movieyc00506ba": {
+  "4": {"Params[2]": "Liv, você está quase lá!"},
+  "5": {"Params[2]": "Só falta passar por mais uma M.I.N.D."},
+  "11": {"Params[1]": "Soldado dos Abandonados", "Params[2]": "Watanabe! Aquela reação de antes... está aparecendo de novo!"},
+  "12": {"Params[1]": "Soldado dos Abandonados", "Params[2]": "É a pseudoconsciência da Liv!"}
+ },
+ "movieyc00506ea": {
+  "4": {"Params[2]": "Ha... ha... finalmente..."},
+  "7": {"Params[1]": "Soldado dos Abandonados"},
+  "10": {"Params[2]": "Liv, passe por ali, rápido!"},
+  "17": {"Params[1]": "Soldado dos Abandonados"},
+  "18": {"Params[1]": "Soldado dos Abandonados", "Params[2]": "A pseudoconsciência da Liv se refaz e tenta fechar a entrada da M.I.N.D....!"},
+  "21": {"Params[2]": "Usem todos os Dispositivos Inver e todo o poder de processamento! Mantenham a entrada aberta!"},
+  "24": {"Params[1]": "Soldado dos Abandonados", "Params[2]": "Entendido!"},
+  "32": {"Params[1]": "Soldado dos Abandonados", "Params[2]": "Não... falhamos... A Liv..."}
+ }
+}
