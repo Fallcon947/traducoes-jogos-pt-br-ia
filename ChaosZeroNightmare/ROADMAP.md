@@ -15,12 +15,12 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado.
 
 Atualizado em 2026-12-09 por `python extrator/lotes.py estado`. Mapa por arquivo, com as etiquetas ✅ 🔄 ⬜, em [`STATUS.md`](STATUS.md).
 
-**20,5% traduzido**: 35.953 de 175.742 textos (139.789 pendentes). Arquivos: 100 de 261 completos; faltam 161 (1 🔄 parciais e 160 ⬜ não iniciados).
+**24,2% traduzido**: 42.549 de 175.742 textos (133.193 pendentes). Arquivos: 107 de 261 completos; faltam 154 (0 🔄 parciais e 154 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
-| historia | 30,0% | 23.276 / 77.623 | 54.347 | 6 / 1 / 20 | 21 |
+| historia | 38,5% | 29.872 / 77.623 | 47.751 | 13 / 0 / 14 | 14 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 <!-- estado:fim -->

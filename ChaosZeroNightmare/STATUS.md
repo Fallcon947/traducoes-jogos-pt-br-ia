@@ -8,12 +8,12 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## Resumo
 
-**20,5% traduzido**: 35.953 de 175.742 textos (139.789 pendentes). Arquivos: 100 de 261 completos; faltam 161 (1 🔄 parciais e 160 ⬜ não iniciados).
+**24,2% traduzido**: 42.549 de 175.742 textos (133.193 pendentes). Arquivos: 107 de 261 completos; faltam 154 (0 🔄 parciais e 154 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
-| historia | 30,0% | 23.276 / 77.623 | 54.347 | 6 / 1 / 20 | 21 |
+| historia | 38,5% | 29.872 / 77.623 | 47.751 | 13 / 0 / 14 | 14 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 
@@ -67,22 +67,15 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `historia/story_visit.json` | 0,0% | 3.747 | 3.747 |
 | ⬜ | `historia/story_main_part1.json` | 0,0% | 2.644 | 2.644 |
 | ⬜ | `historia/story_trauma_code_1041.json` | 0,0% | 1.801 | 1.801 |
-| ⬜ | `historia/story_sub_part6.json` | 0,0% | 1.636 | 1.636 |
-| ⬜ | `historia/story_sub_part1new.json` | 0,0% | 1.601 | 1.601 |
 | ⬜ | `historia/story_trauma_code_30134.json` | 0,0% | 1.580 | 1.580 |
 | ⬜ | `historia/story_trauma_code_30048.json` | 0,0% | 1.356 | 1.356 |
 | ⬜ | `historia/story_trauma_code_1052.json` | 0,0% | 1.309 | 1.309 |
 | ⬜ | `historia/story_trauma_code_1004.json` | 0,0% | 1.172 | 1.172 |
-| ⬜ | `historia/story_sub_part5.json` | 0,0% | 1.069 | 1.069 |
 | ⬜ | `historia/story_trauma_code_1062.json` | 0,0% | 800 | 800 |
-| ⬜ | `historia/story_sub_part4.json` | 0,0% | 771 | 771 |
-| ⬜ | `historia/story_sub_part2.json` | 0,0% | 459 | 459 |
-| ⬜ | `historia/story_sub_part3.json` | 0,0% | 448 | 448 |
 | ⬜ | `historia/story_live_event.json` | 0,0% | 436 | 436 |
 | ⬜ | `historia/story_counseling_memoryerase.json` | 0,0% | 3 | 3 |
-| 🔄 | `historia/story_sub_part1.json` | 68,8% | 612 | 1.962 |
 
-<details><summary>✅ 6 arquivo(s) completo(s)</summary>
+<details><summary>✅ 13 arquivo(s) completo(s)</summary>
 
 - `historia/story_main_part1new.json` (3.416)
 - `historia/story_main_part2.json` (2.102)
@@ -90,6 +83,13 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 - `historia/story_main_part4.json` (3.774)
 - `historia/story_main_part5.json` (4.098)
 - `historia/story_main_part6.json` (5.357)
+- `historia/story_sub_part1.json` (1.962)
+- `historia/story_sub_part1new.json` (1.601)
+- `historia/story_sub_part2.json` (459)
+- `historia/story_sub_part3.json` (448)
+- `historia/story_sub_part4.json` (771)
+- `historia/story_sub_part5.json` (1.069)
+- `historia/story_sub_part6.json` (1.636)
 
 </details>
 
