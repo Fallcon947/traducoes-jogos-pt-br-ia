@@ -8,7 +8,7 @@ Feita para a versão 4.9.1 do jogo (Steam global). A tela inicial do launcher mo
 
 ## O que está traduzido
 
-- **História:** todas as cenas (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade) e 83 vídeos com legendas.
+- **História:** todas as cenas (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade) e 97 vídeos com legendas (14 delas vindas do PGR Localizer, do colaborador DridTy).
 - **Interface:** menus, mensagens, erros do servidor e textos fixos das telas.
 - **Outros textos:** missões, conquistas, condições, eventos e resumos de capítulo. Ficam no original os nomes próprios, os títulos de capítulos e eventos e os marcadores de editor ("New Text", "Placeholder text"), que o jogo substitui em tempo de execução.
 - **Tutoriais:** passos dos tutoriais e guias de personagem.
