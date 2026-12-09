@@ -1,10 +1,45 @@
 {
   "assets/temp/bytes/share/linkcraft/linkcraftskill.tab.bytes": {
-    "1": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"]},
-    "2": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"]},
-    "3": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"]},
-    "4": {"UnlockTips": ["Clear CRA-V to unlock", "Limpe o CRA-V para desbloquear"]},
-    "6": {"UnlockTips": ["Clear CRA-VI to unlock", "Limpe o CRA-VI para desbloquear"]},
-    "8": {"UnlockTips": ["Clear CRA-II to unlock", "Limpe o CRA-II para desbloquear"]}
+    "1": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"], "Name": ["Searing Missile I", null], "Desc": ["Summons 1 missile, <color=#9B372F>removing Swamp blocks and inflicting a medium amount of Combustible</color>, triggering the attack skill of the next chain.", null]},
+    "2": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"], "Name": ["Searing Missile II", null], "Desc": ["Summons 1 missile, <color=#9B372F>removing Swamp blocks and inflicting a medium amount of Combustible</color>, triggering the attack skill of the next chain.", null]},
+    "3": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"], "Name": ["Searing Missile III", null], "Desc": ["Summons 1 missile, <color=#9B372F>removing Swamp blocks and inflicting a medium amount of Combustible</color>, triggering the attack skill of the next chain.", null]},
+    "4": {"UnlockTips": ["Clear CRA-V to unlock", "Limpe o CRA-V para desbloquear"], "Name": ["Lava Burst", null], "Desc": ["Creates a cross-shaped Lava block. <color=#9B372F>Standing on it inflicts a small amount of Combustible and reduces the switch cooldown</color>, triggering the attack skill of the next chain.", null]},
+    "6": {"UnlockTips": ["Clear CRA-VI to unlock", "Limpe o CRA-VI para desbloquear"], "Name": ["Power Overload", null], "Desc": ["<color=#9B372F>Significantly increases the size</color> of missiles, Lava, and Explosive Projections <color=#9B372F>in subsequent chains</color> (their damage remains the same).", null]},
+    "8": {"UnlockTips": ["Clear CRA-II to unlock", "Limpe o CRA-II para desbloquear"], "Name": ["Power Compensation", null], "Desc": ["<color=#9B372F>Significantly increases the quantity</color> of missiles, Lava, and Explosive Projections <color=#9B372F>in subsequent chains</color>.", null]},
+    "5": {"Name": ["Inferno Strike", null], "Desc": ["Summons an Explosive Projection that <color=#9B372F>attacks a single target and inflicts a large amount of Combustible</color>, triggering the attack skill of the next chain.", null]},
+    "7": {"Name": ["Unrelenting Will", null], "Desc": ["<color=#9B372F>Significantly increases the damage</color> of missiles, Lava, and Explosive Projections <color=#9B372F>in subsequent chains</color>.", null]}
+  },
+  "assets/temp/bytes/share/linkcraft/linkcraftchapter.tab.bytes": {
+    "1": {"Name": ["Normal Stage", null]},
+    "2": {"Name": ["Hard Stage", null]}
+  },
+  "assets/temp/bytes/share/linkcraft/linkcraftlink.tab.bytes": {
+    "1": {"Name": ["Loop of Fire", null]}
+  },
+  "assets/temp/bytes/share/linkcraft/linkcraftstage.tab.bytes": {
+    "1": {"AffixDesc[0]": ["Ignition Tutorial Stage", null]},
+    "2": {"AffixDesc[0]": ["Link Tutorial Stage", null], "AffixDesc[1]": ["<color=#0D70BC>Swamp Floor</color>: Contaminates Signal Orbs while you stand on it. Remove it with Fireball or Lava Floor.", null]},
+    "3": {"AffixDesc[0]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", null]},
+    "4": {"AffixDesc[0]": ["<color=#0D70BC>Rattan Armor</color>: Trigger Ignition to remove it. Enemies with <color=#0D70BC>Rattan Armor</color> take reduced damage and contaminate Signal Orbs.", null], "AffixDesc[1]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", null]},
+    "5": {"AffixDesc[0]": ["<color=#0D70BC>Rattan Armor</color>: Trigger Ignition to remove it. Enemies with <color=#0D70BC>Rattan Armor</color> take reduced damage and contaminate Signal Orbs.", null], "AffixDesc[1]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", null]},
+    "6": {"AffixDesc[0]": ["<color=#0D70BC>Heavy Watermelon</color>: Appears in group and dies after being Ignited for 5s.", null]},
+    "7": {"AffixDesc[0]": ["<color=#0D70BC>Rattan Armor</color>: Can be removed with Ignition. Enemies with <color=#0D70BC>Rattan Armor</color> take reduced damage and contaminate Signal Orbs.", null], "AffixDesc[1]": ["<color=#0D70BC>Swamp Floor</color>: Contaminates Signal Orbs while you stand on it. Remove it with Fireball or Lava Floor.", null]},
+    "8": {"AffixDesc[0]": ["<color=#0D70BC>Swamp Floor</color>: Contaminates Signal Orbs while you stand on it. Remove it with Fireball or Lava Floor.", null], "AffixDesc[1]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", null]},
+    "9": {"AffixDesc[0]": ["<color=#0D70BC>Heavy Watermelon</color>: Appears in group and dies after being Ignited for 5s.", null], "AffixDesc[1]": ["<color=#0D70BC>Mega Watermelon</color>: After defeating 20 smaller Watermelons, the Mega Watermelon will appear.", null]},
+    "10": {"AffixDesc[0]": ["<color=#0D70BC>The Dominator</color>: A Golden Age deity who dominates <color=#0D70BC>Swamp Floor</color> and <color=#0D70BC>Rattan Armor</color>.", null]}
+  },
+  "assets/temp/bytes/client/linkcraft/linkcraftclientconfig.tab.bytes": {
+    "TipsSkillHadUsed": {"Value[0]": ["Skill already equipped.", null]},
+    "ProcessTip": {"Value[0]": ["Progress: {0}%", null]},
+    "StageUnLockTip": {"Value[0]": ["Complete the previous stage to unlock", null]},
+    "LinkSkillLessTip": {"Value[0]": ["All link skills should be ready", null]},
+    "SkillType": {"Value[0]": ["Buffs", null], "Value[1]": ["Attacks", null]},
+    "EditSkillUse": {"Value[0]": ["Equip", null]},
+    "EditSkillSwitch": {"Value[0]": ["Equip", null]},
+    "LinkOrderingInvalidTips": {"Value[0]": ["You cannot end it with a buff skill", null]},
+    "LinkCannotSubimtTips": {"Value[0]": ["Invalid link configurations. Cancel changes?", null], "Value[1]": ["Abandon and exit", null]},
+    "LinkCannotSubimtTipsTitle": {"Value[0]": ["Tips", null]},
+    "LinkSkillWearSuccessTips": {"Value[0]": ["Equipped", null]},
+    "NewSkillTips": {"Value[0]": ["Unlock {0} skill", null]}
   }
 }

@@ -1,6 +1,25 @@
 {
   "assets/temp/bytes/client/ui/uimainsubmenu.tab.bytes": {
     "1": {"Title": ["Resource Download", "Download de recursos"]},
-    "2": {"Title": ["Kuro Street", "Rua Kuro"]}
+    "2": {"Title": ["Kuro Street", "Rua Kuro"], "Desc": ["To Kuro Street", null]},
+    "3": {"Desc": ["Preload", null]}
+  },
+  "assets/temp/bytes/client/ui/sailikaanim.tab.bytes": {
+    "1": {"Name": ["Idle 1", null], "CvContent": ["Celica: No motivations? How about when you finish your work,\\nI give you a <color=#34AFF8>little present</color>?", null]},
+    "2": {"Name": ["Greeting upon Login", null], "CvContent": ["Celica: I've already had today's work arranged for you!\\nA 9.5-page paperwork. Should be a breeze to you!", null]},
+    "3": {"Name": ["Enter System", null], "CvContent": ["Celica: Let's go!", null]},
+    "4": {"Name": ["Reward Reminder", null], "CvContent": ["Celica: You have <color=#34AFF8>rewards</color> that can be claimed.\\nI'm gonna charge you overtime fees if you need me to claim them for you.", null]},
+    "5": {"Name": ["Single Tap", null], "CvContent": ["Celica: Ha! Phew... It's you.\\nI was thinking about moving a mission to tomorrow since you are busy.\\nBut I've changed my mind right now.", null]},
+    "6": {"Name": ["Quick Tap", null], "CvContent": ["Celica: Don't even think about getting home on time today...", null]},
+    "7": {"Name": ["Reminder that it is locked", null], "CvContent": ["Celica: No, you have to <color=#34AFF8>complete previous</color> missions\\nbefore unlocking the missions here.\\nHurry only makes worry!", null]},
+    "8": {"Name": ["Completed Mission Rewards", null], "CvContent": ["Celica: You've really impressed me by completing all the missions\\nin such a short time!\\nI expect you can be even faster, right?\\nCan't wait to see it!", null]},
+    "9": {"Name": ["Idle 3", null], "CvContent": ["Celica: The <color=#34AFF8>Progress Rewards</color> below are quite <color=#34AFF8>valuable</color>. \\nJust so you know I'm not a complete demon!", null]},
+    "10": {"Name": ["Idle 2", null], "CvContent": ["Celica: Wanna know the gossip about\\nPresident Hassen and Commander Nikola?\\nBack? What's behind my...", null]}
+  },
+  "assets/temp/bytes/client/ui/uigoodslabel.tab.bytes": {
+    "8983056": {"Description": ["<color=#e65f65><size=24>Place in the Dormitory to summon </size>[Azukisan]</color>", null]},
+    "2712": {"Description": ["<color=#000000>Place the Decor in the Dormitory after successful modification to summon</color> [Azukisan].", null]},
+    "8983208": {"Description": ["<color=#e65f65><size=24>Place the Decor in the Dormitory to summon</size> [Aya].</color>", null]},
+    "2864": {"Description": ["<color=#000000>Place the Decor in the Dormitory after successful modification to summon</color> [Aya].", null]}
   }
 }

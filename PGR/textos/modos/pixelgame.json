@@ -1,0 +1,10 @@
+{
+  "assets/temp/bytes/client/pixelgame/pacman/pacmanstory.tab.bytes": {
+    "1001": {"TxtTalk": ["Speech Content 1", null]},
+    "1002": {"TxtTalk": ["Speech Content 2", null]},
+    "2001": {"TxtTalk": ["Speech Content 3", null]},
+    "2002": {"TxtTalk": ["Speech Content 4", null]},
+    "3001": {"TxtTalk": ["Speech Content 5", null]},
+    "3002": {"TxtTalk": ["Speech Content 6", null]}
+  }
+}

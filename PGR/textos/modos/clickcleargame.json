@@ -1,0 +1,8 @@
+{
+  "assets/temp/bytes/share/clickcleargame/clickcleargamestage.tab.bytes": {
+    "1": {"Name": ["East General", null], "NormalTypeDesc": ["Find all the Corrupted:", null], "SpecialTypeDesc": ["Find Kamui's portrait:", null], "RewardConditionDesc": ["Complete East General's Find and Tag challenge", null]},
+    "2": {"Name": ["South General", null], "NormalTypeDesc": ["Find all the Corrupted:", null], "SpecialTypeDesc": ["Find the Ultima Omniframe Portrait:", null], "RewardConditionDesc": ["Complete South General's Find and Tag challenge", null]},
+    "3": {"Name": ["West General", null], "NormalTypeDesc": ["Find all the Corrupted:", null], "SpecialTypeDesc": ["Find the Omniframe Coating Portrait:", null], "RewardConditionDesc": ["Complete West General's Find and Tag challenge", null]},
+    "4": {"Name": ["North General", null], "NormalTypeDesc": ["Find all the Corrupted:", null], "SpecialTypeDesc": ["Find all of Nanami's portraits:", null], "RewardConditionDesc": ["Complete North General's Find and Tag challenge", null]}
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "assets/temp/bytes/share/pay/pay.tab.bytes": {
+    "PayAnd5": {"Name": ["5 Rainbow Cards", null], "Desc": ["Recharge $0.99 to get 5 RC", null]},
+    "PayAnd28": {"Name": ["28 Rainbow Cards", null], "Desc": ["Recharge $4.99 to get 28 RC", null]},
+    "PayAnd34": {"Name": ["34 Rainbow Cards", null], "Desc": ["Recharge $5.99 to get 34 RC", null]},
+    "PayAnd59": {"Name": ["59 Rainbow Cards", null], "Desc": ["Recharge $9.99 to get 59 RC", null]},
+    "PayAnd71": {"Name": ["71 Rainbow Cards", null], "Desc": ["Recharge $11.99 to get 71 RC", null]},
+    "PayAnd119": {"Name": ["119 Rainbow Cards", null], "Desc": ["Recharge $19.99 to get 119 RC", null]},
+    "PayAnd299": {"Name": ["299 Rainbow Cards", null], "Desc": ["Recharge $49.99 to get 299 RC", null]},
+    "PayAnd600": {"Name": ["600 Rainbow Cards", null], "Desc": ["Recharge $99.99 to get 600 RC", null]},
+    "PayIos5": {"Name": ["5 Rainbow Cards", null], "Desc": ["Recharge $0.99 to get 5 RC", null]},
+    "PayIos28": {"Name": ["28 Rainbow Cards", null], "Desc": ["Recharge $4.99 to get 28 RC", null]},
+    "PayIos34": {"Name": ["34 Rainbow Cards", null], "Desc": ["Recharge $5.99 to get 34 RC", null]},
+    "PayIos59": {"Name": ["59 Rainbow Cards", null], "Desc": ["Recharge $9.99 to get 59 RC", null]},
+    "PayIos71": {"Name": ["71 Rainbow Cards", null], "Desc": ["Recharge $11.99 to get 71 RC", null]},
+    "PayIos119": {"Name": ["119 Rainbow Cards", null], "Desc": ["Recharge $19.99 to get 119 RC", null]},
+    "PayIos299": {"Name": ["299 Rainbow Cards", null], "Desc": ["Recharge $49.99 to get 299 RC", null]},
+    "PayIos600": {"Name": ["600 Rainbow Cards", null], "Desc": ["Recharge $99.99 to get 600 RC", null]},
+    "PayWin5": {"Name": ["5 Rainbow Cards", null], "Desc": ["Recharge $0.99 to get 5 RC", null]},
+    "PayWin28": {"Name": ["28 Rainbow Cards", null], "Desc": ["Recharge $4.99 to get 28 RC", null]},
+    "PayWin34": {"Name": ["34 Rainbow Cards", null], "Desc": ["Recharge $5.99 to get 34 RC", null]},
+    "PayWin59": {"Name": ["59 Rainbow Cards", null], "Desc": ["Recharge $9.99 to get 59 RC", null]},
+    "PayWin71": {"Name": ["71 Rainbow Cards", null], "Desc": ["Recharge $11.99 to get 71 RC", null]},
+    "PayWin119": {"Name": ["119 Rainbow Cards", null], "Desc": ["Recharge $19.99 to get 119 RC", null]},
+    "PayWin299": {"Name": ["299 Rainbow Cards", null], "Desc": ["Recharge $49.99 to get 299 RC", null]},
+    "PayWin600": {"Name": ["600 Rainbow Cards", null], "Desc": ["Recharge $99.99 to get 600 RC", null]}
+  }
+}

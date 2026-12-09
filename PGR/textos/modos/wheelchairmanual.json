@@ -1,0 +1,77 @@
+{
+  "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualactivityshow.tab.bytes": {
+    "1": {"Name": ["Thunderbolt Manual", null]}
+  },
+  "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualclientconfig.tab.bytes": {
+    "PlanTitle": {"Values[0]": ["Phase {0}", null]},
+    "PlanLockTips": {"Values[0]": ["Phase not available", null]},
+    "TotalDrawCount": {"Values[0]": ["<size=30><color=#5b626e>Researched: </color></size>{0}<color=#5b626e></color>", null]},
+    "GuideActivityTimeLabel": {"Values[0]": ["In Progress: {0}", null]},
+    "TeachingStageLockTips": {"Values[0]": ["You have not completed the previous stage yet", null]},
+    "ExMainEntranceBubbleText": {"Values[0]": ["Character", null]},
+    "BpBuyCountdownFormat": {"Values[0]": ["Ends in: {0}", null]},
+    "BpLimitedTag": {"Values[0]": ["Time-limited", null]},
+    "BpLimitedBuyTag": {"Values[0]": ["Limited-Time Offer", null]},
+    "BpPurchasePermanentTip": {"Values[0]": ["[Advanced Protocol] Permanently claimable after purchase", null]},
+    "BpUnlockLabel": {"Values[0]": ["Tap To Unlock", null]},
+    "BpSaleEndedLabel": {"Values[0]": ["No Longer Available", null]},
+    "BpSaleEndedTip": {"Values[0]": ["Advanced Protocol is no longer available", null]},
+    "BpBuyUnavailableTip": {"Values[0]": ["Advanced Protocol is currently unavailable for purchase", null]},
+    "BpBuyLabel": {"Values[0]": ["Purchase", null]},
+    "BpOwnedLabel": {"Values[0]": ["Owned", null]},
+    "BpUnavailableLabel": {"Values[0]": ["Unavailable", null]}
+  },
+  "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualguidekind.tab.bytes": {
+    "1": {"Name": ["Black Card", null]},
+    "2": {"Name": ["Recommend", null]},
+    "3": {"Name": ["Multiple Seasons", null]},
+    "4": {"Name": ["Permanent", null]}
+  },
+  "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualpassportprefab.tab.bytes": {
+    "1": {"CommonDesc": ["Basic Protocol", null], "SeniorDesc": ["Advanced Protocol", null]}
+  },
+  "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualtabs.tab.bytes": {
+    "1": {"MainTitle": ["Phase Rewards", null], "SecondTitle": ["Reward [Attacker] Character", null]},
+    "2": {"MainTitle": ["Meritorious Reward", null], "SecondTitle": ["Reward [Amplifier] Character", null]},
+    "3": {"MainTitle": ["Phase Mission", null]},
+    "4": {"MainTitle": ["Thunderbolt Research", null], "SecondTitle": ["Research Character", null]},
+    "5": {"MainTitle": ["Meritorious Supply", null]},
+    "6": {"MainTitle": ["Thunderbolt Tutorial", null]},
+    "7": {"MainTitle": ["Event Guide", null]}
+  },
+  "assets/temp/bytes/share/wheelchairmanual/wheelchairmanualbattlepassmanual.tab.bytes": {
+    "1001": {"Name": ["Basic Protocol", null], "Desc": ["Unlock No. 21: Feral at Lv.10", null]},
+    "1002": {"Name": ["Advanced Protocol", null], "Desc": ["Unlock Managarm at Lv.10", null]}
+  },
+  "assets/temp/bytes/share/wheelchairmanual/wheelchairmanualbattlepassplan.tab.bytes": {
+    "1001": {"Name": ["Phase 1", null]},
+    "1002": {"Name": ["Phase 2", null]},
+    "1003": {"Name": ["Phase 3", null]},
+    "1004": {"Name": ["Phase IV", null]},
+    "1005": {"Name": ["Phase V", null]},
+    "1006": {"Name": ["Phase VI", null]},
+    "1007": {"Name": ["Phase VII", null]}
+  },
+  "assets/temp/bytes/share/wheelchairmanual/wheelchairmanualguideactivity.tab.bytes": {
+    "10001": {"Name": ["F.O.S. Rating Center", null]},
+    "10002": {"Name": ["Member Battle", null]},
+    "10003": {"Name": ["Simulated Trial", null]},
+    "10004": {"Name": ["Memory Rescue", null]},
+    "10005": {"Name": ["Stronghold", null]},
+    "10006": {"Name": ["Golden Vortex", null]},
+    "10007": {"Name": ["Lightning and Thunder", null]},
+    "10008": {"Name": ["Recitativo Di Fantasia", null]},
+    "10009": {"Name": ["Cursed Waves", null]},
+    "10010": {"Name": ["Derived from Matrix", null]},
+    "10011": {"Name": ["Awakening Tundra", null]},
+    "10012": {"Name": ["Circuit Connect", null]}
+  },
+  "assets/temp/bytes/share/wheelchairmanual/wheelchairmanualguideweekactivity.tab.bytes": {
+    "1001": {"Name": ["Construct Shard", null]},
+    "1002": {"Name": ["War Zone", null]},
+    "1003": {"Name": ["Phantom Pain Cage", null]},
+    "1004": {"Name": ["Norman Revival Plan", null]},
+    "1005": {"Name": ["Clash Reflection", null]},
+    "1006": {"Name": ["Simulated Siege", null]}
+  }
+}

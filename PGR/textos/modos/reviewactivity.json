@@ -1,0 +1,17 @@
+{
+  "assets/temp/bytes/client/reviewactivity/reviewactivityinfo.tab.bytes": {
+    "4": {"TextFormat": ["You have reached \"{1}\" Affection with \\n<color=#34AFF8><size=50>{0}</size></color> members", null]},
+    "5": {"TextFormat": ["Currently owned: <color=#34AFF8><size=50>{0}</size></color>", null]},
+    "8": {"TextFormat": ["<color=#34AFF8>{0}</color> days have passed", null]},
+    "10": {"TextFormat": ["<color=#34AFF8>{0}</color> {1}", null]},
+    "12": {"TextFormat": ["You have reached Area <color=#34AFF8>{0}</color>", null]},
+    "26": {"TextFormat": ["<color=#34AFF8>{0}</color> day(s) from now", null]},
+    "28": {"TextFormat": ["You've been on missions in Babylonia for <color=#34AFF8>{0}</color> days this year.", null]},
+    "29": {"TextFormat": ["You have used <color=#34AFF8>{0}</color>ml Serum", null]},
+    "30": {"TextFormat": ["You have used  <color=#34AFF8>{0}</color> Cog(s)", null]},
+    "34": {"TextFormat": ["You have reached [{1}] Affection\\nwith <color=#34AFF8><size=50>{0}</size></color> member(s)", null]},
+    "35": {"TextFormat": ["Currently owned: <color=#34AFF8><size=50>{0}</size></color>", null]},
+    "36": {"TextFormat": ["<color=#34AFF8>{0}</color> {1}", null]},
+    "38": {"TextFormat": ["Area <color=#34AFF8>{0}</color>", null]}
+  }
+}

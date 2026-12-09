@@ -60,5 +60,13 @@
     "45": {"Des": ["Discount", "Desconto"]},
     "46": {"Des": ["Discount", "Desconto"]},
     "1018": {"Des": ["61%OFF", "61% DE DESCONTO"]}
+  },
+  "assets/temp/bytes/client/purchase/purchasepackageykuiconfig.tab.bytes": {
+    "83028": {"Tips[0]": ["Instantly obtain Black Card <color=#fcb595>x300</color>", null], "Tips[1]": ["Total Rewards: Black Card <color=#fcb595>x3300</color> + Serum Bundle β (M) <color=#fcb595>x30</color>", null]},
+    "90291": {"Tips[0]": ["A total of Black Card and R&D Ticket <color=#ea5cbf>×2180</color>", null], "Tips[1]": ["A total of <color=#ea5cbf>3600</color>ml Serum", null]},
+    "90292": {"Tips[0]": ["A total of Black Card and R&D Ticket <color=#78cefe>×3890</color>", null], "Tips[1]": ["A total of 6★ Weapon Resonance Shard <color=#78cefe>×30</color>", null]},
+    "90032": {"Tips[0]": ["Instantly obtain Black Card <color=#fcb595>x300</color>", null], "Tips[1]": ["Total Rewards: Black Card <color=#fcb595>x3000</color> + Serum Bundle β (M) <color=#fcb595>x30</color>", null]},
+    "205": {"Tips[0]": ["Total: Black Card <color=#ea5cbf>x300</color>", null], "Tips[1]": ["Total: <color=#ea5cbf>6000</color>ml of Immune Serum", null]},
+    "206": {"Tips[0]": ["Total: Black Card & R&D Ticket <color=#78cefe>x2480</color>", null], "Tips[1]": ["Total: 6★ Weapon Resonance Shard <color=#78cefe>x150</color>", null]}
   }
 }

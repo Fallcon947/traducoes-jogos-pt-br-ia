@@ -1,0 +1,38 @@
+{
+  "assets/temp/bytes/share/dailylottery/dailylottery.tab.bytes": {
+    "1": {"Name": ["New Year Luck", null], "RuleTitle[1]": ["1. Login during the event to draw 1 New Year Fortune Stick every day.\\ n2. Get rewards according to the content of the fortune stick (Great, Very Good, Good).", null], "RuleTitle[2]": ["Guaranteed reward: BC x30\\n1. Get one of the followings if you draw \"Great\":\\nSerum Bundle (M) x1 \\n Minor Overclock Alloy x3 \\n Memory Overclock Circuit I x3 \\nWeapon Overclock Core Ix3\\nCogs x50000\\n2. Get one of the followings if you draw \"Good\":\\nSerum Bundle (S) x1\\nMinor Overclock Alloy x2\\nMemory Overclock Circuit I  x2\\nWeapon Overclock Core I x2\\nCogs x30000\\nGet one of the followings if you draw \"Very Good\":\\nSerum Bundle (S) x1\\nMinor Overclock Alloy x1\\nMemory Overclock Circuit I  x1\\nWeapon Overclock Core I x1\\nCogs x20000", null], "RuleContent[0]": ["Event Time", null], "RuleContent[1]": ["Event Rules", null], "RuleContent[2]": ["Rewards", null]},
+    "2": {"Name": ["Lucky Summer", null], "RuleTitle[1]": ["1. Login during the event to draw 1 Summer Fortune Stick every day.\\n2. Get rewards according to the content of the fortune stick (Great, Very Good, Good).", null], "RuleTitle[2]": ["Guaranteed reward: Basic Construct R&D Ticket *30\\n1. Get one of the followings if you draw \"Great\":\\nSerum Bundle (M) *1\\nMinor Overclock Alloy *3\\nMemory Overclock Circuit I *3\\nWeapon Overclock Core I *3\\nCogs *50000\\n2. Get one of the followings if you draw \"Very Good\":\\nSerum Bundle (S) *1\\nMinor Overclock Alloy *2\\nMemory Overclock Circuit I *2\\nWeapon Overclock Core I *2\\nCogs *30000\\nGet one of the followings if you draw \"Good\":\\nSerum Bundle (XS) *2\\nMinor Overclock Alloy *1\\nMemory Overclock Circuit I *1\\nWeapon Overclock Core I *1\\nCogs *20000", null], "RuleContent[0]": ["Event Time", null], "RuleContent[1]": ["Event Rules", null], "RuleContent[2]": ["Rewards", null]}
+  },
+  "assets/temp/bytes/share/dailylottery/dailylotteryreward.tab.bytes": {
+    "1": {"RewardText": ["When the east wind blows let it send your fragrance, oh plum blossoms\\nAlthough your master is gone, do not forget the spring", null], "RewardSignDesc": ["Great", null]},
+    "2": {"RewardText": ["When the east wind blows let it send your fragrance, oh plum blossoms\\nAlthough your master is gone, do not forget the spring", null], "RewardSignDesc": ["Great", null]},
+    "3": {"RewardText": ["On this journey, I have no streamers made of silk to offer up\\nGods, if it pleases you,may you take instead this beautiful brocade of autumn leaves", null], "RewardSignDesc": ["Great", null]},
+    "4": {"RewardText": ["On this journey, I have no streamers made of silk to offer up\\nGods, if it pleases you,may you take instead this beautiful brocade of autumn leaves", null], "RewardSignDesc": ["Great", null]},
+    "5": {"RewardText": ["On this journey, I have no streamers made of silk to offer up\\nGods, if it pleases you,may you take instead this beautiful brocade of autumn leaves", null], "RewardSignDesc": ["Great", null]},
+    "6": {"RewardText": ["The moon will shed light on my pure heart\\nEven to the depth of flooding waters that is not the sea", null], "RewardSignDesc": ["Good", null]},
+    "7": {"RewardText": ["The moon will shed light on my pure heart\\nEven to the depth of flooding waters that is not the sea", null], "RewardSignDesc": ["Good", null]},
+    "8": {"RewardText": ["The moon will shed light on my pure heart\\nEven to the depth of flooding waters that is not the sea", null], "RewardSignDesc": ["Good", null]},
+    "9": {"RewardText": ["Sound of the waterfall has long ceased\\nBut indeed, its name, it flows, to be heard as back then", null], "RewardSignDesc": ["Good", null]},
+    "10": {"RewardText": ["Sound of the waterfall has long ceased\\nBut indeed, its name, it flows, to be heard as back then", null], "RewardSignDesc": ["Good", null]},
+    "11": {"RewardText": ["Even in the age of almighty gods unheard of\\nThe waters of Tatsuta are tie-dyed in crimson", null], "RewardSignDesc": ["Very Good", null]},
+    "12": {"RewardText": ["Even in the age of almighty gods unheard of\\nThe waters of Tatsuta are tie-dyed in crimson", null], "RewardSignDesc": ["Very Good", null]},
+    "13": {"RewardText": ["If one's heart is honest\\nHe shall be blessed despite not praying to the god", null], "RewardSignDesc": ["Very Good", null]},
+    "14": {"RewardText": ["If one's heart is honest\\nHe shall be blessed despite not praying to the god", null], "RewardSignDesc": ["Very Good", null]},
+    "15": {"RewardText": ["If one's heart is honest\\nHe shall be blessed despite not praying to the god", null], "RewardSignDesc": ["Very Good", null]},
+    "101": {"RewardText": ["The spring has passed, and the summer comes again;The silk-white robes spread the Mount of Heaven's Perfume.", null], "RewardSignDesc": ["Great", null]},
+    "102": {"RewardText": ["The spring has passed, and the summer comes again;The silk-white robes spread the Mount of Heaven's Perfume.", null], "RewardSignDesc": ["Great", null]},
+    "103": {"RewardText": ["If May comes,Even your song will pall,Cuckoo.But while it's freshCould I hear your voice?", null], "RewardSignDesc": ["Great", null]},
+    "104": {"RewardText": ["If May comes,Even your song will pall,Cuckoo.But while it's freshCould I hear your voice?", null], "RewardSignDesc": ["Great", null]},
+    "105": {"RewardText": ["If May comes,Even your song will pall,Cuckoo.But while it's freshCould I hear your voice?", null], "RewardSignDesc": ["Great", null]},
+    "106": {"RewardText": ["When the sky is clear from the rain of May,I go out and look far away.The chilling breeze of summerIs blowing across the green field.", null], "RewardSignDesc": ["Very Good", null]},
+    "107": {"RewardText": ["When the sky is clear from the rain of May,I go out and look far away.The chilling breeze of summerIs blowing across the green field.", null], "RewardSignDesc": ["Very Good", null]},
+    "108": {"RewardText": ["When the sky is clear from the rain of May,I go out and look far away.The chilling breeze of summerIs blowing across the green field.", null], "RewardSignDesc": ["Very Good", null]},
+    "109": {"RewardText": ["In the summer nightThe evening still seems present,But the dawn is here.To what region of the cloudsHas the wandering moon come home?", null], "RewardSignDesc": ["Very Good", null]},
+    "110": {"RewardText": ["In the summer nightThe evening still seems present,But the dawn is here.To what region of the cloudsHas the wandering moon come home?", null], "RewardSignDesc": ["Very Good", null]},
+    "111": {"RewardText": ["As mountains are covered in green leavesFlowers fade away in my memories.How can I stop longing for them?", null], "RewardSignDesc": ["Good", null]},
+    "112": {"RewardText": ["As mountains are covered in green leavesFlowers fade away in my memories.How can I stop longing for them?", null], "RewardSignDesc": ["Good", null]},
+    "113": {"RewardText": ["Awaiting the Fifth MonthThe orange blossoms'Scent fills the air, andFolk from long agoWith their perfumed sleeves come back to me.", null], "RewardSignDesc": ["Good", null]},
+    "114": {"RewardText": ["Awaiting the Fifth MonthThe orange blossoms'Scent fills the air, andFolk from long agoWith their perfumed sleeves come back to me.", null], "RewardSignDesc": ["Good", null]},
+    "115": {"RewardText": ["Awaiting the Fifth MonthThe orange blossoms'Scent fills the air, andFolk from long agoWith their perfumed sleeves come back to me.", null], "RewardSignDesc": ["Good", null]}
+  }
+}

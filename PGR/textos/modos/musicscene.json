@@ -1,0 +1,7 @@
+{
+  "assets/temp/bytes/client/musicscene/musicsceneclientconfig.tab.bytes": {
+    "DropMusic": {"Values[0]": ["Normal Mode", null], "Values[1]": ["Music Mode", null]},
+    "DialogTitle": {"Values[0]": ["Scene Notice", null]},
+    "DialogContent": {"Values[0]": ["We recommend playing the accompanying track with sound on for the best experience. Open the settings now?", null]}
+  }
+}

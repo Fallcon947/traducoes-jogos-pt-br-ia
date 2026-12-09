@@ -1,0 +1,12 @@
+{
+  "assets/temp/bytes/client/switchablescene/switchablesceneclientconfig.tab.bytes": {
+    "DropData": {"Values[0]": ["Auto", null], "Values[1]": ["Day", null], "Values[2]": ["Night", null]},
+    "DropPower": {"Values[0]": ["Auto", null], "Values[1]": ["Sufficient Battery", null], "Values[2]": ["Insufficient Battery", null]},
+    "DropEnvMusic": {"Values[0]": ["On", null], "Values[1]": ["Close", null]},
+    "DropGyro": {"Values[0]": ["Motion Control", null], "Values[1]": ["Auto Play", null]}
+  },
+  "assets/temp/bytes/client/switchablescene/switchablescenesettings.tab.bytes": {
+    "14000015": {"TipsOpInPc": ["Hold Alt + move mouse left/right to adjust moon phase", null], "TipsOpInCloud": ["Keep tilting your phone left or right to adjust the moon phase", null], "TipsOpInPhone": ["Keep tilting your phone left or right to adjust the moon phase", null]},
+    "14000016": {"TipsOpInPc": ["Alt + move mouse left/right to switch seasons.", null], "TipsOpInCloud": ["Tilt your phone left or right to change the season", null], "TipsOpInPhone": ["Tilt your phone left or right to change the season", null]}
+  }
+}

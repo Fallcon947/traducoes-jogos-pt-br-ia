@@ -13,7 +13,7 @@ Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de u
 | `TraducoesPTBR.exe` | Launcher compilado. Lista os jogos, detecta a pasta e a versão de cada um, baixa o pacote da tradução pelo catálogo, aplica com backup e restaura |
 | `launcher/src/` | Código do launcher (C#, WinForms, .NET 4), um arquivo por assunto: `Modelo.cs` (manifest, diário, `Jogo`), `Jogos.cs` (jogos e leitura da versão instalada), `Situacao.cs` (estado de cada jogo e textos da tela), `Catalogo.cs` (catálogo assinado e chave pública), `Pacotes.cs`, `Installer.cs` (aplicar, backup, restaurar), `Atualizacoes.cs` (`VersaoAtual`), `Deteccao.cs`, `Visual.cs` (cores, botões, cartões) e `TraducoesPTBR.cs` (janela e linha de comando) |
 | `launcher/assets/` | Ícone do launcher (controle de videogame com balão "PT"): `launcher.ico`, embutido no exe, e `launcher-icon.png`, gerados por `gerar_icone.py` (Pillow: `python gerar_icone.py launcher-icon.png launcher.ico`) |
-| `PGR/` | Punishing: Gray Raven — tradução v1.2 publicada (98,8%) |
+| `PGR/` | Punishing: Gray Raven — tradução v1.2 publicada; depois dela, 109 mil textos novos encontrados (86,7% no total) |
 | `ChaosZeroNightmare/` | Chaos Zero Nightmare — interface e história principal traduzidas (v0.3); outras histórias, cartas e itens pendentes |
 | `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, branch e pull request, sem fork) |
 | `common/` | Código compartilhado: o motor dos lotes e do QA, memória de tradução, glossário, integridade, estado e a verificação dos PRs (`common/README.md`) |
