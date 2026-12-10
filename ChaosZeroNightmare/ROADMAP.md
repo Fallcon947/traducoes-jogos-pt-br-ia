@@ -20,12 +20,12 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-09 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**24,2% traduzido**: 42.549 de 175.742 textos (133.193 pendentes). Arquivos: 107 de 261 completos; faltam 154 (0 🔄 parciais e 154 ⬜ não iniciados).
+**28,8% traduzido**: 50.567 de 175.742 textos (125.175 pendentes). Arquivos: 113 de 261 completos; faltam 148 (0 🔄 parciais e 148 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
-| historia | 38,5% | 29.872 / 77.623 | 47.751 | 13 / 0 / 14 | 14 |
+| historia | 48,8% | 37.890 / 77.623 | 39.733 | 19 / 0 / 8 | 8 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 <!-- estado:fim -->
@@ -183,7 +183,7 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 10. Histórias secundárias (`historia/` fora de `story_main`) — 🔄 [muito alto], dividir por arquivo
 
-<!-- etapa: historia/ !historia/story_main -->**Progresso:** 15,0% (7.946 de 53.053 textos); 45.107 pendentes em 13 de 20 arquivo(s).<!-- /etapa -->
+<!-- etapa: historia/ !historia/story_main -->**Progresso:** 30,1% (15.964 de 53.053 textos); 37.089 pendentes em 7 de 20 arquivo(s).<!-- /etapa -->
 
 | Arquivo | Falas | Estado |
 |---|---:|---|
@@ -273,7 +273,7 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## historia
 
-38,5% traduzido · 47.751 pendentes · 14 arquivo(s) faltando (0 🔄, 14 ⬜) e 13 ✅ completo(s).
+48,8% traduzido · 39.733 pendentes · 8 arquivo(s) faltando (0 🔄, 8 ⬜) e 19 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -283,12 +283,6 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `historia/story_char_messenger_chat.json` | 0,0% | 4.716 | 4.716 |
 | ⬜ | `historia/story_visit.json` | 0,0% | 3.747 | 3.747 |
 | ⬜ | `historia/story_main_part1.json` | 0,0% | 2.644 | 2.644 |
-| ⬜ | `historia/story_trauma_code_1041.json` | 0,0% | 1.801 | 1.801 |
-| ⬜ | `historia/story_trauma_code_30134.json` | 0,0% | 1.580 | 1.580 |
-| ⬜ | `historia/story_trauma_code_30048.json` | 0,0% | 1.356 | 1.356 |
-| ⬜ | `historia/story_trauma_code_1052.json` | 0,0% | 1.309 | 1.309 |
-| ⬜ | `historia/story_trauma_code_1004.json` | 0,0% | 1.172 | 1.172 |
-| ⬜ | `historia/story_trauma_code_1062.json` | 0,0% | 800 | 800 |
 | ⬜ | `historia/story_live_event.json` | 0,0% | 436 | 436 |
 | ⬜ | `historia/story_counseling_memoryerase.json` | 0,0% | 3 | 3 |
 
