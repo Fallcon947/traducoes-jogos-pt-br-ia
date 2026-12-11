@@ -103,7 +103,7 @@ O fluxo: **`textos/`** (EN + PT de cada texto, por categoria) → **lotes** para
 
 | Caminho | Função |
 |---|---|
-| `traducao.json` | Versão da tradução e último build traduzido (`build 198`, lido do cabeçalho do `manifest.ssra`). `montar.py` atualiza `jogo`; o launcher compara com o build instalado (veja `../AGENTS.md`) |
+| `traducao.json` | Versão da tradução e último build traduzido (`build 210`, lido do cabeçalho do `manifest.ssra`). `montar.py` atualiza `jogo`; o launcher compara com o build instalado (veja `../AGENTS.md`) |
 | `manifest.json` | Arquivos do pacote, com `ranges` (trechos) para os volumes. Gerado por `montar.py`. O launcher só aceita o manifest com o SHA-256 fixo no código |
 | `pacote.json` | Resumo gerado por `montar.py`: textos por banco, folga, volumes alterados |
 | `glossario.json` | Glossário (formato comum, `../common/glossario.py`): 295 termos, 136 aprovados pelo usuário e o resto em proposta. É a fonte: edite à mão, rode `lotes.py glossario` para regravar a seção 2 do guia e registre as decisões na seção 12 |
@@ -204,9 +204,9 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 - Ferramentas da comunidade servem só para leitura e referência; não foram executadas: NineS11942/ChaosZero-Toolkit (MIT, patch KO→ZHT), yporoc/ChaosZeroNightmare-Toolkit-Extra (GPLv3, formato ssra; cópias em `referencias/`) e akioukun/Chaos-Zero-Nightmare-ASSet-Ripper.
 - Não crie backups no projeto: use o git.
 
-## Estado atual (v0.3, build 198)
+## Estado atual (v0.5, build 210)
 
-- Interface (12.677 textos) e história principal, partes 1 a 6 (cerca de 22 mil falas), traduzidas: 34.603 textos, 19,7% do jogo. Outras histórias, cenas, cartas, itens e tabelas pendentes. As etapas e o mapa por arquivo estão no `ROADMAP.md`.
+- Interface (12.677 textos), cenas (15.609), história principal e secundárias das partes 1 a 6, visitas e seis Trauma Codes traduzidos: 69.923 textos, 39,8% do jogo. O build 210 não mudou nenhum texto em relação ao 198. Outras histórias, cartas, itens e tabelas pendentes. As etapas e o mapa por arquivo estão no `ROADMAP.md`.
 - Glossário e tom aprovados pelo usuário (seção 12 do guia).
 - Pendências técnicas: TAP TO START (imagem), fonte dos tutoriais sem acentos, legado ainda não confirmado em todas as telas, textos fora do `text.db` e dos `story.db`.
 
