@@ -114,6 +114,16 @@ public static class Textos {
         string v = Installer.PacoteAtual != null ? Installer.PacoteAtual.Traducao : j.Info.traducao;
         return j.Nome + ": tradução PT-BR v" + (v ?? "?") + " aplicada e conferida. Abra o jogo pela " + j.Plataforma + ", com o idioma em inglês.";
     }
+    // Resultado de Restaurar original: quantos arquivos voltaram, quantos o jogo já tinha trocado e o espaço liberado.
+    public static string Restaurado(Jogo j, int restaurados, int pulados, long liberados) {
+        string s = j.Nome + ": originais restaurados (" + restaurados + (restaurados == 1 ? " arquivo" : " arquivos") + ").";
+        if (pulados > 0) s += " " + pulados + (pulados == 1 ? " arquivo já tinha sido atualizado" : " arquivos já tinham sido atualizados") + " pelo jogo e " + (pulados == 1 ? "ficou" : "ficaram") + " como " + (pulados == 1 ? "está" : "estão") + ".";
+        if (liberados >= 1 << 20) s += " Backups de restaurações anteriores apagados: " + (liberados >> 20) + " MB liberados.";
+        return s + " O backup desta instalação foi guardado numa pasta com o sufixo \"restaurado\".";
+    }
+    public static string ConfirmarRestauracao(Jogo j) {
+        return "Restaurar os arquivos originais de " + j.Nome + "?\n\nA tradução sai do jogo. Para voltar a ela, basta clicar em Aplicar tradução de novo.";
+    }
     public static string Ajuda(Jogo j) {
         return "1. Atualize o jogo pela " + j.Plataforma + " e feche-o.\n" +
                "2. Confira na tela inicial se a versão instalada é compatível com a tradução.\n" +
