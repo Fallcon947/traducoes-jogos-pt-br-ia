@@ -13,8 +13,8 @@ Acompanhe o progresso de cada jogo e baixe o launcher na página do projeto: **[
 
 | Jogo | Versão da tradução | Traduzido | Detalhes |
 |---|---|---|---|
-| Punishing: Gray Raven (Steam global) | v1.5, para o jogo 4.9.1 | 87,3% <!-- progresso:PGR --> | [Leia-me](PGR/README.md) · [Roadmap](PGR/ROADMAP.md) · [Mapa do progresso](PGR/ROADMAP.md#mapa-por-arquivo) |
-| Chaos Zero Nightmare (STOVE) | v0.4, para o build 198: interface, história principal e histórias secundárias | 24,2% <!-- progresso:ChaosZeroNightmare --> | [Leia-me](ChaosZeroNightmare/README.md) · [Roadmap](ChaosZeroNightmare/ROADMAP.md) · [Mapa do progresso](ChaosZeroNightmare/ROADMAP.md#mapa-por-arquivo) |
+| Punishing: Gray Raven (Steam global) | v1.5, para o jogo 4.9.1 | 87,5% <!-- progresso:PGR --> | [Leia-me](PGR/README.md) · [Roadmap](PGR/ROADMAP.md) · [Mapa do progresso](PGR/ROADMAP.md#mapa-por-arquivo) |
+| Chaos Zero Nightmare (STOVE) | v0.5, para o build 210: interface, cenas e histórias principal, secundárias e de visita | 39,8% <!-- progresso:ChaosZeroNightmare --> | [Leia-me](ChaosZeroNightmare/README.md) · [Roadmap](ChaosZeroNightmare/ROADMAP.md) · [Mapa do progresso](ChaosZeroNightmare/ROADMAP.md#mapa-por-arquivo) |
 
 "Traduzido" é a parte dos textos do jogo já em português. O leia-me de cada jogo diz o que está traduzido e o que mudou em cada versão; o roadmap traz as próximas etapas; o mapa do progresso, o que falta em cada arquivo.
 
@@ -22,16 +22,16 @@ Acompanhe o progresso de cada jogo e baixe o launcher na página do projeto: **[
 
 Precisa de Windows 10 ou 11 (o launcher usa o .NET Framework 4, que já vem no Windows).
 
-1. Baixe o `TraducoesPTBR-v<versão>.zip` do launcher na página de [releases](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases) (o release com a tag `v<versão>`, como `v1.3`; os outros releases são os pacotes das traduções, que o launcher baixa sozinho).
+1. Baixe o `TraducoesPTBR-v<versão>.zip` do launcher na página de [releases](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases) (o release com a tag `v<versão>`, como `v1.4`; os outros releases são os pacotes das traduções, que o launcher baixa sozinho).
 2. Feche o jogo e extraia o ZIP numa pasta qualquer.
 3. Abra o **TraducoesPTBR.exe**. Na tela inicial, cada jogo mostra a versão instalada, se a tradução é compatível com ela e a data da última atualização da tradução. Clique no jogo.
-4. Confira a pasta detectada (ou clique em **Procurar**) e clique em **Aplicar tradução**. O launcher baixa o pacote da tradução do GitHub, confere a integridade dele e guarda um backup dos arquivos originais dentro da pasta do jogo.
+4. Confira a pasta detectada (ou clique em **Procurar**) e clique em **Aplicar tradução**. O launcher baixa o pacote da tradução do GitHub, confere a integridade dele e guarda um backup dos arquivos originais dentro da pasta do jogo. Uma barra mostra a porcentagem até o fim.
 
-**Restaurar original** devolve o jogo ao estado original pelo backup: preserve esse backup. Os pacotes baixados ficam em `%LocalAppData%\TraducoesPTBR`.
+**Restaurar original** devolve o jogo ao estado original pelo backup: preserve esse backup. O launcher pede confirmação antes e, ao terminar, apaga os backups de restaurações anteriores, deixando só o mais recente. Os pacotes baixados ficam em `%LocalAppData%\TraducoesPTBR`.
 
 **Quando o jogo atualizar**, a tela inicial avisa em amarelo que a tradução não é a da versão instalada. Espere a versão da tradução adaptada; quando ela sair, basta abrir o launcher e clicar em **Aplicar tradução** de novo. O botão **Atualizações** avisa quando há um launcher novo.
 
-Launcher atual: v1.3.
+Launcher atual: v1.4.
 
 ## Contribuir
 

@@ -120,6 +120,53 @@ public class BotaoPlano : Control {
     }
 }
 
+// Barra de progresso com pintura própria: trilho escuro, preenchimento na cor de destaque e a porcentagem no meio.
+// Valor de 0 a 100; -1 (indeterminado) mostra um trecho que corre pela barra, sem porcentagem.
+public class BarraProgresso : Control {
+    int valor = -1; float fase;
+    readonly Timer relogio = new Timer { Interval = 30 };
+
+    public BarraProgresso() {
+        SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
+        BackColor = Visual.Fundo; Height = 26; Font = new Font("Segoe UI Semibold", 9.5f);
+        AccessibleRole = AccessibleRole.ProgressBar;
+        relogio.Tick += (s, e) => { fase = (fase + 0.015f) % 1.35f; Invalidate(); };
+    }
+
+    public int Valor {
+        get { return valor; }
+        set {
+            valor = value < 0 ? -1 : Math.Min(100, value);
+            AccessibleName = valor < 0 ? "Em andamento" : valor + "%";
+            Animar(); Invalidate();
+        }
+    }
+
+    void Animar() { relogio.Enabled = Visible && valor < 0; }
+    protected override void OnVisibleChanged(EventArgs e) { Animar(); base.OnVisibleChanged(e); }
+    protected override void Dispose(bool disposing) { if (disposing) relogio.Dispose(); base.Dispose(disposing); }
+
+    protected override void OnPaint(PaintEventArgs e) {
+        var g = e.Graphics; g.SmoothingMode = SmoothingMode.AntiAlias;
+        var r = new RectangleF(0.5f, 0.5f, Width - 1.5f, Height - 1.5f);
+        float raio = Math.Min(8f, r.Height / 2);
+        using (var trilho = Visual.Arredondado(r, raio)) {
+            using (var b = new SolidBrush(Visual.Cartao)) g.FillPath(b, trilho);
+            var antes = g.Clip; g.SetClip(trilho, CombineMode.Intersect);
+            RectangleF cheio = valor < 0
+                ? new RectangleF(r.X + (fase - 0.35f) * r.Width, r.Y, r.Width * 0.35f, r.Height)
+                : new RectangleF(r.X, r.Y, r.Width * valor / 100f, r.Height);
+            if (cheio.Width > 0)
+                using (var b = new LinearGradientBrush(new RectangleF(r.X, r.Y, r.Width, r.Height), Visual.DestaqueSobre, Visual.Destaque, 0f)) g.FillRectangle(b, cheio);
+            g.Clip = antes;
+            using (var pen = new Pen(Visual.Borda)) g.DrawPath(pen, trilho);
+        }
+        if (valor >= 0)
+            TextRenderer.DrawText(g, valor + "%", Font, ClientRectangle, Color.White,
+                TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine);
+    }
+}
+
 // Painel com pintura própria e sem cintilação.
 public class PainelDesenho : Panel {
     public PainelDesenho() { DoubleBuffered = true; ResizeRedraw = true; }

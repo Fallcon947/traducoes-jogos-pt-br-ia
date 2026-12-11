@@ -108,6 +108,18 @@
     ],
     "czn": [
       {
+        "traducao": "0.5",
+        "jogo": "build 210",
+        "atualizado_em": "2026-12-11",
+        "conteudo": "Interface, cenas, história principal, histórias secundárias (partes 1 a 6), visitas e seis Trauma Codes traduzidos. Demais histórias, cartas e itens ainda em inglês.",
+        "tag": "czn-v0.5",
+        "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/czn-v0.5/ChaosZeroNightmare-v0.5.zip",
+        "tamanho": 23440946,
+        "sha256": "ad3df8f33811e07a2c60ab9efec5078e2250f4bb167e1028c53d5d0260c390f9",
+        "manifest_sha256": "0ed4ea6090167b554a6fd16053b20c5bed99d734c1e87b433f45eab4e8c6b411",
+        "indices": {}
+      },
+      {
         "traducao": "0.4",
         "jogo": "build 198",
         "atualizado_em": "2026-12-09",
@@ -157,5 +169,5 @@
       }
     ]
   },
-  "gerado_em": "2026-12-09T18:07:53"
+  "gerado_em": "2026-12-11T12:16:34"
 }
