@@ -18,13 +18,13 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-09 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-11 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**24,2% traduzido**: 42.549 de 175.742 textos (133.193 pendentes). Arquivos: 107 de 261 completos; faltam 154 (0 🔄 parciais e 154 ⬜ não iniciados).
+**33,1% traduzido**: 58.158 de 175.742 textos (117.584 pendentes). Arquivos: 141 de 261 completos; faltam 120 (0 🔄 parciais e 120 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
-| cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
+| cenas | 100,0% | 15.609 / 15.609 | 0 | 34 / 0 / 0 | 0 |
 | historia | 38,5% | 29.872 / 77.623 | 47.751 | 13 / 0 / 14 | 14 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
@@ -176,7 +176,7 @@ toda partida.
 
 ## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — ⬜ [muito alto]
 
-<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** 0,0% (0 de 25.440 textos); 25.440 pendentes em 35 de 35 arquivo(s).<!-- /etapa -->
+<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** 61,4% (15.609 de 25.440 textos); 9.831 pendentes em 1 de 35 arquivo(s).<!-- /etapa -->
 
 15.609 falas de cenas (~159 mil palavras) e 9.831 textos de encontros (~39 mil palavras). As cenas têm quem
 fala; os encontros são escolhas e resultados de eventos durante a Incursão.
@@ -226,50 +226,9 @@ a história principal estiver traduzida.
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-09; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-11; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
-
-## cenas
-
-0,0% traduzido · 15.609 pendentes · 34 arquivo(s) faltando (0 🔄, 34 ⬜) e 0 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `cenas/402s01.json` | 0,0% | 1.880 | 1.880 |
-| ⬜ | `cenas/403s01.json` | 0,0% | 1.783 | 1.783 |
-| ⬜ | `cenas/401s01.json` | 0,0% | 1.601 | 1.601 |
-| ⬜ | `cenas/404s01.json` | 0,0% | 1.426 | 1.426 |
-| ⬜ | `cenas/904s01.json` | 0,0% | 1.285 | 1.285 |
-| ⬜ | `cenas/300s02.json` | 0,0% | 1.192 | 1.192 |
-| ⬜ | `cenas/302s02.json` | 0,0% | 1.133 | 1.133 |
-| ⬜ | `cenas/900s02.json` | 0,0% | 1.009 | 1.009 |
-| ⬜ | `cenas/400s01.json` | 0,0% | 983 | 983 |
-| ⬜ | `cenas/905s02.json` | 0,0% | 974 | 974 |
-| ⬜ | `cenas/e03s01.json` | 0,0% | 387 | 387 |
-| ⬜ | `cenas/e04s02.json` | 0,0% | 366 | 366 |
-| ⬜ | `cenas/e01s01.json` | 0,0% | 216 | 216 |
-| ⬜ | `cenas/e02s01.json` | 0,0% | 200 | 200 |
-| ⬜ | `cenas/811s01.json` | 0,0% | 96 | 96 |
-| ⬜ | `cenas/802s02.json` | 0,0% | 80 | 80 |
-| ⬜ | `cenas/000s01.json` | 0,0% | 75 | 75 |
-| ⬜ | `cenas/815s01.json` | 0,0% | 71 | 71 |
-| ⬜ | `cenas/803s02.json` | 0,0% | 68 | 68 |
-| ⬜ | `cenas/804s01.json` | 0,0% | 67 | 67 |
-| ⬜ | `cenas/808s01.json` | 0,0% | 63 | 63 |
-| ⬜ | `cenas/805s02.json` | 0,0% | 62 | 62 |
-| ⬜ | `cenas/813s01.json` | 0,0% | 62 | 62 |
-| ⬜ | `cenas/812s01.json` | 0,0% | 61 | 61 |
-| ⬜ | `cenas/805s01.json` | 0,0% | 59 | 59 |
-| ⬜ | `cenas/809s01.json` | 0,0% | 59 | 59 |
-| ⬜ | `cenas/_outros.json` | 0,0% | 57 | 57 |
-| ⬜ | `cenas/802s03.json` | 0,0% | 55 | 55 |
-| ⬜ | `cenas/810s01.json` | 0,0% | 50 | 50 |
-| ⬜ | `cenas/816s01.json` | 0,0% | 50 | 50 |
-| ⬜ | `cenas/801s01.json` | 0,0% | 46 | 46 |
-| ⬜ | `cenas/814s01.json` | 0,0% | 32 | 32 |
-| ⬜ | `cenas/804s02.json` | 0,0% | 31 | 31 |
-| ⬜ | `cenas/807s01.json` | 0,0% | 30 | 30 |
 
 ## historia
 
