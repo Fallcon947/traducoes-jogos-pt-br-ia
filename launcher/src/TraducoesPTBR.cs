@@ -161,7 +161,16 @@ public class Launcher : Form {
             AtualizarSituacao();
         };
         // Restaurar original: o mesmo que a antiga opção "Original do jogo" (restaura se houver backup; senão, confere os originais).
-        restore.Click += async (s, e) => { var j = atual; await Run((path, avisar) => RestoreOrVerify(j, path), status); AtualizarSituacao(); };
+        restore.Click += async (s, e) => {
+            var j = atual;
+            // Com a tradução aplicada, pede confirmação antes de tirar a tradução do jogo.
+            Installer.Preparar(j, null);
+            bool aplicada = false; try { aplicada = Installer.Instalado(folder.Text); } catch { }
+            if (aplicada && MessageBox.Show(this, Textos.ConfirmarRestauracao(j), j.Nome + " · Restaurar original",
+                                            MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2) != DialogResult.Yes) return;
+            await Run((path, avisar) => RestoreOrVerify(j, path, avisar), status);
+            AtualizarSituacao();
+        };
         help.Click += (s, e) => MessageBox.Show(this, Textos.Ajuda(atual), atual.Nome + " · Primeiros passos", MessageBoxButtons.OK, MessageBoxIcon.Information);
     }
 
@@ -212,12 +221,12 @@ public class Launcher : Form {
     }
 
     // Restaura pelo backup; sem tradução aplicada, confere os originais com o pacote que já estiver no disco.
-    static string RestoreOrVerify(Jogo j, string path) {
+    static string RestoreOrVerify(Jogo j, string path, Action<string, int> avisar) {
         Installer.Preparar(j, null);
-        if (Installer.Instalado(path)) return Installer.Restore(path);
+        if (Installer.Instalado(path)) return Installer.Restore(path, avisar);
         var p = Pacotes.Escolher(j, j.VersaoInstalada == null ? null : j.VersaoInstalada(path));
         if (p == null || !p.Baixado) return "A tradução não está aplicada nesta pasta: o jogo já está com os arquivos originais.";
-        Installer.Preparar(j, p); Installer.Verify(path);
+        Installer.Preparar(j, p); Installer.Verify(path, avisar, 0, 100);
         return "Recursos originais conferidos. Nenhuma tradução deste pacote está aplicada.";
     }
 

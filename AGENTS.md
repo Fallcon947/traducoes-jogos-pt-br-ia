@@ -159,7 +159,7 @@ Clicar num cartão abre a tela do jogo, com:
 - os botões **Aplicar tradução**, **Restaurar original** e **Ajuda**;
 - o status.
 
-**Restaurar original** restaura pelo backup ou, se a tradução não estiver aplicada, confere os originais. Não há seletor de idioma nem imagem de fundo. Os botões são desenhados pelo launcher (`BotaoPlano`) para o texto ficar legível também quando desabilitado.
+**Restaurar original** restaura pelo backup ou, se a tradução não estiver aplicada, confere os originais. Com a tradução aplicada, pede confirmação antes. Ao terminar, guarda o backup usado numa pasta `<BackupName>-restaurado-<data>`, apaga as de restaurações anteriores (só fica a mais recente) e diz quantos arquivos voltaram ao original e quantos o jogo já tinha atualizado. **Aplicar tradução** e **Restaurar original** mostram uma barra com a porcentagem (`BarraProgresso`). Não há seletor de idioma nem imagem de fundo. Os botões são desenhados pelo launcher (`BotaoPlano`) para o texto ficar legível também quando desabilitado.
 
 ### Pacotes: locais ou baixados
 
