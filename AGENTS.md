@@ -159,13 +159,13 @@ Clicar num cartão abre a tela do jogo, com:
 - os botões **Aplicar tradução**, **Restaurar original** e **Ajuda**;
 - o status.
 
-**Restaurar original** restaura pelo backup ou, se a tradução não estiver aplicada, confere os originais. Não há seletor de idioma nem imagem de fundo. Os botões são desenhados pelo launcher (`BotaoPlano`) para o texto ficar legível também quando desabilitado.
+**Restaurar original** restaura pelo backup ou, se a tradução não estiver aplicada, confere os originais. Com a tradução aplicada, pede confirmação antes. Ao terminar, guarda o backup usado numa pasta `<BackupName>-restaurado-<data>`, apaga as de restaurações anteriores (só fica a mais recente) e diz quantos arquivos voltaram ao original e quantos o jogo já tinha atualizado. **Aplicar tradução** e **Restaurar original** mostram uma barra com a porcentagem (`BarraProgresso`). Não há seletor de idioma nem imagem de fundo. Os botões são desenhados pelo launcher (`BotaoPlano`) para o texto ficar legível também quando desabilitado.
 
 ### Pacotes: locais ou baixados
 
 O launcher procura o pacote de cada jogo em três lugares (`Pacotes.Candidatos`):
 
-1. **Pasta ao lado do exe** (`<Pasta>/manifest.json`, como no repositório ou num ZIP completo). Vale se o SHA-256 do manifest estiver no catálogo baixado ou no `catalogo.json` assinado ao lado do exe (o do repositório, regravado por `release.py pacote`). `Jogo.ManifestSha256` é só uma reserva e não precisa mudar a cada release: depois do `pacote`, o launcher do repositório já aceita o pacote novo, sem recompilar.
+1. **Pasta ao lado do exe** (`<Pasta>/manifest.json`, como no repositório ou num ZIP completo). Vale se o SHA-256 do manifest estiver no catálogo baixado ou no `catalogo.json` assinado ao lado do exe (o do repositório, regravado por `release.py pacote`) e se o `payload/` tiver todos os arquivos do manifest no tamanho certo. Um repositório atualizado sem remontar o pacote (manifest novo, payload antigo) é ignorado, e o launcher usa o pacote baixado. `Jogo.ManifestSha256` é só uma reserva e não precisa mudar a cada release: depois do `pacote`, o launcher do repositório já aceita o pacote novo, sem recompilar.
 2. **Pacote já baixado**, em `%LocalAppData%\TraducoesPTBR\pacotes\<id>\<versão>\`. Fica só a versão mais recente de cada jogo.
 3. **Entrada do catálogo ainda não baixada.** **Aplicar tradução** baixa o ZIP do release, confere tamanho e SHA-256, extrai só dentro da pasta de cache e confere o manifest.
 

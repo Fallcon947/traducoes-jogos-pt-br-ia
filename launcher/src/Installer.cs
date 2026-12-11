@@ -13,6 +13,25 @@ using System.Security.Cryptography;
 using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
+// Progresso de uma etapa da aplicação, pelo tamanho dos arquivos: leva de "inicio" a "fim" (%) quando todos passam.
+class Etapa {
+    readonly Action<string, int> avisar; readonly string texto; readonly int inicio, fim; readonly long total; long feito; int ultimo = -1;
+    public Etapa(Action<string, int> avisar, string texto, int inicio, int fim, IEnumerable<Entry> arquivos)
+        : this(avisar, texto, inicio, fim, arquivos.Sum(f => Math.Max(1, f.size))) { }
+    public Etapa(Action<string, int> avisar, string texto, int inicio, int fim, long total) {
+        this.avisar = avisar; this.texto = texto; this.inicio = inicio; this.fim = fim;
+        this.total = Math.Max(1, total);
+        Avancar(0);
+    }
+    public void Avancar(Entry f) { Avancar(Math.Max(1, f.size)); }
+    public void Avancar(long n) {
+        if (avisar == null) return;
+        feito += n;
+        int pct = inicio + (int)((fim - inicio) * Math.Min(1.0, (double)feito / total));
+        if (pct != ultimo) { ultimo = pct; avisar(texto, pct); }
+    }
+}
+
 public static class Installer {
     public static readonly string Base = AppDomain.CurrentDomain.BaseDirectory;
     // Jogo da operação atual. A interface e a linha de comando definem antes de chamar Verify/Apply/Restore.
@@ -131,7 +150,8 @@ public static class Installer {
         if (registered.TryGetValue(f.source, out b) && b.existed && b.sha256 == f.baseline_sha256 && File.Exists(saved) && Hash(saved) == f.baseline_sha256) return;
         throw new Exception("Recurso de referência ausente ou backup sem comprovação: " + f.source);
     }
-    public static string Verify(string path) {
+    public static string Verify(string path) { return Verify(path, null, 0, 100); }
+    public static string Verify(string path, Action<string, int> avisar, int inicio, int fim) {
         string root = Root(path); Manifest m = Load();
         // O cabeçalho ou tamanho UnityFS não comprova a validade de um catálogo desconhecido.
         // Exige hashes confiáveis exatos enquanto não houver leitura completa do catálogo.
@@ -144,7 +164,9 @@ public static class Installer {
         if (journal != null) { CheckJournalRoot(root, journal); if (!journal.complete) throw new Exception("Há uma operação interrompida. Use Restaurar tudo antes de continuar."); }
         bool updateNeeded = false;
         var registered = journal == null ? new Dictionary<string, BackupEntry>() : journal.files.ToDictionary(x => x.path, StringComparer.OrdinalIgnoreCase);
+        var etapa = new Etapa(avisar, "Conferindo os arquivos do jogo e do pacote...", inicio, fim, m.files);
         foreach (var f in m.files) {
+            etapa.Avancar(f);
             if (f.ranges != null) {
                 foreach (var r in f.ranges) {
                     string pr = Safe(Path.Combine(Pacote, "payload"), r.blob);
@@ -199,8 +221,10 @@ public static class Installer {
         }
         return journal != null ? (updateNeeded ? "Instalação compatível. Os recursos serão atualizados ou repostos, preservando o backup original." : "PT-BR já instalado. Arquivos e backup conferidos.") : "Compatível: índices, originais e pacote conferidos. Pronto para aplicar.";
     }
-    public static string Apply(string path) {
-        Closed(); string root = Root(path); string status = Verify(root);
+    public static string Apply(string path) { return Apply(path, null); }
+    // avisar(texto, porcentagem): conferência 0-40%, backup dos originais 40-60%, gravação 60-100%.
+    public static string Apply(string path, Action<string, int> avisar) {
+        Closed(); string root = Root(path); string status = Verify(root, avisar, 0, 40);
         Manifest m = Load();
         bool upgrading = File.Exists(JournalPath(root));
         if (upgrading && m.files.All(f => File.Exists(Safe(root,f.path)) && Hash(Safe(root,f.path)) == f.patched_sha256)) return status;
@@ -209,7 +233,9 @@ public static class Installer {
         var j = upgrading ? ReadJournal(root) : new Journal { root = root };
         var registered = j.files.ToDictionary(x => x.path,StringComparer.OrdinalIgnoreCase);
         // Conclui e confere todos os backups antes de substituir arquivos do jogo.
+        var backup = new Etapa(avisar, "Guardando o backup dos arquivos originais...", 40, 60, m.files);
         foreach (var f in m.files) {
+            backup.Avancar(f);
             BackupEntry previousBackup;
             if (registered.TryGetValue(f.path,out previousBackup)) {
                 if (f.ranges != null) {
@@ -262,8 +288,10 @@ public static class Installer {
             j.files.Add(b);
         }
         j.complete=false; SaveJournal(root, j);
+        var gravacao = new Etapa(avisar, "Aplicando a tradução...", 60, 100, m.files);
         try {
             foreach (var f in m.files) {
+                gravacao.Avancar(f);
                 string dst=Safe(root,f.path); Directory.CreateDirectory(Path.GetDirectoryName(dst));
                 if (f.ranges != null) { foreach (var r in f.ranges) WriteRange(dst, r.offset, File.ReadAllBytes(Safe(Path.Combine(Pacote,"payload"),r.blob))); }
                 else File.Copy(Safe(Path.Combine(Pacote,"payload"),f.blob ?? f.path),dst,true);
@@ -284,12 +312,18 @@ public static class Installer {
         string atual = Hash(dst);
         return atual != b.patched_sha256 && (!b.existed || atual != b.sha256);
     }
-    static void RestoreFiles(string root, Journal j, bool protectChanges) {
+    // Peso de um arquivo no progresso da restauração: o tamanho dele no jogo (é o que se confere e regrava).
+    static long Peso(string root, BackupEntry b) { try { var f = new FileInfo(Safe(root, b.path)); return Math.Max(1, f.Exists ? f.Length : 1); } catch { return 1; } }
+    // Restaura e devolve quantos arquivos voltaram ao original e quantos o jogo já tinha trocado (ficam como estão).
+    static int[] RestoreFiles(string root, Journal j, bool protectChanges, Action<string, int> avisar = null) {
         CheckJournalRoot(root,j);
         string backupRoot=Path.Combine(root,BackupName);
-        var restaurar = new List<BackupEntry>();
+        var restaurar = new List<BackupEntry>(); int pulados = 0;
+        var pesos = j.files.ToDictionary(b => b, b => Peso(root, b));
+        var conferencia = new Etapa(avisar, "Conferindo o backup dos arquivos originais...", 0, 40, pesos.Values.Sum());
         foreach (var b in j.files) {
-            if (AtualizadoPeloJogo(root, b)) continue;
+            conferencia.Avancar(pesos[b]);
+            if (AtualizadoPeloJogo(root, b)) { pulados++; continue; }
             if (!BackupOk(backupRoot,b)) throw new Exception("Backup ausente ou alterado: " + b.path);
             string dst=Safe(root,b.path);
             if (protectChanges && File.Exists(dst)) {
@@ -299,9 +333,27 @@ public static class Installer {
             restaurar.Add(b);
         }
         j.complete=false;SaveJournal(root,j);
-        foreach (var b in restaurar) RestoreOne(backupRoot,root,b);
+        var gravacao = new Etapa(avisar, "Restaurando os arquivos originais...", 40, 100, restaurar.Sum(b => pesos[b]));
+        foreach (var b in restaurar) { gravacao.Avancar(pesos[b]); RestoreOne(backupRoot,root,b); }
         string archive=Path.Combine(root,BackupName+"-restaurado-"+DateTime.Now.ToString("yyyyMMdd-HHmmss-fff"));
         Directory.Move(backupRoot,archive);
+        return new[] { restaurar.Count, pulados };
+    }
+    // Depois de uma restauração bem-sucedida, os backups de restaurações anteriores (originais de versões antigas
+    // do jogo) não servem mais: fica só o mais recente. Devolve os bytes liberados; falhas são ignoradas.
+    static long LimparRestaurados(string root) {
+        string prefixo = BackupName + "-restaurado-";
+        var antigos = Directory.GetDirectories(root, prefixo + "*").Select(d => new DirectoryInfo(d))
+            .Where(d => (d.Attributes & FileAttributes.ReparsePoint) == 0)
+            .OrderByDescending(d => d.Name, StringComparer.Ordinal).Skip(1).ToList();
+        long liberados = 0;
+        foreach (var d in antigos) {
+            try {
+                long tam = d.EnumerateFiles("*", SearchOption.AllDirectories).Sum(f => f.Length);
+                d.Delete(true); liberados += tam;
+            } catch { }
+        }
+        return liberados;
     }
     public static string ValidateRestore(string path) {
         Closed();string root=Root(path);if(!File.Exists(JournalPath(root)))throw new Exception("Nenhuma instalação registrada.");
@@ -319,10 +371,13 @@ public static class Installer {
         }
         return "Restauração dos textos conferida.";
     }
-    public static string Restore(string path) {
+    public static string Restore(string path) { return Restore(path, null); }
+    public static string Restore(string path, Action<string, int> avisar) {
         Closed();string root=Root(path);
         if (!File.Exists(JournalPath(root))) throw new Exception("Nenhuma instalação deste pacote foi encontrada nesta pasta.");
-        Journal j=ReadJournal(root);RestoreFiles(root,j,true);
-        return "Originais restaurados e arquivos extras removidos. O backup foi preservado em uma pasta com o sufixo restaurado.";
+        Journal j=ReadJournal(root);
+        int[] n = RestoreFiles(root,j,true,avisar);
+        long liberados = LimparRestaurados(root);
+        return Textos.Restaurado(Atual, n[0], n[1], liberados);
     }
 }

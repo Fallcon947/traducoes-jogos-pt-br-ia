@@ -42,13 +42,34 @@ public static class Pacotes {
     }
     public static string PastaBaixada(Jogo j, EntradaCatalogo e) { return Path.Combine(Catalogos.Cache, "pacotes", j.Id, e.traducao); }
 
+    // O payload/ tem todos os arquivos que o manifest pede, no tamanho certo? (O conteúdo, Installer.Verify confere.)
+    // Um pacote com manifest novo e payload antigo (ex.: repositório atualizado sem remontar) não conta como presente:
+    // o launcher usa o pacote já baixado ou baixa o do catálogo. Só o resultado positivo fica guardado.
+    static readonly HashSet<string> completos = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+    static long Tamanho(string p) { try { var f = new FileInfo(p); return f.Exists ? f.Length : -1; } catch { return -1; } }
+    public static bool PayloadCompleto(string pasta, string manifestSha) {
+        string chave = pasta + "|" + manifestSha;
+        lock (completos) if (completos.Contains(chave)) return true;
+        bool ok;
+        try {
+            var m = new JavaScriptSerializer { MaxJsonLength = 32 * 1024 * 1024 }.Deserialize<Manifest>(File.ReadAllText(Path.Combine(pasta, "manifest.json"), Encoding.UTF8));
+            string payload = Path.Combine(pasta, "payload");
+            ok = m.files != null && m.files.All(f => f.ranges != null
+                ? f.ranges.All(r => Tamanho(Path.Combine(payload, r.blob)) == r.size)
+                : Tamanho(Path.Combine(payload, f.blob ?? f.path)) == f.size);
+        } catch { ok = false; }
+        if (ok) lock (completos) completos.Add(chave);
+        return ok;
+    }
+
     // Todos os pacotes confiáveis que o launcher conhece para o jogo.
     public static List<Pacote> Candidatos(Jogo j) {
         var lista = new List<Pacote>();
         var entradas = Catalogos.Entradas(j);
         // 1) pasta ao lado do exe: vale se o manifest for o fixado no código ou um dos publicados no catálogo
+        //    e se o payload/ estiver completo
         string local = HashArquivo(Path.Combine(j.Base, "manifest.json"));
-        if (local != null && (local == j.ManifestSha256 || entradas.Any(e => e.manifest_sha256 == local))) {
+        if (local != null && (local == j.ManifestSha256 || entradas.Any(e => e.manifest_sha256 == local)) && PayloadCompleto(j.Base, local)) {
             var info = j.Info;
             lista.Add(new Pacote { Pasta = j.Base, ManifestSha256 = local, Local = true, Traducao = info.traducao, JogoVersao = info.jogo,
                                    AtualizadoEm = info.atualizado_em, Conteudo = info.conteudo, Indices = IndicesDoManifest(j.Base),
@@ -58,7 +79,7 @@ public static class Pacotes {
         foreach (var e in entradas) {
             if (lista.Any(p => p.ManifestSha256 == e.manifest_sha256)) continue;
             string pasta = PastaBaixada(j, e);
-            bool baixado = HashArquivo(Path.Combine(pasta, "manifest.json")) == e.manifest_sha256;
+            bool baixado = HashArquivo(Path.Combine(pasta, "manifest.json")) == e.manifest_sha256 && PayloadCompleto(pasta, e.manifest_sha256);
             lista.Add(new Pacote { Pasta = baixado ? pasta : null, ManifestSha256 = e.manifest_sha256, Traducao = e.traducao,
                                    JogoVersao = e.jogo, AtualizadoEm = e.atualizado_em ?? (baixado ? InfoTraducao.Ler(pasta).atualizado_em : null),
                                    Conteudo = e.conteudo, Entrada = e, Indices = e.indices });

@@ -19,7 +19,7 @@ public class Launcher : Form {
     PainelDesenho iconeJogo;
     TextBox folder;
     Label status, statusInicio, titulo, subtitle, details, footer;
-    ProgressBar progress;
+    BarraProgresso progress;
     BotaoPlano voltar, browse, apply, restore, help, updates;
     string enderecoAtualizacao;
     bool busy;
@@ -92,7 +92,7 @@ public class Launcher : Form {
     // ---- tela de um jogo: pasta, situação, ações (o mesmo layout para todos os jogos)
     void MontarTelaJogo() {
         telaJogo = new TableLayoutPanel { Dock = DockStyle.Fill, BackColor = Visual.Fundo, Padding = new Padding(44, 24, 44, 20), ColumnCount = 1 };
-        int[] alturas = { 46, 128, 28, 42, -1, 60, 62, 30 };
+        int[] alturas = { 46, 128, 28, 42, -1, 60, 76, 30 };
         foreach (int h in alturas) telaJogo.RowStyles.Add(h < 0 ? new RowStyle(SizeType.Percent, 100) : new RowStyle(SizeType.Absolute, h));
         telaJogo.RowCount = alturas.Length;
 
@@ -143,11 +143,12 @@ public class Launcher : Form {
         acoes.Controls.AddRange(new Control[] { apply, restore, help });
         telaJogo.Controls.Add(acoes, 0, 5);
 
+        // Linha de baixo: a barra de progresso (só durante uma operação) e o status.
         var baixo = new TableLayoutPanel { Dock = DockStyle.Fill, BackColor = Visual.Fundo, ColumnCount = 1, RowCount = 2 };
-        baixo.RowStyles.Add(new RowStyle(SizeType.Percent, 100)); baixo.RowStyles.Add(new RowStyle(SizeType.Absolute, 6));
+        baixo.RowStyles.Add(new RowStyle(SizeType.AutoSize)); baixo.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+        progress = new BarraProgresso { Dock = DockStyle.Top, Visible = false, Margin = new Padding(0, 8, 0, 2) };
         status = new Label { Dock = DockStyle.Fill, ForeColor = Visual.TextoFraco, BackColor = Visual.Fundo, Padding = new Padding(0, 6, 0, 0) };
-        progress = new ProgressBar { Dock = DockStyle.Fill, Style = ProgressBarStyle.Marquee, Visible = false };
-        baixo.Controls.Add(status, 0, 0); baixo.Controls.Add(progress, 0, 1);
+        baixo.Controls.Add(progress, 0, 0); baixo.Controls.Add(status, 0, 1);
         telaJogo.Controls.Add(baixo, 0, 6);
 
         footer = new Label { Dock = DockStyle.Fill, ForeColor = Visual.TextoFraco, BackColor = Visual.Fundo, Font = new Font("Segoe UI", 9f), TextAlign = ContentAlignment.MiddleLeft };
@@ -156,11 +157,20 @@ public class Launcher : Form {
         folder.TextChanged += (s, e) => { if (atual != null && !busy) { pastas[atual.Id] = folder.Text; AtualizarSituacao(); } };
         apply.Click += async (s, e) => {
             var j = atual;
-            await Run((path, avisar) => { Installer.Preparar(j, Pacotes.Garantir(j, path, avisar)); return Installer.Apply(path); }, status);
+            await Run((path, avisar) => { Installer.Preparar(j, Pacotes.Garantir(j, path, avisar)); return Installer.Apply(path, avisar); }, status);
             AtualizarSituacao();
         };
         // Restaurar original: o mesmo que a antiga opção "Original do jogo" (restaura se houver backup; senão, confere os originais).
-        restore.Click += async (s, e) => { var j = atual; await Run((path, avisar) => RestoreOrVerify(j, path), status); AtualizarSituacao(); };
+        restore.Click += async (s, e) => {
+            var j = atual;
+            // Com a tradução aplicada, pede confirmação antes de tirar a tradução do jogo.
+            Installer.Preparar(j, null);
+            bool aplicada = false; try { aplicada = Installer.Instalado(folder.Text); } catch { }
+            if (aplicada && MessageBox.Show(this, Textos.ConfirmarRestauracao(j), j.Nome + " · Restaurar original",
+                                            MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2) != DialogResult.Yes) return;
+            await Run((path, avisar) => RestoreOrVerify(j, path, avisar), status);
+            AtualizarSituacao();
+        };
         help.Click += (s, e) => MessageBox.Show(this, Textos.Ajuda(atual), atual.Nome + " · Primeiros passos", MessageBoxButtons.OK, MessageBoxIcon.Information);
     }
 
@@ -211,12 +221,12 @@ public class Launcher : Form {
     }
 
     // Restaura pelo backup; sem tradução aplicada, confere os originais com o pacote que já estiver no disco.
-    static string RestoreOrVerify(Jogo j, string path) {
+    static string RestoreOrVerify(Jogo j, string path, Action<string, int> avisar) {
         Installer.Preparar(j, null);
-        if (Installer.Instalado(path)) return Installer.Restore(path);
+        if (Installer.Instalado(path)) return Installer.Restore(path, avisar);
         var p = Pacotes.Escolher(j, j.VersaoInstalada == null ? null : j.VersaoInstalada(path));
         if (p == null || !p.Baixado) return "A tradução não está aplicada nesta pasta: o jogo já está com os arquivos originais.";
-        Installer.Preparar(j, p); Installer.Verify(path);
+        Installer.Preparar(j, p); Installer.Verify(path, avisar, 0, 100);
         return "Recursos originais conferidos. Nenhuma tradução deste pacote está aplicada.";
     }
 
@@ -229,16 +239,14 @@ public class Launcher : Form {
     // Roda a ação fora da thread da interface. A ação recebe a pasta e um avisar(texto, porcentagem ou -1).
     async System.Threading.Tasks.Task Run(Func<string, Action<string, int>, string> action, Label alvo) {
         if (busy) return; busy = true; string selected = folder.Text; if (atual != null) Installer.Preparar(atual, null);
-        Habilitar(false); progress.Visible = alvo == status; progress.Style = ProgressBarStyle.Marquee;
+        Habilitar(false); progress.Valor = -1; progress.Visible = alvo == status;
         alvo.Text = "Conferindo recursos e preparando a operação...";
         Action<string, int> avisar = (texto, pct) => BeginInvoke((Action)(() => {
-            alvo.Text = texto;
-            if (pct < 0) progress.Style = ProgressBarStyle.Marquee;
-            else { progress.Style = ProgressBarStyle.Continuous; progress.Value = Math.Max(0, Math.Min(100, pct)); }
+            alvo.Text = texto; progress.Valor = pct;
         }));
         try { string r = await System.Threading.Tasks.Task.Run(() => action(selected, avisar)); alvo.Text = r; }
         catch (Exception e) { alvo.Text = "Operação interrompida: " + e.Message; }
-        finally { busy = false; progress.Visible = false; progress.Style = ProgressBarStyle.Marquee; Habilitar(true); }
+        finally { busy = false; progress.Visible = false; progress.Valor = -1; Habilitar(true); }
     }
 
     protected override void OnFormClosing(FormClosingEventArgs e) {
