@@ -20,11 +20,11 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-11 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**87,0% traduzido**: 776.757 de 892.469 textos (115.712 pendentes). Arquivos: 1203 de 1307 completos; faltam 104 (60 🔄 parciais e 44 ⬜ não iniciados).
+**87,5% traduzido**: 781.260 de 892.469 textos (111.209 pendentes). Arquivos: 1204 de 1307 completos; faltam 103 (59 🔄 parciais e 44 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
-| arquivo | 66,8% | 9.049 / 13.552 | 4.503 | 0 / 1 / 0 | 1 |
+| arquivo | 100,0% | 13.552 / 13.552 | 0 | 1 / 0 / 0 | 0 |
 | combate | 84,2% | 22.542 / 26.765 | 4.223 | 0 / 1 / 0 | 1 |
 | historia/01 Historia principal | 100,0% | 147.231 / 147.231 | 0 | 45 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
@@ -230,7 +230,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 71,5% (289.647 de 405.359 textos); 115.712 pendentes em 104 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 72,6% (294.150 de 405.359 textos); 111.209 pendentes em 103 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -244,7 +244,7 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 4. 🔄 Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
    <!-- etapa: personagens/ -->**Progresso:** 84,0% (79.270 de 94.393 textos); 15.123 pendentes em 7 de 10 arquivo(s).<!-- /etapa -->
 5. 🔄 Arquivo (`arquivo/archive.json`: lore de memórias, armas, CUBs, CGs e cartas). **[alto]**
-   <!-- etapa: arquivo/ -->**Progresso:** 66,8% (9.049 de 13.552 textos); 4.503 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+   <!-- etapa: arquivo/ -->**Progresso:** ✅ 100% (13.552 textos em 1 arquivo(s)).<!-- /etapa -->
 6. 🔄 Combate (`combate/fight.json`: frases exibidas em combate e diálogos de fase). **[alto]**
    <!-- etapa: combate/ -->**Progresso:** 84,2% (22.542 de 26.765 textos); 4.223 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
 7. 🔄 Itens (`itens/`, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais e resumos da história. **[alto]**
@@ -272,38 +272,6 @@ Para cada vídeo com fala: gravar `textos/legendas/<Id>.tsv`, pôr no `traducao/
 Gerado por `python extrator/lotes.py estado` em 2026-12-11; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
-
-## arquivo
-
-66,8% traduzido · 4.503 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 0 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `arquivo/archive.json` | 66,8% | 4.503 | 13.552 |
-
-<details><summary><code>arquivo/archive.json</code>: 17 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `cgdetail.tab.bytes` | 0,0% | 1.907 | 1.907 |
-| 🔄 | `weaponsetting.tab.bytes` | 48,6% | 513 | 998 |
-| ⬜ | `tag.tab.bytes` | 0,0% | 353 | 353 |
-| 🔄 | `archivemail.tab.bytes` | 49,8% | 318 | 634 |
-| 🔄 | `monstersettinginner.tab.bytes` | 7,4% | 277 | 299 |
-| 🔄 | `awarenesssetting.tab.bytes` | 49,1% | 223 | 438 |
-| ⬜ | `archivemonsterinner.tab.bytes` | 0,0% | 214 | 214 |
-| 🔄 | `partnersetting.tab.bytes` | 25,0% | 210 | 280 |
-| ⬜ | `archiveweapongroup.tab.bytes` | 0,0% | 185 | 185 |
-| ⬜ | `monsterskill.tab.bytes` | 0,0% | 135 | 135 |
-| ⬜ | `storynpc.tab.bytes` | 0,0% | 55 | 55 |
-| ⬜ | `archivecomicchapter.tab.bytes` | 0,0% | 46 | 46 |
-| ⬜ | `archivecomicgroup.tab.bytes` | 0,0% | 23 | 23 |
-| ⬜ | `cggroup.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `archiveawarenessgroup.tab.bytes` | 0,0% | 13 | 13 |
-| 🔄 | `archive.tab.bytes` | 37,5% | 10 | 16 |
-| ⬜ | `archiveawarenessgrouptype.tab.bytes` | 0,0% | 3 | 3 |
-
-</details>
 
 ## combate
 
