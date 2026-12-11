@@ -537,7 +537,8 @@ def formatar(jogo):
             print('não dá para regravar (conserte à mão):', arq)
             continue
         with open(os.path.join(jogo.TEXTOS, arq), 'rb') as f:
-            jogo.gravar(arq, json.loads(f.read().decode('utf-8-sig')))
+            dados = json.loads(f.read().decode('utf-8-sig'))
+        jogo.gravar(arq, dados)   # com o arquivo já fechado: no Windows, não dá para substituir um arquivo aberto
         n += 1
         print('regravado:', arq)
     print(f'{n} arquivo(s) regravado(s)')
