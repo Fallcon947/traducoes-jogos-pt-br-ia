@@ -165,7 +165,7 @@ Clicar num cartão abre a tela do jogo, com:
 
 O launcher procura o pacote de cada jogo em três lugares (`Pacotes.Candidatos`):
 
-1. **Pasta ao lado do exe** (`<Pasta>/manifest.json`, como no repositório ou num ZIP completo). Vale se o SHA-256 do manifest estiver no catálogo baixado ou no `catalogo.json` assinado ao lado do exe (o do repositório, regravado por `release.py pacote`). `Jogo.ManifestSha256` é só uma reserva e não precisa mudar a cada release: depois do `pacote`, o launcher do repositório já aceita o pacote novo, sem recompilar.
+1. **Pasta ao lado do exe** (`<Pasta>/manifest.json`, como no repositório ou num ZIP completo). Vale se o SHA-256 do manifest estiver no catálogo baixado ou no `catalogo.json` assinado ao lado do exe (o do repositório, regravado por `release.py pacote`) e se o `payload/` tiver todos os arquivos do manifest no tamanho certo. Um repositório atualizado sem remontar o pacote (manifest novo, payload antigo) é ignorado, e o launcher usa o pacote baixado. `Jogo.ManifestSha256` é só uma reserva e não precisa mudar a cada release: depois do `pacote`, o launcher do repositório já aceita o pacote novo, sem recompilar.
 2. **Pacote já baixado**, em `%LocalAppData%\TraducoesPTBR\pacotes\<id>\<versão>\`. Fica só a versão mais recente de cada jogo.
 3. **Entrada do catálogo ainda não baixada.** **Aplicar tradução** baixa o ZIP do release, confere tamanho e SHA-256, extrai só dentro da pasta de cache e confere o manifest.
 
