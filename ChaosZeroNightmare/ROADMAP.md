@@ -18,14 +18,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-09 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-11 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**26,3% traduzido**: 46.296 de 175.742 textos (129.446 pendentes). Arquivos: 108 de 261 completos; faltam 153 (0 🔄 parciais e 153 ⬜ não iniciados).
+**39,8% traduzido**: 69.923 de 175.742 textos (105.819 pendentes). Arquivos: 148 de 261 completos; faltam 113 (0 🔄 parciais e 113 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
-| cenas | 0,0% | 0 / 15.609 | 15.609 | 0 / 0 / 34 | 34 |
-| historia | 43,3% | 33.619 / 77.623 | 44.004 | 14 / 0 / 13 | 13 |
+| cenas | 100,0% | 15.609 / 15.609 | 0 | 34 / 0 / 0 | 0 |
+| historia | 53,6% | 41.637 / 77.623 | 35.986 | 20 / 0 / 7 | 7 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 <!-- estado:fim -->
@@ -176,14 +176,14 @@ toda partida.
 
 ## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — ⬜ [muito alto]
 
-<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** 0,0% (0 de 25.440 textos); 25.440 pendentes em 35 de 35 arquivo(s).<!-- /etapa -->
+<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** 61,4% (15.609 de 25.440 textos); 9.831 pendentes em 1 de 35 arquivo(s).<!-- /etapa -->
 
 15.609 falas de cenas (~159 mil palavras) e 9.831 textos de encontros (~39 mil palavras). As cenas têm quem
 fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 10. Histórias secundárias (`historia/` fora de `story_main`) — 🔄 [muito alto], dividir por arquivo
 
-<!-- etapa: historia/ !historia/story_main -->**Progresso:** 22,0% (11.693 de 53.053 textos); 41.360 pendentes em 12 de 20 arquivo(s).<!-- /etapa -->
+<!-- etapa: historia/ !historia/story_main -->**Progresso:** 37,2% (19.711 de 53.053 textos); 33.342 pendentes em 6 de 20 arquivo(s).<!-- /etapa -->
 
 | Arquivo | Falas | Estado |
 |---|---:|---|
@@ -226,54 +226,13 @@ a história principal estiver traduzida.
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-09; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-11; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
-## cenas
-
-0,0% traduzido · 15.609 pendentes · 34 arquivo(s) faltando (0 🔄, 34 ⬜) e 0 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `cenas/402s01.json` | 0,0% | 1.880 | 1.880 |
-| ⬜ | `cenas/403s01.json` | 0,0% | 1.783 | 1.783 |
-| ⬜ | `cenas/401s01.json` | 0,0% | 1.601 | 1.601 |
-| ⬜ | `cenas/404s01.json` | 0,0% | 1.426 | 1.426 |
-| ⬜ | `cenas/904s01.json` | 0,0% | 1.285 | 1.285 |
-| ⬜ | `cenas/300s02.json` | 0,0% | 1.192 | 1.192 |
-| ⬜ | `cenas/302s02.json` | 0,0% | 1.133 | 1.133 |
-| ⬜ | `cenas/900s02.json` | 0,0% | 1.009 | 1.009 |
-| ⬜ | `cenas/400s01.json` | 0,0% | 983 | 983 |
-| ⬜ | `cenas/905s02.json` | 0,0% | 974 | 974 |
-| ⬜ | `cenas/e03s01.json` | 0,0% | 387 | 387 |
-| ⬜ | `cenas/e04s02.json` | 0,0% | 366 | 366 |
-| ⬜ | `cenas/e01s01.json` | 0,0% | 216 | 216 |
-| ⬜ | `cenas/e02s01.json` | 0,0% | 200 | 200 |
-| ⬜ | `cenas/811s01.json` | 0,0% | 96 | 96 |
-| ⬜ | `cenas/802s02.json` | 0,0% | 80 | 80 |
-| ⬜ | `cenas/000s01.json` | 0,0% | 75 | 75 |
-| ⬜ | `cenas/815s01.json` | 0,0% | 71 | 71 |
-| ⬜ | `cenas/803s02.json` | 0,0% | 68 | 68 |
-| ⬜ | `cenas/804s01.json` | 0,0% | 67 | 67 |
-| ⬜ | `cenas/808s01.json` | 0,0% | 63 | 63 |
-| ⬜ | `cenas/805s02.json` | 0,0% | 62 | 62 |
-| ⬜ | `cenas/813s01.json` | 0,0% | 62 | 62 |
-| ⬜ | `cenas/812s01.json` | 0,0% | 61 | 61 |
-| ⬜ | `cenas/805s01.json` | 0,0% | 59 | 59 |
-| ⬜ | `cenas/809s01.json` | 0,0% | 59 | 59 |
-| ⬜ | `cenas/_outros.json` | 0,0% | 57 | 57 |
-| ⬜ | `cenas/802s03.json` | 0,0% | 55 | 55 |
-| ⬜ | `cenas/810s01.json` | 0,0% | 50 | 50 |
-| ⬜ | `cenas/816s01.json` | 0,0% | 50 | 50 |
-| ⬜ | `cenas/801s01.json` | 0,0% | 46 | 46 |
-| ⬜ | `cenas/814s01.json` | 0,0% | 32 | 32 |
-| ⬜ | `cenas/804s02.json` | 0,0% | 31 | 31 |
-| ⬜ | `cenas/807s01.json` | 0,0% | 30 | 30 |
-
 ## historia
 
-43,3% traduzido · 44.004 pendentes · 13 arquivo(s) faltando (0 🔄, 13 ⬜) e 14 ✅ completo(s).
+53,6% traduzido · 35.986 pendentes · 7 arquivo(s) faltando (0 🔄, 7 ⬜) e 20 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -282,12 +241,6 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `historia/story_friendship.json` | 0,0% | 5.369 | 5.369 |
 | ⬜ | `historia/story_char_messenger_chat.json` | 0,0% | 4.716 | 4.716 |
 | ⬜ | `historia/story_main_part1.json` | 0,0% | 2.644 | 2.644 |
-| ⬜ | `historia/story_trauma_code_1041.json` | 0,0% | 1.801 | 1.801 |
-| ⬜ | `historia/story_trauma_code_30134.json` | 0,0% | 1.580 | 1.580 |
-| ⬜ | `historia/story_trauma_code_30048.json` | 0,0% | 1.356 | 1.356 |
-| ⬜ | `historia/story_trauma_code_1052.json` | 0,0% | 1.309 | 1.309 |
-| ⬜ | `historia/story_trauma_code_1004.json` | 0,0% | 1.172 | 1.172 |
-| ⬜ | `historia/story_trauma_code_1062.json` | 0,0% | 800 | 800 |
 | ⬜ | `historia/story_live_event.json` | 0,0% | 436 | 436 |
 | ⬜ | `historia/story_counseling_memoryerase.json` | 0,0% | 3 | 3 |
 
