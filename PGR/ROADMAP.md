@@ -18,9 +18,9 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-11 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-12 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**87,5% traduzido**: 781.260 de 892.469 textos (111.209 pendentes). Arquivos: 1204 de 1307 completos; faltam 103 (59 🔄 parciais e 44 ⬜ não iniciados).
+**87,5% traduzido**: 781.260 de 892.480 textos (111.220 pendentes). Arquivos: 1204 de 1307 completos; faltam 103 (59 🔄 parciais e 44 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -50,7 +50,7 @@ Atualizado em 2026-12-11 por `python extrator/lotes.py estado`. O que falta, arq
 | interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
 | itens | 90,8% | 27.207 / 29.959 | 2.752 | 0 / 11 / 0 | 11 |
 | missoes | 78,9% | 80.764 / 102.406 | 21.642 | 1 / 7 / 0 | 7 |
-| modos | 25,5% | 22.413 / 87.936 | 65.523 | 0 / 32 / 44 | 76 |
+| modos | 25,5% | 22.413 / 87.947 | 65.534 | 0 / 32 / 44 | 76 |
 | personagens | 84,0% | 79.270 / 94.393 | 15.123 | 3 / 7 / 0 | 7 |
 | tutoriais | 100,0% | 43.861 / 43.861 | 0 | 3 / 0 / 0 | 0 |
 <!-- estado:fim -->
@@ -230,7 +230,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 72,6% (294.150 de 405.359 textos); 111.209 pendentes em 103 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 72,6% (294.150 de 405.370 textos); 111.220 pendentes em 103 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -238,7 +238,7 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 
 1. ✅ Tutoriais, dicas de combate e itens (v1.1 e v1.2), menos os textos novos abaixo.
 2. 🔄 Modos de jogo (`modos/`): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
-   <!-- etapa: modos/ -->**Progresso:** 25,5% (22.413 de 87.936 textos); 65.523 pendentes em 76 de 76 arquivo(s).<!-- /etapa -->
+   <!-- etapa: modos/ -->**Progresso:** 25,5% (22.413 de 87.947 textos); 65.534 pendentes em 76 de 76 arquivo(s).<!-- /etapa -->
 3. 🔄 Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
    <!-- etapa: missoes/ -->**Progresso:** 78,9% (80.764 de 102.406 textos); 21.642 pendentes em 7 de 8 arquivo(s).<!-- /etapa -->
 4. 🔄 Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
@@ -269,7 +269,7 @@ Para cada vídeo com fala: gravar `textos/legendas/<Id>.tsv`, pôr no `traducao/
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-11; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-12; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
@@ -846,7 +846,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## modos
 
-25,5% traduzido · 65.523 pendentes · 76 arquivo(s) faltando (32 🔄, 44 ⬜) e 0 ✅ completo(s).
+25,5% traduzido · 65.534 pendentes · 76 arquivo(s) faltando (32 🔄, 44 ⬜) e 0 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -895,7 +895,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `modos/reward.json` | 0,0% | 4 | 4 |
 | ⬜ | `modos/boardeffect.json` | 0,0% | 1 | 1 |
 | 🔄 | `modos/miniactivity.json` | 13,0% | 12.090 | 13.899 |
-| 🔄 | `modos/statussyncfight.json` | 20,2% | 9.215 | 11.550 |
+| 🔄 | `modos/statussyncfight.json` | 20,2% | 9.226 | 11.561 |
 | 🔄 | `modos/dormitory.json` | 13,8% | 4.628 | 5.366 |
 | 🔄 | `modos/theatre3.json` | 42,7% | 4.220 | 7.371 |
 | 🔄 | `modos/theatre5.json` | 18,6% | 4.019 | 4.938 |
@@ -1357,7 +1357,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| ⬜ | `sceneobjectbase.tab.bytes` | 0,0% | 327 | 327 |
+| ⬜ | `sceneobjectbase.tab.bytes` | 0,0% | 335 | 335 |
 | ⬜ | `levelnpcbase.tab.bytes` | 0,0% | 281 | 281 |
 | ⬜ | `sceneobjecttexts_4021.tab.bytes` | 0,0% | 237 | 237 |
 | ⬜ | `sceneobjecttexts_6003.tab.bytes` | 0,0% | 201 | 201 |
@@ -1763,6 +1763,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `npctext_4009.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `npctext_4019.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `npctext_4029.tab.bytes` | 0,0% | 6 | 6 |
+| ⬜ | `sceneobjecttexts_4038.tab.bytes` | 0,0% | 6 | 6 |
 | 🔄 | `sceneobjecttexts_5001.tab.bytes` | 90,0% | 6 | 60 |
 | 🔄 | `sceneobjecttexts_500107.tab.bytes` | 40,0% | 6 | 10 |
 | ⬜ | `dramalines_drama200110.tab.bytes` | 0,0% | 5 | 5 |
@@ -1897,7 +1898,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `sceneobjecttexts_4007.tab.bytes` | 0,0% | 3 | 3 |
 | ⬜ | `sceneobjecttexts_4030.tab.bytes` | 0,0% | 3 | 3 |
 | 🔄 | `sceneobjecttexts_4036.tab.bytes` | 40,0% | 3 | 5 |
-| ⬜ | `sceneobjecttexts_4038.tab.bytes` | 0,0% | 3 | 3 |
 | 🔄 | `sceneobjecttexts_4041.tab.bytes` | 70,0% | 3 | 10 |
 | 🔄 | `sceneobjecttexts_600102.tab.bytes` | 40,0% | 3 | 5 |
 | ⬜ | `sceneobjecttexts_9002.tab.bytes` | 0,0% | 3 | 3 |

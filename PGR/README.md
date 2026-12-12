@@ -1,7 +1,7 @@
-# PGR PT-BR v1.6 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.6.1 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 87,5% dos textos do jogo traduzidos** (781.260 de 892.469). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 87,5% dos textos do jogo traduzidos** (781.260 de 892.480). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
 Feita para a versão 4.9.1 do jogo (Steam global). A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**. O botão **Atualizações**, na tela inicial, consulta versões novas no GitHub.
@@ -24,6 +24,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.6.1):** compatível com o patch do jogo de 12/12/2026 (a versão continua 4.9.1). A tradução é a mesma da v1.6; o patch trouxe só 11 nomes internos de objetos de cenário, que ficam em inglês.
 - **Dezembro de 2026 (v1.6):** cerca de 6 mil textos novos (87,5% dos textos do jogo traduzidos), feitos por colaboradores: o Arquivo inteiro (lore de armas, memórias, CUBs, inimigos, e-mails e histórias) e os tutoriais que faltavam (guias e telas de funções).
 - **Dezembro de 2026 (v1.5):** 14 vídeos novos com legenda em PT (97 no total), vindas do PGR Localizer, do colaborador DridTy: finais de fase da Luna, Hanying, Lucia (Fogo), Lilith, Selena, Vera e Nanami, CGs da Liv e a animação da história da Alpha.
 - **Dezembro de 2026 (v1.4):** cerca de 3 mil textos corrigidos pelo QA. Os ícones do modo Skytower e as marcações quebradas de outros 190 textos voltaram a funcionar. Os termos do glossário voltaram às falas da história principal, dos eventos e da interface: Corrompidos, Heterocriaturas, Constructos, Ascendentes, Farol Mental, Maré Vermelha, Tribunal de Controle, Conselho Científico, Força-Tarefa e outros. Cerca de 230 falas que estavam resumidas demais ou cortadas foram traduzidas por inteiro. O interlúdio de Watanabe (aeroporto e voo) foi revisado por um colaborador.

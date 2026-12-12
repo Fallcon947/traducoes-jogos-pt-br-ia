@@ -4457,7 +4457,15 @@
     "446": {"Name": ["F.O.S. Side Gate", null]},
     "447": {"Name": ["F.O.S. Gate", null]},
     "201506": {"Name": ["Alpha - Kodachi", null]},
-    "201507": {"Name": ["Alpha - Odachi", null]}
+    "201507": {"Name": ["Alpha - Odachi", null]},
+    "317": {"Name": ["Military Security Area Medium Crate 2", null]},
+    "318": {"Name": ["Military Security Area Large Crate", null]},
+    "321": {"Name": ["Military Security Area Hologram", null]},
+    "403": {"Name": ["One-Sided Barrier Wall", null]},
+    "700301": {"Name": ["F.O.S. Fence", null]},
+    "700303": {"Name": ["Fence Post", null]},
+    "700313": {"Name": ["F.O.S. Auditorium Curtain Door - Close", null]},
+    "442": {"Name": ["F.O.S. Weapon Rack 2", null]}
   },
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel01/npctext/npctext_4011.tab.bytes": {
     "1": {"Name": ["Female X Standby Action 02", null]}
@@ -9954,7 +9962,10 @@
     "1": {"Name": ["Stage Switcher", null], "InteractOptionTexts[0]": ["Switch to Stage 4001", null]}
   },
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4038.tab.bytes": {
-    "2600001": {"Name": ["Common Aerial Object", null], "InteractOptionTexts[0]": ["Sneak up closer", null], "InteractOptionTexts[1]": ["Observe Liv", null]}
+    "2600001": {"Name": ["Common Aerial Object", null], "InteractOptionTexts[0]": ["Sneak up closer", null], "InteractOptionTexts[1]": ["Observe Liv", null]},
+    "2600002": {"Name": ["One-Sided Barrier Wall", null]},
+    "2600003": {"Name": ["One-Sided Barrier Wall", null]},
+    "2600004": {"Name": ["One-Sided Barrier Wall", null]}
   },
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500106.tab.bytes": {
     "2000001": {"Name": ["Universal Empty Item With Clicks", null], "InteractOptionTexts[0]": ["Space Voyage", null]},
