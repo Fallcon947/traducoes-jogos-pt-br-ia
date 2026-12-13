@@ -1,4 +1,4 @@
-# CZN PT-BR v0.5 — tradução de Chaos Zero Nightmare (em desenvolvimento)
+# CZN PT-BR v0.5.1 — tradução de Chaos Zero Nightmare (em desenvolvimento)
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 39,8% dos textos do jogo traduzidos** (69.923 de 175.742). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -27,6 +27,7 @@ O launcher guarda um backup dos arquivos originais; preserve-o para poder usar *
 
 ## Mudanças
 
+- **v0.5.1:** correções de interface vistas no jogo: textos que ficavam cortados ("Prévia no máximo", "Suprim. Arkhianon" no menu lateral, "Pegar tudo" nos botões de resgatar tudo) ou passavam por baixo de um botão (aviso do Preset de Build), e "Concluído" no lugar de "Concluir" nos atos da história e nas conquistas. Quem tem a v0.5 aplicada deve clicar antes em **Restaurar original** e depois em **Aplicar tradução** (o launcher ainda não atualiza a tradução por cima de outra versão quando o jogo não mudou).
 - **v0.5:** adaptada ao build 210 (sem textos novos nesse build) e com cenas, visitas e seis Trauma Codes traduzidos (cerca de 27 mil textos), feitos por colaboradores. Quem tem a v0.4 aplicada só precisa clicar em **Aplicar tradução**; o launcher refaz o backup a partir dos arquivos novos do jogo.
 - **v0.4:** histórias secundárias das partes 1 a 6 traduzidas (cerca de 7.900 falas), para o build 198. Quem tem a v0.3 aplicada só precisa clicar em **Aplicar tradução**.
 - **v0.3:** história principal traduzida (partes 1 a 6, cerca de 22 mil falas), para o build 198. Quem tem a v0.2 aplicada só precisa clicar em **Aplicar tradução**.
