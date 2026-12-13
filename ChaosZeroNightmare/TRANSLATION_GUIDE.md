@@ -571,6 +571,11 @@ glossario`.
    nome estiver no glossário, siga o glossário; nomes de cartas devem ter a mesma tradução em todo o jogo.
 3. **Palavra-chave entre `$` traduzida**: o jogo troca `$Shield$` pela palavra da tabela; não traduza o que está
    entre `$` (seção 5).
+4. **Texto que não cabe no espaço da tela** (visto no jogo): rótulos de interruptor e itens do menu lateral
+   cortados ("Prévia do crescimento máximo", "Suprimentos Arkhianon") e avisos que passam por baixo de um botão
+   (`ui_build_preset_guide_text_body`). Nesses lugares, use mais ou menos o tamanho do EN.
+5. **"Complete" como estado traduzido como verbo**: quando indica algo já feito (atos da história, conquistas),
+   é "Concluído"; "Concluir" fica só para botões que executam a ação.
 
 
 ---
