@@ -181,6 +181,8 @@ Assim, uma tradução nova sai sem recompilar o launcher: basta publicar o relea
 
 O motor (`Installer`) é o mesmo para todos: confere o manifest, faz backup dos originais em `<jogo>/<BackupName>`, mantém um diário e copia `payload/objects/<sha256>`. Entradas com `ranges` gravam só trechos de arquivos grandes e guardam no backup só os trechos originais (usado nos volumes do CZN; veja "Gravação por trechos" em `ChaosZeroNightmare/AGENTS.md`).
 
+**Atualizar por cima.** Uma versão nova da tradução se aplica sobre outra já instalada, sem restaurar antes. O arquivo do jogo é aceito quando é o original, a versão do pacote, um hash de `previous_files` ou a tradução que o próprio launcher gravou antes: o `patched_sha256` do diário, sobre o mesmo original (`baseline_sha256`) que o pacote novo espera. Nos arquivos por trechos com outros trechos, os trechos antigos voltam do backup, e o backup é refeito com os trechos da versão nova. Arquivo mexido por terceiros continua recusado.
+
 Linha de comando: `TraducoesPTBR.exe [--jogo <id>] --verify|--apply|--baixar|--restore|--validate-restore|--detectar <pasta> [saida]`. `--apply` e `--baixar` baixam o pacote se preciso; `--verify` usa só o que já estiver no disco.
 Sem `--jogo`, usa `pgr`. Também aceita `--consultar-atualizacoes <saida>` e `--preview` (grava `launcher-inicio.png` e um `launcher-jogo-<id>.png` por jogo ao lado do exe; ficam fora do git).
 
