@@ -17,7 +17,7 @@
   "ui_codex_synthe_cancel": ["Would you like to cancel without selecting a Codex?<br>Upon cancelling, currencies that have been consumed <color_orange>will not be refunded.</>", "Deseja cancelar sem selecionar um Códice?<br>Ao cancelar, os recursos já consumidos <color_orange>não serão devolvidos.</>"],
   "ui_codex_archive_category_count": ["{0}/{1}", "{0}/{1}"],
   "ui_codex_archive_btn_reward_claim": ["Claim Reward", "Resgatar Recompensa"],
-  "ui_codex_archive_btn_reward_claim_all": ["Claim All Rewards", "Resgatar Tudo"],
+  "ui_codex_archive_btn_reward_claim_all": ["Claim All Rewards", "Pegar tudo"],
   "ui_codex_archive_btn_reward_complete": ["Claimed", "Resgatado"],
   "ui_codex_archive_msg_reward_already_get": ["Reward already obtained.", "Recompensa já obtida."],
   "ui_codex_archive_msg_reward_none": ["No rewards available for collection.", "Nenhuma recompensa para resgatar."],
