@@ -45,7 +45,7 @@
   "ui_build_preset_guide_button_guide_off": ["Deactivate", "Desativar"],
   "ui_build_preset_guide_button_guide_on": ["Enable", "Ativar"],
   "ui_build_preset_guide_toast_msg": ["Recommended edits based on Preset {0} information.", "Edições recomendadas com base nas informações do Preset {0}."],
-  "ui_build_preset_guide_text_body": ["You can receive Edit Data recommendations based on Build Preset info.", "Você pode receber recomendações de Dados de Edição com base nas informações do Preset de Build."],
+  "ui_build_preset_guide_text_body": ["You can receive Edit Data recommendations based on Build Preset info.", "Receba recomendações de Dados de Edição pelo Preset de Build."],
   "ui_build_preset_cover": ["Overwrite", "Sobrescrever"],
   "ui_build_preset_edit_btn_card_add": ["Add Card", "Adicionar Carta"],
   "ui_build_preset_edit_btn_card_delete": ["Remove Card", "Remover Carta"],

@@ -90,7 +90,7 @@
   "ui_zero_codex_gauge_popup_title": ["Chaos Gauge Reward", "Recompensa do medidor do Caos"],
   "ui_zero_codex_gauge_popup_desc": ["You can earn points by clearing areas in [Chaos Manifestation] and [Codex].", "Ganhe pontos ao concluir áreas em [Manifestação do Caos] e [Códice]."],
   "ui_zero_codex_gauge_popup_bonus": ["BONUS", "BÔNUS"],
-  "ui_zero_codex_gauge_popup_recive": ["Claim All", "Resgatar tudo"],
+  "ui_zero_codex_gauge_popup_recive": ["Claim All", "Pegar tudo"],
   "ui_zero_codex_gauge_popup_now": ["Current Points", "Pontos atuais"],
   "ui_zero_synthesis_btn": ["Merge", "Fundir"],
   "ui_zero_disassemble_btn": ["Dismantle", "Desmontar"],
