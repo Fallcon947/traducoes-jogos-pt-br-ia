@@ -181,15 +181,23 @@ public static class Installer {
             if (f.ranges != null && !File.Exists(dst)) throw new Exception("Arquivo do jogo ausente: " + f.path + ". Conclua ou repare o download do jogo.");
             if (registered.TryGetValue(f.path, out b)) {
                 if (f.ranges != null || b.ranges != null) {
-                    // Trechos: só reaplica sobre o mesmo original e os mesmos trechos; senão, restaurar antes.
+                    // Trechos: reaplica sobre o mesmo original; com outros trechos, o backup é refeito a partir do original.
                     if (f.ranges == null || !SameRanges(b.ranges, f.ranges) || b.sha256 != f.baseline_sha256) {
+                        string atual = f.ranges != null && b.existed ? Hash(dst) : null;
                         // O jogo atualizou e trocou o arquivo pelo original novo que este pacote espera: o backup será refeito.
-                        if (f.ranges != null && b.existed && Hash(dst) == f.baseline_sha256) { updateNeeded = true; continue; }
+                        if (atual != null && atual == f.baseline_sha256) { updateNeeded = true; continue; }
+                        // Outra versão da tradução, aplicada por este launcher sobre o mesmo original: os trechos antigos
+                        // voltam do backup e o backup é refeito com os trechos desta versão.
+                        if (atual != null && b.ranges != null && atual == b.patched_sha256 && b.sha256 == f.baseline_sha256) {
+                            if (!BackupOk(Path.Combine(root, BackupName), b)) throw new Exception("Backup ausente ou corrompido: " + f.path);
+                            updateNeeded = true; continue;
+                        }
                         throw new Exception("Esta versão do pacote grava outros trechos. Use Restaurar tudo antes de aplicar: " + f.path);
                     }
                     if (!BackupOk(Path.Combine(root, BackupName), b)) throw new Exception("Backup ausente ou corrompido: " + f.path);
                     string cur = Hash(dst);
-                    if (cur != f.patched_sha256 && cur != f.baseline_sha256) throw new Exception("Arquivo instalado foi alterado. Restaure o original antes de reaplicar: " + f.path);
+                    // Aceita o original e a tradução gravada antes por este launcher (outra versão, nos mesmos trechos).
+                    if (cur != f.patched_sha256 && cur != f.baseline_sha256 && cur != b.patched_sha256) throw new Exception("Arquivo instalado foi alterado. Restaure o original antes de reaplicar: " + f.path);
                     if (cur != f.patched_sha256) updateNeeded = true;
                     continue;
                 }
@@ -205,6 +213,8 @@ public static class Installer {
                 }
                 string current = Hash(dst);
                 bool previous = m.previous_files != null && m.previous_files.Any(x => String.Equals(x.path,f.path,StringComparison.OrdinalIgnoreCase) && x.patched_sha256 == current);
+                // Outra versão da tradução, gravada por este launcher (diário) sobre o original que este pacote espera.
+                if (current == b.patched_sha256 && (!b.existed || b.sha256 == f.baseline_sha256)) previous = true;
                 if (current != f.patched_sha256 && !previous && current != f.baseline_sha256) throw new Exception("Arquivo instalado foi alterado. Restaure o original antes de reaplicar: " + f.path);
                 if (current != f.patched_sha256) updateNeeded = true;
                 // O jogo atualizou o arquivo depois da instalação: o atual é o original novo e o backup será renovado.
@@ -242,6 +252,9 @@ public static class Installer {
                     if (previousBackup.sha256 != f.baseline_sha256 || !SameRanges(previousBackup.ranges, f.ranges)) {
                         // O jogo trocou o arquivo pelo original novo (Verify conferiu o hash): refaz o backup dos trechos a partir dele.
                         string arq = Safe(root, f.path);
+                        // Ou está nele outra versão da tradução, com outros trechos: os trechos antigos voltam do backup antes.
+                        if (previousBackup.existed && previousBackup.sha256 == f.baseline_sha256 && previousBackup.ranges != null && Hash(arq) == previousBackup.patched_sha256)
+                            RestoreOne(backupRoot, root, previousBackup);
                         if (Hash(arq) != f.baseline_sha256) throw new Exception("Original incompatível ou já modificado: " + f.path);
                         var novos = new List<Patch>(); var dados = new List<byte[]>();
                         foreach (var r in f.ranges) {
