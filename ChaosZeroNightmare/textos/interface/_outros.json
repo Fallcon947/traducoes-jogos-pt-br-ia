@@ -1771,7 +1771,7 @@
   "ui_restaurant_guide_tooltip_desc": ["Food effects only apply in [Chaos Mission], [Chaos Manifestation], and [Codex].", "Efeitos da comida só se aplicam em [Missão do Caos], [Manifestação do Caos] e [Códice]."],
   "ui_restaurant_menu_title": ["Menu", "Cardápio"],
   "ui_restaurant_menu_buy_btn": ["All right, time to eat!", "Certo, hora de comer!"],
-  "ui_restaurant_menu_oder": ["Order", "Ordem"],
+  "ui_restaurant_menu_oder": ["Order", "Pedir"],
   "ui_restaurant_food_eat_guide": ["Tap to eat the food.", "Toque para comer."],
   "ui_food_buff_none_popup": ["There is no food effect currently applied.<br>Would you like to go to the restaurant?", "Nenhum efeito de comida ativo.<br>Ir ao restaurante?"],
   "ui_embody_chaos_reward_btn": ["Reward Info", "Info. da recompensa"],

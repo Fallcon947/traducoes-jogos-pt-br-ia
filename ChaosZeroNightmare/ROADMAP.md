@@ -18,14 +18,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-12 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-14 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**39,8% traduzido**: 69.923 de 175.742 textos (105.819 pendentes). Arquivos: 148 de 261 completos; faltam 113 (0 🔄 parciais e 113 ⬜ não iniciados).
+**47,3% traduzido**: 83.091 de 175.742 textos (92.651 pendentes). Arquivos: 153 de 261 completos; faltam 108 (0 🔄 parciais e 108 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 15.609 / 15.609 | 0 | 34 / 0 / 0 | 0 |
-| historia | 53,6% | 41.637 / 77.623 | 35.986 | 20 / 0 / 7 | 7 |
+| historia | 70,6% | 54.805 / 77.623 | 22.818 | 25 / 0 / 2 | 2 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 <!-- estado:fim -->
@@ -146,7 +146,7 @@ aconselhamento, cidade.
 
 ## 7. História principal (`historia/story_main_*`) — 🔄 só falta decidir o `part1`
 
-<!-- etapa: historia/story_main -->**Progresso:** 89,2% (21.926 de 24.570 textos); 2.644 pendentes em 1 de 7 arquivo(s).<!-- /etapa -->
+<!-- etapa: historia/story_main -->**Progresso:** ✅ 100% (24.570 textos em 7 arquivo(s)).<!-- /etapa -->
 
 24.570 falas, ~224 mil palavras. Traduzir parte por parte, na ordem, com o contexto contínuo (quem fala, fala
 anterior). Um agente ou sessão por bloco de ~1.000 falas.
@@ -183,7 +183,7 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 10. Histórias secundárias (`historia/` fora de `story_main`) — 🔄 [muito alto], dividir por arquivo
 
-<!-- etapa: historia/ !historia/story_main -->**Progresso:** 37,2% (19.711 de 53.053 textos); 33.342 pendentes em 6 de 20 arquivo(s).<!-- /etapa -->
+<!-- etapa: historia/ !historia/story_main -->**Progresso:** 57,0% (30.235 de 53.053 textos); 22.818 pendentes em 2 de 20 arquivo(s).<!-- /etapa -->
 
 | Arquivo | Falas | Estado |
 |---|---:|---|
@@ -226,23 +226,18 @@ a história principal estiver traduzida.
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-12; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-14; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
 ## historia
 
-53,6% traduzido · 35.986 pendentes · 7 arquivo(s) faltando (0 🔄, 7 ⬜) e 20 ✅ completo(s).
+70,6% traduzido · 22.818 pendentes · 2 arquivo(s) faltando (0 🔄, 2 ⬜) e 25 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `historia/story_counseling.json` | 0,0% | 13.813 | 13.813 |
 | ⬜ | `historia/story_etc.json` | 0,0% | 9.005 | 9.005 |
-| ⬜ | `historia/story_friendship.json` | 0,0% | 5.369 | 5.369 |
-| ⬜ | `historia/story_char_messenger_chat.json` | 0,0% | 4.716 | 4.716 |
-| ⬜ | `historia/story_main_part1.json` | 0,0% | 2.644 | 2.644 |
-| ⬜ | `historia/story_live_event.json` | 0,0% | 436 | 436 |
-| ⬜ | `historia/story_counseling_memoryerase.json` | 0,0% | 3 | 3 |
 
 ## tabelas
 

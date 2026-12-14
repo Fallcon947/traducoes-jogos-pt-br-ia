@@ -29,6 +29,6 @@
   "ui_facilities_cafe_cat_heart_confirm_no": ["I’m a bit busy right now", "Agora estou meio ocupada."],
   "ui_facilities_cafe_cat_buff_icon": ["Apply Cat’s Gratitude", "Aplicar Gratidão da Gata"],
   "ui_facilities_cafe_cat_buff_keep": ["Looks like the effect is already active.", "Parece que o efeito já está ativo."],
-  "ui_facilities_cafe_coffee_takeout_desc": ["Earn Aether recharge currency.<br>You can hold up to 4 at a time.", "Ganhe créditos de recarga deÉter.<br>É possível guardar até 4 de cada vez."],
-  "ui_facilities_cafe_coffee_eatin_desc": ["Instantly recharges Aether.", "RecarregaÉter instantaneamente."]
+  "ui_facilities_cafe_coffee_takeout_desc": ["Earn Aether recharge currency.<br>You can hold up to 4 at a time.", "Ganhe créditos de recarga de Éter.<br>É possível guardar até 4 de cada vez."],
+  "ui_facilities_cafe_coffee_eatin_desc": ["Instantly recharges Aether.", "Recarrega o Éter na hora."]
 }
