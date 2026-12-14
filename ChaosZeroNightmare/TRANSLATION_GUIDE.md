@@ -578,6 +578,12 @@ glossario`.
 5. **"Complete" como estado traduzido como verbo**: quando indica algo já feito (atos da história, conquistas),
    é "Concluído" (`ui_complete`, `btn_complete`, `ui_achievement_complete`); "Concluir" fica só para botões que
    executam a ação.
+6. **Nome de quem fala colado no PT** ("Khalipe|Você..."): o lote mostra `id|quem fala|EN`, mas o PT leva só a fala.
+   O jogo mostraria o nome e a barra na tela. O "|" só fica quando o EN também tem (opções de escolha).
+7. **Gênero dado ao Comandante** (regra 2 da seção 1), o erro mais comum nas histórias: "está ocupada?", "está
+   atrasado!", "vai sozinha?", "Bem-vindo". Use "tem um minuto?", "você se atrasou!", "por conta própria",
+   "Boas-vindas", "que bom que veio". Vale também para as falas do protagonista ("estou cansado" → "estou sem
+   energia").
 
 
 ---
