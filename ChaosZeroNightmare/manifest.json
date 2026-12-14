@@ -6,8 +6,8 @@
    "source": "bin/appdata/cznlive/gameres/manifest.ssra",
    "baseline_sha256": "631372bf5137e4d4a4879434bfed6525ba40f10a6fdbb1b5e77eed99446aa3c7",
    "original_sha256": "631372bf5137e4d4a4879434bfed6525ba40f10a6fdbb1b5e77eed99446aa3c7",
-   "patched_sha256": "e80c949f550cd662b4e98b693c9ab5d8e24a97c076993b5eee1411510b889f31",
-   "blob": "objects/e80c949f550cd662b4e98b693c9ab5d8e24a97c076993b5eee1411510b889f31.ssra",
+   "patched_sha256": "12ee40ffa1b497ba609bd3d07b07cab26852990e639c0c29c1c4f6f6212501a5",
+   "blob": "objects/12ee40ffa1b497ba609bd3d07b07cab26852990e639c0c29c1c4f6f6212501a5.ssra",
    "size": 8169986
   },
   {
@@ -15,32 +15,32 @@
    "source": "bin/appdata/cznlive/gameres/manifest.ssra.etag",
    "baseline_sha256": "865b7bd00133518be7532bed0a3a77ff728e433a988ba9cc8f95ce6f84fd906d",
    "original_sha256": "865b7bd00133518be7532bed0a3a77ff728e433a988ba9cc8f95ce6f84fd906d",
-   "patched_sha256": "4ef34c756504bfa172dc5c072097ebe6be6afcc0935b170c8d6ce98d289ce1c7",
-   "blob": "objects/4ef34c756504bfa172dc5c072097ebe6be6afcc0935b170c8d6ce98d289ce1c7.etag",
-   "size": 182
+   "patched_sha256": "04a7a9050a8c02d639e32b26ef1d9ee4e81f2dd94046a19b421e2ea530b31132",
+   "blob": "objects/04a7a9050a8c02d639e32b26ef1d9ee4e81f2dd94046a19b421e2ea530b31132.etag",
+   "size": 183
   },
   {
    "path": "bin/appdata/cznlive/gameres/chunks/lang_en_b03_0.ssrc",
    "source": "bin/appdata/cznlive/gameres/chunks/lang_en_b03_0.ssrc",
    "baseline_sha256": "eb766bbcd4ef59011e009860f15d96825c3423f225daeafc03c742716f9efdd9",
    "original_sha256": "eb766bbcd4ef59011e009860f15d96825c3423f225daeafc03c742716f9efdd9",
-   "patched_sha256": "4c1f8101a440a9e990643d71bd3c66e6976d7da04693a8b389ca8e238f98c2ea",
+   "patched_sha256": "706f526cfba37b2c2133fcd609777171049e25d60f44fe4d544d6fc2ff404136",
    "blob": null,
    "size": 16668320,
    "ranges": [
     {
      "offset": 440128,
      "size": 16228162,
-     "blob": "objects/49a2d421784b9e35150edc9c27a4f635db8c620cd5d5cf3ca6350c131aa8522b.bin",
+     "blob": "objects/12b899366267865678efeb472471f065aa4c6fe06efca6a7fc9c4b5cb67684fc.bin",
      "original_sha256": "9e5ee14cd142538c33f63fa829395895ec9e0bd0aea7a067bc1eaabd7ba965b8",
-     "patched_sha256": "49a2d421784b9e35150edc9c27a4f635db8c620cd5d5cf3ca6350c131aa8522b"
+     "patched_sha256": "12b899366267865678efeb472471f065aa4c6fe06efca6a7fc9c4b5cb67684fc"
     },
     {
      "offset": 16668312,
      "size": 8,
-     "blob": "objects/20fac252aef5691af194ce2c67c1d3ceae23274d63b0b6066b9202e337df139c.bin",
+     "blob": "objects/7da4604109df44b39f58c8243532e2b5ebefe12af74cc94dc2d04aab67d0ab95.bin",
      "original_sha256": "6de84f8e1e6015f33f196e0c40297fb8ff5391cc92acb5bca994bccbf90c1885",
-     "patched_sha256": "20fac252aef5691af194ce2c67c1d3ceae23274d63b0b6066b9202e337df139c"
+     "patched_sha256": "7da4604109df44b39f58c8243532e2b5ebefe12af74cc94dc2d04aab67d0ab95"
     }
    ]
   },
@@ -88,23 +88,23 @@
    "source": "bin/appdata/cznlive/gameres/chunks/base_b02_0.ssrc",
    "baseline_sha256": "5aa9520904ee2d4746fcdf4a5175994383bf701ca1cef003b9e475d48ebb5639",
    "original_sha256": "5aa9520904ee2d4746fcdf4a5175994383bf701ca1cef003b9e475d48ebb5639",
-   "patched_sha256": "7c6973ed9a058fbdf59cd8c8927ce8c9aa41731c1c21dbd9eba30b7a8cd461f8",
+   "patched_sha256": "d3747cbd3a8ba7054cb6666a953f6d1702b0d9dd5142319a5877e3faaff154fe",
    "blob": null,
    "size": 264111696,
    "ranges": [
     {
      "offset": 52516928,
      "size": 718441,
-     "blob": "objects/44ff5180a8886fd56aba201fc7da1127b8c5ad20995d68d1897cef8acdc9b388.bin",
+     "blob": "objects/6e467e0be123f4fb89dc40ef42ec4dd02ec9b23b0069c5f528fce6230ab7e571.bin",
      "original_sha256": "5f6ffabf195dad21ce84556fb1e8a0450f36d6c3c69cc7b50046882e45143445",
-     "patched_sha256": "44ff5180a8886fd56aba201fc7da1127b8c5ad20995d68d1897cef8acdc9b388"
+     "patched_sha256": "6e467e0be123f4fb89dc40ef42ec4dd02ec9b23b0069c5f528fce6230ab7e571"
     },
     {
      "offset": 264111688,
      "size": 8,
-     "blob": "objects/65bc241c7e8e6809239c144b579e68b34b841ee2ced166bbbfddf7b74c266281.bin",
+     "blob": "objects/2ec9fda0d83c4a164533606de0efe14c80149a4450da842ab982ef7d5b2975cb.bin",
      "original_sha256": "bd33f40c19be85aab4c395b108529c36a44833152856d8f0cf126912837d7c5c",
-     "patched_sha256": "65bc241c7e8e6809239c144b579e68b34b841ee2ced166bbbfddf7b74c266281"
+     "patched_sha256": "2ec9fda0d83c4a164533606de0efe14c80149a4450da842ab982ef7d5b2975cb"
     }
    ]
   },
@@ -170,10 +170,17 @@
    "source": "bin/appdata/cznlive/gameres/chunks/base_b08_0.ssrc",
    "baseline_sha256": "15442a689a8f7d521f84b644b49efdee56de6e4e641fd5e9c389051e430f8cf7",
    "original_sha256": "15442a689a8f7d521f84b644b49efdee56de6e4e641fd5e9c389051e430f8cf7",
-   "patched_sha256": "9f72ebf98cc9fb2aae062d9e78c95a6021ea62440225a0aa7071e7a2db38edc3",
+   "patched_sha256": "10daf1dc9ad4dfe1effb5f37e49c36d167bdbe5499779a5101b84de49cf8c52d",
    "blob": null,
    "size": 228633744,
    "ranges": [
+    {
+     "offset": 48070560,
+     "size": 1175369,
+     "blob": "objects/b6ada59048a5d7bd4886a91518409f3ad41da289278e8c0cb8de33ff36106fbb.bin",
+     "original_sha256": "c3d81ceb2e94879a995a5d8af19e8371b15f91cad3f9fdf6b7ac6d7188272914",
+     "patched_sha256": "b6ada59048a5d7bd4886a91518409f3ad41da289278e8c0cb8de33ff36106fbb"
+    },
     {
      "offset": 49245936,
      "size": 1346463,
@@ -184,9 +191,9 @@
     {
      "offset": 228633736,
      "size": 8,
-     "blob": "objects/a64eebba5794e9d31093a668f714a56b30f67fc09dfd08953cca4f99dfd368a7.bin",
+     "blob": "objects/7e370157516c2b70ed246f85f5993c3f47cd2bfdfc519a6c77928251885a8074.bin",
      "original_sha256": "bdb3e967610b5b7e861508f30a0a840c520d17164da48b2969fb8964f69cab91",
-     "patched_sha256": "a64eebba5794e9d31093a668f714a56b30f67fc09dfd08953cca4f99dfd368a7"
+     "patched_sha256": "7e370157516c2b70ed246f85f5993c3f47cd2bfdfc519a6c77928251885a8074"
     }
    ]
   },
@@ -323,6 +330,56 @@
    ]
   },
   {
+   "path": "bin/appdata/cznlive/gameres/chunks/base_b15_0.ssrc",
+   "source": "bin/appdata/cznlive/gameres/chunks/base_b15_0.ssrc",
+   "baseline_sha256": "20923eaf5530ee7662fddfa8182917b4a2076d5f367d87fc8e9e131c005626fb",
+   "original_sha256": "20923eaf5530ee7662fddfa8182917b4a2076d5f367d87fc8e9e131c005626fb",
+   "patched_sha256": "b3bb4088da488b5ca06619220a8707866ed97858c3b4a3abf38c9ea85c181a32",
+   "blob": null,
+   "size": 298862880,
+   "ranges": [
+    {
+     "offset": 76239888,
+     "size": 2598052,
+     "blob": "objects/0fb71641976414984e9f17632e8fc551f41e282d8308c89334fea1029b1ee6f3.bin",
+     "original_sha256": "7f98a6fff99552a266947ae6cac36e42478dbc6386459052606c38af9431ac0d",
+     "patched_sha256": "0fb71641976414984e9f17632e8fc551f41e282d8308c89334fea1029b1ee6f3"
+    },
+    {
+     "offset": 298862872,
+     "size": 8,
+     "blob": "objects/8dcf803df9d7f40ae9930cc0eea3a0854263075e826bf73ff150e56451b5882e.bin",
+     "original_sha256": "5f3565220accf6736a241397cbde7976666cec64638a0d55a724ed7c0152b821",
+     "patched_sha256": "8dcf803df9d7f40ae9930cc0eea3a0854263075e826bf73ff150e56451b5882e"
+    }
+   ]
+  },
+  {
+   "path": "bin/appdata/cznlive/gameres/chunks/base_b16_0.ssrc",
+   "source": "bin/appdata/cznlive/gameres/chunks/base_b16_0.ssrc",
+   "baseline_sha256": "0c4d2f1c32723fe863ba5870854388093ee6706d62fb27847ff3c27d5785c765",
+   "original_sha256": "0c4d2f1c32723fe863ba5870854388093ee6706d62fb27847ff3c27d5785c765",
+   "patched_sha256": "a8fee8626394eb19bc164aeea8ffaf1e60ef30c3925fb83a23ee89cb8d598477",
+   "blob": null,
+   "size": 223759472,
+   "ranges": [
+    {
+     "offset": 62174416,
+     "size": 279925,
+     "blob": "objects/5055683fcc1da6a75262cc692ba31f27b4ff9a303aff8f7b67445fc77f59ee64.bin",
+     "original_sha256": "638c7f6b9dbf67b311947c417c392984afa9e69c65fde2d22bff3495a14350fa",
+     "patched_sha256": "5055683fcc1da6a75262cc692ba31f27b4ff9a303aff8f7b67445fc77f59ee64"
+    },
+    {
+     "offset": 223759464,
+     "size": 8,
+     "blob": "objects/3583385dcc3169abbc699c735c6a2b66bdf18a6c7235714e8c5ab5e381eae37d.bin",
+     "original_sha256": "c7e54c715a76522f59f712180acc772bfd058e31aad80e7ad7caf29d456288eb",
+     "patched_sha256": "3583385dcc3169abbc699c735c6a2b66bdf18a6c7235714e8c5ab5e381eae37d"
+    }
+   ]
+  },
+  {
    "path": "bin/appdata/cznlive/gameres/chunks/base_b17_0.ssrc",
    "source": "bin/appdata/cznlive/gameres/chunks/base_b17_0.ssrc",
    "baseline_sha256": "9325f0fe156e7a22a146638885aace4d582f79e2b97544180518a48e44243a62",
@@ -373,6 +430,31 @@
    ]
   },
   {
+   "path": "bin/appdata/cznlive/gameres/chunks/base_b20_0.ssrc",
+   "source": "bin/appdata/cznlive/gameres/chunks/base_b20_0.ssrc",
+   "baseline_sha256": "54a12f345a8e249e6698fb5c8cb064f30ada16af1fcc55741dd525297f8f0b46",
+   "original_sha256": "54a12f345a8e249e6698fb5c8cb064f30ada16af1fcc55741dd525297f8f0b46",
+   "patched_sha256": "4528c91b94c33d835dcb24800bb64d63681cb4a33d81f1a6f974649ad9edfc4d",
+   "blob": null,
+   "size": 207648400,
+   "ranges": [
+    {
+     "offset": 27122304,
+     "size": 9490,
+     "blob": "objects/22993f8aacf675f65d832e00425ced5d6ba47220e0a5e6aa4405153d917ff69e.bin",
+     "original_sha256": "7c9543b42bcc55f988f1267e6178a93f63f48115fa2c6a446dbe03c4204734b9",
+     "patched_sha256": "22993f8aacf675f65d832e00425ced5d6ba47220e0a5e6aa4405153d917ff69e"
+    },
+    {
+     "offset": 207648392,
+     "size": 8,
+     "blob": "objects/2469f61b48f9a733db7e9b56c4bf6f87d41f8ebc736e2bd922d5fbd3c567fda9.bin",
+     "original_sha256": "209d6bd91c0e979aa44473539c5fd25fb0a3ca095d9e8352ecee2d2d304f433c",
+     "patched_sha256": "2469f61b48f9a733db7e9b56c4bf6f87d41f8ebc736e2bd922d5fbd3c567fda9"
+    }
+   ]
+  },
+  {
    "path": "bin/appdata/cznlive/gameres/chunks/base_b21_0.ssrc",
    "source": "bin/appdata/cznlive/gameres/chunks/base_b21_0.ssrc",
    "baseline_sha256": "d37748a3bb4dbb2a4c84664d99a9883148faf93f48b5337bfe8390a1a1d3d892",
@@ -409,10 +491,17 @@
    "source": "bin/appdata/cznlive/gameres/chunks/base_b22_0.ssrc",
    "baseline_sha256": "ec5c0d7dda41c909e2b9378528d682db91d6cef2614859afd18d9a70636c59d1",
    "original_sha256": "ec5c0d7dda41c909e2b9378528d682db91d6cef2614859afd18d9a70636c59d1",
-   "patched_sha256": "5bfa5f3917f220352b08e41866fabd809e00701c1d3657cef02c5ac4cefb8d35",
+   "patched_sha256": "8b137fc27041c19a8cd861f968b39ef6ef71f313d1fad385f95569eac9288823",
    "blob": null,
    "size": 246239488,
    "ranges": [
+    {
+     "offset": 62715520,
+     "size": 1367725,
+     "blob": "objects/6b02c63737cd1322493390ab4c17bdbb272a37d0b18d101d497200f5db644b6b.bin",
+     "original_sha256": "4780a30ceeb8b453223dfb68d54818218f492a4204d536cfd0aa85a7a04062c5",
+     "patched_sha256": "6b02c63737cd1322493390ab4c17bdbb272a37d0b18d101d497200f5db644b6b"
+    },
     {
      "offset": 64083248,
      "size": 1576818,
@@ -423,9 +512,9 @@
     {
      "offset": 246239480,
      "size": 8,
-     "blob": "objects/96dc0238b4918aa60dae9fc1a8433895d3ac1e0282e9dc4b5ee0d57b15509338.bin",
+     "blob": "objects/a1dc81e2386b85db856c40c5cc5ed375bc2b1d9c1a6883ac7b7b246716060cb7.bin",
      "original_sha256": "83dca95c3e3a77eff18fe2351ea6301fefb7d69a43e3c995bc5c83de3fd6657c",
-     "patched_sha256": "96dc0238b4918aa60dae9fc1a8433895d3ac1e0282e9dc4b5ee0d57b15509338"
+     "patched_sha256": "a1dc81e2386b85db856c40c5cc5ed375bc2b1d9c1a6883ac7b7b246716060cb7"
     }
    ]
   },
