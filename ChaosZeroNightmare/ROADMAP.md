@@ -20,12 +20,12 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-14 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**51,5% traduzido**: 90.441 de 175.742 textos (85.301 pendentes). Arquivos: 153 de 261 completos; faltam 108 (1 🔄 parciais e 107 ⬜ não iniciados).
+**52,0% traduzido**: 91.341 de 175.742 textos (84.401 pendentes). Arquivos: 153 de 261 completos; faltam 108 (1 🔄 parciais e 107 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 15.609 / 15.609 | 0 | 34 / 0 / 0 | 0 |
-| historia | 80,1% | 62.155 / 77.623 | 15.468 | 25 / 1 / 1 | 2 |
+| historia | 81,2% | 63.055 / 77.623 | 14.568 | 25 / 1 / 1 | 2 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
 | tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
 <!-- estado:fim -->
@@ -183,7 +183,7 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 10. Histórias secundárias (`historia/` fora de `story_main`) — 🔄 [muito alto], dividir por arquivo
 
-<!-- etapa: historia/ !historia/story_main -->**Progresso:** 70,8% (37.585 de 53.053 textos); 15.468 pendentes em 2 de 20 arquivo(s).<!-- /etapa -->
+<!-- etapa: historia/ !historia/story_main -->**Progresso:** 72,5% (38.485 de 53.053 textos); 14.568 pendentes em 2 de 20 arquivo(s).<!-- /etapa -->
 
 | Arquivo | Falas | Estado |
 |---|---:|---|
@@ -232,12 +232,12 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## historia
 
-80,1% traduzido · 15.468 pendentes · 2 arquivo(s) faltando (1 🔄, 1 ⬜) e 25 ✅ completo(s).
+81,2% traduzido · 14.568 pendentes · 2 arquivo(s) faltando (1 🔄, 1 ⬜) e 25 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `historia/story_counseling.json` | 0,0% | 13.813 | 13.813 |
-| 🔄 | `historia/story_etc.json` | 81,6% | 1.655 | 9.005 |
+| 🔄 | `historia/story_etc.json` | 91,6% | 755 | 9.005 |
 
 ## tabelas
 
