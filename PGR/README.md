@@ -1,4 +1,4 @@
-# PGR PT-BR v1.6.1 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.7 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 87,8% dos textos do jogo traduzidos** (783.206 de 892.480). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -10,7 +10,7 @@ Feita para a versão 4.9.1 do jogo (Steam global). A tela inicial do launcher mo
 
 - **História:** todas as cenas (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade) e 97 vídeos com legendas (14 delas vindas do PGR Localizer, do colaborador DridTy).
 - **Interface:** menus, mensagens, erros do servidor e textos fixos das telas.
-- **Outros textos:** missões, conquistas, condições, eventos e resumos de capítulo. Ficam no original os nomes próprios, os títulos de capítulos e eventos e os marcadores de editor ("New Text", "Placeholder text"), que o jogo substitui em tempo de execução.
+- **Outros textos:** missões, conquistas, condições, eventos, resumos de capítulo e das cenas puladas, termos das cenas e créditos dos vídeos. Ficam no original os nomes próprios, os títulos de capítulos e eventos e os marcadores de editor ("New Text", "Placeholder text"), que o jogo substitui em tempo de execução.
 - **Tutoriais:** todos os passos dos tutoriais, guias de personagem e guias de funções.
 - **Arquivo:** toda a lore do Arquivo: armas, memórias, CUBs, inimigos, e-mails e histórias.
 - **Combate e itens:** dicas, objetivos e mensagens das fases de combate; nomes, descrições e lore de todos os itens.
@@ -24,6 +24,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.7):** cerca de 1.950 textos novos (87,8% dos textos do jogo traduzidos), feitos por colaboradores. Entram os resumos que aparecem ao pular uma cena, os termos explicados nas cenas e os nomes das linhas da história. Também foram traduzidos as equipes e as armas mostradas na apresentação das personagens e os créditos dos vídeos.
 - **Dezembro de 2026 (v1.6.1):** compatível com o patch do jogo de 12/12/2026 (a versão continua 4.9.1). A tradução é a mesma da v1.6; o patch trouxe só 11 nomes internos de objetos de cenário, que ficam em inglês.
 - **Dezembro de 2026 (v1.6):** cerca de 6 mil textos novos (87,5% dos textos do jogo traduzidos), feitos por colaboradores: o Arquivo inteiro (lore de armas, memórias, CUBs, inimigos, e-mails e histórias) e os tutoriais que faltavam (guias e telas de funções).
 - **Dezembro de 2026 (v1.5):** 14 vídeos novos com legenda em PT (97 no total), vindas do PGR Localizer, do colaborador DridTy: finais de fase da Luna, Hanying, Lucia (Fogo), Lilith, Selena, Vera e Nanami, CGs da Liv e a animação da história da Alpha.

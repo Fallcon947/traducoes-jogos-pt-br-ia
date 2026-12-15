@@ -114,7 +114,7 @@ Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A confer�
 - `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - Teste no jogo pelo usuário antes de publicar. `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v1.3 (dezembro de 2026: interface concluída e histórias ocultas 01 a 12 revisadas).
+Última vez: ✅ v1.7 (dezembro de 2026: resumos das cenas, termos e créditos dos vídeos; `historia/resumos.json` concluído).
 
 ---
 

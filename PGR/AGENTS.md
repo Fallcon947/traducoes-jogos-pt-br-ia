@@ -157,9 +157,9 @@ Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/Streami
 - Não crie backups no projeto (nem do manifest, nem do exe): use o git para voltar atrás.
 - Mudar a versão de consulta ao GitHub (`Atualizacoes.VersaoAtual`) só em releases oficiais.
 
-## Estado atual (v1.2, jogo 4.9.1)
+## Estado atual (v1.7, jogo 4.9.1)
 
-- `textos/`: 774.011 textos traduzidos (86,7%); 118.458 ainda em inglês. A v1.2 saiu com 98,8%; depois dela, 109.135 textos de colunas que faltavam em `traducao/alvos.json` entraram com PT `null` (`ROADMAP.md`, etapa 9), a maior parte em `modos/`, `missoes/` e `personagens/`. O mapa por arquivo e por tabela está no fim do `ROADMAP.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
+- `textos/`: 783.206 textos traduzidos (87,8%); 109.274 ainda em inglês. A v1.2 saiu com 98,8%; depois dela, 109.135 textos de colunas que faltavam em `traducao/alvos.json` entraram com PT `null` (`ROADMAP.md`, etapa 9), a maior parte em `modos/`, `missoes/` e `personagens/`. Da v1.3 à v1.7, colaboradores concluíram a interface, o Arquivo, os tutoriais e `historia/resumos.json`. O mapa por arquivo e por tabela está no fim do `ROADMAP.md` (`lotes.py estado`). A história está toda traduzida, menos 2 textos legais do servidor JP.
 - Revisão por contexto **em andamento** (`ROADMAP.md`, etapa 8): história principal, capítulos 00 a 12, e as histórias ocultas 01 a 12 revisadas e importadas (cada oculta se revisa junto com o capítulo principal de mesmo nome; as ocultas tinham muito mais erros que a varredura apontava: frases traduzidas palavra por palavra, verbos no plural para uma pessoa, rótulos fora do padrão); os resumos dos capítulos ficam em `contexto/resumos/` e devem ser lidos antes de revisar os seguintes. `varredura.py` ainda sinaliza cerca de 3 mil falas nos outros capítulos. Há 3.275 correções feitas por agentes em `contexto/por_linha_parcial/` (a–f), ainda não revisadas; depois de revisar, importe com `lotes.py importar-por-linha`. As correções em massa (nomes próprios e rótulos traduzidos por engano, verbo com "o Vírus Punishing", Yui F) já foram aplicadas.
 - Ainda não testado no jogo.
 - Decisões de estilo: "o Escolhido" (título do Comandante) fica assim; "The Merciful One" é sempre "o Misericordioso".
