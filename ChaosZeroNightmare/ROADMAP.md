@@ -64,7 +64,9 @@ O jogo atualiza pelo launcher da STOVE e troca o `manifest.ssra`. Quando o launc
    baterem. Se parar, investigar antes de forçar (ver `AGENTS.md`). **[pouco]**
 5. Publicar (etapa 4).
 
-Última vez: ✅ build 198 (dezembro de 2026). Um texto novo (`err:stove_iap_initialize_failed`), nenhum EN mudado; a STOVE trocou os arquivos traduzidos pelos originais novos, e o launcher v1.2 passou a refazer o backup sozinho ao aplicar.
+Última vez: ✅ build 210 (dezembro de 2026, v0.5). Nenhum texto mudou; o pacote foi só remontado sobre os arquivos novos.
+Antes: build 198, com um texto novo (`err:stove_iap_initialize_failed`); a STOVE trocou os arquivos traduzidos pelos
+originais novos, e o launcher v1.2 passou a refazer o backup sozinho ao aplicar.
 
 ## 2. QA contínuo — [mínimo] por lote
 
@@ -84,7 +86,9 @@ A cada pacote novo, aplicar pelo launcher e conferir:
 - acentos e símbolos (já confirmados nos testes C e D, mas vale olhar fontes de outras telas).
 
 - ✅ Testes C e D (lobby e história em PT, acentos, gravação por trechos).
-- ⬜ Conferência da interface e das histórias traduzidas (v0.1 a v0.4) no jogo, ainda não relatada.
+- 🔄 Interface conferida em parte: textos cortados, texto sob botão, "Concluído", "Pegar tudo" e "Éter" corrigidos
+  na v0.5.1 e na v0.6 (seção 8 do guia).
+- ⬜ Histórias da v0.7 (aconselhamento e eventos) no jogo, ainda não relatadas.
 
 Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem proteção própria (`ssr-stove-shield`).
 
@@ -98,7 +102,8 @@ Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem prote
 - `python ../launcher/release.py pacote czn` e `publicar czn`; commitar `catalogo.json` e `catalogo.sig`.
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v0.4 (dezembro de 2026, build 198, histórias secundárias).
+Última vez: ✅ v0.7 (dezembro de 2026, build 210, todas as histórias). Com o launcher v1.5, a versão nova se
+aplica por cima da anterior, sem restaurar antes.
 
 ---
 
@@ -126,6 +131,10 @@ Têm fim; as concluídas vêm primeiro.
 - ✅ QA de integridade comum (`../common/integridade.py`) e progresso por arquivo neste roadmap (`lotes.py estado`).
 - ✅ Data da última atualização da tradução no launcher (v1.3).
 - ✅ Motor comum dos lotes e do QA (`../common/lotes.py`, `../common/qa.py`), verificação automática dos pull requests e testes (`../tests/`).
+- ✅ Cenas, visitas e seis Trauma Codes (v0.5, build 210); amizade, mensagens, eventos ao vivo e a versão antiga
+  da parte 1 (v0.6); aconselhamento, os demais Trauma Codes e as histórias dos eventos (v0.7). Toda a história
+  traduzida, a maior parte por colaboradores, com revisão do gênero do Comandante em cada PR.
+- ✅ Launcher que aplica uma versão nova por cima da anterior (v1.5).
 
 ## 5. Interface principal (`interface/ui_*`) — ✅ concluída
 
@@ -144,7 +153,7 @@ base para a memória (os mesmos rótulos se repetem em tabelas e cenas).
 8.906 textos, ~104 mil palavras: popups, toasts, erros, tutoriais rápidos, títulos, SNS, Unigram (mensagens),
 aconselhamento, cidade.
 
-## 7. História principal (`historia/story_main_*`) — 🔄 só falta decidir o `part1`
+## 7. História principal (`historia/story_main_*`) — ✅ concluída
 
 <!-- etapa: historia/story_main -->**Progresso:** ✅ 100% (24.570 textos em 7 arquivo(s)).<!-- /etapa -->
 
@@ -153,7 +162,7 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 
 | Parte | Falas | Estado |
 |---|---:|---|
-| `story_main_part1` | 2.644 | ⬜ |
+| `story_main_part1` | 2.644 | ✅ (v0.6) |
 | `story_main_part1new` | 3.416 | ✅ |
 | `story_main_part2` | 2.102 | ✅ |
 | `story_main_part3` | 3.179 | ✅ |
@@ -161,8 +170,8 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 | `story_main_part5` | 4.098 | ✅ |
 | `story_main_part6` | 5.357 | ✅ |
 
-- ⬜ **Antes de começar:** descobrir se o jogo usa `part1`, `part1new` ou os dois (só 191 falas em comum; o
-  `new` parece ser o prólogo refeito). Se só um for usado, o outro sai da fila. **[pouco]** + teste no jogo.
+- As duas versões da parte 1 foram traduzidas (`part1new` é o prólogo refeito; só 191 falas em comum), então não
+  é mais preciso descobrir qual delas o jogo usa.
 - Resumos por parte em `contexto/resumos/<parte>.md` (enredo, personagens com gênero e voz, notas de
   tradução), como no PGR; leia os anteriores antes de cada bloco.
 
@@ -174,27 +183,27 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 o QA de marcas é essencial. Seguir o glossário à risca (palavras-chave de carta). Vem cedo porque aparece em
 toda partida.
 
-## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — ⬜ [muito alto]
+## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — 🔄 cenas prontas, faltam os encontros [muito alto]
 
 <!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** 61,4% (15.609 de 25.440 textos); 9.831 pendentes em 1 de 35 arquivo(s).<!-- /etapa -->
 
 15.609 falas de cenas (~159 mil palavras) e 9.831 textos de encontros (~39 mil palavras). As cenas têm quem
 fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
-## 10. Histórias secundárias (`historia/` fora de `story_main`) — 🔄 [muito alto], dividir por arquivo
+## 10. Histórias secundárias (`historia/` fora de `story_main`) — ✅ concluída
 
 <!-- etapa: historia/ !historia/story_main -->**Progresso:** ✅ 100% (53.053 textos em 20 arquivo(s)).<!-- /etapa -->
 
 | Arquivo | Falas | Estado |
 |---|---:|---|
 | `story_sub_part*` (7) | 7.946 | ✅ (v0.4) |
-| `story_trauma_code_*` (6) | 8.018 | ⬜ Código Trauma |
-| `story_counseling*` (2) | 13.816 | ⬜ Aconselhamento |
-| `story_friendship` | 5.369 | ⬜ afinidade |
-| `story_char_messenger_chat` | 4.716 | ⬜ Unigram (mensagens) |
-| `story_visit` | 3.747 | ⬜ visitas |
-| `story_etc` | 9.005 | ⬜ diversos |
-| `story_live_event` | 436 | ⬜ evento |
+| `story_trauma_code_*` (6) | 8.018 | ✅ Trauma Codes (v0.5 e v0.7) |
+| `story_counseling*` (2) | 13.816 | ✅ Aconselhamento (v0.7) |
+| `story_friendship` | 5.369 | ✅ afinidade (v0.6) |
+| `story_char_messenger_chat` | 4.716 | ✅ Unigram, mensagens (v0.6) |
+| `story_visit` | 3.747 | ✅ visitas (v0.5) |
+| `story_etc` | 9.005 | ✅ eventos e diversos (v0.7) |
+| `story_live_event` | 436 | ✅ eventos ao vivo (v0.6) |
 
 ## 11. Demais tabelas (`tabelas/` restantes) — ⬜ [muito alto]
 
@@ -218,8 +227,9 @@ eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Prior
 
 ## 13. Revisão por contexto — ⬜ [muito alto], depois da tradução
 
-Como no PGR: reler parte por parte com as falas vizinhas, corrigindo gênero, vozes e glossário. Só depois que
-a história principal estiver traduzida.
+Como no PGR: reler parte por parte com as falas vizinhas, corrigindo gênero, vozes e glossário. Já pode começar:
+toda a história está traduzida. Prioridades: o gênero do Comandante (seção 8 do guia, item 7), falas trocadas ou
+incompletas (vistas na revisão do PR 31) e a voz de cada personagem nas histórias feitas por colaboradores.
 
 ---
 
