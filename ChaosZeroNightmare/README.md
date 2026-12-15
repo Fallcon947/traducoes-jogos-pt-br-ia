@@ -1,10 +1,10 @@
-# CZN PT-BR v0.6 — tradução de Chaos Zero Nightmare (em desenvolvimento)
+# CZN PT-BR v0.7 — tradução de Chaos Zero Nightmare (em desenvolvimento)
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 60,3% dos textos do jogo traduzidos** (105.909 de 175.742). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
-Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a interface, as cenas, a história principal, as histórias secundárias, as visitas, as histórias de amizade, as mensagens e parte dos Trauma Codes. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
+Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a interface, as cenas e todas as histórias do jogo: principal, secundárias, visitas, Trauma Codes, amizade, aconselhamento, mensagens e eventos. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
 
 ## O que está traduzido
 
@@ -13,14 +13,15 @@ Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a in
 - **Histórias secundárias** das partes 1 a 6 (cerca de 7.900 falas).
 - **Cenas** (cerca de 15.600 textos), **visitas** (cerca de 3.700 falas) e os **Trauma Codes** 1004, 1041, 1052, 1062, 30048 e 30134 (cerca de 7.500 falas).
 - **Histórias de amizade** (cerca de 5.400 falas), **mensagens** dos personagens (cerca de 4.700), os momentos dos **eventos ao vivo** (cerca de 440) e a versão antiga da parte 1 da história principal (cerca de 2.600).
-- **Ainda em inglês:** as demais histórias (aconselhamento, os outros Trauma Codes e eventos), os nomes e descrições de cartas, tooltips, itens, personagens e encontros. Por isso, algumas telas misturam os dois idiomas: as palavras-chave de carta (como "Exhaust" e "Retain") vêm dessas tabelas e continuam em inglês mesmo dentro de textos já traduzidos.
+- **Aconselhamento** (cerca de 13.800 falas) e as histórias dos **eventos** (cerca de 9 mil).
+- **Ainda em inglês:** os nomes e descrições de cartas, tooltips, itens, personagens e encontros. Por isso, algumas telas misturam os dois idiomas: as palavras-chave de carta (como "Exhaust" e "Retain") vêm dessas tabelas e continuam em inglês mesmo dentro de textos já traduzidos.
 - Ficam no original os nomes próprios: personagens, cartas, habilidades e títulos de temporada.
 
 ## Como instalar
 
 1. Feche o jogo e o launcher da STOVE.
 2. Abra **TraducoesPTBR.exe** (o launcher, baixado da página de [releases](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases), no release com a tag `v<versão>`) e escolha **Chaos Zero Nightmare** na lista de jogos.
-3. Confira a pasta do jogo e clique em **Aplicar tradução**. Na primeira vez, o launcher baixa o pacote (cerca de 26 MB) do GitHub e confere a integridade dele.
+3. Confira a pasta do jogo e clique em **Aplicar tradução**. Na primeira vez, o launcher baixa o pacote (cerca de 30 MB) do GitHub e confere a integridade dele.
 
 No jogo, mantenha o idioma em **inglês**: a tradução substitui os textos em inglês.
 
@@ -28,6 +29,7 @@ O launcher guarda um backup dos arquivos originais; preserve-o para poder usar *
 
 ## Mudanças
 
+- **v0.7:** todas as histórias do jogo traduzidas (60,3% dos textos), com cerca de 22.800 falas novas feitas por colaboradores: aconselhamento e histórias dos eventos. Na revisão, cerca de 80 falas deixaram de dar gênero ao Comandante, e duas falas trocadas foram corrigidas. Com o launcher v1.5, basta clicar em **Aplicar tradução** por cima da versão anterior.
 - **v0.6:** cerca de 13 mil falas novas (47,3% do jogo), feitas por colaboradores: histórias de amizade, mensagens dos personagens, momentos dos eventos ao vivo e a versão antiga da parte 1. Na revisão, cerca de 90 falas deixaram de dar gênero ao Comandante e 68 deixaram de mostrar o nome de quem fala colado no texto. Na cafeteria, "Éter" ganhou o espaço que faltava, e o botão "Ordem" virou "Pedir". Com o launcher v1.5, basta clicar em **Aplicar tradução** por cima da versão anterior.
 - **v0.5.1:** correções de interface vistas no jogo: textos que ficavam cortados ("Prévia no máximo", "Suprim. Arkhianon" no menu lateral, "Pegar tudo" nos botões de resgatar tudo) ou passavam por baixo de um botão (aviso do Preset de Build), e "Concluído" no lugar de "Concluir" nos atos da história e nas conquistas. Quem tem a v0.5 aplicada deve clicar antes em **Restaurar original** e depois em **Aplicar tradução** (o launcher ainda não atualiza a tradução por cima de outra versão quando o jogo não mudou).
 - **v0.5:** adaptada ao build 210 (sem textos novos nesse build) e com cenas, visitas e seis Trauma Codes traduzidos (cerca de 27 mil textos), feitos por colaboradores. Quem tem a v0.4 aplicada só precisa clicar em **Aplicar tradução**; o launcher refaz o backup a partir dos arquivos novos do jogo.
