@@ -142,6 +142,18 @@
     ],
     "czn": [
       {
+        "traducao": "0.8",
+        "jogo": "build 210",
+        "atualizado_em": "2026-12-15",
+        "conteudo": "Interface, cenas e todas as histórias traduzidas (62,8% dos textos), com a parte 1 revisada por contexto. Cartas, itens e personagens ainda em inglês.",
+        "tag": "czn-v0.8",
+        "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/czn-v0.8/ChaosZeroNightmare-v0.8.zip",
+        "tamanho": 29475125,
+        "sha256": "18c646d787dd2e91f2d1defbba5d845b259b96f50b575f92edbaea9bb0422ffe",
+        "manifest_sha256": "44a58ffe3212a0a9f154045baebc7fe27ba8389d67316e63838c74906f553af2",
+        "indices": {}
+      },
+      {
         "traducao": "0.7",
         "jogo": "build 210",
         "atualizado_em": "2026-12-15",
@@ -239,5 +251,5 @@
       }
     ]
   },
-  "gerado_em": "2026-12-15T12:36:36"
+  "gerado_em": "2026-12-15T15:01:41"
 }

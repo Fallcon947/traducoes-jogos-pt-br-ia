@@ -89,6 +89,7 @@ A cada pacote novo, aplicar pelo launcher e conferir:
 - 🔄 Interface conferida em parte: textos cortados, texto sob botão, "Concluído", "Pegar tudo" e "Éter" corrigidos
   na v0.5.1 e na v0.6 (seção 8 do guia).
 - ⬜ Histórias da v0.7 (aconselhamento e eventos) no jogo, ainda não relatadas.
+- ⬜ v0.8: títulos dos episódios, mapa da história e condições de desbloqueio em PT (e "Ponto de Retorno" na Torre).
 
 Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem proteção própria (`ssr-stove-shield`).
 
@@ -102,7 +103,7 @@ Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem prote
 - `python ../launcher/release.py pacote czn` e `publicar czn`; commitar `catalogo.json` e `catalogo.sig`.
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v0.7 (dezembro de 2026, build 210, todas as histórias). Com o launcher v1.5, a versão nova se
+Última vez: ✅ v0.8 (dezembro de 2026, build 210, revisão por contexto da parte 1 e textos de apoio da história). Com o launcher v1.5, a versão nova se
 aplica por cima da anterior, sem restaurar antes.
 
 ---
