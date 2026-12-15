@@ -146,6 +146,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 | `traducao/` | `lotes/` (lotes abertos) e `qa.json`, os dois fora do git; `mudancas.json` (PT antigo de textos cujo EN mudou) e `removidos.json` (chaves que sumiram do jogo) |
 | `extracao/` | `info.json`: build, volume, tamanhos e SHA-256 das fontes da última extração |
 | `referencias/` | Código de terceiros, só para leitura (fora do git) |
+| `contexto/` | Revisão por contexto da história (guia, seção 11): `resumos/<parte>/<capítulo>.md` (enredo, personagens e notas de cada capítulo) e `revisao/<parte>/<capítulo>.json` (`{chave: PT corrigido}`, importado por `lotes.py importar-revisao`; o arquivo marca o capítulo como revisado) |
 
 ### Scripts (`extrator/`)
 
@@ -162,7 +163,8 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 
 | Arquivo | Função |
 |---|---|
-| `lotes.py` | Adaptador do CZN para o motor comum (`../common/lotes.py`): formato plano de `textos/`, ordem de prioridade (`ORDEM`) e o legado fora (`IGNORAR`). Comandos: `resumo`, `estado` (progresso e mapa no `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L0001` (recusa PT corrompido e a branch `main`), `formatar`; a memória repete o PT de EN idêntico e resolve textos sem nada a traduzir |
+| `lotes.py` | Adaptador do CZN para o motor comum (`../common/lotes.py`): formato plano de `textos/`, ordem de prioridade (`ORDEM`) e o legado fora (`IGNORAR`). Comandos: `resumo`, `estado` (progresso e mapa no `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L0001` (recusa PT corrompido e a branch `main`), `importar-revisao <arquivo>` (correções da revisão por contexto), `formatar`; a memória repete o PT de EN idêntico e resolve textos sem nada a traduzir |
+| `revisar.py` | Revisão por contexto da história: `capitulos [parte]` (unidades de revisão, sinais e o que já foi revisado), `capitulo <parte>/<capítulo> [--episodio EE]` (main, subs e textos de apoio de `tabelas/story.json` na ordem do jogo, com os sinais da varredura: gênero do Comandante, de quem fala, "tu", fala desalinhada) e `sinais [parte] [--tipo]` |
 | `qa.py` | Checagens próprias do CZN (marcações, gênero do protagonista, `longo` na interface, `$palavra-chave$` com verbo repetido) sobre o motor de `../common/qa.py` (glossário, tamanho, inglês, repetição, integridade); `--lote L0001`; mostra o espaço usado no `text.db`, arquivos de `textos/` fora do formato e arquivos soltos |
 
 **Pacote**
@@ -204,9 +206,9 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 - Ferramentas da comunidade servem só para leitura e referência; não foram executadas: NineS11942/ChaosZero-Toolkit (MIT, patch KO→ZHT), yporoc/ChaosZeroNightmare-Toolkit-Extra (GPLv3, formato ssra; cópias em `referencias/`) e akioukun/Chaos-Zero-Nightmare-ASSet-Ripper.
 - Não crie backups no projeto: use o git.
 
-## Estado atual (v0.5, build 210)
+## Estado atual (v0.7, build 210)
 
-- Interface (12.677 textos), cenas (15.609), história principal e secundárias das partes 1 a 6, visitas e seis Trauma Codes traduzidos: 69.923 textos, 39,8% do jogo. O build 210 não mudou nenhum texto em relação ao 198. Outras histórias, cartas, itens e tabelas pendentes. As etapas e o mapa por arquivo estão no `ROADMAP.md`.
+- Interface (12.677 textos), cenas (15.609) e todas as histórias (77.623 falas) traduzidas: 105.909 textos, 60,3% do jogo. O build 210 não mudou nenhum texto em relação ao 198. Faltam as tabelas (cartas, itens, encontros, títulos e sinopses das etapas da história). Em andamento: a revisão por contexto da história principal (guia, seção 11). As etapas e o mapa por arquivo estão no `ROADMAP.md`.
 - Glossário e tom aprovados pelo usuário (seção 12 do guia).
 - Pendências técnicas: TAP TO START (imagem), fonte dos tutoriais sem acentos, legado ainda não confirmado em todas as telas, textos fora do `text.db` e dos `story.db`.
 

@@ -9,6 +9,69 @@
   "status": "aprovado"
  },
  {
+  "termo": "Holy Monarch",
+  "traducao": "Monarca Sagrada",
+  "categoria": "tratamento",
+  "genero": "f",
+  "notas": "governante de Haven, hoje Azelante: \"a Monarca Sagrada\"; no masculino só para o cargo em geral (\"o primeiro Monarca Sagrado\")",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Holiness",
+  "traducao": "Santidade",
+  "categoria": "tratamento",
+  "genero": "f",
+  "notas": "\"Your Holiness\" (falando com a pessoa) = \"Vossa Santidade\"; \"Her/His Holiness\" (falando dela) = \"Sua Santidade\"",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Excellency",
+  "traducao": "Excelência",
+  "categoria": "tratamento",
+  "genero": "f",
+  "notas": "tratamento dos Crux Cardinalis: \"Your Excellency\" = \"Vossa Excelência\"; \"His/Her Excellency\" = \"Sua Excelência\"",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Chaos relic",
+  "traducao": "relíquia do Caos",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "objeto ligado ao Caos, como o que Judas usa em Haven; nunca \"artefato\"",
+  "variantes": [
+   "artefato do Caos"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Seven Kings",
+  "traducao": "Sete Reis",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "os sete líderes dos piratas e fora da lei; fica \"Sete Reis\" mesmo com integrantes mulheres, como Elia",
+  "variantes": [
+   "Sete Soberanas",
+   "Sete Soberanos"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Waypoint",
+  "traducao": "Ponto de Retorno",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "ponto instalado no Caos para reabastecer e voltar à nave; também o ícone do mapa; \"Waypoint Recall\" (Torre) = \"Retorno\"",
+  "variantes": [
+   "Ponto de Passagem",
+   "Ponto de Teleporte",
+   "Ponto de Rota"
+  ],
+  "status": "aprovado"
+ },
+ {
   "termo": "Adelheid",
   "traducao": "Adelheid",
   "categoria": "personagem",
@@ -83,7 +146,7 @@
   "traducao": "Azelante",
   "categoria": "personagem",
   "genero": "f",
-  "notas": "personagem da história (sem biografia no jogo)",
+  "notas": "a jovem Monarca Sagrada de Haven, filha de Sir Christian e Dama Daphne; \"Lady Azelante\" (criança) = \"senhorita Azelante\"",
   "variantes": [],
   "status": "proposta",
   "traduzir": false
@@ -149,11 +212,34 @@
   "traduzir": false
  },
  {
+  "termo": "Christian",
+  "traducao": "Christian",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "pai de Azelante, herói da Geração Dourada de Haven, morto na Ruína Profetizada; \"Sir Christian\", nunca \"Sr.\" ou \"senhor Christian\"",
+  "variantes": [
+   "Sr. Christian",
+   "senhor Christian"
+  ],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
   "termo": "Dahlia",
   "traducao": "Dahlia",
   "categoria": "personagem",
   "genero": "f",
   "notas": "personagem central da história (sem biografia no jogo)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Daphne",
+  "traducao": "Daphne",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "mãe de Azelante, da Geração Dourada de Haven; \"Lady Daphne\" = \"Dama Daphne\"",
   "variantes": [],
   "status": "proposta",
   "traduzir": false
@@ -306,8 +392,11 @@
   "traducao": "Judas",
   "categoria": "personagem",
   "genero": "m",
-  "notas": "personagem da história (sem biografia no jogo)",
-  "variantes": [],
+  "notas": "Crux Cardinalis de Haven, herói da Geração Dourada e protetor de Azelante; \"Sir Judas\" (sem artigo: \"de Sir Judas\"), nunca \"Sr.\" ou \"senhor Judas\"",
+  "variantes": [
+   "Sr. Judas",
+   "senhor Judas"
+  ],
   "status": "proposta",
   "traduzir": false
  },
@@ -751,8 +840,12 @@
   "traducao": "Arkhianon",
   "categoria": "faccao",
   "genero": null,
-  "notas": "central de operações dos Protos do Império, na Ark Trion",
-  "variantes": [],
+  "notas": "central de operações dos Protos do Império, na Ark Trion; sempre no feminino e com artigo (\"a Arkhianon\", \"da Arkhianon\", \"na Arkhianon\"); \"Empire Arkhianon\" = \"a Arkhianon do Império\"; o passe \"Suprimentos Arkhianon\" fica sem artigo",
+  "variantes": [
+   "o Arkhianon",
+   "do Arkhianon",
+   "no Arkhianon"
+  ],
   "status": "aprovado",
   "traduzir": false
  },
@@ -852,6 +945,15 @@
   "variantes": [],
   "status": "aprovado",
   "traduzir": false
+ },
+ {
+  "termo": "Wolf Platoon",
+  "traducao": "Pelotão Lobo",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "mercenários da Ironrain liderados por Beryl (\"a Comandante\" nas falas do pelotão)",
+  "variantes": ["Pelotão Wolf"],
+  "status": "proposta"
  },
  {
   "termo": "Nihilum",
