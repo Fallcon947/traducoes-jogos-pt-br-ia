@@ -214,6 +214,7 @@ Os comandos de cada jogo cobrem o trabalho de tradução. **Não crie scripts, l
 | Atualizar o mapa do progresso | `python extrator/lotes.py estado`: regrava no `<Jogo>/ROADMAP.md` o bloco "Progresso", a linha de progresso de cada etapa e o "Mapa por arquivo" (cada arquivo de `textos/` com pendências, 🔄 parcial com % ou ⬜ não iniciado; no PGR também por tabela), e põe a % traduzida no `README.md` do jogo e na linha dele no `README.md` da raiz. Rode depois de importar lotes e commite os arquivos alterados |
 | Consultar textos (contexto, um termo, uma área) | `python extrator/lotes.py ver <prefixo ou chave> [--pendentes\|--traduzidos] [--busca REGEX]` |
 | Traduzir pendências | `lotes.py novo <qtd> <prefixo>` → grave `traducao/lotes/L####_pt.json` → `qa.py --lote L####` → `lotes.py importar L####` |
+| Traduzir só parte de um arquivo | `lotes.py novo <qtd> <prefixo> --busca REGEX`: só as pendências cuja chave ou EN casa com a expressão (ex.: `--busca "story_map\|main_story"`) |
 | Corrigir o que o QA sinalizou | `python extrator/qa.py` → `lotes.py revisar <qtd> --qa <tipo>` → grave só os ids que mudam no `_pt.json` → `qa.py --lote` → `importar` |
 | Corrigir acentos corrompidos | `lotes.py revisar <qtd> --qa acento --sugerir` (ou `--busca REGEX --sugerir`): a ferramenta já grava no `_pt.json` o que resolveu ("Puni??o" → "Punição", " ? " → "à", "—" ou "é"); confira, corrija à mão só o que ela listar e importe |
 | Corrigir textos já traduzidos por busca | `lotes.py revisar <qtd> [prefixo] --busca REGEX` (ou `--chaves k1,k2`) |
