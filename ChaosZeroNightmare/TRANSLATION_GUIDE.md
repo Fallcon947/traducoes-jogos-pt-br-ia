@@ -98,13 +98,16 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-296 termos (136 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+304 termos (142 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
 |---|---|---|---|---|
 | Captain | Comandante |  | o protagonista (pode ser homem ou mulher): "Comandante" serve aos dois; não use adjetivos com gênero referidos a ele | — |
+| Excellency | Excelência | fem. | tratamento dos Crux Cardinalis: "Your Excellency" = "Vossa Excelência"; "His/Her Excellency" = "Sua Excelência" | — |
+| Holiness | Santidade | fem. | "Your Holiness" (falando com a pessoa) = "Vossa Santidade"; "Her/His Holiness" (falando dela) = "Sua Santidade" | — |
+| Holy Monarch | Monarca Sagrada | fem. | governante de Haven, hoje Azelante: "a Monarca Sagrada"; no masculino só para o cargo em geral ("o primeiro Monarca Sagrado") | — |
 
 **Personagens**
 
@@ -117,14 +120,16 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Anika* | (manter) | fem. | líder tranquila e lógica, com um lado inquietante; fica brincalhona com quem gosta | — |
 | Arabella* | (manter) | fem. | personagem central da história (sem biografia no jogo) | — |
 | Asteria* | (manter) |  | faroleira que guia a Ark pelo espaço; o inglês usa "they": use formas neutras | — |
-| Azelante* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Azelante* | (manter) | fem. | a jovem Monarca Sagrada de Haven, filha de Sir Christian e Dama Daphne; "Lady Azelante" (criança) = "senhorita Azelante" | — |
 | Beryl* | (manter) | fem. | comandante prodígio que quer parecer adulta; neta de uma soldado lendária; adora barras de chocolate | — |
 | Blanche* | (manter) | fem. | vampira enfermeira ("Rainha do Sangue") que evita sugar sangue | — |
 | Blazebell* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Bria* | (manter) | fem. | secretária de Kayron, que salvou a vida dela | — |
 | Cassius* | (manter) | masc. | mágico que quer enganar o mundo; busca a imortalidade ("o mundo é uma ilusão") | — |
 | Chizuru* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Christian* | (manter) | masc. | pai de Azelante, herói da Geração Dourada de Haven, morto na Ruína Profetizada; "Sir Christian", nunca "Sr." ou "senhor Christian" | Sr. Christian, senhor Christian |
 | Dahlia* | (manter) | fem. | personagem central da história (sem biografia no jogo) | — |
+| Daphne* | (manter) | fem. | mãe de Azelante, da Geração Dourada de Haven; "Lady Daphne" = "Dama Daphne" | — |
 | Diallos | (manter) |  | divindade suprema dos Holy Crusaders | — |
 | Diana* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Elaine* | (manter) | fem. | trabalha com o Comandante no Sistema Zero | — |
@@ -139,7 +144,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Hilde* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Hugo* | (manter) | masc. | faz-tudo da Azure Merchant Guild (Hugo's Solutions, na Caravan Ark); preguiçoso fora do trabalho | — |
 | Iris* | (manter) | fem. | controla sombras; perdeu a família num acidente e ficou muda por anos; fala pouco e curto | — |
-| Judas* | (manter) | masc. | personagem da história (sem biografia no jogo) | — |
+| Judas* | (manter) | masc. | Crux Cardinalis de Haven, herói da Geração Dourada e protetor de Azelante; "Sir Judas" (sem artigo: "de Sir Judas"), nunca "Sr." ou "senhor Judas" | Sr. Judas, senhor Judas |
 | Karl* | (manter) | masc. | "lobo leal" da White Altair; calado, fiel a Khalipe a ponto de exagerar | — |
 | Kayron* | (manter) | masc. | Desperto sem memória do passado; quer paz; salvou a vida de Bria | — |
 | Khalipe* | (manter) | fem. | líder da White Altair; carisma gentil, sobrecarregada pela Familia | — |
@@ -188,7 +193,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
 |---|---|---|---|---|
 | Apostle* | Apóstolo | masc. | ser além do véu escolhido pelos deuses; no feminino, "Apóstola" (Rossweisse) | — |
-| Arkhianon | (manter) |  | central de operações dos Protos do Império, na Ark Trion | — |
+| Arkhianon | (manter) |  | central de operações dos Protos do Império, na Ark Trion; sempre no feminino e com artigo ("a Arkhianon", "da Arkhianon", "na Arkhianon"); "Empire Arkhianon" = "a Arkhianon do Império"; o passe "Suprimentos Arkhianon" fica sem artigo | o Arkhianon, do Arkhianon, no Arkhianon |
 | Azure* | (manter) |  | espécie da Stella Familia de sangue mais puro | — |
 | Azure Merchant Guild* | Guilda Mercante Azure | fem. | guilda só da espécie Azure, sediada na Caravan Ark | — |
 | Black Spica | (manter) |  | Familia que aceita qualquer serviço que pague bem | — |
@@ -202,6 +207,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Nihilum | (manter) |  | facção de monstros | — |
 | Peltion* | (manter) |  | Ark livre comandada por corporações; ex-membro da Terrascion | — |
 | Progenitor* | (manter) | masc. | ancestrais abençoados pelas estrelas, origem da Stella Familia | — |
+| Seven Kings | Sete Reis | masc. | os sete líderes dos piratas e fora da lei; fica "Sete Reis" mesmo com integrantes mulheres, como Elia | Sete Soberanas, Sete Soberanos |
 | Sileyma* | (manter) |  | espécie dos "Descendentes dos Deuses" | — |
 | Special Investigations Department* | Departamento de Investigações Especiais | masc. | da Terrascion; a sigla SID fica como está | — |
 | Stella Familia* | (manter) | fem. | raça descendente dos "Progenitores"; nome próprio, como Black Spica | Família Stella, Facção Stella Familia |
@@ -259,6 +265,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Chaos Interior* | Interior do Caos | masc. |  | — |
 | Chaos Outskirts* | Periferia do Caos | fem. | zona de baixa contaminação | — |
 | Chaos Purge* | Expurgo do Caos | masc. |  | — |
+| Chaos relic | relíquia do Caos | fem. | objeto ligado ao Caos, como o que Judas usa em Haven; nunca "artefato" | artefato do Caos |
 | Chaos Storm* | Tempestade do Caos | fem. |  | — |
 | Chaos Zero Project* | Projeto Caos Zero | masc. |  | — |
 | Combatant | Combatente |  | confirmado no teste C | — |
@@ -294,6 +301,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Stress | Estresse | masc. |  | — |
 | Transmitter* | Transmissor | masc. |  | — |
 | Void | Vazio | masc. | também é atributo | — |
+| Waypoint | Ponto de Retorno | masc. | ponto instalado no Caos para reabastecer e voltar à nave; também o ícone do mapa; "Waypoint Recall" (Torre) = "Retorno" | Ponto de Passagem, Ponto de Teleporte, Ponto de Rota |
 | Zero System | Sistema Zero | masc. |  | — |
 
 **Modos, menus e sistemas**
@@ -747,3 +755,16 @@ uma vez com `lotes.py revisar --busca`).
 2. **Tom misto**: neutro na narração e na interface ("estou", "para"); nas falas, coloquial moderado conforme a
    personagem ("tô", "pra", "né" para quem fala solto; formal para militares e nobres). Registre a voz de cada
    personagem na seção 4.
+3. **Revisão da parte 1 (15/12/2026)**. Decisões tomadas na revisão por contexto de part1new:
+   - **Haven**: "Sir" e "Lady" de cavaleiros e nobres viram **Sir Judas**, **Sir Christian**, **Dama Luche** e
+     **Dama Daphne**, sem artigo ("de Sir Judas", "a Sir Christian"). Nunca "Sr." ou "senhor Judas". Azelante
+     criança é "senhorita Azelante". O pronome formal "o senhor" continua normal.
+   - **Monarca Sagrada** (Holy Monarch, Azelante) no feminino. **Vossa Santidade** e **Vossa Excelência** ao falar
+     com a pessoa; **Sua Santidade** e **Sua Excelência** ao falar dela.
+   - **relíquia do Caos** (Chaos relic) e **Sete Reis** (Seven Kings), mesmo com integrantes mulheres.
+   - **a Arkhianon**: sempre no feminino e com artigo ("da Arkhianon", "na Arkhianon"). Só o passe "Suprimentos
+     Arkhianon" fica sem artigo.
+   - **Ponto de Retorno** (Waypoint) em todo o jogo: mapa, história, Código Trauma e Torre. "Waypoint Recall" é
+     "Retorno".
+   - Os capítulos da parte 1 levam os nomes do mapa novo (`nw_story_map_chapter`: "O Pote Azul", "Haven, a
+     Cidade Sagrada"...). A tabela antiga (`story_map_chapter`) fica traduzida pelo próprio inglês.
