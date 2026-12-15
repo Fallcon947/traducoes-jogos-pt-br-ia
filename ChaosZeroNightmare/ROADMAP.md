@@ -226,7 +226,7 @@ eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Prior
 - ⬜ Se o espaço do `text.db` apertar: medir com o QA e escolher entre encurtar textos e usar outro idioma como
   hospedeiro (ver a seção "Tamanho" do `AGENTS.md`).
 
-## 13. Revisão por contexto da história principal — 🔄 [muito alto], um capítulo por sessão
+## 13. Revisão por contexto da história principal — 🔄 parte 1 revisada, faltam as partes 2 a 6 [muito alto], um capítulo por sessão
 
 Reler cada capítulo com a main, as subs que saem dela e os textos de apoio do mapa juntos, gravando um resumo por
 capítulo e corrigindo gênero, falas trocadas, vozes e glossário. Passo a passo na seção 11 do guia; ferramenta
@@ -241,14 +241,16 @@ mapa, condições das etapas e registros de aconselhamento. Traduzir antes de re
 
 **13.2 Revisão, capítulo por capítulo**, na ordem (`python extrator/revisar.py capitulos` mostra o que já foi feito):
 
-| Parte | Capítulos | Falas (main + subs) |
-|---|---|---:|
-| `part1new` | 01 a 05 | 5.017 |
-| `part2` | 06 a 08 | 2.561 |
-| `part3` | 01 a 03 | 3.627 |
-| `part4` | 01 a 03 | 4.545 |
-| `part5` | 01 a 03 | 5.167 |
-| `part6` | 00 a 03 | 6.993 |
+| Parte | Capítulos | Falas (main + subs) | Estado |
+|---|---|---:|---|
+| `part1new` | 01 a 05 | 5.017 | ✅ revisada (v0.8) |
+| `part2` | 06 a 08 | 2.561 | ⬜ |
+| `part3` | 01 a 03 | 3.627 | ⬜ |
+| `part4` | 01 a 03 | 4.545 | ⬜ |
+| `part5` | 01 a 03 | 5.167 | ⬜ |
+| `part6` | 00 a 03 | 6.993 | ⬜ |
+
+Atualize a coluna "Estado" a cada capítulo revisado (🔄 com os capítulos feitos, ✅ quando a parte terminar).
 
 A `story_main_part1` (versão antiga da parte 1) fica de fora: o jogo usa a `part1new`. Depois da história
 principal, as demais histórias (Trauma Codes, aconselhamento, eventos, amizade) podem seguir o mesmo modelo, por
