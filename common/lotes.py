@@ -12,8 +12,9 @@ Uso (a partir da pasta do jogo, com o Python do projeto):
       (🔄 parcial com %, ⬜ não iniciado) e a % dos README. Rode depois de importar lotes. Também roda o "glossario".
   python extrator/lotes.py glossario
       confere o glossario.json (formato comum) e regrava a tabela da seção 2 do TRANSLATION_GUIDE.md.
-  python extrator/lotes.py novo <qtd> [prefixo] [--sem-memoria]
-      próximas <qtd> pendências de textos/<prefixo> (sem prefixo, na ordem de prioridade do jogo). A memória de
+  python extrator/lotes.py novo <qtd> [prefixo] [--busca REGEX] [--sem-memoria]
+      próximas <qtd> pendências de textos/<prefixo> (sem prefixo, na ordem de prioridade do jogo); com --busca, só
+      as que casam com a expressão na chave ou no EN (ex.: --busca "story_map|main_story"). A memória de
       tradução resolve o que puder; o resto é listado para o tradutor:
         #glossário: termos do glossário presentes no lote ("EN = PT (gênero) [notas]")
         ## grupo (arquivo, ou arquivo | container)
@@ -272,15 +273,21 @@ def glossario_guia(jogo):
     print(f'-> seção 2 do TRANSLATION_GUIDE.md ({len(g)} termos)')
 
 
-def novo(jogo, qtd, prefixo='', memoria=True):
+def novo(jogo, qtd, prefixo='', memoria=True, busca=''):
     conferir_branch(jogo, 'novo')
     ab = abertos(jogo)
+    rx = re.compile(busca, re.I) if busca else None
     itens = []
     for arq in jogo.arquivos(prefixo):
         antes, grupo = '', None
         for x in jogo.celulas(arq):
             if jogo.grupo(x) != grupo:
                 antes, grupo = '', jogo.grupo(x)
+            chave = jogo.id(x)
+            chaves = chave if isinstance(chave, tuple) else (chave,)
+            if rx and not (any(rx.search(str(c)) for c in chaves) or rx.search(x['en'] or '')):
+                antes = x['en']
+                continue
             if x['pt'] is None and jogo.id(x) not in ab:
                 itens.append(dict(x, antes=antes))
             antes = x['en']
@@ -576,7 +583,7 @@ def main(jogo, extras=None, doc=None):
     elif cmd == 'glossario':
         glossario_guia(jogo)
     elif cmd == 'novo' and args:
-        novo(jogo, int(args[0]), args[1] if len(args) > 1 else '', 'sem-memoria' not in opc)
+        novo(jogo, int(args[0]), args[1] if len(args) > 1 else '', 'sem-memoria' not in opc, opc.get('busca', ''))
     elif cmd == 'importar' and args:
         importar(jogo, args[0])
     elif cmd == 'ver':

@@ -1,7 +1,7 @@
-# CZN PT-BR v0.7 — tradução de Chaos Zero Nightmare (em desenvolvimento)
+# CZN PT-BR v0.8 — tradução de Chaos Zero Nightmare (em desenvolvimento)
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 60,3% dos textos do jogo traduzidos** (105.909 de 175.742). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 62,8% dos textos do jogo traduzidos** (110.323 de 175.742). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
 Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a interface, as cenas e todas as histórias do jogo: principal, secundárias, visitas, Trauma Codes, amizade, aconselhamento, mensagens e eventos. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
@@ -29,6 +29,7 @@ O launcher guarda um backup dos arquivos originais; preserve-o para poder usar *
 
 ## Mudanças
 
+- **v0.8:** a parte 1 da história principal e as secundárias dela revisadas por contexto, capítulo a capítulo (cerca de 170 falas corrigidas). Agora a Monarca Sagrada aparece no feminino, Judas e Christian são "Sir", e "Vossa Santidade" é usado ao falar com ela. Traduzidos os títulos dos episódios, o mapa da história, os resumos e as condições de desbloqueio (cerca de 670 textos). Em todo o jogo, "Waypoint" virou "Ponto de Retorno" e Arkhianon passou a ser "a Arkhianon". Com o launcher v1.5, basta clicar em **Aplicar tradução** por cima da versão anterior.
 - **v0.7:** todas as histórias do jogo traduzidas (60,3% dos textos), com cerca de 22.800 falas novas feitas por colaboradores: aconselhamento e histórias dos eventos. Na revisão, cerca de 80 falas deixaram de dar gênero ao Comandante, e duas falas trocadas foram corrigidas. Com o launcher v1.5, basta clicar em **Aplicar tradução** por cima da versão anterior.
 - **v0.6:** cerca de 13 mil falas novas (47,3% do jogo), feitas por colaboradores: histórias de amizade, mensagens dos personagens, momentos dos eventos ao vivo e a versão antiga da parte 1. Na revisão, cerca de 90 falas deixaram de dar gênero ao Comandante e 68 deixaram de mostrar o nome de quem fala colado no texto. Na cafeteria, "Éter" ganhou o espaço que faltava, e o botão "Ordem" virou "Pedir". Com o launcher v1.5, basta clicar em **Aplicar tradução** por cima da versão anterior.
 - **v0.5.1:** correções de interface vistas no jogo: textos que ficavam cortados ("Prévia no máximo", "Suprim. Arkhianon" no menu lateral, "Pegar tudo" nos botões de resgatar tudo) ou passavam por baixo de um botão (aviso do Preset de Build), e "Concluído" no lugar de "Concluir" nos atos da história e nas conquistas. Quem tem a v0.5 aplicada deve clicar antes em **Restaurar original** e depois em **Aplicar tradução** (o launcher ainda não atualiza a tradução por cima de outra versão quando o jogo não mudou).
@@ -40,5 +41,5 @@ O launcher guarda um backup dos arquivos originais; preserve-o para poder usar *
 
 ## Pontos para revisão
 
-- Tradução feita por agentes de IA, com glossário e QA automático; falta a revisão por contexto.
+- Tradução feita por agentes de IA, com glossário e QA automático. A revisão por contexto já cobre a parte 1 da história principal; as demais partes ainda não foram revisadas.
 - Teste no jogo: confirme se algum texto ficou cortado em botões e menus.

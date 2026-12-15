@@ -59,10 +59,10 @@
   "uk_900_s01_13_s11_o": ["[Inscribe Rune] Place the cube on the tombstone with the Rune of Support carved on it", "[Inscrever Runa] Coloque o cubo na lápide com a Runa do Apoio gravada"],
   "uk_900_s01_13_s12_o": ["[Inscribe Rune] Place the cube on the tombstone with the Rune of Contempt carved on it", "[Inscrever Runa] Coloque o cubo na lápide com a Runa do Desprezo gravada"],
   "uk_900_s01_13_s13_o": ["[Inscribe Rune] Place the cube on the tombstone with the Rune of Cooperation carved on it", "[Inscrever Runa] Coloque o cubo na lápide com a Runa da Cooperação gravada"],
-  "uk_sys_s00_99_s1_p0ring_137683": ["Activate Waypoint", "Ativar Marco"],
-  "uk_sys_s00_99_s2_p0ring_137683": ["Activate Waypoint", "Ativar Marco"],
-  "uk_sys_s00_99_s3_p0ring_137683": ["Activate Waypoint", "Ativar Marco"],
-  "uk_sys_s00_99_s4_p0ring_137683": ["Activate Waypoint", "Ativar Marco"],
-  "uk_sys_s00_99_s5_p0ring_137683": ["Activate Waypoint", "Ativar Marco"],
-  "uk_sys_s00_99_s6_p0ring_137683": ["Activate Waypoint", "Ativar Marco"]
+  "uk_sys_s00_99_s1_p0ring_137683": ["Activate Waypoint", "Ativar Ponto de Retorno"],
+  "uk_sys_s00_99_s2_p0ring_137683": ["Activate Waypoint", "Ativar Ponto de Retorno"],
+  "uk_sys_s00_99_s3_p0ring_137683": ["Activate Waypoint", "Ativar Ponto de Retorno"],
+  "uk_sys_s00_99_s4_p0ring_137683": ["Activate Waypoint", "Ativar Ponto de Retorno"],
+  "uk_sys_s00_99_s5_p0ring_137683": ["Activate Waypoint", "Ativar Ponto de Retorno"],
+  "uk_sys_s00_99_s6_p0ring_137683": ["Activate Waypoint", "Ativar Ponto de Retorno"]
 }

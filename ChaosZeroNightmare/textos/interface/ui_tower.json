@@ -1,9 +1,9 @@
 {
   "ui_tower_exploration_btn_reset": ["Waypoint Recall", "Retorno"],
-  "ui_tower_exploration_msg_reset_lock": ["Waypoint Recall is only available after clearing Area 101.", "Só é possível retornar ao ponto de passagem após concluir a Área 101."],
+  "ui_tower_exploration_msg_reset_lock": ["Waypoint Recall is only available after clearing Area 101.", "Só é possível voltar ao Ponto de Retorno após concluir a Área 101."],
   "ui_tower_exploration_popup_reset_title": ["Waypoint Recall", "Retorno"],
   "ui_tower_exploration_popup_reset_deck": ["Team in Formation", "Equipe em formação"],
-  "ui_tower_exploration_popup_reset_content": ["<#666666>Upon using Waypoint Recall, clear data for Areas <#ef7829>101</> and above will be <#ef7829>reset</>,<br>and you will have to redo exploration starting with Area <#ef7829>101</>.<br><br>Would you like to recall to the waypoint?</>", "<#666666>Ao retornar ao ponto de passagem, os dados das Áreas <#ef7829>101</> em diante serão <#ef7829>redefinidos</>,<br>e a exploração deverá recomeçar na Área <#ef7829>101</>.<br><br>Deseja retornar ao ponto de passagem?</>"],
+  "ui_tower_exploration_popup_reset_content": ["<#666666>Upon using Waypoint Recall, clear data for Areas <#ef7829>101</> and above will be <#ef7829>reset</>,<br>and you will have to redo exploration starting with Area <#ef7829>101</>.<br><br>Would you like to recall to the waypoint?</>", "<#666666>Ao voltar ao Ponto de Retorno, os dados das Áreas <#ef7829>101</> em diante serão <#ef7829>redefinidos</>,<br>e a exploração deverá recomeçar na Área <#ef7829>101</>.<br><br>Deseja voltar ao Ponto de Retorno?</>"],
   "ui_tower_exploration_btn_enter": ["Enter Exploration Area", "Entrar na área de exploração"],
   "ui_tower_exploration_msg_already_clear": ["This exploration area has already been cleared.", "Esta área de exploração já foi concluída."],
   "ui_tower_exploration_msg_locked_floor": ["Can be entered after clearing the previous area.", "Disponível após concluir a área anterior."],
@@ -11,7 +11,7 @@
   "ui_tower_sub_title": ["{1} - {2}Area", "{1} - Área {2}"],
   "ui_tower_team_manage_btn_start": ["Begin Exploration", "Iniciar exploração"],
   "ui_tower_team_popup_title": ["Challenge Area", "Desafiar área"],
-  "ui_tower_team_popup_content": ["<color_gray>You will no longer be able to change Combatant Formation after clearing Area 101.</><br><color_gray>Would you like to begin exploration?</><br><br><color_orange>※ Combatants can be changed if you choose to use the Waypoint Recall to reset progress to Area 101.</>", "<color_gray>Após concluir a Área 101, não será mais possível alterar a formação.</><br><color_gray>Iniciar exploração?</><br><br><color_orange>※ Você poderá trocar Combatentes se usar Retorno ao Ponto de Passagem para reiniciar o progresso na Área 101.</>"],
+  "ui_tower_team_popup_content": ["<color_gray>You will no longer be able to change Combatant Formation after clearing Area 101.</><br><color_gray>Would you like to begin exploration?</><br><br><color_orange>※ Combatants can be changed if you choose to use the Waypoint Recall to reset progress to Area 101.</>", "<color_gray>Após concluir a Área 101, não será mais possível alterar a formação.</><br><color_gray>Iniciar exploração?</><br><br><color_orange>※ Você poderá trocar Combatentes se usar o Retorno para reiniciar o progresso na Área 101.</>"],
   "ui_tower_team_cannot_change": ["Cannot change", "Indisponível"],
   "ui_tower_team_msg_cannot_change": ["Cannot change Combatants", "Não é possível trocar Combatentes"],
   "ui_tower_reward_flavor": ["Records of the great Combatants who perfectly explored the remnants of the past", "Registros dos grandes Combatentes que exploraram por completo os Remanescentes do passado"],
@@ -33,5 +33,5 @@
   "ui_tower_popup_clear_title": ["Spiral Tower of Screams", "Torre Espiral dos Gritos"],
   "ui_tower_popup_clear_content": ["Area {0} cleared", "Área {0} concluída"],
   "ui_tower_popup_reset_title": ["Spiral Tower of Screams cleared", "Torre Espiral dos Gritos concluída"],
-  "ui_tower_popup_reset_content": ["You have cleared all areas of the Spiral Tower of Screams.<br>Would you like to return to the Waypoint and start a new challenge?", "Você concluiu todas as áreas da Torre Espiral dos Gritos.<br>Retornar ao ponto de passagem e iniciar um novo desafio?"]
+  "ui_tower_popup_reset_content": ["You have cleared all areas of the Spiral Tower of Screams.<br>Would you like to return to the Waypoint and start a new challenge?", "Você concluiu todas as áreas da Torre Espiral dos Gritos.<br>Voltar ao Ponto de Retorno e iniciar um novo desafio?"]
 }
