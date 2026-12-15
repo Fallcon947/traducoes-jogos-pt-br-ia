@@ -18,9 +18,9 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-12 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-15 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**87,5% traduzido**: 781.260 de 892.480 textos (111.220 pendentes). Arquivos: 1204 de 1307 completos; faltam 103 (59 🔄 parciais e 44 ⬜ não iniciados).
+**87,8% traduzido**: 783.206 de 892.480 textos (109.274 pendentes). Arquivos: 1205 de 1307 completos; faltam 102 (58 🔄 parciais e 44 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -45,7 +45,7 @@ Atualizado em 2026-12-12 por `python extrator/lotes.py estado`. O que falta, arq
 | historia/Afinidade | 100,0% | 56.554 / 56.554 | 0 | 135 / 0 / 0 | 0 |
 | historia/Outras | 100,0% | 4.072 / 4.072 | 0 | 16 / 0 / 0 | 0 |
 | historia/Sem capitulo | 100,0% | 3.762 / 3.762 | 0 | 8 / 0 / 0 | 0 |
-| historia/resumos.json | 70,0% | 4.541 / 6.487 | 1.946 | 0 / 1 / 0 | 1 |
+| historia/resumos.json | 100,0% | 6.487 / 6.487 | 0 | 1 / 0 / 0 | 0 |
 | interface | 100,0% | 14.356 / 14.356 | 0 | 7 / 0 / 0 | 0 |
 | interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
 | itens | 90,8% | 27.207 / 29.959 | 2.752 | 0 / 11 / 0 | 11 |
@@ -230,7 +230,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 72,6% (294.150 de 405.370 textos); 111.220 pendentes em 103 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 73,0% (296.096 de 405.370 textos); 109.274 pendentes em 102 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -250,7 +250,7 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 7. 🔄 Itens (`itens/`, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais e resumos da história. **[alto]**
    - `itens/`: <!-- etapa: itens/ -->**Progresso:** 90,8% (27.207 de 29.959 textos); 2.752 pendentes em 11 de 11 arquivo(s).<!-- /etapa -->
    - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** ✅ 100% (43.861 textos em 3 arquivo(s)).<!-- /etapa -->
-   - `historia/resumos.json`: <!-- etapa: historia/resumos.json -->**Progresso:** 70,0% (4.541 de 6.487 textos); 1.946 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+   - `historia/resumos.json`: <!-- etapa: historia/resumos.json -->**Progresso:** ✅ 100% (6.487 textos em 1 arquivo(s)).<!-- /etapa -->
 
 ## 10. Legendas dos vídeos (`textos/legendas/`) — 🔄 em andamento, [alto]
 
@@ -269,7 +269,7 @@ Para cada vídeo com fala: gravar `textos/legendas/<Id>.tsv`, pôr no `traducao/
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-12; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-15; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
@@ -309,29 +309,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `mainlineeventboard.tab.bytes` | 0,0% | 2 | 2 |
 | ⬜ | `ctscene05301track0.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `ctscene05301track1.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-## historia/resumos.json
-
-70,0% traduzido · 1.946 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 0 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `historia/resumos.json` | 70,0% | 1.946 | 6.487 |
-
-<details><summary><code>historia/resumos.json</code>: 8 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `movieactor.tab.bytes` | 66,6% | 1.546 | 4.629 |
-| ⬜ | `1.tab.bytes` | 0,0% | 140 | 140 |
-| ⬜ | `2.tab.bytes` | 0,0% | 140 | 140 |
-| ⬜ | `moviespineactor.tab.bytes` | 0,0% | 81 | 81 |
-| ⬜ | `movie3drole.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `v410rouge5.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `v320luxiya.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `moviespineactorv2.tab.bytes` | 0,0% | 3 | 3 |
 
 </details>
 
