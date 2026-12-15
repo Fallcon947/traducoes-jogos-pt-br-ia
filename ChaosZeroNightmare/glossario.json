@@ -854,6 +854,15 @@
   "traduzir": false
  },
  {
+  "termo": "Wolf Platoon",
+  "traducao": "Pelotão Lobo",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "mercenários da Ironrain liderados por Beryl (\"a Comandante\" nas falas do pelotão)",
+  "variantes": ["Pelotão Wolf"],
+  "status": "proposta"
+ },
+ {
   "termo": "Nihilum",
   "traducao": "Nihilum",
   "categoria": "faccao",

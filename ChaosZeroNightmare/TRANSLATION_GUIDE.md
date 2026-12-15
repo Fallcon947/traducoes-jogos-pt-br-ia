@@ -98,7 +98,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-295 termos (136 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+296 termos (136 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -208,6 +208,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Terrascion | (manter) |  | aliança das Arks que fugiram da Terra | — |
 | Wanderer* | Andarilho | masc. | quem vaga pelo espaço sem afiliação | — |
 | White Altair* | (manter) | fem. | sindicato do crime "não letal" liderado por Khalipe; nome próprio, como Black Spica | Altair Branco |
+| Wolf Platoon* | Pelotão Lobo | masc. | mercenários da Ironrain liderados por Beryl ("a Comandante" nas falas do pelotão) | Pelotão Wolf |
 | Xera Empire* | Império Xera | masc. | facção mais poderosa da Galáxia do Caos, governada pelos Xeran | — |
 | Xeran* | (manter) |  | espécie que governa o Império Xera | — |
 
