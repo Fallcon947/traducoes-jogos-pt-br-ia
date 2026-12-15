@@ -20,14 +20,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-15 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**60,3% traduzido**: 105.909 de 175.742 textos (69.833 pendentes). Arquivos: 155 de 261 completos; faltam 106 (0 🔄 parciais e 106 ⬜ não iniciados).
+**62,4% traduzido**: 109.656 de 175.742 textos (66.086 pendentes). Arquivos: 156 de 261 completos; faltam 105 (0 🔄 parciais e 105 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 15.609 / 15.609 | 0 | 34 / 0 / 0 | 0 |
 | historia | 100,0% | 77.623 / 77.623 | 0 | 27 / 0 / 0 | 0 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
-| tabelas | 0,0% | 0 / 69.833 | 69.833 | 0 / 0 / 106 | 106 |
+| tabelas | 5,4% | 3.747 / 69.833 | 66.086 | 1 / 0 / 105 | 105 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -236,7 +236,7 @@ capítulo e corrigindo gênero, falas trocadas, vozes e glossário. Passo a pass
 mapa, condições das etapas e registros de aconselhamento. Traduzir antes de revisar o capítulo correspondente.
 **[alto]** (1.601 textos diferentes, ~42 mil palavras).
 
-<!-- etapa: tabelas/story.json -->**Progresso:** 0,0% (0 de 3.747 textos); 3.747 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/story.json -->**Progresso:** ✅ 100% (3.747 textos em 1 arquivo(s)).<!-- /etapa -->
 
 **13.2 Revisão, capítulo por capítulo**, na ordem (`python extrator/revisar.py capitulos` mostra o que já foi feito):
 
@@ -264,14 +264,13 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## tabelas
 
-0,0% traduzido · 69.833 pendentes · 106 arquivo(s) faltando (0 🔄, 106 ⬜) e 0 ✅ completo(s).
+5,4% traduzido · 66.086 pendentes · 105 arquivo(s) faltando (0 🔄, 105 ⬜) e 1 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `tabelas/encounter.json` | 0,0% | 9.831 | 9.831 |
 | ⬜ | `tabelas/card.json` | 0,0% | 5.329 | 5.329 |
 | ⬜ | `tabelas/tooltip.json` | 0,0% | 4.261 | 4.261 |
-| ⬜ | `tabelas/story.json` | 0,0% | 3.747 | 3.747 |
 | ⬜ | `tabelas/town.json` | 0,0% | 3.708 | 3.708 |
 | ⬜ | `tabelas/char.json` | 0,0% | 3.333 | 3.333 |
 | ⬜ | `tabelas/combatant.json` | 0,0% | 3.291 | 3.291 |
