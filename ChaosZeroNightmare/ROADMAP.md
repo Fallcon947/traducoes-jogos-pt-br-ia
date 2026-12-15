@@ -20,14 +20,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-15 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**62,4% traduzido**: 109.656 de 175.742 textos (66.086 pendentes). Arquivos: 156 de 261 completos; faltam 105 (0 🔄 parciais e 105 ⬜ não iniciados).
+**62,8% traduzido**: 110.323 de 175.742 textos (65.419 pendentes). Arquivos: 159 de 261 completos; faltam 102 (4 🔄 parciais e 98 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 15.609 / 15.609 | 0 | 34 / 0 / 0 | 0 |
 | historia | 100,0% | 77.623 / 77.623 | 0 | 27 / 0 / 0 | 0 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
-| tabelas | 5,4% | 3.747 / 69.833 | 66.086 | 1 / 0 / 105 | 105 |
+| tabelas | 6,3% | 4.414 / 69.833 | 65.419 | 4 / 4 / 98 | 102 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -207,7 +207,7 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 11. Demais tabelas (`tabelas/` restantes) — ⬜ [muito alto]
 
-<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 0,0% (0 de 45.379 textos); 45.379 pendentes em 96 de 96 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 1,5% (667 de 45.379 textos); 44.712 pendentes em 93 de 96 arquivo(s).<!-- /etapa -->
 
 ~45 mil textos, ~400 mil palavras: itens, conquistas, missões, cidade, tutoriais, tooltips, codex, arquivo,
 eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Priorizar o que aparece em menus
@@ -264,7 +264,7 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## tabelas
 
-5,4% traduzido · 66.086 pendentes · 105 arquivo(s) faltando (0 🔄, 105 ⬜) e 1 ✅ completo(s).
+6,3% traduzido · 65.419 pendentes · 102 arquivo(s) faltando (4 🔄, 98 ⬜) e 4 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -276,13 +276,10 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `tabelas/combatant.json` | 0,0% | 3.291 | 3.291 |
 | ⬜ | `tabelas/item.json` | 0,0% | 2.580 | 2.580 |
 | ⬜ | `tabelas/zero.json` | 0,0% | 2.528 | 2.528 |
-| ⬜ | `tabelas/_outros.json` | 0,0% | 2.088 | 2.088 |
 | ⬜ | `tabelas/disaster.json` | 0,0% | 1.850 | 1.850 |
 | ⬜ | `tabelas/event.json` | 0,0% | 1.774 | 1.774 |
 | ⬜ | `tabelas/supporter.json` | 0,0% | 1.400 | 1.400 |
-| ⬜ | `tabelas/condition.json` | 0,0% | 1.371 | 1.371 |
 | ⬜ | `tabelas/quest.json` | 0,0% | 1.345 | 1.345 |
-| ⬜ | `tabelas/unlock.json` | 0,0% | 1.304 | 1.304 |
 | ⬜ | `tabelas/achievement.json` | 0,0% | 1.207 | 1.207 |
 | ⬜ | `tabelas/relic.json` | 0,0% | 1.169 | 1.169 |
 | ⬜ | `tabelas/fate.json` | 0,0% | 1.015 | 1.015 |
@@ -301,7 +298,6 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `tabelas/codex.json` | 0,0% | 320 | 320 |
 | ⬜ | `tabelas/hidden.json` | 0,0% | 304 | 304 |
 | ⬜ | `tabelas/shortcut.json` | 0,0% | 299 | 299 |
-| ⬜ | `tabelas/desc.json` | 0,0% | 272 | 272 |
 | ⬜ | `tabelas/chapter.json` | 0,0% | 267 | 267 |
 | ⬜ | `tabelas/assault.json` | 0,0% | 258 | 258 |
 | ⬜ | `tabelas/name.json` | 0,0% | 258 | 258 |
@@ -322,7 +318,6 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `tabelas/gacha.json` | 0,0% | 167 | 167 |
 | ⬜ | `tabelas/settings.json` | 0,0% | 153 | 153 |
 | ⬜ | `tabelas/shop.json` | 0,0% | 148 | 148 |
-| ⬜ | `tabelas/trc.json` | 0,0% | 146 | 146 |
 | ⬜ | `tabelas/multiplay.json` | 0,0% | 123 | 123 |
 | ⬜ | `tabelas/rank.json` | 0,0% | 122 | 122 |
 | ⬜ | `tabelas/class.json` | 0,0% | 115 | 115 |
@@ -364,7 +359,6 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `tabelas/evts0301c.json` | 0,0% | 40 | 40 |
 | ⬜ | `tabelas/galaxy.json` | 0,0% | 40 | 40 |
 | ⬜ | `tabelas/stat.json` | 0,0% | 40 | 40 |
-| ⬜ | `tabelas/sub.json` | 0,0% | 38 | 38 |
 | ⬜ | `tabelas/exploration.json` | 0,0% | 37 | 37 |
 | ⬜ | `tabelas/evts0403b-1-1-1.json` | 0,0% | 36 | 36 |
 | ⬜ | `tabelas/evts0403a.json` | 0,0% | 34 | 34 |
@@ -372,5 +366,8 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `tabelas/trcs0405a-1.json` | 0,0% | 31 | 31 |
 | ⬜ | `tabelas/banner.json` | 0,0% | 30 | 30 |
 | ⬜ | `tabelas/evts0602a.json` | 0,0% | 30 | 30 |
-| ⬜ | `tabelas/trauma.json` | 0,0% | 30 | 30 |
+| 🔄 | `tabelas/_outros.json` | 1,7% | 2.053 | 2.088 |
+| 🔄 | `tabelas/condition.json` | 0,4% | 1.366 | 1.371 |
+| 🔄 | `tabelas/unlock.json` | 30,7% | 904 | 1.304 |
+| 🔄 | `tabelas/desc.json` | 4,8% | 259 | 272 |
 <!-- mapa:fim -->
