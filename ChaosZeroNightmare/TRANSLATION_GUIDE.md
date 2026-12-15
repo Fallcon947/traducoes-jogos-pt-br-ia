@@ -685,9 +685,54 @@ problemas que não conseguiu resolver.
 
 ## 11. Revisão por contexto
 
-Ainda não há revisão por contexto no CZN: a história ainda está sendo traduzida (`ROADMAP.md`, etapa 13). Quando
-começar, siga o modelo do PGR (`../PGR/TRANSLATION_GUIDE.md`, seção 11): um capítulo por vez, na ordem da história,
-com um resumo por capítulo e as correções de gênero, sujeito e nomes conferidas no contexto da cena.
+Revisa a história já traduzida, um capítulo por vez, na ordem do jogo (`ROADMAP.md`, etapa 13). A unidade é o
+capítulo de uma parte (`part1new/05` = capítulo 5 da parte 1), com tudo o que o jogador vê nele:
+
+- os **episódios da main**, em linha (`story_main_<parte>`, chaves `_chCCEE`);
+- as **subs**, que saem de um episódio da main e continuam o mesmo contexto (`story_sub_<parte>`, chave
+  `sub_<parte>_chCCEE[n]` = sai do episódio EE do capítulo CC);
+- os **textos de apoio** do mapa da história (`tabelas/story.json`): nome e sinopse do capítulo e o título e a
+  sinopse de cada etapa (main e subs).
+
+A `story_main_part1` (versão antiga da parte 1) fica de fora: o jogo usa a `part1new`.
+
+**Passos**
+
+1. Leia as seções 1, 2, 4 e 8 e os resumos dos capítulos anteriores em `contexto/resumos/`.
+2. `python extrator/revisar.py capitulos` mostra as unidades, os sinais e o que já foi revisado (`[x]`).
+3. `python extrator/revisar.py capitulo part1new/05` lista o capítulo inteiro (ou `--episodio 02`, um episódio e
+   as subs dele):
+   - `· chave|quem|EN || PT` é uma fala sem sinal;
+   - `> ...  «tipo: nota»` é uma fala que a varredura marcou: decida no contexto;
+   - `#gêneros` traz o gênero de quem fala (glossário ou maioria das falas).
+4. Grave `contexto/resumos/<parte>/<capítulo>.md` com:
+   - o enredo por episódio e por sub;
+   - uma tabela de personagens (gênero, papel, voz);
+   - as notas de tradução (termos, decisões, o que conferir nos capítulos seguintes).
+5. Grave `contexto/revisao/<parte>/<capítulo>.json` = `{chave: PT corrigido}`, só com o que muda, com a ferramenta de
+   escrita de arquivos (UTF-8). Sem correções, grave `{}`: o arquivo marca o capítulo como revisado.
+6. `python extrator/lotes.py importar-revisao contexto/revisao/<parte>/<capítulo>.json`, depois
+   `python extrator/qa.py` e `python extrator/lotes.py estado`.
+
+**O que corrigir.** Erros que só o contexto mostra. Não reescreva por gosto.
+
+- **comandante:** marca de gênero na fala ou no pensamento do protagonista ("Estou pronto", "fiquei preocupado").
+  Reescreva sem gênero (regra 2 da seção 1). Se a palavra se refere a outra pessoa ("Orlea murmurava sozinha"), está
+  certo.
+- **ouvinte:** adjetivo ou particípio com gênero dirigido ao Comandante ("Você está pronto?", "Bem-vindo"). Use as
+  formas neutras da seção 8, item 7. Se a fala é para outro personagem, concorde com ele.
+- **falante:** quem fala usa o gênero errado para si ("Renoa: Está pronto?" pode ser pergunta ao Comandante, aí é
+  ouvinte). Confira de quem é a palavra.
+- **tu:** use "você", salvo fala ritual ou arcaica de propósito (orações, profecias).
+- **desalinhada:** PT muito mais curto ou longo que o EN; pode ser a fala vizinha (trocada) ou uma frase cortada.
+- Além dos sinais: sujeito trocado, frase sem sentido no contexto, a mesma coisa com nomes diferentes no capítulo,
+  voz do personagem fora do tom da seção 4, título de episódio diferente do título da etapa no mapa.
+- **Textos de apoio:** traduzidos antes da revisão (etapa 13 do roadmap). Na revisão, confira se o título da etapa
+  é igual ao título do episódio ("Episódio 2<br><br>Purificação" e a etapa "Purificação") e se a sinopse bate com o
+  que acontece.
+
+**Relatório final:** capítulos cobertos, quantas correções gravou por tipo e padrões que se repetem (para corrigir de
+uma vez com `lotes.py revisar --busca`).
 
 
 ---

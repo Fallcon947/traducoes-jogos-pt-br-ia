@@ -54,5 +54,28 @@ def itens_com_pt(nome):
     return L.itens_com_pt(JOGO, nome)
 
 
+def importar_revisao(args):
+    """importar-revisao <arquivo>: grava em textos/ as correções da revisão por contexto, {chave: PT}
+    (contexto/revisao/<parte>/<capítulo>.json; veja extrator/revisar.py). O arquivo fica: marca o capítulo como
+    revisado."""
+    if not args:
+        sys.exit('uso: python extrator/lotes.py importar-revisao contexto/revisao/<parte>/<capítulo>.json')
+    L.conferir_branch(JOGO, 'importar')
+    import json
+    from common import integridade as I
+    with open(args[0], encoding='utf-8') as f:
+        corr = json.load(f)
+    onde = {}
+    for arq in JOGO.arquivos('historia/') + JOGO.arquivos('tabelas/story.json'):
+        for k, v in JOGO.ler(arq).items():
+            onde[k] = (arq, v[0])
+    falta = [k for k in corr if k not in onde]
+    if falta:
+        sys.exit(f'{len(falta)} chave(s) não encontradas em textos/: {", ".join(falta[:10])}')
+    itens = [dict(id=k, arq=onde[k][0], chave=k, en=onde[k][1], pt=pt) for k, pt in corr.items()]
+    I.recusar_corrompidos(os.path.basename(args[0]), itens)
+    print(os.path.basename(args[0]), dict(L.gravar_mudancas(JOGO, itens)))
+
+
 if __name__ == '__main__':
-    L.main(JOGO, doc=L.__doc__ + __doc__)
+    L.main(JOGO, {'importar-revisao': importar_revisao}, L.__doc__ + __doc__)

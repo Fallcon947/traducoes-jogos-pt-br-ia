@@ -207,7 +207,7 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 11. Demais tabelas (`tabelas/` restantes) — ⬜ [muito alto]
 
-<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json -->**Progresso:** 0,0% (0 de 49.126 textos); 49.126 pendentes em 97 de 97 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 0,0% (0 de 45.379 textos); 45.379 pendentes em 96 de 96 arquivo(s).<!-- /etapa -->
 
 ~45 mil textos, ~400 mil palavras: itens, conquistas, missões, cidade, tutoriais, tooltips, codex, arquivo,
 eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Priorizar o que aparece em menus
@@ -225,11 +225,33 @@ eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Prior
 - ⬜ Se o espaço do `text.db` apertar: medir com o QA e escolher entre encurtar textos e usar outro idioma como
   hospedeiro (ver a seção "Tamanho" do `AGENTS.md`).
 
-## 13. Revisão por contexto — ⬜ [muito alto], depois da tradução
+## 13. Revisão por contexto da história principal — 🔄 [muito alto], um capítulo por sessão
 
-Como no PGR: reler parte por parte com as falas vizinhas, corrigindo gênero, vozes e glossário. Já pode começar:
-toda a história está traduzida. Prioridades: o gênero do Comandante (seção 8 do guia, item 7), falas trocadas ou
-incompletas (vistas na revisão do PR 31) e a voz de cada personagem nas histórias feitas por colaboradores.
+Reler cada capítulo com a main, as subs que saem dela e os textos de apoio do mapa juntos, gravando um resumo por
+capítulo e corrigindo gênero, falas trocadas, vozes e glossário. Passo a passo na seção 11 do guia; ferramenta
+`extrator/revisar.py`. Prioridades: o gênero do Comandante (seção 8 do guia, item 7), falas trocadas ou incompletas
+(vistas na revisão do PR 31) e a voz de cada personagem.
+
+**13.1 Textos de apoio** (`tabelas/story.json`): nomes das partes e dos capítulos, título e sinopse de cada etapa do
+mapa, condições das etapas e registros de aconselhamento. Traduzir antes de revisar o capítulo correspondente.
+**[alto]** (1.601 textos diferentes, ~42 mil palavras).
+
+<!-- etapa: tabelas/story.json -->**Progresso:** 0,0% (0 de 3.747 textos); 3.747 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+
+**13.2 Revisão, capítulo por capítulo**, na ordem (`python extrator/revisar.py capitulos` mostra o que já foi feito):
+
+| Parte | Capítulos | Falas (main + subs) |
+|---|---|---:|
+| `part1new` | 01 a 05 | 5.017 |
+| `part2` | 06 a 08 | 2.561 |
+| `part3` | 01 a 03 | 3.627 |
+| `part4` | 01 a 03 | 4.545 |
+| `part5` | 01 a 03 | 5.167 |
+| `part6` | 00 a 03 | 6.993 |
+
+A `story_main_part1` (versão antiga da parte 1) fica de fora: o jogo usa a `part1new`. Depois da história
+principal, as demais histórias (Trauma Codes, aconselhamento, eventos, amizade) podem seguir o mesmo modelo, por
+arquivo.
 
 ---
 
