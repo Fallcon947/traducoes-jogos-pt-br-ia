@@ -2944,12 +2944,12 @@
     "400082": {"Name": ["Tactical Assessment Manual Weapon Coating Choice VI", "Escolha de Revestimento de Arma do Manual de Avaliação Tática VI"], "Description": ["Use it in Items > Item.", "Use em Itens > Item."], "WorldDesc": ["Use it to select and get one of the following: Seafoam Sparkler,Scissors of Fate,Moonlit Autumn", "Use para selecionar e obter um dos seguintes: Brilho de Espuma do Mar,Tesoura do Destino,Outono Enluarado"]}
   },
   "assets/temp/bytes/client/item/autoexchangetokenshop.tab.bytes": {
-    "29": {"ShopName": ["6★Memory Shop", null]},
-    "39": {"ShopName": ["Point Shop", null]},
-    "32000": {"ShopName": ["Leap Shop", null]},
-    "33000": {"ShopName": ["Uniframe Shop", null]},
-    "62738": {"ShopName": ["Simulation Shop", null]},
-    "96002": {"ShopName": ["Ore Shop", null]},
-    "28": {"ShopName": ["5★Memory Shop", null]}
+    "29": {"ShopName": ["6★Memory Shop", "6★Loja de memória"]},
+    "39": {"ShopName": ["Point Shop", "Loja de pontos"]},
+    "32000": {"ShopName": ["Leap Shop", "Loja de salto"]},
+    "33000": {"ShopName": ["Uniframe Shop", "Uniframe Loja"]},
+    "62738": {"ShopName": ["Simulation Shop", "Loja de simulação"]},
+    "96002": {"ShopName": ["Ore Shop", "Loja de Minério"]},
+    "28": {"ShopName": ["5★Memory Shop", "5★Loja de memória"]}
   }
 }
