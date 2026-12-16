@@ -18,9 +18,9 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-15 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-16 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**87,8% traduzido**: 783.206 de 892.480 textos (109.274 pendentes). Arquivos: 1205 de 1307 completos; faltam 102 (58 🔄 parciais e 44 ⬜ não iniciados).
+**88,1% traduzido**: 785.958 de 892.480 textos (106.522 pendentes). Arquivos: 1216 de 1307 completos; faltam 91 (47 🔄 parciais e 44 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -48,7 +48,7 @@ Atualizado em 2026-12-15 por `python extrator/lotes.py estado`. O que falta, arq
 | historia/resumos.json | 100,0% | 6.487 / 6.487 | 0 | 1 / 0 / 0 | 0 |
 | interface | 100,0% | 14.356 / 14.356 | 0 | 7 / 0 / 0 | 0 |
 | interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
-| itens | 90,8% | 27.207 / 29.959 | 2.752 | 0 / 11 / 0 | 11 |
+| itens | 100,0% | 29.959 / 29.959 | 0 | 11 / 0 / 0 | 0 |
 | missoes | 78,9% | 80.764 / 102.406 | 21.642 | 1 / 7 / 0 | 7 |
 | modos | 25,5% | 22.413 / 87.947 | 65.534 | 0 / 32 / 44 | 76 |
 | personagens | 84,0% | 79.270 / 94.393 | 15.123 | 3 / 7 / 0 | 7 |
@@ -230,7 +230,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 73,0% (296.096 de 405.370 textos); 109.274 pendentes em 102 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 73,7% (298.848 de 405.370 textos); 106.522 pendentes em 91 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -248,7 +248,7 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 6. 🔄 Combate (`combate/fight.json`: frases exibidas em combate e diálogos de fase). **[alto]**
    <!-- etapa: combate/ -->**Progresso:** 84,2% (22.542 de 26.765 textos); 4.223 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
 7. 🔄 Itens (`itens/`, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais e resumos da história. **[alto]**
-   - `itens/`: <!-- etapa: itens/ -->**Progresso:** 90,8% (27.207 de 29.959 textos); 2.752 pendentes em 11 de 11 arquivo(s).<!-- /etapa -->
+   - `itens/`: <!-- etapa: itens/ -->**Progresso:** ✅ 100% (29.959 textos em 11 arquivo(s)).<!-- /etapa -->
    - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** ✅ 100% (43.861 textos em 3 arquivo(s)).<!-- /etapa -->
    - `historia/resumos.json`: <!-- etapa: historia/resumos.json -->**Progresso:** ✅ 100% (6.487 textos em 1 arquivo(s)).<!-- /etapa -->
 
@@ -269,7 +269,7 @@ Para cada vídeo com fala: gravar `textos/legendas/<Id>.tsv`, pôr no `traducao/
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-15; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-16; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
@@ -309,129 +309,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `mainlineeventboard.tab.bytes` | 0,0% | 2 | 2 |
 | ⬜ | `ctscene05301track0.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `ctscene05301track1.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-## itens
-
-90,8% traduzido · 2.752 pendentes · 11 arquivo(s) faltando (11 🔄, 0 ⬜) e 0 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `itens/scoretitle.json` | 0,9% | 772 | 779 |
-| 🔄 | `itens/gacha.json` | 44,0% | 517 | 923 |
-| 🔄 | `itens/mailcollectionbox.json` | 56,8% | 343 | 794 |
-| 🔄 | `itens/draw.json` | 97,9% | 266 | 12.729 |
-| 🔄 | `itens/equip.json` | 95,1% | 248 | 5.032 |
-| 🔄 | `itens/lotto.json` | 42,8% | 215 | 376 |
-| 🔄 | `itens/drawticket.json` | 12,4% | 198 | 226 |
-| 🔄 | `itens/passport.json` | 45,1% | 161 | 293 |
-| 🔄 | `itens/shop.json` | 79,0% | 13 | 62 |
-| 🔄 | `itens/purchase.json` | 85,2% | 12 | 81 |
-| 🔄 | `itens/item.json` | 99,9% | 7 | 8.664 |
-
-<details><summary><code>itens/scoretitle.json</code>: 5 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `scoretitle.tab.bytes` | 0,7% | 757 | 762 |
-| ⬜ | `scoretitleexpandinfo.tab.bytes` | 0,0% | 7 | 7 |
-| 🔄 | `collectionwalldecoration.tab.bytes` | 33,3% | 4 | 6 |
-| ⬜ | `collectionwall.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `scorescreentag.tab.bytes` | 0,0% | 2 | 2 |
-
-</details>
-
-<details><summary><code>itens/gacha.json</code>: 7 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `gacharule.tab.bytes` | 40,0% | 281 | 468 |
-| 🔄 | `gachashow.tab.bytes` | 18,3% | 156 | 191 |
-| 🔄 | `gachafashionselfchoicegroup.tab.bytes` | 24,5% | 37 | 49 |
-| ⬜ | `gachacoursereward.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `gachaclientconfig.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `gachafashionselfchoiceactivity.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `gachacanliver.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>itens/mailcollectionbox.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `mailcollectionboxfavoritemail.tab.bytes` | 57,0% | 340 | 790 |
-| 🔄 | `mailcollectionboxfavoritemailtag.tab.bytes` | 25,0% | 3 | 4 |
-
-</details>
-
-<details><summary><code>itens/draw.json</code>: 8 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `drawgrouprule.tab.bytes` | 50,9% | 155 | 316 |
-| ⬜ | `drawroleperformanceexport.tab.bytes` | 0,0% | 56 | 56 |
-| ⬜ | `drawtabs.tab.bytes` | 0,0% | 17 | 17 |
-| 🔄 | `drawactivitytargetshow.tab.bytes` | 44,4% | 15 | 27 |
-| ⬜ | `drawshow.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `drawnewplayerassigntag.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `drawextrataggroup.tab.bytes` | 0,0% | 6 | 6 |
-| 🔄 | `drawclientconfig.tab.bytes` | 75,0% | 1 | 4 |
-
-</details>
-
-<details><summary><code>itens/equip.json</code>: 4 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `weaponoverrun.tab.bytes` | 0,0% | 126 | 126 |
-| 🔄 | `equipsuit.tab.bytes` | 74,7% | 114 | 451 |
-| ⬜ | `weaponoverrunskill.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `equipconfig.tab.bytes` | 0,0% | 2 | 2 |
-
-</details>
-
-<details><summary><code>itens/lotto.json</code>: 3 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `lottogrouprule.tab.bytes` | 39,2% | 161 | 265 |
-| ⬜ | `lottoprimary.tab.bytes` | 0,0% | 34 | 34 |
-| ⬜ | `lottoclientconfig.tab.bytes` | 0,0% | 20 | 20 |
-
-</details>
-
-<details><summary><code>itens/passport.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `passporttypeinfo.tab.bytes` | 47,8% | 144 | 276 |
-| ⬜ | `passportactivity.tab.bytes` | 0,0% | 17 | 17 |
-
-</details>
-
-<details><summary><code>itens/shop.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `shopgroup.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `goodsbuyprioritydesc.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>itens/purchase.json</code>: 1 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `purchasepackageykuiconfig.tab.bytes` | 0,0% | 12 | 12 |
-
-</details>
-
-<details><summary><code>itens/item.json</code>: 1 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `autoexchangetokenshop.tab.bytes` | 0,0% | 7 | 7 |
 
 </details>
 
