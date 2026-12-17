@@ -1,4 +1,4 @@
-# PGR PT-BR v1.8 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.8.1 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 88,2% dos textos do jogo traduzidos** (788.719 de 894.166). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -24,6 +24,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.8.1):** compatível com o patch do jogo de 17/12/2026 (a versão continua 7.0.0). A tradução é a mesma da v1.8; o patch trouxe só tabelas internas de combate e arquivos do download inicial, sem textos exibidos.
 - **Dezembro de 2026 (v1.8):** compatível com a versão 7.0.0 do jogo. Traduzidos todos os textos novos da atualização (cerca de 8 mil) e os 1.486 cujo inglês mudou: a personagem Chaos (habilidades, formas, guias e arquivo de confiança), Bianca: Crepuscule e Liv: Limpidity na Matriz Hiperlink, o CUB Tyammat, a corrida, as cartas e os presentes da Data de Ativação, os tutoriais e as telas novas. As telas que o jogo reempacotou continuam traduzidas. Ficam em inglês as 45 cenas novas num formato que o extrator ainda não lê.
 - **Dezembro de 2026 (v1.7):** cerca de 1.950 textos novos (87,8% dos textos do jogo traduzidos), feitos por colaboradores. Entram os resumos que aparecem ao pular uma cena, os termos explicados nas cenas e os nomes das linhas da história. Também foram traduzidos as equipes e as armas mostradas na apresentação das personagens e os créditos dos vídeos.
 - **Dezembro de 2026 (v1.6.1):** compatível com o patch do jogo de 12/12/2026 (a versão continua 4.9.1). A tradução é a mesma da v1.6; o patch trouxe só 11 nomes internos de objetos de cenário, que ficam em inglês.
