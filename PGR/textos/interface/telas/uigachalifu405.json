@@ -201,7 +201,8 @@
     "5517879960462352783": {"m_Text": ["Story", "História"]},
     "6010880993514972202": {"m_Text": ["Obtained", "Obtido"]},
     "7069637521526695462": {"m_Text": ["Research x1", "Pesquisa x1"]},
-    "8347043229401508406": {"m_Text": ["Obtained", "Obtido"]}
+    "8347043229401508406": {"m_Text": ["Obtained", "Obtido"]},
+    "-7769702562460430219": {"m_Text": ["Hold the left mouse button. Hold the left mouse button.", null]}
   },
   "prefab:resource/matrix/9dd01e29337f7928.uab": {
     "_nome": "assets/product/ui/prefab/uigachalifu405/uigachalifu405buyticket.prefab",

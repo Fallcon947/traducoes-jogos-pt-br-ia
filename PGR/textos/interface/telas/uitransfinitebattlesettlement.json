@@ -14,7 +14,6 @@
     "178130553282578770": {"m_Text": ["Main", "Início"]},
     "509060577412154738": {"m_Text": ["Back", "Voltar"]},
     "804176550740438498": {"m_Text": ["Back", "Voltar"]},
-    "1569374513048498688": {"m_Text": ["Win Streak", "Sequência de vitórias"]},
     "1763859279020043622": {"m_Text": ["Extra Requirement:", "Requisito Extra:"]},
     "2057743008228556544": {"m_Text": ["Restart", "Reiniciar"]},
     "2768300444900198816": {"m_Text": ["Back", "Voltar"]},
@@ -23,7 +22,8 @@
     "6779173003192117166": {"m_Text": ["Main", "Início"]},
     "7623090559696753330": {"m_Text": ["Back", "Voltar"]},
     "7862582484121439136": {"m_Text": ["NEW", "NOVO"]},
-    "8589888409739298443": {"m_Text": ["Extra Requirement:", "Requisito Extra:"]},
-    "8851100970319157443": {"m_Text": ["Back", "Voltar"]}
+    "8851100970319157443": {"m_Text": ["Back", "Voltar"]},
+    "-8770204405134775630": {"m_Text": ["Win Streak", "Sequência de vitórias"]},
+    "7868913428611155268": {"m_Text": ["Extra Requirement:", "Requisito Extra:"]}
   }
 }

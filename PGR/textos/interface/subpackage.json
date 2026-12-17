@@ -60,21 +60,18 @@
   "assets/temp/bytes/client/subpackage/uidownloadpreviewcontrol.tab.bytes": {
     "1": {"OptionName": ["Required Resources", "Recursos Necessários"], "Desc": ["Required resource package for this mode", "Pacote de recursos necessário para este modo"]},
     "2": {"OptionName": ["Optional Resources", "Recursos Opcionais"], "Desc": ["Optional resource package for this mode", "Pacote de recursos opcional para este modo"]},
-    "3": {"OptionName": ["Coating Resources", "Recursos de Revestimento"], "Desc": ["Recommended Coating resources for this mode.", "Recursos de Revestimento recomendados para este modo."]}
+    "3": {"OptionName": ["Coating Resources", "Recursos de Revestimento"], "Desc": ["Recommended Coating resources for this mode.", "Recursos de Revestimento recomendados para este modo."]},
+    "4": {"OptionName": ["Chapter Resources", null], "Desc": ["Story resources needed for the current chapter", null]}
   },
   "assets/temp/bytes/share/subpackage/subpackage.tab.bytes": {
-    "201": {"Name": ["[Infection] Main Story Pack", "[Infecção] Pacote da História Principal"], "Desc": ["Contains the necessary resources required for [Infection] and subsequent main story stages.", "Contém os recursos necessários para [Infecção] e as fases seguintes da história principal."]},
-    "202": {"Name": ["[Whirlpool] Main Story Pack", "[Redemoinho] Pacote da História Principal"], "Desc": ["Contains the necessary resources required for [Whirlpool] and subsequent main story stages.", "Contém os recursos necessários para [Redemoinho] e as fases seguintes da história principal."]},
-    "203": {"Name": ["[Catastrophe] Main Story Pack", "[Catástrofe] Pacote da História Principal"], "Desc": ["Contains the necessary resources required for [Catastrophe] and subsequent main story stages.", "Contém os recursos necessários para [Catástrofe] e as fases seguintes da história principal."]},
-    "204": {"Name": ["[Destiny] Main Story Pack", "[Destino] Pacote da História Principal"], "Desc": ["Contains the necessary resources required for [Destiny] and subsequent main story stages.", "Contém os recursos necessários para [Destino] e as fases seguintes da história principal."]},
-    "205": {"Name": ["Main Story Expansion Pack", "Pacote de Expansão da História Principal"], "Desc": ["Required resource pack for continuing the main story.", "Pacote de recursos necessário para continuar a história principal."]},
     "401": {"Name": ["Babylonia", "Babylonia"], "Desc": ["Necessary resources for experiencing Babylonia", "Recursos necessários para viver Babylonia"]},
     "901": {"Name": ["Cantonese Voiceover", "Dublagem em Cantonês"], "Desc": ["Can use Cantonese voiceover once it's downloaded.", "Use a dublagem em cantonês assim que ela for baixada."]},
     "902": {"Name": ["Japanese Voiceover", "Dublagem em Japonês"], "Desc": ["Can use Japanese voiceover once it's downloaded.", "Use a dublagem em japonês assim que ela for baixada."]},
     "903": {"Name": ["English Voiceover", "Dublagem em Inglês"], "Desc": ["Can use English voiceover once it's downloaded.", "Use a dublagem em inglês assim que ela for baixada."]},
-    "905": {"Name": ["Game Mode Video", "Vídeos dos Modos de Jogo"], "Desc": ["Download to play all game mode videos.", "Baixe para assistir a todos os vídeos dos modos de jogo."]},
     "3000": {"Name": ["Theme Music", "Música Tema"], "Desc": ["Necessary resources for using Music Player in Main Interface and Music Box in Guild", "Recursos necessários para usar o Player de Música na Interface Principal e a Caixa de música na Guilda"]},
     "4000": {"Name": ["Character Coating", "Revestimento de Personagem"], "Desc": ["Download to use all character Coatings.", "Baixe para usar todos os revestimentos de personagem."]},
-    "9999": {"Name": ["Expansion Pack", "Pacote de Expansão"], "Desc": ["Required resource package for playing the event mode", "Pacote de recursos necessário para jogar o modo de evento"]}
+    "9999": {"Name": ["Expansion Pack", "Pacote de Expansão"], "Desc": ["Required resource package for playing the event mode", "Pacote de recursos necessário para jogar o modo de evento"]},
+    "211": {"Name": ["Story Resource Pack", null], "Desc": ["Download to experience Main Story, Floating Record, Extra Story, and Interludes.", null]},
+    "212": {"Name": ["Affection Story Pack", null], "Desc": ["Download to experience Affection Stories.", null]}
   }
 }

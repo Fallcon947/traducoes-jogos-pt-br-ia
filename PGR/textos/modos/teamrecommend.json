@@ -581,7 +581,8 @@
     "1071005": {"TargetName[0]": ["Breaker - Advanced", null], "TargetName[1]": ["Breaker - Beginner", null]},
     "1411003": {"TargetName[0]": ["For Advanced Player", null], "TargetName[1]": ["For Beginning Player", null]},
     "1421003": {"TargetName[0]": ["Overlinker - Advanced", null], "TargetName[1]": ["Overlinker - Beginner", null]},
-    "1431003": {"TargetName[0]": ["Breaker - Advanced", null], "TargetName[1]": ["Breaker - Beginner", null]}
+    "1431003": {"TargetName[0]": ["Breaker - Advanced", null], "TargetName[1]": ["Breaker - Beginner", null]},
+    "1441003": {"TargetName[0]": ["For Advanced Player", null], "TargetName[1]": ["For Beginning Player", null]}
   },
   "assets/temp/bytes/share/teamrecommend/teamrecommendconfig.tab.bytes": {
     "MergeEquipSpecialResonanceList": {"Desc": ["Memory Resonance Attack/Critical Skill ID List", null]},

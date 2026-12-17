@@ -1,8 +1,3682 @@
 {
+ "assets/temp/bytes/share/bigworld/common/helpcourse/bigworldhelpcoursedetail.tab.bytes": {
+  "textos novos": 14
+ },
+ "assets/temp/bytes/client/statussyncfight/fightguide/fightguidesteprelinkcommentary.tab.bytes": {
+  "textos novos": 39
+ },
+ "assets/temp/bytes/share/fuben/practice/practicechapter.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "4",
+    "Name",
+    "S-Rank Omniframe",
+    "S-Rank Omni Character"
+   ],
+   [
+    "5",
+    "Name",
+    "A/B-Rank Omniframe",
+    "A/B-Rank Omni Character"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualactivityshow.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "1",
+    "Name",
+    "Thunderbolt Manual",
+    "Firestorm Manual"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualclientconfig.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualtabs.tab.bytes": {
+  "EN mudou": 3,
+  "textos novos": 2,
+  "exemplos": [
+   [
+    "5",
+    "MainTitle",
+    "Meritorious Supply",
+    "Firestorm Research"
+   ],
+   [
+    "6",
+    "MainTitle",
+    "Thunderbolt Tutorial",
+    "Meritorious Supply"
+   ],
+   [
+    "7",
+    "MainTitle",
+    "Event Guide",
+    "Firestorm Training"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/subpackage/uidownloadpreviewcontrol.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/drawticket/drawticket.tab.bytes": {
+  "EN mudou": 22,
+  "textos novos": 28,
+  "exemplos": [
+   [
+    "21000004",
+    "Description",
+    "Use it to research Arrival Target Character/Fate Arrival Target Character for free",
+    "Use it to research Arrival Target Characters/Fate Arrival Target Characters for free."
+   ],
+   [
+    "21000008",
+    "Description",
+    "Use it to research Arrival Target Character/Fate Arrival Target Character for free",
+    "Use it to research Arrival Target Characters/Fate Arrival Target Characters for free."
+   ],
+   [
+    "21000014",
+    "Description",
+    "Use it to research Arrival Target Character/Fate Arrival Target Character for free",
+    "Use it to research Arrival Target Characters/Fate Arrival Target Characters for free."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/subpackage/subpackage.tab.bytes": {
+  "linhas removidas": 6,
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/fuben/fubenactivitytimetips.tab.bytes": {
+  "linhas removidas": 1,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "1",
+    "Desc",
+    "In Progress: Dreamhouse Tycoon",
+    "In progress: Hyperlink Array | Stellar Rush | Rapid Pursuit"
+   ],
+   [
+    "2",
+    "Desc",
+    "In Progress: Astral Obscura | Dreamhouse Tycoon",
+    "In progress: Wrought in Crimson | Hyperlink Array | Stellar Rush"
+   ],
+   [
+    "3",
+    "Desc",
+    "<size=19>In Progress: Dreamscape Disequilibrium | Astral Obscura | Dreamhouse Tycoon</size>",
+    "<size=18>In progress: Tactical Analysis Compilation | Wrought in Crimson | Hyperlink Array</size>"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/video/videoconfig.tab.bytes": {
+  "textos novos": 131,
+  "EN mudou": 9,
+  "exemplos": [
+   [
+    "10222",
+    "Title",
+    "Placeholder",
+    "V4.9预热 冰毛卡池"
+   ],
+   [
+    "10223",
+    "Title",
+    "Placeholder",
+    "V4.9预热 relink"
+   ],
+   [
+    "10224",
+    "Title",
+    "Placeholder",
+    "V4.9预热 赌马"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/statussyncfight/uievent/relinkskilltips.tab.bytes": {
+  "EN mudou": 1,
+  "textos novos": 10,
+  "exemplos": [
+   [
+    "105201",
+    "Text[0]",
+    "<color=#FFFFFF>Overlock! Celestial Armor!</color>",
+    "<color=#FFFFFF>Overclock! Celestial Armor!</color>"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/keyset/controllermap.tab.bytes": {
+  "EN mudou": 12,
+  "exemplos": [
+   [
+    "214",
+    "Title",
+    "Battle Settings",
+    "Movement Settings"
+   ],
+   [
+    "215",
+    "Title",
+    "Basic Attack",
+    "Character Move: Forward"
+   ],
+   [
+    "216",
+    "Title",
+    "Dodge",
+    "Character Move: Back"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/wheelchairmanual/wheelchairmanualbattlepassmanual.tab.bytes": {
+  "EN mudou": 1,
+  "textos novos": 2,
+  "exemplos": [
+   [
+    "1002",
+    "Name",
+    "Advanced Protocol",
+    "Previous Protocol"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/functional/functionalopen.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/archive/archiveawarenessgroup.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/archive/archivemonsterinner.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/archive/archiveweapongroup.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/signin/signcard.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/signin/signfirstrecharge.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "2",
+    "Description",
+    "Claim rewards after your first recharge.\\nHow to Claim: Go to [Main Interface - Events] to find the First Purchase tab and manually claim the rewards.\\nContains: Lucia: Crimson Weave Coating - Hunt of Retribution, Lucia: Lotus Coating - Rain Song, 5★ Katana - Kuji no Sada, and Weapon Enhancer x1.",
+    "Claim rewards after your first recharge.\\nHow to Claim: Go to [Main Interface - Discover] to find the First Purchase tab and manually claim the rewards.\\nContains: Lucia: Crimson Weave Coating - Hunt of Retribution, Lucia: Lotus Coating - Rain Song, 5★ Katana - Kuji no Sada, and Weapon Enhancer x1."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/signin/subround.tab.bytes": {
+  "EN mudou": 3,
+  "textos novos": 5,
+  "exemplos": [
+   [
+    "201",
+    "SubRoundDesc",
+    "- Rules: Log in for 7 days in a row to get 2500 Black Cards in total (including purchase rewards).\\n\\n- How to Claim: Rewards of the day of your purchase will be granted immediately after purchase. From the second day onwards, rewards can be claimed by signing in on the main interface.\\n\\n -View Status: After you claim them, you can find the tab of the pack in the [Main Interface - Event] system and view the claim status.",
+    "- Rules: Log in for 7 days in a row to get 2500 Black Cards in total (including purchase rewards).\\n\\n- How to Claim: Rewards for the day of your purchase will be granted immediately after purchase. From the second day onward, rewards can be claimed automatically by signing in on the main interface. You can also claim them manually from this pack's tab under [Main Interface - Discover].\\n\\n- View Status: After claiming, you can find the tab of the pack in the [Main Interface - Discover] system and view the claim status."
+   ],
+   [
+    "202",
+    "SubRoundDesc",
+    "- Rules: Log in for 5 days in a row to get 1700 Black Cards in total.\\n\\n- How to Claim: Rewards for the day of your purchase will be granted immediately after purchase. From the second day onwards, rewards can be claimed by signing in on the main interface. You can also claim them manually from this pack's tab under [Main Interface - Event].\\n\\n- View Status: After claiming, you can find the tab of the pack in the [Main Interface - Event] system and view the claim status.",
+    "- Rules: Log in for 5 days in a row to get 1700 Black Cards in total.\\n\\n- How to Claim: Rewards for the day of your purchase will be granted immediately after purchase. From the second day onward, rewards can be claimed automatically by signing in on the main interface. You can also claim them manually from this pack's tab under [Main Interface - Discover].\\n\\n- View Status: After claiming, you can find the tab of the pack in the [Main Interface - Discover] system and view the claim status."
+   ],
+   [
+    "301",
+    "SubRoundDesc",
+    "- Rules: Log in for 3 days in a row to get 1250 Event Construct R&D Tickets in total.\\n\\n- How to Claim: You will get the first day's reward right after purchase. Future rewards can be claimed automatically by logging in after 05:00 UTC each day. You can also claim them manually in [Main Interface - Event]. Unclaimed rewards will not be reissued later...\\n\\n- View Status: After claiming, you can find this pack's tab in [Main Interface - Event] and check its status.",
+    "- Rules: Log in for 3 consecutive days to get 1250 Event Construct R&D Tickets in total.\\n\\n- How to Claim: You will get the first day's reward right after purchase. Future rewards can be claimed automatically by logging in after 05:00 UTC each day. You can also claim them manually in [Main Interface - Discover]. Unclaimed rewards will not be reissued later.\\n\\n- View Status: After claiming, you can find this pack's tab in [Main Interface - Discover] and check its status."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/nameplate/nameplatecontentmap.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/weaponfashion/weaponfashionres.tab.bytes": {
+  "textos novos": 6
+ },
  "assets/temp/bytes/share/statussyncfight/sceneobject/sceneobjectbase.tab.bytes": {
+  "textos novos": 15
+ },
+ "assets/temp/bytes/share/trust/characterstory.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/character/characterdetail.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/character/characterliberation.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/text/luatext.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/text/text.tab.bytes": {
+  "EN mudou": 42,
+  "textos novos": 145,
+  "exemplos": [
+   [
+    "CaptionType1",
+    "Text",
+    "Off: Do not show subtitles when playing Construct pose in main interface",
+    "Off: Do not show subtitles when playing Character pose in main interface"
+   ],
+   [
+    "CaptionType2",
+    "Text",
+    "On: Show subtitles when playing Construct pose in main interface",
+    "On: Show subtitles when playing Character pose in main interface"
+   ],
+   [
+    "DormDesSecond",
+    "Text",
+    "Dormitory comfort contains Beauty, Comfort and Practicality, and different mates prefer different stats.\\nEnter the warehouse to check the stats that the Constructs/Transcendants/Corrupted/Humans prefer. Comfort can improve the Stamina recovery speed of the Construct (Note:. If the stats your mate prefers is high, Mood can also be restored).\\nOnly one Dormitory is unlocked at the beginning, then you can use Decor tokens to unlock other Dormitories one by one. Each Dormitory can support up to 3 mates.\\n\\nYou can buy Decors from the shop (Note: the stats of any decor in the shop is fixed), or obtain via build/refit.\\nYou can only build \"Basic Decor Set\", and can define its stats by yourself.\\nRefit means you can change the appearance of any decor by spending the corresponding blueprint (may have special effects).\\n\\nMates with high Mood can regularly send gifts to you. So try your best to increase the Mood of your mates.",
+    "Dormitory comfort consists of Beauty, Comfort and Practicality, and different mates prefer different stats.\\nEnter the warehouse to check the stats that the Characters/Transcendants/Corrupted/Humans prefer. Comfort can improve the Stamina recovery speed of the Character (Note: If the stats your mate prefers are high, Mood can also be restored).\\nOnly one Dormitory is unlocked at the beginning, then you can use Decor Coins to unlock other Dormitories one by one. Each Dormitory can support up to 3 mates.\\n\\nYou can buy Decors from the shop (Note: the stats of any decor in the shop are fixed), or obtain via build/refit.\\nYou can only build \"Basic Decor Set\", and can define its stats by yourself.\\nRefit means you can change the appearance of any decor by spending the corresponding blueprint (may have special effects).\\n\\nMates with high Mood can regularly send gifts to you. So try your best to increase the Mood of your mates."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/text/codetext.tab.bytes": {
+  "textos novos": 165,
+  "EN mudou": 77,
+  "exemplos": [
+   [
+    "20045049",
+    "Text",
+    "20045049 Action too frequent. Please try again later.",
+    "Action too frequent. Please try again later."
+   ],
+   [
+    "25300019",
+    "Text",
+    "Equipment synthesis configuration not found",
+    "25300019 No synthesis library unlocked for co-op battle"
+   ],
+   [
+    "25300020",
+    "Text",
+    "Synthesis method must be specified",
+    "Equipment synthesis configuration not found"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/fashion/fashioncolor.tab.bytes": {
   "textos novos": 8
  },
- "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4038.tab.bytes": {
+ "assets/temp/bytes/share/equip/equip.tab.bytes": {
   "textos novos": 3
+ },
+ "assets/temp/bytes/share/equip/equipawake.tab.bytes": {
+  "textos novos": 30
+ },
+ "assets/temp/bytes/share/equip/equipsuit.tab.bytes": {
+  "textos novos": 8,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "1666",
+    "SkillDescription[3]",
+    "Doubles the DMG dealt by Red Dwarf's Gaze, Brown Dwarf's Monologue, Blue Dwarf's Tears, and Ribbon Circuit. Light-Catching Energy gained from Dust Convergence and Astral Oath is doubled.",
+    "Doubles the DMG dealt by Red Dwarf's Gaze, Brown Dwarf's Monologue, Blue Dwarf's Tears, and Ribbon Circuit. Light-Catching Energy gained from Dust Coalescence and Astral Oath is doubled."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/equip/weaponoverrun.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/equip/weaponskill.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/lotto/lottogrouprule.tab.bytes": {
+  "EN mudou": 13,
+  "textos novos": 6,
+  "exemplos": [
+   [
+    "8",
+    "BaseRules[0]",
+    "All rewards are limited, and cannot be obtained again after drawing; you will be guaranteed to obtain the Construct Coating [Azure Apocalypse] once you complete [10X] research.",
+    "All rewards are limited, and cannot be obtained again after drawing; you will be guaranteed to obtain the Member Coating [Azure Apocalypse] once you complete [10X] research."
+   ],
+   [
+    "15",
+    "BaseRuleTitles[0]",
+    "Rewards Description",
+    "Research Instructions"
+   ],
+   [
+    "15",
+    "BaseRuleTitles[1]",
+    "Research Cost",
+    "Rewards Description"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/race/racecharacter.tab.bytes": {
+  "EN mudou": 1,
+  "textos novos": 6,
+  "exemplos": [
+   [
+    "6",
+    "Name",
+    "Camu",
+    "Kamui"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/race/racecharacterskill.tab.bytes": {
+  "EN mudou": 5,
+  "textos novos": 22,
+  "exemplos": [
+   [
+    "10",
+    "Name",
+    "Let's Go!",
+    "Let's Roll!"
+   ],
+   [
+    "15",
+    "Desc",
+    "Immune to all effects",
+    "Immune to all effects."
+   ],
+   [
+    "25",
+    "Name",
+    "Multiplication will descend here",
+    "Punini Descends"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/race/raceguess.tab.bytes": {
+  "linhas removidas": 18,
+  "textos novos": 15
+ },
+ "assets/temp/bytes/client/lifetree/lifetreecharactercatalog.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/dlcworld/dlcworldsettingdetail.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "12",
+    "TipDes[1]",
+    "Enemies in Overload state lose Fury upon taking damage. Once Fury is depleted, enemies enter Imbalanced Disruption state, becoming immobile for an extended period and taking increased damage.",
+    "Enemies in Overload state lose Fury upon taking damage. Once Fury is depleted, enemies enter Imbalanced Disruption state, becoming immobile for an extended period."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramaskipdialog.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/share/statussyncfight/gameplay/mechanism/mechanism.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/share/character/skill/characterskillpool.tab.bytes": {
+  "textos novos": 16
+ },
+ "assets/temp/bytes/share/character/skill/characterskillpos.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/share/fuben/bosssingle/bosssinglechallengefeature.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/fuben/bosssingle/bosssinglestage.tab.bytes": {
+  "textos novos": 13
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_1001.tab.bytes": {
+  "EN mudou": 23,
+  "exemplos": [
+   [
+    "5",
+    "Text",
+    "Commandant's Lounge",
+    ""
+   ],
+   [
+    "25",
+    "Text",
+    "Commandant's Lounge",
+    "Babylonia - Commercial District A"
+   ],
+   [
+    "26",
+    "Text",
+    "Leave the lounge",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2006.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "5",
+    "Text",
+    "F.O.S. Military Command College",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2016.tab.bytes": {
+  "EN mudou": 4,
+  "exemplos": [
+   [
+    "5",
+    "Text",
+    "F.O.S. Military Command College",
+    ""
+   ],
+   [
+    "6",
+    "Text",
+    "Revisit F.O.S.",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Unlock Ending",
+    "Revisit F.O.S."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_2018.tab.bytes": {
+  "EN mudou": 4,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "6",
+    "Text",
+    "Defeat the enemies (1/2)",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Defeat the enemies (2/2)",
+    "Defeat the enemies (1/2)"
+   ],
+   [
+    "10",
+    "Text",
+    "Defeat the Abnormal Data",
+    "Defeat the enemies (2/2)"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_30201.tab.bytes": {
+  "EN mudou": 4,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "6",
+    "Text",
+    "Defeat the enemies (1/2)",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Defeat the enemies (2/2)",
+    "Defeat the enemies (1/2)"
+   ],
+   [
+    "10",
+    "Text",
+    "Defeat Virtual Data",
+    "Defeat the enemies (2/2)"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4037.tab.bytes": {
+  "linhas removidas": 2,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "8",
+    "Text",
+    "Stroll through Babylonia from Nanami's perspective",
+    "Ask around in Babylonia about the Gray Raven Commandant's whereabouts"
+   ],
+   [
+    "10",
+    "Text",
+    "Ask around in Babylonia about the Gray Raven Commandant's whereabouts",
+    "Ask Kuroro about the Gray Raven Commandant's location"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4039.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "8",
+    "Text",
+    "Meet with Lee",
+    "Talk to Lee"
+   ],
+   [
+    "10",
+    "Text",
+    "Talk to Lee",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4040.tab.bytes": {
+  "EN mudou": 8,
+  "exemplos": [
+   [
+    "5",
+    "Text",
+    "F.O.S. Military Command College",
+    ""
+   ],
+   [
+    "6",
+    "Text",
+    "Check Communications",
+    ""
+   ],
+   [
+    "23",
+    "Text",
+    "F.O.S. Military Command College",
+    "Kuroro suddenly sends a communication saying he's encountered a dangerous individual... The previous crisis has been resolved, so there shouldn't be any danger left. But then, someone suddenly comes to mind. Someone who fought alongside you before—who Kuroro would in fact, consider dangerous. Though it's unlikely... it's better to take a look."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_4041.tab.bytes": {
+  "EN mudou": 6,
+  "exemplos": [
+   [
+    "5",
+    "Text",
+    "F.O.S. Military Command College",
+    ""
+   ],
+   [
+    "18",
+    "Text",
+    "Go to the classroom",
+    "Find a seat and sit down, prepare to start class"
+   ],
+   [
+    "20",
+    "Text",
+    "Go to the classroom",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_5001.tab.bytes": {
+  "EN mudou": 9,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "4",
+    "Text",
+    "Start Challenge",
+    ""
+   ],
+   [
+    "6",
+    "Text",
+    "Interact with Kuroro",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Score obtained: {Score}",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_5002.tab.bytes": {
+  "EN mudou": 9,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "4",
+    "Text",
+    "Start Challenge",
+    ""
+   ],
+   [
+    "6",
+    "Text",
+    "Interact with Kuroro",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Score obtained: {Score}",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_5003.tab.bytes": {
+  "EN mudou": 9,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "4",
+    "Text",
+    "Start Challenge",
+    ""
+   ],
+   [
+    "6",
+    "Text",
+    "Interact with Kuroro",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Score obtained: {Score}",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_5004.tab.bytes": {
+  "EN mudou": 9,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "4",
+    "Text",
+    "Start Challenge",
+    ""
+   ],
+   [
+    "6",
+    "Text",
+    "Interact with Kuroro",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Score obtained: {Score}",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_5005.tab.bytes": {
+  "EN mudou": 9,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "4",
+    "Text",
+    "Start Challenge",
+    ""
+   ],
+   [
+    "6",
+    "Text",
+    "Interact with Kuroro",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Score obtained: {Score}",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_5006.tab.bytes": {
+  "EN mudou": 9,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "4",
+    "Text",
+    "Start Challenge",
+    ""
+   ],
+   [
+    "6",
+    "Text",
+    "Interact with Kuroro",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Score obtained: {Score}",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_5007.tab.bytes": {
+  "EN mudou": 9,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "4",
+    "Text",
+    "Start Challenge",
+    ""
+   ],
+   [
+    "6",
+    "Text",
+    "Interact with Kuroro",
+    ""
+   ],
+   [
+    "8",
+    "Text",
+    "Score obtained: {Score}",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/lifetree/lifetreecharacter.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/switchablescene/switchablesceneclientconfig.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/switchablescene/switchablescenesettings.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/draw/drawactivitytargetshow.tab.bytes": {
+  "EN mudou": 9,
+  "textos novos": 5,
+  "exemplos": [
+   [
+    "1",
+    "Desc[0]",
+    "During the check event, select an extra S-Rank Omniframe as the check target.",
+    "During the check event, select an extra S-Rank Omni Character as the check target."
+   ],
+   [
+    "1",
+    "Desc[1]",
+    "If the result is an S-Rank Omniframe, then it's guaranteed to be the S-Rank Omniframe selected for the check. After that, the event will be over.",
+    "If the result is an S-Rank Omni Character, then it's guaranteed to be the S-Rank Omni Character selected for the check. After that, the event will be over."
+   ],
+   [
+    "1",
+    "Desc[2]",
+    "Please refer to the relevant notices for the availability schedule of new S-Rank Omniframes during check events.",
+    "Please refer to the relevant notices for the availability schedule of new S-Rank Omni Characters during check events."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/draw/drawaimprobability.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "101",
+    "UpProbability",
+    "Basic Mode",
+    "<color=#26bbf9>Random Omni Character</color>"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/draw/drawextrataggroup.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/draw/drawgrouprule.tab.bytes": {
+  "EN mudou": 66,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "1",
+    "BaseRules[1]",
+    "In Target Mode where you can select a character, an A-Rank or above Omniframe is guaranteed every 10 research attempts. You will have a better chance of getting the selected A-Rank Omniframe when you get an A-Rank Omniframe.",
+    "In Target Mode where you can select a character, an A-Rank or above Omni Character is guaranteed every 10 research attempts. You will have a better chance of getting the selected A-Rank Omni Character when you get an A-Rank Omni Character."
+   ],
+   [
+    "11",
+    "BaseRules[0]",
+    "Guaranteed to receive an A-Rank or above Omniframe for every 10 research attempts.",
+    "Guaranteed to receive an A-Rank or above Omni Character for every 10 research attempts."
+   ],
+   [
+    "11",
+    "BaseRules[1]",
+    "Guaranteed to receive an S-Rank Omniframe for every 60 research attempts.",
+    "Guaranteed to receive an S-Rank Omni Character for every 60 research attempts."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/draw/drawnewplayerassigntag.tab.bytes": {
+  "linhas removidas": 3,
+  "textos novos": 3,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "1531005",
+    "TagText",
+    "Physical Carry",
+    "Physical DPS"
+   ],
+   [
+    "1041005",
+    "TagText",
+    "Dark Carry",
+    "Dark DPS"
+   ],
+   [
+    "1021006",
+    "TagText",
+    "Fire Carry",
+    "Fire DPS"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/draw/drawroleperformanceexport.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/draw/drawtabs.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "8",
+    "TxtName3",
+    "Phylotree Nexus Construct Research",
+    "Phylotree Nexus Character Research"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/headportrait/headportrait.tab.bytes": {
+  "textos novos": 61
+ },
+ "assets/temp/bytes/client/fight/npc/npcaffix.tab.bytes": {
+  "EN mudou": 293,
+  "textos novos": 25,
+  "exemplos": [
+   [
+    "760001",
+    "Name",
+    "Fire Vulnerability",
+    "↑Fire"
+   ],
+   [
+    "760002",
+    "Name",
+    "Fire Vulnerability",
+    "↑Fire"
+   ],
+   [
+    "760003",
+    "Name",
+    "Fire Vulnerability",
+    "↑Fire"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/fight/npc/npccv.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/client/functional/skipfunctional.tab.bytes": {
+  "textos novos": 29,
+  "EN mudou": 7,
+  "exemplos": [
+   [
+    "8014",
+    "Explain",
+    "Advance to Members - Crimson Weave",
+    "Go to Members - Pyroath"
+   ],
+   [
+    "8018",
+    "Explain",
+    "Advance to Members - Crimson Weave",
+    "Go to Members - Pyroath"
+   ],
+   [
+    "8023",
+    "Explain",
+    "Advance to Members - Crimson Weave",
+    "Go to Members - Pyroath"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/movie/movieactor.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "500754",
+    "Name",
+    "Kairos",
+    "Chaos"
+   ],
+   [
+    "501845",
+    "Name",
+    "Liu Xiu",
+    "Liuxiu"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/movie/moviekeyword.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "4",
+    "KuroTerm",
+    "Kairos",
+    "Chaos"
+   ],
+   [
+    "7",
+    "KuroTerm",
+    "Kairos",
+    "Chaos"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/movie/movieskipsummary.tab.bytes": {
+  "textos novos": 62
+ },
+ "assets/temp/bytes/client/partner/partnermodel.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/partner/partnerskillinfo.tab.bytes": {
+  "textos novos": 85
+ },
+ "assets/temp/bytes/share/mailcollectionbox/mailcollectionboxfavoritemail.tab.bytes": {
+  "textos novos": 14
+ },
+ "assets/temp/bytes/share/archive/archivecomicchapter.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/share/archive/archivecomicgroup.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/share/archive/awarenesssetting.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/share/archive/cgdetail.tab.bytes": {
+  "textos novos": 46
+ },
+ "assets/temp/bytes/share/archive/partnersetting.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/share/archive/tag.tab.bytes": {
+  "textos novos": 15
+ },
+ "assets/temp/bytes/share/archive/weaponsetting.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/share/gacha/gachacoursereward.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/share/lotto/lottoprimary.tab.bytes": {
+  "EN mudou": 3,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "1",
+    "RuleTextList[2]",
+    "All rewards are limited, and cannot be obtained again after drawing;\\nyou will be guaranteed to obtain the selected Construct Coating once you complete [10x] research.",
+    "All rewards are limited, and cannot be obtained again after drawing;\\nyou will be guaranteed to obtain the selected Member Coating once you complete [10x] research."
+   ],
+   [
+    "2",
+    "Desc",
+    "Permanent Wheelchair Manual",
+    "Wheelchair Manual Previous Pool"
+   ],
+   [
+    "5",
+    "RuleTextList[2]",
+    "All rewards are limited, and cannot be obtained again after drawing;\\nyou will be guaranteed to obtain the selected Construct Coating once you complete [10x] research.",
+    "All rewards are limited, and cannot be obtained again after drawing;\\nyou will be guaranteed to obtain the selected Member Coating once you complete [10x] research."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_2003.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "500002",
+    "InteractOptionTexts[0]",
+    "Pick up",
+    ""
+   ],
+   [
+    "500003",
+    "InteractOptionTexts[0]",
+    "Investigate",
+    ""
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/itemcollection/itemcollection.tab.bytes": {
+  "textos novos": 21
+ },
+ "assets/temp/bytes/share/miniactivity/anniversaryactivity/anniversaryactivity.tab.bytes": {
+  "EN mudou": 8,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "1",
+    "Activityname",
+    "Sign-in",
+    "Chorale Through Time"
+   ],
+   [
+    "2",
+    "Activityname",
+    "Daily Research",
+    "Dream's Rebirth"
+   ],
+   [
+    "3",
+    "Activityname",
+    "Anniversary Pool",
+    "Select 100% Up Character"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/trust/characteraction.tab.bytes": {
+  "EN mudou": 110,
+  "textos novos": 26,
+  "exemplos": [
+   [
+    "825",
+    "Name",
+    "Affection Up",
+    "Display Pose 4"
+   ],
+   [
+    "825",
+    "ConditionDescript",
+    "Affection <color=#C14F38>1</color>",
+    "Use Coating <color=#C14F38>The Sword's Reflection</color> & scene <color=#C14F38>The Sword Within</color>"
+   ],
+   [
+    "826",
+    "Name",
+    "Quick Tap",
+    "Display Pose 5"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/trust/characterinformation.tab.bytes": {
+  "textos novos": 12
+ },
+ "assets/temp/bytes/client/trust/characterstrangenews.tab.bytes": {
+  "textos novos": 36
+ },
+ "assets/temp/bytes/client/miniactivity/dyemerge/dyemergeclientconfig.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "ChapterUnlockTimeLimitTips",
+    "Values[0]",
+    "Available in {0}",
+    "<size=20>Available in {0}</size>"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/item/item.tab.bytes": {
+  "textos novos": 149,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "80083",
+    "Description",
+    "Starlit — Daisho",
+    "Starlit Saga — Daisho"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/uimain/activitybtn.tab.bytes": {
+  "EN mudou": 3,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "9",
+    "Name",
+    "Heavenly Tailwind",
+    "Fledged Perfection"
+   ],
+   [
+    "9",
+    "NameEN",
+    "Heavenly Tailwind",
+    "Fledged Perfection"
+   ],
+   [
+    "13",
+    "Name",
+    "Thunderbolt Manual",
+    "Firestorm Manual"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/photomode/background.tab.bytes": {
+  "EN mudou": 4,
+  "textos novos": 6,
+  "exemplos": [
+   [
+    "14000002",
+    "LockDec",
+    "From Anniversary Gift Sign-in",
+    "Purchase from the shop"
+   ],
+   [
+    "14000003",
+    "LockDec",
+    "From 2nd Anniversary Gift Sign-in",
+    "Purchase from the shop"
+   ],
+   [
+    "14000004",
+    "LockDec",
+    "From 3rd Anniversary Gift Sign-in",
+    "Purchase from the shop"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/character/character.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/share/character/charactercareer.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/guildsign/guildsign.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/config/clientconfig.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/uinode/uibufficon.tab.bytes": {
+  "EN mudou": 1,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "105305",
+    "Name",
+    "ATK Boost",
+    "Extra DMG Boost, ATK Boost"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/musicplayer/musicplayeralbum.tab.bytes": {
+  "EN mudou": 8,
+  "textos novos": 30,
+  "exemplos": [
+   [
+    "68",
+    "Composer",
+    "Composed by: azusaTaxhi \\nSupervised by: Y.FIELD\\nProduced by: Punishing: Gray Raven & Vanguard-Sound",
+    "Composed by: azusaTaxhi \\nSupervised by: Y.FIELD \\nProduced by: Punishing: Gray Raven & Vanguard-Sound"
+   ],
+   [
+    "70",
+    "Composer",
+    "Composed by: Coyde & Tony Yan \\nSupervised by: Y.FIELD\\nProduced by: Punishing: Gray Raven & Vanguard-Sound",
+    "Composed by: Coyde & Tony Yan \\nSupervised by: Y.FIELD \\nProduced by: Punishing: Gray Raven & Vanguard-Sound"
+   ],
+   [
+    "71",
+    "Composer",
+    "Composed by: GhostFinal & D.Yi \\nSupervised by: Y.FIELD\\nProduced by: Punishing: Gray Raven & Vanguard-Sound",
+    "Composed by: GhostFinal & D.Yi \\nSupervised by: Y.FIELD \\nProduced by: Punishing: Gray Raven & Vanguard-Sound"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/fight/fighttips.tab.bytes": {
+  "textos novos": 35
+ },
+ "assets/temp/bytes/client/guide/guidetext.tab.bytes": {
+  "EN mudou": 18,
+  "exemplos": [
+   [
+    "50203002",
+    "Content",
+    "Tap the class icon to view Liv: Eclipse's <color=#57f0fb>class</color> information.",
+    "Tap the class icon to view Vera: Geiravor's <color=#57f0fb>class</color> information."
+   ],
+   [
+    "50932004",
+    "Content",
+    "<color=#57f0fb>Diesel</color> boosts Crimson Weave's attack power. Purchase it first.",
+    "<color=#57f0fb>Heraclitus</color> boosts Pyroath's attack power. Purchase it first."
+   ],
+   [
+    "53401002",
+    "Content",
+    "Select the Crimson Weave frame.",
+    "Select the Pyroath frame."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/part/part.tab.bytes": {
+  "EN mudou": 111,
+  "exemplos": [
+   [
+    "#24",
+    "Desc",
+    "Body",
+    "HitCase"
+   ],
+   [
+    "#32",
+    "Desc",
+    "Head",
+    "Body"
+   ],
+   [
+    "#33",
+    "Desc",
+    "Body",
+    "XXX"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/race/raceclientconfig.tab.bytes": {
+  "textos novos": 19
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/sceneobjecttext/sceneobjecttexts_1001.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkactivity.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "2",
+    "Tips[1]",
+    "The formidable Radiant Dragon appears! All units, engage!",
+    "Two new members are about to join the fight."
+   ],
+   [
+    "2",
+    "Tips[2]",
+    "Unknown hostile units are approaching our base.",
+    "New threat detected. Get ready for combat!"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkchapter.tab.bytes": {
+  "EN mudou": 3,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "1",
+    "Name",
+    "Radiant Dragon",
+    "Normal"
+   ],
+   [
+    "2",
+    "Name",
+    "Nocturne Stalker",
+    "Hard"
+   ],
+   [
+    "3",
+    "Name",
+    "Simulation Training",
+    "Nightmare"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkcharacter.tab.bytes": {
+  "EN mudou": 1,
+  "textos novos": 8,
+  "exemplos": [
+   [
+    "10310042",
+    "StyleDesc",
+    "Support skills consume [Chant Stacks], which reduces support capabilities. However, using Enhanced Skill 1 or 2 quickly activates Empyreal Form, temporarily increasing DMG.",
+    "Support skills consume [Shinelight], which reduces support capabilities. However, using Enhanced Skill 1 or 2 quickly activates Empyreal Form, temporarily increasing DMG."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkconfig.tab.bytes": {
+  "linhas removidas": 5,
+  "textos novos": 10
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkequip.tab.bytes": {
+  "textos novos": 191
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkequipquality.tab.bytes": {
+  "linhas removidas": 1,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "1",
+    "QualityName",
+    "Blue",
+    "Purple"
+   ],
+   [
+    "2",
+    "QualityName",
+    "Purple",
+    "Cat Grab"
+   ],
+   [
+    "3",
+    "QualityName",
+    "Cat Grab",
+    "Red"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkfactor.tab.bytes": {
+  "linhas removidas": 24
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkfactordesc.tab.bytes": {
+  "linhas removidas": 50,
+  "textos novos": 67
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinklevel.tab.bytes": {
+  "linhas removidas": 16
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkwiki.tab.bytes": {
+  "linhas removidas": 5,
+  "EN mudou": 37,
+  "textos novos": 40,
+  "exemplos": [
+   [
+    "101",
+    "Name",
+    "Hyperlink Co-Strike",
+    "Hyperlink Protocol"
+   ],
+   [
+    "101",
+    "Desc[0]",
+    "- After you cast a <color=#ffdd93>Signature Move</color>, Signature Moves cast by other commandants within a <color=#ffdd93>limited time</color> can trigger <color=#ffdd93>Hyperlink Co-Strike</color>.\\n- Casting Signature Moves provides <color=#ffdd93>bonus Signature Energy</color> to other members. Use this mechanic to trigger Hyperlink Co-Strike more quickly.",
+    "- After you cast a <color=#ffdd93>Signature</color>, another player can activate <color=#ffdd93>Hyperlink Protocol</color> by casting a <color=#ffdd93>Signature</color> within the <color=#ffdd93>time limit</color>.\\n- Casting a <color=#ffdd93>Signature</color> also charges the <color=#ffdd93>Signatures</color> of all other team members. Use this mechanic to activate <color=#ffdd93>Hyperlink Protocol</color> more quickly."
+   ],
+   [
+    "101",
+    "Desc[1]",
+    "- Other members' <color=#ffdd93>Signature Energy</color> is displayed beneath their HP bars in the upper-left corner.",
+    "- During <color=#ffdd93>Hyperlink Protocol</color>, enemies are paralyzed.\\n- After a set time, the enemy breaks free and takes massive DMG. The amount depends on members' <color=#ffdd93>Signature</color> DMG and the DMG dealt during <color=#ffdd93>Hyperlink Protocol</color>.\\n- Enemies may resist paralysis while performing certain powerful attacks."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/scoretitle/scoretitle.tab.bytes": {
+  "textos novos": 14
+ },
+ "assets/temp/bytes/client/character/enhanceskill/enhanceskillupgradedes.tab.bytes": {
+  "textos novos": 324
+ },
+ "assets/temp/bytes/client/character/quality/characterskillqualityapart.tab.bytes": {
+  "EN mudou": 1,
+  "textos novos": 7,
+  "exemplos": [
+   [
+    "300",
+    "Intro",
+    "Increases the Extra DMG of <color=#D91414>Abyssal Tactics</color> and <color=#D91414>Abyssal Tactics: Combo</color> by <color=#D91414>30%</color>. Also increases the Extra DMG of <color=#D91414>Blast Mode</color>, <color=#D91414>Overclock Mode</color>, <color=#D91414>Collapse Form</color>, and <color=#D91414>Overpressure Form</color>.",
+    "Increases the Extra DMG of <color=#D91414>Abyssal Tactics</color> and <color=#D91414>Abyssal Tactics: Combo</color>. Also increases the Extra DMG of <color=#D91414>Blast Mode</color>, <color=#D91414>Overclock Mode</color>, <color=#D91414>Collapse Form</color>, and <color=#D91414>Overpressure Form</color>."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/bigworld/common/text/bigworldtext.tab.bytes": {
+  "EN mudou": 1,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "RoleFashion",
+    "Value",
+    "Construct Coating",
+    "Member Coating"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/fuben/teaching/teachingtreasure.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/fuben/nier/nierrepeatablestageclient.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "30090617",
+    "RewardTitle",
+    "Construct Coating",
+    "Member Coating"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/miniactivity/anniversarypreheating/anniversarypreheatingcontent.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "41",
+    "Desc",
+    "3-player co-op mode. Synchronize with teammates and forge the Hyperlink Array.",
+    "Form a team of three in online co-op and fight as one with Hyperlink Array."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/miniactivity/anniversarypreheating/anniversarypreheatinggroup.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "105",
+    "Name",
+    "A New Dawn",
+    "New Chapter"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/statussyncfight/interactoptiontype.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/miniactivity/dyemerge/dyemergeactivity.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/miniactivity/dyemerge/dyemergechapter.tab.bytes": {
+  "textos novos": 12
+ },
+ "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkbossskilldesc.tab.bytes": {
+  "textos novos": 17
+ },
+ "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkequipskillfactor.tab.bytes": {
+  "linhas removidas": 50,
+  "textos novos": 73
+ },
+ "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkmechanismteach.tab.bytes": {
+  "linhas removidas": 1,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "1",
+    "Name",
+    "Ultimate Skill",
+    "Hyperlink Co-Strike"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkskilldesc.tab.bytes": {
+  "linhas removidas": 10,
+  "EN mudou": 106,
+  "textos novos": 514,
+  "exemplos": [
+   [
+    "101",
+    "SimpleDesc",
+    "<b>【小太刀模式】</b>-<color=#ffdd93>点击普攻</color>\\n使用小太刀和体术对目标进行至多{0}段攻击。\\n<b>【剑气攻击】</b>- <color=#ffdd93>小太刀模式+第四段普攻/极限闪避后/二技能后+刀上出现闪光+点击普攻</color>\\n释放剑气攻击敌人，连点普攻可连续释放剑气造成伤害，至多攻击{1}段。剑气结束后自动释放收招斩击。\\n<b>【深红坠击】</b>- <color=#ffdd93>小太刀模式+处于空中+点击普攻</color>\\n在空中进行下劈攻击敌人。",
+    "<b>[Kodachi Mode]</b> - <color=#ffdd93>Tap Basic Attack</color>\\nPerforms an attack with a maximum of {0} hits using Kodachi and martial arts techniques.\\n<b>[Swordwave Attack]</b> - <color=#ffdd93>Kodachi Mode + Basic Attack's 4th hit/After Extreme Dodge/After Skill 2 + Blade Flashes + Tap Basic Attack</color>\\nRepeatedly tap Basic Attack to unleash multiple swordwaves, dealing damage, up to {1} hits. After the swordwaves end, automatically casts a finishing slash.\\n<b>[Crimson Plunge]</b> - <color=#ffdd93>Kodachi Mode + Airborne + Tap Basic Attack</color>\\nPerforms a plunge attack against enemies while airborne."
+   ],
+   [
+    "103",
+    "Desc",
+    "<b>[Wildfire Value]</b> - <color=#ffdd93>Automatically gained when casting Whirling Thrash/Sundered Delusion/Basic Attack/Swordwave Attack</color>\\nCasting Skill 1, Skill 2, Basic Attack, or Swordwave Attack grants [Wildfire Value]. [Wildfire Value] cap is {0}.\\n<b>[Wildfire Slash]</b> - <color=#ffdd93>Max Wildfire Value + Press and Hold Basic Attack</color>\\nAt max [Wildfire Value], press and hold Basic Attack to consume all [Wildfire Value] and cast [Wildfire Slash], dealing DMG to enemies in the area.\\n- Deals DMG equal to {1}% ATK in [Kodachi Mode].\\n- Deals DMG equal to {2}% ATK in [Odachi Mode].\\n- Recovers {3} Signature Energy in total.",
+    "<b>[Wildfire Value]</b> - <color=#ffdd93>Automatically gained when casting Whirling Thrash/Sundered Delusion/Basic Attack/Swordwave Attack</color>\\nCasting Skill 1, Skill 2, Basic Attack, or Swordwave Attack grants [Wildfire Value]. [Wildfire Value] cap is {0}.\\n<b>[Wildfire Slash]</b> - <color=#ffdd93>Max Wildfire Value + Press and Hold Basic Attack</color>\\nAt max [Wildfire Value], press and hold Basic Attack to consume all [Wildfire Value] and cast [Wildfire Slash], dealing DMG to enemies in the area.\\n- Deals DMG equal to {1}% ATK in [Kodachi Mode].\\n- Recovers {2} Signature Energy in total."
+   ],
+   [
+    "103",
+    "SimpleDesc",
+    "<b>【燎荒值】</b>- <color=#ffdd93>释放溯轮杀/无妄不斩/普通攻击/剑气攻击时自动获取</color>\\n释放一技能、二技能、普通攻击、剑气攻击，可获得【燎荒值】。【燎荒值】上限为{0}点。\\n<b>【燎荒斩】</b>- <color=#ffdd93>燎荒值达到上限时+长按普攻</color>\\n【燎荒值】达到上限时，可长按普攻消耗全部【燎荒值】释放【燎荒斩】，对范围内敌人造成伤害。",
+    "<b>[Wildfire Value]</b> - <color=#ffdd93>Automatically gained when casting Whirling Thrash/Sundered Delusion/Basic Attack/Swordwave Attack</color>\\nCasting Skill 1, Skill 2, Basic Attack, or Swordwave Attack grants [Wildfire Value]. [Wildfire Value] cap is {0}.\\n<b>[Wildfire Slash]</b> - <color=#ffdd93>Max Wildfire Value + Press and Hold Basic Attack</color>\\nAt max [Wildfire Value], press and hold Basic Attack to consume all [Wildfire Value] and cast [Wildfire Slash], dealing DMG to enemies in the area."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/fuben/practice/practicechapterdetail.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "4",
+    "Name",
+    "S-Rank Omniframe",
+    "S-Rank Omni Character"
+   ],
+   [
+    "5",
+    "Name",
+    "A/B-Rank Omniframe",
+    "A/B-Rank Omni Character"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/fuben/practice/practicegroupdetail.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/fuben/practice/practiceskilldetails.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "30100103",
+    "Title",
+    "Omniframe Battle",
+    "Omni Character Battle"
+   ],
+   [
+    "30100103",
+    "Description",
+    "Omniframe Battle Info",
+    "Omni Character Battle Info"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/activity/activity.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "417",
+    "ActivityDes",
+    "Requirements: Commandant Lv.40\\nEvent Info:\\n1. Participate in the [Time Trace] event to get an early look at what's coming in the next version.\\n2. The event features 7 chapters, which will unlock over time.\\n3. Each chapter features content covering different themes. Switch between tabs to view the content.\\n4. After viewing all the content in a chapter, tap to claim that chapter's Viewing Rewards.",
+    "Placeholder"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/npc/levelnpcbase.tab.bytes": {
+  "textos novos": 13
+ },
+ "assets/temp/bytes/share/chat/chatboard.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/share/chat/emoji.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/share/guilddorm/guilddormbgm.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/character/skill/characterskillteach.tab.bytes": {
+  "textos novos": 21
+ },
+ "assets/temp/bytes/client/character/skill/characterskillupgradedes.tab.bytes": {
+  "textos novos": 329
+ },
+ "assets/temp/bytes/client/character/skill/characterskillupgradedetail.tab.bytes": {
+  "textos novos": 185
+ },
+ "assets/temp/bytes/share/dormitory/furniture/furniture.tab.bytes": {
+  "textos novos": 18
+ },
+ "assets/temp/bytes/share/dormitory/furniture/furniturereward.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/share/dormitory/furniture/furnituresuit.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/condition/condition.tab.bytes": {
+  "linhas removidas": 115,
+  "textos novos": 152,
+  "EN mudou": 16,
+  "chave nova, PT reaproveitado": 2,
+  "exemplos": [
+   [
+    "770308",
+    "Desc",
+    "Thunderbolt Manual completed",
+    "Free portion of the Thunderbolt Manual not complete."
+   ],
+   [
+    "776001",
+    "Desc",
+    "Scene owned",
+    "Owned"
+   ],
+   [
+    "776002",
+    "Desc",
+    "Scene owned",
+    "Owned"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/gacha/gachaclientconfig.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/gacha/gacharule.tab.bytes": {
+  "EN mudou": 4,
+  "textos novos": 6,
+  "exemplos": [
+   [
+    "1",
+    "BaseRules[1]",
+    "In Targeted Mode where you can select a character, an A-Rank or above Omniframe is guaranteed every 10 research attempts. You will have a better chance of getting the selected A-Rank Omniframe when you get an A-Rank Omniframe.",
+    "In Targeted Mode where you can select a character, an A-Rank or above Omni Character is guaranteed every 10 research attempts. You will have a better chance of getting the selected A-Rank Omni Character when you get an A-Rank Omni Character."
+   ],
+   [
+    "3",
+    "BaseRules[1]",
+    "In Targeted Mode where you can select a character, an A-Rank or above Omniframe is guaranteed every 10 research attempts. You will have a better chance of getting the selected A-Rank Omniframe when you get an A-Rank Omniframe.",
+    "In Targeted Mode where you can select a character, an A-Rank or above Omni Character is guaranteed every 10 research attempts. You will have a better chance of getting the selected A-Rank Omni Character when you get an A-Rank Omni Character."
+   ],
+   [
+    "7",
+    "BaseRules[1]",
+    "In Targeted Mode where you can select a character, an A-Rank or above Omniframe is guaranteed every 10 research attempts. You will have a better chance of getting the selected A-Rank Omniframe when you get an A-Rank Omniframe.",
+    "In Targeted Mode where you can select a character, an A-Rank or above Omni Character is guaranteed every 10 research attempts. You will have a better chance of getting the selected A-Rank Omni Character when you get an A-Rank Omni Character."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/gacha/gachashow.tab.bytes": {
+  "EN mudou": 8,
+  "textos novos": 20,
+  "exemplos": [
+   [
+    "5",
+    "TypeText",
+    "Construct Coating",
+    "Member Coating"
+   ],
+   [
+    "15",
+    "TypeText",
+    "Construct Coating",
+    "Member Coating"
+   ],
+   [
+    "25",
+    "TypeText",
+    "Construct Coating",
+    "Member Coating"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/guide/guidecomplete.tab.bytes": {
+  "EN mudou": 4,
+  "textos novos": 11,
+  "exemplos": [
+   [
+    "50611",
+    "Desc",
+    "Complete 1-4 Guide: Thunderbolt Manual",
+    "Complete 1-4 Guide: Firestorm Manual"
+   ],
+   [
+    "50613",
+    "Desc",
+    "Complete 1-8 Guide: Member Info (Originally 2-1 Return to Main Story Guide)",
+    "Complete 1-12 Guide: Firestorm Manual Claim Lucia: Pyroath"
+   ],
+   [
+    "50614",
+    "Desc",
+    "Complete 1-8 Guide: Check Research",
+    "Complete 1-12 Guide: Firestorm Manual Lucia: Pyroath Tutorial"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/guide/guidefightstep.tab.bytes": {
+  "textos novos": 108,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "301010778",
+    "Text",
+    "<size=35>Tap the activated <color=#ffda58>Prismatic Gravity Orb</color> to consume all Astral Wish Energy, gain <color=#ffda58>Glaciation Value</color>, and enter the <color=#ffda58>Stellar Ring</color> State.</size>",
+    "Tap the activated <color=#ffda58>Prismatic Gravity Orb</color> to consume all Astral Wish Energy, gain <color=#ffda58>Glaciation Value</color>, and enter the <color=#ffda58>Stellar Ring</color> State."
+   ],
+   [
+    "301010780",
+    "Text",
+    "<size=35>Casting <color=#ffda58>Signature</color> consumes Signature Energy and condenses <color=#ffda58>Ice Spikes</color>. You won't exit the <color=#ffda58>Stellar Ring</color> State once it ends.</size>",
+    "Casting <color=#ffda58>Signature</color> consumes Signature Energy and condenses <color=#ffda58>Ice Spikes</color>. You won't exit the <color=#ffda58>Stellar Ring</color> State once it ends."
+   ],
+   [
+    "301010786",
+    "Text",
+    "<size=30>In Stellar Ring State, <color=#ffda58>Prismatic Gravity Orb</color> is activated. <color=#ffda58>Tap up to four times or press and hold the Gravity Orb</color>. Release the 4th hit of Ribbon Circuit to summon Vulpecula for a joint attack. First, enter <color=#ffda58>Stellar Ring Mode</color>.</size>",
+    "<size=20>In Stellar Ring State, <color=#ffda58>Prismatic Gravity Orb</color> is activated. <color=#ffda58>Tap up to four times or press and hold the Gravity Orb</color>. Release the 4th hit of Ribbon Circuit to summon Vulpecula for a joint attack. First, enter <color=#ffda58>Stellar Ring Mode</color>.</size>"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/guide/guidegroup.tab.bytes": {
+  "EN mudou": 7,
+  "textos novos": 8,
+  "exemplos": [
+   [
+    "50611",
+    "Desc",
+    "Complete 1-4 Guide: Thunderbolt Manual",
+    "Complete 1-4 Guide: Firestorm Manual"
+   ],
+   [
+    "50613",
+    "Desc",
+    "Complete 1-8 Guide: Member Info (Originally 2-1 Return to Main Story Guide)",
+    "Complete 1-12 Guide: Firestorm Manual Claim Lucia: Pyroath"
+   ],
+   [
+    "50614",
+    "Desc",
+    "Complete 1-8 Guide: Check Research",
+    "Complete 1-12 Guide: Firestorm Manual Lucia: Pyroath Tutorial"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/fuben/bountychallenge/bountychallengedifficultygroup.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "10",
+    "Name",
+    "Hard",
+    "Nightmare"
+   ],
+   [
+    "11",
+    "Name",
+    "Nightmare",
+    "Inferno"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/fuben/bountychallenge/bountychallengemonster.tab.bytes": {
+  "EN mudou": 3,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "1001",
+    "Name",
+    "Margaret",
+    "Chaos"
+   ],
+   [
+    "1003",
+    "Name",
+    "Falling Star: Powered",
+    "Mannan M-1A"
+   ],
+   [
+    "1004",
+    "Name",
+    "Fu Shen",
+    "Tavis"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/fuben/bountychallenge/bountychallengestage.tab.bytes": {
+  "EN mudou": 20,
+  "textos novos": 2,
+  "exemplos": [
+   [
+    "1",
+    "StageDescriptions[0]",
+    "Gathering Light",
+    "Roaming Slash"
+   ],
+   [
+    "1",
+    "StageDescriptions[1]",
+    "Prismatic Phantom",
+    "Focused Bash"
+   ],
+   [
+    "1",
+    "GameplayDescription[0]",
+    "Margaret unleashes a high-damage beam at the designated target.",
+    "Chaos delivers a series of rapid slashes to the target. At the end of the skill, she can follow up with additional aerial attacks. The first slash can be parried."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/fight/fightmovietalknew/movietalk000022.tab.bytes": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "104301110",
+    "Text",
+    "<size=23>The Hetero-Creatures have changed tactics. Some are retreating. Lucia, how are things there?</size>",
+    "The Hetero-Creatures have changed tactics. Some are retreating. Lucia, how are things there?"
+   ],
+   [
+    "104301113",
+    "Text",
+    "Understood!",
+    "Roger!"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/passport/passportactivity.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/passport/passporttypeinfo.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/share/miniactivity/accumulateexpend/accumulateexpendactivity.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/guild/guildgoods.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/miniactivity/stagememory/stagememoryshow.tab.bytes": {
+  "linhas removidas": 2,
+  "textos novos": 5
+ },
+ "assets/temp/bytes/share/task/task.tab.bytes": {
+  "EN mudou": 37,
+  "textos novos": 457,
+  "exemplos": [
+   [
+    "7803",
+    "Desc",
+    "Complete the <color=#009fe1>tutorial stage</color> of any <color=#009fe1>3</color> members\\n(including Thunderbolt Manual tutorial stages)",
+    "Complete the <color=#009fe1>tutorial stage</color> of any <color=#009fe1>3</color> members\\n(including Firestorm Manual tutorial stages)"
+   ],
+   [
+    "8001",
+    "Desc",
+    "Clear Lucia: Crimson Weave Training",
+    "Clear Skill Training I"
+   ],
+   [
+    "8002",
+    "Desc",
+    "Clear No. 21: Feral Training",
+    "Clear Skill Training II"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/dlcworld/questsystem/dlcquestgroup.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/bigworld/common/set/bigworldsettype.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/share/dormitory/character/dormcharacterrecovery.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/share/dormitory/character/dormcharacterstyle.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/partner/partner.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/fuben/transfinite/transfinitestage.tab.bytes": {
+  "textos novos": 30
+ },
+ "assets/temp/bytes/share/fuben/transfinite/transfinitestrengthen.tab.bytes": {
+  "textos novos": 12
+ },
+ "assets/temp/bytes/share/teamrecommend/teamrecommendcharactertarget.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/fight/fightmovietalknew/fightmovietalkactor.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "500754",
+    "Name",
+    "Kairos",
+    "Chaos"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramaintertitledialog/dramaintertitledialog.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/fuben/fubenactivity.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "16",
+    "Name",
+    "Endeavorer's Charm",
+    "Dream Ferrier's Wish"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/fuben/stage.tab.bytes": {
+  "textos novos": 126,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "30130701",
+    "Name",
+    "The Beginning",
+    "Prologue"
+   ],
+   [
+    "30130706",
+    "Description",
+    "The Mechanoids are pleased with the Gray Ravens' participation. They offer their gratitude in the white light.",
+    "The machines rejoice at the arrival of Gray Raven and the others. They offer their thanks to the Commandant amidst the white light."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/helpcourse/helpcourse.tab.bytes": {
+  "EN mudou": 1,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "10231",
+    "Name",
+    "The Colorful Fantastic",
+    "Wrought in Crimson"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/helpcourse/helpcoursetextgroup.tab.bytes": {
+  "EN mudou": 49,
+  "textos novos": 32,
+  "exemplos": [
+   [
+    "1022001",
+    "Texts[0]",
+    "①. Before the race begins, tap here to <color=#0E70BD>predict</color> the results.",
+    "①. This race is team-based. Tap here to <color=#0E70BD>view your team's members</color>."
+   ],
+   [
+    "1022001",
+    "Texts[1]",
+    "②. Before the Points Race ends, you can tap here to predict <color=#0E70BD>results</color>.",
+    "②. You can view the <color=#0E70BD>Event Bulletin</color> here."
+   ],
+   [
+    "1022001",
+    "Texts[2]",
+    "③. Tap here to view the <color=#0E70BD>match schedule</color>, past results, and replays.",
+    "③. Before the race begins, tap here to <color=#0E70BD>predict</color> the results."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/character/grade/charactergrade.tab.bytes": {
+  "textos novos": 14
+ },
+ "assets/temp/bytes/share/fuben/partnerteaching/partnerteachingchapter.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/fuben/experiment/experimentlevel.tab.bytes": {
+  "EN mudou": 6,
+  "textos novos": 4,
+  "exemplos": [
+   [
+    "1",
+    "SingleDescription",
+    "No Stamina cost.\\nEnemies will be revived infinitely.\\nYou are advised to use Omniframes.",
+    "No Stamina cost.\\nEnemies will be revived infinitely.\\nYou are advised to use Omni Characters."
+   ],
+   [
+    "1",
+    "MultDescription",
+    "No Stamina cost\\nEnemies will not attack\\nEnemies will always revive after death\\nOnly Omniframes can be deployed.",
+    "No Stamina cost\\nEnemies will not attack\\nEnemies will always revive after death\\nOnly Omni Characters can be deployed."
+   ],
+   [
+    "2",
+    "SingleDescription",
+    "No Stamina cost.\\nEnemies will be revived infinitely.\\nYou are advised to use Omniframes.",
+    "No Stamina cost.\\nEnemies will be revived infinitely.\\nYou are advised to use Omni Characters."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/intstringmap/dlctiptext.tab.bytes": {
+  "textos novos": 11
+ },
+ "assets/temp/bytes/client/fashion/fashionseries.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "1037",
+    "Name",
+    "Stellar Isles Series",
+    "Starlit Saga"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/shop/goodsbuyprioritydesc.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/character/enhanceskill/enhanceskillpos.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/statussyncfight/fightrollchar/dlccommonchartemplate/fightrollbuff.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/fightrollchar/dlccommonchartemplate/fightrollrelink.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/movie/movies/moviezx00101ba.tab.bytes": {
+  "EN mudou": 4,
+  "exemplos": [
+   [
+    "6",
+    "Params[2]",
+    "Even if we've beaten them before, we can't afford to let our guard down.",
+    "Even if we've beaten it before, we can't afford to let our guard down."
+   ],
+   [
+    "11",
+    "Params[2]",
+    "The briefing says he's a machine infected by the Punishing Virus.",
+    "The briefing says it's a mechanoid infected by the Punishing Virus."
+   ],
+   [
+    "16",
+    "Params[2]",
+    "Lucia steps to your side and opens the combat room door first.",
+    "Lucia steps to your side and opens the war room door first."
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/movie/movies/moviezx07002ba.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "391",
+    "Params[2]",
+    "Human, we'll have to do what we did before. We'll retreat for now and find the Dream Master. She'll be able to help us close this door.",
+    "小人类，只能跟之前一样了，我们先撤退，然后去寻找能关上“门”梦主来协助我们。"
+   ]
+  ]
+ },
+ "assets/temp/bytes/client/fuben/experiment/battleexperiment.tab.bytes": {
+  "textos novos": 10
+ },
+ "prefab:document/matrix/25703561c8526f13.uab": {
+  "linhas removidas": 14
+ },
+ "prefab:document/matrix/0c4f9d1c7690081c.uab": {
+  "linhas removidas": 5,
+  "EN mudou": 1,
+  "chave nova, PT reaproveitado": 5,
+  "exemplos": [
+   [
+    "-6820735188279013906",
+    "m_Text",
+    "View:",
+    "Watch:"
+   ]
+  ]
+ },
+ "prefab:document/matrix/22b876dd048f2165.uab": {
+  "linhas removidas": 115,
+  "chave nova, PT reaproveitado": 110,
+  "textos novos": 10
+ },
+ "prefab:document/matrix/49081c7b2f8b9255.uab": {
+  "linhas removidas": 11,
+  "chave nova, PT reaproveitado": 9,
+  "EN mudou": 2,
+  "textos novos": 2,
+  "exemplos": [
+   [
+    "-933161645243471764",
+    "m_Text",
+    "Omniframe",
+    "Omni Character"
+   ],
+   [
+    "5897284256685788247",
+    "m_Text",
+    "Omniframe Collection Rate",
+    "Omni Character Collection Rate"
+   ]
+  ]
+ },
+ "prefab:document/matrix/54db5263605566c3.uab": {
+  "linhas removidas": 112,
+  "chave nova, PT reaproveitado": 109,
+  "textos novos": 15,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-5105569537360903012",
+    "m_Text",
+    "Switch Set",
+    "(~)"
+   ]
+  ]
+ },
+ "prefab:document/matrix/7df014590269684b.uab": {
+  "linhas removidas": 19
+ },
+ "prefab:document/matrix/9f853ad9844064f3.uab": {
+  "linhas removidas": 2,
+  "chave nova, PT reaproveitado": 2
+ },
+ "prefab:document/matrix/ac5994befe284beb.uab": {
+  "linhas removidas": 7,
+  "chave nova, PT reaproveitado": 7
+ },
+ "prefab:document/matrix/a11483741113c4cc.uab": {
+  "linhas removidas": 8,
+  "chave nova, PT reaproveitado": 6,
+  "textos novos": 5
+ },
+ "prefab:document/matrix/e7f84a2dcfbe247f.uab": {
+  "linhas removidas": 35
+ },
+ "prefab:document/matrix/ce71a86a844a1873.uab": {
+  "linhas removidas": 137,
+  "chave nova, PT reaproveitado": 118,
+  "textos novos": 7,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-2203304979148984106",
+    "m_Text",
+    "[Her Merciful Gaze]",
+    "Placeholder_意识觉醒真礼包"
+   ]
+  ]
+ },
+ "prefab:document/matrix/f1c1e0847d9e7d24.uab": {
+  "linhas removidas": 48
+ },
+ "prefab:resource/matrix/01b1c29686259da5.uab": {
+  "linhas removidas": 13
+ },
+ "prefab:resource/matrix/01a130754bc00213.uab": {
+  "linhas removidas": 26
+ },
+ "prefab:resource/matrix/031afe2da3c3da6e.uab": {
+  "linhas removidas": 2,
+  "textos novos": 1,
+  "EN mudou": 4,
+  "chave nova, PT reaproveitado": 1,
+  "exemplos": [
+   [
+    "-1384453718948076445",
+    "m_Text",
+    "Tap the empty space to close",
+    "Starting soon"
+   ],
+   [
+    "2724237081841050072",
+    "m_Text",
+    "A Gift",
+    "Gift"
+   ],
+   [
+    "5451012526896546291",
+    "m_Text",
+    "Details",
+    "Tap to Go"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/030754b9715e2d38.uab": {
+  "linhas removidas": 89,
+  "chave nova, PT reaproveitado": 84,
+  "textos novos": 26,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-2301216606914892990",
+    "m_Text",
+    "Construct Coating",
+    "Swap"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/052fab421fd8ddc4.uab": {
+  "linhas removidas": 16,
+  "chave nova, PT reaproveitado": 13,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "3075823471285947326",
+    "m_Text",
+    "All",
+    "Coating Resource Download"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/097214d97d476e8a.uab": {
+  "linhas removidas": 11,
+  "chave nova, PT reaproveitado": 11
+ },
+ "prefab:resource/matrix/07e76d26227e9ef2.uab": {
+  "linhas removidas": 35,
+  "chave nova, PT reaproveitado": 28,
+  "textos novos": 5
+ },
+ "prefab:resource/matrix/1073ab266283ffc6.uab": {
+  "linhas removidas": 9,
+  "chave nova, PT reaproveitado": 9
+ },
+ "prefab:resource/matrix/11e30ee5781d26d6.uab": {
+  "linhas removidas": 42,
+  "chave nova, PT reaproveitado": 42
+ },
+ "prefab:resource/matrix/11995ed2dbb9e9c0.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 13,
+  "textos novos": 2
+ },
+ "prefab:resource/matrix/17ca1158c48648c1.uab": {
+  "linhas removidas": 12,
+  "chave nova, PT reaproveitado": 20,
+  "textos novos": 6
+ },
+ "prefab:resource/matrix/1ee5539486cb7ec9.uab": {
+  "linhas removidas": 6,
+  "chave nova, PT reaproveitado": 7,
+  "textos novos": 3
+ },
+ "prefab:resource/matrix/2214ae8637f5462f.uab": {
+  "linhas removidas": 37,
+  "chave nova, PT reaproveitado": 38,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7544670709366352343",
+    "m_Text",
+    "Unobtained",
+    "99999"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/1f012bed557c00cd.uab": {
+  "linhas removidas": 20,
+  "chave nova, PT reaproveitado": 14,
+  "textos novos": 2
+ },
+ "prefab:resource/matrix/22df4e5fddd847e8.uab": {
+  "linhas removidas": 4,
+  "chave nova, PT reaproveitado": 4
+ },
+ "prefab:resource/matrix/22b876dd048f2165.uab": {
+  "linhas removidas": 111,
+  "chave nova, PT reaproveitado": 110,
+  "textos novos": 10
+ },
+ "prefab:resource/matrix/258079da4865e8f4.uab": {
+  "linhas removidas": 3,
+  "chave nova, PT reaproveitado": 3
+ },
+ "prefab:resource/matrix/25525c0149837af9.uab": {
+  "linhas removidas": 60,
+  "chave nova, PT reaproveitado": 61,
+  "textos novos": 2,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "3696174569374490949",
+    "m_Text",
+    "Claimed",
+    "Refresh"
+   ],
+   [
+    "5317275711784609810",
+    "m_Text",
+    "Go",
+    "/Cost"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/247e9e3345c8ccaf.uab": {
+  "linhas removidas": 34,
+  "chave nova, PT reaproveitado": 34,
+  "textos novos": 2
+ },
+ "prefab:resource/matrix/262fb11bf8101636.uab": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "478744096828003929",
+    "m_Text",
+    "OD Phase",
+    "OD阶段"
+   ],
+   [
+    "8591507686193018808",
+    "m_Text",
+    "Boss Name",
+    "BOSS名字"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/25703561c8526f13.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "370583558044893898",
+    "m_Text",
+    "Pause",
+    "Paused"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/25d3034decd9ac48.uab": {
+  "linhas removidas": 19,
+  "chave nova, PT reaproveitado": 25,
+  "textos novos": 9,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "-2192929307092140034",
+    "m_Text",
+    "Cost",
+    "Consume"
+   ],
+   [
+    "991759618098191722",
+    "m_Text",
+    "Shout",
+    "Announcement"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/262221faabf85655.uab": {
+  "linhas removidas": 53,
+  "chave nova, PT reaproveitado": 47,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-7867231987440673794",
+    "m_Text",
+    "ブラック★ロックシューター\nBlack Rock Shooter",
+    "Black Rock Shooter"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/2777fdfd5ee8feb8.uab": {
+  "EN mudou": 18,
+  "exemplos": [
+   [
+    "-9118782581333809920",
+    "m_Text",
+    "Claim <color=#ed691a>100</color> BC",
+    "领 取 <color=#ed691a>100</color> 黑 卡"
+   ],
+   [
+    "-8995551804294886601",
+    "m_Text",
+    "Purchase <color=#ed691a>30</color> RC",
+    "<color=#ed691a>30</color>虹卡    前往购买"
+   ],
+   [
+    "-8898699088760071941",
+    "m_Text",
+    "Missed sign-ins this month:",
+    "本月漏卡次数："
+   ]
+  ]
+ },
+ "prefab:resource/matrix/2a719f43aac692f4.uab": {
+  "EN mudou": 8,
+  "exemplos": [
+   [
+    "-9056743639212463154",
+    "m_Text",
+    "Round 1",
+    "第一轮"
+   ],
+   [
+    "-6620368995593875083",
+    "m_Text",
+    "Login 7 Days & Get Rewards",
+    "7 天 登 录 领 取 奖 励"
+   ],
+   [
+    "-4478107639795868005",
+    "m_Text",
+    "Round 1",
+    "第一轮"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/28ec9dd82e799d34.uab": {
+  "linhas removidas": 1,
+  "chave nova, PT reaproveitado": 1
+ },
+ "prefab:resource/matrix/2c2ac201693da316.uab": {
+  "linhas removidas": 14,
+  "textos novos": 6,
+  "chave nova, PT reaproveitado": 11,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7830037224421759356",
+    "m_Text",
+    "out of ranking",
+    "Out of the ranking"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/2e308c74a0bccc2a.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "4899764195287204097",
+    "m_Text",
+    "Prediction is over",
+    "Continue"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/2eb1daedb0a19cfd.uab": {
+  "linhas removidas": 56,
+  "chave nova, PT reaproveitado": 55,
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/338a8d1242e8cc09.uab": {
+  "linhas removidas": 9
+ },
+ "prefab:resource/matrix/322b0d5bc5d8fd5c.uab": {
+  "linhas removidas": 17,
+  "chave nova, PT reaproveitado": 17
+ },
+ "prefab:resource/matrix/33422604b61bedbb.uab": {
+  "linhas removidas": 48,
+  "chave nova, PT reaproveitado": 62,
+  "textos novos": 22
+ },
+ "prefab:resource/matrix/26016024de050113.uab": {
+  "linhas removidas": 6,
+  "chave nova, PT reaproveitado": 6
+ },
+ "prefab:resource/matrix/36561764d97b8b4a.uab": {
+  "textos novos": 4
+ },
+ "prefab:resource/matrix/38360db76fb61684.uab": {
+  "linhas removidas": 69,
+  "chave nova, PT reaproveitado": 66,
+  "EN mudou": 2,
+  "textos novos": 2,
+  "exemplos": [
+   [
+    "-419635657702217669",
+    "m_Text",
+    "Group Throw",
+    "Mass Deliver"
+   ],
+   [
+    "4964302019431512786",
+    "m_Text",
+    "Group Throw",
+    "Mass Deliver"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/3de425e424848253.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 18,
+  "textos novos": 6
+ },
+ "prefab:resource/matrix/3ec56268549992a6.uab": {
+  "linhas removidas": 30,
+  "chave nova, PT reaproveitado": 35,
+  "textos novos": 4
+ },
+ "prefab:resource/matrix/3ec6b2be42a2408b.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/3f47ec3583f5c95e.uab": {
+  "linhas removidas": 30,
+  "EN mudou": 3,
+  "chave nova, PT reaproveitado": 27,
+  "textos novos": 17,
+  "exemplos": [
+   [
+    "-8939760508140459688",
+    "m_Text",
+    "Level 1",
+    "1"
+   ],
+   [
+    "-1208717674575672577",
+    "m_Text",
+    "Level 1",
+    "1"
+   ],
+   [
+    "8369780397587217910",
+    "m_Text",
+    "Level 1",
+    "1"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/3fe5cd74657119b9.uab": {
+  "textos novos": 1,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "8115013487310296624",
+    "m_Text",
+    "Currently Recommended for:",
+    "Currently Recommended for: "
+   ]
+  ]
+ },
+ "prefab:resource/matrix/451d82a01b818f7b.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/43f783759bc53df5.uab": {
+  "linhas removidas": 3,
+  "chave nova, PT reaproveitado": 3
+ },
+ "prefab:resource/matrix/42e5986cc27798e3.uab": {
+  "linhas removidas": 2
+ },
+ "prefab:resource/matrix/4309e9cb2d390ccb.uab": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "7720825596570235082",
+    "m_Text",
+    "Omniframes Owned",
+    "拥有的泛用机体"
+   ],
+   [
+    "7952714263607866776",
+    "m_Text",
+    "Omniframe",
+    "泛用机体"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/465b83b26c260aa1.uab": {
+  "linhas removidas": 11,
+  "chave nova, PT reaproveitado": 11
+ },
+ "prefab:resource/matrix/49081c7b2f8b9255.uab": {
+  "linhas removidas": 11,
+  "chave nova, PT reaproveitado": 11
+ },
+ "prefab:resource/matrix/488f60d39a853048.uab": {
+  "linhas removidas": 3,
+  "chave nova, PT reaproveitado": 3
+ },
+ "prefab:resource/matrix/45d054354c9b047a.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 14
+ },
+ "prefab:resource/matrix/4d2cea8a56f2fdf7.uab": {
+  "linhas removidas": 29
+ },
+ "prefab:resource/matrix/4ab6a5c6270dcc13.uab": {
+  "linhas removidas": 70,
+  "chave nova, PT reaproveitado": 50,
+  "textos novos": 10,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "-3731818966731626914",
+    "m_Text",
+    "Configuration Text",
+    "To confront the formidable enemy is"
+   ],
+   [
+    "1129334717327233822",
+    "m_Text",
+    "Text",
+    "Placeholder_剩余3天"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/4b19af2298591b5f.uab": {
+  "textos novos": 20
+ },
+ "prefab:resource/matrix/4d2499d3fc391ae6.uab": {
+  "linhas removidas": 35,
+  "textos novos": 1,
+  "chave nova, PT reaproveitado": 32,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7195187790238665545",
+    "m_Text",
+    "Chapter 3 Main Story resources. Download to experience",
+    "All Main Story Chapter Content"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/4efb5b48e8de2d45.uab": {
+  "linhas removidas": 36
+ },
+ "prefab:resource/matrix/4ef03718a32c2c51.uab": {
+  "linhas removidas": 12,
+  "chave nova, PT reaproveitado": 12
+ },
+ "prefab:resource/matrix/4a0d32ad76eaba0c.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 14
+ },
+ "prefab:resource/matrix/4a0dce10addd62a7.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-2428644561780739185",
+    "m_Text",
+    "Search All Songs",
+    "Search All Tracks"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/4f920a618906211d.uab": {
+  "linhas removidas": 23,
+  "chave nova, PT reaproveitado": 23
+ },
+ "prefab:resource/matrix/4fef3bd7ba3545b0.uab": {
+  "linhas removidas": 71,
+  "chave nova, PT reaproveitado": 68,
+  "textos novos": 12,
+  "EN mudou": 7,
+  "exemplos": [
+   [
+    "-5713447418215984679",
+    "m_Text",
+    "per hour",
+    " per hour"
+   ],
+   [
+    "-2962907242188037804",
+    "m_Text",
+    "Select a material",
+    "Please select a Rough Material."
+   ],
+   [
+    "-2150510182144233607",
+    "m_Text",
+    "Stage Buff",
+    "1111"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/5135acfffb243f5b.uab": {
+  "linhas removidas": 95,
+  "chave nova, PT reaproveitado": 107,
+  "textos novos": 39
+ },
+ "prefab:resource/matrix/50b678157e250183.uab": {
+  "linhas removidas": 7,
+  "chave nova, PT reaproveitado": 7
+ },
+ "prefab:resource/matrix/54db5263605566c3.uab": {
+  "linhas removidas": 96,
+  "chave nova, PT reaproveitado": 103,
+  "textos novos": 14,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-5105569537360903012",
+    "m_Text",
+    "Switch Set",
+    "(~)"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/5d3345aa8f56bad7.uab": {
+  "linhas removidas": 3
+ },
+ "prefab:resource/matrix/5d525abfdbd9aea7.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/5da476e268e307dd.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/5f3367ec3d9407d0.uab": {
+  "linhas removidas": 152,
+  "chave nova, PT reaproveitado": 120,
+  "textos novos": 29,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "-6110875187231365656",
+    "m_Text",
+    "Supply Shop",
+    "Beginner"
+   ],
+   [
+    "-1114838913426180881",
+    "m_Text",
+    "Extreme Calculation",
+    "Novice"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/63b462c8c9953d96.uab": {
+  "linhas removidas": 2,
+  "chave nova, PT reaproveitado": 2,
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/6355db60b09aa424.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/6507eeebbb1c6d5f.uab": {
+  "linhas removidas": 18,
+  "chave nova, PT reaproveitado": 17,
+  "EN mudou": 3,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-6724073079507393131",
+    "m_Text",
+    "Hypertune Crystal β",
+    "Item Name"
+   ],
+   [
+    "-2821240048150064661",
+    "m_Text",
+    "Cleanse 99 Blocks to unlock",
+    "Unlock Requirements"
+   ],
+   [
+    "-1101412010646019228",
+    "m_Text",
+    "Remaining Time: 30 Days",
+    "Time left: -- Days"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/65bfd52a8cf73ea8.uab": {
+  "linhas removidas": 17,
+  "chave nova, PT reaproveitado": 53
+ },
+ "prefab:resource/matrix/684846adb8336f85.uab": {
+  "linhas removidas": 10,
+  "chave nova, PT reaproveitado": 11,
+  "textos novos": 2
+ },
+ "prefab:resource/matrix/68f1fdf367a8242a.uab": {
+  "linhas removidas": 45,
+  "chave nova, PT reaproveitado": 24,
+  "textos novos": 20
+ },
+ "prefab:resource/matrix/6e468ac56201456c.uab": {
+  "linhas removidas": 10,
+  "chave nova, PT reaproveitado": 6
+ },
+ "prefab:resource/matrix/6dd068bfdde7f28c.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/724c077af17252e4.uab": {
+  "linhas removidas": 6
+ },
+ "prefab:resource/matrix/711bbe377fec1629.uab": {
+  "linhas removidas": 25
+ },
+ "prefab:resource/matrix/748eb5ccd7bdd768.uab": {
+  "linhas removidas": 16,
+  "chave nova, PT reaproveitado": 16
+ },
+ "prefab:resource/matrix/73a74c9059eeb275.uab": {
+  "linhas removidas": 27,
+  "textos novos": 33,
+  "chave nova, PT reaproveitado": 9,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7000237569314670508",
+    "m_Text",
+    "Prediction Result",
+    "Match Rewards"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/701fb4e5154b5eaa.uab": {
+  "linhas removidas": 23,
+  "chave nova, PT reaproveitado": 22,
+  "textos novos": 2,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-8048968235043326047",
+    "m_Text",
+    "Please select while in <color=#ff9540>Third-Person Mode</color> and with <color=#ff9540>your character visible</color>.",
+    "Default"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/75c488c3939207d8.uab": {
+  "linhas removidas": 13,
+  "chave nova, PT reaproveitado": 11,
+  "textos novos": 2,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "2515622301432686661",
+    "m_Text",
+    "No Assistant",
+    "Select Chief Assistant"
+   ],
+   [
+    "3127048347855575579",
+    "m_Text",
+    "No Assistant",
+    "Select Assistant"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/752539b5b5c5d3da.uab": {
+  "linhas removidas": 2,
+  "chave nova, PT reaproveitado": 2
+ },
+ "prefab:resource/matrix/775403a1454acefd.uab": {
+  "linhas removidas": 7,
+  "chave nova, PT reaproveitado": 7
+ },
+ "prefab:resource/matrix/7a6a7aa6f71250ae.uab": {
+  "linhas removidas": 24,
+  "chave nova, PT reaproveitado": 23,
+  "EN mudou": 1,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-6867496479718214306",
+    "m_Text",
+    "Deputy Leader",
+    "Leader"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/7c02f2f006d0f829.uab": {
+  "linhas removidas": 4,
+  "chave nova, PT reaproveitado": 4
+ },
+ "prefab:resource/matrix/825ed38c271a1c9d.uab": {
+  "linhas removidas": 98
+ },
+ "prefab:resource/matrix/7df014590269684b.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 14,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-6456353627070202097",
+    "m_Text",
+    "You can choose to <color=#5968fd>swipe the screen or tap buttons to steer, or use WASD on PC.</color> 2. After rescuing enough Pixel Beans, exit through the Circuit Beacon!",
+    "1. <color=#5968fd>Swipe the screen or tap buttons to steer, or use WASD on PC.</color>\n2. After collecting enough Pixel Beans, exit through the Circuit Beacon!"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/80597f420662d84b.uab": {
+  "linhas removidas": 11,
+  "chave nova, PT reaproveitado": 10,
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/855085a5a29190fa.uab": {
+  "linhas removidas": 21,
+  "chave nova, PT reaproveitado": 21
+ },
+ "prefab:resource/matrix/86961e2a1546468a.uab": {
+  "linhas removidas": 1,
+  "chave nova, PT reaproveitado": 1
+ },
+ "prefab:resource/matrix/834851f40479c2da.uab": {
+  "linhas removidas": 47,
+  "chave nova, PT reaproveitado": 47,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "3965519645792614802",
+    "m_Text",
+    "Purchase Top-Secret File to claim",
+    "[Top-Secret Intel] Upgrade Reward"
+   ],
+   [
+    "5869456730224434484",
+    "m_Text",
+    "[Top-Secret Intel] Upgrade Reward",
+    "Purchase Top-Secret File to claim"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/89d4a65ad084d56b.uab": {
+  "linhas removidas": 5,
+  "chave nova, PT reaproveitado": 5
+ },
+ "prefab:resource/matrix/88afb4e0be170f7e.uab": {
+  "linhas removidas": 23,
+  "textos novos": 2,
+  "chave nova, PT reaproveitado": 22,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "-6707159176026965929",
+    "m_Text",
+    "Shop Operation Bill",
+    "Building Operation Bill"
+   ],
+   [
+    "1864700413300128125",
+    "m_Text",
+    "Total Restaurant Income",
+    "Building Total Revenue"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/915a8159bbd0efd5.uab": {
+  "linhas removidas": 47,
+  "chave nova, PT reaproveitado": 42,
+  "textos novos": 1,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7290923154492509714",
+    "m_Text",
+    "Share to",
+    "MODE:HD"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/91ce1d1c9c057715.uab": {
+  "textos novos": 3
+ },
+ "prefab:resource/matrix/97d3f59bdbd89a6e.uab": {
+  "linhas removidas": 29
+ },
+ "prefab:resource/matrix/956e1b374c9d229c.uab": {
+  "linhas removidas": 40,
+  "textos novos": 29,
+  "chave nova, PT reaproveitado": 31,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-6060794580099571276",
+    "m_Text",
+    "Match livestream at 20:00",
+    "Each race will be livestreamed at 20:00 (UTC) on its scheduled day."
+   ]
+  ]
+ },
+ "prefab:resource/matrix/950bba358f269354.uab": {
+  "linhas removidas": 4,
+  "chave nova, PT reaproveitado": 4,
+  "textos novos": 2
+ },
+ "prefab:resource/matrix/9a38a11c66b11262.uab": {
+  "linhas removidas": 2,
+  "chave nova, PT reaproveitado": 2
+ },
+ "prefab:resource/matrix/9a93c0a5521a4f96.uab": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "2517292383891795752",
+    "m_Text",
+    "Refreshes Tomorrow",
+    "Resets Tomorrow"
+   ],
+   [
+    "5161332769837389770",
+    "m_Text",
+    "Completed",
+    "Resets Tomorrow"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/99bc6cb03242e526.uab": {
+  "linhas removidas": 1,
+  "chave nova, PT reaproveitado": 1,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7875543304274776626",
+    "m_Text",
+    "2 rows at max\n2 rows at max",
+    "2 rows at max 2 rows at max at max 2 rows at max"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/9b432ef54b69a485.uab": {
+  "linhas removidas": 44,
+  "chave nova, PT reaproveitado": 46,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "-6748123312485479876",
+    "m_Text",
+    "Edit",
+    "MODE:HD"
+   ],
+   [
+    "-2806593221348388270",
+    "m_Text",
+    "Character",
+    "(~)"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/94eab88f7d8a4ee3.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/9a1f5455bf0ab719.uab": {
+  "linhas removidas": 29,
+  "chave nova, PT reaproveitado": 29,
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/98814a3dc22e363a.uab": {
+  "linhas removidas": 11,
+  "textos novos": 5,
+  "chave nova, PT reaproveitado": 7,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "1071196561058968355",
+    "m_Text",
+    "Remaining Time: <color=#fafb92>3 Days</color>",
+    "Time Left: 3 Days"
+   ],
+   [
+    "6987477720183732479",
+    "m_Text",
+    "Close in 2 days",
+    "Prediction Options:"
+   ],
+   [
+    "8446471809609690509",
+    "m_Text",
+    "Predict This Match",
+    "To Voting"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/9c6911dd29cab7f8.uab": {
+  "linhas removidas": 26,
+  "chave nova, PT reaproveitado": 21,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "-1027691530000853215",
+    "m_Text",
+    "Fu Shen",
+    "Margaret"
+   ],
+   [
+    "-255776441719544745",
+    "m_Text",
+    "Falling Star: Powered",
+    "Margaret"
+   ],
+   [
+    "148814067132622514",
+    "m_Text",
+    "Ezette",
+    "Margaret"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/9a62e524ac2e2861.uab": {
+  "linhas removidas": 58,
+  "textos novos": 13,
+  "chave nova, PT reaproveitado": 57,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "-2777804499584487292",
+    "m_Text",
+    "Reset at 07:00 daily",
+    "Reset at 05:00 (UTC) daily"
+   ],
+   [
+    "-705727507294045805",
+    "m_Text",
+    "Daily Mission",
+    "Claim"
+   ],
+   [
+    "4740785321526509910",
+    "m_Text",
+    "Current Zone Yield:",
+    "Current Zone Income:"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/9e6acc585133fd79.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "4309882705607245016",
+    "m_Text",
+    "Tutorial Mode",
+    "Challenge Mode"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/a01f0ae6b4610131.uab": {
+  "linhas removidas": 41,
+  "EN mudou": 1,
+  "chave nova, PT reaproveitado": 40,
+  "textos novos": 3,
+  "exemplos": [
+   [
+    "-8432911376567891855",
+    "m_Text",
+    "Swap Team",
+    "Battle Squad 1"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/9f853ad9844064f3.uab": {
+  "linhas removidas": 2,
+  "chave nova, PT reaproveitado": 2
+ },
+ "prefab:resource/matrix/a0f5626273dbdb08.uab": {
+  "linhas removidas": 53
+ },
+ "prefab:resource/matrix/a11483741113c4cc.uab": {
+  "linhas removidas": 8,
+  "chave nova, PT reaproveitado": 6,
+  "textos novos": 5
+ },
+ "prefab:resource/matrix/a3921792e8af8b0b.uab": {
+  "linhas removidas": 13,
+  "chave nova, PT reaproveitado": 13,
+  "textos novos": 2,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "-3123881704921418337",
+    "m_Text",
+    "Discard",
+    "99"
+   ],
+   [
+    "-2708518380519482653",
+    "m_Text",
+    "Basic Attack",
+    "奖励名称占位文本"
+   ],
+   [
+    "5967434748333659061",
+    "m_Text",
+    "Skill Description",
+    "Sell"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/a7946df4264e0e2d.uab": {
+  "linhas removidas": 2,
+  "chave nova, PT reaproveitado": 1,
+  "EN mudou": 1,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "5903974159759964688",
+    "m_Text",
+    "Owned",
+    "Good Deal"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/a7a5469822bec514.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 14
+ },
+ "prefab:resource/matrix/a22f36e95058d8f2.uab": {
+  "linhas removidas": 37,
+  "chave nova, PT reaproveitado": 37,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-6774303089076092789",
+    "m_Text",
+    "Team Name Placeholder Text",
+    "Team Preset"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/a6f915c9f71cf96b.uab": {
+  "linhas removidas": 4,
+  "chave nova, PT reaproveitado": 4
+ },
+ "prefab:resource/matrix/ac5994befe284beb.uab": {
+  "linhas removidas": 12,
+  "chave nova, PT reaproveitado": 12,
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/ab9daa88d88eda36.uab": {
+  "linhas removidas": 2,
+  "chave nova, PT reaproveitado": 2
+ },
+ "prefab:resource/matrix/b0300ced7521181f.uab": {
+  "linhas removidas": 6,
+  "chave nova, PT reaproveitado": 6,
+  "textos novos": 4
+ },
+ "prefab:resource/matrix/b04053f2934a4b74.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 13,
+  "textos novos": 1,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "5319863424851416016",
+    "m_Text",
+    "Nebula Promenade",
+    "Sidereal Slumber"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/b157afc35f2715e7.uab": {
+  "linhas removidas": 99,
+  "chave nova, PT reaproveitado": 99,
+  "textos novos": 9
+ },
+ "prefab:resource/matrix/b2ffd3c02cb8f1f3.uab": {
+  "linhas removidas": 8,
+  "textos novos": 6,
+  "chave nova, PT reaproveitado": 8
+ },
+ "prefab:resource/matrix/b255b49836a4f35a.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "3831103573645995169",
+    "m_Text",
+    "Omniframe",
+    "Omni Character"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/b6cb6bf0bfe6d81d.uab": {
+  "EN mudou": 18,
+  "exemplos": [
+   [
+    "-9109683005367838085",
+    "m_Text",
+    "Missed sign-ins this month:",
+    "本月漏卡次数："
+   ],
+   [
+    "-8939812478600521687",
+    "m_Text",
+    "Monthly Pass Days Left: ",
+    "月卡剩余天数："
+   ],
+   [
+    "-8481772508903922077",
+    "m_Text",
+    "Purchase <color=#ed691a>30</color> RC",
+    "<color=#ed691a>30</color>虹卡    前往购买"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/bc85a58c4aa91437.uab": {
+  "linhas removidas": 19,
+  "chave nova, PT reaproveitado": 15,
+  "EN mudou": 3,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-5449621082742792339",
+    "m_Text",
+    "Event Title 1",
+    "Placeholder_活动标题1"
+   ],
+   [
+    "-991690736644240265",
+    "m_Text",
+    "Thunderbolt Manual",
+    "Placeholder_疾雷手册"
+   ],
+   [
+    "6018289576355717513",
+    "m_Text",
+    "Sub Heading",
+    "Placeholder_副标题"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/bf705cb786567b85.uab": {
+  "linhas removidas": 7,
+  "chave nova, PT reaproveitado": 7
+ },
+ "prefab:resource/matrix/c42ab9be1c65b619.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 14
+ },
+ "prefab:resource/matrix/c7beccfef12b3332.uab": {
+  "linhas removidas": 7,
+  "textos novos": 3,
+  "chave nova, PT reaproveitado": 4,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "2648501876129236782",
+    "m_Text",
+    "Lucia: Crimson Weave",
+    "<color=#999999>Lucia: </color>Pyroath"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/ce691d9dd7e6d2d5.uab": {
+  "linhas removidas": 27
+ },
+ "prefab:resource/matrix/c97a8664bf690f24.uab": {
+  "linhas removidas": 23,
+  "chave nova, PT reaproveitado": 23
+ },
+ "prefab:resource/matrix/cac2c6c0784034fe.uab": {
+  "EN mudou": 21,
+  "exemplos": [
+   [
+    "-8443812493040501509",
+    "m_Text",
+    "Converted to Shards",
+    "<size=19>Converted to Shards</size>"
+   ],
+   [
+    "-8013600630040399009",
+    "m_Text",
+    "Converted to Shards",
+    "<size=19>Converted to Shards</size>"
+   ],
+   [
+    "-6657977239292803109",
+    "m_Text",
+    "Converted to Shards",
+    "<size=19>Converted to Shards</size>"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/d03d155d7a8cd6e7.uab": {
+  "linhas removidas": 12,
+  "chave nova, PT reaproveitado": 11,
+  "EN mudou": 1,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-7637288865158076531",
+    "m_Text",
+    "1st Layer",
+    "Core Layer"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/caf7e93625fef6c3.uab": {
+  "linhas removidas": 20,
+  "chave nova, PT reaproveitado": 15,
+  "textos novos": 5,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "4559118407145845875",
+    "m_Text",
+    "Rescue 10 Code Blocks",
+    "Recycled Pixel Bean xxx"
+   ],
+   [
+    "5966096304970622247",
+    "m_Text",
+    "Work Statistics",
+    "Game Log"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/cd57edbf60441399.uab": {
+  "textos novos": 4
+ },
+ "prefab:resource/matrix/d2b293da4ace538d.uab": {
+  "linhas removidas": 5,
+  "chave nova, PT reaproveitado": 5
+ },
+ "prefab:resource/matrix/d3db00470ec313eb.uab": {
+  "linhas removidas": 6,
+  "chave nova, PT reaproveitado": 6,
+  "EN mudou": 4,
+  "exemplos": [
+   [
+    "-538199722016515331",
+    "m_Text",
+    "New",
+    "(Home)"
+   ],
+   [
+    "1134666392843364105",
+    "m_Text",
+    "Frame",
+    "Character"
+   ],
+   [
+    "1211740790967655897",
+    "m_Text",
+    "Frame Name Placeholder",
+    "占位文本角色名"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/ce71a86a844a1873.uab": {
+  "linhas removidas": 134,
+  "chave nova, PT reaproveitado": 116,
+  "textos novos": 8,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-2203304979148984106",
+    "m_Text",
+    "[Her Merciful Gaze]",
+    "Placeholder_意识觉醒真礼包"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/d1e0944a1db05435.uab": {
+  "linhas removidas": 20,
+  "chave nova, PT reaproveitado": 20
+ },
+ "prefab:resource/matrix/d3486deeee2e3ea5.uab": {
+  "linhas removidas": 15,
+  "chave nova, PT reaproveitado": 14,
+  "EN mudou": 1,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-6183674558815047139",
+    "m_Text",
+    "Ends in:",
+    "Ends in："
+   ]
+  ]
+ },
+ "prefab:resource/matrix/d6bfcabd32e9a5b3.uab": {
+  "linhas removidas": 53,
+  "chave nova, PT reaproveitado": 51,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "6677716354354539971",
+    "m_Text",
+    "CHARACTER  INFO",
+    "ROLE INFORMATION"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/d5679275422816f7.uab": {
+  "EN mudou": 4,
+  "exemplos": [
+   [
+    "-3690640207649513230",
+    "m_Text",
+    "我又作为违背信条的被回到了<phonetic=指挥官10086>魔女</phonetic>回到里，<ud>雪原感染体</ud> ...<u>感染体</u>。最终，<s=FF0000>作为违背信条线</s>",
+    "I returned here once more, brought back by the <phonetic=Commandant10086>witch</phonetic> as one who betrayed her creed, back to Lee, <ud>Snowfields Corrupted</ud> ...<u>Corrupted</u>. In the end, <s=FF0000>as the creed-betrayal line</s>"
+   ],
+   [
+    "-191516163485882423",
+    "m_Text",
+    "我又作为违背信条的被回到了<phonetic=指挥官10086>魔女</phonetic>回到里，<ud>雪原感染体</ud> ...<u>感染体</u>。最终，<s=FF0000>作为违背信条线</s>",
+    "I returned here once more, brought back by the <phonetic=Commandant10086>witch</phonetic> as one who betrayed her creed, back to Lee, <ud>Snowfields Corrupted</ud> ...<u>Corrupted</u>. In the end, <s=FF0000>as the creed-betrayal line</s>"
+   ],
+   [
+    "925231017177913626",
+    "m_Text",
+    "人的眼不过是精妙的机器，<phonetic=Oh!>魔女</phonetic>向我们展示了无限有机体的存在。<ud>雪原感染体</ud> ...<u>感染体</u>。最终，<s=FF0000>作为违背信条线</s>hghghgg向我们展示了无限有机体的存在向我们展示了无限有机体的存在向我们展示了无限有机体的存在向我们展示了无限有机体的存在向我们展示了无限有机体的存在向我们展示了无限有机体的存在向我们展示了无限有机体的存在向我们展示了无限有机体的存在",
+    "The human eye is merely an intricate machine. The <phonetic=Oh!>witch</phonetic> has revealed the existence of countless organisms to us. <ud>Snowfields Corrupted</ud> ...<u>Corrupted</u>. In the end, <s=FF0000>as the creed-betrayal line</s>hghghgg has revealed the existence of countless organisms to us has revealed the existence of countless organisms to us has revealed the existence of countless organisms to us has revealed the existence of countless organisms to us has revealed the existence of countless organisms to us has revealed the existence of countless organisms to us has revealed the existence of countless organisms to us has revealed the existence of countless organisms to us"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/db66124aaf0300ed.uab": {
+  "linhas removidas": 7,
+  "chave nova, PT reaproveitado": 5,
+  "textos novos": 2
+ },
+ "prefab:resource/matrix/d9f5fe3153b9ebfc.uab": {
+  "linhas removidas": 22,
+  "chave nova, PT reaproveitado": 22
+ },
+ "prefab:resource/matrix/dc6aaf65e18f21e7.uab": {
+  "EN mudou": 9,
+  "exemplos": [
+   [
+    "-8082335540007720369",
+    "m_Text",
+    "Obtained",
+    "已 获 得"
+   ],
+   [
+    "-7771315634651932085",
+    "m_Text",
+    "Claim",
+    "领  取"
+   ],
+   [
+    "-3057937394459239563",
+    "m_Text",
+    "Claim",
+    "领  取"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/dc2d1bf2c566a5c0.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/de0b0cdc18039957.uab": {
+  "linhas removidas": 1,
+  "textos novos": 4,
+  "EN mudou": 1,
+  "chave nova, PT reaproveitado": 1,
+  "exemplos": [
+   [
+    "-7783816065574397508",
+    "m_Text",
+    "Prediction is over",
+    "Continue"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/df0132e787996c04.uab": {
+  "linhas removidas": 101,
+  "chave nova, PT reaproveitado": 108,
+  "textos novos": 11
+ },
+ "prefab:resource/matrix/e5a2fd2a4ad5cc98.uab": {
+  "linhas removidas": 5,
+  "textos novos": 2,
+  "chave nova, PT reaproveitado": 5
+ },
+ "prefab:resource/matrix/e14a624456dff8d0.uab": {
+  "linhas removidas": 55,
+  "chave nova, PT reaproveitado": 55,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7271951826022930331",
+    "m_Text",
+    "Effect Filter: All",
+    "Collapse"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/e5eea9262f56beb7.uab": {
+  "linhas removidas": 36,
+  "chave nova, PT reaproveitado": 34,
+  "EN mudou": 2,
+  "textos novos": 3,
+  "exemplos": [
+   [
+    "-7233007173714927467",
+    "m_Text",
+    "Energy",
+    "Attacker"
+   ],
+   [
+    "1225219413257536990",
+    "m_Text",
+    "Corresponding Skill",
+    "Effect Details"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/e5eaea03b0a900e5.uab": {
+  "linhas removidas": 7,
+  "chave nova, PT reaproveitado": 7
+ },
+ "prefab:resource/matrix/e733cb7bea71375a.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 14
+ },
+ "prefab:resource/matrix/e7f84a2dcfbe247f.uab": {
+  "linhas removidas": 35
+ },
+ "prefab:resource/matrix/ea8f6044a95fb2c7.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "5393114475625320756",
+    "m_Text",
+    "A-Rank Omniframe",
+    "A     级     泛     用     角     色"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/eb82f6a40ad37aec.uab": {
+  "linhas removidas": 47
+ },
+ "prefab:resource/matrix/e6a6db5819d94824.uab": {
+  "linhas removidas": 30,
+  "chave nova, PT reaproveitado": 28,
+  "textos novos": 6
+ },
+ "prefab:resource/matrix/f1c1e0847d9e7d24.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/f5f4d59880861167.uab": {
+  "linhas removidas": 93,
+  "chave nova, PT reaproveitado": 99,
+  "textos novos": 5
+ },
+ "prefab:resource/matrix/f9244ceb28f8e24d.uab": {
+  "linhas removidas": 38,
+  "chave nova, PT reaproveitado": 24,
+  "textos novos": 2
+ },
+ "prefab:resource/matrix/f618ff9f10614780.uab": {
+  "linhas removidas": 4,
+  "chave nova, PT reaproveitado": 3
+ },
+ "prefab:resource/matrix/fb84cd3ac6724687.uab": {
+  "textos novos": 1
+ },
+ "prefab:resource/matrix/f7d574da2e69020a.uab": {
+  "linhas removidas": 3
+ },
+ "prefab:resource/matrix/f79a71c62c524049.uab": {
+  "linhas removidas": 10,
+  "chave nova, PT reaproveitado": 10
+ },
+ "prefab:resource/matrix/ff8a124e17b47d41.uab": {
+  "linhas removidas": 36,
+  "chave nova, PT reaproveitado": 36,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7813094251084109416",
+    "m_Text",
+    "Arrival Character Switching Preview",
+    "In Event"
+   ]
+  ]
+ },
+ "prefab:resource/matrix/fff14879bc4d2587.uab": {
+  "linhas removidas": 25,
+  "textos novos": 11,
+  "chave nova, PT reaproveitado": 24,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "-2150830745294283959",
+    "m_Text",
+    "New Scene - Solitary Dream",
+    "Scene Obtained — Homeland"
+   ],
+   [
+    "2140082869131721756",
+    "m_Text",
+    "Add Random",
+    "Use Now"
+   ]
+  ]
  }
 }

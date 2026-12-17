@@ -28,10 +28,7 @@
     "-6338499976256555019": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]}
   },
   "prefab:resource/matrix/5d3345aa8f56bad7.uab": {
-    "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev449.prefab",
-    "-8926731472746612630": {"m_Text": ["Reset", "Redefinir"]},
-    "-288997784788796679": {"m_Text": ["Reset", "Redefinir"]},
-    "2187442718012827893": {"m_Text": ["Reset", "Redefinir"]}
+    "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev449.prefab"
   },
   "prefab:resource/matrix/68b2f6239f02ce0c.uab": {
     "_nome": "assets/product/ui/prefab/uifight/uifighttaskcomponent.prefab",

@@ -435,7 +435,9 @@
     "33000002": {"FashionName": ["Generic - Final [Alternate Coating]", null], "FashionNameVertical": ["Generic - Final [Alternate Coating]", null], "Description": ["Default — Helentine: Lacrimosa", null], "WorldDescription": ["The outfit is modified by Constructs after they reach the [Advanced] awakening phase. Perfectly resembles the characteristics of their M.I.N.D.\\n\\nAlternate Coatings can be equipped after unlocking [Generic - Final] Coating.", null]},
     "33000003": {"FashionName": ["Generic - Final [Alternate Coating]", null], "FashionNameVertical": ["Generic - Final [Alternate Coating]", null], "Description": ["Default — Karenina: Effulgence", null], "WorldDescription": ["The outfit is modified by Constructs after they reach the [Advanced] awakening phase. Perfectly resembles the characteristics of their M.I.N.D.\\n\\nAlternate Coatings can be equipped after unlocking [Generic - Final] Coating.", null]},
     "33000004": {"FashionName": ["Generic - Final [Alternate Coating]", null], "FashionNameVertical": ["Generic - Final [Alternate Coating]", null], "Description": ["Default - Adelyde: Anabasis", null], "WorldDescription": ["The outfit is modified by Constructs after they reach the [Advanced] awakening phase. Perfectly resembles the characteristics of their M.I.N.D.\\n\\nAlternate Coatings can be equipped after unlocking [Generic - Final] Coating.", null]},
-    "33000005": {"FashionName": ["Generic - Final [Alternate Coating]", null], "FashionNameVertical": ["Generic - Final [Alternate Coating]", null], "Description": ["Default — Leia: Fortunaster", null], "WorldDescription": ["The outfit is modified by Constructs after they reach the [Advanced] awakening phase. Perfectly resembles the characteristics of their M.I.N.D.\\n\\nAlternate Coatings can be equipped after unlocking [Generic - Final] Coating.", null]}
+    "33000005": {"FashionName": ["Generic - Final [Alternate Coating]", null], "FashionNameVertical": ["Generic - Final [Alternate Coating]", null], "Description": ["Default — Leia: Fortunaster", null], "WorldDescription": ["The outfit is modified by Constructs after they reach the [Advanced] awakening phase. Perfectly resembles the characteristics of their M.I.N.D.\\n\\nAlternate Coatings can be equipped after unlocking [Generic - Final] Coating.", null]},
+    "33000006": {"FashionName": ["Generic - Final [Alternate Coating]", null], "FashionNameVertical": ["Generic - Final [Alternate Coating]", null], "Description": ["Default — Bianca: Crepuscule", null], "WorldDescription": ["The outfit is modified by Constructs after they reach the [Advanced] awakening phase. Perfectly resembles the characteristics of their M.I.N.D.\\n\\nAlternate Coatings can be equipped after unlocking [Generic - Final] Coating.", null]},
+    "33000007": {"FashionName": ["Generic - Final [Alternate Coating]", null], "FashionNameVertical": ["Generic - Final [Alternate Coating]", null], "Description": ["Default — Chaos", null], "WorldDescription": ["After [Advanced] awakening, the Originator takes on this final form upon gaining full control over the Phylotree and the Punishing Virus.\\n\\nAlternate Coatings can be equipped after unlocking [Generic - Final] Coating.", null]}
   },
   "assets/temp/bytes/share/fashion/fashionsuit.tab.bytes": {
     "1001": {"Name": ["Bespoke: The Godfall Revelation", null], "SuitDescription": ["When gods and demons alike turn a blind eye, the people call for heroes and await the prophesied apocalypse.", null], "SuitTabText": ["Bespoke: The Godfall Revelation", null]},
@@ -482,7 +484,7 @@
     "1034": {"Name": ["Male Outfit", null]},
     "1035": {"Name": ["Mistletoe", null]},
     "1036": {"Name": ["Ephemeral Euphony", null]},
-    "1037": {"Name": ["Stellar Isles Series", null]},
+    "1037": {"Name": ["Starlit Saga", null]},
     "1038": {"Name": ["Unknown 38", null]},
     "1039": {"Name": ["Beating Heart", null]},
     "1040": {"Name": ["Eden Dream", null]},

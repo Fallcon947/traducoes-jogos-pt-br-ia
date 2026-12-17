@@ -927,7 +927,8 @@
     "1071005": {"Name": ["Karenina: Effulgence", null], "NameLast": ["Effulgence", null]},
     "1411003": {"Name": ["Kurumi Tokisaki", null], "NameLast": ["Kurumi Tokisaki", null]},
     "1421003": {"Name": ["Adelyde: Anabasis", null], "NameLast": ["Anabasis", null]},
-    "1431003": {"Name": ["Leia: Fortunaster", null], "NameLast": ["Fortunaster", null]}
+    "1431003": {"Name": ["Leia: Fortunaster", null], "NameLast": ["Fortunaster", null]},
+    "1441003": {"Name": ["Chaos", null], "NameLast": ["Chaos", null]}
   },
   "assets/temp/bytes/share/dormitory/furniture/furnituretype.tab.bytes": {
     "25001": {"MajorName": ["Refit", "Reinstalar"], "MinorName": ["Floor", "Piso"], "CategoryName": ["Floor", "Piso"]},
@@ -1645,7 +1646,12 @@
     "472": {"Description": ["When the total value of the current Dormitory reaches <color=#FF4E4EFF>1200</color> points, Constructs will restore <color=#28CFFFFF>3</color> Stamina and <color=#28CFFFFF>0.5</color> Mood per hour.", null]},
     "473": {"Description": ["When the total value of the current Dormitory reaches <color=#FF4E4EFF>3500</color> points, Constructs will restore <color=#28CFFFFF>4</color> Stamina and <color=#28CFFFFF>1</color> Mood per hour.", null]},
     "474": {"Description": ["When the Beauty and Comfort of the current Dormitory reach <color=#FF4E4EFF>3500</color> points and <color=#FF4E4EFF>2000</color> points respectively, Constructs will restore <color=#28CFFFFF>5</color> Stamina and <color=#28CFFFFF>2</color> Mood per hour.", null]},
-    "475": {"Description": ["When the Beauty and Comfort of the current Dormitory reach <color=#FF4E4EFF>6500</color> points and <color=#FF4E4EFF>3500</color> points respectively, Constructs will restore <color=#28CFFFFF>6</color> Stamina and <color=#28CFFFFF>5</color> Mood per hour.", null]}
+    "475": {"Description": ["When the Beauty and Comfort of the current Dormitory reach <color=#FF4E4EFF>6500</color> points and <color=#FF4E4EFF>3500</color> points respectively, Constructs will restore <color=#28CFFFFF>6</color> Stamina and <color=#28CFFFFF>5</color> Mood per hour.", null]},
+    "476": {"Description": ["When the total value of the current Dormitory is under <color=#FF4E4EFF>1200</color> points, both Constructs' Stamina and Mood will decrease by <color=#28CFFFFF>1</color> point per hour.", null]},
+    "477": {"Description": ["When the total value of the current Dormitory reaches <color=#FF4E4EFF>1200</color> points, Constructs will restore <color=#28CFFFFF>3</color> Stamina and <color=#28CFFFFF>0.5</color> Mood per hour.", null]},
+    "478": {"Description": ["When the total value of the current Dormitory reaches <color=#FF4E4EFF>3500</color> points, Constructs will restore <color=#28CFFFFF>4</color> Stamina and <color=#28CFFFFF>1</color> Mood per hour.", null]},
+    "479": {"Description": ["When the Utility and Comfort of the current Dormitory reach <color=#FF4E4EFF>3500</color> points and <color=#FF4E4EFF>2000</color> points respectively, Constructs will restore <color=#28CFFFFF>5</color> Stamina and <color=#28CFFFFF>2</color> Mood per hour.", null]},
+    "480": {"Description": ["When the Utility and Comfort of the current Dormitory reach <color=#FF4E4EFF>6500</color> points and <color=#FF4E4EFF>3500</color> points respectively, Constructs will restore <color=#28CFFFFF>6</color> Stamina and <color=#28CFFFFF>5</color> Mood per hour.", null]}
   },
   "assets/temp/bytes/share/dormitory/character/dormcharacterreward.tab.bytes": {
     "10000001": {"Description": ["Once obtained, you can add the Corrupted—B5 Pointy to the Dormitory.", null], "WorldDescription": ["Hello, I'm Pointy, the younger sister of the B5 duo. Nice to meet you.", null]},
@@ -2746,7 +2752,16 @@
     "8983361": {"Name": ["Pocket World", null], "Desc": ["So many crazy ideas start right on this workbench. You can build whatever you need here, or maybe... craft a whole new planet?", null]},
     "8983362": {"Name": ["Tales of Captured Light", null], "Desc": ["According to the seller, people aren't just buying old trinkets here. They're taking home a piece of a legendary hero's finest moments.", null]},
     "8983363": {"Name": ["Starsea Echoes", null], "Desc": ["Every song from this speaker traveled across the cold, endless cosmos just to find its way to you.", null]},
-    "8983364": {"Name": ["Fluttering Wings", null], "Desc": ["Rising above the ruins to brave the storm, these fluttering wings carry a butterfly's banner.", null]}
+    "8983364": {"Name": ["Fluttering Wings", null], "Desc": ["Rising above the ruins to brave the storm, these fluttering wings carry a butterfly's banner.", null]},
+    "8983365": {"Name": ["Unknown Pact", null], "Desc": ["Chaos doesn't understand why people use this gesture to cheer each other on. She thinks it over for a moment, then bumps her fist against the picture frame. Mm... is this how it's done?", null]},
+    "8983366": {"Name": ["Diamond Starlight", null], "Desc": ["After so long on the road, there's nothing quite like sinking into a warm, soft bed, safe from the bitter wind and cold night outside.", null]},
+    "8983367": {"Name": ["Pastoral Dreams", null], "Desc": ["A butterfly is free to soar with the wind or rest among the flowers. Wherever life takes you, may you always be free to choose your own path.", null]},
+    "8983368": {"Name": ["Plume of Time", null], "Desc": ["So time does not move in circles, and the present has a voice of its own. The bird perched on the clock brings her one fleeting moment after another, each a glimpse of this world that will never come again.", null]},
+    "8983369": {"Name": ["Butterfly Nightlight", null], "Desc": ["Petals, pebbles, and curious little trinkets lie scattered beneath the lamp, waiting to be examined. Overhead, a butterfly gently turns, as if curiosity itself had taken flight.", null]},
+    "8983370": {"Name": ["Chair of Joy", null], "Desc": ["An elaborately carved chair fit for royalty. Yet the girl seems perfectly happy just rocking back and forth in it, without so much as a smile.", null]},
+    "8983371": {"Name": ["Unfinished Tea Party", null], "Desc": ["She sets out afternoon tea as she has seen humans do. Two cups: one for herself, and one... When will her guest arrive?", null]},
+    "8983372": {"Name": ["Dreamlight", null], "Desc": ["A soft glow shines underfoot, lighting the way for those who keep chasing their dreams.", null]},
+    "8983374": {"Name": ["Midnight Rush", null], "Desc": ["A little car races through the twilight, carrying dreams of tomorrow. Where is it headed? Who knows? That's a worry for another day.", null]}
   },
   "assets/temp/bytes/share/dormitory/furniture/furnitureadditionalattr.tab.bytes": {
     "101": {"Introduce": ["Beauty +15, Comfort +15", null]},
@@ -3822,7 +3837,16 @@
     "8983361": {"Name": ["Table", null]},
     "8983362": {"Name": ["Table", null]},
     "8983363": {"Name": ["Object", null]},
-    "8983364": {"Name": ["Accessory", null]}
+    "8983364": {"Name": ["Accessory", null]},
+    "8983365": {"Name": ["Accessory", null]},
+    "8983366": {"Name": ["Bed", null]},
+    "8983367": {"Name": ["Floor", null]},
+    "8983368": {"Name": ["Accessory", null]},
+    "8983369": {"Name": ["Object", null]},
+    "8983370": {"Name": ["Chair", null]},
+    "8983371": {"Name": ["Table", null]},
+    "8983372": {"Name": ["Object", null]},
+    "8983374": {"Name": ["Object", null]}
   },
   "assets/temp/bytes/share/dormitory/furniture/furnituresuit.tab.bytes": {
     "1": {"SuitName": ["All", null]},
@@ -3915,6 +3939,7 @@
     "88": {"SuitName": ["One Heart, One Hertz", null]},
     "89": {"SuitName": ["Academy Standard", null]},
     "90": {"SuitName": ["Interstellar Wander", null]},
-    "99": {"SuitName": ["Other", null]}
+    "99": {"SuitName": ["Other", null]},
+    "91": {"SuitName": ["A Tomorrow to Come", null]}
   }
 }

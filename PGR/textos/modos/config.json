@@ -35,7 +35,9 @@
     "AccountUnCancellationContent": {"Value": ["You've requested to delete the game account you're currently logging in and it's waiting to be processed. If you continue to log in, the request will be cancelled automatically. Continue?", null]},
     "OnAccountUnCancellationSuccessTip": {"Value": ["Deletion request has been cancelled. You can continue to log in the game with the current account.", null]},
     "HeroOffcialGachaWebsite": {"Value": ["Rewards in each tier change according to the chosen reward", null]},
-    "GooglePlayHintText": {"Value": ["Google Playポイントでアイテムを獲得しました、メールボックスにてお受け取りください。", null]}
+    "GooglePlayHintText": {"Value": ["Google Playポイントでアイテムを獲得しました、メールボックスにてお受け取りください。", null]},
+    "UiLoginSpineStartAnim": {"Value": ["Enable", null]},
+    "UiLoginSpineLoopAnim": {"Value": ["Loop", null]}
   },
   "assets/temp/bytes/share/config/config.tab.bytes": {
     "PlayerInitialName": {"Value": ["Commandant", null]},

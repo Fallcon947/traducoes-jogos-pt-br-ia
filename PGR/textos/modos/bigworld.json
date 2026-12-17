@@ -476,7 +476,21 @@
     "302002": {"Desc": ["Tap Jump to leap briefly into the air. Attacking while airborne grants additional effects. After using the skill \"Swirling Edge,\" tap Basic Attack to trigger an enhanced basic attack.", null]},
     "302003": {"Desc": ["When airborne, tap the Basic Attack button to directly trigger the 3rd hit of the basic attack and launch enemies. Cast the skill \"Swirling Edge\" to swing the sword diagonally forward and release a swordwave. Press and hold the Basic Attack button to directly perform the 5th hit of the basic attack. Press and hold the Dodge button to pull in nearby enemies.", null]},
     "302004": {"Desc": ["Cast basic attacks or skills to accumulate Quench Value. When Quench Value is full, press and hold the Basic Attack button to cast the skill \"Aura Blast\"", null]},
-    "302005": {"Desc": ["Deal DMG to enemies to accumulate Energy. When Energy is full, cast the Signature Move \"Eclipse Daybreak\"", null]}
+    "302005": {"Desc": ["Deal DMG to enemies to accumulate Energy. When Energy is full, cast the Signature Move \"Eclipse Daybreak\"", null]},
+    "701020101": {"Desc": ["Mosasaurus is closing in through the maze's shattered corridors, sweeping up contaminating memetics as it comes.", null]},
+    "701020102": {"Desc": ["Use Phase Exchange to seal openings in the maze and slow the gathering contaminating memetics. Each opening you seal or leave open affects how quickly the memetics pursue you. Escape before they engulf the maze.", null]},
+    "701020109": {"Desc": ["Maintain consciousness sync with the Commandant through the Mind Beacon. When Energy is full, unleash a joint attack.\\nThe attack sends out a powerful shockwave, dealing massive DMG to all enemies on the field.", null]},
+    "701020112": {"Desc": ["Activate the Mind Beacon to have Chaos bind enemies and restrict their movement.", null]},
+    "701020501": {"Desc": ["Strengthen the Mind Beacon's link and let Chaos take over with a powerful assault.", null]},
+    "701020502": {"Desc": ["When an enemy uses a blue-light skill, shoot its weak point to briefly paralyze it.", null]},
+    "701010101": {"Desc": ["When the Overload Gauge is full, tap the Overload Protocol button to enter Overload State. While active, all attacks ignore and interrupt enemies' <color=#D91414>Stance</color> while ATK and Break Power increase. Beacon Momentum Protocol no longer requires precise timing to cast.", null]},
+    "701010201": {"Desc": ["Chain Basic Attacks to break the enemy's poise, then tap Execute to deal massive DMG.", null]},
+    "701010202": {"Desc": ["Use a Red Orb skill to break an enemy's block and greatly reduce their poise.", null]},
+    "701010301": {"Desc": ["Dodge or block just as an enemy attacks to counter immediately.", null]},
+    "701010401": {"Desc": ["Press and hold a Blue Orb to switch to Gun Form, then aim and fire.", null]},
+    "701010501": {"Desc": ["In this state, the enemy blocks incoming attacks. After several blocks, it launches a powerful counterattack.\\nUse [Red Orb Skill - Strike Protocol], [Press and Hold Basic Attack - Beacon Burst], or [Activate Overload Protocol] to interrupt its parry stance.", null]},
+    "701010502": {"Desc": ["In this state, the enemy dodges incoming attacks. After several dodges, it triggers Matrix and launches a powerful counterattack.\\nUse [Blue Orb Skill - Lock-On Protocol], [Press and Hold Basic Attack - Beacon Burst], or [Activate Overload Protocol] to interrupt its dodge state.", null]},
+    "701010503": {"Desc": ["The enemy charges up with Super Armor, then performs 3 powerful attacks marked by yellow flashes.\\nCounter these attacks by [parrying with the Red Orb Skill - Strike Protocol], [pressing and holding Dodge to trigger Glimpse], [pressing and holding Basic Attack - Beacon Burst], or [activating Overload Protocol].", null]}
   },
   "assets/temp/bytes/share/bigworld/common/item/bigworlditem.tab.bytes": {
     "990008": {"Description": ["Gives 30ml of Serum.", "Dá 30ml de Soro."], "Name": ["Fixed Pack", null], "WorldDesc": ["Small Serum bundle for the Commandant's use. Holds a small amount of Serum.", null]},
@@ -1946,7 +1960,12 @@
     "1": {"TypeName": ["Sound Settings", null]},
     "2": {"TypeName": ["Image Settings", null]},
     "3": {"TypeName": ["Other Settings", null]},
-    "4": {"TypeName": ["Input Settings", null]}
+    "4": {"TypeName": ["Input Settings", null]},
+    "5": {"TypeName": ["Stage Info", null]},
+    "6": {"TypeName": ["Sound Settings", null]},
+    "7": {"TypeName": ["Image Settings", null]},
+    "8": {"TypeName": ["Other Settings", null]},
+    "9": {"TypeName": ["Input Settings", null]}
   },
   "assets/temp/bytes/client/bigworld/skygarden/heavyartilleryfire/skygardenheavyartilleryfiretext.tab.bytes": {
     "CountDownTip": {"Content": ["Next wave in <color=#ff0000>{0}</color>s", null]},
@@ -2328,7 +2347,7 @@
     "NoTipToday": {"Value": ["Do not show again today", null]},
     "WordTipExit": {"Value": ["Exit Babylonia?", null]},
     "TipReward": {"Value": ["Reward Details", null]},
-    "RoleFashion": {"Value": ["Construct Coating", null]},
+    "RoleFashion": {"Value": ["Member Coating", null]},
     "RoleHead": {"Value": ["Member Portrait", null]},
     "LanguageSetTips": {"Value": ["This language module is not yet fully implemented in Babylonia. Please wait patiently, Commandant!", null]},
     "Open": {"Value": ["Open", null]},
@@ -2384,7 +2403,8 @@
     "EnvironmentalStoryTryOnDuty": {"Value": ["Put current team On Duty?", null]},
     "EnvironmentalStoryUnDutyTip": {"Value": ["This character is not currently on duty. Go to duty settings?", null]},
     "NewsChangeTip": {"Value": ["Content updated", null]},
-    "DIYDoNotSupportSkipTips": {"Value": ["Cannot proceed during the story. Please try again later.", null]}
+    "DIYDoNotSupportSkipTips": {"Value": ["Cannot proceed during the story. Please try again later.", null]},
+    "RemainReviveCount": {"Value": ["Revives Remaining: {0}", null]}
   },
   "assets/temp/bytes/client/bigworld/mapdata/atlantic_test/scene_atlantic_mapdata.tab.bytes": {
     "0": {"Name": ["Main Grid", null]}

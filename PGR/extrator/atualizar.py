@@ -7,7 +7,8 @@ Uso (antes, reextraia o jogo: python extrator/extrair_textos.py "<jogo>/PGR_Data
 Para cada tabela das cenas, da interface, de traducao/alvos.json ou que já tem textos, e para os prefabs:
   - EN igual: mantém o PT;
   - EN mudou: grava o EN novo com PT null (volta para os lotes; o PT antigo fica em "_antes" da linha);
-  - célula nova que é texto exibido: entra com PT null;
+  - célula nova que é texto exibido: entra com PT null, ou com o PT de uma célula que saiu do mesmo
+    container com o mesmo EN (o jogo trocou só a chave, como o path_id de um prefab reconstruído);
   - célula que sumiu do jogo: sai de textos/.
 Cenas novas vão para o arquivo do capítulo (mapa de extracao/). Depois rode lotes.py e aplicar.py.
 Só lê a pasta do jogo; nunca grava nela.
@@ -102,7 +103,10 @@ def main():
     por_bundle = collections.defaultdict(set)
     for c in quer:
         b = onde.get(c) if (onde.get(c) or '').startswith('document/') else None
-        b = b or (ind['tabelas'].get(c) or [None])[0] or onde.get(c)
+        velho = (ind['tabelas'].get(c) or [None])[0]
+        if velho and not os.path.exists(os.path.join(jogo, PREF + velho)):
+            velho = None            # o jogo removeu o bundle do índice: vale onde a extração achou a tabela
+        b = b or velho or onde.get(c)
         if b:
             por_bundle[b].add(c)
     prefabs = {chave[len(T.PREFAB):]: set(k for k in cont if not k.startswith('_'))
@@ -143,6 +147,15 @@ def main():
                 if info and info[2]:
                     dados['_nome'] = info[2]
             novo = T.destino(chave, cenas)
+        # PT das células que vão sair, pelo EN: o jogo às vezes só troca a chave (path_id do prefab
+        # reconstruído, linha renumerada), e a célula nova com o mesmo EN reaproveita a tradução
+        saem = {}
+        for k, lin in dados.items():
+            if k.startswith('_'):
+                continue
+            for col, v in lin.items():
+                if not col.startswith('_') and v[1] is not None and col not in jogo_linhas.get(k, {}):
+                    saem.setdefault(v[0], v[1])
         for k in [k for k in dados if not k.startswith('_')]:
             if k not in jogo_linhas:
                 del dados[k]; cont['linhas removidas'] += 1
@@ -152,7 +165,9 @@ def main():
                 if col.startswith('_'):
                     lin[col] = en; continue
                 v = lin.get(col)
-                if v is None:
+                if v is None and en in saem:
+                    lin[col] = [en, saem[en]]; cont['chave nova, PT reaproveitado'] += 1
+                elif v is None:
                     lin[col] = [en, None]; cont['textos novos'] += 1
                 elif v[0] != en:
                     if v[1] is not None:

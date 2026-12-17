@@ -637,10 +637,10 @@
     "4304751314971846410": {"m_Text": ["Overclock", "Overclock"]},
     "4468122232209053342": {"m_Text": ["Level", "Nível"]},
     "5139466114393650319": {"m_Text": ["Confirm", "Confirmar"]},
-    "5572313995108680272": {"m_Text": ["Owned", "Possuído"]},
     "5671970307354471213": {"m_Text": ["Estimated Enhancement:", "Aprimoramento estimado:"]},
     "6908970512009681493": {"m_Text": ["The enhancement material you've selected will yield surplus EXP. If you confirm this training, the result level will be higher than your choice of level.", "O material de aprimoramento que você selecionou renderá EXP excedente. Se você confirmar este treinamento, o nível de resultado será superior ao nível de sua escolha."]},
-    "8254327526403071374": {"m_Text": ["Cancel", "Cancelar"]}
+    "8254327526403071374": {"m_Text": ["Cancel", "Cancelar"]},
+    "1101203893225181109": {"m_Text": ["Owned", "Possuído"]}
   },
   "prefab:resource/matrix/2b6f895116cc28a5.uab": {
     "_nome": "assets/product/ui/prefab/uiequip/uiequipresonancequick.prefab",
@@ -1056,9 +1056,10 @@
     "7937932917808013315": {"m_Text": ["Back", "Voltar"]},
     "8018705436240702461": {"m_Text": ["Supply Shop 1", "Loja de suprimentos 1"]},
     "8111622546420863470": {"m_Text": ["Main", "Principal"]},
-    "8115013487310296624": {"m_Text": ["Currently Recommended for:", "Recomendado no momento para:"]},
+    "8115013487310296624": {"_antes": {"m_Text": ["Currently Recommended for:", "Recomendado no momento para:"]}, "m_Text": ["Currently Recommended for: ", null]},
     "8127820885624681682": {"m_Text": ["Phantom Pain Cage", "Jaula da Dor Fantasma"]},
-    "9039386285511899776": {"m_Text": ["Characters Only", "Somente personagens"]}
+    "9039386285511899776": {"m_Text": ["Characters Only", "Somente personagens"]},
+    "-7560632758120978284": {"m_Text": ["No recommended teams available", null]}
   },
   "prefab:resource/matrix/4555b3f7da740c91.uab": {
     "_nome": "assets/product/ui/prefab/uiequip/uiequipawarenessenhancemain.prefab",
@@ -1443,7 +1444,6 @@
     "-1262446756066638902": {"m_Text": ["Cancel", "Cancelar"]},
     "-1154692335642909791": {"m_Text": ["Current Quality", "Qualidade atual"]},
     "-860440011413433205": {"m_Text": ["Confirm", "Confirmar"]},
-    "-713908800176680470": {"m_Text": ["Cost Details", "Detalhes do custo"]},
     "-621948597212889713": {"m_Text": ["Pet Name", "Nome do pet"]},
     "482860710857556180": {"m_Text": ["Skill Name", "Nome da habilidade"]},
     "781455088643890085": {"m_Text": [" (1-12 Characters)", " (1-12 caracteres)"]},
@@ -1478,7 +1478,8 @@
     "8724077746531780677": {"m_Text": ["Evolve Value", "Valor de evolução"]},
     "8744629116884952347": {"m_Text": ["Physical", "Físico"]},
     "8915338306835271300": {"m_Text": ["Overclock Cost", "Custo de Overclock"]},
-    "8929802540670218945": {"m_Text": ["Auto Select", "Seleção automática"]}
+    "8929802540670218945": {"m_Text": ["Auto Select", "Seleção automática"]},
+    "-7730551752879122819": {"m_Text": ["Cost Details", "Detalhes do custo"]}
   },
   "prefab:resource/matrix/8a59d54ab621f4a2.uab": {
     "_nome": "assets/product/ui/prefab/uiequip/uirolestrengthentip.prefab",
@@ -1838,19 +1839,19 @@
   },
   "prefab:resource/matrix/e5eaea03b0a900e5.uab": {
     "_nome": "assets/product/ui/prefab/uiequip/uiequipenhanceprogresspopup.prefab",
-    "-5091727236740911210": {"m_Text": ["Complete", "Concluir"]},
-    "-4537017391766186323": {"m_Text": ["Invalid", "Inválido"]},
-    "-2864568745589301046": {"m_Text": ["Hypertune Pending", "Hipersintonia pendente"]},
     "-1652257258749527103": {"m_Text": ["Stop", "Parar"]},
-    "-1195908283450297478": {"m_Text": ["Complete", "Concluir"]},
-    "-1168100765972879549": {"m_Text": ["Complete", "Concluir"]},
     "695922859880816414": {"m_Text": ["Stop", "Parar"]},
     "1163259630587063506": {"m_Text": ["Tap the empty space to continue", "Toque no espaço vazio para continuar"]},
     "2055392290569661244": {"m_Text": ["Stop", "Parar"]},
-    "5184041783135359584": {"m_Text": ["Hypertuned", "Hipersintonizado"]},
     "5245391570089812100": {"m_Text": ["Resonating... (12/56)", "Ressoando... (12/56)"]},
-    "5597634334978660932": {"m_Text": ["Remaining Materials", "Materiais restantes"]},
-    "8883279463049829916": {"m_Text": ["Completed", "Concluído"]}
+    "8883279463049829916": {"m_Text": ["Completed", "Concluído"]},
+    "-8269042376676823016": {"m_Text": ["Hypertuned", "Hipersintonizado"]},
+    "-6788699283276198245": {"m_Text": ["Complete", "Concluir"]},
+    "-5638096430823222580": {"m_Text": ["Invalid", "Inválido"]},
+    "-2995585261865287920": {"m_Text": ["Complete", "Concluir"]},
+    "-1161531837672051343": {"m_Text": ["Hypertune Pending", "Hipersintonia pendente"]},
+    "3348448186440317354": {"m_Text": ["Remaining Materials", "Materiais restantes"]},
+    "5134017818682853718": {"m_Text": ["Complete", "Concluir"]}
   },
   "prefab:resource/matrix/e5f3f26bf60d6ffb.uab": {
     "_nome": "assets/product/ui/prefab/uibag.prefab",
