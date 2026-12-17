@@ -18,7 +18,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-16 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
 **68,0% traduzido**: 119.500 de 175.742 textos (56.242 pendentes). Arquivos: 219 de 261 completos; faltam 42 (0 🔄 parciais e 42 ⬜ não iniciados).
 
@@ -90,6 +90,7 @@ A cada pacote novo, aplicar pelo launcher e conferir:
   na v0.5.1 e na v0.6 (seção 8 do guia).
 - ⬜ Histórias da v0.7 (aconselhamento e eventos) no jogo, ainda não relatadas.
 - ⬜ v0.8: títulos dos episódios, mapa da história e condições de desbloqueio em PT (e "Ponto de Retorno" na Torre).
+- ⬜ v0.9: tabelas menores no jogo (efeitos de status, loja, gacha, correio, configurações): textos longos que não cabem.
 
 Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem proteção própria (`ssr-stove-shield`).
 
@@ -103,7 +104,7 @@ Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem prote
 - `python ../launcher/release.py pacote czn` e `publicar czn`; commitar `catalogo.json` e `catalogo.sig`.
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v0.8 (dezembro de 2026, build 210, revisão por contexto da parte 1 e textos de apoio da história). Com o launcher v1.5, a versão nova se
+Última vez: ✅ v0.9 (dezembro de 2026, build 210, primeiras tabelas: as iniciadas e as menores que 200 textos). Com o launcher v1.5, a versão nova se
 aplica por cima da anterior, sem restaurar antes.
 
 ---
@@ -261,7 +262,7 @@ arquivo.
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-16; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-17; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 

@@ -206,9 +206,9 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 - Ferramentas da comunidade servem só para leitura e referência; não foram executadas: NineS11942/ChaosZero-Toolkit (MIT, patch KO→ZHT), yporoc/ChaosZeroNightmare-Toolkit-Extra (GPLv3, formato ssra; cópias em `referencias/`) e akioukun/Chaos-Zero-Nightmare-ASSet-Ripper.
 - Não crie backups no projeto: use o git.
 
-## Estado atual (v0.7, build 210)
+## Estado atual (v0.9, build 210)
 
-- Interface (12.677 textos), cenas (15.609) e todas as histórias (77.623 falas) traduzidas: 105.909 textos, 60,3% do jogo. O build 210 não mudou nenhum texto em relação ao 198. Faltam as tabelas (cartas, itens, encontros, títulos e sinopses das etapas da história). Em andamento: a revisão por contexto da história principal (guia, seção 11). As etapas e o mapa por arquivo estão no `ROADMAP.md`.
+- Interface (12.677 textos), cenas (15.609) e todas as histórias (77.623 falas) traduzidas, e 13.591 textos das tabelas (19,5%): 119.500 textos, 68,0% do jogo. O build 210 não mudou nenhum texto em relação ao 198. A parte 1 da história principal foi revisada por contexto na v0.8 (guia, seção 11). Na v0.9 entraram as tabelas iniciadas e todas as menores que 200 textos; faltam as grandes (encontros, cartas, tooltips, cidade, personagens, combatentes, itens) e as de 200 a 400 textos. As etapas e o mapa por arquivo estão no `ROADMAP.md`.
 - Glossário e tom aprovados pelo usuário (seção 12 do guia).
 - Pendências técnicas: TAP TO START (imagem), fonte dos tutoriais sem acentos, legado ainda não confirmado em todas as telas, textos fora do `text.db` e dos `story.db`.
 
