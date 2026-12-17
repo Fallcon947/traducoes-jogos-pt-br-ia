@@ -77,11 +77,12 @@ def original(jogo, path, nossos):
     raise RuntimeError('original indisponível (instalado o traduzido e sem backup do launcher): ' + path)
 
 
-def matrix(jogo):
+def matrix(jogo, nossos=frozenset()):
     """(bundles do jogo, bundles que ele confere por CRC), pelo matrixmanifest (bundle sem extensão em
     <document|resource>/matrix, lista [nomes, ..., crcs, ...]). CRC 0 = não confere. A partir da 7.0.0, um bundle
     com CRC remontado faz o jogo travar em "Initializing game" (log: XBundle Load failed (BadCrc)). Um .uab que não
-    está na lista é sobra de versão antiga (ex.: reposto do backup ao restaurar) e o jogo não o usa."""
+    está na lista é sobra de versão antiga (ex.: reposto do backup ao restaurar) e o jogo não o usa.
+    Com nossos (hashes_nossos), lê o matrixmanifest original: o instalado pela tradução tem os CRCs zerados."""
     import msgpack
     from bundle_pgr import abrir
     todos = set(); r = set()
@@ -93,7 +94,7 @@ def matrix(jogo):
             if '.' in n or n in ('index', 'InPkgIndex'):
                 continue
             try:
-                env = abrir(open(os.path.join(d, n), 'rb').read())
+                env = abrir(original(jogo, PREF + pasta + '/' + n, nossos))
                 obj = dict(env.container.items()).get('assets/temp/matrix/matrixmanifest.bytes')
             except Exception:
                 continue
@@ -359,7 +360,7 @@ def main():
     pb = por_bundle(); rec = recursos()
     for b in rec['bundles']:
         pb.setdefault(b, {})
-    _, crcs = matrix(jogo); esperado = sha1_do_indice(jogo)
+    _, crcs = matrix(jogo, nossos); esperado = sha1_do_indice(jogo)
     tarefas = []
     for rel in sorted(pb):
         m = mont.get(PREF + rel, {}); a = antigos.get(PREF + rel)

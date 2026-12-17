@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**87,1% traduzido**: 788.719 de 905.327 textos (116.608 pendentes). Arquivos: 1213 de 1309 completos; faltam 96 (58 🔄 parciais e 38 ⬜ não iniciados).
+**87,1% traduzido**: 788.719 de 905.398 textos (116.679 pendentes). Arquivos: 1213 de 1309 completos; faltam 96 (58 🔄 parciais e 38 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -53,7 +53,7 @@ Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arq
 | modos | 27,1% | 24.102 / 88.894 | 64.792 | 0 / 41 / 35 | 76 |
 | personagens | 84,2% | 80.430 / 95.551 | 15.121 | 3 / 7 / 0 | 7 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
-| videos | 0,0% | 0 / 172 | 172 | 0 / 0 / 1 | 1 |
+| videos | 0,0% | 0 / 243 | 243 | 0 / 0 / 1 | 1 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -280,18 +280,18 @@ A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e p
 45 cenas, 10.989 textos: o capítulo 45 da história principal (`historia/01 Historia principal/046 45. Let There Be Tomorrow.json`, 31 cenas), o evento `historia/12 Eventos festivos/036 The Sword Within.json` (7 cenas) e 7 cenas sem capítulo no jogo (`historia/Sem capitulo/hg.json` e `zx.json`). As pendências de `historia/` são todas destas cenas.
 
 1. ✅ Gravação no jogo: o `aplicar.py` reescreve a lista de textos da cena (`textos.gravar_drama`); a parte binária aponta para os textos pela posição na lista e fica intacta. Falta só o teste no jogo com o primeiro lote traduzido. **[pouco]**
-2. ⬜ Quem fala: decifrar na parte binária qual texto é o nome de quem fala em cada fala, para preencher `_quem` (gênero e concordância). Até lá, use o contexto da cena (`lotes.py ver`). **[médio]**
+2. ✅ Quem fala: decifrado na parte binária (`textos.quem_drama`, formato no `AGENTS.md`). O `atualizar.py` grava `_quem` e `_tipo` nas cenas: 9.661 falas com quem fala (vazio = narração), 837 falas e escolhas do Comandante (`302`), 357 nomes e 134 letreiros sem informação. **[médio]**
 3. ⬜ Traduzir por lotes (`lotes.py novo <qtd> "historia/01 Historia principal/046"` etc.). A lista tem a mesma fala mais de uma vez (texto simples e com rich text): traduza as duas igual. **[alto]**
 
 ### 11.2 Legendas gravadas nos vídeos (`textos/videos/`)
 
-<!-- etapa: videos/ -->**Progresso:** 0,0% (0 de 172 textos); 172 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+<!-- etapa: videos/ -->**Progresso:** 0,0% (0 de 243 textos); 243 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
 
-Extraídas por `legendas_video.py` (blocos `@SBT` dos `.usm`, trilha em inglês), uma linha por fala, com os tempos: 172 falas de 46 vídeos. Ficaram de fora os 76 vídeos que já têm legenda transcrita em `textos/legendas/` e os 9 do mundo aberto, tocados por outro player (`xuibigworldpreviewvideo`) que não lê nossas legendas.
+Extraídas por `legendas_video.py` (blocos `@SBT` dos `.usm`, trilha em inglês), uma linha por fala, com os tempos: 243 falas de 55 vídeos, 9 deles do mundo aberto (71 falas). Ficaram de fora os 76 vídeos que já têm legenda transcrita em `textos/legendas/`.
 
 1. ✅ Mostrar no jogo: o `aplicar.py` gera um `PGR-PTBR/Legendas/<Id>.tsv` por vídeo com alguma fala traduzida, e o nosso script do player esconde a legenda do vídeo enquanto mostra a nossa (isso também tira o inglês que aparecia junto nos 76 vídeos transcritos). Falta o teste no jogo. **[pouco]**
 2. ⬜ Traduzir por lotes (`lotes.py novo <qtd> videos/`). **[pouco]**
-3. ⬜ Vídeos do mundo aberto: estudar o player `xuibigworldpreviewvideo` para mostrar legendas nele. **[médio]**
+3. 🔄 Vídeos do mundo aberto: os painéis de prévia (`xuibigworldpreviewvideo` e `xuibigworldpreviewfullscreenvideo`, versões nossas em `recursos/`) leem o mesmo `PGR-PTBR/Legendas/<Id>.tsv`; os Ids vêm da `bigworldvideoconfig`. Falta o teste no jogo, que depende de alguma fala traduzida (sem nenhuma, o TSV não é gerado). **[pouco]**
 
 ---
 
@@ -2701,28 +2701,37 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## videos
 
-0,0% traduzido · 172 pendentes · 1 arquivo(s) faltando (0 🔄, 1 ⬜) e 0 ✅ completo(s).
+0,0% traduzido · 243 pendentes · 1 arquivo(s) faltando (0 🔄, 1 ⬜) e 0 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| ⬜ | `videos/legendas.json` | 0,0% | 172 | 172 |
+| ⬜ | `videos/legendas.json` | 0,0% | 243 | 243 |
 
-<details><summary><code>videos/legendas.json</code>: 46 tabela(s) com pendências</summary>
+<details><summary><code>videos/legendas.json</code>: 55 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `Movie50010.usm` | 0,0% | 32 | 32 |
 | ⬜ | `Movie50011.usm` | 0,0% | 22 | 22 |
+| ⬜ | `Movie100210.usm` | 0,0% | 16 | 16 |
+| ⬜ | `Movie100213.usm` | 0,0% | 16 | 16 |
 | ⬜ | `Movie10235.usm` | 0,0% | 16 | 16 |
 | ⬜ | `Movie10236.usm` | 0,0% | 16 | 16 |
 | ⬜ | `Movie10117.usm` | 0,0% | 14 | 14 |
 | ⬜ | `Movie10128.usm` | 0,0% | 10 | 10 |
 | ⬜ | `Movie10239.usm` | 0,0% | 8 | 8 |
+| ⬜ | `Movie100201.usm` | 0,0% | 7 | 7 |
+| ⬜ | `Movie100202.usm` | 0,0% | 7 | 7 |
+| ⬜ | `Movie100204.usm` | 0,0% | 7 | 7 |
+| ⬜ | `Movie100209.usm` | 0,0% | 7 | 7 |
 | ⬜ | `Movie10234.usm` | 0,0% | 7 | 7 |
+| ⬜ | `Movie100001.usm` | 0,0% | 5 | 5 |
+| ⬜ | `Movie100002.usm` | 0,0% | 5 | 5 |
 | ⬜ | `Movie10238.usm` | 0,0% | 4 | 4 |
 | ⬜ | `Movie10240.usm` | 0,0% | 4 | 4 |
 | ⬜ | `Movie10085.usm` | 0,0% | 3 | 3 |
 | ⬜ | `Movie10233.usm` | 0,0% | 2 | 2 |
+| ⬜ | `Movie100003.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10018.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10020.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10056.usm` | 0,0% | 1 | 1 |

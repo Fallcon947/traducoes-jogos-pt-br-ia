@@ -121,7 +121,7 @@ Nada que dependa da máquina fica no código: as pastas dos jogos vêm de argume
   - arquivos binários do jogo (`*.resS`, `*.uab`), incluindo os de `PGR/recursos/`;
   - código de terceiros em `ChaosZeroNightmare/referencias/`.
 
-  Para montar o pacote do PGR, copie de um release os arquivos de `PGR/recursos/` listados em `indice.json` (os `.resS` e o `xuivideoplayer.lua.bytes`).
+  Para montar o pacote do PGR, copie de um release os arquivos de `PGR/recursos/` listados em `indice.json` (os `.resS` e os scripts `.lua.bytes` dos players de vídeo).
 - Não escreva caminhos da sua máquina, nomes ou e-mails em código, documentação ou commits. Os commits deste repositório usam a identidade local configurada nele (`git config user.name` e `user.email`), não a global.
 
 ## Launcher

@@ -354,5 +354,112 @@
     "19": {"_tempo": "169.29-171.33", "Text": ["From this moment on,", null]},
     "20": {"_tempo": "171.83-176.33", "Text": ["every new life buds from her branches,", null]},
     "21": {"_tempo": "176.71-182.58", "Text": ["and every passing soul returns to her roots.", null]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100001.usm": {
+    "_nome": "Babylonia Opening Video",
+    "_ids": "100001",
+    "0": {"_tempo": "10.43-12.07", "Text": ["Gray Raven Commandant.", null]},
+    "1": {"_tempo": "16.37-20.67", "Text": ["Identity verification complete—Gray Raven Commandant.", null]},
+    "2": {"_tempo": "20.97-24.73", "Text": ["Access to military transit station authorized.", null]},
+    "3": {"_tempo": "25.03-29.43", "Text": ["Approaching Section B-2167: Commercial District.", null]},
+    "4": {"_tempo": "29.67-31.63", "Text": ["May your day be productive.", null]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100002.usm": {
+    "_nome": "Lucia: Pyroath Affection Story",
+    "_ids": "100002",
+    "0": {"_tempo": "0.67-1.80", "Text": ["Commandant...", null]},
+    "1": {"_tempo": "30.90-33.70", "Text": ["Commandant, hold on to my hand!", null]},
+    "2": {"_tempo": "36.97-44.10", "Text": ["We might return to the beginning, or the end, or wind up on a completely new path.", null]},
+    "3": {"_tempo": "44.10-49.73", "Text": ["But when we open our eyes again, we'll find each other, won't we?", null]},
+    "4": {"_tempo": "50.00-56.50", "Text": ["No matter how this ends, Commandant, I'll be there, waiting for you.", null]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100003.usm": {
+    "_nome": "Babylonia Opening Story 2",
+    "_ids": "100003",
+    "0": {"_tempo": "13.83-15.40", "Text": ["There you are, Commandant.", null]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100201.usm": {
+    "_nome": "Rosetta Opening Motion Comic 1",
+    "_ids": "100201",
+    "0": {"_tempo": "6.25-9.25", "Text": ["60，80……50.", null]},
+    "1": {"_tempo": "9.25-11.00", "Text": ["Stabilize the frame!", null]},
+    "2": {"_tempo": "36.25-37.75", "Text": ["High-frequency fluctuations in the frame!", null]},
+    "3": {"_tempo": "37.75-39.38", "Text": ["Enable emergency mode!", null]},
+    "4": {"_tempo": "41.50-43.50", "Text": ["You're not a worthy vessel.", null]},
+    "5": {"_tempo": "45.50-46.54", "Text": ["You don't get to...", null]},
+    "6": {"_tempo": "47.25-49.38", "Text": ["represent \"Sophiasburgh.\"", null]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100202.usm": {
+    "_nome": "Rosetta Deep Dive Motion Comic 2",
+    "_ids": "100202",
+    "0": {"_tempo": "1.92-3.38", "Text": ["Running final checks.", null]},
+    "1": {"_tempo": "3.38-4.38", "Text": ["Vitals normal,", null]},
+    "2": {"_tempo": "4.38-5.67", "Text": ["connection stable,", null]},
+    "3": {"_tempo": "5.67-7.29", "Text": ["machine ID verified.", null]},
+    "4": {"_tempo": "10.88-12.38", "Text": ["Dive subject: Rosetta.", null]},
+    "5": {"_tempo": "12.38-14.12", "Text": ["Anchor point in M.I.N.D. confirmed.", null]},
+    "6": {"_tempo": "15.62-16.79", "Text": ["Initiating dive!", null]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100204.usm": {
+    "_nome": "v4.2 Rosetta Babylonia Prologue - 13",
+    "_ids": "100204",
+    "0": {"_tempo": "8.03-9.47", "Text": ["That move... ", null]},
+    "1": {"_tempo": "9.87-11.83", "Text": ["You're the Construct who attacked us back in the Arctic, aren't you?", null]},
+    "2": {"_tempo": "11.87-13.60", "Text": ["This world is still fractured. ", null]},
+    "3": {"_tempo": "14.73-19.70", "Text": ["Babylonia is nothing more than a bubble drifting through space.", null]},
+    "4": {"_tempo": "21.23-23.20", "Text": ["You over there, Commandant, listen closely. ", null]},
+    "5": {"_tempo": "23.83-28.73", "Text": ["I am Zack, sixth ruler of Sophiasburgh, the Frostheart Emperor.", null]},
+    "6": {"_tempo": "30.73-37.80", "Text": ["This time, I will lead the forgotten dead and bring this world under one rule.", null]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100209.usm": {
+    "_nome": "v4.2罗塞塔空花序章-13男指",
+    "_ids": "100209",
+    "0": {"_tempo": "8.03-9.47", "Text": ["That move... ", null]},
+    "1": {"_tempo": "9.87-11.83", "Text": ["You're the Construct who attacked us back in the Arctic, aren't you?", null]},
+    "2": {"_tempo": "11.87-13.60", "Text": ["This world is still fractured. ", null]},
+    "3": {"_tempo": "14.73-19.70", "Text": ["Babylonia is nothing more than a bubble drifting through space.", null]},
+    "4": {"_tempo": "21.23-23.20", "Text": ["You over there, Commandant, listen closely. ", null]},
+    "5": {"_tempo": "23.83-28.73", "Text": ["I am Zack, sixth ruler of Sophiasburgh, the Frostheart Emperor.", null]},
+    "6": {"_tempo": "30.73-37.80", "Text": ["This time, I will lead the forgotten dead and bring this world under one rule.", null]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100210.usm": {
+    "_nome": "v4.5法奥斯历程结尾视频-17男指",
+    "_ids": "100210",
+    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", null]},
+    "1": {"_tempo": "4.47-9.17", "Text": ["for outstanding performance and distinguished service during the F.O.S.Homecoming Campaign,", null]},
+    "2": {"_tempo": "9.23-12.03", "Text": ["is hereby awarded the Medal of Highest Honor.", null]},
+    "3": {"_tempo": "12.60-14.40", "Text": ["And for saving my students,", null]},
+    "4": {"_tempo": "14.53-18.77", "Text": ["safeguarding the future of Babylonia itself, you have my thanks.", null]},
+    "5": {"_tempo": "18.90-21.23", "Text": ["On behalf of the military command,", null]},
+    "6": {"_tempo": "21.30-25.23", "Text": ["I express our deepest respect to every soldier who fought with valor", null]},
+    "7": {"_tempo": "25.23-28.77", "Text": ["and served with selflessness in this campaign.", null]},
+    "8": {"_tempo": "29.30-32.00", "Text": ["Though unknown dangers still await,", null]},
+    "9": {"_tempo": "32.00-36.20", "Text": ["I am confident that nothing can halt our advance now.", null]},
+    "10": {"_tempo": "36.70-40.33", "Text": ["Humanity will overcome the Punishing Virus", null]},
+    "11": {"_tempo": "40.37-43.17", "Text": ["and reclaim our homeland—", null]},
+    "12": {"_tempo": "43.30-45.90", "Text": ["our Earth!", null]},
+    "13": {"_tempo": "45.90-51.17", "Text": ["Finally, let me conclude today's ceremony with these words:", null]},
+    "14": {"_tempo": "51.77-53.40", "Text": ["—May peace", null]},
+    "15": {"_tempo": "53.53-57.83", "Text": ["be with every child of Earth!", null]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100213.usm": {
+    "_nome": "v4.5法奥斯历程结尾视频-17女指",
+    "_ids": "100213",
+    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", null]},
+    "1": {"_tempo": "4.47-9.17", "Text": ["for outstanding performance and distinguished service during the F.O.S.Homecoming Campaign,", null]},
+    "2": {"_tempo": "9.23-12.03", "Text": ["is hereby awarded the Medal of Highest Honor.", null]},
+    "3": {"_tempo": "12.60-14.40", "Text": ["And for saving my students,", null]},
+    "4": {"_tempo": "14.53-18.77", "Text": ["safeguarding the future of Babylonia itself, you have my thanks.", null]},
+    "5": {"_tempo": "18.90-21.23", "Text": ["On behalf of the military command,", null]},
+    "6": {"_tempo": "21.30-25.23", "Text": ["I express our deepest respect to every soldier who fought with valor", null]},
+    "7": {"_tempo": "25.23-28.77", "Text": ["and served with selflessness in this campaign.", null]},
+    "8": {"_tempo": "29.30-32.00", "Text": ["Though unknown dangers still await,", null]},
+    "9": {"_tempo": "32.00-36.20", "Text": ["I am confident that nothing can halt our advance now.", null]},
+    "10": {"_tempo": "36.70-40.33", "Text": ["Humanity will overcome the Punishing Virus", null]},
+    "11": {"_tempo": "40.37-43.17", "Text": ["and reclaim our homeland—", null]},
+    "12": {"_tempo": "43.30-45.90", "Text": ["our Earth!", null]},
+    "13": {"_tempo": "45.90-51.17", "Text": ["Finally, let me conclude today's ceremony with these words:", null]},
+    "14": {"_tempo": "51.77-53.40", "Text": ["—May peace", null]},
+    "15": {"_tempo": "53.53-57.83", "Text": ["be with every child of Earth!", null]}
   }
 }

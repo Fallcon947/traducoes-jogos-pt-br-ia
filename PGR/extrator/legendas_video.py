@@ -7,14 +7,13 @@ Uso:
 Os vídeos CRI (.usm) trazem as legendas em blocos @SBT, uma trilha por idioma (0 japonês, 1 chinês simplificado,
 2 inglês, 3 chinês tradicional, 4 coreano). Cada fala tem início e duração em quadros (taxa no próprio bloco).
 O nome do arquivo no disco é um hash; o matrixmanifest diz qual vídeo ele é (External/Video/<nome>.usm), e
-client/video/*videoconfig (extracao/) dá o Id e o título.
+client/video/videoconfig e client/bigworld/common/video/bigworldvideoconfig (extracao/) dão o Id e o título.
 
 Formato em textos/videos/legendas.json: container "video:External/Video<...>/<nome>.usm", com "_nome" (título),
-"_ids" (Ids da VideoConfig que tocam o vídeo) e uma linha por fala ("0", "1"...), com "_tempo" ("início-fim" em
+"_ids" (Ids das tabelas de vídeo que tocam o vídeo) e uma linha por fala ("0", "1"...), com "_tempo" ("início-fim" em
 segundos) e "Text": [EN, PT]. Ao regravar, o PT de uma fala segue a fala com o mesmo EN no mesmo vídeo; fala com
 EN novo fica pendente.
-Ficam de fora os vídeos sem Id na VideoConfig (mundo aberto: outro player, que não lê nossas legendas) e os Ids que
-já têm legenda transcrita em textos/legendas/<Id>.tsv.
+Ficam de fora os vídeos sem Id nessas tabelas e os Ids que já têm legenda transcrita em textos/legendas/<Id>.tsv.
 O aplicar.py gera, para cada Id, um PGR-PTBR/Legendas/<Id>.tsv com as falas (as não traduzidas em inglês), quando
 o vídeo tem ao menos uma traduzida; o player esconde a legenda do vídeo enquanto mostra a nossa.
 Só lê a pasta do jogo; nunca grava nela. Lê todos os vídeos (cerca de 25 GB): leva alguns minutos.
@@ -90,14 +89,17 @@ def videos_do_manifesto(jogo):
 
 
 def titulos():
-    """{External/Video<...>/<nome>.usm: [(Id, Título)]} da VideoConfig, a tabela do player que mostra nossas
-    legendas (xuivideoplayer). Os vídeos do mundo aberto (bigworldvideoconfig) usam outro player e ficam de fora."""
+    """{External/Video<...>/<nome>.usm: [(Id, Título)]} da VideoConfig e da BigWorldVideoConfig (mundo aberto,
+    Ids a partir de 100001). Os players dos dois (xuivideoplayer e os painéis xuibigworldpreview*video) leem a
+    legenda nossa pelo Id."""
     r = {}
-    p = os.path.join(T.EXTRACAO, 'client', 'video', 'videoconfig.csv')
-    for l in csv.DictReader(open(p, encoding='utf-8-sig')):
-        for col in ('VideoUrlPc', 'VideoUrl'):
-            if l.get(col) and (l['Id'], l['Title']) not in r.get(l[col], []):
-                r.setdefault(l[col], []).append((l['Id'], l['Title']))
+    for partes in (('client', 'video', 'videoconfig.csv'),
+                   ('client', 'bigworld', 'common', 'video', 'bigworldvideoconfig.csv')):
+        p = os.path.join(T.EXTRACAO, *partes)
+        for l in csv.DictReader(open(p, encoding='utf-8-sig')):
+            for col in ('VideoUrlPc', 'VideoUrl'):
+                if l.get(col) and (l['Id'], l['Title']) not in r.get(l[col], []):
+                    r.setdefault(l[col], []).append((l['Id'], l['Title']))
     return r
 
 

@@ -1,7 +1,7 @@
 # PGR PT-BR v1.8.3 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 87,1% dos textos do jogo traduzidos** (788.719 de 905.327). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 87,1% dos textos do jogo traduzidos** (788.719 de 905.398). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
 Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**. O botão **Atualizações**, na tela inicial, consulta versões novas no GitHub.
@@ -17,7 +17,7 @@ Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mo
 - **Ainda em inglês:** parte das habilidades dos personagens e dos CUBs, e textos encontrados depois da v1.2 (eventos dos modos de jogo, descrições de fases e chefes, dormitório). Por isso a porcentagem caiu de 98,8% para cerca de 87%: o total de textos aumentou, não houve perda de tradução.
 - **Ainda em inglês desde a versão 7.0.0 do jogo:**
   - as 45 cenas no formato novo de história (por exemplo, a chegada ao Mt. Huaiwu e a abertura "Across myths and prophecies…"): já extraídas e prontas para traduzir;
-  - as legendas gravadas dentro de 46 vídeos (por exemplo, "I shall lead all beings through the silence…"): também prontas para traduzir. As dos vídeos do mundo aberto (Babylonia) usam outro player e continuam em inglês.
+  - as legendas gravadas dentro de 55 vídeos, incluindo 9 do mundo aberto de Babylonia (por exemplo, "I shall lead all beings through the silence…"): também prontas para traduzir.
 
 ## Como instalar
 
