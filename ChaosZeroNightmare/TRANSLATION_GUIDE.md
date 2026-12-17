@@ -593,6 +593,9 @@ glossario`.
    atrasado!", "vai sozinha?", "Bem-vindo". Use "tem um minuto?", "você se atrasou!", "por conta própria",
    "Boas-vindas", "que bom que veio". Vale também para as falas do protagonista ("estou cansado" → "estou sem
    energia").
+8. **Linguagem neutra com "x" ou "e"** ("adultx", "sozinhx", "amigues"), vista nas visitas: nunca use. Para o
+   Comandante, reescreva sem marca de gênero ("por conta própria", "faz parte dos meus amigos"); para outra
+   personagem, use o gênero dela ("adulta" para Adelheid); no genérico ("ninguém", grupos), o masculino.
 
 
 ---
