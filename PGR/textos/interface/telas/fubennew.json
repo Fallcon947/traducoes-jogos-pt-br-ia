@@ -1,21 +1,4 @@
 {
-  "prefab:document/matrix/0544465120878376.uab": {
-    "_nome": "assets/product/ui/componentprefab/fubennew/mainaggregatechapter.prefab",
-    "-8004055344605706792": {"m_Text": ["Ending Challenge", "Desafio Final"]},
-    "-7810293887571868643": {"m_Text": ["Moe War - 2022 Event Is Available", "Moe War - Evento 2022 disponível"]},
-    "-4917118178380379821": {"m_Text": ["In Progress:Trial of Simulacrums | Crouching Cat, Hidden Rat ", "Em andamento: Provação dos Simulacros | Crouching Cat, Hidden Rat "]},
-    "-3581071661754001385": {"m_Text": ["EX01 Chapter Name_", "EX01 Nome do capítulo_"]},
-    "-2892612294302357850": {"m_Text": ["Stay tuned", "Fique ligado"]},
-    "-798554427994983311": {"m_Text": ["To be continued", "Continua"]},
-    "1186162736218435428": {"m_Text": ["Challenge", "Desafio"]},
-    "1607831782230964233": {"m_Text": ["File", "Arquivo"]},
-    "3617885989606269759": {"m_Text": ["Limited Access", "Acesso limitado"]},
-    "4668586268826549846": {"m_Text": ["COMING  SOON", "EM BREVE"]},
-    "7639988119200471396": {"m_Text": ["In Progress: 14 Days", "Em andamento: 14 dias"]},
-    "7983104874541064989": {"m_Text": ["Complete Normal Story 4-8 to unlock", "Complete a história normal 4-8 para desbloquear"]},
-    "8200551402241093246": {"m_Text": ["Limited Event", "Evento Limitado"]},
-    "8445106677704056185": {"m_Text": ["Limited Event", "Evento Limitado"]}
-  },
   "prefab:resource/matrix/0086e97398d932d7.uab": {
     "_nome": "assets/product/ui/componentprefab/fubennew/branchlinechapter.prefab",
     "-8558856616327516214": {"m_Text": ["Limited Access", "Acesso limitado"]},

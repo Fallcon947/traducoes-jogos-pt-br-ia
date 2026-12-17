@@ -927,7 +927,8 @@
     "1071005": {"Name": ["Karenina: Effulgence", null], "NameLast": ["Effulgence", null]},
     "1411003": {"Name": ["Kurumi Tokisaki", null], "NameLast": ["Kurumi Tokisaki", null]},
     "1421003": {"Name": ["Adelyde: Anabasis", null], "NameLast": ["Anabasis", null]},
-    "1431003": {"Name": ["Leia: Fortunaster", null], "NameLast": ["Fortunaster", null]}
+    "1431003": {"Name": ["Leia: Fortunaster", null], "NameLast": ["Fortunaster", null]},
+    "1441003": {"Name": ["Chaos", "Caos"], "NameLast": ["Chaos", "Caos"]}
   },
   "assets/temp/bytes/share/dormitory/furniture/furnituretype.tab.bytes": {
     "25001": {"MajorName": ["Refit", "Reinstalar"], "MinorName": ["Floor", "Piso"], "CategoryName": ["Floor", "Piso"]},
@@ -1645,7 +1646,12 @@
     "472": {"Description": ["When the total value of the current Dormitory reaches <color=#FF4E4EFF>1200</color> points, Constructs will restore <color=#28CFFFFF>3</color> Stamina and <color=#28CFFFFF>0.5</color> Mood per hour.", null]},
     "473": {"Description": ["When the total value of the current Dormitory reaches <color=#FF4E4EFF>3500</color> points, Constructs will restore <color=#28CFFFFF>4</color> Stamina and <color=#28CFFFFF>1</color> Mood per hour.", null]},
     "474": {"Description": ["When the Beauty and Comfort of the current Dormitory reach <color=#FF4E4EFF>3500</color> points and <color=#FF4E4EFF>2000</color> points respectively, Constructs will restore <color=#28CFFFFF>5</color> Stamina and <color=#28CFFFFF>2</color> Mood per hour.", null]},
-    "475": {"Description": ["When the Beauty and Comfort of the current Dormitory reach <color=#FF4E4EFF>6500</color> points and <color=#FF4E4EFF>3500</color> points respectively, Constructs will restore <color=#28CFFFFF>6</color> Stamina and <color=#28CFFFFF>5</color> Mood per hour.", null]}
+    "475": {"Description": ["When the Beauty and Comfort of the current Dormitory reach <color=#FF4E4EFF>6500</color> points and <color=#FF4E4EFF>3500</color> points respectively, Constructs will restore <color=#28CFFFFF>6</color> Stamina and <color=#28CFFFFF>5</color> Mood per hour.", null]},
+    "476": {"Description": ["When the total value of the current Dormitory is under <color=#FF4E4EFF>1200</color> points, both Constructs' Stamina and Mood will decrease by <color=#28CFFFFF>1</color> point per hour.", "Quando o valor total do Dormitório atual estiver abaixo de <color=#FF4E4EFF>1200</color> pontos, a Energia e o Humor dos Constructos cairão <color=#28CFFFFF>1</color> ponto por hora."]},
+    "477": {"Description": ["When the total value of the current Dormitory reaches <color=#FF4E4EFF>1200</color> points, Constructs will restore <color=#28CFFFFF>3</color> Stamina and <color=#28CFFFFF>0.5</color> Mood per hour.", "Quando o valor total do Dormitório atual chegar a <color=#FF4E4EFF>1200</color> pontos, os Constructos recuperarão <color=#28CFFFFF>3</color> de Energia e <color=#28CFFFFF>0.5</color> de Humor por hora."]},
+    "478": {"Description": ["When the total value of the current Dormitory reaches <color=#FF4E4EFF>3500</color> points, Constructs will restore <color=#28CFFFFF>4</color> Stamina and <color=#28CFFFFF>1</color> Mood per hour.", "Quando o valor total do Dormitório atual chegar a <color=#FF4E4EFF>3500</color> pontos, os Constructos recuperarão <color=#28CFFFFF>4</color> de Energia e <color=#28CFFFFF>1</color> de Humor por hora."]},
+    "479": {"Description": ["When the Utility and Comfort of the current Dormitory reach <color=#FF4E4EFF>3500</color> points and <color=#FF4E4EFF>2000</color> points respectively, Constructs will restore <color=#28CFFFFF>5</color> Stamina and <color=#28CFFFFF>2</color> Mood per hour.", "Quando a Utilidade e o Conforto do Dormitório atual chegarem a <color=#FF4E4EFF>3500</color> e <color=#FF4E4EFF>2000</color> pontos, respectivamente, os Constructos recuperarão <color=#28CFFFFF>5</color> de Energia e <color=#28CFFFFF>2</color> de Humor por hora."]},
+    "480": {"Description": ["When the Utility and Comfort of the current Dormitory reach <color=#FF4E4EFF>6500</color> points and <color=#FF4E4EFF>3500</color> points respectively, Constructs will restore <color=#28CFFFFF>6</color> Stamina and <color=#28CFFFFF>5</color> Mood per hour.", "Quando a Utilidade e o Conforto do Dormitório atual chegarem a <color=#FF4E4EFF>6500</color> e <color=#FF4E4EFF>3500</color> pontos, respectivamente, os Constructos recuperarão <color=#28CFFFFF>6</color> de Energia e <color=#28CFFFFF>5</color> de Humor por hora."]}
   },
   "assets/temp/bytes/share/dormitory/character/dormcharacterreward.tab.bytes": {
     "10000001": {"Description": ["Once obtained, you can add the Corrupted—B5 Pointy to the Dormitory.", null], "WorldDescription": ["Hello, I'm Pointy, the younger sister of the B5 duo. Nice to meet you.", null]},
@@ -2746,7 +2752,16 @@
     "8983361": {"Name": ["Pocket World", null], "Desc": ["So many crazy ideas start right on this workbench. You can build whatever you need here, or maybe... craft a whole new planet?", null]},
     "8983362": {"Name": ["Tales of Captured Light", null], "Desc": ["According to the seller, people aren't just buying old trinkets here. They're taking home a piece of a legendary hero's finest moments.", null]},
     "8983363": {"Name": ["Starsea Echoes", null], "Desc": ["Every song from this speaker traveled across the cold, endless cosmos just to find its way to you.", null]},
-    "8983364": {"Name": ["Fluttering Wings", null], "Desc": ["Rising above the ruins to brave the storm, these fluttering wings carry a butterfly's banner.", null]}
+    "8983364": {"Name": ["Fluttering Wings", null], "Desc": ["Rising above the ruins to brave the storm, these fluttering wings carry a butterfly's banner.", null]},
+    "8983365": {"Name": ["Unknown Pact", "Pacto Desconhecido"], "Desc": ["Chaos doesn't understand why people use this gesture to cheer each other on. She thinks it over for a moment, then bumps her fist against the picture frame. Mm... is this how it's done?", "Chaos não entende por que as pessoas usam este gesto para se animar. Ela pensa um pouco e então bate o punho na moldura do quadro. Hum... é assim que se faz?"]},
+    "8983366": {"Name": ["Diamond Starlight", "Luz Estelar de Diamante"], "Desc": ["After so long on the road, there's nothing quite like sinking into a warm, soft bed, safe from the bitter wind and cold night outside.", "Depois de tanto tempo na estrada, nada se compara a afundar numa cama quente e macia, a salvo do vento cortante e da noite fria lá fora."]},
+    "8983367": {"Name": ["Pastoral Dreams", "Sonhos Pastorais"], "Desc": ["A butterfly is free to soar with the wind or rest among the flowers. Wherever life takes you, may you always be free to choose your own path.", "Uma borboleta é livre para voar com o vento ou descansar entre as flores. Aonde quer que a vida leve você, que sempre tenha liberdade para escolher o próprio caminho."]},
+    "8983368": {"Name": ["Plume of Time", "Pluma do Tempo"], "Desc": ["So time does not move in circles, and the present has a voice of its own. The bird perched on the clock brings her one fleeting moment after another, each a glimpse of this world that will never come again.", "Então o tempo não anda em círculos, e o presente tem voz própria. O pássaro pousado no relógio lhe traz um instante fugaz atrás do outro, cada um um vislumbre deste mundo que nunca vai se repetir."]},
+    "8983369": {"Name": ["Butterfly Nightlight", "Luminária de Borboleta"], "Desc": ["Petals, pebbles, and curious little trinkets lie scattered beneath the lamp, waiting to be examined. Overhead, a butterfly gently turns, as if curiosity itself had taken flight.", "Pétalas, pedrinhas e pequenas curiosidades estão espalhadas sob a luminária, esperando para serem examinadas. No alto, uma borboleta gira devagar, como se a própria curiosidade tivesse levantado voo."]},
+    "8983370": {"Name": ["Chair of Joy", "Cadeira da Alegria"], "Desc": ["An elaborately carved chair fit for royalty. Yet the girl seems perfectly happy just rocking back and forth in it, without so much as a smile.", "Uma cadeira de entalhes elaborados, digna da realeza. Mesmo assim, a menina parece perfeitamente feliz só balançando para a frente e para trás nela, sem esboçar um sorriso."]},
+    "8983371": {"Name": ["Unfinished Tea Party", "Chá da Tarde Inacabado"], "Desc": ["She sets out afternoon tea as she has seen humans do. Two cups: one for herself, and one... When will her guest arrive?", "Ela serve o chá da tarde como viu os humanos fazerem. Duas xícaras: uma para ela e outra... Quando será que a visita vai chegar?"]},
+    "8983372": {"Name": ["Dreamlight", "Luz dos Sonhos"], "Desc": ["A soft glow shines underfoot, lighting the way for those who keep chasing their dreams.", "Um brilho suave ilumina o chão e o caminho de quem continua perseguindo os próprios sonhos."]},
+    "8983374": {"Name": ["Midnight Rush", "Corrida da Meia-Noite"], "Desc": ["A little car races through the twilight, carrying dreams of tomorrow. Where is it headed? Who knows? That's a worry for another day.", "Um carrinho corre pelo crepúsculo, levando sonhos de amanhã. Para onde vai? Quem sabe? Isso é preocupação para outro dia."]}
   },
   "assets/temp/bytes/share/dormitory/furniture/furnitureadditionalattr.tab.bytes": {
     "101": {"Introduce": ["Beauty +15, Comfort +15", null]},
@@ -3822,7 +3837,16 @@
     "8983361": {"Name": ["Table", null]},
     "8983362": {"Name": ["Table", null]},
     "8983363": {"Name": ["Object", null]},
-    "8983364": {"Name": ["Accessory", null]}
+    "8983364": {"Name": ["Accessory", null]},
+    "8983365": {"Name": ["Accessory", "Acessório"]},
+    "8983366": {"Name": ["Bed", "Cama"]},
+    "8983367": {"Name": ["Floor", "Piso"]},
+    "8983368": {"Name": ["Accessory", "Acessório"]},
+    "8983369": {"Name": ["Object", "Objeto"]},
+    "8983370": {"Name": ["Chair", "Cadeira"]},
+    "8983371": {"Name": ["Table", "Tabela"]},
+    "8983372": {"Name": ["Object", "Objeto"]},
+    "8983374": {"Name": ["Object", "Objeto"]}
   },
   "assets/temp/bytes/share/dormitory/furniture/furnituresuit.tab.bytes": {
     "1": {"SuitName": ["All", null]},
@@ -3915,6 +3939,7 @@
     "88": {"SuitName": ["One Heart, One Hertz", null]},
     "89": {"SuitName": ["Academy Standard", null]},
     "90": {"SuitName": ["Interstellar Wander", null]},
-    "99": {"SuitName": ["Other", null]}
+    "99": {"SuitName": ["Other", null]},
+    "91": {"SuitName": ["A Tomorrow to Come", "Um Amanhã por Vir"]}
   }
 }

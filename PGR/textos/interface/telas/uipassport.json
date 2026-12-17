@@ -29,7 +29,6 @@
     "-2496026525139825797": {"m_Text": ["Obtained", "Obtido"]},
     "-2432790545197717151": {"m_Text": ["Back", "Voltar"]},
     "-2124899050058511655": {"m_Text": ["Main", "Principal"]},
-    "-2071489401464424342": {"m_Text": ["Fortune Bag", "Saco da Fortuna"]},
     "-245002932858419202": {"m_Text": ["Reward Preview", "Visualização da recompensa"]},
     "596333947585058516": {"m_Text": ["Main", "Principal"]},
     "670640767376243581": {"m_Text": ["Placeholder_OBTAIN 规则说明", "Placeholder_OBTAIN 规则说明"]},
@@ -46,7 +45,6 @@
     "5049620427238431193": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
     "5295357227004403987": {"m_Text": ["Purchase Premium Intel now to receive rewards immediately", "Compre a Informação Premium agora para receber as recompensas imediatamente"]},
     "5550331093095418017": {"m_Text": ["[Top-Secret Intel] Unlockable Rewards", "Recompensas desbloqueáveis de [Informação Ultrassecreta]"]},
-    "5678343386392406574": {"m_Text": ["Monthly Pass Reward", "Recompensa do Passe Mensal"]},
     "5979244834385401424": {"m_Text": ["Back", "Voltar"]},
     "6335561249498017932": {"m_Text": ["Limit Reached", "Limite atingido"]},
     "6433519093216213253": {"m_Text": ["Monthly Pass Reward", "Recompensa do Passe Mensal"]},
@@ -55,7 +53,10 @@
     "7290506634070637347": {"m_Text": ["[Top-Secret Intel] Upgrade Reward", "Recompensa de evolução de [Informação Ultrassecreta]"]},
     "8519670706115203818": {"m_Text": ["Purchase and get", "Compre e obtenha"]},
     "8662208299681677264": {"m_Text": ["Back", "Voltar"]},
-    "8989352020783876026": {"m_Text": ["Reward", "Recompensa"]}
+    "8989352020783876026": {"m_Text": ["Reward", "Recompensa"]},
+    "-7389173044299420003": {"m_Text": ["Fortune Bag", "Saco da Fortuna"]},
+    "-4785965236737689403": {"m_Text": ["Previous", "Anterior"]},
+    "7266302861850276351": {"m_Text": ["Monthly Pass Reward", "Recompensa do Passe Mensal"]}
   },
   "prefab:resource/matrix/bb73f6f2a7312f63.uab": {
     "_nome": "assets/product/ui/prefab/uipassport/passportcoating.prefab",

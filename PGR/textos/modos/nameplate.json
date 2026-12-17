@@ -314,6 +314,10 @@
     "313": {"Text": ["Obtained after collecting all Coatings from the [Bespoke: Rippling Twilight] series", null]},
     "314": {"Text": ["Nightshroud Covenant", null]},
     "315": {"Text": ["In the hush of endless night, a covenant is forged with fate.", null]},
-    "316": {"Text": ["Obtained after collecting all coatings from the [Bespoke: Shrouded Requiem] series", null]}
+    "316": {"Text": ["Obtained after collecting all coatings from the [Bespoke: Shrouded Requiem] series", null]},
+    "317": {"Text": ["Hyperlink Unifier", "Unificador Hiperlink"]},
+    "318": {"Text": ["A bitter struggle, won through synergy.", "Uma luta dura, vencida pela sinergia."]},
+    "319": {"Text": ["Obtained by participating in Hyperlink Array and clearing Nightmare difficulty.", "Obtido ao participar da Matriz Hiperlink e vencer a dificuldade Pesadelo."]},
+    "320": {"Text": ["Obtained by reaching Grade {0} in Hyperlink Array's Deepcode Battle.", "Obtido ao chegar ao Grau {0} na Batalha Deepcode da Matriz Hiperlink."]}
   }
 }

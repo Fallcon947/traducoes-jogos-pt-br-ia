@@ -8,7 +8,7 @@
     "-7873846717928360875": {"m_Text": ["Main", "Início"]},
     "-7842279160214928610": {"m_Text": ["SKIP", "PULAR"]},
     "-7834920656441834067": {"m_Text": ["Skip", "Pular"]},
-    "-7664522634433437298": {"m_Text": ["Milestone Rewards", "Recompensas Milestone"]},
+    "-7664522634433437298": {"m_Text": ["Milestone Rewards", "Recompensas de Marco"]},
     "-7421132397581933109": {"m_Text": ["Skip", "Pular"]},
     "-6815129345187111781": {"m_Text": ["Research x10", "Pesquisa x10"]},
     "-6202136764194825707": {"m_Text": ["Obtained", "Obtido"]},
@@ -161,7 +161,7 @@
     "-7945514402509131890": {"m_Text": ["Obtained", "Obtido"]},
     "-7873846717928360875": {"m_Text": ["Main", "Principal"]},
     "-7834920656441834067": {"m_Text": ["Skip", "Pular"]},
-    "-7664522634433437298": {"m_Text": ["Milestone Rewards", "Recompensas Milestone"]},
+    "-7664522634433437298": {"m_Text": ["Milestone Rewards", "Recompensas de Marco"]},
     "-7421132397581933109": {"m_Text": ["Skip", "Pular"]},
     "-6815129345187111781": {"m_Text": ["Research x10", "Pesquisa x10"]},
     "-6202136764194825707": {"m_Text": ["Obtained", "Obtido"]},
@@ -201,7 +201,8 @@
     "5517879960462352783": {"m_Text": ["Story", "História"]},
     "6010880993514972202": {"m_Text": ["Obtained", "Obtido"]},
     "7069637521526695462": {"m_Text": ["Research x1", "Pesquisa x1"]},
-    "8347043229401508406": {"m_Text": ["Obtained", "Obtido"]}
+    "8347043229401508406": {"m_Text": ["Obtained", "Obtido"]},
+    "-7769702562460430219": {"m_Text": ["Hold the left mouse button. Hold the left mouse button.", "Segure o botão esquerdo do mouse. Segure o botão esquerdo do mouse."]}
   },
   "prefab:resource/matrix/9dd01e29337f7928.uab": {
     "_nome": "assets/product/ui/prefab/uigachalifu405/uigachalifu405buyticket.prefab",

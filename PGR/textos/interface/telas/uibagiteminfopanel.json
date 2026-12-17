@@ -4,7 +4,6 @@
     "-8667907026747115987": {"m_Text": ["Black Card", "Cartão Negro"]},
     "-7695975514952588838": {"m_Text": ["Meowshu", "Meowshu"]},
     "-7149710368198864483": {"m_Text": ["Cancel", "Cancelar"]},
-    "-7108994314829191597": {"m_Text": ["Owned", "Possuído"]},
     "-6467579397754468691": {"m_Text": ["Use?", "Usar?"]},
     "-6064362508970870777": {"m_Text": ["Confirm", "Confirmar"]},
     "-6046128327339985459": {"m_Text": ["Cogs Pack", "Pacote de Engrenagens"]},
@@ -28,10 +27,11 @@
     "5208951600152906384": {"m_Text": ["Serum Bundle", "Soro Pacote"]},
     "5881761675014523647": {"m_Text": ["6★ Supply Crate", "Caixa de Suprimentos 6★"]},
     "6339988681147700297": {"m_Text": ["Confirm", "Confirmar"]},
-    "6986719597835748365": {"m_Text": ["Use", "Usar"]},
     "7119565030626575739": {"m_Text": ["Own  <color=#106dba><size=32>20</size></color>\n", "Possui  <color=#106dba><size=32>20</size></color>\n"]},
     "7777003000734571490": {"m_Text": ["Battery", "Bateria"]},
-    "8079530491254623079": {"m_Text": ["Use", "Usar"]},
-    "9024684852540588231": {"m_Text": ["Use", "Usar"]}
+    "-4093104217170265256": {"m_Text": ["Use", "Usar"]},
+    "-3850681571479888481": {"m_Text": ["Owned", "Possuído"]},
+    "-2696667147952331937": {"m_Text": ["Use", "Usar"]},
+    "6331866402186674831": {"m_Text": ["Use", "Usar"]}
   }
 }

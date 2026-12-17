@@ -7,8 +7,11 @@ Uso (antes, reextraia o jogo: python extrator/extrair_textos.py "<jogo>/PGR_Data
 Para cada tabela das cenas, da interface, de traducao/alvos.json ou que já tem textos, e para os prefabs:
   - EN igual: mantém o PT;
   - EN mudou: grava o EN novo com PT null (volta para os lotes; o PT antigo fica em "_antes" da linha);
-  - célula nova que é texto exibido: entra com PT null;
-  - célula que sumiu do jogo: sai de textos/.
+  - célula nova que é texto exibido: entra com PT null, ou com o PT de uma célula que saiu do mesmo
+    container com o mesmo EN (o jogo trocou só a chave, como o path_id de um prefab reconstruído);
+  - célula que sumiu do jogo: sai de textos/;
+  - prefab cujo bundle saiu do jogo: procurado pelo nome (_nome) nos bundles da mesma pasta e movido para o
+    bundle que o tem agora.
 Cenas novas vão para o arquivo do capítulo (mapa de extracao/). Depois rode lotes.py e aplicar.py.
 Só lê a pasta do jogo; nunca grava nela.
 """
@@ -60,6 +63,52 @@ def _ler_bundle(args):
     return rel, tabs, pref, None
 
 
+def _prefabs_no_bundle(args):
+    """Worker: quais dos nomes de prefab procurados aparecem no bundle (sem o parsing do UnityPy)."""
+    caminho, rel, nomes = args
+    from prefiltro import primeiros_dados
+    try:
+        dados = primeiros_dados(caminho)
+    except Exception:
+        return rel, []
+    return rel, [n for n in nomes if n.encode('utf-8') in dados]
+
+
+def realocar_prefabs(jogo, existente, arq_de, prefabs):
+    """Prefabs cujo bundle saiu do jogo: acha pelo nome do prefab (_nome) o bundle que o tem agora e move a
+    chave para ele (o PT segue; o path_id que mudou é resolvido pelo EN na mescla). Devolve [[de, para]]."""
+    faltam = {b: existente[T.PREFAB + b].get('_nome') for b in prefabs
+              if T.PREFAB + b in existente and not os.path.exists(os.path.join(jogo, PREF + b))}
+    nomes = sorted({n for n in faltam.values() if n})
+    if not nomes:
+        return []
+    pastas = sorted({os.path.dirname(b) for b in faltam})
+    rels = [d + '/' + n for d in pastas if os.path.isdir(os.path.join(jogo, PREF + d))
+            for n in os.listdir(os.path.join(jogo, PREF + d)) if n.endswith('.uab')]
+    print(f'prefabs em bundles removidos: {len(faltam)}; procurando em {len(rels)} bundles', flush=True)
+    import multiprocessing as mp
+    achado = collections.defaultdict(set)
+    with mp.Pool(NUCLEOS) as pool:
+        for rel, ns in pool.imap_unordered(_prefabs_no_bundle, [(os.path.join(jogo, PREF + r), r, nomes) for r in rels],
+                                           chunksize=16):
+            for n in ns:
+                achado[n].add(rel)
+    movidos = []
+    for b, nome in sorted(faltam.items()):
+        novos = achado.get(nome, set())
+        if len(novos) != 1:
+            continue                     # não achou ou ambíguo: fica como está e aparece nos ausentes
+        novo = novos.pop(); de, para = T.PREFAB + b, T.PREFAB + novo
+        dados = existente.pop(de); arq = arq_de.pop(de); prefabs.pop(b)
+        if para in existente:            # dois bundles antigos viraram um só
+            existente[para].update({k: v for k, v in dados.items() if not k.startswith('_')})
+        else:
+            existente[para] = dados; arq_de[para] = arq
+        prefabs[novo] = set(k for k in existente[para] if not k.startswith('_'))
+        movidos.append([b, novo])
+    return movidos
+
+
 def mover_cenas(arquivos, cenas):
     """Leva para o arquivo certo as cenas cujo capítulo mudou de número ou de nome no jogo
     (ex.: "044 44 …" → "045 44 …"). Altera `arquivos` ({arq: {container: dados}}) e devolve [[de, para, n]]."""
@@ -102,13 +151,19 @@ def main():
     por_bundle = collections.defaultdict(set)
     for c in quer:
         b = onde.get(c) if (onde.get(c) or '').startswith('document/') else None
-        b = b or (ind['tabelas'].get(c) or [None])[0] or onde.get(c)
+        velho = (ind['tabelas'].get(c) or [None])[0]
+        if velho and not os.path.exists(os.path.join(jogo, PREF + velho)):
+            velho = None            # o jogo removeu o bundle do índice: vale onde a extração achou a tabela
+        b = b or velho or onde.get(c)
         if b:
             por_bundle[b].add(c)
     prefabs = {chave[len(T.PREFAB):]: set(k for k in cont if not k.startswith('_'))
                for chave, cont in existente.items() if chave.startswith(T.PREFAB)}
     for b in alvos.get('prefabs', []):
         prefabs.setdefault(b, set())
+    realocados = realocar_prefabs(jogo, existente, arq_de, prefabs)
+    if realocados:
+        print('prefabs realocados para o bundle novo:', len(realocados), flush=True)
     bundles = sorted(set(por_bundle) | set(prefabs))
     tarefas = [(jogo, b, por_bundle.get(b, set()), {c: cols_ex[c] for c in por_bundle.get(b, ()) if c in cols_ex},
                 alvos['tabelas'], prefabs.get(b) if b in prefabs else None, nossos) for b in bundles]
@@ -143,6 +198,15 @@ def main():
                 if info and info[2]:
                     dados['_nome'] = info[2]
             novo = T.destino(chave, cenas)
+        # PT das células que vão sair, pelo EN: o jogo às vezes só troca a chave (path_id do prefab
+        # reconstruído, linha renumerada), e a célula nova com o mesmo EN reaproveita a tradução
+        saem = {}
+        for k, lin in dados.items():
+            if k.startswith('_'):
+                continue
+            for col, v in lin.items():
+                if not col.startswith('_') and v[1] is not None and col not in jogo_linhas.get(k, {}):
+                    saem.setdefault(v[0], v[1])
         for k in [k for k in dados if not k.startswith('_')]:
             if k not in jogo_linhas:
                 del dados[k]; cont['linhas removidas'] += 1
@@ -152,7 +216,9 @@ def main():
                 if col.startswith('_'):
                     lin[col] = en; continue
                 v = lin.get(col)
-                if v is None:
+                if v is None and en in saem:
+                    lin[col] = [en, saem[en]]; cont['chave nova, PT reaproveitado'] += 1
+                elif v is None:
                     lin[col] = [en, None]; cont['textos novos'] += 1
                 elif v[0] != en:
                     if v[1] is not None:
@@ -176,6 +242,8 @@ def main():
     movidas = mover_cenas(arquivos, cenas)
     if movidas:
         total['cenas movidas de arquivo'] = len(movidas); det['_cenas_movidas'] = movidas
+    if realocados:
+        total['prefabs realocados'] = len(realocados); det['_prefabs_realocados'] = realocados
     print(dict(total), '| detalhes em traducao/atualizacao.json')
     json.dump(det, open(os.path.join(T.TRADUCAO, 'atualizacao.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if not gravar:

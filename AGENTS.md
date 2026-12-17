@@ -13,7 +13,7 @@ Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de u
 | `TraducoesPTBR.exe` | Launcher compilado. Lista os jogos, detecta a pasta e a versão de cada um, baixa o pacote da tradução pelo catálogo, aplica com backup e restaura |
 | `launcher/src/` | Código do launcher (C#, WinForms, .NET 4), um arquivo por assunto: `Modelo.cs` (manifest, diário, `Jogo`), `Jogos.cs` (jogos e leitura da versão instalada), `Situacao.cs` (estado de cada jogo e textos da tela), `Catalogo.cs` (catálogo assinado e chave pública), `Pacotes.cs`, `Installer.cs` (aplicar, backup, restaurar), `Atualizacoes.cs` (`VersaoAtual`), `Deteccao.cs`, `Visual.cs` (cores, botões, cartões) e `TraducoesPTBR.cs` (janela e linha de comando) |
 | `launcher/assets/` | Ícone do launcher (controle de videogame com balão "PT"): `launcher.ico`, embutido no exe, e `launcher-icon.png`, gerados por `gerar_icone.py` (Pillow: `python gerar_icone.py launcher-icon.png launcher.ico`) |
-| `PGR/` | Punishing: Gray Raven — tradução v1.7 (87,8%); faltam cerca de 109 mil textos encontrados depois da v1.2, a maior parte em modos, missões e personagens |
+| `PGR/` | Punishing: Gray Raven — tradução v1.8 (88,2%, jogo 7.0.0); faltam cerca de 105 mil textos encontrados depois da v1.2, a maior parte em modos, missões e personagens |
 | `ChaosZeroNightmare/` | Chaos Zero Nightmare — interface, cenas, todas as histórias e as tabelas menores traduzidas (v0.9), com a parte 1 da história principal revisada por contexto; cartas, itens, encontros e demais tabelas grandes pendentes |
 | `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, branch e pull request, sem fork) |
 | `common/` | Código compartilhado: o motor dos lotes e do QA, memória de tradução, glossário, integridade, estado e a verificação dos PRs (`common/README.md`) |
@@ -138,7 +138,7 @@ Todos os jogos seguem o mesmo padrão; nenhum tem textos, cores ou botões próp
 | Campo | Conteúdo |
 |---|---|
 | `traducao` | versão da tradução (PGR `1.0`, CZN `0.1`); muda à mão, a cada release |
-| `jogo` | última versão do jogo traduzida, no formato que `Versoes` lê da instalação (PGR `4.9.1`, do `version.json`; CZN `build 196`, do cabeçalho do `manifest.ssra`) |
+| `jogo` | última versão do jogo traduzida, no formato que `Versoes` lê da instalação (PGR `7.0.0`, do `version.json`; CZN `build 196`, do cabeçalho do `manifest.ssra`) |
 | `atualizado_em` | data em que `jogo` foi gravado |
 | `conteudo` | uma linha sobre o que está traduzido |
 
@@ -215,6 +215,7 @@ Os comandos de cada jogo cobrem o trabalho de tradução. **Não crie scripts, l
 | Consultar textos (contexto, um termo, uma área) | `python extrator/lotes.py ver <prefixo ou chave> [--pendentes\|--traduzidos] [--busca REGEX]` |
 | Traduzir pendências | `lotes.py novo <qtd> <prefixo>` → grave `traducao/lotes/L####_pt.json` → `qa.py --lote L####` → `lotes.py importar L####` |
 | Traduzir só parte de um arquivo | `lotes.py novo <qtd> <prefixo> --busca REGEX`: só as pendências cuja chave ou EN casa com a expressão (ex.: `--busca "story_map\|main_story"`) |
+| Traduzir só o que uma atualização do jogo trouxe | `lotes.py novo <qtd> [prefixo] --desde COMMIT`: só as pendências novas ou com EN alterado desde o commit (ex.: o anterior ao do extrator); as que já estavam pendentes ficam de fora |
 | Corrigir o que o QA sinalizou | `python extrator/qa.py` → `lotes.py revisar <qtd> --qa <tipo>` → grave só os ids que mudam no `_pt.json` → `qa.py --lote` → `importar` |
 | Corrigir acentos corrompidos | `lotes.py revisar <qtd> --qa acento --sugerir` (ou `--busca REGEX --sugerir`): a ferramenta já grava no `_pt.json` o que resolveu ("Puni??o" → "Punição", " ? " → "à", "—" ou "é"); confira, corrija à mão só o que ela listar e importe |
 | Corrigir textos já traduzidos por busca | `lotes.py revisar <qtd> [prefixo] --busca REGEX` (ou `--chaves k1,k2`) |

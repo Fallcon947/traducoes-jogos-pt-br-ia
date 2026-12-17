@@ -28,10 +28,7 @@
     "-6338499976256555019": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]}
   },
   "prefab:resource/matrix/5d3345aa8f56bad7.uab": {
-    "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev449.prefab",
-    "-8926731472746612630": {"m_Text": ["Reset", "Redefinir"]},
-    "-288997784788796679": {"m_Text": ["Reset", "Redefinir"]},
-    "2187442718012827893": {"m_Text": ["Reset", "Redefinir"]}
+    "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev449.prefab"
   },
   "prefab:resource/matrix/68b2f6239f02ce0c.uab": {
     "_nome": "assets/product/ui/prefab/uifight/uifighttaskcomponent.prefab",
@@ -59,7 +56,7 @@
     "-320963228624355559": {"m_Text": ["Challenge Complete", "Desafio concluído"]},
     "4635664691249414978": {"m_Text": ["Enemies Defeated: ", "Inimigos derrotados: "]}
   },
-  "prefab:resource/matrix/fe7233ae761a5dac.uab": {
+  "prefab:document/matrix/ef7ebf37ead33c11.uab": {
     "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev440.prefab",
     "-9151342564832198418": {"m_Text": ["Reset", "Redefinir"]},
     "-292690665415957467": {"m_Text": ["Reset", "Redefinir"]},

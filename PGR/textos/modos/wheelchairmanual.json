@@ -1,6 +1,6 @@
 {
   "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualactivityshow.tab.bytes": {
-    "1": {"Name": ["Thunderbolt Manual", null]}
+    "1": {"Name": ["Firestorm Manual", "Manual da Tempestade de Fogo"]}
   },
   "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualclientconfig.tab.bytes": {
     "PlanTitle": {"Values[0]": ["Phase {0}", null]},
@@ -19,7 +19,13 @@
     "BpBuyUnavailableTip": {"Values[0]": ["Advanced Protocol is currently unavailable for purchase", null]},
     "BpBuyLabel": {"Values[0]": ["Purchase", null]},
     "BpOwnedLabel": {"Values[0]": ["Owned", null]},
-    "BpUnavailableLabel": {"Values[0]": ["Unavailable", null]}
+    "BpUnavailableLabel": {"Values[0]": ["Unavailable", null]},
+    "PlanLimitedRewardTips": {"Values[0]": ["Limited-time rewards expire in {0}", "As recompensas por tempo limitado expiram em {0}"]},
+    "CoreRewardTitle": {"Values[0]": ["Core Reward", "Recompensa Principal"]},
+    "BpSwitchTip": {"Values[0]": ["Tap to switch between Protocols", "Toque para alternar entre os Protocolos"]},
+    "BpPastRewardTip": {"Values[0]": ["<color=#FF8673>Rewards from purchased protocols</color> are retained and will be collected together with your current rewards.", "<color=#FF8673>As recompensas dos protocolos comprados</color> ficam guardadas e serão coletadas junto com as recompensas atuais."]},
+    "LottoCountdownFormat": {"Values[0]": ["Ends in: {0}", "Termina em: {0}"]},
+    "LimitedRewardCountdownFormat": {"Values[0]": ["Limited-Time Reward: {0}", "Recompensa por Tempo Limitado: {0}"]}
   },
   "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualguidekind.tab.bytes": {
     "1": {"Name": ["Black Card", null]},
@@ -35,13 +41,15 @@
     "2": {"MainTitle": ["Meritorious Reward", null], "SecondTitle": ["Reward [Amplifier] Character", null]},
     "3": {"MainTitle": ["Phase Mission", null]},
     "4": {"MainTitle": ["Thunderbolt Research", null], "SecondTitle": ["Research Character", null]},
-    "5": {"MainTitle": ["Meritorious Supply", null]},
-    "6": {"MainTitle": ["Thunderbolt Tutorial", null]},
-    "7": {"MainTitle": ["Event Guide", null]}
+    "5": {"MainTitle": ["Firestorm Research", "Pesquisa da Tempestade de Fogo"], "SecondTitle": ["Research Character", "Personagem de Pesquisa"]},
+    "6": {"MainTitle": ["Meritorious Supply", "Fornecimento Meritório"]},
+    "7": {"MainTitle": ["Firestorm Training", "Treino da Tempestade de Fogo"]},
+    "8": {"MainTitle": ["Event Guide", "Guia do Evento"]}
   },
   "assets/temp/bytes/share/wheelchairmanual/wheelchairmanualbattlepassmanual.tab.bytes": {
     "1001": {"Name": ["Basic Protocol", null], "Desc": ["Unlock No. 21: Feral at Lv.10", null]},
-    "1002": {"Name": ["Advanced Protocol", null], "Desc": ["Unlock Managarm at Lv.10", null]}
+    "1002": {"Name": ["Previous Protocol", "Protocolo Anterior"], "Desc": ["Unlock Managarm at Lv.10", null]},
+    "1003": {"Name": ["Advanced Protocol", "Protocolo Avançado"], "Desc": ["Unlock Deathless Flame at Lv.10", "Desbloqueia Chama Imortal no Nv.10"]}
   },
   "assets/temp/bytes/share/wheelchairmanual/wheelchairmanualbattlepassplan.tab.bytes": {
     "1001": {"Name": ["Phase 1", null]},

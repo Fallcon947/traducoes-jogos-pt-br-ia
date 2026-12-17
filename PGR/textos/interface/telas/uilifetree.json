@@ -46,9 +46,7 @@
     "-7539899331872939130": {"m_Text": ["Meet any of the following conditions to unlock", "Atenda a qualquer uma das seguintes condições para desbloquear"]},
     "-5592976790263835881": {"m_Text": ["Experience this character's story?", "Vivenciar a história deste personagem?"]},
     "-5033944821033322498": {"m_Text": ["GO", "IR"]},
-    "-3382193883904231280": {"m_Text": ["GO", "IR"]},
-    "-2977006301202619059": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
-    "2110268276337624118": {"m_Text": ["GO", "IR"]}
+    "-2977006301202619059": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]}
   },
   "prefab:resource/matrix/59d134672b8f8d38.uab": {
     "_nome": "assets/product/ui/prefab/uilifetree/uilifetreeguide.prefab",
@@ -78,9 +76,9 @@
   },
   "prefab:resource/matrix/752539b5b5c5d3da.uab": {
     "_nome": "assets/product/ui/prefab/uilifetree/uilifetreeconstellationdetail.prefab",
-    "-8562921113132872542": {"m_Text": ["Full Screen", "Tela cheia"]},
-    "-5633975500293575190": {"m_Text": ["Full Screen", "Tela cheia"]},
     "-2974484488030625772": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
-    "-401319718815433482": {"m_Text": ["Full Screen", "Tela cheia"]}
+    "-401319718815433482": {"m_Text": ["Full Screen", "Tela cheia"]},
+    "1096364495226787297": {"m_Text": ["Full Screen", "Tela cheia"]},
+    "4549782134445017382": {"m_Text": ["Full Screen", "Tela cheia"]}
   }
 }

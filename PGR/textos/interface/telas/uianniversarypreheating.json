@@ -16,11 +16,11 @@
     "21709238610057860": {"m_Text": ["Back", "Voltar"]},
     "1956432709161949410": {"m_Text": ["Main", "Principal"]},
     "7313082413997295206": {"m_Text": ["Back", "Voltar"]},
-    "-6820735188279013906": {"m_Text": ["View:", "Ver:"]},
-    "-3802273036195930861": {"m_Text": ["Reward Preview", "Visualização da recompensa"]},
-    "1665283595842708139": {"m_Text": ["Participate in the event to receive:", "Participe do evento para receber:"]},
-    "4571534693015357169": {"m_Text": ["Reward Preview", "Visualização da recompensa"]},
-    "7383530387163450887": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
-    "8152858585964912331": {"m_Text": ["Claimed", "Resgatado"]}
+    "-6820735188279013906": {"_antes": {"m_Text": ["View:", "Ver:"]}, "m_Text": ["Watch:", "Assistir:"]},
+    "-6306317261879295305": {"m_Text": ["Reward Preview", "Visualização da recompensa"]},
+    "-967719316948571313": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
+    "2788995896895793272": {"m_Text": ["Reward Preview", "Visualização da recompensa"]},
+    "2824877835834734892": {"m_Text": ["Participate in the event to receive:", "Participe do evento para receber:"]},
+    "7334596173025838059": {"m_Text": ["Claimed", "Resgatado"]}
   }
 }

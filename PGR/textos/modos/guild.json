@@ -140,7 +140,10 @@
     "22100106": {"Name": ["Daybreak", null]},
     "22100107": {"Name": ["Aeternion", null]},
     "22100108": {"Name": ["Overruled", null]},
-    "22100109": {"Name": ["Final Glow", null]}
+    "22100109": {"Name": ["Final Glow", null]},
+    "22100110": {"Name": ["<size=22>Where Feathers Touch the Snow</size>", "<size=22>Onde as Penas Tocam a Neve</size>"]},
+    "22100111": {"Name": ["<size=24>Farewell to the Banished</size>", "<size=24>Adeus aos Banidos</size>"]},
+    "22100112": {"Name": ["Endless Furrows", "Sulcos sem Fim"]}
   },
   "assets/temp/bytes/share/guild/guildheadportrait.tab.bytes": {
     "1": {"Name": ["F.O.S. College", null], "Describe": ["Use the emblem of [F.O.S. Military Command College] as the portrait of the United Command Bureau", null]},

@@ -20,12 +20,12 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**88,1% traduzido**: 785.958 de 892.480 textos (106.522 pendentes). Arquivos: 1216 de 1307 completos; faltam 91 (47 🔄 parciais e 44 ⬜ não iniciados).
+**88,2% traduzido**: 788.719 de 894.166 textos (105.447 pendentes). Arquivos: 1215 de 1306 completos; faltam 91 (56 🔄 parciais e 35 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
-| arquivo | 100,0% | 13.552 / 13.552 | 0 | 1 / 0 / 0 | 0 |
-| combate | 84,2% | 22.542 / 26.765 | 4.223 | 0 / 1 / 0 | 1 |
+| arquivo | 100,0% | 13.643 / 13.643 | 0 | 1 / 0 / 0 | 0 |
+| combate | 85,4% | 22.906 / 26.835 | 3.929 | 0 / 1 / 0 | 1 |
 | historia/01 Historia principal | 100,0% | 147.231 / 147.231 | 0 | 45 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
 | historia/03 Floating Record | 100,0% | 68.678 / 68.678 | 0 | 17 / 0 / 0 | 0 |
@@ -45,14 +45,14 @@ Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arq
 | historia/Afinidade | 100,0% | 56.554 / 56.554 | 0 | 135 / 0 / 0 | 0 |
 | historia/Outras | 100,0% | 4.072 / 4.072 | 0 | 16 / 0 / 0 | 0 |
 | historia/Sem capitulo | 100,0% | 3.762 / 3.762 | 0 | 8 / 0 / 0 | 0 |
-| historia/resumos.json | 100,0% | 6.487 / 6.487 | 0 | 1 / 0 / 0 | 0 |
-| interface | 100,0% | 14.356 / 14.356 | 0 | 7 / 0 / 0 | 0 |
-| interface/telas | 100,0% | 48.778 / 48.778 | 0 | 804 / 0 / 0 | 0 |
-| itens | 100,0% | 29.959 / 29.959 | 0 | 11 / 0 / 0 | 0 |
-| missoes | 78,9% | 80.764 / 102.406 | 21.642 | 1 / 7 / 0 | 7 |
-| modos | 25,5% | 22.413 / 87.947 | 65.534 | 0 / 32 / 44 | 76 |
-| personagens | 84,0% | 79.270 / 94.393 | 15.123 | 3 / 7 / 0 | 7 |
-| tutoriais | 100,0% | 43.861 / 43.861 | 0 | 3 / 0 / 0 | 0 |
+| historia/resumos.json | 100,0% | 6.549 / 6.549 | 0 | 1 / 0 / 0 | 0 |
+| interface | 100,0% | 14.680 / 14.680 | 0 | 7 / 0 / 0 | 0 |
+| interface/telas | 100,0% | 46.584 / 46.584 | 0 | 803 / 0 / 0 | 0 |
+| itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
+| missoes | 79,0% | 81.514 / 103.119 | 21.605 | 1 / 7 / 0 | 7 |
+| modos | 27,1% | 24.102 / 88.894 | 64.792 | 0 / 41 / 35 | 76 |
+| personagens | 84,2% | 80.430 / 95.551 | 15.121 | 3 / 7 / 0 | 7 |
+| tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -75,14 +75,14 @@ Se repetem a cada atualização do jogo, a cada revisão ou a cada versão, e nu
 
 ## 1. Acompanhar o jogo (sempre que houver atualização) — [pouco]
 
-O PGR recebe atualizações de recursos sem mudar a versão (4.9.1). Quando o launcher acusar "Índice de recursos diferente":
+O PGR recebe atualizações de recursos sem mudar a versão e, às vezes, versões novas (a 7.0.0 veio depois da 4.9.1). Quando o launcher acusar "Índice de recursos diferente" ou a versão mudar:
 
 1. `extrair_textos.py "<jogo>/PGR_Data/StreamingAssets" extracao --todos` (lê os originais do backup do launcher onde o jogo está traduzido). **[mínimo]**
 2. `atualizar.py "<jogo>"` (diagnóstico) e depois `--gravar`. O script renova o EN, marca como pendente o que mudou, acrescenta textos novos e move para o arquivo certo as cenas cujo capítulo mudou de número ou de nome. **[mínimo]**
 3. Traduzir o que ficou pendente (`lotes.py resumo`). Costuma ser **[pouco]**; um evento grande novo pode chegar a **[médio]**.
 4. Publicar (etapa 4).
 
-Última vez: ✅ dezembro de 2026 (Time Trace). Foram 3 cenas novas, 1 capítulo renumerado (044 → 045) e 1 evento renomeado.
+Última vez: ✅ dezembro de 2026 (jogo 7.0.0). Cerca de 8 mil textos novos e 1.486 com EN alterado, todos traduzidos (`lotes.py novo --desde <commit anterior ao extrator>`); 53 prefabs religados aos bundles novos e 218 bundles de telas antigas removidos pelo jogo. As 45 cenas do formato novo (`client/movie/drama/`) ainda não são extraídas.
 
 ## 2. QA contínuo — [mínimo] por etapa
 
@@ -114,7 +114,7 @@ Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A confer�
 - `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - Teste no jogo pelo usuário antes de publicar. `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v1.7 (dezembro de 2026: resumos das cenas, termos e créditos dos vídeos; `historia/resumos.json` concluído).
+Última vez: ✅ v1.8 (dezembro de 2026: jogo 7.0.0, com todos os textos novos da atualização).
 
 ---
 
@@ -159,7 +159,7 @@ Feitas por script, com a IA conferindo só uma amostra:
 
 ## 7. Pendências pequenas — ✅ concluída
 
-<!-- etapa: historia/ interface/ !historia/resumos.json -->**Progresso:** ✅ 100% (487.110 textos em 1196 arquivo(s)).<!-- /etapa -->
+<!-- etapa: historia/ interface/ !historia/resumos.json -->**Progresso:** ✅ 100% (485.240 textos em 1195 arquivo(s)).<!-- /etapa -->
 
 História, interface e telas sem pendências (dezembro de 2026). Novas pendências dessas áreas, depois de uma atualização do jogo, entram pela etapa 1.
 
@@ -230,7 +230,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 73,7% (298.848 de 405.370 textos); 106.522 pendentes em 91 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 74,2% (303.479 de 408.926 textos); 105.447 pendentes em 91 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -238,19 +238,19 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 
 1. ✅ Tutoriais, dicas de combate e itens (v1.1 e v1.2), menos os textos novos abaixo.
 2. 🔄 Modos de jogo (`modos/`): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
-   <!-- etapa: modos/ -->**Progresso:** 25,5% (22.413 de 87.947 textos); 65.534 pendentes em 76 de 76 arquivo(s).<!-- /etapa -->
+   <!-- etapa: modos/ -->**Progresso:** 27,1% (24.102 de 88.894 textos); 64.792 pendentes em 76 de 76 arquivo(s).<!-- /etapa -->
 3. 🔄 Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
-   <!-- etapa: missoes/ -->**Progresso:** 78,9% (80.764 de 102.406 textos); 21.642 pendentes em 7 de 8 arquivo(s).<!-- /etapa -->
+   <!-- etapa: missoes/ -->**Progresso:** 79,0% (81.514 de 103.119 textos); 21.605 pendentes em 7 de 8 arquivo(s).<!-- /etapa -->
 4. 🔄 Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
-   <!-- etapa: personagens/ -->**Progresso:** 84,0% (79.270 de 94.393 textos); 15.123 pendentes em 7 de 10 arquivo(s).<!-- /etapa -->
+   <!-- etapa: personagens/ -->**Progresso:** 84,2% (80.430 de 95.551 textos); 15.121 pendentes em 7 de 10 arquivo(s).<!-- /etapa -->
 5. 🔄 Arquivo (`arquivo/archive.json`: lore de memórias, armas, CUBs, CGs e cartas). **[alto]**
-   <!-- etapa: arquivo/ -->**Progresso:** ✅ 100% (13.552 textos em 1 arquivo(s)).<!-- /etapa -->
+   <!-- etapa: arquivo/ -->**Progresso:** ✅ 100% (13.643 textos em 1 arquivo(s)).<!-- /etapa -->
 6. 🔄 Combate (`combate/fight.json`: frases exibidas em combate e diálogos de fase). **[alto]**
-   <!-- etapa: combate/ -->**Progresso:** 84,2% (22.542 de 26.765 textos); 4.223 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+   <!-- etapa: combate/ -->**Progresso:** 85,4% (22.906 de 26.835 textos); 3.929 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
 7. 🔄 Itens (`itens/`, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais e resumos da história. **[alto]**
-   - `itens/`: <!-- etapa: itens/ -->**Progresso:** ✅ 100% (29.959 textos em 11 arquivo(s)).<!-- /etapa -->
-   - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** ✅ 100% (43.861 textos em 3 arquivo(s)).<!-- /etapa -->
-   - `historia/resumos.json`: <!-- etapa: historia/resumos.json -->**Progresso:** ✅ 100% (6.487 textos em 1 arquivo(s)).<!-- /etapa -->
+   - `itens/`: <!-- etapa: itens/ -->**Progresso:** ✅ 100% (30.278 textos em 11 arquivo(s)).<!-- /etapa -->
+   - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** ✅ 100% (44.057 textos em 3 arquivo(s)).<!-- /etapa -->
+   - `historia/resumos.json`: <!-- etapa: historia/resumos.json -->**Progresso:** ✅ 100% (6.549 textos em 1 arquivo(s)).<!-- /etapa -->
 
 ## 10. Legendas dos vídeos (`textos/legendas/`) — 🔄 em andamento, [alto]
 
@@ -275,20 +275,20 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## combate
 
-84,2% traduzido · 4.223 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 0 ✅ completo(s).
+85,4% traduzido · 3.929 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 0 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `combate/fight.json` | 84,2% | 4.223 | 26.765 |
+| 🔄 | `combate/fight.json` | 85,4% | 3.929 | 26.835 |
 
 <details><summary><code>combate/fight.json</code>: 24 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `words.tab.bytes` | 0,0% | 1.417 | 1.417 |
-| ⬜ | `fightmovietalkactor.tab.bytes` | 0,0% | 1.080 | 1.080 |
-| 🔄 | `npcaffix.tab.bytes` | 4,7% | 1.067 | 1.120 |
-| ⬜ | `npccv.tab.bytes` | 0,0% | 183 | 183 |
+| 🔄 | `fightmovietalkactor.tab.bytes` | 0,1% | 1.079 | 1.080 |
+| 🔄 | `npcaffix.tab.bytes` | 32,4% | 774 | 1.145 |
+| 🔄 | `npccv.tab.bytes` | 5,2% | 183 | 193 |
 | ⬜ | `mappintemplate.tab.bytes` | 0,0% | 64 | 64 |
 | 🔄 | `movietalk000024.tab.bytes` | 49,2% | 63 | 124 |
 | ⬜ | `capturev217npcaction.tab.bytes` | 0,0% | 50 | 50 |
@@ -314,51 +314,51 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## missoes
 
-78,9% traduzido · 21.642 pendentes · 7 arquivo(s) faltando (7 🔄, 0 ⬜) e 1 ✅ completo(s).
+79,0% traduzido · 21.605 pendentes · 7 arquivo(s) faltando (7 🔄, 0 ⬜) e 1 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `missoes/fuben.json` | 66,2% | 20.639 | 61.068 |
-| 🔄 | `missoes/signin.json` | 32,9% | 429 | 639 |
+| 🔄 | `missoes/fuben.json` | 66,4% | 20.607 | 61.276 |
+| 🔄 | `missoes/signin.json` | 34,4% | 425 | 648 |
 | 🔄 | `missoes/scoretower.json` | 0,3% | 332 | 333 |
 | 🔄 | `missoes/skytower.json` | 96,2% | 108 | 2.836 |
 | 🔄 | `missoes/newactivitycalendar.json` | 18,8% | 52 | 64 |
-| 🔄 | `missoes/task.json` | 99,8% | 49 | 27.460 |
-| 🔄 | `missoes/activity.json` | 74,0% | 33 | 127 |
+| 🔄 | `missoes/task.json` | 99,8% | 49 | 27.917 |
+| 🔄 | `missoes/activity.json` | 74,8% | 32 | 127 |
 
-<details><summary><code>missoes/fuben.json</code>: 303 tabela(s) com pendências</summary>
+<details><summary><code>missoes/fuben.json</code>: 301 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `riftplugin.tab.bytes` | 0,0% | 1.634 | 1.634 |
-| 🔄 | `bosssinglestage.tab.bytes` | 58,4% | 1.571 | 3.780 |
+| 🔄 | `bosssinglestage.tab.bytes` | 58,6% | 1.571 | 3.793 |
 | 🔄 | `reformaffixsource.tab.bytes` | 1,9% | 1.551 | 1.581 |
 | ⬜ | `babeltowerbuffgroupdetails.tab.bytes` | 0,0% | 768 | 768 |
 | ⬜ | `reformenemytarget.tab.bytes` | 0,0% | 550 | 550 |
 | 🔄 | `supertowerplugin.tab.bytes` | 1,5% | 536 | 544 |
-| 🔄 | `transfinitestage.tab.bytes` | 15,8% | 512 | 608 |
+| 🔄 | `transfinitestage.tab.bytes` | 19,7% | 512 | 638 |
 | ⬜ | `twosidetowerfeature.tab.bytes` | 0,0% | 495 | 495 |
 | 🔄 | `supertowerenhancer.tab.bytes` | 1,6% | 492 | 500 |
 | ⬜ | `simulatedcombataddition.tab.bytes` | 0,0% | 430 | 430 |
 | ⬜ | `roguelikebuffdetails.tab.bytes` | 0,0% | 411 | 411 |
-| 🔄 | `battleexperiment.tab.bytes` | 44,9% | 406 | 737 |
+| 🔄 | `battleexperiment.tab.bytes` | 45,6% | 406 | 747 |
 | ⬜ | `reformenemybuffdetail.tab.bytes` | 0,0% | 362 | 362 |
 | ⬜ | `couplecombatstage.tab.bytes` | 0,0% | 331 | 331 |
 | ⬜ | `reformaffixgroup.tab.bytes` | 0,0% | 327 | 327 |
 | ⬜ | `reformenv.tab.bytes` | 0,0% | 281 | 281 |
 | 🔄 | `strongholdbuff.tab.bytes` | 1,4% | 272 | 276 |
-| ⬜ | `transfinitestrengthen.tab.bytes` | 0,0% | 268 | 268 |
+| 🔄 | `transfinitestrengthen.tab.bytes` | 4,3% | 268 | 280 |
 | ⬜ | `exploreeventpool.tab.bytes` | 0,0% | 263 | 263 |
 | ⬜ | `reformbuff.tab.bytes` | 0,0% | 262 | 262 |
 | 🔄 | `areastage.tab.bytes` | 74,2% | 259 | 1.003 |
 | ⬜ | `expeditioncombo.tab.bytes` | 0,0% | 240 | 240 |
 | ⬜ | `couplecombatcharacter.tab.bytes` | 0,0% | 232 | 232 |
-| 🔄 | `teachingtreasure.tab.bytes` | 46,6% | 217 | 406 |
-| ⬜ | `experimentlevel.tab.bytes` | 0,0% | 205 | 205 |
+| 🔄 | `teachingtreasure.tab.bytes` | 47,5% | 217 | 413 |
 | ⬜ | `reformbalanceaffix.tab.bytes` | 0,0% | 204 | 204 |
+| 🔄 | `experimentlevel.tab.bytes` | 4,8% | 199 | 209 |
 | ⬜ | `rpgtalent.tab.bytes` | 0,0% | 196 | 196 |
 | ⬜ | `explorenode.tab.bytes` | 0,0% | 194 | 194 |
-| ⬜ | `bosssinglechallengefeature.tab.bytes` | 0,0% | 174 | 174 |
+| 🔄 | `bosssinglechallengefeature.tab.bytes` | 1,1% | 174 | 176 |
 | ⬜ | `hackstage.tab.bytes` | 0,0% | 174 | 174 |
 | ⬜ | `exploreeventpoolres.tab.bytes` | 0,0% | 172 | 172 |
 | 🔄 | `roguelikespecialeventgroupitem.tab.bytes` | 68,6% | 172 | 548 |
@@ -378,7 +378,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `multidimbuffdetails.tab.bytes` | 1,0% | 103 | 104 |
 | ⬜ | `supersmashbroscorelevel.tab.bytes` | 0,0% | 100 | 100 |
 | ⬜ | `escapestage.tab.bytes` | 0,0% | 94 | 94 |
-| ⬜ | `practicegroupdetail.tab.bytes` | 0,0% | 89 | 89 |
+| 🔄 | `practicegroupdetail.tab.bytes` | 1,1% | 89 | 90 |
 | 🔄 | `maverick2stage.tab.bytes` | 1,1% | 88 | 89 |
 | ⬜ | `pivotcombatstagelib.tab.bytes` | 0,0% | 88 | 88 |
 | ⬜ | `escapetacticsnode.tab.bytes` | 0,0% | 87 | 87 |
@@ -417,7 +417,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `monstercombatmonsterdetail.tab.bytes` | 16,7% | 40 | 48 |
 | ⬜ | `expeditionchildcombo.tab.bytes` | 0,0% | 39 | 39 |
 | ⬜ | `niereastereggclient.tab.bytes` | 0,0% | 39 | 39 |
-| 🔄 | `partnerteachingchapter.tab.bytes` | 46,6% | 39 | 73 |
+| 🔄 | `partnerteachingchapter.tab.bytes` | 47,3% | 39 | 74 |
 | 🔄 | `maintaineractionevent.tab.bytes` | 37,7% | 38 | 61 |
 | ⬜ | `niersupportskillclient.tab.bytes` | 0,0% | 36 | 36 |
 | ⬜ | `soloreformstage.tab.bytes` | 0,0% | 36 | 36 |
@@ -450,7 +450,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `supersmashbrosassistance.tab.bytes` | 0,0% | 23 | 23 |
 | ⬜ | `babeltowerbuff.tab.bytes` | 0,0% | 22 | 22 |
 | ⬜ | `monstercombatstagedetail.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `bountychallengestage.tab.bytes` | 0,0% | 20 | 20 |
 | ⬜ | `coursechapter.tab.bytes` | 0,0% | 20 | 20 |
 | ⬜ | `reformmembergroup.tab.bytes` | 0,0% | 20 | 20 |
 | ⬜ | `supersmashbroscore.tab.bytes` | 0,0% | 20 | 20 |
@@ -469,11 +468,11 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `maverick3story.tab.bytes` | 0,0% | 16 | 16 |
 | ⬜ | `maverickskilldesc.tab.bytes` | 0,0% | 16 | 16 |
 | ⬜ | `monstercombatbuff.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `nierrepeatablestageclient.tab.bytes` | 0,0% | 16 | 16 |
 | ⬜ | `pivotcombatregion.tab.bytes` | 0,0% | 16 | 16 |
 | 🔄 | `specialtrainalbumconfig.tab.bytes` | 30,4% | 16 | 23 |
 | 🔄 | `cerberusgamechallenge.tab.bytes` | 40,0% | 15 | 25 |
 | ⬜ | `multidimdifficultydetail.tab.bytes` | 0,0% | 15 | 15 |
+| 🔄 | `nierrepeatablestageclient.tab.bytes` | 6,2% | 15 | 16 |
 | 🔄 | `chapter.tab.bytes` | 89,6% | 14 | 135 |
 | ⬜ | `explorechapter.tab.bytes` | 0,0% | 14 | 14 |
 | ⬜ | `fubensecondtag.tab.bytes` | 0,0% | 14 | 14 |
@@ -508,7 +507,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `assignchapter.tab.bytes` | 0,0% | 8 | 8 |
 | ⬜ | `maverick2robot.tab.bytes` | 0,0% | 8 | 8 |
 | ⬜ | `monstercombatmonster.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `practicechapter.tab.bytes` | 0,0% | 8 | 8 |
 | ⬜ | `roguelikesupportstationdetails.tab.bytes` | 0,0% | 8 | 8 |
 | ⬜ | `simulatetraingroup.tab.bytes` | 0,0% | 8 | 8 |
 | 🔄 | `strongholdrune.tab.bytes` | 11,1% | 8 | 9 |
@@ -530,6 +528,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `maverick2stagetype.tab.bytes` | 0,0% | 6 | 6 |
 | 🔄 | `maverick2talent.tab.bytes` | 92,7% | 6 | 82 |
 | ⬜ | `niertask.tab.bytes` | 0,0% | 6 | 6 |
+| 🔄 | `practicechapter.tab.bytes` | 25,0% | 6 | 8 |
 | ⬜ | `reformchapter.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `riftfiltertag.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `rungamegroup.tab.bytes` | 0,0% | 6 | 6 |
@@ -571,7 +570,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `supplyreward.tab.bytes` | 0,0% | 4 | 4 |
 | ⬜ | `transfinitetowerchapter.tab.bytes` | 0,0% | 4 | 4 |
 | ⬜ | `bosssection.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `bountychallengemonster.tab.bytes` | 0,0% | 3 | 3 |
 | ⬜ | `maverickmember.tab.bytes` | 0,0% | 3 | 3 |
 | ⬜ | `multidimcareer.tab.bytes` | 0,0% | 3 | 3 |
 | ⬜ | `multidimtheme.tab.bytes` | 0,0% | 3 | 3 |
@@ -641,9 +639,9 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `summermessage.tab.bytes` | 0,0% | 267 | 267 |
-| 🔄 | `subround.tab.bytes` | 47,9% | 152 | 292 |
-| ⬜ | `signcard.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `signfirstrecharge.tab.bytes` | 0,0% | 4 | 4 |
+| 🔄 | `subround.tab.bytes` | 49,8% | 149 | 297 |
+| 🔄 | `signcard.tab.bytes` | 40,0% | 6 | 10 |
+| 🔄 | `signfirstrecharge.tab.bytes` | 25,0% | 3 | 4 |
 
 </details>
 
@@ -693,28 +691,23 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `activity.tab.bytes` | 47,3% | 29 | 55 |
+| 🔄 | `activity.tab.bytes` | 49,1% | 28 | 55 |
 | ⬜ | `activitylink.tab.bytes` | 0,0% | 4 | 4 |
 
 </details>
 
 ## modos
 
-25,5% traduzido · 65.534 pendentes · 76 arquivo(s) faltando (32 🔄, 44 ⬜) e 0 ✅ completo(s).
+27,1% traduzido · 64.792 pendentes · 76 arquivo(s) faltando (41 🔄, 35 ⬜) e 0 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `modos/punishaar.json` | 0,0% | 1.057 | 1.057 |
-| ⬜ | `modos/teamrecommend.json` | 0,0% | 707 | 707 |
-| ⬜ | `modos/itemcollection.json` | 0,0% | 485 | 485 |
 | ⬜ | `modos/taskforce.json` | 0,0% | 459 | 459 |
 | ⬜ | `modos/restaurant.json` | 0,0% | 428 | 428 |
 | ⬜ | `modos/regression2.json` | 0,0% | 369 | 369 |
-| ⬜ | `modos/nameplate.json` | 0,0% | 315 | 315 |
-| ⬜ | `modos/video.json` | 0,0% | 302 | 302 |
 | ⬜ | `modos/theatre6pvp.json` | 0,0% | 258 | 258 |
 | ⬜ | `modos/baseequip.json` | 0,0% | 216 | 216 |
-| ⬜ | `modos/musicplayer.json` | 0,0% | 200 | 200 |
 | ⬜ | `modos/attrib.json` | 0,0% | 171 | 171 |
 | ⬜ | `modos/activitybrief.json` | 0,0% | 127 | 127 |
 | ⬜ | `modos/report.json` | 0,0% | 114 | 114 |
@@ -722,18 +715,14 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `modos/bountytask.json` | 0,0% | 81 | 81 |
 | ⬜ | `modos/dailylottery.json` | 0,0% | 72 | 72 |
 | ⬜ | `modos/hostel.json` | 0,0% | 70 | 70 |
-| ⬜ | `modos/wheelchairmanual.json` | 0,0% | 63 | 63 |
 | ⬜ | `modos/newbirthdayplot.json` | 0,0% | 57 | 57 |
 | ⬜ | `modos/pay.json` | 0,0% | 48 | 48 |
-| ⬜ | `modos/uimain.json` | 0,0% | 48 | 48 |
-| ⬜ | `modos/config.json` | 0,0% | 46 | 46 |
 | ⬜ | `modos/radiosign.json` | 0,0% | 28 | 28 |
 | ⬜ | `modos/medal.json` | 0,0% | 24 | 24 |
 | ⬜ | `modos/regression4.json` | 0,0% | 24 | 24 |
 | ⬜ | `modos/login.json` | 0,0% | 22 | 22 |
 | ⬜ | `modos/festivalactivity.json` | 0,0% | 20 | 20 |
 | ⬜ | `modos/clickcleargame.json` | 0,0% | 16 | 16 |
-| ⬜ | `modos/switchablescene.json` | 0,0% | 16 | 16 |
 | ⬜ | `modos/team.json` | 0,0% | 16 | 16 |
 | ⬜ | `modos/calendar.json` | 0,0% | 14 | 14 |
 | ⬜ | `modos/reviewactivity.json` | 0,0% | 13 | 13 |
@@ -748,38 +737,47 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `modos/musicscene.json` | 0,0% | 4 | 4 |
 | ⬜ | `modos/reward.json` | 0,0% | 4 | 4 |
 | ⬜ | `modos/boardeffect.json` | 0,0% | 1 | 1 |
-| 🔄 | `modos/miniactivity.json` | 13,0% | 12.090 | 13.899 |
-| 🔄 | `modos/statussyncfight.json` | 20,2% | 9.226 | 11.561 |
-| 🔄 | `modos/dormitory.json` | 13,8% | 4.628 | 5.366 |
+| 🔄 | `modos/miniactivity.json` | 13,2% | 12.077 | 13.917 |
+| 🔄 | `modos/statussyncfight.json` | 21,8% | 9.148 | 11.705 |
+| 🔄 | `modos/dormitory.json` | 14,3% | 4.628 | 5.401 |
 | 🔄 | `modos/theatre3.json` | 42,7% | 4.220 | 7.371 |
 | 🔄 | `modos/theatre5.json` | 18,6% | 4.019 | 4.938 |
 | 🔄 | `modos/roguesim.json` | 15,4% | 3.523 | 4.164 |
 | 🔄 | `modos/trpg.json` | 18,5% | 3.504 | 4.297 |
-| 🔄 | `modos/bigworld.json` | 27,5% | 2.420 | 3.339 |
-| 🔄 | `modos/dlcworld.json` | 6,8% | 1.578 | 1.693 |
+| 🔄 | `modos/bigworld.json` | 28,0% | 2.419 | 3.359 |
 | 🔄 | `modos/biancatheatre.json` | 57,2% | 1.443 | 3.370 |
 | 🔄 | `modos/planetrunning.json` | 7,8% | 1.313 | 1.424 |
 | 🔄 | `modos/theatre4.json` | 73,2% | 1.287 | 4.811 |
 | 🔄 | `modos/blackrockchess.json` | 6,6% | 1.160 | 1.242 |
-| 🔄 | `modos/guild.json` | 3,2% | 1.088 | 1.124 |
+| 🔄 | `modos/guild.json` | 3,5% | 1.088 | 1.127 |
 | 🔄 | `modos/samecolorgame.json` | 1,6% | 1.076 | 1.094 |
 | 🔄 | `modos/theatre.json` | 46,1% | 986 | 1.828 |
 | 🔄 | `modos/pbr.json` | 24,0% | 978 | 1.286 |
+| 🔄 | `modos/dlcworld.json` | 54,8% | 976 | 2.157 |
 | 🔄 | `modos/theatre6.json` | 55,6% | 951 | 2.144 |
 | 🔄 | `modos/moewar.json` | 33,7% | 903 | 1.362 |
-| 🔄 | `modos/guilddorm.json` | 56,0% | 844 | 1.918 |
+| 🔄 | `modos/guilddorm.json` | 56,1% | 844 | 1.921 |
+| 🔄 | `modos/teamrecommend.json` | 0,3% | 707 | 709 |
 | 🔄 | `modos/areawar.json` | 4,8% | 521 | 547 |
 | 🔄 | `modos/dlchunt.json` | 4,9% | 488 | 513 |
+| 🔄 | `modos/itemcollection.json` | 4,2% | 485 | 506 |
+| 🔄 | `modos/nameplate.json` | 1,3% | 315 | 319 |
 | 🔄 | `modos/guildwar.json` | 60,9% | 304 | 777 |
+| 🔄 | `modos/video.json` | 32,3% | 293 | 433 |
 | 🔄 | `modos/goldenminer.json` | 78,5% | 209 | 972 |
-| 🔄 | `modos/race.json` | 16,0% | 179 | 213 |
+| 🔄 | `modos/musicplayer.json` | 16,5% | 192 | 230 |
+| 🔄 | `modos/race.json` | 39,3% | 156 | 257 |
 | 🔄 | `modos/chesspursuit.json` | 8,4% | 131 | 143 |
-| 🔄 | `modos/guildsign.json` | 14,4% | 131 | 153 |
+| 🔄 | `modos/guildsign.json` | 14,9% | 131 | 154 |
 | 🔄 | `modos/pokemon.json` | 25,0% | 81 | 108 |
-| 🔄 | `modos/lifetree.json` | 7,4% | 75 | 81 |
+| 🔄 | `modos/lifetree.json` | 12,8% | 75 | 86 |
+| 🔄 | `modos/wheelchairmanual.json` | 20,5% | 58 | 73 |
 | 🔄 | `modos/linkcraft.json` | 10,9% | 49 | 55 |
+| 🔄 | `modos/config.json` | 4,2% | 46 | 48 |
+| 🔄 | `modos/uimain.json` | 13,5% | 45 | 52 |
 | 🔄 | `modos/regression3.json` | 28,1% | 41 | 57 |
 | 🔄 | `modos/slotmachines.json` | 20,5% | 35 | 44 |
+| 🔄 | `modos/switchablescene.json` | 27,3% | 16 | 22 |
 
 <details><summary><code>modos/punishaar.json</code>: 11 tabela(s) com pendências</summary>
 
@@ -796,18 +794,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `punishaarenemy.tab.bytes` | 0,0% | 8 | 8 |
 | ⬜ | `punishaarcardtag.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `punishaaractivity.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/teamrecommend.json</code>: 5 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `teamrecommendbaseformation.tab.bytes` | 0,0% | 479 | 479 |
-| ⬜ | `teamrecommendcharactertarget.tab.bytes` | 0,0% | 185 | 185 |
-| ⬜ | `teamrecommendformation.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `teamrecommendprogressweight.tab.bytes` | 0,0% | 13 | 13 |
-| ⬜ | `teamrecommendconfig.tab.bytes` | 0,0% | 6 | 6 |
 
 </details>
 
@@ -913,40 +899,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 </details>
 
-<details><summary><code>modos/wheelchairmanual.json</code>: 9 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `wheelchairmanualclientconfig.tab.bytes` | 0,0% | 17 | 17 |
-| ⬜ | `wheelchairmanualguideactivity.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `wheelchairmanualtabs.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `wheelchairmanualbattlepassplan.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `wheelchairmanualguideweekactivity.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `wheelchairmanualbattlepassmanual.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `wheelchairmanualguidekind.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `wheelchairmanualpassportprefab.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `wheelchairmanualactivityshow.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/uimain.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `activitybtn.tab.bytes` | 0,0% | 47 | 47 |
-| ⬜ | `activitytoasthall.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/config.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `clientconfig.tab.bytes` | 0,0% | 36 | 36 |
-| ⬜ | `config.tab.bytes` | 0,0% | 10 | 10 |
-
-</details>
-
 <details><summary><code>modos/radiosign.json</code>: 2 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
@@ -988,15 +940,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 </details>
 
-<details><summary><code>modos/switchablescene.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `switchablesceneclientconfig.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `switchablescenesettings.tab.bytes` | 0,0% | 6 | 6 |
-
-</details>
-
 <details><summary><code>modos/mentorship.json</code>: 2 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
@@ -1015,7 +958,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 </details>
 
-<details><summary><code>modos/miniactivity.json</code>: 185 tabela(s) com pendências</summary>
+<details><summary><code>modos/miniactivity.json</code>: 184 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -1047,7 +990,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `temple2block.tab.bytes` | 0,0% | 84 | 84 |
 | 🔄 | `fangkuaistage.tab.bytes` | 10,8% | 83 | 93 |
 | ⬜ | `colortablestage.tab.bytes` | 0,0% | 80 | 80 |
-| ⬜ | `anniversarypreheatingcontent.tab.bytes` | 0,0% | 78 | 78 |
+| 🔄 | `anniversarypreheatingcontent.tab.bytes` | 1,3% | 77 | 78 |
 | ⬜ | `rpgmakergamemodel.tab.bytes` | 0,0% | 74 | 74 |
 | 🔄 | `temple2bubble.tab.bytes` | 17,4% | 71 | 86 |
 | ⬜ | `luckytenantstagetask.tab.bytes` | 0,0% | 70 | 70 |
@@ -1106,10 +1049,10 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `temple2map.tab.bytes` | 0,0% | 15 | 15 |
 | ⬜ | `arrangementgameselection.tab.bytes` | 0,0% | 14 | 14 |
 | ⬜ | `fangkuaiactivity.tab.bytes` | 0,0% | 13 | 13 |
-| 🔄 | `accumulateexpendactivity.tab.bytes` | 36,8% | 12 | 19 |
+| 🔄 | `accumulateexpendactivity.tab.bytes` | 40,0% | 12 | 20 |
 | 🔄 | `combaccumulateexpendactivity.tab.bytes` | 33,3% | 12 | 18 |
 | ⬜ | `doomsdayresourceallot.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `dyemergechapter.tab.bytes` | 0,0% | 12 | 12 |
+| 🔄 | `dyemergechapter.tab.bytes` | 50,0% | 12 | 24 |
 | ⬜ | `fangkuaiarchieve.tab.bytes` | 0,0% | 12 | 12 |
 | ⬜ | `linearithmeticchapter.tab.bytes` | 0,0% | 12 | 12 |
 | ⬜ | `luckytenant2bond.tab.bytes` | 0,0% | 12 | 12 |
@@ -1120,7 +1063,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `game2048blocktype.tab.bytes` | 0,0% | 10 | 10 |
 | ⬜ | `luckytenantchessskill.tab.bytes` | 0,0% | 10 | 10 |
 | ⬜ | `rpgmakergameanimation.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `anniversaryactivity.tab.bytes` | 0,0% | 9 | 9 |
 | ⬜ | `colortablewincondition.tab.bytes` | 0,0% | 9 | 9 |
 | ⬜ | `composegoods.tab.bytes` | 0,0% | 9 | 9 |
 | ⬜ | `livwarmactivitystagelocal.tab.bytes` | 0,0% | 9 | 9 |
@@ -1130,19 +1072,19 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `fangkuaiclientconfig.tab.bytes` | 0,0% | 8 | 8 |
 | ⬜ | `pickfliptextrule.tab.bytes` | 0,0% | 8 | 8 |
 | 🔄 | `turntableactivity.tab.bytes` | 50,0% | 8 | 16 |
-| ⬜ | `anniversarypreheatinggroup.tab.bytes` | 0,0% | 7 | 7 |
 | ⬜ | `fangkuaichapter.tab.bytes` | 0,0% | 7 | 7 |
 | ⬜ | `livwarmexttimeline.tab.bytes` | 0,0% | 7 | 7 |
 | ⬜ | `luckytenant2chapter.tab.bytes` | 0,0% | 7 | 7 |
 | ⬜ | `newyearlucklevel.tab.bytes` | 0,0% | 7 | 7 |
 | ⬜ | `rpgmakergameskilltype.tab.bytes` | 0,0% | 7 | 7 |
 | ⬜ | `accumulatedconsumedrawrule.tab.bytes` | 0,0% | 6 | 6 |
+| 🔄 | `anniversarypreheatinggroup.tab.bytes` | 14,3% | 6 | 7 |
 | ⬜ | `connectinglineactivity.tab.bytes` | 0,0% | 6 | 6 |
 | 🔄 | `dragpuzzleactivitypuzzle.tab.bytes` | 85,4% | 6 | 41 |
-| ⬜ | `dyemergeclientconfig.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `foolsdaymaininterface.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `pcgteam.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `couplet.tab.bytes` | 0,0% | 5 | 5 |
+| 🔄 | `dyemergeclientconfig.tab.bytes` | 16,7% | 5 | 6 |
 | ⬜ | `hitmouseactivity.tab.bytes` | 0,0% | 5 | 5 |
 | ⬜ | `hitmousegame.tab.bytes` | 0,0% | 5 | 5 |
 | ⬜ | `pacman2stagetips.tab.bytes` | 0,0% | 5 | 5 |
@@ -1178,8 +1120,8 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `map1000101.tab.bytes` | 0,0% | 2 | 2 |
 | ⬜ | `rpgmakergameplaymaindownhint.tab.bytes` | 0,0% | 2 | 2 |
 | ⬜ | `scratchticketactivity.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `stagememoryshow.tab.bytes` | 0,0% | 2 | 2 |
 | ⬜ | `temple2chapter.tab.bytes` | 0,0% | 2 | 2 |
+| 🔄 | `anniversaryactivity.tab.bytes` | 90,0% | 1 | 10 |
 | ⬜ | `arrangementgamecontrol.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `bagorganizeactivity.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `christmastree.tab.bytes` | 0,0% | 1 | 1 |
@@ -1188,7 +1130,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `concertpreheatingactivity.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `concertpreheatingstage.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `coupletactivitybase.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `dyemergeactivity.tab.bytes` | 0,0% | 1 | 1 |
+| 🔄 | `dyemergeactivity.tab.bytes` | 50,0% | 1 | 2 |
 | ⬜ | `foolsdayactivitybroadcast.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `linearithmeticclientconfig.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `luckytenantactivity.tab.bytes` | 0,0% | 1 | 1 |
@@ -1211,8 +1153,8 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| ⬜ | `sceneobjectbase.tab.bytes` | 0,0% | 335 | 335 |
-| ⬜ | `levelnpcbase.tab.bytes` | 0,0% | 281 | 281 |
+| 🔄 | `sceneobjectbase.tab.bytes` | 4,3% | 335 | 350 |
+| 🔄 | `levelnpcbase.tab.bytes` | 4,4% | 281 | 294 |
 | ⬜ | `sceneobjecttexts_4021.tab.bytes` | 0,0% | 237 | 237 |
 | ⬜ | `sceneobjecttexts_6003.tab.bytes` | 0,0% | 201 | 201 |
 | ⬜ | `fightguidestepdlc.tab.bytes` | 0,0% | 182 | 182 |
@@ -1220,7 +1162,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `sceneobjecttexts_6006.tab.bytes` | 0,0% | 167 | 167 |
 | ⬜ | `sceneobjecttexts_6005.tab.bytes` | 0,0% | 163 | 163 |
 | ⬜ | `sceneobjecttexts_6004.tab.bytes` | 0,0% | 160 | 160 |
-| ⬜ | `dramaskipdialog.tab.bytes` | 0,0% | 151 | 151 |
+| 🔄 | `dramaskipdialog.tab.bytes` | 6,2% | 151 | 161 |
 | ⬜ | `sceneobjecttexts_6002.tab.bytes` | 0,0% | 123 | 123 |
 | ⬜ | `npctext_4021.tab.bytes` | 0,0% | 94 | 94 |
 | ⬜ | `partroulette.tab.bytes` | 0,0% | 92 | 92 |
@@ -1240,7 +1182,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `fightguidesteprelinkimagevideo.tab.bytes` | 0,0% | 42 | 42 |
 | ⬜ | `dramalines_drama_2016_007.tab.bytes` | 0,0% | 41 | 41 |
 | 🔄 | `npctext_4006.tab.bytes` | 59,4% | 41 | 101 |
-| 🔄 | `sceneobjecttexts_1001.tab.bytes` | 25,5% | 41 | 55 |
+| 🔄 | `sceneobjecttexts_1001.tab.bytes` | 26,8% | 41 | 56 |
 | 🔄 | `dramalines_drama_1001_013.tab.bytes` | 2,4% | 40 | 41 |
 | ⬜ | `dramalines_drama60010125.tab.bytes` | 0,0% | 38 | 38 |
 | ⬜ | `dramalines_drama_2014_002.tab.bytes` | 0,0% | 38 | 38 |
@@ -1278,7 +1220,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `dramalines_quest_302701.tab.bytes` | 0,0% | 29 | 29 |
 | ⬜ | `dramalines_quest_6066.tab.bytes` | 0,0% | 29 | 29 |
 | ⬜ | `sceneobjecttexts_6007.tab.bytes` | 0,0% | 29 | 29 |
-| ⬜ | `dlctiptext.tab.bytes` | 0,0% | 28 | 28 |
+| 🔄 | `dlctiptext.tab.bytes` | 28,2% | 28 | 39 |
 | 🔄 | `dramalines_drama200129.tab.bytes` | 24,3% | 28 | 37 |
 | ⬜ | `dramalines_drama_1001_021.tab.bytes` | 0,0% | 28 | 28 |
 | ⬜ | `dramalines_dramanpc2100010.tab.bytes` | 0,0% | 28 | 28 |
@@ -1308,14 +1250,14 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `dramalines_drama_1001_035.tab.bytes` | 37,1% | 22 | 35 |
 | 🔄 | `dramalines_drama_2015_005.tab.bytes` | 24,1% | 22 | 29 |
 | ⬜ | `dramalines_dramanpcnanami8000108.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `fightguidesteprelinkcommentary.tab.bytes` | 0,0% | 22 | 22 |
+| 🔄 | `fightguidesteprelinkcommentary.tab.bytes` | 63,9% | 22 | 61 |
 | ⬜ | `fightrolltheatre.tab.bytes` | 0,0% | 22 | 22 |
 | ⬜ | `dramalines_drama200118.tab.bytes` | 0,0% | 21 | 21 |
 | ⬜ | `dramalines_drama60010134.tab.bytes` | 0,0% | 21 | 21 |
 | ⬜ | `dramalines_drama_1001_002.tab.bytes` | 0,0% | 21 | 21 |
 | 🔄 | `dramalines_drama_1001_036.tab.bytes` | 30,0% | 21 | 30 |
 | ⬜ | `dramalines_dramanpcqu8000107.tab.bytes` | 0,0% | 21 | 21 |
-| ⬜ | `interactoptiontype.tab.bytes` | 0,0% | 21 | 21 |
+| 🔄 | `interactoptiontype.tab.bytes` | 8,7% | 21 | 23 |
 | ⬜ | `dramalines_drama60010124.tab.bytes` | 0,0% | 20 | 20 |
 | 🔄 | `dramalines_drama_3004_006.tab.bytes` | 35,5% | 20 | 31 |
 | ⬜ | `dramalines_drama_7003_001.tab.bytes` | 0,0% | 20 | 20 |
@@ -1330,7 +1272,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `dramalines_drama_7003_021.tab.bytes` | 20,8% | 19 | 24 |
 | 🔄 | `dramalines_dramanpc2100018.tab.bytes` | 34,5% | 19 | 29 |
 | ⬜ | `dramalines_dramanpc9000309.tab.bytes` | 0,0% | 19 | 19 |
-| ⬜ | `fightrollrelink.tab.bytes` | 0,0% | 19 | 19 |
+| 🔄 | `fightrollrelink.tab.bytes` | 5,0% | 19 | 20 |
 | ⬜ | `npctext_4041.tab.bytes` | 0,0% | 19 | 19 |
 | 🔄 | `dramalines_drama200107.tab.bytes` | 10,0% | 18 | 20 |
 | 🔄 | `dramalines_drama200108.tab.bytes` | 21,7% | 18 | 23 |
@@ -1343,12 +1285,12 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `dramalines_dramanpc2900024.tab.bytes` | 0,0% | 18 | 18 |
 | ⬜ | `dramalines_dramanpc9000207.tab.bytes` | 0,0% | 18 | 18 |
 | ⬜ | `dramalines_dramanpcvera8000105.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `relinkskilltips.tab.bytes` | 0,0% | 18 | 18 |
-| 🔄 | `uibufficon.tab.bytes` | 56,1% | 18 | 41 |
+| 🔄 | `uibufficon.tab.bytes` | 57,1% | 18 | 42 |
 | ⬜ | `dramalines_drama200109.tab.bytes` | 0,0% | 17 | 17 |
 | 🔄 | `dramalines_drama_3027_001_new.tab.bytes` | 41,4% | 17 | 29 |
 | ⬜ | `dramalines_dramanpckarenina8000102.tab.bytes` | 0,0% | 17 | 17 |
 | 🔄 | `npctext_500107.tab.bytes` | 10,5% | 17 | 19 |
+| 🔄 | `relinkskilltips.tab.bytes` | 39,3% | 17 | 28 |
 | ⬜ | `sceneobjectmapshowinfos_6001.tab.bytes` | 0,0% | 17 | 17 |
 | ⬜ | `dramalines_drama60010107.tab.bytes` | 0,0% | 16 | 16 |
 | ⬜ | `dramalines_drama60010135.tab.bytes` | 0,0% | 16 | 16 |
@@ -1421,7 +1363,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `dramalines_dramanpc9000021.tab.bytes` | 0,0% | 12 | 12 |
 | ⬜ | `dramalines_dramanpc9000023.tab.bytes` | 0,0% | 12 | 12 |
 | ⬜ | `dramalines_dramanpc9000305.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `dramaintertitledialog.tab.bytes` | 0,0% | 11 | 11 |
+| 🔄 | `dramaintertitledialog.tab.bytes` | 8,3% | 11 | 12 |
 | 🔄 | `dramalines_drama200102.tab.bytes` | 50,0% | 11 | 22 |
 | 🔄 | `dramalines_drama60010122.tab.bytes` | 38,9% | 11 | 18 |
 | ⬜ | `dramalines_drama_1001_015.tab.bytes` | 0,0% | 11 | 11 |
@@ -1462,14 +1404,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `dramalines_dramanpc9000206.tab.bytes` | 0,0% | 10 | 10 |
 | ⬜ | `dramalines_dramanpc9000304.tab.bytes` | 0,0% | 10 | 10 |
 | ⬜ | `mousehuntertext.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `questtext_4037.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `questtext_5001.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `questtext_5002.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `questtext_5003.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `questtext_5004.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `questtext_5005.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `questtext_5006.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `questtext_5007.tab.bytes` | 0,0% | 10 | 10 |
 | 🔄 | `dramalines_drama60010112.tab.bytes` | 30,8% | 9 | 13 |
 | 🔄 | `dramalines_drama60010114.tab.bytes` | 50,0% | 9 | 18 |
 | 🔄 | `dramalines_drama60010115.tab.bytes` | 50,0% | 9 | 18 |
@@ -1573,7 +1507,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `partaccumulativetype.tab.bytes` | 0,0% | 7 | 7 |
 | ⬜ | `questtext_2004.tab.bytes` | 0,0% | 7 | 7 |
 | ⬜ | `questtext_2005.tab.bytes` | 0,0% | 7 | 7 |
-| 🔄 | `sceneobjecttexts_2003.tab.bytes` | 46,2% | 7 | 13 |
 | ⬜ | `dramalines_drama200117.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `dramalines_drama200128.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `dramalines_drama302002.tab.bytes` | 0,0% | 6 | 6 |
@@ -1617,6 +1550,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `npctext_4009.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `npctext_4019.tab.bytes` | 0,0% | 6 | 6 |
 | ⬜ | `npctext_4029.tab.bytes` | 0,0% | 6 | 6 |
+| 🔄 | `questtext_4037.tab.bytes` | 25,0% | 6 | 8 |
 | ⬜ | `sceneobjecttexts_4038.tab.bytes` | 0,0% | 6 | 6 |
 | 🔄 | `sceneobjecttexts_5001.tab.bytes` | 90,0% | 6 | 60 |
 | 🔄 | `sceneobjecttexts_500107.tab.bytes` | 40,0% | 6 | 10 |
@@ -1659,9 +1593,8 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `dramalines_dramanpc9000115.tab.bytes` | 50,0% | 5 | 10 |
 | 🔄 | `dramalines_dramanpc9000307.tab.bytes` | 37,5% | 5 | 8 |
 | ⬜ | `dramalines_dramanpc9000310.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `questtext_2018.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `questtext_30201.tab.bytes` | 0,0% | 5 | 5 |
 | ⬜ | `scene_main.tab.bytes` | 0,0% | 5 | 5 |
+| 🔄 | `sceneobjecttexts_2003.tab.bytes` | 61,5% | 5 | 13 |
 | ⬜ | `sceneobjecttexts_4001.tab.bytes` | 0,0% | 5 | 5 |
 | ⬜ | `sceneobjecttexts_500106.tab.bytes` | 0,0% | 5 | 5 |
 | ⬜ | `dramacommunication.tab.bytes` | 0,0% | 4 | 4 |
@@ -1744,7 +1677,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `dramalines_quest_6066_02.tab.bytes` | 0,0% | 3 | 3 |
 | ⬜ | `fightguidesteprelinkconversation.tab.bytes` | 0,0% | 3 | 3 |
 | ⬜ | `fightguidesteprelinktips.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `mechanism.tab.bytes` | 0,0% | 3 | 3 |
+| 🔄 | `mechanism.tab.bytes` | 72,7% | 3 | 11 |
 | ⬜ | `mousehuntertiptext.tab.bytes` | 0,0% | 3 | 3 |
 | 🔄 | `npctext_4040.tab.bytes` | 82,4% | 3 | 17 |
 | 🔄 | `scanplusbescannedactorinfo.tab.bytes` | 81,2% | 3 | 16 |
@@ -1799,7 +1732,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `dramalines_drama_artscene_012.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `dramalines_dramanpc9000020.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `dramalines_dramanpc9000213.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `fightrollbuff.tab.bytes` | 0,0% | 1 | 1 |
+| 🔄 | `fightrollbuff.tab.bytes` | 80,0% | 1 | 5 |
 | 🔄 | `npctext_1001.tab.bytes` | 93,3% | 1 | 15 |
 | ⬜ | `npctext_2006.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `npctext_2016.tab.bytes` | 0,0% | 1 | 1 |
@@ -1808,6 +1741,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `npctext_4007.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `npctext_4011.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `npctext_4024.tab.bytes` | 0,0% | 1 | 1 |
+| 🔄 | `questtext_2018.tab.bytes` | 83,3% | 1 | 6 |
 | ⬜ | `questtext_3006.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `questtext_3007.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `questtext_3008.tab.bytes` | 0,0% | 1 | 1 |
@@ -1821,6 +1755,14 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `questtext_3018.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `questtext_3019.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `questtext_302001.tab.bytes` | 0,0% | 1 | 1 |
+| 🔄 | `questtext_30201.tab.bytes` | 83,3% | 1 | 6 |
+| 🔄 | `questtext_5001.tab.bytes` | 92,9% | 1 | 14 |
+| 🔄 | `questtext_5002.tab.bytes` | 92,9% | 1 | 14 |
+| 🔄 | `questtext_5003.tab.bytes` | 92,9% | 1 | 14 |
+| 🔄 | `questtext_5004.tab.bytes` | 92,9% | 1 | 14 |
+| 🔄 | `questtext_5005.tab.bytes` | 92,9% | 1 | 14 |
+| 🔄 | `questtext_5006.tab.bytes` | 92,9% | 1 | 14 |
+| 🔄 | `questtext_5007.tab.bytes` | 92,9% | 1 | 14 |
 | ⬜ | `questtext_6004.tab.bytes` | 0,0% | 1 | 1 |
 | 🔄 | `sceneobjecttexts_2007.tab.bytes` | 75,0% | 1 | 4 |
 | ⬜ | `sceneobjecttexts_2013.tab.bytes` | 0,0% | 1 | 1 |
@@ -1837,13 +1779,13 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| ⬜ | `furniture.tab.bytes` | 0,0% | 1.994 | 1.994 |
-| ⬜ | `furniturereward.tab.bytes` | 0,0% | 994 | 994 |
-| ⬜ | `dormcharacterrecovery.tab.bytes` | 0,0% | 475 | 475 |
+| 🔄 | `furniture.tab.bytes` | 0,9% | 1.994 | 2.012 |
+| 🔄 | `furniturereward.tab.bytes` | 0,9% | 994 | 1.003 |
+| 🔄 | `dormcharacterrecovery.tab.bytes` | 1,0% | 475 | 480 |
 | 🔄 | `questfiledetail.tab.bytes` | 33,5% | 342 | 514 |
 | ⬜ | `quest.tab.bytes` | 0,0% | 322 | 322 |
-| 🔄 | `dormcharacterstyle.tab.bytes` | 8,0% | 173 | 188 |
-| ⬜ | `furnituresuit.tab.bytes` | 0,0% | 91 | 91 |
+| 🔄 | `dormcharacterstyle.tab.bytes` | 8,9% | 173 | 190 |
+| 🔄 | `furnituresuit.tab.bytes` | 1,1% | 91 | 92 |
 | ⬜ | `furnitureadditionalattr.tab.bytes` | 0,0% | 78 | 78 |
 | ⬜ | `questannouncerdetail.tab.bytes` | 0,0% | 52 | 52 |
 | ⬜ | `dormpetbehaviour.tab.bytes` | 0,0% | 34 | 34 |
@@ -1984,7 +1926,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 |---|---|---:|---:|---:|
 | 🔄 | `sgcafecustomer.tab.bytes` | 2,5% | 579 | 594 |
 | 🔄 | `sgstreetbuff.tab.bytes` | 13,6% | 204 | 236 |
-| ⬜ | `bigworldtext.tab.bytes` | 0,0% | 187 | 187 |
+| 🔄 | `bigworldtext.tab.bytes` | 1,1% | 186 | 188 |
 | ⬜ | `sgstreetpromotion.tab.bytes` | 0,0% | 140 | 140 |
 | ⬜ | `sgdronegamebehavior.tab.bytes` | 0,0% | 120 | 120 |
 | 🔄 | `bigworldaimemory.tab.bytes` | 48,9% | 94 | 184 |
@@ -1993,7 +1935,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `sgdronegamestartarget.tab.bytes` | 0,0% | 84 | 84 |
 | 🔄 | `sgstreetcustomereventemergency.tab.bytes` | 11,2% | 79 | 89 |
 | 🔄 | `sgstreettask.tab.bytes` | 9,4% | 58 | 64 |
-| 🔄 | `bigworldhelpcoursedetail.tab.bytes` | 40,0% | 54 | 90 |
+| 🔄 | `bigworldhelpcoursedetail.tab.bytes` | 48,1% | 54 | 104 |
 | ⬜ | `sgstreetnews.tab.bytes` | 0,0% | 50 | 50 |
 | ⬜ | `sgstreetbillboard.tab.bytes` | 0,0% | 40 | 40 |
 | ⬜ | `bigworldguidecomplete.tab.bytes` | 0,0% | 39 | 39 |
@@ -2030,7 +1972,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `bigworldactivity.tab.bytes` | 0,0% | 4 | 4 |
 | ⬜ | `bigworldcoursecoregroup.tab.bytes` | 0,0% | 4 | 4 |
 | 🔄 | `bigworldcoursetask.tab.bytes` | 88,9% | 4 | 36 |
-| ⬜ | `bigworldsettype.tab.bytes` | 0,0% | 4 | 4 |
+| 🔄 | `bigworldsettype.tab.bytes` | 55,6% | 4 | 9 |
 | ⬜ | `scene_main_mapdata.tab.bytes` | 0,0% | 4 | 4 |
 | ⬜ | `scene_main_mapdata_pc.tab.bytes` | 0,0% | 4 | 4 |
 | ⬜ | `bigworldcourseversion.tab.bytes` | 0,0% | 3 | 3 |
@@ -2052,52 +1994,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `scene_atlantic_mapdata_pc.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `sgcafeactivity.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `sgstreetresource.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/dlcworld.json</code>: 39 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `dlcrelinkskilldesc.tab.bytes` | 0,0% | 480 | 480 |
-| ⬜ | `dlcrelinkequip.tab.bytes` | 0,0% | 152 | 152 |
-| ⬜ | `dlcrelinklevel.tab.bytes` | 0,0% | 128 | 128 |
-| 🔄 | `dlcrelinkfactordesc.tab.bytes` | 2,0% | 99 | 101 |
-| ⬜ | `dlcrelinkequipskillfactor.tab.bytes` | 0,0% | 98 | 98 |
-| ⬜ | `dlcworldsettingdetail.tab.bytes` | 0,0% | 92 | 92 |
-| ⬜ | `dlcrelinkwiki.tab.bytes` | 0,0% | 59 | 59 |
-| 🔄 | `dlcmultiplayertitle.tab.bytes` | 48,3% | 46 | 89 |
-| ⬜ | `dlcmultiplayerdiscussion.tab.bytes` | 0,0% | 40 | 40 |
-| 🔄 | `dlcquestitem.tab.bytes` | 9,3% | 39 | 43 |
-| ⬜ | `dlcmultiplayercharacter.tab.bytes` | 0,0% | 36 | 36 |
-| ⬜ | `dlcrelinkbossskilldesc.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `dlcmultiplayerskill.tab.bytes` | 0,0% | 31 | 31 |
-| 🔄 | `dlcrelinkfactor.tab.bytes` | 25,0% | 24 | 32 |
-| ⬜ | `dlcrelinkshowleveldrop.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `dlcinvitequestresult.tab.bytes` | 0,0% | 20 | 20 |
-| ⬜ | `dlcrelinktextemoji.tab.bytes` | 0,0% | 19 | 19 |
-| ⬜ | `dlccharactercute.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `dlcrelinkconfig.tab.bytes` | 0,0% | 17 | 17 |
-| 🔄 | `dlcrelinkcharacterattrib.tab.bytes` | 5,9% | 16 | 17 |
-| ⬜ | `dlcmultiplayerclientconfig.tab.bytes` | 0,0% | 15 | 15 |
-| ⬜ | `dlcquestgroup.tab.bytes` | 0,0% | 15 | 15 |
-| ⬜ | `dlcrelinkmedaltag.tab.bytes` | 0,0% | 13 | 13 |
-| ⬜ | `dlcrelinkcharacter.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `dlcquestarchive.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `dlcquesttype.tab.bytes` | 0,0% | 6 | 6 |
-| 🔄 | `dlcrelinkactivity.tab.bytes` | 14,3% | 6 | 7 |
-| ⬜ | `dlcinvitequest.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `dlccasualconfig.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `dlcmultiplayerconfig.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `dlcmultiplayerworld.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `dlcrelinkequipquality.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `dlccasualchapter.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `dlcmultiplayeractivity.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `dlcrelinkchapter.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `dlcquestchapter.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `dlcrelinkmechanismteach.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `dlcrelinkshoptask.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `dlcenvironmentquestlevel.tab.bytes` | 0,0% | 1 | 1 |
 
 </details>
 
@@ -2220,7 +2116,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 |---|---|---:|---:|---:|
 | ⬜ | `guildstageinfo.tab.bytes` | 0,0% | 456 | 456 |
 | ⬜ | `guildtalentdetails.tab.bytes` | 0,0% | 384 | 384 |
-| ⬜ | `guildgoods.tab.bytes` | 0,0% | 99 | 99 |
+| 🔄 | `guildgoods.tab.bytes` | 2,9% | 99 | 102 |
 | ⬜ | `guildheadportrait.tab.bytes` | 0,0% | 47 | 47 |
 | ⬜ | `guildtalent.tab.bytes` | 0,0% | 32 | 32 |
 | ⬜ | `guildnews.tab.bytes` | 0,0% | 24 | 24 |
@@ -2289,6 +2185,45 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 </details>
 
+<details><summary><code>modos/dlcworld.json</code>: 32 tabela(s) com pendências</summary>
+
+| | Tabela | % | Pendentes | Total |
+|---|---|---:|---:|---:|
+| 🔄 | `dlcrelinkskilldesc.tab.bytes` | 67,7% | 296 | 916 |
+| 🔄 | `dlcrelinkequip.tab.bytes` | 55,7% | 152 | 343 |
+| 🔄 | `dlcworldsettingdetail.tab.bytes` | 1,1% | 91 | 92 |
+| 🔄 | `dlcmultiplayertitle.tab.bytes` | 48,3% | 46 | 89 |
+| ⬜ | `dlcmultiplayerdiscussion.tab.bytes` | 0,0% | 40 | 40 |
+| 🔄 | `dlcquestitem.tab.bytes` | 9,3% | 39 | 43 |
+| ⬜ | `dlcmultiplayercharacter.tab.bytes` | 0,0% | 36 | 36 |
+| 🔄 | `dlcrelinkbossskilldesc.tab.bytes` | 34,7% | 32 | 49 |
+| ⬜ | `dlcmultiplayerskill.tab.bytes` | 0,0% | 31 | 31 |
+| ⬜ | `dlcrelinkshowleveldrop.tab.bytes` | 0,0% | 22 | 22 |
+| ⬜ | `dlcinvitequestresult.tab.bytes` | 0,0% | 20 | 20 |
+| ⬜ | `dlcrelinktextemoji.tab.bytes` | 0,0% | 19 | 19 |
+| ⬜ | `dlccharactercute.tab.bytes` | 0,0% | 18 | 18 |
+| 🔄 | `dlcrelinkcharacterattrib.tab.bytes` | 5,9% | 16 | 17 |
+| ⬜ | `dlcmultiplayerclientconfig.tab.bytes` | 0,0% | 15 | 15 |
+| 🔄 | `dlcquestgroup.tab.bytes` | 6,2% | 15 | 16 |
+| ⬜ | `dlcrelinkmedaltag.tab.bytes` | 0,0% | 13 | 13 |
+| 🔄 | `dlcrelinkconfig.tab.bytes` | 45,5% | 12 | 22 |
+| 🔄 | `dlcrelinkcharacter.tab.bytes` | 45,0% | 11 | 20 |
+| 🔄 | `dlcrelinkwiki.tab.bytes` | 90,6% | 8 | 85 |
+| ⬜ | `dlcquestarchive.tab.bytes` | 0,0% | 6 | 6 |
+| ⬜ | `dlcquesttype.tab.bytes` | 0,0% | 6 | 6 |
+| ⬜ | `dlcinvitequest.tab.bytes` | 0,0% | 5 | 5 |
+| ⬜ | `dlccasualconfig.tab.bytes` | 0,0% | 4 | 4 |
+| ⬜ | `dlcmultiplayerconfig.tab.bytes` | 0,0% | 4 | 4 |
+| ⬜ | `dlcmultiplayerworld.tab.bytes` | 0,0% | 4 | 4 |
+| 🔄 | `dlcrelinkactivity.tab.bytes` | 42,9% | 4 | 7 |
+| ⬜ | `dlccasualchapter.tab.bytes` | 0,0% | 3 | 3 |
+| ⬜ | `dlcmultiplayeractivity.tab.bytes` | 0,0% | 3 | 3 |
+| ⬜ | `dlcquestchapter.tab.bytes` | 0,0% | 2 | 2 |
+| ⬜ | `dlcrelinkshoptask.tab.bytes` | 0,0% | 2 | 2 |
+| ⬜ | `dlcenvironmentquestlevel.tab.bytes` | 0,0% | 1 | 1 |
+
+</details>
+
 <details><summary><code>modos/theatre6.json</code>: 12 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
@@ -2333,7 +2268,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | 🔄 | `guilddormnpctalk.tab.bytes` | 62,3% | 483 | 1.282 |
-| 🔄 | `guilddormbgm.tab.bytes` | 32,0% | 121 | 178 |
+| 🔄 | `guilddormbgm.tab.bytes` | 33,1% | 121 | 181 |
 | ⬜ | `guilddormroomthemelabel.tab.bytes` | 0,0% | 70 | 70 |
 | ⬜ | `guilddormnpc.tab.bytes` | 0,0% | 58 | 58 |
 | 🔄 | `guilddormfurnitureinteraction.tab.bytes` | 42,3% | 30 | 52 |
@@ -2343,6 +2278,18 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `guilddormfurniturerandombox.tab.bytes` | 0,0% | 11 | 11 |
 | ⬜ | `guilddormplayaction.tab.bytes` | 0,0% | 7 | 7 |
 | ⬜ | `guilddormroomtheme.tab.bytes` | 0,0% | 7 | 7 |
+
+</details>
+
+<details><summary><code>modos/teamrecommend.json</code>: 5 tabela(s) com pendências</summary>
+
+| | Tabela | % | Pendentes | Total |
+|---|---|---:|---:|---:|
+| ⬜ | `teamrecommendbaseformation.tab.bytes` | 0,0% | 479 | 479 |
+| 🔄 | `teamrecommendcharactertarget.tab.bytes` | 1,1% | 185 | 187 |
+| ⬜ | `teamrecommendformation.tab.bytes` | 0,0% | 24 | 24 |
+| ⬜ | `teamrecommendprogressweight.tab.bytes` | 0,0% | 13 | 13 |
+| ⬜ | `teamrecommendconfig.tab.bytes` | 0,0% | 6 | 6 |
 
 </details>
 
@@ -2422,16 +2369,15 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 </details>
 
-<details><summary><code>modos/race.json</code>: 7 tabela(s) com pendências</summary>
+<details><summary><code>modos/race.json</code>: 6 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `racecharacterskill.tab.bytes` | 2,8% | 103 | 106 |
-| ⬜ | `racecharacter.tab.bytes` | 0,0% | 29 | 29 |
-| ⬜ | `raceguess.tab.bytes` | 0,0% | 18 | 18 |
+| 🔄 | `racecharacterskill.tab.bytes` | 22,7% | 99 | 128 |
+| 🔄 | `racecharacter.tab.bytes` | 20,0% | 28 | 35 |
 | ⬜ | `raceroundclient.tab.bytes` | 0,0% | 11 | 11 |
 | ⬜ | `racehomenews.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `raceclientconfig.tab.bytes` | 0,0% | 6 | 6 |
+| 🔄 | `raceclientconfig.tab.bytes` | 76,0% | 6 | 25 |
 | ⬜ | `racesignalball.tab.bytes` | 0,0% | 4 | 4 |
 
 </details>
@@ -2452,7 +2398,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `guildsignevent.tab.bytes` | 0,0% | 94 | 94 |
-| ⬜ | `guildsign.tab.bytes` | 0,0% | 37 | 37 |
+| 🔄 | `guildsign.tab.bytes` | 2,6% | 37 | 38 |
 
 </details>
 
@@ -2470,10 +2416,25 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| ⬜ | `lifetreecharactercatalog.tab.bytes` | 0,0% | 52 | 52 |
-| ⬜ | `lifetreecharacter.tab.bytes` | 0,0% | 11 | 11 |
+| 🔄 | `lifetreecharactercatalog.tab.bytes` | 7,1% | 52 | 56 |
+| 🔄 | `lifetreecharacter.tab.bytes` | 8,3% | 11 | 12 |
 | ⬜ | `lifetreeconstellation.tab.bytes` | 0,0% | 9 | 9 |
 | ⬜ | `lifetreeclientconfig.tab.bytes` | 0,0% | 3 | 3 |
+
+</details>
+
+<details><summary><code>modos/wheelchairmanual.json</code>: 8 tabela(s) com pendências</summary>
+
+| | Tabela | % | Pendentes | Total |
+|---|---|---:|---:|---:|
+| 🔄 | `wheelchairmanualclientconfig.tab.bytes` | 26,1% | 17 | 23 |
+| ⬜ | `wheelchairmanualguideactivity.tab.bytes` | 0,0% | 12 | 12 |
+| ⬜ | `wheelchairmanualbattlepassplan.tab.bytes` | 0,0% | 7 | 7 |
+| 🔄 | `wheelchairmanualtabs.tab.bytes` | 41,7% | 7 | 12 |
+| ⬜ | `wheelchairmanualguideweekactivity.tab.bytes` | 0,0% | 6 | 6 |
+| ⬜ | `wheelchairmanualguidekind.tab.bytes` | 0,0% | 4 | 4 |
+| 🔄 | `wheelchairmanualbattlepassmanual.tab.bytes` | 50,0% | 3 | 6 |
+| ⬜ | `wheelchairmanualpassportprefab.tab.bytes` | 0,0% | 2 | 2 |
 
 </details>
 
@@ -2486,6 +2447,24 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `linkcraftclientconfig.tab.bytes` | 0,0% | 14 | 14 |
 | ⬜ | `linkcraftchapter.tab.bytes` | 0,0% | 2 | 2 |
 | ⬜ | `linkcraftlink.tab.bytes` | 0,0% | 1 | 1 |
+
+</details>
+
+<details><summary><code>modos/config.json</code>: 2 tabela(s) com pendências</summary>
+
+| | Tabela | % | Pendentes | Total |
+|---|---|---:|---:|---:|
+| 🔄 | `clientconfig.tab.bytes` | 5,3% | 36 | 38 |
+| ⬜ | `config.tab.bytes` | 0,0% | 10 | 10 |
+
+</details>
+
+<details><summary><code>modos/uimain.json</code>: 2 tabela(s) com pendências</summary>
+
+| | Tabela | % | Pendentes | Total |
+|---|---|---:|---:|---:|
+| 🔄 | `activitybtn.tab.bytes` | 13,7% | 44 | 51 |
+| ⬜ | `activitytoasthall.tab.bytes` | 0,0% | 1 | 1 |
 
 </details>
 
@@ -2511,31 +2490,40 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 </details>
 
+<details><summary><code>modos/switchablescene.json</code>: 2 tabela(s) com pendências</summary>
+
+| | Tabela | % | Pendentes | Total |
+|---|---|---:|---:|---:|
+| 🔄 | `switchablesceneclientconfig.tab.bytes` | 23,1% | 10 | 13 |
+| 🔄 | `switchablescenesettings.tab.bytes` | 33,3% | 6 | 9 |
+
+</details>
+
 ## personagens
 
-84,0% traduzido · 15.123 pendentes · 7 arquivo(s) faltando (7 🔄, 0 ⬜) e 3 ✅ completo(s).
+84,2% traduzido · 15.121 pendentes · 7 arquivo(s) faltando (7 🔄, 0 ⬜) e 3 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `personagens/character.json` | 83,3% | 8.628 | 51.528 |
-| 🔄 | `personagens/partner.json` | 37,0% | 3.828 | 6.072 |
-| 🔄 | `personagens/trust.json` | 71,6% | 1.980 | 6.961 |
-| 🔄 | `personagens/headportrait.json` | 47,4% | 306 | 582 |
-| 🔄 | `personagens/weaponfashion.json` | 13,0% | 300 | 345 |
-| 🔄 | `personagens/fashion.json` | 89,0% | 76 | 689 |
+| 🔄 | `personagens/character.json` | 83,6% | 8.627 | 52.444 |
+| 🔄 | `personagens/partner.json` | 37,8% | 3.828 | 6.159 |
+| 🔄 | `personagens/trust.json` | 71,9% | 1.980 | 7.041 |
+| 🔄 | `personagens/headportrait.json` | 52,4% | 306 | 643 |
+| 🔄 | `personagens/weaponfashion.json` | 14,5% | 300 | 351 |
+| 🔄 | `personagens/fashion.json` | 89,2% | 75 | 697 |
 | 🔄 | `personagens/exhibition.json` | 97,5% | 5 | 202 |
 
 <details><summary><code>personagens/character.json</code>: 13 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `characterskillupgradedetail.tab.bytes` | 50,2% | 5.229 | 10.503 |
-| 🔄 | `enhanceskillupgradedes.tab.bytes` | 72,3% | 2.282 | 8.226 |
-| 🔄 | `characterskillteach.tab.bytes` | 55,8% | 323 | 731 |
-| 🔄 | `characterskillqualityapart.tab.bytes` | 45,1% | 308 | 561 |
+| 🔄 | `characterskillupgradedetail.tab.bytes` | 51,1% | 5.229 | 10.688 |
+| 🔄 | `enhanceskillupgradedes.tab.bytes` | 73,3% | 2.282 | 8.550 |
+| 🔄 | `characterskillteach.tab.bytes` | 57,0% | 323 | 752 |
+| 🔄 | `characterskillqualityapart.tab.bytes` | 46,0% | 307 | 568 |
 | 🔄 | `characterskillexchangedes.tab.bytes` | 46,7% | 200 | 375 |
-| 🔄 | `character.tab.bytes` | 69,5% | 82 | 269 |
-| ⬜ | `enhanceskillpos.tab.bytes` | 0,0% | 60 | 60 |
+| 🔄 | `character.tab.bytes` | 69,9% | 82 | 272 |
+| 🔄 | `enhanceskillpos.tab.bytes` | 4,8% | 60 | 63 |
 | ⬜ | `charactercute.tab.bytes` | 0,0% | 59 | 59 |
 | ⬜ | `characterobstriggermagic.tab.bytes` | 0,0% | 54 | 54 |
 | ⬜ | `charactergeneralskill.tab.bytes` | 0,0% | 18 | 18 |
@@ -2549,9 +2537,9 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `partnerskillinfo.tab.bytes` | 37,1% | 3.740 | 5.950 |
-| 🔄 | `partner.tab.bytes` | 43,6% | 44 | 78 |
-| ⬜ | `partnermodel.tab.bytes` | 0,0% | 44 | 44 |
+| 🔄 | `partnerskillinfo.tab.bytes` | 38,0% | 3.740 | 6.035 |
+| 🔄 | `partner.tab.bytes` | 44,3% | 44 | 79 |
+| 🔄 | `partnermodel.tab.bytes` | 2,2% | 44 | 45 |
 
 </details>
 
@@ -2559,9 +2547,9 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `characterstrangenews.tab.bytes` | 66,7% | 983 | 2.949 |
-| 🔄 | `characterinformation.tab.bytes` | 50,4% | 509 | 1.026 |
-| 🔄 | `characterstory.tab.bytes` | 49,3% | 484 | 954 |
+| 🔄 | `characterstrangenews.tab.bytes` | 67,1% | 983 | 2.985 |
+| 🔄 | `characterinformation.tab.bytes` | 51,0% | 509 | 1.038 |
+| 🔄 | `characterstory.tab.bytes` | 49,6% | 484 | 960 |
 | ⬜ | `trustgameposition.tab.bytes` | 0,0% | 4 | 4 |
 
 </details>
@@ -2570,8 +2558,8 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| ⬜ | `fashionseries.tab.bytes` | 0,0% | 45 | 45 |
-| ⬜ | `fashioncolor.tab.bytes` | 0,0% | 20 | 20 |
+| 🔄 | `fashionseries.tab.bytes` | 2,2% | 44 | 45 |
+| 🔄 | `fashioncolor.tab.bytes` | 28,6% | 20 | 28 |
 | ⬜ | `fashionsuit.tab.bytes` | 0,0% | 11 | 11 |
 
 </details>
