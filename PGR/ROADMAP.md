@@ -166,9 +166,9 @@ História, interface e telas sem pendências (dezembro de 2026). Novas pendênci
 
 ## 8. Revisão por contexto da história, por capítulo — 🔄 em andamento, [muito alto] no total
 
-Revisar capítulo por capítulo, na ordem da história, para ter o contexto contínuo: quem fala, quem é o Comandante na cena, a quem se refere cada frase.
+Revisar capítulo por capítulo, na ordem da história, para ter o contexto contínuo: quem fala, quem é o Comandante na cena, a quem se refere cada frase. **Revisar um capítulo é revisar tudo o que ele mostra**: as cenas e as falas de batalha das fases dele (balões durante o combate, `textos/combate/fight.json`), que o `revisar.py capitulo` lista no fim.
 
-- `revisar.py capitulos [prefixo]`: lista os capítulos com itens e marca `[x]` nos já revisados.
+- `revisar.py capitulos [prefixo]`: lista os capítulos com itens e marca `[x]` nos já revisados e `[~]` nos que só tiveram as cenas revisadas (faltam as falas de batalha).
 - `revisar.py capitulo "<arquivo>"`: mostra os itens do capítulo com as falas vizinhas e as sugestões. A correção vai para `contexto/por_linha/<arquivo>` e entra com `lotes.py importar-por-linha`.
 - **Resumos da história:** a cada capítulo revisado, grave um resumo em `contexto/resumos/<grupo>/<capítulo>.md`. O resumo tem:
   - o enredo por fase;
@@ -176,6 +176,8 @@ Revisar capítulo por capítulo, na ordem da história, para ter o contexto cont
   - notas de tradução.
 
   Leia os resumos dos capítulos anteriores antes de começar um bloco.
+- ⬜ Falas de batalha dos capítulos já revisados no bloco 1: 09 Fallen Star (103), 10 Eternal Engine (152) e 11 Nona Ouroboros (39), marcados `[~]`. São traduções antigas, com espaços dentro das marcas e frases palavra por palavra. **[médio]**
+- ⬜ Falas de batalha sem capítulo (cerca de 4,6 mil, `revisar.py batalha-sem-capitulo`): testes do editor, minijogos, tutoriais e modos; revisar por tabela depois dos capítulos. **[alto]**
 - ⬜ Revisar as 3.275 correções de agentes em `contexto/por_linha_parcial/` (a–f) e importá-las com `lotes.py importar-por-linha`. **[alto]**
 - Ordem sugerida (um agente por bloco de capítulos):
 
@@ -200,7 +202,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 | Bloco | Capítulos principais | Histórias ocultas | Sinalizados (principal + oculta) | Sugestões (principal + oculta) | Consumo | Estado |
 |---|---|---|---:|---:|---|---|
-| 1 | 00 Prologue a 12 Kowloong Metropolis | 01 a 12 (1.502 textos) | 23 + 10 | 12 + 19 | pouco + médio | ✅ principal: 24 falas corrigidas, resumos em `contexto/resumos/01 Historia principal/`; ✅ ocultas: 817 textos corrigidos (falas, narração e rótulos), resumos em `contexto/resumos/02 Historia oculta/` |
+| 1 | 00 Prologue a 12 Kowloong Metropolis | 01 a 12 (1.502 textos) | 23 + 10 | 12 + 19 | pouco + médio | ✅ principal: 24 falas corrigidas, resumos em `contexto/resumos/01 Historia principal/`; ✅ ocultas: 817 textos corrigidos (falas, narração e rótulos), resumos em `contexto/resumos/02 Historia oculta/`; ⬜ falas de batalha dos capítulos 09 a 11 (294) |
 | 2 | 13 Fake Ascension a 16 Evernight Beat | 14 a 16 (3.572 textos) | 58 + 16 | 105 + 23 | médio + alto | ⬜ |
 | 3 | 17 The Surviving Lucem a 21 Spiral of Chronos | — | 40 | 23 | pouco | ⬜ |
 | 4 | 22 Renaissance du Fantastique a 24 Chaos Unsnarled | — | 80 | 90 | médio | ⬜ |

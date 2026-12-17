@@ -98,7 +98,7 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 | `recursos/` | O que não é texto e entra no pacote como está: uma imagem traduzida (`.resS` de um bundle), o script do player de vídeo que mostra as legendas e um arquivo de fonte; `indice.json` diz onde cada um vai |
 | `traducao/` | `indice.json` (em que bundle está cada tabela; legendas → bundle de referência), `alvos.json` (tabelas/colunas e prefabs que se traduzem fora das cenas e da interface), `montagem.json` (impressão de cada bundle montado, para não remontar o que não mudou), `atualizacao.json` (o que `atualizar.py` mudou), `lotes/` (lotes abertos) e `qa.json` |
 | `extracao/` | Extração completa do jogo em inglês (tabelas em CSV, `.lua`, textos) com `_mapa.json` (container → bundle). Fonte de contexto, do mapa de capítulos e de `atualizar.py` |
-| `contexto/` | Revisão por contexto: `varredura.json`, `generos.json`, `por_linha/` (correções por capítulo), `resumos/` (resumo de cada capítulo revisado: enredo, personagens e notas de tradução) e `por_linha_parcial/` (correções dos agentes ainda não revisadas) |
+| `contexto/` | Revisão por contexto: `varredura.json`, `generos.json`, `falas_batalha.json` (falas de batalha por capítulo, de `falas_batalha.py`), `por_linha/` (correções por capítulo, cenas e falas de batalha), `resumos/` (resumo de cada capítulo revisado: enredo, personagens e notas de tradução) e `por_linha_parcial/` (correções dos agentes ainda não revisadas) |
 | `auditoria/` | Resultado das auditorias do jogo instalado: tabelas (`auditoria.json`) e prefabs (`auditoria_ui.json`) |
 
 ### Scripts (`extrator/`)
@@ -137,7 +137,8 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 |---|---|---|
 | `auditar.py`, `auditar_ui.py` | Comparam o jogo instalado com o original do backup do launcher: o que segue em inglês nas tabelas e nos prefabs (para escolher novos alvos) | `comparar`, `eh_texto`, `textos`, `_ler` |
 | `varredura.py` | Procura erros que dependem de contexto nas cenas (gênero de quem fala, Comandante com gênero, "tu", "ela" para frame, incoerências) → `contexto/varredura.json` | `marcas`, `genero_palavra`, `main`; tabela `FIXOS` |
-| `revisar.py` | Revisão por contexto por capítulo: itens da varredura e sugestões com as falas vizinhas | `capitulos [prefixo]`, `capitulo "<arquivo>"`, `<início> <qtd>` |
+| `revisar.py` | Revisão por contexto por capítulo: itens da varredura e sugestões com as falas vizinhas e todas as falas de batalha do capítulo | `capitulos [prefixo]`, `capitulo "<arquivo>"`, `batalha-sem-capitulo [tabela]`, `<início> <qtd>` |
+| `falas_batalha.py` | Liga cada fala de batalha (balões durante a fase, tabelas `fightmovietalknew`) ao capítulo: pela árvore de comportamento do combate que a mostra (`DoShowFightMovieTalkNew` → raiz → fase), pelo Id da fase no começo do Id da fala ou pelo rótulo de seção da tabela; fase → capítulo pelas cenas da fase. Grava `contexto/falas_batalha.json`; rode depois de `atualizar.py` (cerca de 20 s) | `comportamentos`, `capitulo_das_fases`, `gerar`, `carregar` |
 
 ## Fluxo para publicar uma nova revisão
 
@@ -153,7 +154,7 @@ Cada arquivo JSON agrupa containers do jogo; cada linha do jogo ocupa uma linha 
 3. `python extrator/aplicar.py "<pasta do jogo>"` (simulação) e depois `--gravar`. Só os bundles que mudaram são remontados; a primeira vez (ou `--tudo`) leva uns 30 min: rode em segundo plano.
 4. Registre a mudança no `README.md` e publique pelo `../launcher/release.py` (`preparar pgr --versao <nova>`, `pacote pgr`, `publicar pgr`; `../AGENTS.md`, seção Release). Não é preciso mexer no launcher: ele aceita o pacote pelo catálogo assinado.
 
-Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/StreamingAssets" extracao`, `atualizar.py "<jogo>" --gravar`, `legendas_video.py "<jogo>" --gravar`, traduza o que voltou a ficar pendente e siga do passo 2.
+Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/StreamingAssets" extracao`, `atualizar.py "<jogo>" --gravar`, `legendas_video.py "<jogo>" --gravar`, `falas_batalha.py`, traduza o que voltou a ficar pendente e siga do passo 2.
 
 ## Restrições
 

@@ -72,16 +72,24 @@ def itens_com_pt(nome):
 
 
 def importar_por_linha(args):
-    """{cena: {Id: {coluna: PT}}}: cena = nome do container sem extensão (ex.: moviezx00101ba)."""
+    """{cena: {Id: {coluna: PT}}}: cena = nome do container sem extensão (ex.: moviezx00101ba; nas cenas no formato
+    novo, movie<id> ou <id>) ou a tabela de falas de batalha (ex.: movietalk000006, em combate/)."""
     L.conferir_branch(JOGO, 'importar')
     arquivo = args[0]
     onde = {}
-    for arq in JOGO.arquivos('historia/'):
+    for arq in JOGO.arquivos('historia/') + JOGO.arquivos('combate/'):
         for chave in JOGO.ler(arq):
-            onde[os.path.basename(chave).split('.')[0]] = (arq, chave)
+            if arq.startswith('combate/') and '/fightmovietalknew/' not in chave:
+                continue
+            base = os.path.basename(chave).split('.')[0]
+            onde[base] = (arq, chave)
+            if '/client/movie/drama/' in chave:
+                onde['movie' + base] = (arq, chave)
     itens, falta = [], 0
     with open(arquivo, encoding='utf-8') as f:
         for cena, linhas in json.load(f).items():
+            if cena.startswith('_'):
+                continue                  # marcas (ex.: "_batalha": "revisada")
             if cena not in onde:
                 falta += 1
                 continue

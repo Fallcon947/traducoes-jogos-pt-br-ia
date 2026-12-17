@@ -492,23 +492,27 @@ problemas que não conseguiu resolver.
 
 Revisa falas já traduzidas, um capítulo por vez, na ordem da história. Antes, leia as seções 1, 2 e 4 e os resumos dos capítulos anteriores em `contexto/resumos/`. Só crie arquivos em `contexto/por_linha/` para os capítulos que lhe foram dados.
 
+**Revisar um capítulo é revisar tudo o que o jogo mostra nele**: as cenas e também as falas de batalha, os balões com retrato que aparecem durante as fases do capítulo (tabelas `fightmovietalknew` em `textos/combate/fight.json`). O `revisar.py capitulo` mostra as duas coisas; as falas de batalha vêm no fim, todas, agrupadas por fase.
+
 Um capítulo principal que tem história oculta (`historia/02 Historia oculta/`, mesmo nome do capítulo) é revisado junto com ela: primeiro o principal, depois a oculta, que continua a mesma trama. As histórias extras ocultas (`06 Extra oculta`) seguem a extra de mesmo código. A correspondência está na tabela 8.1 do `ROADMAP.md`.
 
 **Passos**
 
-1. Capítulos com itens: `python extrator/revisar.py capitulos "historia/01"` (`[x]` = já revisado).
+1. Capítulos com itens: `python extrator/revisar.py capitulos "historia/01"` (`[x]` = já revisado; `[~]` = cenas revisadas, falas de batalha ainda não).
 2. Liste um capítulo: `python extrator/revisar.py capitulo "historia/01 Historia principal/002 01 Graffiti Art.json"`.
    - A saída vem agrupada por cena (`## cena — nome da fase`), na ordem da história. As linhas `·` são as falas vizinhas, só para contexto: `id|quem fala|EN || PT`.
    - As linhas `>` são os itens a decidir: `id|coluna|quem fala|EN || PT «tipo: nota»`.
    - `«sugestão: …»` é uma correção já proposta por outro agente e ainda não revisada: aceite, ajuste ou descarte.
    - No fim, `#gêneros` traz o gênero de cada falante (F/M). Para ler a cena inteira, abra o arquivo do capítulo em `textos/historia/`.
+   - Depois vem `# Falas de batalha`, com `## batalha — fase <Id>` e uma linha `> tabela/Id|Text|quem fala|EN || PT` por fala. Revise **todas** elas, com o enredo do capítulo em mente: muitas são traduções antigas, com espaços sobrando dentro das marcas (`<size=33> Texto </size>`), frases palavra por palavra e nomes tratados como palavras soltas. Mantenha as marcas do EN, sem espaços a mais dentro delas.
 3. Leia o capítulo inteiro (não só os itens) e grave `contexto/resumos/<grupo>/<capítulo>.md` com o enredo por fase, uma tabela de personagens (gênero, papel, voz) e notas de tradução, no formato dos resumos existentes.
 4. Para cada item `>`, decida se o PT está errado **no contexto**; se estiver, escreva o PT corrigido inteiro. Erros claros nas linhas `·` também podem ser corrigidos (gênero, sujeito trocado, frase sem sentido, nome traduzido por engano, como "Nameless Sage" → "Salvamento Inominável"), na coluna mostrada (`Params[2]` para falas). Corrija também o que a leitura revelar e a varredura não pegou. Não reescreva por gosto.
 5. Grave as correções em `contexto/por_linha/<mesmo caminho do capítulo>`:
    ```json
    {"moviehd01601ba": {"36": {"Params[2]": "O que está fazendo dormindo aqui, Comandante? Muito cansaço, imagino?"}}}
    ```
-   Grave o arquivo mesmo sem correções (`{}`): ele marca o capítulo como revisado.
+   As falas de batalha entram no mesmo arquivo, com a tabela no lugar da cena: `{"movietalk000006": {"1026010701": {"Text": "Ai!"}}}`.
+   Grave o arquivo mesmo sem correções (`{}`): ele marca o capítulo como revisado. Num capítulo com falas de batalha, ele só conta como revisado por inteiro com uma chave `movietalk…` ou, se nenhuma fala de batalha precisar de correção, com `"_batalha": "revisada"`.
 
 **Como decidir, por tipo**
 

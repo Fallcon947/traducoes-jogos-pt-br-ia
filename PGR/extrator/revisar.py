@@ -4,10 +4,13 @@ Uso:
   python extrator/revisar.py capitulos [prefixo]
       tabela dos arquivos de textos/historia com itens a revisar: sinalizados pela varredura, correções
       parciais já sugeridas (contexto/por_linha_parcial) e se o capítulo já foi revisado
-      (existe contexto/por_linha/<arquivo do capítulo>).
+      (existe contexto/por_linha/<arquivo do capítulo>; [~] = cenas revisadas, falas de batalha ainda não).
   python extrator/revisar.py capitulo "<arquivo>" [--janela 3] [--tipos comandante,genero_falante,...]
       ex.: revisar.py capitulo "historia/01 Historia principal/002 01 Graffiti Art.json"
-      lista, na ordem da história, os itens do capítulo com as falas vizinhas.
+      lista, na ordem da história, os itens do capítulo com as falas vizinhas e, no fim, todas as falas de
+      batalha do capítulo (balões durante as fases), por fase (contexto/falas_batalha.json, de falas_batalha.py).
+  python extrator/revisar.py batalha-sem-capitulo [movietalkNNNNNN]
+      falas de batalha que não se ligam a nenhum capítulo (testes do editor, minijogos, modos), por tabela.
   python extrator/revisar.py <inicio> <qtd> [--tipos ...] [--janela 3]      (lista corrida, todos os capítulos)
 
 Formato (agrupado por cena):
@@ -15,13 +18,18 @@ Formato (agrupado por cena):
   · id|quem|EN || PT                            (vizinhas, só para contexto)
   > id|coluna|quem|EN || PT   «tipo: nota»      (item sinalizado: decida se corrige)
       «sugestão: PT»                            (correção parcial já sugerida por um agente: confira)
+  # Falas de batalha …
+  ## batalha — fase 10260107
+  > tabela/Id|Text|quem|EN || PT                  (fala de batalha: todas se revisam)
 A correção de um capítulo vai para contexto/por_linha/<arquivo do capítulo> no formato {cena: {Id: {coluna: PT}}};
-depois: python extrator/lotes.py importar-por-linha "<esse arquivo>".
+as falas de batalha entram no mesmo arquivo, com a tabela no lugar da cena ({"movietalk000006": {"1026010701":
+{"Text": PT}}}). Depois: python extrator/lotes.py importar-por-linha "<esse arquivo>".
 Gênero de quem fala: contexto/generos.json.
 """
 import collections, glob, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import textos as T
+import falas_batalha as FB
 sys.stdout.reconfigure(encoding='utf-8')
 RAIZ = T.RAIZ
 CONTEXTO = os.path.join(RAIZ, 'contexto')
@@ -99,21 +107,56 @@ def mostrar(cenas_ordem, por_cena, sugestoes, cenas, jan):
 
 
 def tabela(prefixo=''):
-    caps = capitulos_da_historia(); sinal = collections.Counter(); sug = parciais()
+    caps = capitulos_da_historia(); sinal = collections.Counter(); sug = parciais(); bat = FB.carregar()
     cena_arq = {c: a for a, cs in caps.items() for c, _ in cs}
     for x in itens():
         sinal[cena_arq.get(x['cena'])] += 1
-    tot = [0, 0, 0]
+    tot = [0, 0, 0, 0]
     for arq, cs in caps.items():
         if not arq.startswith(prefixo):
             continue
-        n_sug = sum(len(sug.get(c, {})) for c, _ in cs)
-        if not sinal[arq] and not n_sug:
+        n_sug = sum(len(sug.get(c, {})) for c, _ in cs); n_bat = len(bat.get(arq, []))
+        if not sinal[arq] and not n_sug and not n_bat:
             continue
-        feito = os.path.exists(os.path.join(CONTEXTO, 'por_linha', arq))
-        print(f"{'[x]' if feito else '[ ]'} {arq:75} sinalizados {sinal[arq]:4}  sugestões {n_sug:4}")
-        tot[0] += 1; tot[1] += sinal[arq]; tot[2] += n_sug
-    print(f'#capítulos com itens: {tot[0]} | sinalizados {tot[1]} | sugestões {tot[2]}')
+        p = os.path.join(CONTEXTO, 'por_linha', arq)
+        feito = os.path.exists(p)
+        if feito and n_bat and not any(k.startswith('movietalk') or k == '_batalha' for k in json.load(open(p, encoding='utf-8'))):
+            marca = '[~]'                     # cenas revisadas, falas de batalha ainda não
+        else:
+            marca = '[x]' if feito else '[ ]'
+        print(f"{marca} {arq:75} sinalizados {sinal[arq]:4}  sugestões {n_sug:4}"
+              f"  falas de batalha {n_bat:4}")
+        tot[0] += 1; tot[1] += sinal[arq]; tot[2] += n_sug; tot[3] += n_bat
+    print(f'#capítulos com itens: {tot[0]} | sinalizados {tot[1]} | sugestões {tot[2]} | falas de batalha {tot[3]}')
+
+
+def textos_de_batalha():
+    """{(tabela, Id): (EN, PT)} das falas de batalha em textos/ (combate/fight.json)."""
+    r = {}
+    for _, chave, cont in T.todos():
+        if '/fightmovietalknew/' in chave:
+            tab = os.path.basename(chave).split('.')[0]
+            for k, lin in cont.items():
+                if not k.startswith('_') and 'Text' in lin:
+                    r[(tab, k)] = lin['Text']
+    return r
+
+
+def mostrar_batalha(falas, txt):
+    """Falas de batalha (todas, não só as sinalizadas), agrupadas por fase."""
+    if not falas:
+        return 0
+    print('# Falas de batalha (balões durante a fase): revise todas; correção em {tabela: {Id: {"Text": PT}}}')
+    fase_ant = None; n = 0
+    for tab, i, fase, quem in falas:
+        en, pt = txt.get((tab, i), (None, None))
+        if en is None:
+            continue
+        if fase != fase_ant:
+            print(f'## batalha — fase {fase}'); fase_ant = fase
+        e = en.replace('\n', '\\n'); p = (pt if pt is not None else '(pendente)').replace('\n', '\\n')
+        print(f'> {tab}/{i}|Text|{quem}|{e} || {p}'); n += 1
+    return n
 
 
 def main():
@@ -134,8 +177,20 @@ def main():
             if x['cena'] in nomes:
                 por_cena[x['cena']].append(x)
         mostrar(ordem, por_cena, {c: sug[c] for c in nomes if c in sug}, cenas, jan)
+        n_bat = mostrar_batalha(FB.carregar().get(arq, []), textos_de_batalha())
         print(f'#capítulo {arq}: {sum(map(len, por_cena.values()))} sinalizados, '
-              f'{sum(len(sug.get(c, {})) for c in nomes)} sugestões | grave em contexto/por_linha/{arq}')
+              f'{sum(len(sug.get(c, {})) for c in nomes)} sugestões, {n_bat} falas de batalha'
+              f' | grave em contexto/por_linha/{arq}')
+        return
+    if sys.argv[1] == 'batalha-sem-capitulo':
+        tab = sys.argv[2] if len(sys.argv) > 2 else None
+        sem = FB.carregar().get('_sem_capitulo', {}); txt = textos_de_batalha()
+        for t, ids in sem.items():
+            if tab and t != tab:
+                continue
+            mostrar_batalha([[t, i, t, ''] for i in ids], txt)
+        if not tab:
+            print('#por tabela:', {t: len(v) for t, v in sem.items()})
         return
     ini, n = int(sys.argv[1]), int(sys.argv[2])
     todos = itens(tipos); lst = todos[ini:ini + n]
