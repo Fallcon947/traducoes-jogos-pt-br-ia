@@ -217,11 +217,18 @@ def legendas_dos_videos():
     if not os.path.exists(p):
         return {}
     manuais = set(T.indice().get('legendas', {}))
-    r = {}
+    r = {}; pares = {}
+
+    def tsv(s):
+        return s.replace('\r', '').replace('\t', ' ').replace('\n', '\\N').replace('\\n', '\\N')
     for chave, cont in T.ler(p).items():
         falas = [v for k, v in cont.items() if not k.startswith('_')]
         if not any(v['Text'][1] is not None for v in falas):
             continue
+        for v in falas:
+            en, pt = v['Text']
+            if pt is not None and en.strip() and pt != en:
+                pares.setdefault(tsv(en.strip()), tsv(pt))
         linhas = []
         for v in falas:
             ini, fim = v['_tempo'].split('-')
@@ -231,6 +238,11 @@ def legendas_dos_videos():
             if i + '.tsv' not in manuais:
                 cab = f"# PGR PT-BR | {cont.get('_nome', '')} | VideoConfig {i}"
                 r[i + '.tsv'] = ('\n'.join([cab] + linhas) + '\n').encode('utf-8')
+    # tabela EN -> PT para os vídeos que o C# toca sem tela Lua (cenas novas): o vigia do xluavideomanager troca
+    # o texto da legenda do próprio vídeo (SubtitlesText) pelo PT
+    if pares:
+        cab = '# PGR PT-BR | legendas gravadas nos vídeos: EN<tab>PT'
+        r['_textos.tsv'] = ('\n'.join([cab] + [f'{en}\t{pt}' for en, pt in sorted(pares.items())]) + '\n').encode('utf-8')
     return r
 
 
