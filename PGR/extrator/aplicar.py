@@ -47,6 +47,20 @@ def _traducao():
     return traducao
 
 
+def hashes_nossos(jogo, man):
+    """Hashes de arquivos traduzidos: os do manifest (atuais e anteriores) e os que o launcher gravou no jogo
+    (diário do backup; inclui os de versões que já saíram do pacote, que o launcher não restaura). Um hash
+    igual ao do original (bundle que o pacote devolve ao original) não conta."""
+    r = {f['patched_sha256'] for f in man['files'] if f['patched_sha256'] != f.get('baseline_sha256')}
+    r |= {p['patched_sha256'] for p in man.get('previous_files', [])}
+    diario = os.path.join(jogo, BACKUP_LAUNCHER, 'journal.json')
+    if os.path.exists(diario):
+        for e in json.load(open(diario, encoding='utf-8')).get('files', []):
+            if e.get('patched_sha256') and e.get('patched_sha256') != e.get('sha256'):
+                r.add(e['patched_sha256'])
+    return r - {f['baseline_sha256'] for f in man['files'] if f.get('baseline_sha256')}
+
+
 def original(jogo, path, nossos):
     """Bytes do arquivo original do jogo. nossos = hashes de arquivos traduzidos (atuais e anteriores)."""
     raw = open(os.path.join(jogo, path), 'rb').read()
@@ -112,6 +126,8 @@ def por_bundle():
     """{bundle_rel: {container: {linha: {coluna: [EN, PT]}}}} só com o que tem PT diferente do EN."""
     ind = T.indice()['tabelas']; r = collections.defaultdict(dict); sem = []
     for _, chave, cont in T.todos():
+        if chave.startswith(T.VIDEO):
+            continue                 # legendas gravadas nos vídeos (legendas_video.py): só a extração existe
         linhas = {}
         for k, lin in cont.items():
             if k.startswith('_'):
@@ -151,6 +167,9 @@ def montar(raw, conts, rec, cont):
     conteiner = dict(env.container.items())
     for c, linhas in conts.items():
         if c.startswith(T.PREFAB):
+            continue
+        if T.DRAMA in c:
+            cont['cena nova (sem gravação ainda)'] += 1     # formato novo: só a extração existe por enquanto
             continue
         obj = conteiner.get(c)
         if obj is None:
@@ -251,7 +270,7 @@ def main():
     limpar = '--sem-limpeza' not in sys.argv
     man_p = os.path.join(T.RAIZ, 'manifest.json'); man = json.load(open(man_p, encoding='utf-8'))
     antigos = {f['path']: f for f in man['files']}
-    nossos = {f['patched_sha256'] for f in man['files']} | {p['patched_sha256'] for p in man.get('previous_files', [])}
+    nossos = hashes_nossos(jogo, man)
     mont = {} if tudo or not os.path.exists(MONTAGEM) else json.load(open(MONTAGEM, encoding='utf-8'))
     pb = por_bundle(); rec = recursos()
     for b in rec['bundles']:

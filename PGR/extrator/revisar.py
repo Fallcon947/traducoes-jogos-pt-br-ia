@@ -58,8 +58,8 @@ def capitulos_da_historia():
     """{arquivo: [(cena, nome)]} na ordem dos arquivos de textos/historia."""
     r = {}
     for arq, chave, cont in T.todos():
-        if T.FILMES in chave:
-            r.setdefault(arq, []).append((os.path.basename(chave).split('.')[0], cont.get('_nome', '')))
+        if T.eh_cena(chave):
+            r.setdefault(arq, []).append((T.nome_cena(chave), cont.get('_nome', '')))
     return r
 
 

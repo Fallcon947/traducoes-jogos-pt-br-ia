@@ -1,238 +1,182 @@
 {
- "prefab:document/matrix/ad29f0bfcaf92a27.uab": {
-  "linhas removidas": 26,
-  "chave nova, PT reaproveitado": 26,
-  "textos novos": 1
+ "assets/temp/bytes/client/movie/drama/datas/hd05801ba.bytes": {
+  "textos novos": 288,
+  "containers novos": 1
  },
- "prefab:resource/matrix/4ef03718a32c2c51.uab": {
-  "linhas removidas": 9
+ "assets/temp/bytes/client/movie/drama/datas/hd05802ba.bytes": {
+  "textos novos": 238,
+  "containers novos": 1
  },
- "prefab:resource/matrix/70a30d388485c84f.uab": {
-  "linhas removidas": 12,
-  "chave nova, PT reaproveitado": 12
+ "assets/temp/bytes/client/movie/drama/datas/hd05803ba.bytes": {
+  "textos novos": 183,
+  "containers novos": 1
  },
- "prefab:resource/matrix/eeb97cfc81dc5f93.uab": {
-  "linhas removidas": 23
+ "assets/temp/bytes/client/movie/drama/datas/hd05804ba.bytes": {
+  "textos novos": 203,
+  "containers novos": 1
  },
- "prefab:resource/matrix/f660a035b238a19d.uab": {
-  "linhas removidas": 15,
-  "chave nova, PT reaproveitado": 15
+ "assets/temp/bytes/client/movie/drama/datas/hd05805ba.bytes": {
+  "textos novos": 199,
+  "containers novos": 1
  },
- "prefab:resource/matrix/fb94c7adc23ffe8a.uab": {
-  "linhas removidas": 28
+ "assets/temp/bytes/client/movie/drama/datas/hd05806ba.bytes": {
+  "textos novos": 83,
+  "containers novos": 1
  },
- "_prefabs_realocados": [
-  [
-   "document/matrix/05400db1d4d5a494.uab",
-   "resource/matrix/05400db1d4d5a494.uab"
-  ],
-  [
-   "document/matrix/0544465120878376.uab",
-   "resource/matrix/0544465120878376.uab"
-  ],
-  [
-   "document/matrix/097214d97d476e8a.uab",
-   "resource/matrix/097214d97d476e8a.uab"
-  ],
-  [
-   "document/matrix/25525c0149837af9.uab",
-   "resource/matrix/25525c0149837af9.uab"
-  ],
-  [
-   "document/matrix/2eb1daedb0a19cfd.uab",
-   "resource/matrix/2eb1daedb0a19cfd.uab"
-  ],
-  [
-   "document/matrix/322b0d5bc5d8fd5c.uab",
-   "resource/matrix/322b0d5bc5d8fd5c.uab"
-  ],
-  [
-   "document/matrix/338a8d1242e8cc09.uab",
-   "resource/matrix/338a8d1242e8cc09.uab"
-  ],
-  [
-   "document/matrix/378ad9f1e15c0305.uab",
-   "resource/matrix/378ad9f1e15c0305.uab"
-  ],
-  [
-   "document/matrix/395cd914e89588ad.uab",
-   "resource/matrix/395cd914e89588ad.uab"
-  ],
-  [
-   "document/matrix/3f00a04bc7886d9e.uab",
-   "resource/matrix/3f00a04bc7886d9e.uab"
-  ],
-  [
-   "document/matrix/3fe5cd74657119b9.uab",
-   "resource/matrix/3fe5cd74657119b9.uab"
-  ],
-  [
-   "document/matrix/45d054354c9b047a.uab",
-   "resource/matrix/45d054354c9b047a.uab"
-  ],
-  [
-   "document/matrix/4a0d32ad76eaba0c.uab",
-   "resource/matrix/4a0d32ad76eaba0c.uab"
-  ],
-  [
-   "document/matrix/4b19af2298591b5f.uab",
-   "resource/matrix/4b19af2298591b5f.uab"
-  ],
-  [
-   "document/matrix/4ef03718a32c2c51.uab",
-   "resource/matrix/4ef03718a32c2c51.uab"
-  ],
-  [
-   "document/matrix/4fef3bd7ba3545b0.uab",
-   "resource/matrix/4fef3bd7ba3545b0.uab"
-  ],
-  [
-   "document/matrix/51910f98ba37bb34.uab",
-   "resource/matrix/51910f98ba37bb34.uab"
-  ],
-  [
-   "document/matrix/5eba9fa31c2c7615.uab",
-   "resource/matrix/5eba9fa31c2c7615.uab"
-  ],
-  [
-   "document/matrix/6693654b31de94d0.uab",
-   "resource/matrix/6693654b31de94d0.uab"
-  ],
-  [
-   "document/matrix/684846adb8336f85.uab",
-   "resource/matrix/684846adb8336f85.uab"
-  ],
-  [
-   "document/matrix/6e7eb4afd51a2933.uab",
-   "resource/matrix/6e7eb4afd51a2933.uab"
-  ],
-  [
-   "document/matrix/748eb5ccd7bdd768.uab",
-   "resource/matrix/748eb5ccd7bdd768.uab"
-  ],
-  [
-   "document/matrix/775403a1454acefd.uab",
-   "resource/matrix/775403a1454acefd.uab"
-  ],
-  [
-   "document/matrix/7a6a7aa6f71250ae.uab",
-   "resource/matrix/7a6a7aa6f71250ae.uab"
-  ],
-  [
-   "document/matrix/7b2b2c38dc09bfbb.uab",
-   "resource/matrix/7b2b2c38dc09bfbb.uab"
-  ],
-  [
-   "document/matrix/80597f420662d84b.uab",
-   "resource/matrix/80597f420662d84b.uab"
-  ],
-  [
-   "document/matrix/86961e2a1546468a.uab",
-   "resource/matrix/86961e2a1546468a.uab"
-  ],
-  [
-   "document/matrix/9556f5eb3210179e.uab",
-   "resource/matrix/9556f5eb3210179e.uab"
-  ],
-  [
-   "document/matrix/99bc6cb03242e526.uab",
-   "resource/matrix/99bc6cb03242e526.uab"
-  ],
-  [
-   "document/matrix/9b432ef54b69a485.uab",
-   "resource/matrix/9b432ef54b69a485.uab"
-  ],
-  [
-   "document/matrix/a6f915c9f71cf96b.uab",
-   "resource/matrix/a6f915c9f71cf96b.uab"
-  ],
-  [
-   "document/matrix/a984838191c64210.uab",
-   "resource/matrix/a984838191c64210.uab"
-  ],
-  [
-   "document/matrix/ab9daa88d88eda36.uab",
-   "resource/matrix/ab9daa88d88eda36.uab"
-  ],
-  [
-   "document/matrix/b04053f2934a4b74.uab",
-   "resource/matrix/b04053f2934a4b74.uab"
-  ],
-  [
-   "document/matrix/b157afc35f2715e7.uab",
-   "resource/matrix/b157afc35f2715e7.uab"
-  ],
-  [
-   "document/matrix/c3a0a56fa68c9b53.uab",
-   "resource/matrix/c3a0a56fa68c9b53.uab"
-  ],
-  [
-   "document/matrix/c42ab9be1c65b619.uab",
-   "resource/matrix/c42ab9be1c65b619.uab"
-  ],
-  [
-   "document/matrix/c97a8664bf690f24.uab",
-   "resource/matrix/c97a8664bf690f24.uab"
-  ],
-  [
-   "document/matrix/d1736f4c448c2921.uab",
-   "resource/matrix/d1736f4c448c2921.uab"
-  ],
-  [
-   "document/matrix/d1e0944a1db05435.uab",
-   "resource/matrix/d1e0944a1db05435.uab"
-  ],
-  [
-   "document/matrix/d2b293da4ace538d.uab",
-   "resource/matrix/d2b293da4ace538d.uab"
-  ],
-  [
-   "document/matrix/d3486deeee2e3ea5.uab",
-   "resource/matrix/d3486deeee2e3ea5.uab"
-  ],
-  [
-   "document/matrix/db66124aaf0300ed.uab",
-   "resource/matrix/db66124aaf0300ed.uab"
-  ],
-  [
-   "document/matrix/e5a2fd2a4ad5cc98.uab",
-   "resource/matrix/e5a2fd2a4ad5cc98.uab"
-  ],
-  [
-   "document/matrix/eeb97cfc81dc5f93.uab",
-   "resource/matrix/eeb97cfc81dc5f93.uab"
-  ],
-  [
-   "document/matrix/fb94c7adc23ffe8a.uab",
-   "resource/matrix/fb94c7adc23ffe8a.uab"
-  ],
-  [
-   "document/matrix/ff8a124e17b47d41.uab",
-   "resource/matrix/ff8a124e17b47d41.uab"
-  ],
-  [
-   "resource/matrix/1df81dfa3f074e7c.uab",
-   "resource/matrix/70a30d388485c84f.uab"
-  ],
-  [
-   "resource/matrix/883276c91c69bbe5.uab",
-   "document/matrix/ad29f0bfcaf92a27.uab"
-  ],
-  [
-   "resource/matrix/95e6e379926fe1fe.uab",
-   "document/matrix/afb331d1ec40e7a3.uab"
-  ],
-  [
-   "resource/matrix/bb1b5a4110c66834.uab",
-   "resource/matrix/f660a035b238a19d.uab"
-  ],
-  [
-   "resource/matrix/fe7233ae761a5dac.uab",
-   "document/matrix/ef7ebf37ead33c11.uab"
-  ],
-  [
-   "resource/matrix/ff7af22e95f4a946.uab",
-   "document/matrix/9bf3baa6f9a9d925.uab"
-  ]
- ]
+ "assets/temp/bytes/client/movie/drama/datas/hd05806ea.bytes": {
+  "textos novos": 95,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/hg17101ba.bytes": {
+  "textos novos": 414,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/hg17102ba.bytes": {
+  "textos novos": 330,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/hg17103ba.bytes": {
+  "textos novos": 412,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/hg17104ba.bytes": {
+  "textos novos": 412,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/hg17105ea.bytes": {
+  "textos novos": 128,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/hg17106ba.bytes": {
+  "textos novos": 114,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07201ea.bytes": {
+  "textos novos": 16,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07202ba.bytes": {
+  "textos novos": 286,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07203ba.bytes": {
+  "textos novos": 224,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07204ba.bytes": {
+  "textos novos": 124,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07204ea.bytes": {
+  "textos novos": 117,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07205ba.bytes": {
+  "textos novos": 213,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07206ba.bytes": {
+  "textos novos": 275,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07207ba.bytes": {
+  "textos novos": 322,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07208ba.bytes": {
+  "textos novos": 167,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07209ba.bytes": {
+  "textos novos": 251,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07210ba.bytes": {
+  "textos novos": 308,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07211ba.bytes": {
+  "textos novos": 534,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07211bb.bytes": {
+  "textos novos": 22,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07212ba.bytes": {
+  "textos novos": 170,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07213ba.bytes": {
+  "textos novos": 223,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07214ba.bytes": {
+  "textos novos": 591,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07215ba.bytes": {
+  "textos novos": 216,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07216ba.bytes": {
+  "textos novos": 363,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07217ba.bytes": {
+  "textos novos": 233,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07218ea.bytes": {
+  "textos novos": 163,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07219ba.bytes": {
+  "textos novos": 130,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07220ba.bytes": {
+  "textos novos": 171,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07221ba.bytes": {
+  "textos novos": 215,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07222ba.bytes": {
+  "textos novos": 320,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07223ba.bytes": {
+  "textos novos": 256,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07224ba.bytes": {
+  "textos novos": 211,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07225ba.bytes": {
+  "textos novos": 326,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07226ba.bytes": {
+  "textos novos": 457,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07227ba.bytes": {
+  "textos novos": 66,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07229ba.bytes": {
+  "textos novos": 398,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07230ba.bytes": {
+  "textos novos": 394,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07231ba.bytes": {
+  "textos novos": 128,
+  "containers novos": 1
+ }
 }
