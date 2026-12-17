@@ -114,7 +114,7 @@ Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A confer�
 - `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - Teste no jogo pelo usuário antes de publicar. `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v1.8.1 (dezembro de 2026: patch da 7.0.0, só índices; a v1.8 trouxe todos os textos novos da 7.0.0).
+Última vez: ✅ v1.8.2 (dezembro de 2026: corrige o travamento das v1.8 e v1.8.1, causado pelos bundles que a 7.0.0 confere por CRC; a v1.8 trouxe todos os textos novos da 7.0.0).
 
 ---
 

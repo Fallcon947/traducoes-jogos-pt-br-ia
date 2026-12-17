@@ -1,4 +1,4 @@
-# PGR PT-BR v1.8.1 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.8.2 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 88,2% dos textos do jogo traduzidos** (788.719 de 894.166). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -8,13 +8,17 @@ Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mo
 
 ## O que está traduzido
 
-- **História:** todas as cenas (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade) e 97 vídeos com legendas (14 delas vindas do PGR Localizer, do colaborador DridTy).
+- **História:** todas as cenas no formato antigo (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade) e 97 vídeos com legendas (14 delas vindas do PGR Localizer, do colaborador DridTy).
 - **Interface:** menus, mensagens, erros do servidor e textos fixos das telas.
 - **Outros textos:** missões, conquistas, condições, eventos, resumos de capítulo e das cenas puladas, termos das cenas e créditos dos vídeos. Ficam no original os nomes próprios, os títulos de capítulos e eventos e os marcadores de editor ("New Text", "Placeholder text"), que o jogo substitui em tempo de execução.
 - **Tutoriais:** todos os passos dos tutoriais, guias de personagem e guias de funções.
 - **Arquivo:** toda a lore do Arquivo: armas, memórias, CUBs, inimigos, e-mails e histórias.
 - **Combate e itens:** dicas, objetivos e mensagens das fases de combate; nomes, descrições e lore de todos os itens.
 - **Ainda em inglês:** parte das habilidades dos personagens e dos CUBs, e textos encontrados depois da v1.2 (eventos dos modos de jogo, descrições de fases e chefes, dormitório). Por isso a porcentagem caiu de 98,8% para cerca de 87%: o total de textos aumentou, não houve perda de tradução.
+- **Ainda em inglês desde a versão 7.0.0 do jogo:**
+  - as 45 cenas no formato novo de história (por exemplo, a chegada ao Mt. Huaiwu e a abertura "Across myths and prophecies…"), que a ferramenta de extração ainda não lê;
+  - as legendas gravadas dentro dos próprios vídeos (por exemplo, "I shall lead all beings through the silence…"), em vídeos novos e antigos;
+  - os eventos de combate e as falas durante as batalhas: o jogo passou a conferir a integridade desses arquivos e recusa os traduzidos. As traduções estão prontas no projeto e voltam quando houver um jeito de aplicá-las.
 
 ## Como instalar
 
@@ -24,6 +28,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.8.2):** corrige o travamento em "Initializing game" das v1.8 e v1.8.1. Desde a 7.0.0, o jogo confere a integridade de alguns arquivos de combate, e os traduzidos eram recusados. Por isso, os eventos de combate e as falas dentro das batalhas voltam a ficar em inglês. Em compensação, cerca de 200 telas que a atualização do jogo tinha apagado voltam traduzidas. O player de vídeo foi refeito sobre a versão 7.0.0 do jogo, com as legendas. Basta aplicar por cima. Continuam em inglês as 45 cenas no formato novo da 7.0.0 e as legendas gravadas nos vídeos (veja "Ainda em inglês desde a versão 7.0.0 do jogo", acima).
 - **Dezembro de 2026 (v1.8.1):** compatível com o patch do jogo de 17/12/2026 (a versão continua 7.0.0). A tradução é a mesma da v1.8; o patch trouxe só tabelas internas de combate e arquivos do download inicial, sem textos exibidos.
 - **Dezembro de 2026 (v1.8):** compatível com a versão 7.0.0 do jogo. Traduzidos todos os textos novos da atualização (cerca de 8 mil) e os 1.486 cujo inglês mudou: a personagem Chaos (habilidades, formas, guias e arquivo de confiança), Bianca: Crepuscule e Liv: Limpidity na Matriz Hiperlink, o CUB Tyammat, a corrida, as cartas e os presentes da Data de Ativação, os tutoriais e as telas novas. As telas que o jogo reempacotou continuam traduzidas. Ficam em inglês as 45 cenas novas num formato que o extrator ainda não lê.
 - **Dezembro de 2026 (v1.7):** cerca de 1.950 textos novos (87,8% dos textos do jogo traduzidos), feitos por colaboradores. Entram os resumos que aparecem ao pular uma cena, os termos explicados nas cenas e os nomes das linhas da história. Também foram traduzidos as equipes e as armas mostradas na apresentação das personagens e os créditos dos vídeos.

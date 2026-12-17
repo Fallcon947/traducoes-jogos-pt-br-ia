@@ -12,6 +12,8 @@ Para cada bundle com textos (traducao/indice.json diz onde está cada tabela; pr
     "desatualizado": rode atualizar.py depois de uma atualização do jogo);
   - aplica os recursos de recursos/indice.json (imagens, script do player de vídeo);
   - confere o bundle remontado.
+Bundles que o jogo confere por CRC (matrixmanifest, desde a 7.0.0) não são traduzidos: remontados, travam o jogo.
+Bundles cujo original no disco não tem o SHA-1 do índice do jogo (cópias antigas) ficam de fora.
 Só os bundles cujo original ou textos mudaram são remontados (traducao/montagem.json guarda a impressão).
 Só lê a pasta do jogo; nunca grava nela.
 """
@@ -56,6 +58,54 @@ def original(jogo, path, nossos):
         if sha(raw) not in nossos:
             return raw
     raise RuntimeError('original indisponível (instalado o traduzido e sem backup do launcher): ' + path)
+
+
+def matrix(jogo):
+    """(bundles do jogo, bundles que ele confere por CRC), pelo matrixmanifest (bundle sem extensão em
+    <document|resource>/matrix, lista [nomes, ..., crcs, ...]). CRC 0 = não confere. A partir da 7.0.0, um bundle
+    com CRC remontado faz o jogo travar em "Initializing game" (log: XBundle Load failed (BadCrc)). Um .uab que não
+    está na lista é sobra de versão antiga (ex.: reposto do backup ao restaurar) e o jogo não o usa."""
+    import msgpack
+    from bundle_pgr import abrir
+    todos = set(); r = set()
+    for pasta in ('document/matrix', 'resource/matrix'):
+        d = os.path.join(jogo, PREF + pasta)
+        if not os.path.isdir(d):
+            continue
+        for n in os.listdir(d):
+            if '.' in n or n in ('index', 'InPkgIndex'):
+                continue
+            try:
+                env = abrir(open(os.path.join(d, n), 'rb').read())
+                obj = dict(env.container.items()).get('assets/temp/matrix/matrixmanifest.bytes')
+            except Exception:
+                continue
+            if obj is None:
+                continue
+            m = msgpack.unpackb(obj.read().m_Script.encode('utf-8', 'surrogateescape'), raw=True, strict_map_key=False)
+            todos |= {nome.decode() for nome in m[0]}
+            r |= {nome.decode() for nome, crc in zip(m[0], m[2]) if crc}
+    if not todos:
+        raise RuntimeError('matrixmanifest não encontrado no jogo: sem ele não dá para saber que bundles o jogo confere por CRC')
+    return todos, r
+
+
+def sha1_do_indice(jogo):
+    """{bundle_rel: SHA-1 que o índice do jogo espera} (document/matrix/index e resource/matrix/InPkgIndex,
+    MessagePack [{nome: ['', sha1, tamanho, ...]}, ...]). Um original no disco com outro SHA-1 é cópia antiga
+    (ex.: reposta do backup ao restaurar) que o jogo não usa como está."""
+    import msgpack
+    from bundle_pgr import abrir
+    r = {}
+    for pasta, nome in (('document/matrix', 'index'), ('resource/matrix', 'InPkgIndex')):
+        p = os.path.join(jogo, PREF + pasta, nome)
+        if not os.path.exists(p):
+            continue
+        env = abrir(open(p, 'rb').read())
+        b = next(o.read().m_Script.encode('utf-8', 'surrogateescape') for o in env.objects if o.type.name == 'TextAsset')
+        for n, e in msgpack.unpackb(b, raw=True, strict_map_key=False)[0].items():
+            r[pasta + '/' + n.decode()] = e[1].decode()
+    return r
 
 
 def por_bundle():
@@ -156,17 +206,34 @@ def montar(raw, conts, rec, cont):
 
 
 def _impressao(conts, rec, h_orig):
-    return sha(json.dumps([h_orig, conts, rec], sort_keys=True, ensure_ascii=False).encode('utf-8'))[:20]
+    # o conteúdo dos recursos entra na impressão: trocar um arquivo de recursos/ remonta o bundle
+    arqs = sorted(set((rec or {}).get('nos', {}).values()) | set((rec or {}).get('textassets', {}).values()))
+    hs = {n: sha(_ler(n)) for n in arqs}
+    return sha(json.dumps([h_orig, conts, rec, hs], sort_keys=True, ensure_ascii=False).encode('utf-8'))[:20]
 
 
 def _um(args):
-    jogo, rel, conts, rec, nossos, anterior, saida_ant, gravar = args
+    jogo, rel, conts, rec, nossos, anterior, saida_ant, gravar, crc, sha1_ok = args
     cont = collections.Counter()
     try:
         raw = original(jogo, PREF + rel, nossos)
     except FileNotFoundError:
         cont['bundle ausente no jogo'] += 1      # o jogo removeu o bundle (tela de evento antigo): fica fora
         return rel, None, None, None, cont
+    if sha1_ok and hashlib.sha1(raw).hexdigest() != sha1_ok:
+        cont['original antigo no disco (fica fora)'] += 1
+        return rel, None, None, None, cont
+    if crc:
+        # Conferido por CRC: não se traduz. Se uma versão anterior o trazia traduzido, o pacote leva o original,
+        # para o launcher (que não restaura o que sai do pacote) devolvê-lo ao aplicar por cima.
+        ho = sha(raw)
+        if crc != 'reverter':
+            cont['conferido por CRC (fica fora)'] += 1
+            return rel, None, None, None, cont
+        cont['conferido por CRC (volta ao original)'] += 1
+        if gravar:
+            open(os.path.join(PAYLOAD, 'objects', ho + '.uab'), 'wb').write(raw)
+        return rel, ho, 'original', (ho, len(raw)), cont
     ho = sha(raw); imp = _impressao(conts, rec, ho)
     if anterior == imp and saida_ant and os.path.exists(os.path.join(PAYLOAD, 'objects', saida_ant + '.uab')):
         return rel, ho, imp, None, cont
@@ -189,11 +256,14 @@ def main():
     pb = por_bundle(); rec = recursos()
     for b in rec['bundles']:
         pb.setdefault(b, {})
+    _, crcs = matrix(jogo); esperado = sha1_do_indice(jogo)
     tarefas = []
     for rel in sorted(pb):
         m = mont.get(PREF + rel, {}); a = antigos.get(PREF + rel)
         saida = m.get('saida') if a and a['patched_sha256'] == m.get('saida') else None
-        tarefas.append((jogo, rel, pb[rel], rec['bundles'].get(rel), nossos, m.get('impressao'), saida, gravar))
+        crc = ('reverter' if a else True) if os.path.basename(rel) in crcs else False
+        tarefas.append((jogo, rel, pb[rel], rec['bundles'].get(rel), nossos, m.get('impressao'), saida, gravar, crc,
+                        esperado.get(rel)))
     print('bundles com tradução:', len(tarefas), flush=True)
     os.makedirs(os.path.join(PAYLOAD, 'objects'), exist_ok=True)
     import multiprocessing as mp
