@@ -11,7 +11,8 @@
    "textassets": {
     "assets/temp/lua/matrix/xui/xuivideo/xuivideoplayer.lua.bytes": "xuivideoplayer.lua.bytes",
     "assets/temp/lua/matrix/xui/xuibigworld/xcommon/xpreview/xpanel/xuibigworldpreviewvideo.lua.bytes": "xuibigworldpreviewvideo.lua.bytes",
-    "assets/temp/lua/matrix/xui/xuibigworld/xcommon/xpreview/xpanel/xuibigworldpreviewfullscreenvideo.lua.bytes": "xuibigworldpreviewfullscreenvideo.lua.bytes"
+    "assets/temp/lua/matrix/xui/xuibigworld/xcommon/xpreview/xpanel/xuibigworldpreviewfullscreenvideo.lua.bytes": "xuibigworldpreviewfullscreenvideo.lua.bytes",
+    "assets/temp/lua/matrix/xui/xuivideo/xuidramavideoplayer.lua.bytes": "xuidramavideoplayer.lua.bytes"
    }
   }
  },
