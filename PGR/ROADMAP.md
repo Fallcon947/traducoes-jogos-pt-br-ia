@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**87,1% traduzido**: 788.719 de 905.398 textos (116.679 pendentes). Arquivos: 1213 de 1309 completos; faltam 96 (58 🔄 parciais e 38 ⬜ não iniciados).
+**87,1% traduzido**: 788.746 de 905.398 textos (116.652 pendentes). Arquivos: 1213 de 1309 completos; faltam 96 (59 🔄 parciais e 37 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -53,7 +53,7 @@ Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arq
 | modos | 27,1% | 24.102 / 88.894 | 64.792 | 0 / 41 / 35 | 76 |
 | personagens | 84,2% | 80.430 / 95.551 | 15.121 | 3 / 7 / 0 | 7 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
-| videos | 0,0% | 0 / 243 | 243 | 0 / 0 / 1 | 1 |
+| videos | 11,1% | 27 / 243 | 216 | 0 / 1 / 0 | 1 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -285,7 +285,7 @@ A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e p
 
 ### 11.2 Legendas gravadas nos vídeos (`textos/videos/`)
 
-<!-- etapa: videos/ -->**Progresso:** 0,0% (0 de 243 textos); 243 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+<!-- etapa: videos/ -->**Progresso:** 11,1% (27 de 243 textos); 216 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
 
 Extraídas por `legendas_video.py` (blocos `@SBT` dos `.usm`, trilha em inglês), uma linha por fala, com os tempos: 243 falas de 55 vídeos, 9 deles do mundo aberto (71 falas). Ficaram de fora os 76 vídeos que já têm legenda transcrita em `textos/legendas/`.
 
@@ -2701,13 +2701,13 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## videos
 
-0,0% traduzido · 243 pendentes · 1 arquivo(s) faltando (0 🔄, 1 ⬜) e 0 ✅ completo(s).
+11,1% traduzido · 216 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 0 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| ⬜ | `videos/legendas.json` | 0,0% | 243 | 243 |
+| 🔄 | `videos/legendas.json` | 11,1% | 216 | 243 |
 
-<details><summary><code>videos/legendas.json</code>: 55 tabela(s) com pendências</summary>
+<details><summary><code>videos/legendas.json</code>: 49 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -2718,20 +2718,14 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `Movie10235.usm` | 0,0% | 16 | 16 |
 | ⬜ | `Movie10236.usm` | 0,0% | 16 | 16 |
 | ⬜ | `Movie10117.usm` | 0,0% | 14 | 14 |
-| ⬜ | `Movie10128.usm` | 0,0% | 10 | 10 |
 | ⬜ | `Movie10239.usm` | 0,0% | 8 | 8 |
 | ⬜ | `Movie100201.usm` | 0,0% | 7 | 7 |
 | ⬜ | `Movie100202.usm` | 0,0% | 7 | 7 |
 | ⬜ | `Movie100204.usm` | 0,0% | 7 | 7 |
 | ⬜ | `Movie100209.usm` | 0,0% | 7 | 7 |
 | ⬜ | `Movie10234.usm` | 0,0% | 7 | 7 |
-| ⬜ | `Movie100001.usm` | 0,0% | 5 | 5 |
 | ⬜ | `Movie100002.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10238.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10240.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10085.usm` | 0,0% | 3 | 3 |
 | ⬜ | `Movie10233.usm` | 0,0% | 2 | 2 |
-| ⬜ | `Movie100003.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10018.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10020.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10056.usm` | 0,0% | 1 | 1 |

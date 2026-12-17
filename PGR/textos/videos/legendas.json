@@ -47,9 +47,9 @@
   "video:External/VideoPC/Movie10085.usm": {
     "_nome": "A Noctis Version_Western Town Deployment Timeline Modified Video",
     "_ids": "10085",
-    "0": {"_tempo": "30.98-33.58", "Text": ["Hey. where are you going? ", null]},
-    "1": {"_tempo": "35.10-41.37", "Text": ["(C'mon. loser! Haha. hit me! C'mon! Here! Huh?! Aargh!)\\nAre you picking a fight?\\n(Ha? Why are you gawking like that? You aren't afraid. are you?)\\n(Haha! C'mon. y'all! Bring it on!)\\n(How embarrassing! C'mon! Hit here!)", null]},
-    "2": {"_tempo": "44.63-45.93", "Text": ["What the heck!", null]}
+    "0": {"_tempo": "30.98-33.58", "Text": ["Hey. where are you going? ", "Ei. Aonde você pensa que vai?"]},
+    "1": {"_tempo": "35.10-41.37", "Text": ["(C'mon. loser! Haha. hit me! C'mon! Here! Huh?! Aargh!)\\nAre you picking a fight?\\n(Ha? Why are you gawking like that? You aren't afraid. are you?)\\n(Haha! C'mon. y'all! Bring it on!)\\n(How embarrassing! C'mon! Hit here!)", "(Vem, perdedor! Haha. Me bate! Vem! Aqui! Hã?! Aaah!)\\nTá procurando briga?\\n(Hã? Por que tá me encarando assim? Não tá com medo, tá?)\\n(Haha! Vem, todo mundo! Podem vir!)\\n(Que vergonha! Vem! Bate aqui!)"]},
+    "2": {"_tempo": "44.63-45.93", "Text": ["What the heck!", "Mas que droga!"]}
   },
   "video:External/VideoPC/Movie10086.usm": {
     "_nome": "Echo Version_Echo on the Operating Table",
@@ -117,16 +117,16 @@
   "video:External/VideoPC/Movie10128.usm": {
     "_nome": "S Luna_Text Cutscene (PV Cut)",
     "_ids": "10128",
-    "0": {"_tempo": "0.28-1.75", "Text": ["We're still disconnected.", null]},
-    "1": {"_tempo": "1.93-3.53", "Text": ["What's taking Babylonia so long...", null]},
-    "2": {"_tempo": "3.77-4.58", "Text": ["Wait,", null]},
-    "3": {"_tempo": "4.70-6.05", "Text": ["what's that?", null]},
-    "4": {"_tempo": "9.27-9.98", "Text": ["Warning", null]},
-    "5": {"_tempo": "10.17-11.75", "Text": ["Abnormal Punishing concentration", null]},
-    "6": {"_tempo": "12.38-13.13", "Text": ["Warning", null]},
-    "7": {"_tempo": "13.27-14.57", "Text": ["Abnormal Punishing concentration", null]},
-    "8": {"_tempo": "15.18-16.37", "Text": ["That direction...", null]},
-    "9": {"_tempo": "17.02-18.58", "Text": ["It's the Inver-Hetero Tower!", null]}
+    "0": {"_tempo": "0.28-1.75", "Text": ["We're still disconnected.", "Continuamos sem conexão."]},
+    "1": {"_tempo": "1.93-3.53", "Text": ["What's taking Babylonia so long...", "Por que Babylonia está demorando tanto..."]},
+    "2": {"_tempo": "3.77-4.58", "Text": ["Wait,", "Espera,"]},
+    "3": {"_tempo": "4.70-6.05", "Text": ["what's that?", "o que é aquilo?"]},
+    "4": {"_tempo": "9.27-9.98", "Text": ["Warning", "Aviso"]},
+    "5": {"_tempo": "10.17-11.75", "Text": ["Abnormal Punishing concentration", "Concentração anormal de Punishing"]},
+    "6": {"_tempo": "12.38-13.13", "Text": ["Warning", "Aviso"]},
+    "7": {"_tempo": "13.27-14.57", "Text": ["Abnormal Punishing concentration", "Concentração anormal de Punishing"]},
+    "8": {"_tempo": "15.18-16.37", "Text": ["That direction...", "Essa direção..."]},
+    "9": {"_tempo": "17.02-18.58", "Text": ["It's the Inver-Hetero Tower!", "É a Torre Inver-Hetero!"]}
   },
   "video:External/VideoPC/Movie10135.usm": {
     "_nome": "S Hanying_Stage 4CG Fake Lee's Attack",
@@ -258,10 +258,10 @@
   "video:External/VideoPC/Movie10238.usm": {
     "_nome": "V7.0boss一转二",
     "_ids": "10238",
-    "0": {"_tempo": "0.00-1.83", "Text": ["The time has come.", null]},
-    "1": {"_tempo": "2.30-8.13", "Text": ["Ancient wishes of fallen civilizations—become one with me.", null]},
-    "2": {"_tempo": "13.47-20.23", "Text": ["Perhaps killing each other like savages doesn't quite demonstrate the full scope of this calamity.", null]},
-    "3": {"_tempo": "23.23-35.93", "Text": ["So, go see for yourself—everything I have foreseen, and the inevitable end of every civilization.", null]}
+    "0": {"_tempo": "0.00-1.83", "Text": ["The time has come.", "Chegou a hora."]},
+    "1": {"_tempo": "2.30-8.13", "Text": ["Ancient wishes of fallen civilizations—become one with me.", "Antigos desejos de civilizações caídas: tornem-se um comigo."]},
+    "2": {"_tempo": "13.47-20.23", "Text": ["Perhaps killing each other like savages doesn't quite demonstrate the full scope of this calamity.", "Talvez matar uns aos outros como selvagens não mostre toda a dimensão desta calamidade."]},
+    "3": {"_tempo": "23.23-35.93", "Text": ["So, go see for yourself—everything I have foreseen, and the inevitable end of every civilization.", "Então vá ver com seus próprios olhos: tudo o que previ e o fim inevitável de toda civilização."]}
   },
   "video:External/VideoPC/Movie10239.usm": {
     "_nome": "V7.0boss三转四",
@@ -278,10 +278,10 @@
   "video:External/VideoPC/Movie10240.usm": {
     "_nome": "Aerial Combat Begins",
     "_ids": "10240",
-    "0": {"_tempo": "0.30-6.60", "Text": ["If the Filtering is inevitable, what difference is there between destruction and rebirth?", null]},
-    "1": {"_tempo": "7.57-15.37", "Text": ["I shall lead all beings through the silence, so they may be reborn from the ashes.", null]},
-    "2": {"_tempo": "16.07-19.40", "Text": ["Your madness ends here, Arius.", null]},
-    "3": {"_tempo": "20.03-23.07", "Text": ["I will make sure of it myself.", null]}
+    "0": {"_tempo": "0.30-6.60", "Text": ["If the Filtering is inevitable, what difference is there between destruction and rebirth?", "Se a Filtragem é inevitável, que diferença há entre destruição e renascimento?"]},
+    "1": {"_tempo": "7.57-15.37", "Text": ["I shall lead all beings through the silence, so they may be reborn from the ashes.", "Conduzirei todos os seres pelo silêncio, para que renasçam das cinzas."]},
+    "2": {"_tempo": "16.07-19.40", "Text": ["Your madness ends here, Arius.", "Sua loucura acaba aqui, Arius."]},
+    "3": {"_tempo": "20.03-23.07", "Text": ["I will make sure of it myself.", "Vou garantir isso pessoalmente."]}
   },
   "video:External/VideoPC/Movie10243.usm": {
     "_nome": "V7.0空战混剪",
@@ -358,11 +358,11 @@
   "video:External/VideoPC/BigWorld/SkyGarden/Movie100001.usm": {
     "_nome": "Babylonia Opening Video",
     "_ids": "100001",
-    "0": {"_tempo": "10.43-12.07", "Text": ["Gray Raven Commandant.", null]},
-    "1": {"_tempo": "16.37-20.67", "Text": ["Identity verification complete—Gray Raven Commandant.", null]},
-    "2": {"_tempo": "20.97-24.73", "Text": ["Access to military transit station authorized.", null]},
-    "3": {"_tempo": "25.03-29.43", "Text": ["Approaching Section B-2167: Commercial District.", null]},
-    "4": {"_tempo": "29.67-31.63", "Text": ["May your day be productive.", null]}
+    "0": {"_tempo": "10.43-12.07", "Text": ["Gray Raven Commandant.", "Comandante da Gray Raven."]},
+    "1": {"_tempo": "16.37-20.67", "Text": ["Identity verification complete—Gray Raven Commandant.", "Verificação de identidade concluída: Comandante da Gray Raven."]},
+    "2": {"_tempo": "20.97-24.73", "Text": ["Access to military transit station authorized.", "Acesso à estação de trânsito militar autorizado."]},
+    "3": {"_tempo": "25.03-29.43", "Text": ["Approaching Section B-2167: Commercial District.", "Aproximando-se do Setor B-2167: Distrito Comercial."]},
+    "4": {"_tempo": "29.67-31.63", "Text": ["May your day be productive.", "Tenha um dia produtivo."]}
   },
   "video:External/VideoPC/BigWorld/SkyGarden/Movie100002.usm": {
     "_nome": "Lucia: Pyroath Affection Story",
@@ -376,7 +376,7 @@
   "video:External/VideoPC/BigWorld/SkyGarden/Movie100003.usm": {
     "_nome": "Babylonia Opening Story 2",
     "_ids": "100003",
-    "0": {"_tempo": "13.83-15.40", "Text": ["There you are, Commandant.", null]}
+    "0": {"_tempo": "13.83-15.40", "Text": ["There you are, Commandant.", "Aí está você, Comandante."]}
   },
   "video:External/VideoPC/BigWorld/SkyGarden/Movie100201.usm": {
     "_nome": "Rosetta Opening Motion Comic 1",

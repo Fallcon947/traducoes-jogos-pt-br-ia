@@ -225,7 +225,7 @@ def legendas_dos_videos():
         linhas = []
         for v in falas:
             ini, fim = v['_tempo'].split('-')
-            txt = (v['Text'][1] if v['Text'][1] is not None else v['Text'][0]).replace('\r', '').replace('\n', '\\N')
+            txt = (v['Text'][1] if v['Text'][1] is not None else v['Text'][0]).replace('\r', '').replace('\n', '\\N').replace('\\n', '\\N')
             linhas.append(f'{ini}\t{fim}\t{txt}')
         for i in cont.get('_ids', '').split():
             if i + '.tsv' not in manuais:
