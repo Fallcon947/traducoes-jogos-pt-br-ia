@@ -356,6 +356,7 @@ Encontrados por amostragem nas traduções existentes:
 7. **Gênero do Commandant** fixado no masculino ("mais tolo do que…").
 8. **Outros já corrigidos em massa** (atenção ao traduzir): "Corrupted" deixado em inglês (~600) ou como "Corruptos"; "criaturas heterossexuais"/"criaturas hétero-…" por Heterocriaturas; "Sinalizador Mental"/"Beacon Mind" por Farol Mental; "Polifágico" por Polífago; "Tide Vermelho"/"Marinho Vermelho" por Maré Vermelha; "Forsaken" em inglês; M.I.N.D. no masculino (~1.450, agora "a M.I.N.D."); espaços em símbolos ("> > > >", "< NOME >", "( 65% )", "SDC- 39"); texto repetido em loop ("vermelho vermelho vermelho", "bip, bip, bip…").
 9. **Rubricas omitidas**: há falas com as rubricas cortadas entre parênteses ("(Steps forward) Good night." → "Boa noite."). Não é erro grave, mas ao revisar à mão vale recolocá-las.
+10. **Linguagem neutra com "x" ou "e"** ("sozinhx", "amigues"), vista nos tutoriais: nunca use. Para o Comandante, reescreva sem marca de gênero ("sem mim", "por conta própria"); para outra personagem, use o gênero dela; no genérico, o masculino ("como se fôssemos amigos").
 
 
 ---
