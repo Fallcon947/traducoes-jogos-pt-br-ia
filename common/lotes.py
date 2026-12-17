@@ -12,9 +12,10 @@ Uso (a partir da pasta do jogo, com o Python do projeto):
       (🔄 parcial com %, ⬜ não iniciado) e a % dos README. Rode depois de importar lotes. Também roda o "glossario".
   python extrator/lotes.py glossario
       confere o glossario.json (formato comum) e regrava a tabela da seção 2 do TRANSLATION_GUIDE.md.
-  python extrator/lotes.py novo <qtd> [prefixo] [--busca REGEX] [--sem-memoria]
+  python extrator/lotes.py novo <qtd> [prefixo] [--busca REGEX] [--desde COMMIT] [--sem-memoria]
       próximas <qtd> pendências de textos/<prefixo> (sem prefixo, na ordem de prioridade do jogo); com --busca, só
-      as que casam com a expressão na chave ou no EN (ex.: --busca "story_map|main_story"). A memória de
+      as que casam com a expressão na chave ou no EN (ex.: --busca "story_map|main_story"); com --desde, só as
+      que a atualização trouxe depois do commit dado (texto novo, EN mudado ou PT que voltou a null). A memória de
       tradução resolve o que puder; o resto é listado para o tradutor:
         #glossário: termos do glossário presentes no lote ("EN = PT (gênero) [notas]")
         ## grupo (arquivo, ou arquivo | container)
@@ -273,14 +274,42 @@ def glossario_guia(jogo):
     print(f'-> seção 2 do TRANSLATION_GUIDE.md ({len(g)} termos)')
 
 
-def novo(jogo, qtd, prefixo='', memoria=True, busca=''):
+def _antes_de(jogo, commit, arq):
+    """{id: (EN, PT)} de textos/<arq> no commit dado ({} se o arquivo não existia)."""
+    rel = os.path.relpath(os.path.join(jogo.TEXTOS, arq), jogo.RAIZ).replace('\\', '/')
+    try:
+        r = subprocess.run(['git', '-C', jogo.RAIZ, 'show', f'{commit}:./{rel}'], capture_output=True,
+                           encoding='utf-8', timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        r = None
+    if not r or r.returncode != 0:
+        return {}
+    return {jogo.id(x): (x['en'], x['pt']) for x in jogo.celulas(arq, json.loads(r.stdout))}
+
+
+def novo(jogo, qtd, prefixo='', memoria=True, busca='', desde=''):
     conferir_branch(jogo, 'novo')
+    if desde and _git(jogo.RAIZ, 'rev-parse', '--verify', desde + '^{commit}') is None:
+        sys.exit(f'--desde: commit {desde} não encontrado')
     ab = abertos(jogo)
     rx = re.compile(busca, re.I) if busca else None
+    mudados = None
+    if desde:    # só os arquivos que mudaram desde o commit podem ter pendências novas
+        saida = _git(jogo.RAIZ, 'diff', '--name-only', '--relative', desde, '--', 'textos') or ''
+        mudados = {os.path.relpath(os.path.join(jogo.RAIZ, p), jogo.TEXTOS).replace('\\', '/')
+                   for p in saida.splitlines()}
     itens = []
     for arq in jogo.arquivos(prefixo):
+        if mudados is not None and arq not in mudados:
+            continue
         antes, grupo = '', None
+        velho = _antes_de(jogo, desde, arq) if desde else None
         for x in jogo.celulas(arq):
+            if velho is not None and x['pt'] is None:
+                v = velho.get(jogo.id(x))
+                if v and v[0] == x['en'] and v[1] is None:   # já estava pendente antes da atualização
+                    antes = x['en']
+                    continue
             if jogo.grupo(x) != grupo:
                 antes, grupo = '', jogo.grupo(x)
             chave = jogo.id(x)
@@ -583,7 +612,8 @@ def main(jogo, extras=None, doc=None):
     elif cmd == 'glossario':
         glossario_guia(jogo)
     elif cmd == 'novo' and args:
-        novo(jogo, int(args[0]), args[1] if len(args) > 1 else '', 'sem-memoria' not in opc, opc.get('busca', ''))
+        novo(jogo, int(args[0]), args[1] if len(args) > 1 else '', 'sem-memoria' not in opc, opc.get('busca', ''),
+             opc.get('desde', ''))
     elif cmd == 'importar' and args:
         importar(jogo, args[0])
     elif cmd == 'ver':

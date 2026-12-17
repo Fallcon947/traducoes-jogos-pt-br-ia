@@ -51,6 +51,16 @@ class FormatoTextosPGR(unittest.TestCase):
         self.assertEqual(s, '{\n  "c": {\n    "1": {"_quem": "Lee", "Text": ["Hi", "Oi"]}\n  }\n}\n')
 
 
+class MemoriaPGR(unittest.TestCase):
+    def test_manter_simbolos_rotulos_em_chines_e_nomes(self):
+        M = _modulo('PGR', 'memoria')
+        self.assertTrue(M.manter_original('{0}/{1}'))
+        self.assertTrue(M.manter_original('relink2.0 战斗系统 1'))   # rótulo interno em chinês
+        self.assertTrue(M.manter_original('Lucia', nomes={'Lucia'}))
+        self.assertFalse(M.manter_original('Go to the movies with Lucia', nomes={'Lucia'}))
+        self.assertFalse(M.manter_original('【kuroname】 refuses to leave'))
+
+
 class FormatoTextosCZN(unittest.TestCase):
     def test_uma_linha_por_texto(self):
         T = _modulo('ChaosZeroNightmare', 'textos')

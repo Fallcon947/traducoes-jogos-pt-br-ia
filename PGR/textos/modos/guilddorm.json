@@ -165,9 +165,9 @@
     "137": {"Name": ["Aeternion", null]},
     "138": {"Name": ["Overruled", null]},
     "139": {"Name": ["Final Glow", null]},
-    "140": {"Name": ["Where Feathers Touch the Snow", null]},
-    "141": {"Name": ["Farewell to the Banished", null]},
-    "142": {"Name": ["Endless Furrows", null]}
+    "140": {"Name": ["Where Feathers Touch the Snow", "Onde as Penas Tocam a Neve"]},
+    "141": {"Name": ["Farewell to the Banished", "Adeus aos Banidos"]},
+    "142": {"Name": ["Endless Furrows", "Sulcos sem Fim"]}
   },
   "assets/temp/bytes/share/guilddorm/guilddormfurniture.tab.bytes": {
     "1": {"Name": ["Floor", "Piso"]},

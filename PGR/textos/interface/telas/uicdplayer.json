@@ -13,7 +13,7 @@
     "-3208540977717906429": {"m_Text": ["Main", "Principal"]},
     "-2840399824784111774": {"m_Text": ["All Songs", "Todas as músicas"]},
     "-2700090075315755680": {"m_Text": ["Vanguard Sound", "Som da Vanguarda"]},
-    "-2428644561780739185": {"_antes": {"m_Text": ["Search All Songs", "Buscar em todas as músicas"]}, "m_Text": ["Search All Tracks", null]},
+    "-2428644561780739185": {"_antes": {"m_Text": ["Search All Songs", "Buscar em todas as músicas"]}, "m_Text": ["Search All Tracks", "Buscar em Todas as Faixas"]},
     "-2193226894436992728": {"m_Text": ["Back", "Voltar"]},
     "-818507603989281485": {"m_Text": ["Main", "Principal"]},
     "-504706761838532798": {"m_Text": ["Locked", "Bloqueado"]},

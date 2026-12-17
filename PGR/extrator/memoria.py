@@ -1,8 +1,8 @@
 """Memória de tradução do PGR: o motor é o comum (../common/memoria.py: exato, manter, modelo); aqui ficam as
 regras do jogo: o que conta como variável e o que não se traduz.
 
-  manter  – só símbolos/números, onomatopeia, ou só nome(s) próprio(s) (quem fala nas cenas e termos do
-            glossário mantidos em inglês);
+  manter  – só símbolos/números, onomatopeia, rótulo interno em chinês, ou só nome(s) próprio(s) (quem fala
+            nas cenas e termos do glossário mantidos em inglês);
   modelo  – variáveis: tags, {0}, %s, 【kuroname】 e números.
 """
 import os
@@ -21,12 +21,14 @@ ONOMATOPEIAS = {'ah', 'ahh', 'oh', 'ohh', 'hmm', 'hm', 'mm', 'mmm', 'hmph', 'huh
                 'eh', 'heh', 'hehe', 'haha', 'hahaha', 'ha', 'tsk', 'tch', 'ow', 'argh', 'aah', 'ahem',
                 'phew', 'whoa', 'wah', 'eek', 'gah', 'grr', 'zzz', 'shh', 'psst', 'ooh', 'aha', 'nn', 'ngh'}
 RE_SO_SIMBOLOS = re.compile(r'^[\W\d_]*$')
+# Rótulos internos em chinês que vazaram para o EN (títulos de vídeo, partes de chefes): ficam como estão.
+RE_CJK = re.compile(r"[\u3400-\u9fff]")
 
 
 def manter_original(en, nomes=()):
     """Texto que não se traduz: só símbolos/números, onomatopeia, ou só nome(s) próprio(s)."""
     s = RE_VAR.sub(' ', en).strip()
-    if RE_SO_SIMBOLOS.match(s):
+    if RE_SO_SIMBOLOS.match(s) or RE_CJK.search(s):
         return True
     palavras = re.findall(r"[A-Za-z][A-Za-z'.-]*", s)
     if palavras and all(p.lower().strip(".'-") in ONOMATOPEIAS for p in palavras):

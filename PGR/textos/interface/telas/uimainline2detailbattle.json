@@ -17,14 +17,14 @@
     "4951858121490499890": {"m_Text": ["Objectives", "Objetivos"]},
     "5437474700693859264": {"m_Text": ["A Nightmare placeholder", "Placeholder de Pesadelo"]},
     "-4248740825629618482": {"m_Text": ["Starter", "Inicial"]},
-    "-4083806879156411123": {"m_Text": ["Reset", null]},
-    "-572985837753082693": {"m_Text": ["Reset", null]},
+    "-4083806879156411123": {"m_Text": ["Reset", "Redefinir"]},
+    "-572985837753082693": {"m_Text": ["Reset", "Redefinir"]},
     "646884696694292573": {"m_Text": ["Deploy", "Implantar"]},
     "2131070956235384236": {"m_Text": ["Achievement", "Conquista"]},
     "2198074444609371242": {"m_Text": ["Normal POV", "Ponto de vista normal"]},
-    "2916611112429258586": {"m_Text": ["Continue", null]},
+    "2916611112429258586": {"m_Text": ["Continue", "Continuar"]},
     "5678529359820619351": {"m_Text": ["Deploy", "Implantar"]},
     "7626170788675938712": {"m_Text": ["Unseen POV", "Ponto de vista invisível"]},
-    "8147550856110879082": {"m_Text": ["Continue", null]}
+    "8147550856110879082": {"m_Text": ["Continue", "Continuar"]}
   }
 }

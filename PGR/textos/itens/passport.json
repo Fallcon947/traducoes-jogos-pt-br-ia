@@ -144,9 +144,9 @@
     "142": {"BuyDesc": ["<color=#000000>※6★ Memory Shard\\n※</color><color=#0E70BD>Trade Voucher</color>\\n<color=#000000>※Equipment & CUB Enhancement Material</color>", "<color=#000000>※6★ Fragmento de memória\\n※</color><color=#0E70BD>Voucher comercial</color>\\n<color=#000000>※Material de Aprimoramento de Equipamento e CUB</color>"]},
     "143": {"BuyDesc": ["Grants <color=#0E70BD>10</color> Rating Levels upon purchase.", "Concede <color=#0E70BD>10</color> Níveis de Avaliação ao comprar."]},
     "144": {"BuyDesc": ["Grants <color=#0E70BD>10</color> Rating Levels upon purchase.", "Concede <color=#0E70BD>10</color> Níveis de Avaliação ao comprar."]},
-    "145": {"BuyDesc": ["<color=#000000>※6★ Memory Shard\\n※</color><color=#0E70BD>Trade Voucher</color>\\n<color=#000000>※Equipment & CUB Enhancement Material</color>", null]},
-    "146": {"BuyDesc": ["Grants <color=#0E70BD>10</color> Rating Levels upon purchase.", null]},
-    "147": {"BuyDesc": ["Grants <color=#0E70BD>10</color> Rating Levels upon purchase.", null]}
+    "145": {"BuyDesc": ["<color=#000000>※6★ Memory Shard\\n※</color><color=#0E70BD>Trade Voucher</color>\\n<color=#000000>※Equipment & CUB Enhancement Material</color>", "<color=#000000>※6★ Fragmento de memória\\n※</color><color=#0E70BD>Voucher comercial</color>\\n<color=#000000>※Material de Aprimoramento de Equipamento e CUB</color>"]},
+    "146": {"BuyDesc": ["Grants <color=#0E70BD>10</color> Rating Levels upon purchase.", "Concede <color=#0E70BD>10</color> Níveis de Avaliação ao comprar."]},
+    "147": {"BuyDesc": ["Grants <color=#0E70BD>10</color> Rating Levels upon purchase.", "Concede <color=#0E70BD>10</color> Níveis de Avaliação ao comprar."]}
   },
   "assets/temp/bytes/share/passport/passportactivity.tab.bytes": {
     "32": {"Name": ["Time Tracer's File", "Arquivo do Rastreador Temporal"]},
@@ -166,6 +166,6 @@
     "46": {"Name": ["Hadal Depths File", "Arquivo das Profundezas Hadal"]},
     "47": {"Name": ["Farwatch File", "Arquivo da Vigília Distante"]},
     "48": {"Name": ["The Light's Respite File", "Arquivo do Descanso da Luz"]},
-    "49": {"Name": ["The Last Ember File", null]}
+    "49": {"Name": ["The Last Ember File", "O Arquivo da Última Brasa"]}
   }
 }

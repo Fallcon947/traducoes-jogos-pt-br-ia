@@ -292,7 +292,7 @@
     "609710898268116269": {"m_Text": ["Details", "Detalhes"]},
     "1081362787540190138": {"m_Text": ["Delete", "Excluir"]},
     "2164078662739841301": {"m_Text": ["Enter", "Entrar"]},
-    "2792778959755752914": {"m_Text": ["Collapse", null]},
+    "2792778959755752914": {"m_Text": ["Collapse", "Colapso"]},
     "3510900907366434464": {"m_Text": ["Character Name", "Nome do personagem"]},
     "3782231158714977024": {"m_Text": ["No weights added yet", "Nenhum peso adicionado"]},
     "4093120601004389295": {"m_Text": ["No weights added yet", "Nenhum peso adicionado"]},
@@ -453,6 +453,6 @@
     "8872732044756622559": {"m_Text": ["In Team", "Em equipe"]},
     "9104553613280956417": {"m_Text": ["Main", "Principal"]},
     "9110620420699779381": {"m_Text": ["Quick Buy", "Compra rápida"]},
-    "8213068822437125457": {"m_Text": ["Leia's mass has been increased.", null]}
+    "8213068822437125457": {"m_Text": ["Leia's mass has been increased.", "A massa de Leia aumentou."]}
   }
 }

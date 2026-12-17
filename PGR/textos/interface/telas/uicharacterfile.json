@@ -727,7 +727,7 @@
   },
   "prefab:resource/matrix/9e6acc585133fd79.uab": {
     "_nome": "assets/product/ui/componentprefab/uicharacterfile/uicharacterfiler3laiyaactivityv409/fubenr3laiyaactivity02.prefab",
-    "4309882705607245016": {"_antes": {"m_Text": ["Tutorial Mode", "Modo Tutorial"]}, "m_Text": ["Challenge Mode", null]}
+    "4309882705607245016": {"_antes": {"m_Text": ["Tutorial Mode", "Modo Tutorial"]}, "m_Text": ["Challenge Mode", "Modo desafio"]}
   },
   "prefab:resource/matrix/a06c77e64e5e9cb1.uab": {
     "_nome": "assets/product/ui/componentprefab/uicharacterfile/fubenr4weilaactivityv304/fubenr4weilaactivity01.prefab",
@@ -786,7 +786,7 @@
   "prefab:resource/matrix/b04053f2934a4b74.uab": {
     "_nome": "assets/product/ui/componentprefab/uicharacterfile/uicharacterfiler3laiyaactivityv409/uicharacterfiler3laiyamainv409.prefab",
     "1089361167548525703": {"m_Text": ["Tutorial Stage", "Estágio Tutorial"]},
-    "5319863424851416016": {"_antes": {"m_Text": ["Nebula Promenade", "Nebula Promenade"]}, "m_Text": ["Sidereal Slumber", null]},
+    "5319863424851416016": {"_antes": {"m_Text": ["Nebula Promenade", "Nebula Promenade"]}, "m_Text": ["Sidereal Slumber", "Sono Sideral"]},
     "8020706009699327770": {"m_Text": ["Claimed", "Resgatado"]},
     "-8769601123363710528": {"m_Text": ["Tutorial Stage", "Estágio Tutorial"]},
     "-7629990159460478951": {"m_Text": ["Research", "Pesquisa"]},
@@ -794,7 +794,7 @@
     "-444710132097768130": {"m_Text": ["Challenge Stage", "Fase de desafio"]},
     "688551839732150206": {"m_Text": ["Coating", "Revestimento"]},
     "1477424536969323513": {"m_Text": ["Fully-Voiced Story", "História totalmente dublada"]},
-    "2041294760001957873": {"m_Text": ["Comic", null]},
+    "2041294760001957873": {"m_Text": ["Comic", "Quadrinhos"]},
     "2498864825816312353": {"m_Text": ["Nebula Promenade", "Nebula Promenade"]},
     "2605563681876179270": {"m_Text": ["Research", "Pesquisa"]},
     "3159801166680225926": {"m_Text": ["Nebula Promenade", "Nebula Promenade"]},

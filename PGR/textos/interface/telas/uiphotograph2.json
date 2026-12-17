@@ -66,10 +66,10 @@
   "prefab:resource/matrix/9b432ef54b69a485.uab": {
     "_nome": "assets/product/ui/prefab/uiphotograph2.prefab",
     "-7593873732015887486": {"m_Text": ["Player name has 7 characters", "O nome do jogador tem 7 caracteres"]},
-    "-6748123312485479876": {"_antes": {"m_Text": ["Edit", "Editar"]}, "m_Text": ["MODE:HD", null]},
+    "-6748123312485479876": {"_antes": {"m_Text": ["Edit", "Editar"]}, "m_Text": ["MODE:HD", "MODO:HD"]},
     "-6713570694683641287": {"m_Text": ["Main", "Principal"]},
     "-2986573940928276860": {"m_Text": ["Current coating resource not downloaded. Displaying the basic model.", "O recurso do revestimento atual não foi baixado. Exibindo o modelo básico."]},
-    "-2806593221348388270": {"_antes": {"m_Text": ["Character", "Personagem"]}, "m_Text": ["(~)", null]},
+    "-2806593221348388270": {"_antes": {"m_Text": ["Character", "Personagem"]}, "m_Text": ["(~)", "(~)"]},
     "-2758836044762900816": {"m_Text": ["Select Color", "Selecionar cor"]},
     "-2439355479724499908": {"m_Text": ["Download", "Baixar"]},
     "-869559152763035229": {"m_Text": ["Lucia: Crimson Abyss", "Lucia: Abismo Carmesim"]},

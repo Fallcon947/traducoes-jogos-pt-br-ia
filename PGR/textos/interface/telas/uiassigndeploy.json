@@ -1,7 +1,7 @@
 {
   "prefab:resource/matrix/a01f0ae6b4610131.uab": {
     "_nome": "assets/product/ui/prefab/uiassigndeploy.prefab",
-    "-8432911376567891855": {"_antes": {"m_Text": ["Swap Team", "Trocar equipe"]}, "m_Text": ["Battle Squad 1", null]},
+    "-8432911376567891855": {"_antes": {"m_Text": ["Swap Team", "Trocar equipe"]}, "m_Text": ["Battle Squad 1", "Esquadrão de Batalha 1"]},
     "-7734288047802980734": {"m_Text": ["Start Mission", "Iniciar missão"]},
     "-6603076153442907500": {"m_Text": ["Battle Formation", "Formação de Batalha"]},
     "-6501323212375075870": {"m_Text": ["SSR Character", "Caractere SSR"]},
@@ -54,7 +54,7 @@
     "-331962186102457838": {"m_Text": ["Yellow", "Amarelo"]},
     "-141996695377103097": {"m_Text": ["Leader Skill Settings", "Configurações de habilidades de líder"]},
     "31077719327609357": {"m_Text": ["Reset", "Redefinir"]},
-    "139761589566459901": {"m_Text": ["Trial", null]},
+    "139761589566459901": {"m_Text": ["Trial", "Teste"]},
     "756769901454414754": {"m_Text": ["Suppression successed", "Supressão bem-sucedida"]},
     "1486382133087162044": {"m_Text": ["Challenge", "Desafio"]},
     "1850825545311231440": {"m_Text": ["Blue", "Azul"]},
@@ -65,14 +65,14 @@
     "4160589727487225624": {"m_Text": ["Blue", "Azul"]},
     "4357831350938024848": {"m_Text": ["No effect activated", "Nenhum efeito ativado"]},
     "4496457004049892923": {"m_Text": ["Red", "Vermelho"]},
-    "5232717557004476117": {"m_Text": ["Swap Team", null]},
+    "5232717557004476117": {"m_Text": ["Swap Team", "Trocar equipe"]},
     "5315078222499640835": {"m_Text": ["Red", "Vermelho"]},
     "7316752630236838256": {"m_Text": ["Leader Skill Settings", "Configurações de habilidades de líder"]},
     "7440851960546422539": {"m_Text": ["Quick Deploy", "Implantação rápida"]},
     "7770405378548363215": {"m_Text": ["Quick Deploy", "Implantação rápida"]},
     "7921534659285588890": {"m_Text": ["Red", "Vermelho"]},
     "8409624688569732574": {"m_Text": ["Tap the Omniframe Portrait of the team requiring adjustment to exchange Combat Teams", "Toque em Omniframe Retrato da equipe que precisa de ajuste para trocar equipes de combate"]},
-    "8786913003854177643": {"m_Text": ["Support", null]},
+    "8786913003854177643": {"m_Text": ["Support", "Suporte"]},
     "8922636729118878406": {"m_Text": ["Leader", "Líder"]}
   }
 }

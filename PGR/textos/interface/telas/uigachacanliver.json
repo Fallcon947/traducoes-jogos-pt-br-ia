@@ -166,7 +166,7 @@
     "-3073570118936927421": {"m_Text": ["Shop", "Loja"]},
     "-2581694106171325338": {"m_Text": ["Time-limited", "Tempo limitado"]},
     "-450271138440783672": {"m_Text": ["28 Days", "28 dias"]},
-    "-313239094840212403": {"m_Text": ["Venture deep into fog-shrouded London and uncover the secrets hidden within...", null]},
+    "-313239094840212403": {"m_Text": ["Venture deep into fog-shrouded London and uncover the secrets hidden within...", "Aventure-se pela Londres envolta em névoa e descubra os segredos escondidos nela..."]},
     "-239125048825619438": {"m_Text": ["Limited Pool 01", "Pool limitado 01"]},
     "300600187911989601": {"m_Text": ["Dark Amplifier", "Amplificador Sombrio"]},
     "1611319576447929205": {"m_Text": ["Limited Pool 01", "Pool limitado 01"]},
@@ -179,6 +179,6 @@
     "4347552575054057984": {"m_Text": ["Permanent Pool", "Pool permanente"]},
     "5050809697085274536": {"m_Text": ["Limited Pool 01", "Pool limitado 01"]},
     "8517032604183122105": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
-    "8907514049294905002": {"m_Text": ["Insatiable Research", null]}
+    "8907514049294905002": {"m_Text": ["Insatiable Research", "Pesquisa Insaciável"]}
   }
 }

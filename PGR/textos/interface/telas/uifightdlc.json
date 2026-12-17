@@ -22,18 +22,18 @@
     "-8445428997558039946": {"m_Text": ["Return to Default", "Voltar ao padrão"]},
     "-4791220466309583477": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
     "-2711878122402328911": {"m_Text": ["Return to Default", "Voltar ao padrão"]},
-    "-1193739358835422295": {"m_Text": ["Practice Settings", null]},
+    "-1193739358835422295": {"m_Text": ["Practice Settings", "Configurações de Treino"]},
     "-45370846523706138": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
     "6379849093069775232": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
     "6387403915185409224": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
-    "7146954780514448777": {"m_Text": ["Setting Name", null]},
-    "8553364443900335516": {"m_Text": ["Setting Name", null]}
+    "7146954780514448777": {"m_Text": ["Setting Name", "Nome da Configuração"]},
+    "8553364443900335516": {"m_Text": ["Setting Name", "Nome da Configuração"]}
   },
   "prefab:resource/matrix/262fb11bf8101636.uab": {
     "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinktargetpanel.prefab",
     "-276773458273618901": {"m_Text": ["Break", "Quebra"]},
-    "478744096828003929": {"_antes": {"m_Text": ["OD Phase", "Fase OD"]}, "m_Text": ["OD阶段", null]},
-    "8591507686193018808": {"_antes": {"m_Text": ["Boss Name", "Nome do chefe"]}, "m_Text": ["BOSS名字", null]}
+    "478744096828003929": {"_antes": {"m_Text": ["OD Phase", "Fase OD"]}, "m_Text": ["OD阶段", "Fase OD"]},
+    "8591507686193018808": {"_antes": {"m_Text": ["Boss Name", "Nome do chefe"]}, "m_Text": ["BOSS名字", "Nome do CHEFE"]}
   },
   "prefab:resource/matrix/71644f64c0b06559.uab": {
     "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkchatroulette.prefab",
@@ -65,10 +65,10 @@
     "6727571645204773824": {"m_Text": ["Skill Name", "Nome da habilidade"]},
     "6734206973630175135": {"m_Text": ["My Name", "Meu nome"]},
     "8831407538674509334": {"m_Text": ["Skill Name", "Nome da habilidade"]},
-    "2169669985310961922": {"m_Text": ["My Name", null]},
-    "5728119094509018491": {"m_Text": ["Skill Name", null]},
-    "5874965583035584304": {"m_Text": ["My Name", null]},
-    "6643943149722057965": {"m_Text": ["Skill Name", null]}
+    "2169669985310961922": {"m_Text": ["My Name", "Meu nome"]},
+    "5728119094509018491": {"m_Text": ["Skill Name", "Nome da habilidade"]},
+    "5874965583035584304": {"m_Text": ["My Name", "Meu nome"]},
+    "6643943149722057965": {"m_Text": ["Skill Name", "Nome da habilidade"]}
   },
   "prefab:resource/matrix/eedc9779771c7ee6.uab": {
     "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkaffixtemplate.prefab",

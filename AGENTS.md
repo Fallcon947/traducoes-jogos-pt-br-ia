@@ -215,6 +215,7 @@ Os comandos de cada jogo cobrem o trabalho de tradução. **Não crie scripts, l
 | Consultar textos (contexto, um termo, uma área) | `python extrator/lotes.py ver <prefixo ou chave> [--pendentes\|--traduzidos] [--busca REGEX]` |
 | Traduzir pendências | `lotes.py novo <qtd> <prefixo>` → grave `traducao/lotes/L####_pt.json` → `qa.py --lote L####` → `lotes.py importar L####` |
 | Traduzir só parte de um arquivo | `lotes.py novo <qtd> <prefixo> --busca REGEX`: só as pendências cuja chave ou EN casa com a expressão (ex.: `--busca "story_map\|main_story"`) |
+| Traduzir só o que uma atualização do jogo trouxe | `lotes.py novo <qtd> [prefixo] --desde COMMIT`: só as pendências novas ou com EN alterado desde o commit (ex.: o anterior ao do extrator); as que já estavam pendentes ficam de fora |
 | Corrigir o que o QA sinalizou | `python extrator/qa.py` → `lotes.py revisar <qtd> --qa <tipo>` → grave só os ids que mudam no `_pt.json` → `qa.py --lote` → `importar` |
 | Corrigir acentos corrompidos | `lotes.py revisar <qtd> --qa acento --sugerir` (ou `--busca REGEX --sugerir`): a ferramenta já grava no `_pt.json` o que resolveu ("Puni??o" → "Punição", " ? " → "à", "—" ou "é"); confira, corrija à mão só o que ela listar e importe |
 | Corrigir textos já traduzidos por busca | `lotes.py revisar <qtd> [prefixo] --busca REGEX` (ou `--chaves k1,k2`) |

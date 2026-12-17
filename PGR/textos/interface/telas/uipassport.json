@@ -55,7 +55,7 @@
     "8662208299681677264": {"m_Text": ["Back", "Voltar"]},
     "8989352020783876026": {"m_Text": ["Reward", "Recompensa"]},
     "-7389173044299420003": {"m_Text": ["Fortune Bag", "Saco da Fortuna"]},
-    "-4785965236737689403": {"m_Text": ["Previous", null]},
+    "-4785965236737689403": {"m_Text": ["Previous", "Anterior"]},
     "7266302861850276351": {"m_Text": ["Monthly Pass Reward", "Recompensa do Passe Mensal"]}
   },
   "prefab:resource/matrix/bb73f6f2a7312f63.uab": {

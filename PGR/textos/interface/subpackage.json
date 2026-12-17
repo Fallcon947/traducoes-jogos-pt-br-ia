@@ -61,7 +61,7 @@
     "1": {"OptionName": ["Required Resources", "Recursos Necessários"], "Desc": ["Required resource package for this mode", "Pacote de recursos necessário para este modo"]},
     "2": {"OptionName": ["Optional Resources", "Recursos Opcionais"], "Desc": ["Optional resource package for this mode", "Pacote de recursos opcional para este modo"]},
     "3": {"OptionName": ["Coating Resources", "Recursos de Revestimento"], "Desc": ["Recommended Coating resources for this mode.", "Recursos de Revestimento recomendados para este modo."]},
-    "4": {"OptionName": ["Chapter Resources", null], "Desc": ["Story resources needed for the current chapter", null]}
+    "4": {"OptionName": ["Chapter Resources", "Recursos do Capítulo"], "Desc": ["Story resources needed for the current chapter", "Recursos de história necessários para o capítulo atual"]}
   },
   "assets/temp/bytes/share/subpackage/subpackage.tab.bytes": {
     "401": {"Name": ["Babylonia", "Babylonia"], "Desc": ["Necessary resources for experiencing Babylonia", "Recursos necessários para viver Babylonia"]},
@@ -71,7 +71,7 @@
     "3000": {"Name": ["Theme Music", "Música Tema"], "Desc": ["Necessary resources for using Music Player in Main Interface and Music Box in Guild", "Recursos necessários para usar o Player de Música na Interface Principal e a Caixa de música na Guilda"]},
     "4000": {"Name": ["Character Coating", "Revestimento de Personagem"], "Desc": ["Download to use all character Coatings.", "Baixe para usar todos os revestimentos de personagem."]},
     "9999": {"Name": ["Expansion Pack", "Pacote de Expansão"], "Desc": ["Required resource package for playing the event mode", "Pacote de recursos necessário para jogar o modo de evento"]},
-    "211": {"Name": ["Story Resource Pack", null], "Desc": ["Download to experience Main Story, Floating Record, Extra Story, and Interludes.", null]},
-    "212": {"Name": ["Affection Story Pack", null], "Desc": ["Download to experience Affection Stories.", null]}
+    "211": {"Name": ["Story Resource Pack", "Pacote de Recursos da História"], "Desc": ["Download to experience Main Story, Floating Record, Extra Story, and Interludes.", "Baixe para jogar a História Principal, o Registro Flutuante, a História Extra e os Interlúdios."]},
+    "212": {"Name": ["Affection Story Pack", "Pacote de Histórias de Afinidade"], "Desc": ["Download to experience Affection Stories.", "Baixe para jogar as Histórias de Afinidade."]}
   }
 }

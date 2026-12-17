@@ -222,7 +222,7 @@
     "5919650626751107233": {"m_Text": ["This Construct is already in the team", "Este Constructo já está na equipe"]},
     "6201539004571696765": {"m_Text": ["Shard", "Fragmento"]},
     "7753121293510934818": {"m_Text": ["[Core Passive]", "[Núcleo Passivo]"]},
-    "1945479778520126664": {"m_Text": ["Tactical Projection", null]}
+    "1945479778520126664": {"m_Text": ["Tactical Projection", "Projeção Tática"]}
   },
   "prefab:resource/matrix/6349739415575851.uab": {
     "_nome": "assets/product/ui/componentprefab/character/panelcharacterownedinfo.prefab",
@@ -367,7 +367,7 @@
     "-3546703217096847968": {"m_Text": ["No results under this tag", "Nenhum resultado nesta tag"]},
     "4635802807865808449": {"m_Text": ["Filter", "Filtro"]},
     "7005889191937203009": {"m_Text": ["Filter", "Filtro"]},
-    "7271951826022930331": {"_antes": {"m_Text": ["Effect Filter: All", "Filtro de efeito: Todos"]}, "m_Text": ["Collapse", null]},
+    "7271951826022930331": {"_antes": {"m_Text": ["Effect Filter: All", "Filtro de efeito: Todos"]}, "m_Text": ["Collapse", "Colapso"]},
     "-9162925208208656098": {"m_Text": ["Custom", "Personalizado"]},
     "-8798343226227156905": {"m_Text": ["Filter", "Filtro"]},
     "-8731049254248739088": {"m_Text": ["Filter", "Filtro"]},

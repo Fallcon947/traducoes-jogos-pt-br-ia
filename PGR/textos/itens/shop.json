@@ -30,7 +30,7 @@
   },
   "assets/temp/bytes/client/shop/goodsbuyprioritydesc.tab.bytes": {
     "145312": {"Desc": ["Unlocked after purchasing all items in Speed Party", "Desbloqueado após comprar todos os itens de Festa da Velocidade"]},
-    "147612": {"Desc": ["Unlocked after purchasing all other items", null]}
+    "147612": {"Desc": ["Unlocked after purchasing all other items", "Desbloqueado depois de comprar todos os outros itens"]}
   },
   "assets/temp/bytes/client/shop/shopgroup.tab.bytes": {
     "101": {"TagName": ["Decor Coin Shop", "Loja de Moedas Decorativas"]},

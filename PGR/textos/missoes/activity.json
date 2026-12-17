@@ -29,7 +29,7 @@
     "414": {"ActivityDes": ["New Coating:\\nOmniframe [Leia: Fortunaster] Coating: [Brilliant Instant]", null]},
     "415": {"ActivityDes": ["New Coating:\\nOmniframe [Ishmael: Parhelion] Coating: [Cradled Moonfrost]", null]},
     "416": {"ActivityDes": ["Event Info: Complete daily missions to obtain [Egrets].", null]},
-    "417": {"ActivityDes": ["Placeholder", null]}
+    "417": {"ActivityDes": ["Placeholder", "- O que é isso?"]}
   },
   "assets/temp/bytes/client/activity/activitygroup.tab.bytes": {
     "3": {"Name": ["Invite Event", "Convidar Evento"]},

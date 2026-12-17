@@ -1056,10 +1056,10 @@
     "7937932917808013315": {"m_Text": ["Back", "Voltar"]},
     "8018705436240702461": {"m_Text": ["Supply Shop 1", "Loja de suprimentos 1"]},
     "8111622546420863470": {"m_Text": ["Main", "Principal"]},
-    "8115013487310296624": {"_antes": {"m_Text": ["Currently Recommended for:", "Recomendado no momento para:"]}, "m_Text": ["Currently Recommended for: ", null]},
+    "8115013487310296624": {"_antes": {"m_Text": ["Currently Recommended for:", "Recomendado no momento para:"]}, "m_Text": ["Currently Recommended for: ", "Recomendado atualmente para: "]},
     "8127820885624681682": {"m_Text": ["Phantom Pain Cage", "Jaula da Dor Fantasma"]},
     "9039386285511899776": {"m_Text": ["Characters Only", "Somente personagens"]},
-    "-7560632758120978284": {"m_Text": ["No recommended teams available", null]}
+    "-7560632758120978284": {"m_Text": ["No recommended teams available", "Nenhuma equipe recomendada disponível"]}
   },
   "prefab:resource/matrix/4555b3f7da740c91.uab": {
     "_nome": "assets/product/ui/prefab/uiequip/uiequipawarenessenhancemain.prefab",

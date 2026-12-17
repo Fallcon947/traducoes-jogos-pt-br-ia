@@ -375,7 +375,7 @@
     "-7171417534208737602": {"m_Text": ["Starter", "Inicial"]},
     "-7067953050048744957": {"m_Text": ["Captain", "Capitão"]},
     "-6991158344349980539": {"m_Text": ["Invalid", "Inválido"]},
-    "-6774303089076092789": {"_antes": {"m_Text": ["Team Name Placeholder Text", "Texto placeholder do nome da equipe"]}, "m_Text": ["Team Preset", null]},
+    "-6774303089076092789": {"_antes": {"m_Text": ["Team Name Placeholder Text", "Texto placeholder do nome da equipe"]}, "m_Text": ["Team Preset", "Formação"]},
     "-6412411693197366034": {"m_Text": ["Select Member", "Selecionar Membro"]},
     "-6353181677550619806": {"m_Text": ["Lucia", "Lucia"]},
     "-6315447052588955506": {"m_Text": ["Set as Starter", "Definir como inicial"]},

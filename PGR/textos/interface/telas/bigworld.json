@@ -644,7 +644,7 @@
     "7683874013749036480": {"m_Text": ["To prepare a secret Christmas celebration for Liv, \nother Gray Raven members and the commandant \nstarted to take action. They also met a great helper.", "Para preparar uma celebração secreta de Natal para Liv, \noutros membros Gray Raven e o comandante \n começaram a agir. Eles também conheceram um grande ajudante."]},
     "7924283715891118426": {"m_Text": ["Mission Step Content", "Conteúdo da Etapa da Missão"]},
     "8522136006428810723": {"m_Text": ["Mission Step Content", "Conteúdo da Etapa da Missão"]},
-    "1984529021291224675": {"m_Text": ["Character Activity Mission Title", null]}
+    "1984529021291224675": {"m_Text": ["Character Activity Mission Title", "Título da Missão de Atividade do Personagem"]}
   },
   "prefab:resource/matrix/465b83b26c260aa1.uab": {
     "_nome": "assets/product/ui/prefab/bigworld/common/uibigworldloading/uibigworldblackmaskloading.prefab",
@@ -957,7 +957,7 @@
     "4894081821096686342": {"m_Text": ["Special Position", "Posição especial"]},
     "7059478129790811158": {"m_Text": ["Keep", "Manter"]},
     "7104198539285360083": {"m_Text": ["Unlocks after xxx", "Desbloqueia após xxx"]},
-    "8970497810043604124": {"m_Text": ["Does not provide <Icon=IconCafeReview/>. When in Seat 1, gains <Icon=IconCafeCoffee/> +25. When in Seat ≥5, converts current <Icon=IconCafeReview/> to 2x the amount of <Icon=IconCafeCoffee/>.", null]}
+    "8970497810043604124": {"m_Text": ["Does not provide <Icon=IconCafeReview/>. When in Seat 1, gains <Icon=IconCafeCoffee/> +25. When in Seat ≥5, converts current <Icon=IconCafeReview/> to 2x the amount of <Icon=IconCafeCoffee/>.", "Não fornece <Icon=IconCafeReview/>. No Assento 1, ganha <Icon=IconCafeCoffee/> +25. No Assento ≥5, converte o <Icon=IconCafeReview/> atual em 2x essa quantidade de <Icon=IconCafeCoffee/>."]}
   },
   "prefab:resource/matrix/66839ea468055085.uab": {
     "_nome": "assets/product/ui/prefab/bigworld/skygarden/uiskygardenshoppingstreet/uiskygardenshoppingstreetgametargettips.prefab",
@@ -967,7 +967,7 @@
   },
   "prefab:resource/matrix/701fb4e5154b5eaa.uab": {
     "_nome": "assets/product/ui/prefab/bigworld/common/uibigworldphotograph/uibigworldphotographcontrol.prefab",
-    "-8048968235043326047": {"_antes": {"m_Text": ["Please select while in <color=#ff9540>Third-Person Mode</color> and with <color=#ff9540>your character visible</color>.", "Selecione no <color=#ff9540>Modo terceira pessoa</color> e com <color=#ff9540>seu personagem visível</color>."]}, "m_Text": ["Default", null]},
+    "-8048968235043326047": {"_antes": {"m_Text": ["Please select while in <color=#ff9540>Third-Person Mode</color> and with <color=#ff9540>your character visible</color>.", "Selecione no <color=#ff9540>Modo terceira pessoa</color> e com <color=#ff9540>seu personagem visível</color>."]}, "m_Text": ["Default", "Padrão"]},
     "-6911013543694262556": {"m_Text": ["Back", "Voltar"]},
     "-6467756442600323115": {"m_Text": ["Photo Album", "Álbum de fotos"]},
     "-5346956681528281336": {"m_Text": ["Text", "Texto"]},
@@ -1000,10 +1000,10 @@
     "6408247357727714316": {"m_Text": ["Advance Chronicles mission [Shadow Tracking] to unlock", "Avance a missão de Crônicas [Shadow Tracking] para desbloquear"]},
     "8487536824853424899": {"m_Text": ["Player name has 7 characters", "O nome do jogador tem 7 caracteres"]},
     "-9118624560285392701": {"m_Text": ["Menu", "Menu"]},
-    "-9063344678999141558": {"m_Text": ["Unlocked after completing the mission", null]},
+    "-9063344678999141558": {"m_Text": ["Unlocked after completing the mission", "Desbloqueado ao concluir a missão"]},
     "-7473528572665189856": {"m_Text": ["Default", "Padrão"]},
     "-7133701593942941062": {"m_Text": ["Menu", "Menu"]},
-    "-7063835527733887488": {"m_Text": ["Please select while in <color=#ff9540>Third-Person Mode</color> and with <color=#ff9540>your character visible</color>.", null]},
+    "-7063835527733887488": {"m_Text": ["Please select while in <color=#ff9540>Third-Person Mode</color> and with <color=#ff9540>your character visible</color>.", "Selecione no <color=#ff9540>Modo em Terceira Pessoa</color> e com <color=#ff9540>o personagem visível</color>."]},
     "-6813792657576561283": {"m_Text": ["Settings", "Configurações"]},
     "-6244168727155290435": {"m_Text": ["Filter", "Filtro"]},
     "-6018042714164393581": {"m_Text": ["Default", "Padrão"]},
@@ -1481,7 +1481,7 @@
     "5903133058418469511": {"m_Text": ["More Members", "Mais membros"]},
     "6228027656231114005": {"m_Text": ["Maximize", "Maximizar"]},
     "7032661826090566290": {"m_Text": ["Track", "Acompanhar"]},
-    "7354101116536696269": {"m_Text": ["Text Title", null]},
+    "7354101116536696269": {"m_Text": ["Text Title", "Título do Texto"]},
     "8362172516972036781": {"m_Text": ["Replace", "Substituir"]},
     "8790783121548505257": {"m_Text": ["Default", "Padrão"]}
   },
@@ -1942,7 +1942,7 @@
     "1452920816572744510": {"m_Text": ["Permanent", "Permanente"]},
     "4432402877822937914": {"m_Text": ["Keep", "Manter"]},
     "5630827116103689986": {"m_Text": ["-Suffix", "-Sufixo"]},
-    "-708447339674050290": {"m_Text": ["Does not provide <Icon=IconCafeReview/>. When in Seat 1, gains <Icon=IconCafeCoffee/> +25. When in Seat ≥5, converts current <Icon=IconCafeReview/> to 2x the amount of <Icon=IconCafeCoffee/>.", null]}
+    "-708447339674050290": {"m_Text": ["Does not provide <Icon=IconCafeReview/>. When in Seat 1, gains <Icon=IconCafeCoffee/> +25. When in Seat ≥5, converts current <Icon=IconCafeReview/> to 2x the amount of <Icon=IconCafeCoffee/>.", "Não fornece <Icon=IconCafeReview/>. No Assento 1, ganha <Icon=IconCafeCoffee/> +25. No Assento ≥5, converte o <Icon=IconCafeReview/> atual em 2x essa quantidade de <Icon=IconCafeCoffee/>."]}
   },
   "prefab:resource/matrix/e10846fdc874949f.uab": {
     "_nome": "assets/product/ui/prefab/bigworld/skygarden/uiskygardenshoppingstreet/uiskygardenshoppingstreetpopuptaskconfirmation.prefab",
@@ -1976,15 +1976,15 @@
     "-5838568518235643879": {"m_Text": ["New", "Novo"]},
     "-5153085206832647111": {"m_Text": ["New", "Novo"]},
     "-4980695794042529913": {"m_Text": ["Team", "Equipe"]},
-    "-4131454543947689603": {"m_Text": ["Tap to Go", null]},
+    "-4131454543947689603": {"m_Text": ["Tap to Go", "Toque para ir"]},
     "-3773034617036730544": {"m_Text": ["New", "Novo"]},
-    "-3119007428206415516": {"m_Text": ["Level", null]},
-    "-2973595800130884475": {"m_Text": ["Tap to Go", null]},
+    "-3119007428206415516": {"m_Text": ["Level", "Nível"]},
+    "-2973595800130884475": {"m_Text": ["Tap to Go", "Toque para ir"]},
     "-2529027518640404355": {"m_Text": ["Inventory", "Inventário"]},
     "-2357207180524263970": {"m_Text": ["New", "Novo"]},
     "-1725197415746627223": {"m_Text": ["Inventory", "Inventário"]},
     "-1424706168683182741": {"m_Text": ["Photo", "Foto"]},
-    "-1393507912247946166": {"m_Text": ["Tap to Go", null]},
+    "-1393507912247946166": {"m_Text": ["Tap to Go", "Toque para ir"]},
     "-258864937475377960": {"m_Text": ["Message", "Mensagem"]},
     "-8593101109619417": {"m_Text": ["Photo", "Foto"]},
     "197967269404601841": {"m_Text": ["New", "Novo"]},
@@ -1995,12 +1995,12 @@
     "1693678467907253909": {"m_Text": ["Team", "Equipe"]},
     "2750189592159855258": {"m_Text": ["Photo", "Foto"]},
     "2801598029361848177": {"m_Text": ["New", "Novo"]},
-    "2815028427701382345": {"m_Text": ["Tap to Go", null]},
+    "2815028427701382345": {"m_Text": ["Tap to Go", "Toque para ir"]},
     "4406783973784056036": {"m_Text": ["New", "Novo"]},
     "4773925862079245626": {"m_Text": ["New", "Novo"]},
     "5424966191860649480": {"m_Text": ["Journey", "Jornada"]},
     "6663258504359278439": {"m_Text": ["New", "Novo"]},
-    "8154970891936233276": {"m_Text": ["Enhancement Value", null]},
+    "8154970891936233276": {"m_Text": ["Enhancement Value", "Valor de Aprimoramento"]},
     "8219720434538102018": {"m_Text": ["Journey", "Jornada"]},
     "8715750966535623613": {"m_Text": ["New", "Novo"]},
     "9126018396393391504": {"m_Text": ["New", "Novo"]}
@@ -2528,6 +2528,6 @@
     "8255845781218318010": {"m_Text": ["Back", "Voltar"]},
     "8995640579843801338": {"m_Text": ["Hairstyle", "Penteado"]},
     "9036115915896832592": {"m_Text": ["Main", "Principal"]},
-    "-8598008586770580574": {"m_Text": ["Text description of how to unlock the preview item Text description of how to unlock the preview item Text description of how to unlock the preview item Text description of how to unlock the preview item Text description of how to unlock the preview item", null]}
+    "-8598008586770580574": {"m_Text": ["Text description of how to unlock the preview item Text description of how to unlock the preview item Text description of how to unlock the preview item Text description of how to unlock the preview item Text description of how to unlock the preview item", "Descrição de como desbloquear o item da prévia Descrição de como desbloquear o item da prévia Descrição de como desbloquear o item da prévia Descrição de como desbloquear o item da prévia Descrição de como desbloquear o item da prévia"]}
   }
 }

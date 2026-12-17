@@ -61,7 +61,7 @@
     "35": {"Name": ["2026 Mid-Autumn Sign-in", null]},
     "36": {"Name": ["2026 National Day", null]},
     "37": {"Name": ["2026 7th Anniversary", null]},
-    "38": {"Name": ["2027 New Year Sign-in", null]}
+    "38": {"Name": ["2027 New Year Sign-in", "Login de Ano Novo 2027"]}
   },
   "assets/temp/bytes/share/guildsign/guildsignevent.tab.bytes": {
     "1": {"SignContent": ["Phantom Pain Cage", null]},

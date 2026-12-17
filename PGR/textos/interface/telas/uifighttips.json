@@ -62,7 +62,7 @@
     "181531994377620405": {"m_Text": ["Hitting a marked enemy with Basic Attacks and Red Orb abilities has a chance to trigger Lightning Lure. When triggered for the 5th time, the next Lightning Lure will carry out Ex - Lightning Lure, dealing Lightning DMG to enemies and healing allies in the area.", "Atingir um inimigo marcado com Ataques Básicos e habilidades de Orbe Vermelho tem chance de ativar Lightning Lure. Na 5ª ativação, o próximo Lightning Lure executará Ex - Lightning Lure, causando Dano de Raio aos inimigos e curando aliados na área."]},
     "649468743170163347": {"m_Text": ["Lightning Mark", "Marca de Raio"]},
     "4851973146914121077": {"m_Text": ["Entry Description", "Descrição da entrada"]},
-    "2723514528530687199": {"m_Text": ["Previous", null]}
+    "2723514528530687199": {"m_Text": ["Previous", "Anterior"]}
   },
   "prefab:resource/matrix/817217b619cc4668.uab": {
     "_nome": "assets/product/ui/uifightprefab/uifighttips/panelfightnotebook.prefab",

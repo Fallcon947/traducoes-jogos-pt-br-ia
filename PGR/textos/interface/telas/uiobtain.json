@@ -6,10 +6,10 @@
     "-2833894160904075656": {"m_Text": ["Owned", "Em posse"]},
     "5628079842819415508": {"m_Text": ["Limit Reached", "Limite alcançado"]},
     "-5437674223928682097": {"m_Text": ["Fortune Bag", "Bolsa da Fortuna"]},
-    "-239518661758455402": {"m_Text": ["Previous", null]},
+    "-239518661758455402": {"m_Text": ["Previous", "Anterior"]},
     "3191231434277231092": {"m_Text": ["Monthly Pass Reward", "Recompensa do Passe Mensal"]},
     "4679571450743326451": {"m_Text": ["Obtained", "Obtido"]},
-    "6739001076995319059": {"m_Text": ["Inherit", null]},
+    "6739001076995319059": {"m_Text": ["Inherit", "Herdar"]},
     "9085459143116629079": {"m_Text": ["Buy to get", "Compre para obter"]}
   }
 }

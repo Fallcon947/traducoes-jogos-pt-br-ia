@@ -112,7 +112,7 @@
     "-1371261765412756010": {"m_Text": ["Weapon", "Arma"]},
     "-869420134674917217": {"m_Text": ["*You already own this coating.", "*Você já possui este revestimento."]},
     "-838352780962929000": {"m_Text": ["Set Purchase", "Compra do conjunto"]},
-    "-378985459316683756": {"m_Text": ["ALREADY OWNED", null]},
+    "-378985459316683756": {"m_Text": ["ALREADY OWNED", "JÁ É PROPRIETÁRIO"]},
     "-321920991126437021": {"m_Text": ["Display Items", "Itens de exibição"]},
     "-3618186853209181": {"m_Text": ["Owned", "Possuído"]},
     "651967336174215403": {"m_Text": ["Assault", "Assalto"]},
@@ -125,11 +125,11 @@
     "3987352646810077478": {"m_Text": ["Trial", "Teste"]},
     "4378166452016252560": {"m_Text": ["Owned", "Possuído"]},
     "4771067148964169964": {"m_Text": ["Purchase", "Comprar"]},
-    "4801743778116587084": {"m_Text": ["Set", null]},
+    "4801743778116587084": {"m_Text": ["Set", "Definir"]},
     "7710347014514337266": {"m_Text": ["Ada", "Ada"]},
-    "8057662970020365960": {"m_Text": ["30% Off", null]},
+    "8057662970020365960": {"m_Text": ["30% Off", "30% de desconto"]},
     "8199332856514517127": {"m_Text": ["Purchase", "Comprar"]},
     "8242927132160959673": {"m_Text": ["Purchase", "Comprar"]},
-    "9069742160172668771": {"m_Text": ["   Gift Display", null]}
+    "9069742160172668771": {"m_Text": ["   Gift Display", "   Exibição de Presentes"]}
   }
 }

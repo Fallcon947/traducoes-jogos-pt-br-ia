@@ -9,7 +9,7 @@
     "-2970799799693898314": {"m_Text": ["Back", "Voltar"]},
     "-2767328599811874910": {"m_Text": ["Back", "Voltar"]},
     "-1736636758586494624": {"m_Text": ["Main", "Início"]},
-    "-933161645243471764": {"_antes": {"m_Text": ["Omniframe", "Omniframe"]}, "m_Text": ["Omni Character", null]},
+    "-933161645243471764": {"_antes": {"m_Text": ["Omniframe", "Omniframe"]}, "m_Text": ["Omni Character", "Personagem Omni"]},
     "33725778722611965": {"m_Text": ["Main", "Início"]},
     "183372543154476507": {"m_Text": ["Back", "Voltar"]},
     "248077238293427529": {"m_Text": ["Main", "Início"]},
@@ -18,7 +18,7 @@
     "2538604098757577809": {"m_Text": ["Event Info", "Informações do evento"]},
     "3654864827043435402": {"m_Text": ["Members  ", "Membros  "]},
     "4606091582828901841": {"m_Text": ["Collection Details", "Detalhes da coleção"]},
-    "5897284256685788247": {"_antes": {"m_Text": ["Omniframe Collection Rate", "Omniframe Taxa de coleta"]}, "m_Text": ["Omni Character Collection Rate", null]},
+    "5897284256685788247": {"_antes": {"m_Text": ["Omniframe Collection Rate", "Omniframe Taxa de coleta"]}, "m_Text": ["Omni Character Collection Rate", "Taxa de Coleção de Personagens Omni"]},
     "7322601610916363705": {"m_Text": [" Collection Rate:", " Taxa de coleta:"]},
     "8691686958920589796": {"m_Text": ["Main", "Início"]},
     "-8369746484273746739": {"m_Text": ["Collab", "Colab"]},
@@ -28,10 +28,10 @@
     "-2375588331282092655": {"m_Text": ["Uniframe", "Uniframe"]},
     "-587251375291815085": {"m_Text": ["Endgame Character", "Personagem de fim de jogo"]},
     "1540934473198624571": {"m_Text": ["Collab", "Colab"]},
-    "2533261648633713784": {"m_Text": ["Omni Character", null]},
+    "2533261648633713784": {"m_Text": ["Omni Character", "Personagem Omni"]},
     "4576460074830116368": {"m_Text": ["Basic Soldier", "Soldado Básico"]},
     "5509757822984247237": {"m_Text": ["Collab", "Colab"]},
-    "7689788163261383324": {"m_Text": ["Omni Character", null]}
+    "7689788163261383324": {"m_Text": ["Omni Character", "Personagem Omni"]}
   },
   "prefab:resource/matrix/49081c7b2f8b9255.uab": {
     "_nome": "assets/product/ui/prefab/uiexhibition.prefab",

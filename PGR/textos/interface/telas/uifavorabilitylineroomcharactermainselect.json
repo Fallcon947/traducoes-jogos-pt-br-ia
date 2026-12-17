@@ -1,14 +1,14 @@
 {
   "prefab:resource/matrix/75c488c3939207d8.uab": {
     "_nome": "assets/product/ui/prefab/uifavorabilitylineroomcharactermainselect.prefab",
-    "2515622301432686661": {"_antes": {"m_Text": ["No Assistant", "Sem assistente"]}, "m_Text": ["Select Chief Assistant", null]},
-    "3127048347855575579": {"_antes": {"m_Text": ["No Assistant", "Sem assistente"]}, "m_Text": ["Select Assistant", null]},
+    "2515622301432686661": {"_antes": {"m_Text": ["No Assistant", "Sem assistente"]}, "m_Text": ["Select Chief Assistant", "Selecionar Assistente-Chefe"]},
+    "3127048347855575579": {"_antes": {"m_Text": ["No Assistant", "Sem assistente"]}, "m_Text": ["Select Assistant", "Selecione Assistente"]},
     "6903732841682553078": {"m_Text": ["Acquaintance", "Conhecido"]},
     "7981065665597951046": {"m_Text": ["Acquainted", "Conhecidos"]},
     "-8991019254732433310": {"m_Text": ["Cancel", "Cancelar"]},
     "-7517761589609294912": {"m_Text": ["Confirm", "Confirmar"]},
     "-6409066480134543558": {"m_Text": ["Assistant", "Assistant"]},
-    "-6126264203696728139": {"m_Text": ["No Assistant", null]},
+    "-6126264203696728139": {"m_Text": ["No Assistant", "Sem Assistente"]},
     "-1746074662928351733": {"m_Text": ["Confirm", "Confirmar"]},
     "-1433682064257975589": {"m_Text": ["Cancel", "Cancelar"]},
     "-1189900264125749772": {"m_Text": ["Cancel", "Cancelar"]},
@@ -16,7 +16,7 @@
     "-59209324448854491": {"m_Text": ["Chief Assistant", "Assistente-Chefe"]},
     "619400131739642357": {"m_Text": ["Confirm", "Confirmar"]},
     "5268846853438337332": {"m_Text": ["Cancel", "Cancelar"]},
-    "5852629145073857033": {"m_Text": ["No Assistant", null]},
+    "5852629145073857033": {"m_Text": ["No Assistant", "Sem Assistente"]},
     "6339289106370822265": {"m_Text": ["Assistant", "Assistant"]}
   }
 }
