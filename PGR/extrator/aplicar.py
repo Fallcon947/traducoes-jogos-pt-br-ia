@@ -162,7 +162,11 @@ def _impressao(conts, rec, h_orig):
 def _um(args):
     jogo, rel, conts, rec, nossos, anterior, saida_ant, gravar = args
     cont = collections.Counter()
-    raw = original(jogo, PREF + rel, nossos)
+    try:
+        raw = original(jogo, PREF + rel, nossos)
+    except FileNotFoundError:
+        cont['bundle ausente no jogo'] += 1      # o jogo removeu o bundle (tela de evento antigo): fica fora
+        return rel, None, None, None, cont
     ho = sha(raw); imp = _impressao(conts, rec, ho)
     if anterior == imp and saida_ant and os.path.exists(os.path.join(PAYLOAD, 'objects', saida_ant + '.uab')):
         return rel, ho, imp, None, cont
@@ -197,7 +201,7 @@ def main():
     with mp.Pool(NUCLEOS) as pool:
         for k, (rel, ho, imp, res, cont) in enumerate(pool.imap_unordered(_um, tarefas, chunksize=2), 1):
             total.update(cont)
-            if res is None and imp == mont.get(PREF + rel, {}).get('impressao'):
+            if res is None and imp is not None and imp == mont.get(PREF + rel, {}).get('impressao'):
                 iguais += 1; res = (antigos[PREF + rel]['patched_sha256'], antigos[PREF + rel]['size'])
             if res:
                 novos[rel] = (ho, imp, res)

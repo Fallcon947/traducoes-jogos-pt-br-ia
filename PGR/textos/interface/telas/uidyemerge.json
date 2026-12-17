@@ -1,19 +1,4 @@
 {
-  "prefab:resource/matrix/1df81dfa3f074e7c.uab": {
-    "_nome": "assets/product/ui/prefab/uidyemerge/uidyemergemain.prefab",
-    "-9154318383333272691": {"m_Text": ["Back", "Voltar"]},
-    "-8822994220865060518": {"m_Text": ["Back", "Voltar"]},
-    "-8363329103821396149": {"m_Text": ["Main", "Principal"]},
-    "-8215904787220148604": {"m_Text": ["Main", "Principal"]},
-    "-228542923447297115": {"m_Text": ["Main", "Principal"]},
-    "-127768077861217433": {"m_Text": ["Back", "Voltar"]},
-    "955431579688666844": {"m_Text": ["Back", "Voltar"]},
-    "4353385875600652922": {"m_Text": ["Main", "Principal"]},
-    "4947945353993420424": {"m_Text": ["Back", "Voltar"]},
-    "5459703696500358763": {"m_Text": ["Back", "Voltar"]},
-    "7943611090180962503": {"m_Text": ["Main", "Principal"]},
-    "9128412247907969516": {"m_Text": ["Main", "Principal"]}
-  },
   "prefab:resource/matrix/544c16dd51ccc413.uab": {
     "_nome": "assets/product/ui/prefab/uidyemerge/uidyemergepopuptips.prefab",
     "-8661992297499420374": {"m_Text": ["Tips", "Dicas"]},
@@ -45,24 +30,39 @@
     "7393256589892222266": {"m_Text": ["Enable Pop-up Tips", "Ativar dicas pop-up"]},
     "9188688110471613813": {"m_Text": ["Enable Pop-up Tips", "Ativar dicas pop-up"]}
   },
-  "prefab:resource/matrix/bb1b5a4110c66834.uab": {
+  "prefab:resource/matrix/70a30d388485c84f.uab": {
+    "_nome": "assets/product/ui/prefab/uidyemerge/uidyemergemain.prefab",
+    "-9090803927767407481": {"m_Text": ["Back", "Voltar"]},
+    "-8698724715168867310": {"m_Text": ["Main", "Principal"]},
+    "-6921004117501243078": {"m_Text": ["Back", "Voltar"]},
+    "-6627210151783333041": {"m_Text": ["Main", "Principal"]},
+    "-6297101814290291968": {"m_Text": ["Main", "Principal"]},
+    "-6048600279927810080": {"m_Text": ["Main", "Principal"]},
+    "672125884821962004": {"m_Text": ["Main", "Principal"]},
+    "1629552987868445123": {"m_Text": ["Back", "Voltar"]},
+    "2378776197293022211": {"m_Text": ["Back", "Voltar"]},
+    "5557054412817531349": {"m_Text": ["Main", "Principal"]},
+    "6002706396813544203": {"m_Text": ["Back", "Voltar"]},
+    "7007627783209575965": {"m_Text": ["Back", "Voltar"]}
+  },
+  "prefab:resource/matrix/f660a035b238a19d.uab": {
     "_nome": "assets/product/ui/prefab/uidyemerge/uidyemergegame.prefab",
-    "-8979505011142268341": {"m_Text": ["Main", "Principal"]},
-    "-8891833756872485025": {"m_Text": ["Back", "Voltar"]},
-    "-8624874578128135754": {"m_Text": ["Back", "Voltar"]},
-    "-7921690270310369261": {"m_Text": ["Back", "Voltar"]},
-    "-7881718506215049704": {"m_Text": ["Next Stage", "Próxima etapa"]},
-    "-7247084176251526632": {"m_Text": ["Tips", "Dicas"]},
     "-6790701588748663991": {"m_Text": ["Reawakening", "Despertar renovado"]},
-    "-4230084033843358876": {"m_Text": ["Back", "Voltar"]},
-    "-3471661531837842348": {"m_Text": ["Next Stage", "Próxima etapa"]},
-    "818786904341644491": {"m_Text": ["Main", "Principal"]},
-    "1113561382234073174": {"m_Text": ["Main", "Principal"]},
-    "1765916628774278447": {"m_Text": ["Back", "Voltar"]},
-    "2785758197355678322": {"m_Text": ["Main", "Principal"]},
     "3170186999060413889": {"m_Text": ["Tips", "Dicas"]},
-    "3491118960841233886": {"m_Text": ["Main", "Principal"]},
-    "3750596290810212512": {"m_Text": ["Back", "Voltar"]},
-    "5623813430320118717": {"m_Text": ["Main", "Principal"]}
+    "-9210096330790698381": {"m_Text": ["Next Stage", "Próxima etapa"]},
+    "-7972648804324665988": {"m_Text": ["Main", "Principal"]},
+    "-7190561412980893322": {"m_Text": ["Back", "Voltar"]},
+    "-6777275905147040071": {"m_Text": ["Tips", "Dicas"]},
+    "-4452701439564501956": {"m_Text": ["Back", "Voltar"]},
+    "-4122570686314833813": {"m_Text": ["Main", "Principal"]},
+    "-3513105843269515022": {"m_Text": ["Main", "Principal"]},
+    "797895266443071130": {"m_Text": ["Main", "Principal"]},
+    "1944014811499719673": {"m_Text": ["Back", "Voltar"]},
+    "2585203163448561506": {"m_Text": ["Back", "Voltar"]},
+    "4410733025172151628": {"m_Text": ["Main", "Principal"]},
+    "4434435691214949714": {"m_Text": ["Next Stage", "Próxima etapa"]},
+    "4455554740753562384": {"m_Text": ["Back", "Voltar"]},
+    "7986921786806699385": {"m_Text": ["Back", "Voltar"]},
+    "9000026808421352528": {"m_Text": ["Main", "Principal"]}
   }
 }

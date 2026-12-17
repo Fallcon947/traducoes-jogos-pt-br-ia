@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**88,2% traduzido**: 790.728 de 896.175 textos (105.447 pendentes). Arquivos: 1215 de 1306 completos; faltam 91 (56 🔄 parciais e 35 ⬜ não iniciados).
+**88,2% traduzido**: 788.719 de 894.166 textos (105.447 pendentes). Arquivos: 1215 de 1306 completos; faltam 91 (56 🔄 parciais e 35 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -47,7 +47,7 @@ Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arq
 | historia/Sem capitulo | 100,0% | 3.762 / 3.762 | 0 | 8 / 0 / 0 | 0 |
 | historia/resumos.json | 100,0% | 6.549 / 6.549 | 0 | 1 / 0 / 0 | 0 |
 | interface | 100,0% | 14.680 / 14.680 | 0 | 7 / 0 / 0 | 0 |
-| interface/telas | 100,0% | 48.593 / 48.593 | 0 | 803 / 0 / 0 | 0 |
+| interface/telas | 100,0% | 46.584 / 46.584 | 0 | 803 / 0 / 0 | 0 |
 | itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
 | missoes | 79,0% | 81.514 / 103.119 | 21.605 | 1 / 7 / 0 | 7 |
 | modos | 27,1% | 24.102 / 88.894 | 64.792 | 0 / 41 / 35 | 76 |
@@ -75,14 +75,14 @@ Se repetem a cada atualização do jogo, a cada revisão ou a cada versão, e nu
 
 ## 1. Acompanhar o jogo (sempre que houver atualização) — [pouco]
 
-O PGR recebe atualizações de recursos sem mudar a versão (4.9.1). Quando o launcher acusar "Índice de recursos diferente":
+O PGR recebe atualizações de recursos sem mudar a versão e, às vezes, versões novas (a 7.0.0 veio depois da 4.9.1). Quando o launcher acusar "Índice de recursos diferente" ou a versão mudar:
 
 1. `extrair_textos.py "<jogo>/PGR_Data/StreamingAssets" extracao --todos` (lê os originais do backup do launcher onde o jogo está traduzido). **[mínimo]**
 2. `atualizar.py "<jogo>"` (diagnóstico) e depois `--gravar`. O script renova o EN, marca como pendente o que mudou, acrescenta textos novos e move para o arquivo certo as cenas cujo capítulo mudou de número ou de nome. **[mínimo]**
 3. Traduzir o que ficou pendente (`lotes.py resumo`). Costuma ser **[pouco]**; um evento grande novo pode chegar a **[médio]**.
 4. Publicar (etapa 4).
 
-Última vez: ✅ dezembro de 2026 (Time Trace). Foram 3 cenas novas, 1 capítulo renumerado (044 → 045) e 1 evento renomeado.
+Última vez: ✅ dezembro de 2026 (jogo 7.0.0). Cerca de 8 mil textos novos e 1.486 com EN alterado, todos traduzidos (`lotes.py novo --desde <commit anterior ao extrator>`); 53 prefabs religados aos bundles novos e 218 bundles de telas antigas removidos pelo jogo. As 45 cenas do formato novo (`client/movie/drama/`) ainda não são extraídas.
 
 ## 2. QA contínuo — [mínimo] por etapa
 
@@ -114,7 +114,7 @@ Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A confer�
 - `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - Teste no jogo pelo usuário antes de publicar. `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v1.7 (dezembro de 2026: resumos das cenas, termos e créditos dos vídeos; `historia/resumos.json` concluído).
+Última vez: ✅ v1.8 (dezembro de 2026: jogo 7.0.0, com todos os textos novos da atualização).
 
 ---
 
@@ -159,7 +159,7 @@ Feitas por script, com a IA conferindo só uma amostra:
 
 ## 7. Pendências pequenas — ✅ concluída
 
-<!-- etapa: historia/ interface/ !historia/resumos.json -->**Progresso:** ✅ 100% (487.249 textos em 1195 arquivo(s)).<!-- /etapa -->
+<!-- etapa: historia/ interface/ !historia/resumos.json -->**Progresso:** ✅ 100% (485.240 textos em 1195 arquivo(s)).<!-- /etapa -->
 
 História, interface e telas sem pendências (dezembro de 2026). Novas pendências dessas áreas, depois de uma atualização do jogo, entram pela etapa 1.
 

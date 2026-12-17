@@ -56,7 +56,7 @@
     "-320963228624355559": {"m_Text": ["Challenge Complete", "Desafio concluído"]},
     "4635664691249414978": {"m_Text": ["Enemies Defeated: ", "Inimigos derrotados: "]}
   },
-  "prefab:resource/matrix/fe7233ae761a5dac.uab": {
+  "prefab:document/matrix/ef7ebf37ead33c11.uab": {
     "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev440.prefab",
     "-9151342564832198418": {"m_Text": ["Reset", "Redefinir"]},
     "-292690665415957467": {"m_Text": ["Reset", "Redefinir"]},
