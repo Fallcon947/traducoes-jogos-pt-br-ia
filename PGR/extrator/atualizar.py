@@ -18,7 +18,7 @@ Só lê a pasta do jogo; nunca grava nela.
 import collections, hashlib, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import textos as T
-from aplicar import original, PREF, NUCLEOS
+from aplicar import original, hashes_nossos, PREF, NUCLEOS
 
 
 def _ler_bundle(args):
@@ -114,13 +114,13 @@ def mover_cenas(arquivos, cenas):
     (ex.: "044 44 …" → "045 44 …"). Altera `arquivos` ({arq: {container: dados}}) e devolve [[de, para, n]]."""
     mov = collections.Counter()
     for arq in list(arquivos):
-        for chave in [c for c in arquivos[arq] if T.FILMES in c]:
+        for chave in [c for c in arquivos[arq] if T.eh_cena(c)]:
             novo = T.destino(chave, cenas)
             if novo != arq:
                 arquivos[novo][chave] = arquivos[arq].pop(chave); mov[(arq, novo)] += 1
     for arq in list(arquivos):          # mantém a ordem da história dentro de cada arquivo
         if any(d == arq for _, d in mov):
-            ordem = lambda c: cenas.get(os.path.basename(c).split('.')[0], ('', 0, ''))[1]
+            ordem = lambda c: cenas.get(T.nome_cena(c), ('', 0, ''))[1]
             arquivos[arq] = dict(sorted(arquivos[arq].items(), key=lambda kv: ordem(kv[0])))
     return [[a, d, n] for (a, d), n in mov.items()]
 
@@ -128,7 +128,7 @@ def mover_cenas(arquivos, cenas):
 def main():
     jogo = sys.argv[1]; gravar = '--gravar' in sys.argv
     man = json.load(open(os.path.join(T.RAIZ, 'manifest.json'), encoding='utf-8'))
-    nossos = {f['patched_sha256'] for f in man['files']} | {p['patched_sha256'] for p in man.get('previous_files', [])}
+    nossos = hashes_nossos(jogo, man)
     mapa = json.load(open(os.path.join(T.RAIZ, 'extracao', '_mapa.json'), encoding='utf-8'))
     onde = {}
     for a in mapa['arquivos']:          # a versão de document tem prioridade (é a que o jogo usa)
@@ -147,7 +147,7 @@ def main():
 
     # containers a ler: os que têm textos, cenas, interface e alvos
     quer = set(c for c in existente if not c.startswith(T.PREFAB))
-    quer |= {c for c in onde if T.FILMES in c or c in T.TABELAS_UI or c in alvos['tabelas']}
+    quer |= {c for c in onde if T.eh_cena(c) or c in T.TABELAS_UI or c in alvos['tabelas']}
     por_bundle = collections.defaultdict(set)
     for c in quer:
         b = onde.get(c) if (onde.get(c) or '').startswith('document/') else None
@@ -193,8 +193,8 @@ def main():
         dados = existente.get(chave); novo = None
         if dados is None:
             dados = {}
-            if chave in jogo_tabs and T.FILMES in chave:
-                info = cenas.get(os.path.basename(chave).split('.')[0])
+            if chave in jogo_tabs and T.eh_cena(chave):
+                info = cenas.get(T.nome_cena(chave))
                 if info and info[2]:
                     dados['_nome'] = info[2]
             novo = T.destino(chave, cenas)

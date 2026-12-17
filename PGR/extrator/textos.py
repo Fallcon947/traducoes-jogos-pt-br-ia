@@ -23,6 +23,19 @@ TEXTOS = os.path.join(RAIZ, 'textos')
 TRADUCAO = os.path.join(RAIZ, 'traducao')
 PREFAB = 'prefab:'
 FILMES = '/client/movie/movies/'
+DRAMA = '/client/movie/drama/datas/'      # cenas no formato novo (desde a 7.0.0): lista de textos + binário
+VIDEO = 'video:'                          # legendas gravadas nos vídeos .usm (legendas_video.py)
+
+
+def eh_cena(chave):
+    """Container de uma cena da história (formato antigo, .tab.bytes, ou novo, drama)."""
+    return FILMES in chave or DRAMA in chave
+
+
+def nome_cena(chave):
+    """Nome da cena como no mapa de capítulos (storydetail): "movie<id>" nos dois formatos."""
+    n = os.path.basename(chave).split('.')[0]
+    return 'movie' + n if DRAMA in chave else n
 
 # ---------------------------------------------------------------- regras de célula traduzível
 
@@ -84,6 +97,8 @@ def celula_alvo(container, cab, linha, col, v, cols_alvo=None):
     """A célula (coluna col da linha) é texto exibido que deve ser traduzido?"""
     if not isinstance(v, str) or not v:
         return False
+    if DRAMA in container:
+        return col == 'Text' and traduzivel(v) and not v.startswith(('Assets/', 'assets/'))
     if FILMES in container:
         t = str(linha[cab.index('Type')]) if 'Type' in cab else ''
         return traduzivel(v) and ((t, col) in COLUNAS_CENA or (t == '301' and col == 'Params[1]'
@@ -99,12 +114,50 @@ def chaves_linhas(linhas):
     return ids if len(set(ids)) == len(ids) else ['#%d' % i for i in range(len(linhas))]
 
 
-def ler_tabela(buf):
-    """(cabeçalho, linhas com as células como no CSV) de uma tabela .tab.bytes, ou None."""
-    from tabela_binaria import Tabela
-    t = Tabela(buf)
-    if not t.valida():
+def ler_drama(buf):
+    """Textos de uma cena no formato novo (client/movie/drama/datas, desde a 7.0.0), ou None.
+    Formato: u16 versão (14), u16 quantidade de textos, os textos em UTF-8 terminados em zero e, depois,
+    a parte binária da cena (ações, que apontam para os textos pela posição na lista)."""
+    import struct
+    if len(buf) < 4:
         return None
+    versao, n = struct.unpack_from('<HH', buf, 0)
+    if versao != 14:
+        return None
+    p = 4; textos = []
+    try:
+        for _ in range(n):
+            e = buf.index(b'\0', p); textos.append(buf[p:e].decode('utf-8')); p = e + 1
+    except (ValueError, UnicodeDecodeError):
+        return None
+    return textos
+
+
+def gravar_drama(buf, troca):
+    """Cena no formato novo com os textos trocados: troca(posição, texto) devolve o novo texto ou None.
+    A parte binária aponta para os textos pela posição na lista (não por bytes), então fica como está."""
+    import struct
+    n = struct.unpack_from('<H', buf, 2)[0]; p = 4; partes = [buf[:4]]
+    for i in range(n):
+        e = buf.index(b'\0', p); v = buf[p:e].decode('utf-8'); novo = troca(i, v)
+        if novo is not None and '\0' in novo:
+            raise ValueError('texto com caractere nulo')
+        partes.append((v if novo is None else novo).encode('utf-8') + b'\0'); p = e + 1
+    partes.append(buf[p:])
+    return b''.join(partes)
+
+
+def ler_tabela(buf):
+    """(cabeçalho, linhas com as células como no CSV) de uma tabela .tab.bytes, ou None.
+    Uma cena no formato novo (ler_drama) vira a tabela Id (posição na lista) / Text."""
+    from tabela_binaria import Tabela, ErroTabela
+    try:
+        t = Tabela(buf)
+    except ErroTabela:
+        t = None
+    if t is None or not t.valida():
+        d = ler_drama(buf)
+        return None if d is None else (['Id', 'Text'], [[str(i), s] for i, s in enumerate(d)])
     return list(t.cabecalho()), [list(t.celulas(l)) for l in t.linhas]
 
 
@@ -190,8 +243,8 @@ def destino(chave, cenas=None, nome_prefab=None):
     """Arquivo (relativo a textos/) onde fica um container."""
     if chave.startswith(PREFAB):
         return f'interface/telas/{_limpo(nome_prefab or "outras")}.json'
-    if FILMES in chave:
-        cena = os.path.basename(chave).split('.')[0]
+    if eh_cena(chave):                      # as cenas novas (drama) usam o mesmo mapa de capítulos
+        cena = nome_cena(chave)
         if cenas and cena in cenas:
             return cenas[cena][0]
         return f'historia/Sem capitulo/{cena[5:7]}.json'
@@ -274,9 +327,9 @@ def cenas():
     """{cena: [[Id, Type, coluna, quem, EN, PT], ...]} a partir de textos/historia (PT vazio se pendente)."""
     r = {}
     for a, chave, cont in todos():
-        if FILMES not in chave:
+        if not eh_cena(chave):
             continue
-        cena = os.path.basename(chave).split('.')[0]
+        cena = nome_cena(chave)
         lst = r.setdefault(cena, [])
         for k, lin in cont.items():
             if k.startswith('_'):

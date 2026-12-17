@@ -12,7 +12,10 @@ Para cada bundle com textos (traducao/indice.json diz onde está cada tabela; pr
     "desatualizado": rode atualizar.py depois de uma atualização do jogo);
   - aplica os recursos de recursos/indice.json (imagens, script do player de vídeo);
   - confere o bundle remontado.
-Bundles que o jogo confere por CRC (matrixmanifest, desde a 7.0.0) não são traduzidos: remontados, travam o jogo.
+Cenas no formato novo (client/movie/drama) trocam a lista de textos (textos.gravar_drama).
+Bundles que o jogo confere por CRC (matrixmanifest, desde a 7.0.0) travam o jogo se remontados com o CRC antigo:
+o pacote leva também o matrixmanifest com o CRC deles zerado (0 = não confere; zerar_crcs).
+As legendas gravadas nos vídeos (textos/videos/) viram TSV em PGR-PTBR/Legendas/ (legendas_dos_videos).
 Bundles cujo original no disco não tem o SHA-1 do índice do jogo (cópias antigas) ficam de fora.
 Só os bundles cujo original ou textos mudaram são remontados (traducao/montagem.json guarda a impressão).
 Só lê a pasta do jogo; nunca grava nela.
@@ -45,6 +48,20 @@ def _traducao():
         sys.path.append(os.path.dirname(T.RAIZ))
     from common import traducao
     return traducao
+
+
+def hashes_nossos(jogo, man):
+    """Hashes de arquivos traduzidos: os do manifest (atuais e anteriores) e os que o launcher gravou no jogo
+    (diário do backup; inclui os de versões que já saíram do pacote, que o launcher não restaura). Um hash
+    igual ao do original (bundle que o pacote devolve ao original) não conta."""
+    r = {f['patched_sha256'] for f in man['files'] if f['patched_sha256'] != f.get('baseline_sha256')}
+    r |= {p['patched_sha256'] for p in man.get('previous_files', [])}
+    diario = os.path.join(jogo, BACKUP_LAUNCHER, 'journal.json')
+    if os.path.exists(diario):
+        for e in json.load(open(diario, encoding='utf-8')).get('files', []):
+            if e.get('patched_sha256') and e.get('patched_sha256') != e.get('sha256'):
+                r.add(e['patched_sha256'])
+    return r - {f['baseline_sha256'] for f in man['files'] if f.get('baseline_sha256')}
 
 
 def original(jogo, path, nossos):
@@ -90,6 +107,56 @@ def matrix(jogo):
     return todos, r
 
 
+MANIFESTO = 'assets/temp/matrix/matrixmanifest.bytes'
+_ZERO = {1: b'\x00', 2: b'\xcc\x00', 3: b'\xcd\x00\x00', 5: b'\xce\x00\x00\x00\x00', 9: b'\xcf' + b'\x00' * 8}
+
+
+def zerar_crcs(buf, nomes):
+    """MessagePack do matrixmanifest com CRC 0 (não confere) nos bundles de nomes. Troca no lugar, com o 0 na
+    mesma largura do valor antigo: o resto do arquivo fica byte a byte igual (reempacotar não volta idêntico)."""
+    import msgpack
+    u = msgpack.Unpacker(raw=True, strict_map_key=False, max_buffer_size=len(buf) + 1); u.feed(buf)
+    u.read_array_header(); lista = u.unpack(); u.skip()                 # [0] nomes, [1] assets
+    alvo = {n.encode() for n in nomes}; novo = bytearray(buf); feitos = set()
+    for i in range(u.read_array_header()):                               # [2] CRCs, na ordem dos nomes
+        s = u.tell(); v = u.unpack(); e = u.tell()
+        if v and lista[i] in alvo:
+            novo[s:e] = _ZERO[e - s]; feitos.add(lista[i].decode())
+    novo = bytes(novo)
+    assert len(novo) == len(buf)
+    m = msgpack.unpackb(novo, raw=True, strict_map_key=False)
+    assert all((c == 0) if n.decode() in feitos else True for n, c in zip(m[0], m[2]))
+    return novo, feitos
+
+
+def manifestos_sem_crc(jogo, nomes, nossos):
+    """[(rel, original, bundle novo)] das cópias do matrixmanifest com o CRC dos bundles traduzidos zerado."""
+    from bundle_pgr import abrir, arquivo_de
+    from unitycn import BundleCN
+    r = []
+    for pasta in ('document/matrix', 'resource/matrix'):
+        d = os.path.join(jogo, PREF + pasta)
+        for n in (sorted(os.listdir(d)) if os.path.isdir(d) else []):
+            if '.' in n or n in ('index', 'InPkgIndex'):
+                continue
+            rel = f'{pasta}/{n}'; raw = original(jogo, PREF + rel, nossos)
+            env = abrir(raw); obj = dict(env.container.items()).get(MANIFESTO)
+            if obj is None:
+                continue
+            ta = obj.read(); buf = ta.m_Script.encode('utf-8', 'surrogateescape')
+            novo, feitos = zerar_crcs(buf, nomes)
+            if not feitos:
+                continue
+            ta.m_Script = novo.decode('utf-8', 'surrogateescape'); ta.save()
+            f = arquivo_de(obj)
+            nos = {k: x.save() for k, x in env.file.files.items() if x is f}
+            bundle = BundleCN(raw).montar(nos)
+            confere = dict(abrir(bundle).container.items())[MANIFESTO].read().m_Script.encode('utf-8', 'surrogateescape')
+            assert confere == novo, 'divergência no matrixmanifest'
+            r.append((rel, raw, bundle))
+    return r
+
+
 def sha1_do_indice(jogo):
     """{bundle_rel: SHA-1 que o índice do jogo espera} (document/matrix/index e resource/matrix/InPkgIndex,
     MessagePack [{nome: ['', sha1, tamanho, ...]}, ...]). Um original no disco com outro SHA-1 é cópia antiga
@@ -112,6 +179,8 @@ def por_bundle():
     """{bundle_rel: {container: {linha: {coluna: [EN, PT]}}}} só com o que tem PT diferente do EN."""
     ind = T.indice()['tabelas']; r = collections.defaultdict(dict); sem = []
     for _, chave, cont in T.todos():
+        if chave.startswith(T.VIDEO):
+            continue                 # legendas gravadas nos vídeos: viram TSV (legendas_dos_videos), não bundle
         linhas = {}
         for k, lin in cont.items():
             if k.startswith('_'):
@@ -138,6 +207,32 @@ def recursos():
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {'bundles': {}, 'arquivos': {}}
 
 
+def legendas_dos_videos():
+    """{<Id>.tsv: bytes} das legendas gravadas nos vídeos (textos/videos/legendas.json), no formato de
+    textos/legendas/: um arquivo por Id da VideoConfig, só para vídeos com ao menos uma fala traduzida (as outras
+    falas vão em inglês, porque o player esconde a legenda do vídeo enquanto mostra a nossa). Um Id que tem
+    legenda transcrita em textos/legendas/ fica com ela."""
+    p = os.path.join(T.TEXTOS, 'videos', 'legendas.json')
+    if not os.path.exists(p):
+        return {}
+    manuais = set(T.indice().get('legendas', {}))
+    r = {}
+    for chave, cont in T.ler(p).items():
+        falas = [v for k, v in cont.items() if not k.startswith('_')]
+        if not any(v['Text'][1] is not None for v in falas):
+            continue
+        linhas = []
+        for v in falas:
+            ini, fim = v['_tempo'].split('-')
+            txt = (v['Text'][1] if v['Text'][1] is not None else v['Text'][0]).replace('\r', '').replace('\n', '\\N')
+            linhas.append(f'{ini}\t{fim}\t{txt}')
+        for i in cont.get('_ids', '').split():
+            if i + '.tsv' not in manuais:
+                cab = f"# PGR PT-BR | {cont.get('_nome', '')} | VideoConfig {i}"
+                r[i + '.tsv'] = ('\n'.join([cab] + linhas) + '\n').encode('utf-8')
+    return r
+
+
 def _ler(nome):
     return open(os.path.join(RECURSOS, nome), 'rb').read()
 
@@ -156,6 +251,23 @@ def montar(raw, conts, rec, cont):
         if obj is None:
             cont['tabela ausente no jogo'] += 1; continue
         ta = obj.read(); buf = ta.m_Script.encode('utf-8', 'surrogateescape')
+        if T.DRAMA in c:                               # cena no formato novo: troca na lista de textos
+            atual = T.ler_drama(buf)
+            if atual is None:
+                cont['tabela ilegível'] += 1; continue
+            trocas = {}
+            for k, cols in linhas.items():
+                en, pt = cols.get('Text', (None, None))
+                if not k.isdigit() or int(k) >= len(atual) or atual[int(k)] != en:
+                    cont['desatualizado'] += 1; continue
+                trocas[int(k)] = pt
+            novo = T.gravar_drama(buf, lambda i, v: trocas.get(i))
+            assert T.ler_drama(novo) == [trocas.get(i, v) for i, v in enumerate(atual)]
+            cont['células'] += len(trocas)
+            if novo != buf:
+                ta.m_Script = novo.decode('utf-8', 'surrogateescape'); ta.save(); alterados.add(arquivo_de(obj))
+                esperado[c] = novo
+            continue
         tab = T.ler_tabela(buf)
         if tab is None:
             cont['tabela ilegível'] += 1; continue
@@ -224,16 +336,7 @@ def _um(args):
         cont['original antigo no disco (fica fora)'] += 1
         return rel, None, None, None, cont
     if crc:
-        # Conferido por CRC: não se traduz. Se uma versão anterior o trazia traduzido, o pacote leva o original,
-        # para o launcher (que não restaura o que sai do pacote) devolvê-lo ao aplicar por cima.
-        ho = sha(raw)
-        if crc != 'reverter':
-            cont['conferido por CRC (fica fora)'] += 1
-            return rel, None, None, None, cont
-        cont['conferido por CRC (volta ao original)'] += 1
-        if gravar:
-            open(os.path.join(PAYLOAD, 'objects', ho + '.uab'), 'wb').write(raw)
-        return rel, ho, 'original', (ho, len(raw)), cont
+        cont['conferido por CRC (CRC zerado no matrixmanifest)'] += 1
     ho = sha(raw); imp = _impressao(conts, rec, ho)
     if anterior == imp and saida_ant and os.path.exists(os.path.join(PAYLOAD, 'objects', saida_ant + '.uab')):
         return rel, ho, imp, None, cont
@@ -251,7 +354,7 @@ def main():
     limpar = '--sem-limpeza' not in sys.argv
     man_p = os.path.join(T.RAIZ, 'manifest.json'); man = json.load(open(man_p, encoding='utf-8'))
     antigos = {f['path']: f for f in man['files']}
-    nossos = {f['patched_sha256'] for f in man['files']} | {p['patched_sha256'] for p in man.get('previous_files', [])}
+    nossos = hashes_nossos(jogo, man)
     mont = {} if tudo or not os.path.exists(MONTAGEM) else json.load(open(MONTAGEM, encoding='utf-8'))
     pb = por_bundle(); rec = recursos()
     for b in rec['bundles']:
@@ -261,7 +364,7 @@ def main():
     for rel in sorted(pb):
         m = mont.get(PREF + rel, {}); a = antigos.get(PREF + rel)
         saida = m.get('saida') if a and a['patched_sha256'] == m.get('saida') else None
-        crc = ('reverter' if a else True) if os.path.basename(rel) in crcs else False
+        crc = os.path.basename(rel) in crcs
         tarefas.append((jogo, rel, pb[rel], rec['bundles'].get(rel), nossos, m.get('impressao'), saida, gravar, crc,
                         esperado.get(rel)))
     print('bundles com tradução:', len(tarefas), flush=True)
@@ -284,11 +387,28 @@ def main():
     for rel, (ho, imp, (hn, tam)) in sorted(novos.items()):
         files.append(dict(path=PREF + rel, source=PREF + rel, baseline_sha256=ho, original_sha256=ho,
                           patched_sha256=hn, blob=f'objects/{hn}.uab', size=tam))
+    # bundles conferidos por CRC que traduzimos: o matrixmanifest vai com o CRC deles zerado (0 = não confere)
+    zerar = {os.path.basename(rel) for rel in novos if os.path.basename(rel) in crcs}
+    if zerar:
+        for rel, raw, bundle in manifestos_sem_crc(jogo, zerar, nossos):
+            ho, hn = sha(raw), sha(bundle)
+            if gravar:
+                open(os.path.join(PAYLOAD, 'objects', hn + '.uab'), 'wb').write(bundle)
+            files.append(dict(path=PREF + rel, source=PREF + rel, baseline_sha256=ho, original_sha256=ho,
+                              patched_sha256=hn, blob=f'objects/{hn}.uab', size=len(bundle)))
+        print('matrixmanifest com CRC zerado para:', sorted(zerar))
     blobs_extra = {}
     for nome, src in sorted(T.indice().get('legendas', {}).items()):
         dados = open(os.path.join(T.TEXTOS, 'legendas', nome), 'rb').read(); h = sha(dados)
         files.append(dict(path='PGR-PTBR/Legendas/' + nome, source=PREF + src, blob=f'objects/{h}.tsv', size=len(dados),
                           baseline_sha256=sha(original(jogo, PREF + src, nossos)), original_sha256=None,
+                          patched_sha256=h))
+        blobs_extra[f'objects/{h}.tsv'] = dados
+    ref = next(iter(T.indice().get('legendas', {}).values()), None)     # bundle de referência das legendas
+    for nome, dados in sorted(legendas_dos_videos().items()):
+        h = sha(dados)
+        files.append(dict(path='PGR-PTBR/Legendas/' + nome, source=PREF + ref, blob=f'objects/{h}.tsv', size=len(dados),
+                          baseline_sha256=sha(original(jogo, PREF + ref, nossos)), original_sha256=None,
                           patched_sha256=h))
         blobs_extra[f'objects/{h}.tsv'] = dados
     for path, nome in sorted(rec['arquivos'].items()):
