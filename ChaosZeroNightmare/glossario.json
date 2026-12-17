@@ -1857,6 +1857,47 @@
   "status": "aprovado"
  },
  {
+  "termo": "Rate Up",
+  "traducao": "Chance Aumentada",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "gacha e banners: \"Resgate com Chance Aumentada\"; aprovado na v0.9",
+  "variantes": [
+   "Aumento de Taxa",
+   "Aumento de Chance"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Amplified Distress Signal",
+  "traducao": "Sinal de Socorro Amplificado",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "nome dos gachas de destaque (\"Sinal de Socorro Amplificado: Haru\"); aprovado na v0.9",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Rearguard",
+  "traducao": "Retaguarda",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "segunda equipe contra o chefe do Desastre, par da Vanguarda; aprovado na v0.9",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Safeguard",
+  "traducao": "Salvaguarda",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "efeito do chefe no ranking do Desastre; nas histórias, \"safeguard\" comum é \"proteção\"; aprovado na v0.9",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
   "termo": "Season",
   "traducao": "Temporada",
   "categoria": "modo",

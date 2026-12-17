@@ -98,7 +98,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-304 termos (142 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+308 termos (146 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -308,6 +308,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
 |---|---|---|---|---|
+| Amplified Distress Signal | Sinal de Socorro Amplificado | masc. | nome dos gachas de destaque ("Sinal de Socorro Amplificado: Haru"); aprovado na v0.9 | — |
 | Battle Mission | Missão de Batalha | fem. |  | — |
 | Captain Level | Nível de Comandante | masc. |  | — |
 | Chapter | Capítulo | masc. |  | — |
@@ -317,6 +318,8 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Equipment | Equipamento | masc. |  | — |
 | Event Encounter | Encontro de Evento | masc. |  | — |
 | Operation Command | Comando Operacional | masc. | confirmado no teste C | — |
+| Rate Up | Chance Aumentada | fem. | gacha e banners: "Resgate com Chance Aumentada"; aprovado na v0.9 | Aumento de Taxa, Aumento de Chance |
+| Rearguard | Retaguarda | fem. | segunda equipe contra o chefe do Desastre, par da Vanguarda; aprovado na v0.9 | — |
 | Rescue | Resgate | masc. | gacha; confirmado no teste C | — |
 | Season* | Temporada | fem. |  | — |
 | Simulation | Simulação | fem. | confirmado no teste C | — |
@@ -394,6 +397,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Reload* | Recarregar |  | o substantivo é "Recarga" | Reload |
 | Resolve* | Determinação | fem. | par de Morale (Moral) | — |
 | Retain | Reter |  | palavra-chave de carta | — |
+| Safeguard | Salvaguarda | fem. | efeito do chefe no ranking do Desastre; nas histórias, "safeguard" comum é "proteção"; aprovado na v0.9 | — |
 | Scorched* | Chamuscado | masc. |  | — |
 | Shield | Escudo | masc. |  | — |
 | Shock | Choque | masc. |  | — |
@@ -771,3 +775,12 @@ uma vez com `lotes.py revisar --busca`).
      "Retorno".
    - Os capítulos da parte 1 levam os nomes do mapa novo (`nw_story_map_chapter`: "O Pote Azul", "Haven, a
      Cidade Sagrada"...). A tabela antiga (`story_map_chapter`) fica traduzida pelo próprio inglês.
+4. **Tabelas (17/12/2026)**. Decisões depois da v0.9:
+   - **Nomes de cartas são traduzidos** (`<u>Anchor Shot</u>` → `<u>Tiro Ancorado</u>`), com o mesmo nome em todo o
+     jogo: em `tabelas/card.json` e onde a carta for citada (descrições, tooltips, histórias, interface). Ao
+     traduzir `card.json`, confira os nomes já usados nas tabelas da v0.9 e atualize os textos antigos que ainda
+     trazem o nome em inglês. Nomes de personagens continuam no original.
+   - **Rate Up** → **Chance Aumentada** ("Resgate com Chance Aumentada", "Combatente com Chance Aumentada – Haru").
+     "Pickup" continua **Destaque** ("Resgate em Destaque").
+   - **Sinal de Socorro Amplificado** (Amplified Distress Signal), **Retaguarda** (Rearguard, par da Vanguarda no
+     Desastre) e **Salvaguarda** (Safeguard, efeito do chefe) aprovados.

@@ -16,7 +16,7 @@ Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a in
 - **Aconselhamento** (cerca de 13.800 falas) e as histórias dos **eventos** (cerca de 9 mil).
 - **Tabelas menores** (cerca de 13.600 textos): condições e efeitos de status, descrições, loja, gacha, correio, configurações, missões, ajuda, classes, ranques, potencial, modos e os eventos de sistema.
 - **Ainda em inglês:** os nomes e descrições de cartas, tooltips, itens, personagens e encontros. Por isso, algumas telas misturam os dois idiomas: as palavras-chave de carta (como "Exhaust" e "Retain") vêm dessas tabelas e continuam em inglês mesmo dentro de textos já traduzidos.
-- Ficam no original os nomes próprios: personagens, cartas, habilidades e títulos de temporada.
+- Ficam no original os nomes de personagens e os títulos de temporada. Os nomes de cartas passam a ser traduzidos, aos poucos, junto com as tabelas.
 
 ## Como instalar
 
