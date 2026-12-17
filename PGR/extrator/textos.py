@@ -133,6 +133,20 @@ def ler_drama(buf):
     return textos
 
 
+def gravar_drama(buf, troca):
+    """Cena no formato novo com os textos trocados: troca(posição, texto) devolve o novo texto ou None.
+    A parte binária aponta para os textos pela posição na lista (não por bytes), então fica como está."""
+    import struct
+    n = struct.unpack_from('<H', buf, 2)[0]; p = 4; partes = [buf[:4]]
+    for i in range(n):
+        e = buf.index(b'\0', p); v = buf[p:e].decode('utf-8'); novo = troca(i, v)
+        if novo is not None and '\0' in novo:
+            raise ValueError('texto com caractere nulo')
+        partes.append((v if novo is None else novo).encode('utf-8') + b'\0'); p = e + 1
+    partes.append(buf[p:])
+    return b''.join(partes)
+
+
 def ler_tabela(buf):
     """(cabeçalho, linhas com as células como no CSV) de uma tabela .tab.bytes, ou None.
     Uma cena no formato novo (ler_drama) vira a tabela Id (posição na lista) / Text."""

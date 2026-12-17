@@ -9,10 +9,14 @@ Os vídeos CRI (.usm) trazem as legendas em blocos @SBT, uma trilha por idioma (
 O nome do arquivo no disco é um hash; o matrixmanifest diz qual vídeo ele é (External/Video/<nome>.usm), e
 client/video/*videoconfig (extracao/) dá o Id e o título.
 
-Formato em textos/videos/legendas.json: container "video:External/Video/<nome>.usm", com "_nome" (Id e título)
-e uma linha por fala ("0", "1"...), com "_tempo" ("início-fim" em segundos) e "Text": [EN, PT].
-Ao regravar, o PT de uma fala segue a fala com o mesmo EN no mesmo vídeo; fala com EN novo fica pendente.
-Só a extração existe por enquanto: o aplicar.py não grava estas legendas no jogo.
+Formato em textos/videos/legendas.json: container "video:External/Video<...>/<nome>.usm", com "_nome" (título),
+"_ids" (Ids da VideoConfig que tocam o vídeo) e uma linha por fala ("0", "1"...), com "_tempo" ("início-fim" em
+segundos) e "Text": [EN, PT]. Ao regravar, o PT de uma fala segue a fala com o mesmo EN no mesmo vídeo; fala com
+EN novo fica pendente.
+Ficam de fora os vídeos sem Id na VideoConfig (mundo aberto: outro player, que não lê nossas legendas) e os Ids que
+já têm legenda transcrita em textos/legendas/<Id>.tsv.
+O aplicar.py gera, para cada Id, um PGR-PTBR/Legendas/<Id>.tsv com as falas (as não traduzidas em inglês), quando
+o vídeo tem ao menos uma traduzida; o player esconde a legenda do vídeo enquanto mostra a nossa.
 Só lê a pasta do jogo; nunca grava nela. Lê todos os vídeos (cerca de 25 GB): leva alguns minutos.
 """
 import csv, collections, json, mmap, os, struct, sys
@@ -86,17 +90,21 @@ def videos_do_manifesto(jogo):
 
 
 def titulos():
-    """{External/Video/<nome>.usm: "Id Título"} das tabelas de vídeo extraídas."""
+    """{External/Video<...>/<nome>.usm: [(Id, Título)]} da VideoConfig, a tabela do player que mostra nossas
+    legendas (xuivideoplayer). Os vídeos do mundo aberto (bigworldvideoconfig) usam outro player e ficam de fora."""
     r = {}
-    for nome in ('videoconfig', 'bigworldvideoconfig', 'concertvideoconfig'):
-        p = os.path.join(T.EXTRACAO, 'client', 'video', nome + '.csv')
-        if not os.path.exists(p):
-            continue
-        for l in csv.DictReader(open(p, encoding='utf-8-sig')):
-            for col in ('VideoUrlPc', 'VideoUrl'):
-                if l.get(col):
-                    r.setdefault(l[col], f"{l.get('Id', '')} {l.get('Title', '')}".strip())
+    p = os.path.join(T.EXTRACAO, 'client', 'video', 'videoconfig.csv')
+    for l in csv.DictReader(open(p, encoding='utf-8-sig')):
+        for col in ('VideoUrlPc', 'VideoUrl'):
+            if l.get(col) and (l['Id'], l['Title']) not in r.get(l[col], []):
+                r.setdefault(l[col], []).append((l['Id'], l['Title']))
     return r
+
+
+def transcritas():
+    """Ids da VideoConfig que já têm legenda nossa, transcrita, em textos/legendas/<Id>.tsv."""
+    d = os.path.join(T.TEXTOS, 'legendas')
+    return {n[:-4] for n in os.listdir(d) if n.endswith('.tsv')} if os.path.isdir(d) else set()
 
 
 def main():
@@ -122,11 +130,16 @@ def main():
                 print(f'  {k}/{len(arqs)}', flush=True)
     if erros:
         print('vídeos ilegíveis:', len(erros), erros[:3])
-    novo = {}
+    novo = {}; fora = collections.Counter(); manuais = transcritas()
     for rel, subs in achados.items():
         for video in quais.get(rel, ['sem-nome/' + rel]):
+            ids = [(i, t) for i, t in tit.get(video, []) if i not in manuais]
+            if not tit.get(video):
+                fora['sem Id na VideoConfig (outro player)'] += 1; continue
+            if not ids:
+                fora['já com legenda transcrita (textos/legendas)'] += 1; continue
             chave = PREFIXO + video
-            cont = {'_nome': tit.get(video, os.path.basename(video))}
+            cont = {'_nome': ids[0][1], '_ids': ' '.join(i for i, _ in ids)}
             for i, (ini, fim, txt) in enumerate(subs):
                 cont[str(i)] = {'_tempo': f'{ini:.2f}-{fim:.2f}', 'Text': [txt, None]}
             novo[chave] = cont
@@ -142,10 +155,10 @@ def main():
             v['Text'][1] = pt.get(v['Text'][0])
             cont['falas'] += 1; cont['já traduzidas' if v['Text'][1] is not None else 'pendentes'] += 1
     cont['vídeos com legenda'] = len(novo); cont['vídeos que saíram'] = len(set(antigo) - set(novo))
-    print(dict(cont))
+    print(dict(cont), '| vídeos de fora:', dict(fora))
     if not gravar:
         print('Diagnóstico concluído (use --gravar).'); return
-    ordem = lambda kv: (kv[1].get('_nome', ''), kv[0])
+    ordem = lambda kv: (int(kv[1]['_ids'].split()[0]), kv[0])
     T.gravar(caminho, dict(sorted(novo.items(), key=ordem)))
     print('gravado:', os.path.relpath(caminho, T.RAIZ))
 

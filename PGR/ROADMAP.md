@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**87,1% traduzido**: 788.719 de 906.006 textos (117.287 pendentes). Arquivos: 1213 de 1309 completos; faltam 96 (58 🔄 parciais e 38 ⬜ não iniciados).
+**87,1% traduzido**: 788.719 de 905.327 textos (116.608 pendentes). Arquivos: 1213 de 1309 completos; faltam 96 (58 🔄 parciais e 38 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -53,7 +53,7 @@ Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arq
 | modos | 27,1% | 24.102 / 88.894 | 64.792 | 0 / 41 / 35 | 76 |
 | personagens | 84,2% | 80.430 / 95.551 | 15.121 | 3 / 7 / 0 | 7 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
-| videos | 0,0% | 0 / 851 | 851 | 0 / 0 / 1 | 1 |
+| videos | 0,0% | 0 / 172 | 172 | 0 / 0 / 1 | 1 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -267,9 +267,9 @@ Para cada vídeo com fala: gravar `textos/legendas/<Id>.tsv`, pôr no `traducao/
 
 Antes de transcrever um vídeo, veja se ele já está em `textos/videos/legendas.json` (etapa 11.2): ali o jogo já traz a fala em inglês com os tempos.
 
-## 11. Cenas no formato novo e legendas gravadas nos vídeos (7.0.0) — 🔄 só extraídas, [muito alto]
+## 11. Cenas no formato novo e legendas gravadas nos vídeos (7.0.0) — 🔄 prontas para traduzir, [alto]
 
-A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e parte dos vídeos traz a legenda gravada no próprio `.usm`. As duas coisas já estão em `textos/` com PT `null` (dezembro de 2026), mas **o `aplicar.py` ainda não grava nenhuma delas no jogo**. Formatos em "Como o jogo guarda os textos" no `AGENTS.md`.
+A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e parte dos vídeos traz a legenda gravada no próprio `.usm`. As duas já estão em `textos/` com PT `null` e o `aplicar.py` grava as duas (dezembro de 2026): agora é só traduzir e testar no jogo. Formatos em "Como o jogo guarda os textos" no `AGENTS.md`.
 
 ### 11.1 Cenas no formato novo (`client/movie/drama/datas/`)
 
@@ -277,18 +277,19 @@ A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e p
 
 45 cenas, 10.989 textos: o capítulo 45 da história principal (`historia/01 Historia principal/046 45. Let There Be Tomorrow.json`, 31 cenas), o evento `historia/12 Eventos festivos/036 The Sword Within.json` (7 cenas) e 7 cenas sem capítulo no jogo (`historia/Sem capitulo/hg.json` e `zx.json`). As pendências de `historia/` são todas destas cenas.
 
-1. ⬜ Gravação no jogo: remontar a lista de textos da cena em `aplicar.py` e conferir no jogo se a parte binária aponta para os textos pela posição (e não pela posição em bytes). Sem isso, traduzir não muda nada no jogo. **[médio]**
+1. ✅ Gravação no jogo: o `aplicar.py` reescreve a lista de textos da cena (`textos.gravar_drama`); a parte binária aponta para os textos pela posição na lista e fica intacta. Falta só o teste no jogo com o primeiro lote traduzido. **[pouco]**
 2. ⬜ Quem fala: decifrar na parte binária qual texto é o nome de quem fala em cada fala, para preencher `_quem` (gênero e concordância). Até lá, use o contexto da cena (`lotes.py ver`). **[médio]**
 3. ⬜ Traduzir por lotes (`lotes.py novo <qtd> "historia/01 Historia principal/046"` etc.). A lista tem a mesma fala mais de uma vez (texto simples e com rich text): traduza as duas igual. **[alto]**
 
 ### 11.2 Legendas gravadas nos vídeos (`textos/videos/`)
 
-<!-- etapa: videos/ -->**Progresso:** 0,0% (0 de 851 textos); 851 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+<!-- etapa: videos/ -->**Progresso:** 0,0% (0 de 172 textos); 172 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
 
-Extraídas por `legendas_video.py` (blocos `@SBT` dos `.usm`, trilha em inglês), uma linha por fala, com os tempos.
+Extraídas por `legendas_video.py` (blocos `@SBT` dos `.usm`, trilha em inglês), uma linha por fala, com os tempos: 172 falas de 46 vídeos. Ficaram de fora os 76 vídeos que já têm legenda transcrita em `textos/legendas/` e os 9 do mundo aberto, tocados por outro player (`xuibigworldpreviewvideo`) que não lê nossas legendas.
 
-1. ⬜ Mostrar no jogo: gerar, no `aplicar.py`, um TSV de `PGR-PTBR/Legendas/` por `Id` da `VideoConfig` com o PT e os tempos, e conferir se ele cobre a legenda original do vídeo (ou se é preciso desligá-la no `xuivideoplayer`). Vídeos sem `Id` na `VideoConfig` (tocados por outras telas) ficam para depois. **[médio]**
-2. ⬜ Traduzir por lotes (`lotes.py novo <qtd> videos/`). **[médio]**
+1. ✅ Mostrar no jogo: o `aplicar.py` gera um `PGR-PTBR/Legendas/<Id>.tsv` por vídeo com alguma fala traduzida, e o nosso script do player esconde a legenda do vídeo enquanto mostra a nossa (isso também tira o inglês que aparecia junto nos 76 vídeos transcritos). Falta o teste no jogo. **[pouco]**
+2. ⬜ Traduzir por lotes (`lotes.py novo <qtd> videos/`). **[pouco]**
+3. ⬜ Vídeos do mundo aberto: estudar o player `xuibigworldpreviewvideo` para mostrar legendas nele. **[médio]**
 
 ---
 
@@ -2698,115 +2699,34 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## videos
 
-0,0% traduzido · 851 pendentes · 1 arquivo(s) faltando (0 🔄, 1 ⬜) e 0 ✅ completo(s).
+0,0% traduzido · 172 pendentes · 1 arquivo(s) faltando (0 🔄, 1 ⬜) e 0 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| ⬜ | `videos/legendas.json` | 0,0% | 851 | 851 |
+| ⬜ | `videos/legendas.json` | 0,0% | 172 | 172 |
 
-<details><summary><code>videos/legendas.json</code>: 131 tabela(s) com pendências</summary>
+<details><summary><code>videos/legendas.json</code>: 46 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | ⬜ | `Movie50010.usm` | 0,0% | 32 | 32 |
-| ⬜ | `Movie10187.usm` | 0,0% | 27 | 27 |
-| ⬜ | `Movie10079.usm` | 0,0% | 26 | 26 |
-| ⬜ | `Movie50002.usm` | 0,0% | 25 | 25 |
-| ⬜ | `Movie10206.usm` | 0,0% | 24 | 24 |
-| ⬜ | `Movie50006.usm` | 0,0% | 23 | 23 |
 | ⬜ | `Movie50011.usm` | 0,0% | 22 | 22 |
-| ⬜ | `Movie50001.usm` | 0,0% | 19 | 19 |
-| ⬜ | `Movie50007.usm` | 0,0% | 19 | 19 |
-| ⬜ | `Movie10084.usm` | 0,0% | 18 | 18 |
-| ⬜ | `Movie50008.usm` | 0,0% | 18 | 18 |
-| ⬜ | `Movie10194.usm` | 0,0% | 17 | 17 |
-| ⬜ | `Movie100210.usm` | 0,0% | 16 | 16 |
-| ⬜ | `Movie100213.usm` | 0,0% | 16 | 16 |
 | ⬜ | `Movie10235.usm` | 0,0% | 16 | 16 |
 | ⬜ | `Movie10236.usm` | 0,0% | 16 | 16 |
-| ⬜ | `Movie50009.usm` | 0,0% | 16 | 16 |
-| ⬜ | `Movie10138.usm` | 0,0% | 15 | 15 |
 | ⬜ | `Movie10117.usm` | 0,0% | 14 | 14 |
-| ⬜ | `Movie10178.usm` | 0,0% | 14 | 14 |
-| ⬜ | `Movie10203.usm` | 0,0% | 13 | 13 |
-| ⬜ | `Movie10183.usm` | 0,0% | 12 | 12 |
-| ⬜ | `Movie10215.usm` | 0,0% | 12 | 12 |
-| ⬜ | `Movie10091.usm` | 0,0% | 11 | 11 |
-| ⬜ | `Movie10131.usm` | 0,0% | 11 | 11 |
-| ⬜ | `Movie10164.usm` | 0,0% | 11 | 11 |
-| ⬜ | `Movie10205.usm` | 0,0% | 11 | 11 |
-| ⬜ | `Movie20006.usm` | 0,0% | 11 | 11 |
 | ⬜ | `Movie10128.usm` | 0,0% | 10 | 10 |
-| ⬜ | `Movie10121.usm` | 0,0% | 9 | 9 |
-| ⬜ | `Movie10143.usm` | 0,0% | 9 | 9 |
-| ⬜ | `Movie10163.usm` | 0,0% | 9 | 9 |
-| ⬜ | `Movie10217.usm` | 0,0% | 9 | 9 |
-| ⬜ | `Movie50003.usm` | 0,0% | 9 | 9 |
-| ⬜ | `Movie10107.usm` | 0,0% | 8 | 8 |
-| ⬜ | `Movie10161.usm` | 0,0% | 8 | 8 |
-| ⬜ | `Movie10202.usm` | 0,0% | 8 | 8 |
-| ⬜ | `Movie10213.usm` | 0,0% | 8 | 8 |
 | ⬜ | `Movie10239.usm` | 0,0% | 8 | 8 |
-| ⬜ | `Movie100201.usm` | 0,0% | 7 | 7 |
-| ⬜ | `Movie100202.usm` | 0,0% | 7 | 7 |
-| ⬜ | `Movie100204.usm` | 0,0% | 7 | 7 |
-| ⬜ | `Movie100209.usm` | 0,0% | 7 | 7 |
-| ⬜ | `Movie10021.usm` | 0,0% | 7 | 7 |
-| ⬜ | `Movie10129.usm` | 0,0% | 7 | 7 |
 | ⬜ | `Movie10234.usm` | 0,0% | 7 | 7 |
-| ⬜ | `Movie10003.usm` | 0,0% | 6 | 6 |
-| ⬜ | `Movie10134.usm` | 0,0% | 6 | 6 |
-| ⬜ | `Movie1016301.usm` | 0,0% | 6 | 6 |
-| ⬜ | `Movie10166.usm` | 0,0% | 6 | 6 |
-| ⬜ | `Movie10172.usm` | 0,0% | 6 | 6 |
-| ⬜ | `Movie10189.usm` | 0,0% | 6 | 6 |
-| ⬜ | `Movie10210.usm` | 0,0% | 6 | 6 |
-| ⬜ | `Movie10212.usm` | 0,0% | 6 | 6 |
-| ⬜ | `Movie100001.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie100002.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10074.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10106.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10112.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10156.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10162.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10173.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10180.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10214.usm` | 0,0% | 5 | 5 |
-| ⬜ | `Movie10017.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10114.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10116.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10120.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10130.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10133.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10144.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10179.usm` | 0,0% | 4 | 4 |
-| ⬜ | `Movie10193.usm` | 0,0% | 4 | 4 |
 | ⬜ | `Movie10238.usm` | 0,0% | 4 | 4 |
 | ⬜ | `Movie10240.usm` | 0,0% | 4 | 4 |
 | ⬜ | `Movie10085.usm` | 0,0% | 3 | 3 |
-| ⬜ | `Movie10137.usm` | 0,0% | 3 | 3 |
-| ⬜ | `Movie10174.usm` | 0,0% | 3 | 3 |
-| ⬜ | `Movie10181.usm` | 0,0% | 3 | 3 |
-| ⬜ | `Movie10192.usm` | 0,0% | 3 | 3 |
-| ⬜ | `Movie10207.usm` | 0,0% | 3 | 3 |
-| ⬜ | `Movie10208.usm` | 0,0% | 3 | 3 |
-| ⬜ | `Movie20007.usm` | 0,0% | 3 | 3 |
-| ⬜ | `Movie10078.usm` | 0,0% | 2 | 2 |
-| ⬜ | `Movie10115.usm` | 0,0% | 2 | 2 |
-| ⬜ | `Movie10123.usm` | 0,0% | 2 | 2 |
-| ⬜ | `Movie10152.usm` | 0,0% | 2 | 2 |
-| ⬜ | `Movie10204.usm` | 0,0% | 2 | 2 |
-| ⬜ | `Movie10211.usm` | 0,0% | 2 | 2 |
-| ⬜ | `Movie10216.usm` | 0,0% | 2 | 2 |
 | ⬜ | `Movie10233.usm` | 0,0% | 2 | 2 |
-| ⬜ | `Movie100003.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10018.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10020.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10056.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10071.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10072.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10075.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10077.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10080.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10081.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10082.usm` | 0,0% | 1 | 1 |
@@ -2814,7 +2734,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `Movie10087.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10088.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10089.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10090.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10105.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10118.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10119.usm` | 0,0% | 1 | 1 |
@@ -2824,7 +2743,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `Movie10136.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10141.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10147.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10148.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10149.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10150.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10154.usm` | 0,0% | 1 | 1 |
@@ -2834,8 +2752,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `Movie10171.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10175.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10176.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10182.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10185.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10237.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10243.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10244.usm` | 0,0% | 1 | 1 |

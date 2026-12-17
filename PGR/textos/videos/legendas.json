@@ -1,225 +1,84 @@
 {
-  "video:External/VideoPC/Movie10003.usm": {
-    "_nome": "10003 Final Battle",
-    "0": {"_tempo": "27.47-28.07", "Text": ["It's okay.", null]},
-    "1": {"_tempo": "28.90-30.57", "Text": ["I won't be gone because of this.", null]},
-    "2": {"_tempo": "31.87-33.10", "Text": ["Because—everyone remembers.", null]},
-    "3": {"_tempo": "34.50-35.33", "Text": ["You, remember.", null]},
-    "4": {"_tempo": "55.13-57.60", "Text": ["Let us win this battle together", null]},
-    "5": {"_tempo": "58.47-59.90", "Text": ["Commandant", null]}
-  },
   "video:External/VideoPC/Movie10018.usm": {
-    "_nome": "10018 Refugee Luna in 520 version",
+    "_nome": "Refugee Luna in 520 version",
+    "_ids": "10018",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10017.usm": {
-    "_nome": "10019 Ending CG of 520 version",
-    "0": {"_tempo": "8.50-12.13", "Text": ["\"Don't go too far... I'll be worried...\"", null]},
-    "1": {"_tempo": "16.03-18.97", "Text": ["\"...Take my hand.\"", null]},
-    "2": {"_tempo": "19.23-20.93", "Text": ["\"Okay!\"", null]},
-    "3": {"_tempo": "57.93-61.97", "Text": ["...Thanks.", null]}
   },
   "video:External/VideoPC/Movie10020.usm": {
-    "_nome": "10022 Summer Event Vera Banner",
+    "_nome": "Summer Event Vera Banner",
+    "_ids": "10022",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10021.usm": {
-    "_nome": "10026 Double Seventh Mid-Autumn Festival version hidden ending",
-    "0": {"_tempo": "25.43-29.03", "Text": ["What a sad, pathetic little world.", null]},
-    "1": {"_tempo": "30.07-34.03", "Text": ["Set it aflame, and let it rise from the ashes...", null]},
-    "2": {"_tempo": "34.87-37.27", "Text": ["Is that something you would want?", null]},
-    "3": {"_tempo": "40.07-42.53", "Text": ["Oh, what was I expecting?", null]},
-    "4": {"_tempo": "44.47-45.77", "Text": ["Well, then,", null]},
-    "5": {"_tempo": "46.03-47.53", "Text": ["Out of the shadow,", null]},
-    "6": {"_tempo": "48.53-50.40", "Text": ["and into the light.", null]}
-  },
   "video:External/VideoPC/Movie10056.usm": {
-    "_nome": "10056 Noan Update Animated Cutscene",
+    "_nome": "Noan Update Animated Cutscene",
+    "_ids": "10056",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10071.usm": {
-    "_nome": "10071 Lee: Hyperreal_Story_Lee Calculation & Navigation",
+    "_nome": "Lee: Hyperreal_Story_Lee Calculation & Navigation",
+    "_ids": "10071",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10072.usm": {
-    "_nome": "10072 3rd Year Anniversary S Ayla Version_Story Cutscene",
+    "_nome": "3rd Year Anniversary S Ayla Version_Story Cutscene",
+    "_ids": "10072",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10074.usm": {
-    "_nome": "10074 Lucia: Crimson Weave Version_Boss Phase Change",
-    "0": {"_tempo": "4.70-6.88", "Text": ["The disparity is evident...", null]},
-    "1": {"_tempo": "7.70-8.67", "Text": ["Impressive…", null]},
-    "2": {"_tempo": "12.03-14.17", "Text": ["This is what I've always...", null]},
-    "3": {"_tempo": "18.08-19.17", "Text": ["It's not over yet.", null]},
-    "4": {"_tempo": "20.15-22.65", "Text": ["Keep raising the stakes!", null]}
   },
   "video:External/VideoPC/Movie10075.usm": {
-    "_nome": "10075 Lucia: Crimson Weave Version_Execution of Boss",
+    "_nome": "Lucia: Crimson Weave Version_Execution of Boss",
+    "_ids": "10075",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10077.usm": {
-    "_nome": "10077 A Hanying Version_Boss Deployed",
-    "0": {"_tempo": "12.13-14.82", "Text": ["Come out, rat!", null]}
-  },
-  "video:External/VideoPC/Movie10078.usm": {
-    "_nome": "10078 A Hanying Version_Boss Phase Change",
-    "0": {"_tempo": "12.00-13.67", "Text": ["Today... ", null]},
-    "1": {"_tempo": "14.02-16.77", "Text": ["is your death day!", null]}
-  },
-  "video:External/VideoPC/Movie10079.usm": {
-    "_nome": "10079 A Hanying Version_Text Story Cutscene_Give Pulao the U Disk",
-    "0": {"_tempo": "2.47-3.53", "Text": ["...Hanying", null]},
-    "1": {"_tempo": "4.93-6.03", "Text": ["Look!", null]},
-    "2": {"_tempo": "11.33-12.53", "Text": ["From here,", null]},
-    "3": {"_tempo": "12.57-14.70", "Text": ["I think I can see the Nighter.", null]},
-    "4": {"_tempo": "15.80-17.80", "Text": ["I wonder if the shrimp dumplings there... ", null]},
-    "5": {"_tempo": "17.80-19.63", "Text": ["still taste as good as before.", null]},
-    "6": {"_tempo": "27.13-28.13", "Text": ["Yoyo,", null]},
-    "7": {"_tempo": "28.57-29.87", "Text": ["there's something that...", null]},
-    "8": {"_tempo": "29.87-31.57", "Text": ["I want to give you.", null]},
-    "9": {"_tempo": "33.67-35.93", "Text": ["This is your memory of the past,", null]},
-    "10": {"_tempo": "35.97-37.07", "Text": ["Kowloong,", null]},
-    "11": {"_tempo": "37.17-38.87", "Text": ["and your parents.", null]},
-    "12": {"_tempo": "40.63-42.20", "Text": ["I brought it back.", null]},
-    "13": {"_tempo": "50.53-52.13", "Text": ["Let's leave it be.", null]},
-    "14": {"_tempo": "53.57-54.47", "Text": ["Are you sure?", null]},
-    "15": {"_tempo": "54.57-55.37", "Text": ["But...", null]},
-    "16": {"_tempo": "56.67-58.33", "Text": ["Of course. I mean it.", null]},
-    "17": {"_tempo": "59.73-60.97", "Text": ["I think...", null]},
-    "18": {"_tempo": "61.47-64.03", "Text": ["I've already found what I was seeking.", null]},
-    "19": {"_tempo": "70.27-71.23", "Text": ["I see.", null]},
-    "20": {"_tempo": "71.50-72.77", "Text": ["Yoyo... ", null]},
-    "21": {"_tempo": "74.00-74.87", "Text": ["No,", null]},
-    "22": {"_tempo": "75.20-76.40", "Text": ["Pulao.", null]},
-    "23": {"_tempo": "76.67-78.77", "Text": ["Whoa, those snacks look amazing!", null]},
-    "24": {"_tempo": "81.27-82.73", "Text": ["Hanying, over here!", null]},
-    "25": {"_tempo": "83.33-84.37", "Text": ["Coming!", null]}
-  },
   "video:External/VideoPC/Movie10080.usm": {
-    "_nome": "10080 No. 21: Feral Version_Boss Deployed",
+    "_nome": "No. 21: Feral Version_Boss Deployed",
+    "_ids": "10080",
     "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10081.usm": {
-    "_nome": "10081 No. 21: Feral Version_Boss Phase Change",
+    "_nome": "No. 21: Feral Version_Boss Phase Change",
+    "_ids": "10081",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10082.usm": {
-    "_nome": "10082 No. 21: Feral Version_Text Story Cutscene",
+    "_nome": "No. 21: Feral Version_Text Story Cutscene",
+    "_ids": "10082",
     "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10084.usm": {
-    "_nome": "10084 A Noctis Version_Text Story Cutscene",
-    "0": {"_tempo": "26.07-28.53", "Text": ["You haven't changed.", null]},
-    "1": {"_tempo": "29.80-32.63", "Text": ["You still let anger blind you.", null]},
-    "2": {"_tempo": "33.80-35.87", "Text": ["Ni... gel...!", null]},
-    "3": {"_tempo": "41.03-42.27", "Text": ["You never thought that", null]},
-    "4": {"_tempo": "42.27-44.80", "Text": ["my poison could exist outside of my weapon, did you?", null]},
-    "5": {"_tempo": "46.23-49.90", "Text": ["You never doubted a word I said.", null]},
-    "6": {"_tempo": "75.70-79.50", "Text": ["Soon, your M.I.N.D. will suffer the same fate", null]},
-    "7": {"_tempo": "79.50-81.50", "Text": ["as that human's heart...", null]},
-    "8": {"_tempo": "81.50-83.40", "Text": ["Critical failure.", null]},
-    "9": {"_tempo": "93.40-95.10", "Text": ["Commandant...", null]},
-    "10": {"_tempo": "96.17-98.73", "Text": ["You must be disappointed in me...", null]},
-    "11": {"_tempo": "100.10-101.60", "Text": ["Dammit...", null]},
-    "12": {"_tempo": "108.43-112.40", "Text": ["Are you... getting angry for me?", null]},
-    "13": {"_tempo": "115.37-117.20", "Text": ["Haha...", null]},
-    "14": {"_tempo": "119.43-123.23", "Text": ["Ah... so am I.", null]},
-    "15": {"_tempo": "127.93-131.90", "Text": ["Leave the rest to me.", null]},
-    "16": {"_tempo": "140.50-145.13", "Text": ["Let the asshole know our true fury!", null]},
-    "17": {"_tempo": "145.53-147.30", "Text": ["Partner!", null]}
-  },
   "video:External/VideoPC/Movie10085.usm": {
-    "_nome": "10085 A Noctis Version_Western Town Deployment Timeline Modified Video",
+    "_nome": "A Noctis Version_Western Town Deployment Timeline Modified Video",
+    "_ids": "10085",
     "0": {"_tempo": "30.98-33.58", "Text": ["Hey. where are you going? ", null]},
     "1": {"_tempo": "35.10-41.37", "Text": ["(C'mon. loser! Haha. hit me! C'mon! Here! Huh?! Aargh!)\\nAre you picking a fight?\\n(Ha? Why are you gawking like that? You aren't afraid. are you?)\\n(Haha! C'mon. y'all! Bring it on!)\\n(How embarrassing! C'mon! Hit here!)", null]},
     "2": {"_tempo": "44.63-45.93", "Text": ["What the heck!", null]}
   },
   "video:External/VideoPC/Movie10086.usm": {
-    "_nome": "10086 Echo Version_Echo on the Operating Table",
+    "_nome": "Echo Version_Echo on the Operating Table",
+    "_ids": "10086",
     "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10087.usm": {
-    "_nome": "10087 Echo Version_Echo Jumps off the Transport Craft",
+    "_nome": "Echo Version_Echo Jumps off the Transport Craft",
+    "_ids": "10087",
     "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10088.usm": {
-    "_nome": "10088 Echo Version_Echo Kicks the Captain",
+    "_nome": "Echo Version_Echo Kicks the Captain",
+    "_ids": "10088",
     "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10089.usm": {
-    "_nome": "10089 Echo Version_Echo Dragged Away by Lee's Commandant on Screen",
+    "_nome": "Echo Version_Echo Dragged Away by Lee's Commandant on Screen",
+    "_ids": "10089",
     "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10090.usm": {
-    "_nome": "10090 Echo Version_Elite Enemy Deployment",
-    "0": {"_tempo": "8.60-9.40", "Text": ["Father!", null]}
-  },
-  "video:External/VideoPC/Movie10091.usm": {
-    "_nome": "10091 Echo Version_Echo Memory Flashback",
-    "0": {"_tempo": "0.47-2.32", "Text": ["Alisa…", null]},
-    "1": {"_tempo": "3.57-6.17", "Text": ["My perfect ingredient…", null]},
-    "2": {"_tempo": "7.00-9.38", "Text": ["Be with me…", null]},
-    "3": {"_tempo": "9.45-10.50", "Text": ["Alisa…", null]},
-    "4": {"_tempo": "11.08-11.85", "Text": ["(Father!)", null]},
-    "5": {"_tempo": "20.98-22.12", "Text": ["Father…", null]},
-    "6": {"_tempo": "24.40-26.65", "Text": ["Alisa…", null]},
-    "7": {"_tempo": "26.92-29.07", "Text": ["My child…", null]},
-    "8": {"_tempo": "29.95-33.22", "Text": ["Alisa... is the past I carry on my shoulders…", null]},
-    "9": {"_tempo": "35.00-37.00", "Text": ["But now... I'm…", null]},
-    "10": {"_tempo": "37.82-38.97", "Text": ["Echo!", null]}
-  },
   "video:External/VideoPC/Movie10105.usm": {
-    "_nome": "10105 S Watanabe Version_Boss Entering",
+    "_nome": "S Watanabe Version_Boss Entering",
+    "_ids": "10105",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10106.usm": {
-    "_nome": "10106 S Watanabe Version_Execution of Boss",
-    "0": {"_tempo": "59.32-64.33", "Text": ["When we fight for those who can't speak for themselves, we are strong.", null]},
-    "1": {"_tempo": "65.03-69.10", "Text": ["Forsaken, is it... Not a bad name.", null]},
-    "2": {"_tempo": "71.27-74.23", "Text": ["No one can be right forever.", null]},
-    "3": {"_tempo": "74.25-76.87", "Text": ["If a day comes when you think I'm wrong...", null]},
-    "4": {"_tempo": "78.45-80.70", "Text": ["Come and stop me.", null]}
-  },
-  "video:External/VideoPC/Movie10107.usm": {
-    "_nome": "10107 S Watanabe Version_Text Cutscene",
-    "0": {"_tempo": "30.30-33.85", "Text": ["Is this... the end?", null]},
-    "1": {"_tempo": "36.50-37.82", "Text": ["Watanabe.", null]},
-    "2": {"_tempo": "38.27-39.52", "Text": ["Hah, kid.", null]},
-    "3": {"_tempo": "39.52-40.77", "Text": ["Captain.", null]},
-    "4": {"_tempo": "40.88-42.20", "Text": ["Soldier.", null]},
-    "5": {"_tempo": "42.47-44.88", "Text": ["Watanabe.", null]},
-    "6": {"_tempo": "45.20-46.52", "Text": ["Watanabe.", null]},
-    "7": {"_tempo": "58.40-59.92", "Text": ["Watanabe.", null]}
-  },
-  "video:External/VideoPC/Movie10112.usm": {
-    "_nome": "10112 S Qu_Boss Entering",
-    "0": {"_tempo": "21.72-24.72", "Text": ["Crawled your way back from hell, huh?", null]},
-    "1": {"_tempo": "28.60-29.38", "Text": ["No.", null]},
-    "2": {"_tempo": "30.28-31.30", "Text": ["This place...", null]},
-    "3": {"_tempo": "31.63-33.63", "Text": ["will be where it all ends for you!", null]},
-    "4": {"_tempo": "39.50-41.18", "Text": ["This world", null]}
-  },
-  "video:External/VideoPC/Movie10114.usm": {
-    "_nome": "10114 S Qu_Boss Finisher",
-    "0": {"_tempo": "19.83-28.33", "Text": ["It's too late. This old world... shall be buried with me.", null]},
-    "1": {"_tempo": "28.90-30.48", "Text": ["That explosion...", null]},
-    "2": {"_tempo": "30.48-38.15", "Text": ["You... you are shadows of the long departed! Why can you still linger here?!", null]},
-    "3": {"_tempo": "44.62-48.13", "Text": ["This is the will of Kowloong! Scum!", null]}
-  },
-  "video:External/VideoPC/Movie10115.usm": {
-    "_nome": "10115 S Qu_Old Qu Frame to New Qu",
-    "0": {"_tempo": "46.42-49.58", "Text": ["Go, Lady Qu.", null]},
-    "1": {"_tempo": "49.58-52.42", "Text": ["Don't look back.", null]}
-  },
-  "video:External/VideoPC/Movie10116.usm": {
-    "_nome": "10116 S Qu_Chapter Start Penetrated Qu Copy",
-    "0": {"_tempo": "3.12-4.21", "Text": ["No.", null]},
-    "1": {"_tempo": "5.42-7.71", "Text": ["False monarch.", null]},
-    "2": {"_tempo": "7.83-9.92", "Text": ["This is the end", null]},
-    "3": {"_tempo": "10.04-12.21", "Text": ["for all organisms.", null]}
-  },
   "video:External/VideoPC/Movie10117.usm": {
-    "_nome": "10117 S Qu_Text Copy CG",
+    "_nome": "S Qu_Text Copy CG",
+    "_ids": "10117",
     "0": {"_tempo": "0.33-2.96", "Text": ["About to reach the self-check termination threshold.", null]},
     "1": {"_tempo": "3.00-3.75", "Text": ["Huaxu...", null]},
     "2": {"_tempo": "4.62-5.38", "Text": ["When the countdown ends...", null]},
@@ -236,47 +95,28 @@
     "13": {"_tempo": "56.17-58.79", "Text": ["I just saw... Kowloong... is in danger.", null]}
   },
   "video:External/VideoPC/Movie10118.usm": {
-    "_nome": "10118 Teddy: Decryptor_Boss Deployed",
+    "_nome": "Teddy: Decryptor_Boss Deployed",
+    "_ids": "10118",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10119.usm": {
-    "_nome": "10119 Teddy: Decryptor_Boss Phase Change",
+    "_nome": "Teddy: Decryptor_Boss Phase Change",
+    "_ids": "10119",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10120.usm": {
-    "_nome": "10120 Teddy: Decryptor_Boss Finisher",
-    "0": {"_tempo": "11.98-15.63", "Text": ["I suppose the time has not yet arrived.", null]},
-    "1": {"_tempo": "17.18-19.98", "Text": ["He still deceived me.", null]},
-    "2": {"_tempo": "21.70-26.68", "Text": ["War is bound to come with the birth of a civilization. ", null]},
-    "3": {"_tempo": "29.22-31.55", "Text": ["I will wait for a new opportunity. ", null]}
-  },
-  "video:External/VideoPC/Movie10121.usm": {
-    "_nome": "10121 Teddy: Decryptor_Text Cutscene",
-    "0": {"_tempo": "7.83-9.08", "Text": ["Commandant...", null]},
-    "1": {"_tempo": "9.77-11.80", "Text": ["You saw those data walls, right?", null]},
-    "2": {"_tempo": "14.28-16.20", "Text": ["Locked from the inside... ", null]},
-    "3": {"_tempo": "17.05-19.50", "Text": ["Could it be that person's doing?", null]},
-    "4": {"_tempo": "20.42-22.70", "Text": ["Asimov and I did some calculations.", null]},
-    "5": {"_tempo": "23.67-25.42", "Text": ["Behind this wall,", null]},
-    "6": {"_tempo": "26.43-28.53", "Text": ["there's indeed a lot of \"space.\"", null]},
-    "7": {"_tempo": "30.53-34.35", "Text": ["However... Something like this...", null]},
-    "8": {"_tempo": "35.65-38.00", "Text": ["Should it really be opened...", null]}
-  },
-  "video:External/VideoPC/Movie10123.usm": {
-    "_nome": "10123 S Luna_Stage_ Stage 1 End",
-    "0": {"_tempo": "0.00-4.75", "Text": ["The ending... that you desire shall be yours.", null]},
-    "1": {"_tempo": "15.08-16.95", "Text": ["...Alpha...?", null]}
-  },
   "video:External/VideoPC/Movie10125.usm": {
-    "_nome": "10125 S Luna_Stage_Boss Phase Change",
+    "_nome": "S Luna_Stage_Boss Phase Change",
+    "_ids": "10125",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10127.usm": {
-    "_nome": "10127 S Luna_Text Cutscene",
+    "_nome": "S Luna_Text Cutscene",
+    "_ids": "10127",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10128.usm": {
-    "_nome": "10128 S Luna_Text Cutscene (PV Cut)",
+    "_nome": "S Luna_Text Cutscene (PV Cut)",
+    "_ids": "10128",
     "0": {"_tempo": "0.28-1.75", "Text": ["We're still disconnected.", null]},
     "1": {"_tempo": "1.93-3.53", "Text": ["What's taking Babylonia so long...", null]},
     "2": {"_tempo": "3.77-4.58", "Text": ["Wait,", null]},
@@ -288,550 +128,80 @@
     "8": {"_tempo": "15.18-16.37", "Text": ["That direction...", null]},
     "9": {"_tempo": "17.02-18.58", "Text": ["It's the Inver-Hetero Tower!", null]}
   },
-  "video:External/VideoPC/Movie10129.usm": {
-    "_nome": "10129 A Bridget_Boss Entering",
-    "0": {"_tempo": "9.90-11.97", "Text": ["Do you really believe", null]},
-    "1": {"_tempo": "11.97-14.83", "Text": ["that the vaunted progress of our times", null]},
-    "2": {"_tempo": "14.83-20.12", "Text": ["can help humanity overcome its innate shortsightedness and greed?", null]},
-    "3": {"_tempo": "27.82-31.65", "Text": ["Because there are always people as foolish as you", null]},
-    "4": {"_tempo": "31.65-34.80", "Text": ["that the same tragedy keeps occurring.", null]},
-    "5": {"_tempo": "35.08-36.45", "Text": ["You", null]},
-    "6": {"_tempo": "36.93-39.97", "Text": ["can't change anything!", null]}
-  },
-  "video:External/VideoPC/Movie10130.usm": {
-    "_nome": "10130 A Bridget_Boss Phase Change",
-    "0": {"_tempo": "3.78-6.92", "Text": ["Beyond my expectations...", null]},
-    "1": {"_tempo": "7.35-9.80", "Text": ["But still far from enough.", null]},
-    "2": {"_tempo": "11.32-13.28", "Text": ["Such feeble strength...", null]},
-    "3": {"_tempo": "13.57-15.82", "Text": ["How can it break the shackles!", null]}
-  },
-  "video:External/VideoPC/Movie10131.usm": {
-    "_nome": "10131 A Bridget_Execution of Boss",
-    "0": {"_tempo": "7.77-10.25", "Text": ["You did well...", null]},
-    "1": {"_tempo": "11.95-14.57", "Text": ["You have already proven...", null]},
-    "2": {"_tempo": "14.90-17.95", "Text": ["Your resolution surpasses mine...", null]},
-    "3": {"_tempo": "18.83-21.73", "Text": ["Go take what you desire.", null]},
-    "4": {"_tempo": "22.35-24.48", "Text": ["Don't look back...", null]},
-    "5": {"_tempo": "24.80-26.62", "Text": ["And don't...", null]},
-    "6": {"_tempo": "27.08-29.77", "Text": ["Show your mercy...", null]},
-    "7": {"_tempo": "30.22-33.35", "Text": ["Taking up the burden of their duty", null]},
-    "8": {"_tempo": "33.35-37.63", "Text": ["is the right of the living's glory.", null]},
-    "9": {"_tempo": "39.42-43.70", "Text": ["Let us in the final moments", null]},
-    "10": {"_tempo": "44.30-48.58", "Text": ["witness your advance.", null]}
-  },
-  "video:External/VideoPC/Movie10133.usm": {
-    "_nome": "10133 S Hanying_Stage 1CG Hanying Hidden in Tree",
-    "0": {"_tempo": "0.00-1.85", "Text": ["Hetero-Creatures?", null]},
-    "1": {"_tempo": "2.47-4.70", "Text": ["Where… am I…", null]},
-    "2": {"_tempo": "6.10-7.95", "Text": ["Have they noticed me…?", null]},
-    "3": {"_tempo": "16.72-19.40", "Text": ["It seems… I'll have to do it the hard way.", null]}
-  },
-  "video:External/VideoPC/Movie10134.usm": {
-    "_nome": "10134 S Hanying_Stage 1CG Hanying Surrounded",
-    "0": {"_tempo": "4.35-5.58", "Text": ["Halt! Who is it?", null]},
-    "1": {"_tempo": "6.20-7.62", "Text": ["It's okay! ", null]},
-    "2": {"_tempo": "7.93-9.28", "Text": ["I'm... friendly.", null]},
-    "3": {"_tempo": "9.90-10.88", "Text": ["Lower your weapons!", null]},
-    "4": {"_tempo": "13.03-14.25", "Text": ["I think she's from Kowloong.", null]},
-    "5": {"_tempo": "18.10-20.17", "Text": ["Let's head back to the camp for now.", null]}
-  },
   "video:External/VideoPC/Movie10135.usm": {
-    "_nome": "10135 S Hanying_Stage 4CG Fake Lee's Attack",
+    "_nome": "S Hanying_Stage 4CG Fake Lee's Attack",
+    "_ids": "10135",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10136.usm": {
-    "_nome": "10136 S Hanying_Stage 5CG Elevator Skirmish",
+    "_nome": "S Hanying_Stage 5CG Elevator Skirmish",
+    "_ids": "10136",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10137.usm": {
-    "_nome": "10137 S Hanying_Boss Entering CG",
-    "0": {"_tempo": "1.87-3.80", "Text": ["I will not allow anyone...", null]},
-    "1": {"_tempo": "4.88-7.15", "Text": ["to stop me from achieving this goal. ", null]},
-    "2": {"_tempo": "11.60-13.38", "Text": ["Not even my kin.", null]}
-  },
-  "video:External/VideoPC/Movie10138.usm": {
-    "_nome": "10138 S Hanying_Story CG",
-    "0": {"_tempo": "0.00-3.40", "Text": ["I will find the rest of the Emperor's shards...", null]},
-    "1": {"_tempo": "3.40-5.15", "Text": ["And kill him. ", null]},
-    "2": {"_tempo": "5.52-7.82", "Text": ["Is it because of Aleksei?  ", null]},
-    "3": {"_tempo": "8.50-9.65", "Text": ["No.", null]},
-    "4": {"_tempo": "9.77-13.40", "Text": ["It's because the Emperor murdered our own.", null]},
-    "5": {"_tempo": "15.18-16.85", "Text": ["The next time we meet...", null]},
-    "6": {"_tempo": "16.85-19.08", "Text": ["Maybe we'll still be enemies... ", null]},
-    "7": {"_tempo": "19.23-21.03", "Text": ["But as kin...", null]},
-    "8": {"_tempo": "21.03-23.27", "Text": ["Allow me to offer you one last advice.", null]},
-    "9": {"_tempo": "23.77-25.78", "Text": ["Humans and mechanoids...", null]},
-    "10": {"_tempo": "27.12-30.43", "Text": ["Cannot coexist in the same world.", null]},
-    "11": {"_tempo": "34.37-36.30", "Text": ["But...", null]},
-    "12": {"_tempo": "36.30-38.85", "Text": ["We'll always find the path to that future.", null]},
-    "13": {"_tempo": "40.42-42.02", "Text": ["Isn't that right... ", null]},
-    "14": {"_tempo": "42.02-43.85", "Text": ["Commandant?", null]}
   },
   "video:External/VideoPC/Movie10141.usm": {
-    "_nome": "10141 S万事_BOSS入场",
+    "_nome": "S万事_BOSS入场",
+    "_ids": "10141",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10143.usm": {
-    "_nome": "10143 S万事_文案过场",
-    "0": {"_tempo": "2.58-4.10", "Text": ["So it's here...", null]},
-    "1": {"_tempo": "6.65-7.88", "Text": ["So many of them...", null]},
-    "2": {"_tempo": "8.68-10.00", "Text": ["Walked past me...", null]},
-    "3": {"_tempo": "10.83-12.43", "Text": ["Right here...", null]},
-    "4": {"_tempo": "13.58-15.87", "Text": ["And never came back...", null]},
-    "5": {"_tempo": "29.13-30.52", "Text": ["But this time...", null]},
-    "6": {"_tempo": "31.60-34.37", "Text": ["I'm not going to let you pass by me too.", null]},
-    "7": {"_tempo": "36.62-38.17", "Text": ["I have to go back.", null]},
-    "8": {"_tempo": "42.98-45.78", "Text": ["Connect with me, Commandant.", null]}
-  },
-  "video:External/VideoPC/Movie10144.usm": {
-    "_nome": "10144 S Fire Lucia_TL Shining",
-    "0": {"_tempo": "2.07-3.67", "Text": ["She's here!", null]},
-    "1": {"_tempo": "3.70-4.87", "Text": ["You go first!", null]},
-    "2": {"_tempo": "9.93-11.70", "Text": ["Commandant?!", null]},
-    "3": {"_tempo": "15.48-17.10", "Text": ["Chaos?", null]}
   },
   "video:External/VideoPC/Movie10147.usm": {
-    "_nome": "10147 S Fire Lucia_TL",
+    "_nome": "S Fire Lucia_TL",
+    "_ids": "10147",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10148.usm": {
-    "_nome": "10148 S Fire Lucia_Boss Entering",
-    "0": {"_tempo": "25.27-27.73", "Text": ["Let's get started, then.", null]}
-  },
   "video:External/VideoPC/Movie10149.usm": {
-    "_nome": "10149 S Fire Lucia_Phase Change 1: Pursuit Across Dimensions",
+    "_nome": "S Fire Lucia_Phase Change 1: Pursuit Across Dimensions",
+    "_ids": "10149",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10150.usm": {
-    "_nome": "10150 S Fire Lucia_Phase Change 2: Out of the Rift",
+    "_nome": "S Fire Lucia_Phase Change 2: Out of the Rift",
+    "_ids": "10150",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10152.usm": {
-    "_nome": "10152 S Fire Lucia_Text Cutscene",
-    "0": {"_tempo": "21.87-24.97", "Text": ["The borders... are gone?", null]},
-    "1": {"_tempo": "53.27-54.53", "Text": ["Commandant! ", null]}
   },
   "video:External/VideoPC/Movie10154.usm": {
-    "_nome": "10154 A Yata_Boss Entering",
+    "_nome": "A Yata_Boss Entering",
+    "_ids": "10154",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10156.usm": {
-    "_nome": "10156 A Yata_Music Box Falling on the Ground: Breakup",
-    "0": {"_tempo": "6.07-8.13", "Text": ["Why?", null]},
-    "1": {"_tempo": "17.07-19.97", "Text": ["Why are you ditching me again...", null]},
-    "2": {"_tempo": "20.93-22.83", "Text": ["like you did before?", null]},
-    "3": {"_tempo": "25.07-26.77", "Text": ["Yuka...", null]},
-    "4": {"_tempo": "27.63-32.23", "Text": ["It's time we woke up.", null]}
-  },
   "video:External/VideoPC/Movie10158.usm": {
-    "_nome": "10158 S Nanami TL_Luna Snow Walk",
+    "_nome": "S Nanami TL_Luna Snow Walk",
+    "_ids": "10158",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10160.usm": {
-    "_nome": "10160 S Nanami TL_Multiple Nanami Convergence",
+    "_nome": "S Nanami TL_Multiple Nanami Convergence",
+    "_ids": "10160",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10161.usm": {
-    "_nome": "10161 S Nanami_Boss Entering",
-    "0": {"_tempo": "0.00-2.23", "Text": ["Before each fairytale ends,", null]},
-    "1": {"_tempo": "2.27-6.73", "Text": ["adventures always come with challenges.", null]},
-    "2": {"_tempo": "6.73-8.87", "Text": ["And now, behold...", null]},
-    "3": {"_tempo": "8.90-11.77", "Text": ["Power's ultimate form—", null]},
-    "4": {"_tempo": "11.80-15.17", "Text": ["Falling Star: Powered!", null]},
-    "5": {"_tempo": "16.60-21.13", "Text": ["I completely understand why you made that decision.", null]},
-    "6": {"_tempo": "21.17-24.23", "Text": ["And I want to honor it with all my respect!", null]},
-    "7": {"_tempo": "24.27-27.17", "Text": ["Powered, get ready!", null]}
-  },
-  "video:External/VideoPC/Movie10162.usm": {
-    "_nome": "10162 S Nanami_Boss Phase Change",
-    "0": {"_tempo": "4.80-6.43", "Text": ["Powered", null]},
-    "1": {"_tempo": "6.43-8.53", "Text": ["Drill Form!", null]},
-    "2": {"_tempo": "10.60-12.80", "Text": ["Rawr!", null]},
-    "3": {"_tempo": "16.30-18.87", "Text": ["Dragon Powered, charge—", null]},
-    "4": {"_tempo": "19.50-22.70", "Text": ["Powered Breath!", null]}
-  },
-  "video:External/VideoPC/Movie10163.usm": {
-    "_nome": "10163 S Nanami_Boss Finisher (Perfect)",
-    "0": {"_tempo": "0.47-2.70", "Text": ["Hyah—!", null]},
-    "1": {"_tempo": "10.93-14.83", "Text": ["Oops, looks like I lost.", null]},
-    "2": {"_tempo": "15.83-17.73", "Text": ["Keep your chin up,", null]},
-    "3": {"_tempo": "17.73-18.83", "Text": ["Powered.", null]},
-    "4": {"_tempo": "18.83-20.73", "Text": ["We did our best.", null]},
-    "5": {"_tempo": "20.73-23.50", "Text": ["Now that you've cleared this stage,", null]},
-    "6": {"_tempo": "23.50-24.90", "Text": ["Please go ahead", null]},
-    "7": {"_tempo": "24.90-27.13", "Text": ["and continue your adventure!", null]},
-    "8": {"_tempo": "28.67-33.27", "Text": ["Make sure you go to the best future, will ya?", null]}
-  },
-  "video:External/VideoPC/Movie1016301.usm": {
-    "_nome": "1016301 S Nanami_Boss Finisher (Not Perfect)",
-    "0": {"_tempo": "0.47-2.70", "Text": ["Hyah—!", null]},
-    "1": {"_tempo": "10.93-14.77", "Text": ["Well, I guess that's it.", null]},
-    "2": {"_tempo": "15.63-18.83", "Text": ["You've shown me your resolve and determination.", null]},
-    "3": {"_tempo": "18.83-23.10", "Text": ["Even the big boss of the stage deserves a break now and then!", null]},
-    "4": {"_tempo": "25.03-28.70", "Text": ["Save your strength and keep on moving forward!", null]},
-    "5": {"_tempo": "28.80-32.53", "Text": ["Make sure you go to the best future, will ya?", null]}
-  },
-  "video:External/VideoPC/Movie10164.usm": {
-    "_nome": "10164 S Nanami_Text Cutscene",
-    "0": {"_tempo": "8.13-9.67", "Text": ["Commandant!", null]},
-    "1": {"_tempo": "17.13-18.30", "Text": ["Commandant... ", null]},
-    "2": {"_tempo": "18.60-22.90", "Text": ["I can't go back... to Earth just yet.", null]},
-    "3": {"_tempo": "24.80-27.50", "Text": ["There's a quote, from this famous Golden Age movie...", null]},
-    "4": {"_tempo": "28.07-31.90", "Text": ["Only love can transcend time, space, gravity, ", null]},
-    "5": {"_tempo": "31.90-34.13", "Text": ["and even the light cone.", null]},
-    "6": {"_tempo": "34.17-37.37", "Text": ["We make the two ends of one bridge.", null]},
-    "7": {"_tempo": "37.73-41.27", "Text": ["That's how we can grab hold of that \"future\".", null]},
-    "8": {"_tempo": "41.80-43.53", "Text": ["Look up! Look up!", null]},
-    "9": {"_tempo": "49.00-49.97", "Text": ["You see?", null]},
-    "10": {"_tempo": "50.20-52.90", "Text": ["It's bound to fall into our grasp!", null]}
-  },
-  "video:External/VideoPC/Movie10166.usm": {
-    "_nome": "10166 The Merciful One_Von & Chaos",
-    "0": {"_tempo": "0.13-2.43", "Text": ["City of an Alien Civilization...", null]},
-    "1": {"_tempo": "2.43-4.43", "Text": ["Quite an unexpected discovery...", null]},
-    "2": {"_tempo": "11.17-11.97", "Text": ["Wait...", null]},
-    "3": {"_tempo": "12.43-13.67", "Text": ["The world is turning... ", null]},
-    "4": {"_tempo": "23.90-26.60", "Text": ["It seems the owner of this space doesn't welcome us.", null]},
-    "5": {"_tempo": "26.60-28.07", "Text": ["Let's leave as soon as possible.", null]}
-  },
   "video:External/VideoPC/Movie10169.usm": {
-    "_nome": "10169 The Merciful One_Boss Entering",
+    "_nome": "The Merciful One_Boss Entering",
+    "_ids": "10169",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10171.usm": {
-    "_nome": "10171 The Merciful One_Text Cutscene",
+    "_nome": "The Merciful One_Text Cutscene",
+    "_ids": "10171",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10172.usm": {
-    "_nome": "10172 Lilith_Organizing Clothes",
-    "0": {"_tempo": "1.70-4.53", "Text": ["Time really flew by...", null]},
-    "1": {"_tempo": "9.03-11.03", "Text": ["Mind your posture.", null]},
-    "2": {"_tempo": "11.03-16.07", "Text": ["This is a banquet... of life and death just so you know...", null]},
-    "3": {"_tempo": "17.83-19.80", "Text": ["That's more like it.", null]},
-    "4": {"_tempo": "20.97-22.57", "Text": ["Now...", null]},
-    "5": {"_tempo": "22.57-26.40", "Text": ["Let's go face the abyss together.", null]}
-  },
-  "video:External/VideoPC/Movie10173.usm": {
-    "_nome": "10173 Lilith_Execution of Boss",
-    "0": {"_tempo": "6.67-9.73", "Text": ["How disgusting.", null]},
-    "1": {"_tempo": "9.93-13.13", "Text": ["You're just a rotting parasite.", null]},
-    "2": {"_tempo": "14.43-17.37", "Text": ["How could I bring you... to the table?!", null]},
-    "3": {"_tempo": "29.97-31.73", "Text": ["The Filtering...", null]},
-    "4": {"_tempo": "32.03-35.57", "Text": ["...Has not... begun...", null]}
-  },
-  "video:External/VideoPC/Movie10174.usm": {
-    "_nome": "10174 Selena_TL Observing Through Window",
-    "0": {"_tempo": "0.70-3.13", "Text": ["Jonathan... and Dandelion's here too.", null]},
-    "1": {"_tempo": "4.80-6.30", "Text": ["W-what is that?!", null]},
-    "2": {"_tempo": "8.67-11.73", "Text": ["She's here! Dandelion, take Jonathan and go!", null]}
-  },
   "video:External/VideoPC/Movie10175.usm": {
-    "_nome": "10175 Selena_Boss Entering",
+    "_nome": "Selena_Boss Entering",
+    "_ids": "10175",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10176.usm": {
-    "_nome": "10176 Selena_Boss Phase Change",
+    "_nome": "Selena_Boss Phase Change",
+    "_ids": "10176",
     "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
-  "video:External/VideoPC/Movie10178.usm": {
-    "_nome": "10178 Selena_Text Cutscene",
-    "0": {"_tempo": "11.97-13.60", "Text": ["Conductor...", null]},
-    "1": {"_tempo": "13.63-15.20", "Text": ["Iris, wait.", null]},
-    "2": {"_tempo": "17.80-19.60", "Text": ["It's finally over.", null]},
-    "3": {"_tempo": "19.63-20.83", "Text": ["And now...", null]},
-    "4": {"_tempo": "20.83-22.73", "Text": ["We just need its core...", null]},
-    "5": {"_tempo": "22.83-24.60", "Text": ["And you can go home.", null]},
-    "6": {"_tempo": "26.37-29.73", "Text": ["What about you, Iris?", null]},
-    "7": {"_tempo": "33.20-36.00", "Text": ["...I, too, have somewhere I belong.", null]},
-    "8": {"_tempo": "39.40-42.03", "Text": ["It always comes back to farewells.", null]},
-    "9": {"_tempo": "45.03-47.20", "Text": ["Don't look so sad.", null]},
-    "10": {"_tempo": "48.53-51.30", "Text": ["A lot of people are waiting for you...", null]},
-    "11": {"_tempo": "51.50-53.07", "Text": ["Right? ", null]},
-    "12": {"_tempo": "56.37-58.70", "Text": ["Before we part ways again...", null]},
-    "13": {"_tempo": "59.53-62.13", "Text": ["We still have a bit of time.", null]}
-  },
-  "video:External/VideoPC/Movie10179.usm": {
-    "_nome": "10179 Jetavie_Boss Entering",
-    "0": {"_tempo": "19.57-25.13", "Text": ["Behold this grand stage I've set for you—impressive, isn't it?", null]},
-    "1": {"_tempo": "31.20-33.87", "Text": ["Are you ready?", null]},
-    "2": {"_tempo": "34.10-36.27", "Text": ["I give you...", null]},
-    "3": {"_tempo": "36.70-39.67", "Text": ["...the Gwynplaine Show!", null]}
-  },
-  "video:External/VideoPC/Movie10180.usm": {
-    "_nome": "10180 Vera: Geiravor_Stage Cutscene",
-    "0": {"_tempo": "10.47-11.30", "Text": ["No! ", null]},
-    "1": {"_tempo": "11.30-13.93", "Text": ["Hetero-Creatures have breached the transport aircraft!", null]},
-    "2": {"_tempo": "13.93-15.70", "Text": ["It's taking off again!", null]},
-    "3": {"_tempo": "15.70-17.50", "Text": ["We must shoot it down!", null]},
-    "4": {"_tempo": "17.50-19.83", "Text": ["We can't let the Hetero-Creatures leave this island!", null]}
-  },
-  "video:External/VideoPC/Movie10181.usm": {
-    "_nome": "10181 Vera: Geiravor_Boss Entering",
-    "0": {"_tempo": "13.57-18.23", "Text": ["It grieves me to witness these man-made tragedies.", null]},
-    "1": {"_tempo": "25.17-27.20", "Text": ["This grief...", null]},
-    "2": {"_tempo": "28.87-31.63", "Text": ["...shall end with me! ", null]}
-  },
-  "video:External/VideoPC/Movie10182.usm": {
-    "_nome": "10182 Vera: Geiravor_Boss Phase Change",
-    "0": {"_tempo": "18.73-20.60", "Text": ["How ridiculous!", null]}
-  },
-  "video:External/VideoPC/Movie10183.usm": {
-    "_nome": "10183 Vera: Geiravor_Text Cutscene",
-    "0": {"_tempo": "0.57-3.07", "Text": ["Another blizzard...", null]},
-    "1": {"_tempo": "3.77-6.13", "Text": ["Just like the night of the Punishing Virus outbreak.", null]},
-    "2": {"_tempo": "6.17-10.70", "Text": ["It took me a long time after that...", null]},
-    "3": {"_tempo": "11.43-13.90", "Text": ["I never stopped swallowing the pain.", null]},
-    "4": {"_tempo": "13.90-15.97", "Text": ["I never stopped embracing death.", null]},
-    "5": {"_tempo": "15.97-18.30", "Text": ["I never stopped picking up the flag.", null]},
-    "6": {"_tempo": "20.23-23.17", "Text": ["And becoming the so-called \"hero\".", null]},
-    "7": {"_tempo": "28.60-30.93", "Text": ["Pathetic, isn't it?", null]},
-    "8": {"_tempo": "32.57-35.57", "Text": ["But that's how I've chosen to live!", null]},
-    "9": {"_tempo": "36.00-38.67", "Text": ["To those that try to stop me,", null]},
-    "10": {"_tempo": "38.87-41.53", "Text": ["there's only one thing I want to say:", null]},
-    "11": {"_tempo": "44.63-50.90", "Text": ["I am NOT going gentle into that good night!", null]}
-  },
-  "video:External/VideoPC/Movie10185.usm": {
-    "_nome": "10185 DMC_Stage Vergil VS Lucia: Crimson Weave",
-    "0": {"_tempo": "13.63-16.33", "Text": ["So you're the one leading these Hetero-Creatures.", null]}
-  },
-  "video:External/VideoPC/Movie10187.usm": {
-    "_nome": "10187 Vera: Geiravor_Marketing PV Cut",
-    "0": {"_tempo": "1.83-2.77", "Text": ["I told you.", null]},
-    "1": {"_tempo": "4.73-6.97", "Text": ["Lies will always be lies.", null]},
-    "2": {"_tempo": "9.03-10.27", "Text": ["Those who are not heroes", null]},
-    "3": {"_tempo": "12.93-15.10", "Text": ["Will never become one.", null]},
-    "4": {"_tempo": "16.77-17.80", "Text": ["That is why", null]},
-    "5": {"_tempo": "18.93-20.97", "Text": ["I took your spear...", null]},
-    "6": {"_tempo": "24.50-27.07", "Text": ["I am a worthless coward,", null]},
-    "7": {"_tempo": "28.47-31.17", "Text": ["Forced with the title \"Immortal,\"", null]},
-    "8": {"_tempo": "32.57-34.90", "Text": ["From one generation to the next.", null]},
-    "9": {"_tempo": "36.17-38.27", "Text": ["Crafted valor,", null]},
-    "10": {"_tempo": "39.63-43.43", "Text": ["only serves as the bannerman to wage against old world.", null]},
-    "11": {"_tempo": "47.83-49.83", "Text": ["Humph! An absurd paradox.", null]},
-    "12": {"_tempo": "51.67-52.47", "Text": ["You,", null]},
-    "13": {"_tempo": "53.27-55.43", "Text": ["An overextended everyman,", null]},
-    "14": {"_tempo": "57.27-60.10", "Text": ["Will you be swept along with the tide?", null]},
-    "15": {"_tempo": "60.10-63.23", "Text": ["Or crawl one more wretched step...?", null]},
-    "16": {"_tempo": "67.57-68.73", "Text": ["Either way,", null]},
-    "17": {"_tempo": "70.63-72.33", "Text": ["Whenever you need me,", null]},
-    "18": {"_tempo": "74.57-76.17", "Text": ["Just give me your hand.", null]},
-    "19": {"_tempo": "78.07-80.17", "Text": ["No matter how the world decays,", null]},
-    "20": {"_tempo": "83.33-84.23", "Text": ["I...", null]},
-    "21": {"_tempo": "85.37-87.90", "Text": ["Will not burn out in a place like this!", null]},
-    "22": {"_tempo": "89.93-90.77", "Text": ["This time,", null]},
-    "23": {"_tempo": "91.83-93.67", "Text": ["I will be your blade.", null]},
-    "24": {"_tempo": "96.83-99.40", "Text": ["You've struggled long enough before that good night.", null]},
-    "25": {"_tempo": "101.03-103.03", "Text": ["So let me... ", null]},
-    "26": {"_tempo": "105.23-107.13", "Text": ["Pave the path forward!", null]}
-  },
-  "video:External/VideoPC/Movie10189.usm": {
-    "_nome": "10189 Light and Shadow Bianca_Text",
-    "0": {"_tempo": "24.87-26.73", "Text": ["Patience...", null]},
-    "1": {"_tempo": "28.63-31.17", "Text": ["The \"cause\" is already sown.", null]},
-    "2": {"_tempo": "31.60-34.30", "Text": ["The \"effect\" will bloom in time.", null]},
-    "3": {"_tempo": "36.23-39.27", "Text": ["The past cannot be undone.", null]},
-    "4": {"_tempo": "40.43-46.13", "Text": ["Yet some regrets... may still be redeemed.", null]},
-    "5": {"_tempo": "47.30-52.07", "Text": ["Is this... what you wished to see?", null]}
-  },
-  "video:External/VideoPC/Movie10192.usm": {
-    "_nome": "10192 v3.8 Boss Battle Pre-Battle CG",
-    "0": {"_tempo": "1.83-4.07", "Text": ["Do NOT approach the Master.", null]},
-    "1": {"_tempo": "10.13-11.90", "Text": ["Violating target locked.", null]},
-    "2": {"_tempo": "12.50-14.63", "Text": ["Commencing elimination.", null]}
-  },
-  "video:External/VideoPC/Movie10193.usm": {
-    "_nome": "10193 v3.8 Dragon Rider Text CG",
-    "0": {"_tempo": "18.63-20.03", "Text": ["Wakey wakey!", null]},
-    "1": {"_tempo": "23.43-26.00", "Text": ["That's impossible...", null]},
-    "2": {"_tempo": "26.27-28.73", "Text": ["Time to say goodbye.", null]},
-    "3": {"_tempo": "44.37-46.10", "Text": ["...Serra?", null]}
-  },
-  "video:External/VideoPC/Movie10194.usm": {
-    "_nome": "10194 v4.0 Divine Liv Narrative Transition CG",
-    "0": {"_tempo": "22.50-27.17", "Text": ["My child... my sweet, precious one.", null]},
-    "1": {"_tempo": "27.90-32.33", "Text": ["I could never give you the warmth a human mother would,", null]},
-    "2": {"_tempo": "32.83-36.47", "Text": ["but I love you so dearly nonetheless...", null]},
-    "3": {"_tempo": "37.00-38.97", "Text": ["If I had the power,", null]},
-    "4": {"_tempo": "39.43-45.93", "Text": ["I would lay the entire world before you, like a feast at your table.", null]},
-    "5": {"_tempo": "47.43-48.63", "Text": ["Melinoe?", null]},
-    "6": {"_tempo": "50.23-52.73", "Text": ["Liv. You've come.", null]},
-    "7": {"_tempo": "54.77-58.43", "Text": ["That's not your child... Is it?", null]},
-    "8": {"_tempo": "61.10-63.70", "Text": ["Whether she is or isn't... ", null]},
-    "9": {"_tempo": "63.87-65.23", "Text": ["does it matter? ", null]},
-    "10": {"_tempo": "65.37-67.50", "Text": ["So long as I love her...", null]},
-    "11": {"_tempo": "78.60-79.77", "Text": ["Melinoe?", null]},
-    "12": {"_tempo": "82.40-84.00", "Text": ["Please... ", null]},
-    "13": {"_tempo": "89.50-92.70", "Text": ["forgive me...", null]},
-    "14": {"_tempo": "98.07-101.63", "Text": ["I knew this was another trap, Melinoe.", null]},
-    "15": {"_tempo": "102.53-104.90", "Text": ["You can lie to me if you want...", null]},
-    "16": {"_tempo": "105.70-107.83", "Text": ["but you shouldn't have done this.", null]}
-  },
-  "video:External/VideoPC/Movie10202.usm": {
-    "_nome": "10202 V4.2文案过场",
-    "0": {"_tempo": "8.77-11.27", "Text": ["Rise up, warriors!", null]},
-    "1": {"_tempo": "11.30-15.33", "Text": ["No matter how dire the odds, we've held our ground till now! ", null]},
-    "2": {"_tempo": "15.37-17.40", "Text": ["We're just one final push away—", null]},
-    "3": {"_tempo": "17.60-21.07", "Text": ["Follow me, and I will prove the meaning of this war. ", null]},
-    "4": {"_tempo": "21.17-23.50", "Text": ["Victory is within our grasp! ", null]},
-    "5": {"_tempo": "25.53-30.10", "Text": ["Now, as the Commander of the Alliance Forces, I order—", null]},
-    "6": {"_tempo": "30.37-31.70", "Text": ["All units!", null]},
-    "7": {"_tempo": "31.77-34.30", "Text": ["Charge with me!", null]}
-  },
-  "video:External/VideoPC/Movie10203.usm": {
-    "_nome": "10203 V4.3文案过场",
-    "0": {"_tempo": "0.92-4.17", "Text": ["Stay... away...", null]},
-    "1": {"_tempo": "4.17-4.92", "Text": ["Ugh...!", null]},
-    "2": {"_tempo": "6.17-10.75", "Text": ["Ugh... Aaargh...!", null]},
-    "3": {"_tempo": "13.50-15.04", "Text": ["Run...!", null]},
-    "4": {"_tempo": "15.04-17.50", "Text": ["Don't—! No...", null]},
-    "5": {"_tempo": "28.54-29.92", "Text": ["...Nirvatia?", null]},
-    "6": {"_tempo": "30.75-31.75", "Text": ["Margaret!", null]},
-    "7": {"_tempo": "51.88-53.25", "Text": ["Margaret...!", null]},
-    "8": {"_tempo": "57.75-59.25", "Text": ["Nirvatia!", null]},
-    "9": {"_tempo": "71.79-75.17", "Text": ["You will burn, you filth.", null]},
-    "10": {"_tempo": "86.92-88.29", "Text": ["Give her to me—", null]},
-    "11": {"_tempo": "88.29-90.04", "Text": ["Hand her over!!!", null]},
-    "12": {"_tempo": "104.92-108.67", "Text": ["I'm back... Margaret.", null]}
-  },
-  "video:External/VideoPC/Movie10204.usm": {
-    "_nome": "10204 V4.4BOSS转阶段",
-    "0": {"_tempo": "2.50-8.60", "Text": ["Catrayv, Odile, Leif... They're all here!", null]},
-    "1": {"_tempo": "10.97-16.20", "Text": ["This is... the evidence!", null]}
-  },
-  "video:External/VideoPC/Movie10205.usm": {
-    "_nome": "10205 V4.4文案过场",
-    "0": {"_tempo": "3.38-5.92", "Text": ["Do you remember the highest tenet of Ezette?", null]},
-    "1": {"_tempo": "8.29-10.50", "Text": ["We are to bring everyone... ", null]},
-    "2": {"_tempo": "10.88-12.12", "Text": ["every person...", null]},
-    "3": {"_tempo": "13.00-14.71", "Text": ["...home...", null]},
-    "4": {"_tempo": "15.62-18.50", "Text": ["Kamui! Come back to us...", null]},
-    "5": {"_tempo": "20.21-21.67", "Text": ["Join us!", null]},
-    "6": {"_tempo": "39.96-42.25", "Text": ["I'll carry their hopes forward!", null]},
-    "7": {"_tempo": "43.21-47.08", "Text": ["Odile! Catrayv! Leif! ", null]},
-    "8": {"_tempo": "47.71-50.04", "Text": ["And you too, Azael!", null]},
-    "9": {"_tempo": "52.33-57.00", "Text": ["I will—bring you all home!", null]},
-    "10": {"_tempo": "74.54-77.79", "Text": ["C'mon, let's go home!", null]}
-  },
-  "video:External/VideoPC/Movie10206.usm": {
-    "_nome": "10206 V4.5文案过场",
-    "0": {"_tempo": "6.58-8.92", "Text": ["It's not...", null]},
-    "1": {"_tempo": "10.29-12.71", "Text": ["Over yet!", null]},
-    "2": {"_tempo": "15.67-17.92", "Text": ["You made the wrong choice!", null]},
-    "3": {"_tempo": "19.42-22.62", "Text": ["You could have sailed back to the Golden Age. ", null]},
-    "4": {"_tempo": "24.08-27.29", "Text": ["Why do you insist on choosing a dying future?!", null]},
-    "5": {"_tempo": "30.17-31.08", "Text": ["Commandant!", null]},
-    "6": {"_tempo": "44.67-48.46", "Text": ["We will all become abandoned pawns of a wrong path.", null]},
-    "7": {"_tempo": "52.04-54.25", "Text": ["No hope to reach the other shore,", null]},
-    "8": {"_tempo": "54.92-56.71", "Text": ["no hope to reclaim home...", null]},
-    "9": {"_tempo": "59.04-61.46", "Text": ["All our sacrifices... in vain.", null]},
-    "10": {"_tempo": "63.08-65.42", "Text": ["The path you've chosen...", null]},
-    "11": {"_tempo": "66.38-69.00", "Text": ["offers no salvation!", null]},
-    "12": {"_tempo": "93.58-94.88", "Text": ["Behold,", null]},
-    "13": {"_tempo": "94.92-96.42", "Text": ["\"Lucia\"...", null]},
-    "14": {"_tempo": "97.12-99.92", "Text": ["nothing but darkness lies behind you.", null]},
-    "15": {"_tempo": "100.79-103.58", "Text": ["Why do you still raise your blade", null]},
-    "16": {"_tempo": "103.88-107.04", "Text": ["on this wrong path?", null]},
-    "17": {"_tempo": "111.75-117.67", "Text": ["Wrong paths, winding paths... I've walked them all.", null]},
-    "18": {"_tempo": "118.25-119.42", "Text": ["But...", null]},
-    "19": {"_tempo": "120.29-122.42", "Text": ["I don't need to look back!", null]},
-    "20": {"_tempo": "128.88-130.75", "Text": ["Your path home", null]},
-    "21": {"_tempo": "131.12-133.96", "Text": ["will be lost as well—", null]},
-    "22": {"_tempo": "136.54-137.54", "Text": ["This place...", null]},
-    "23": {"_tempo": "137.92-140.46", "Text": ["is my path home!", null]}
-  },
-  "video:External/VideoPC/Movie10207.usm": {
-    "_nome": "10207 V4.5BOSS入场",
-    "0": {"_tempo": "8.08-10.08", "Text": ["It's not over yet...", null]},
-    "1": {"_tempo": "16.75-18.83", "Text": ["As long as the world—", null]},
-    "2": {"_tempo": "19.96-23.67", "Text": ["returns to where it all began—", null]}
-  },
-  "video:External/VideoPC/Movie10208.usm": {
-    "_nome": "10208 V4.5BOSS转阶段",
-    "0": {"_tempo": "18.83-21.17", "Text": ["The road you've walked thus far ", null]},
-    "1": {"_tempo": "23.62-27.00", "Text": ["is not the correct one... ", null]},
-    "2": {"_tempo": "27.08-32.08", "Text": ["Allow me to show you the true path home.", null]}
-  },
-  "video:External/VideoPC/Movie10210.usm": {
-    "_nome": "10210 V4.5丽芙卡池CG",
-    "0": {"_tempo": "4.67-8.53", "Text": ["Commandant, we've returned here once again.", null]},
-    "1": {"_tempo": "8.83-11.40", "Text": ["This is a world that was born from love.", null]},
-    "2": {"_tempo": "11.57-15.70", "Text": ["Here, creativity dwells in our hands.", null]},
-    "3": {"_tempo": "16.23-18.63", "Text": ["Let's stay together forever.", null]},
-    "4": {"_tempo": "18.67-21.30", "Text": ["We'll watch the seasons change,", null]},
-    "5": {"_tempo": "21.40-25.00", "Text": ["and the flowers bloom.", null]}
-  },
-  "video:External/VideoPC/Movie10211.usm": {
-    "_nome": "10211 V4.6Boss入场",
-    "0": {"_tempo": "1.97-4.33", "Text": ["It is you, after all...", null]},
-    "1": {"_tempo": "15.03-20.20", "Text": ["Helentine, why do you refuse Sefirah's gift?", null]}
-  },
-  "video:External/VideoPC/Movie10212.usm": {
-    "_nome": "10212 V4.6Boss转阶段",
-    "0": {"_tempo": "0.63-3.20", "Text": ["Obstinate fool...", null]},
-    "1": {"_tempo": "8.13-11.77", "Text": ["You're insane. Port Podesta will be engulfed by the Red Tide!", null]},
-    "2": {"_tempo": "13.80-20.20", "Text": ["Once my plan succeeds, whether it's you or Ophelia...", null]},
-    "3": {"_tempo": "20.37-23.07", "Text": ["...You'll both forgive me!", null]},
-    "4": {"_tempo": "32.10-33.90", "Text": ["Stop dwelling on the past!", null]},
-    "5": {"_tempo": "34.13-38.30", "Text": ["You're not... the only one... who's hurting, Father!", null]}
-  },
-  "video:External/VideoPC/Movie10213.usm": {
-    "_nome": "10213 V4.7文案过场",
-    "0": {"_tempo": "2.50-5.00", "Text": ["So it's just me now...?", null]},
-    "1": {"_tempo": "5.38-10.58", "Text": ["Commandant... is this how it was for you? Facing it all alone?", null]},
-    "2": {"_tempo": "11.04-13.04", "Text": ["What a fool...", null]},
-    "3": {"_tempo": "13.71-16.08", "Text": ["And now I've become one just like you.", null]},
-    "4": {"_tempo": "17.62-21.12", "Text": ["You fool, I think... I miss you, just a little.", null]},
-    "5": {"_tempo": "23.33-25.79", "Text": ["Reclamation protocol initiated.", null]},
-    "6": {"_tempo": "26.00-29.46", "Text": ["Authorized by: Gray Raven Commandant.", null]},
-    "7": {"_tempo": "66.58-71.08", "Text": ["What are you staring at? Give me a hand, you fool!", null]}
-  },
-  "video:External/VideoPC/Movie10214.usm": {
-    "_nome": "10214 V4.7Boss入场",
-    "0": {"_tempo": "8.50-10.00", "Text": ["At long last.", null]},
-    "1": {"_tempo": "10.54-12.25", "Text": ["My perfect creation", null]},
-    "2": {"_tempo": "13.75-18.00", "Text": ["the crowning jewel of the Erhorns' centuries-long devotion.", null]},
-    "3": {"_tempo": "18.17-19.75", "Text": ["Welcome", null]},
-    "4": {"_tempo": "19.83-21.62", "Text": ["to my feast.", null]}
-  },
-  "video:External/VideoPC/Movie10215.usm": {
-    "_nome": "10215 V4.8文案过场",
-    "0": {"_tempo": "13.33-15.21", "Text": ["Remember this,Adelyde.", null]},
-    "1": {"_tempo": "16.33-21.04", "Text": ["Your will is the ultimate killer.", null]},
-    "2": {"_tempo": "21.96-23.50", "Text": ["Calm in crisis,", null]},
-    "3": {"_tempo": "25.00-26.54", "Text": ["Strong in strife.", null]},
-    "4": {"_tempo": "33.08-35.17", "Text": ["Unmoved in peril,", null]},
-    "5": {"_tempo": "35.71-38.04", "Text": ["Carve your way out.", null]},
-    "6": {"_tempo": "43.92-45.83", "Text": ["Unyielding in endgame,", null]},
-    "7": {"_tempo": "46.62-48.58", "Text": ["Set your soul ablaze.", null]},
-    "8": {"_tempo": "65.71-66.83", "Text": ["I never forgot. ", null]},
-    "9": {"_tempo": "67.21-69.71", "Text": ["You are the one who did!", null]},
-    "10": {"_tempo": "78.00-79.00", "Text": ["Excuse me...", null]},
-    "11": {"_tempo": "80.17-82.17", "Text": ["Would you be my teacher?", null]}
-  },
-  "video:External/VideoPC/Movie10216.usm": {
-    "_nome": "10216 V4.8关卡空战",
-    "0": {"_tempo": "0.40-2.17", "Text": ["Reaching drop altitude.", null]},
-    "1": {"_tempo": "25.00-28.20", "Text": ["Airspace clear. I'm in position.", null]}
-  },
-  "video:External/VideoPC/Movie10217.usm": {
-    "_nome": "10217 V4.9莱亚好感CG",
-    "0": {"_tempo": "0.00-6.70", "Text": ["And finally, first place in the popularity ranking goes to \"Stars and Bubbles\"!", null]},
-    "1": {"_tempo": "6.83-10.30", "Text": ["Please welcome its creators to the stage for a few words!", null]},
-    "2": {"_tempo": "11.27-13.93", "Text": ["Yes! Our bunny came in first!", null]},
-    "3": {"_tempo": "14.30-15.50", "Text": ["Woo-hoo!", null]},
-    "4": {"_tempo": "15.50-21.07", "Text": ["Thank you, everyone! Bunny forever! We're so happy you voted for us, and...", null]},
-    "5": {"_tempo": "21.10-22.57", "Text": ["Love you so much, Commandant!", null]},
-    "6": {"_tempo": "24.90-28.77", "Text": ["Thank you for this wonderful event, and to everyone who supported us.", null]},
-    "7": {"_tempo": "32.30-37.23", "Text": ["Also... a special thank-you to Gray Raven Commandant for all the help and encouragement.", null]},
-    "8": {"_tempo": "38.23-39.57", "Text": ["We earned this together!", null]}
-  },
   "video:External/VideoPC/Movie10233.usm": {
-    "_nome": "10233 V7.0BOSS入场男指",
+    "_nome": "V7.0BOSS入场男指",
+    "_ids": "10233",
     "0": {"_tempo": "6.60-13.07", "Text": ["When the Punishing Virus harvests a civilization, they drift through the Fog, arriving here.", null]},
     "1": {"_tempo": "14.57-21.03", "Text": ["And now, they shall become the stepping stones to transcend the Filtering.", null]}
   },
   "video:External/VideoPC/Movie10234.usm": {
-    "_nome": "10234 V7.0BOSS入场女指",
+    "_nome": "V7.0BOSS入场女指",
+    "_ids": "10234",
     "0": {"_tempo": "6.60-13.07", "Text": ["When the Punishing Virus harvests a civilization, they drift through the Fog, arriving here.", null]},
     "1": {"_tempo": "14.57-21.03", "Text": ["And now, they shall become the stepping stones to transcend the Filtering.", null]},
     "2": {"_tempo": "25.53-28.53", "Text": ["The Understanding Sefirah is embracing the contaminating memetic.", null]},
@@ -841,7 +211,8 @@
     "6": {"_tempo": "44.00-47.33", "Text": ["Then come and take it yourself.", null]}
   },
   "video:External/VideoPC/Movie10235.usm": {
-    "_nome": "10235 V7.0文案过场男指",
+    "_nome": "V7.0文案过场男指",
+    "_ids": "10235",
     "0": {"_tempo": "9.25-16.21", "Text": ["Allow me to show you—the path to civilization's ultimate end.", null]},
     "1": {"_tempo": "19.04-26.00", "Text": ["When disaster strikes, primal fear follows.", null]},
     "2": {"_tempo": "27.79-36.29", "Text": ["Despair—that is the ultimate truth of \"understanding\" all life.", null]},
@@ -860,7 +231,8 @@
     "15": {"_tempo": "179.96-185.42", "Text": ["I will lead those children who have returned home—and shatter your delusions.", null]}
   },
   "video:External/VideoPC/Movie10236.usm": {
-    "_nome": "10236 V7.0文案过场女指",
+    "_nome": "V7.0文案过场女指",
+    "_ids": "10236",
     "0": {"_tempo": "9.25-16.21", "Text": ["Allow me to show you—the path to civilization's ultimate end.", null]},
     "1": {"_tempo": "19.04-26.00", "Text": ["When disaster strikes, primal fear follows.", null]},
     "2": {"_tempo": "27.79-36.29", "Text": ["Despair—that is the ultimate truth of \"understanding\" all life.", null]},
@@ -879,18 +251,21 @@
     "15": {"_tempo": "179.96-185.42", "Text": ["I will lead those children who have returned home—and shatter your delusions.", null]}
   },
   "video:External/VideoPC/Movie10237.usm": {
-    "_nome": "10237 V7.0boss战结束",
+    "_nome": "V7.0boss战结束",
+    "_ids": "10237",
     "0": {"_tempo": "15.79-24.00", "Text": ["Arius... contaminating memetic—this is the apocalypse humanity has brought you!!", null]}
   },
   "video:External/VideoPC/Movie10238.usm": {
-    "_nome": "10238 V7.0boss一转二",
+    "_nome": "V7.0boss一转二",
+    "_ids": "10238",
     "0": {"_tempo": "0.00-1.83", "Text": ["The time has come.", null]},
     "1": {"_tempo": "2.30-8.13", "Text": ["Ancient wishes of fallen civilizations—become one with me.", null]},
     "2": {"_tempo": "13.47-20.23", "Text": ["Perhaps killing each other like savages doesn't quite demonstrate the full scope of this calamity.", null]},
     "3": {"_tempo": "23.23-35.93", "Text": ["So, go see for yourself—everything I have foreseen, and the inevitable end of every civilization.", null]}
   },
   "video:External/VideoPC/Movie10239.usm": {
-    "_nome": "10239 V7.0boss三转四",
+    "_nome": "V7.0boss三转四",
+    "_ids": "10239",
     "0": {"_tempo": "6.10-8.30", "Text": ["I'm so close...", null]},
     "1": {"_tempo": "12.17-19.17", "Text": ["Every Agent Zero before you knew nothing of the Punishing Virus's ultimate design.", null]},
     "2": {"_tempo": "19.30-22.17", "Text": ["Resplendent, boundless \"Understanding\"—", null]},
@@ -901,192 +276,26 @@
     "7": {"_tempo": "50.07-61.43", "Text": ["The moment when all returns to silence.", null]}
   },
   "video:External/VideoPC/Movie10240.usm": {
-    "_nome": "10240 Aerial Combat Begins",
+    "_nome": "Aerial Combat Begins",
+    "_ids": "10240",
     "0": {"_tempo": "0.30-6.60", "Text": ["If the Filtering is inevitable, what difference is there between destruction and rebirth?", null]},
     "1": {"_tempo": "7.57-15.37", "Text": ["I shall lead all beings through the silence, so they may be reborn from the ashes.", null]},
     "2": {"_tempo": "16.07-19.40", "Text": ["Your madness ends here, Arius.", null]},
     "3": {"_tempo": "20.03-23.07", "Text": ["I will make sure of it myself.", null]}
   },
   "video:External/VideoPC/Movie10243.usm": {
-    "_nome": "10243 V7.0空战混剪",
+    "_nome": "V7.0空战混剪",
+    "_ids": "10243",
     "0": {"_tempo": "0.00-0.00", "Text": ["​", null]}
   },
   "video:External/VideoPC/Movie10244.usm": {
-    "_nome": "10244 7.0囚笼玛格丽特入场",
+    "_nome": "7.0囚笼玛格丽特入场",
+    "_ids": "10244",
     "0": {"_tempo": "0.00-0.00", "Text": ["​", null]}
   },
-  "video:External/VideoPC/Movie20006.usm": {
-    "_nome": "20006 v4.0神丽芙外部CG",
-    "0": {"_tempo": "4.43-12.00", "Text": ["If you knew the future... is paved with turmoil... would you still walk toward it?", null]},
-    "1": {"_tempo": "15.53-19.03", "Text": ["My choice... is the same as yours.", null]},
-    "2": {"_tempo": "22.43-24.33", "Text": ["The road ahead won't be easy... ", null]},
-    "3": {"_tempo": "27.80-30.03", "Text": ["but I'll never stop moving forward.", null]},
-    "4": {"_tempo": "32.17-33.37", "Text": ["Along the journey...", null]},
-    "5": {"_tempo": "34.53-36.53", "Text": ["I may have to break through brambles... ", null]},
-    "6": {"_tempo": "37.87-39.70", "Text": ["and brave many dangers...", null]},
-    "7": {"_tempo": "52.83-55.53", "Text": ["But... I fear nothing.", null]},
-    "8": {"_tempo": "62.30-63.67", "Text": ["Because, Commandant...", null]},
-    "9": {"_tempo": "67.37-69.13", "Text": ["our hearts are connected...", null]},
-    "10": {"_tempo": "70.53-72.47", "Text": ["...and we will be united.", null]}
-  },
-  "video:External/VideoPC/Movie20007.usm": {
-    "_nome": "20007 v4.3版本pv剪辑进包需求",
-    "0": {"_tempo": "7.33-8.57", "Text": ["How...?", null]},
-    "1": {"_tempo": "9.13-12.73", "Text": ["But the explosion... I thought you...", null]},
-    "2": {"_tempo": "14.47-19.47", "Text": ["Welcome home... Nirvatia.", null]}
-  },
-  "video:External/VideoPC/Movie50001.usm": {
-    "_nome": "50001 Prologue Opening Animation",
-    "0": {"_tempo": "0.62-5.17", "Text": ["We called it the Golden Age, the pinnacle of human civilization.", null]},
-    "1": {"_tempo": "5.17-8.42", "Text": ["We mastered quantum computing and cold fusion.", null]},
-    "2": {"_tempo": "8.42-14.25", "Text": ["Climbing the celestial ladder of progress, we reached for the stars themselves.", null]},
-    "3": {"_tempo": "16.92-21.38", "Text": ["However, after the failed ignition of a zero-point reactor...", null]},
-    "4": {"_tempo": "31.25-38.12", "Text": ["A divine retribution known as the Punishing Virus descended upon human civilization.", null]},
-    "5": {"_tempo": "41.38-44.42", "Text": ["But we refused to abandon our home.", null]},
-    "6": {"_tempo": "47.17-50.88", "Text": ["Babylonia rose as the final bastion of mankind.", null]},
-    "7": {"_tempo": "50.88-55.29", "Text": ["We fought our way into a new era: the Post-Pandemic Age.", null]},
-    "8": {"_tempo": "55.67-59.50", "Text": ["Yet, on the ravaged surface, life perseveres:", null]},
-    "9": {"_tempo": "59.50-63.29", "Text": ["The Forsaken, lone sentinels of the sands...", null]},
-    "10": {"_tempo": "63.29-66.92", "Text": ["Kowloong, master of the Nighter and the Metropolis...", null]},
-    "11": {"_tempo": "67.88-73.38", "Text": ["Akdilek, driving their Eternal Engine through sandstorms and suffering...", null]},
-    "12": {"_tempo": "74.50-78.79", "Text": ["The Forest Guard, standing vigilant in the ice-bound lands,", null]},
-    "13": {"_tempo": "78.79-82.62", "Text": ["and the Arctic Route, who conquered the frozen seas...", null]},
-    "14": {"_tempo": "83.88-88.00", "Text": ["They, too, have never bowed to the Punishing Virus.", null]},
-    "15": {"_tempo": "88.00-91.25", "Text": ["Abnormal Punishing readings detected on the surface...", null]},
-    "16": {"_tempo": "91.25-94.75", "Text": ["All surface Task Force units, respond...", null]},
-    "17": {"_tempo": "94.75-98.25", "Text": ["All surface Task Force units, respond...", null]},
-    "18": {"_tempo": "98.67-102.88", "Text": ["This is Gray Raven, now entering the City 015 ruins.", null]}
-  },
-  "video:External/VideoPC/Movie50002.usm": {
-    "_nome": "50002 Chapters 1-8 Briefing Animation",
-    "0": {"_tempo": "4.24-5.56", "Text": ["Gray Raven,", null]},
-    "1": {"_tempo": "5.56-9.04", "Text": ["your operational record over this period has been exceptional,", null]},
-    "2": {"_tempo": "9.04-10.36", "Text": ["just as expected.", null]},
-    "3": {"_tempo": "10.52-12.36", "Text": ["Operational review generated.", null]},
-    "4": {"_tempo": "12.52-13.88", "Text": ["Over the past years...", null]},
-    "5": {"_tempo": "14.24-17.16", "Text": ["you halted an awakened machine's deranged art show...", null]},
-    "6": {"_tempo": "20.40-25.52", "Text": ["Purged the Construct who was corrupted by her desperate love and defected...", null]},
-    "7": {"_tempo": "29.76-34.36", "Text": ["Penetrated a derelict manor to confront the Ascendant lurking in the shadows...", null]},
-    "8": {"_tempo": "35.88-39.36", "Text": ["Cleansed the desert wastes of its parasitic infestation...", null]},
-    "9": {"_tempo": "39.92-41.88", "Text": ["Thwarted the Forsaken's scheme", null]},
-    "10": {"_tempo": "41.88-43.36", "Text": ["This dispute is to be settled.", null]},
-    "11": {"_tempo": "43.36-45.80", "Text": ["and secured the recovery of a vital ally...", null]},
-    "12": {"_tempo": "45.80-46.80", "Text": ["I can do it.", null]},
-    "13": {"_tempo": "48.16-52.28", "Text": ["Bore witness to a sister's final sacred prayer...", null]},
-    "14": {"_tempo": "52.68-56.12", "Text": ["Fought side by side with comrades from the Purifying Force...", null]},
-    "15": {"_tempo": "56.12-57.80", "Text": ["Beginning extermination.", null]},
-    "16": {"_tempo": "59.40-60.52", "Text": ["Out of my way!", null]},
-    "17": {"_tempo": "62.12-66.12", "Text": ["And witnessed the indomitable will of your fellow soldiers...", null]},
-    "18": {"_tempo": "66.12-68.12", "Text": ["Operational review complete.", null]},
-    "19": {"_tempo": "68.12-69.24", "Text": ["And now, ", null]},
-    "20": {"_tempo": "69.24-72.24", "Text": ["a new threat emerges to challenge Babylonia.", null]},
-    "21": {"_tempo": "72.36-74.80", "Text": ["There is no other squad for this mission. ", null]},
-    "22": {"_tempo": "74.80-77.00", "Text": ["It falls to you, Gray Raven.", null]},
-    "23": {"_tempo": "77.28-78.36", "Text": ["Mission confirmed.", null]},
-    "24": {"_tempo": "89.24-91.68", "Text": ["Gray Raven is fully assembled.", null]}
-  },
-  "video:External/VideoPC/Movie50003.usm": {
-    "_nome": "50003 v4.4神威主线动态漫",
-    "0": {"_tempo": "20.50-22.75", "Text": ["Focus, Kamui!", null]},
-    "1": {"_tempo": "28.38-29.75", "Text": ["Get up,", null]},
-    "2": {"_tempo": "29.75-31.12", "Text": ["Kamui.", null]},
-    "3": {"_tempo": "38.04-39.38", "Text": ["Kamui!", null]},
-    "4": {"_tempo": "39.38-41.25", "Text": ["Kamui! We can't hold on much longer...!", null]},
-    "5": {"_tempo": "41.25-43.75", "Text": ["We're going to become Sunspots anyway,", null]},
-    "6": {"_tempo": "44.88-48.75", "Text": ["so take our energy, Kamui.", null]},
-    "7": {"_tempo": "50.12-53.92", "Text": ["Kamui, Kamui! Kamui...", null]},
-    "8": {"_tempo": "87.25-92.12", "Text": ["The one who chases the sun shall become the blazing sun themselves.", null]}
-  },
-  "video:External/VideoPC/Movie50006.usm": {
-    "_nome": "50006 v4.6海伦汀动态漫",
-    "0": {"_tempo": "2.50-3.38", "Text": ["...Sister.", null]},
-    "1": {"_tempo": "4.25-4.79", "Text": ["Hmm?", null]},
-    "2": {"_tempo": "6.00-8.38", "Text": ["You're really bad at comforting people...", null]},
-    "3": {"_tempo": "10.25-11.04", "Text": ["I know...", null]},
-    "4": {"_tempo": "12.62-15.38", "Text": ["But there are thousands of people living in this world...", null]},
-    "5": {"_tempo": "16.42-20.12", "Text": ["...There has to be someone out there who will accept and love you.", null]},
-    "6": {"_tempo": "20.88-23.25", "Text": ["So, Ophelia...", null]},
-    "7": {"_tempo": "24.29-27.62", "Text": ["Try to care a little more about the people who love you, okay?", null]},
-    "8": {"_tempo": "28.25-29.42", "Text": ["Okay!", null]},
-    "9": {"_tempo": "30.00-35.75", "Text": ["I'll learn to be like you, and not trouble anyone...", null]},
-    "10": {"_tempo": "38.38-43.12", "Text": ["One day, I'll be able to do everything as well as you, Sister...", null]},
-    "11": {"_tempo": "45.75-50.12", "Text": ["No... maybe I'll even do some things better than you.", null]},
-    "12": {"_tempo": "54.50-55.50", "Text": ["Like death.", null]},
-    "13": {"_tempo": "58.04-58.67", "Text": ["...What?", null]},
-    "14": {"_tempo": "61.00-63.75", "Text": ["I tricked you, didn't I, Sister...", null]},
-    "15": {"_tempo": "66.50-70.75", "Text": ["If this anomaly keeps going... it'll only get worse...", null]},
-    "16": {"_tempo": "73.62-77.79", "Text": ["If my death could really bring about something in the end...", null]},
-    "17": {"_tempo": "80.12-87.29", "Text": ["Perhaps then I could finally forgive myself for accomplishing nothing in this life.", null]},
-    "18": {"_tempo": "88.25-89.00", "Text": ["Wait...!", null]},
-    "19": {"_tempo": "91.75-93.75", "Text": ["You may have forgotten much...", null]},
-    "20": {"_tempo": "95.38-100.25", "Text": ["...But there has to be someone in this world who will love you.", null]},
-    "21": {"_tempo": "101.42-102.62", "Text": ["There has to be.", null]},
-    "22": {"_tempo": "108.12-111.38", "Text": ["No... Ophelia! No!", null]}
-  },
-  "video:External/VideoPC/Movie50007.usm": {
-    "_nome": "50007 v4.7卡列动态漫",
-    "0": {"_tempo": "0.67-3.25", "Text": ["Target \"Arius: Projection\" has entered M.I.N.D.", null]},
-    "1": {"_tempo": "3.67-5.12", "Text": ["Lock-on procedure initiated.", null]},
-    "2": {"_tempo": "7.50-11.54", "Text": ["M.I.N.D. deviation index at 67.22%. Frame Synchronization Rate at 54.93%.", null]},
-    "3": {"_tempo": "15.92-19.25", "Text": ["You got too close, Arius.", null]},
-    "4": {"_tempo": "20.42-24.25", "Text": ["So sure you'd catch me, are you?", null]},
-    "5": {"_tempo": "26.92-29.50", "Text": ["To make a greedy man walk into ruin,", null]},
-    "6": {"_tempo": "29.88-32.54", "Text": ["you only need a reason he can't refuse.", null]},
-    "7": {"_tempo": "33.04-35.79", "Text": ["Like my M.I.N.D.", null]},
-    "8": {"_tempo": "45.67-48.54", "Text": ["...You truly are a magnificent creation.", null]},
-    "9": {"_tempo": "49.42-53.12", "Text": ["I'm no one's creation. I'm just me.", null]},
-    "10": {"_tempo": "55.54-57.00", "Text": ["Disgusting.", null]},
-    "11": {"_tempo": "58.38-63.25", "Text": ["Your entire M.I.N.D., to bury a single soul projection?", null]},
-    "12": {"_tempo": "64.29-67.12", "Text": ["You do have the guts to take me down with you.", null]},
-    "13": {"_tempo": "68.92-70.25", "Text": ["A pity, though...", null]},
-    "14": {"_tempo": "72.29-74.17", "Text": ["Against true power,", null]},
-    "15": {"_tempo": "75.17-80.12", "Text": ["all schemes are nothing but the laughable thrashing of a worm.", null]},
-    "16": {"_tempo": "82.00-83.92", "Text": ["You can't hold me here.", null]},
-    "17": {"_tempo": "84.38-85.92", "Text": ["Warning. Warning. Projection signal fluctuating. Loss rate at 77%. Target is about to escape—", null]},
-    "18": {"_tempo": "85.92-88.42", "Text": ["New signal source detected 50M above. Identity confirmed: \"Manann\".", null]}
-  },
-  "video:External/VideoPC/Movie50008.usm": {
-    "_nome": "50008 v4.8阿德莱德S级动态漫-最后的荣光",
-    "0": {"_tempo": "44.79-49.58", "Text": ["For me, Aristo, engineer of the Comet Engine.", null]},
-    "1": {"_tempo": "50.62-52.79", "Text": ["I won't let my ideals...", null]},
-    "2": {"_tempo": "53.25-55.08", "Text": ["...Become the cradle for evil.", null]},
-    "3": {"_tempo": "56.38-60.21", "Text": ["For me, Murphy, oceanography researcher.", null]},
-    "4": {"_tempo": "60.75-63.75", "Text": ["For me, Jules, kinetic system architect.", null]},
-    "5": {"_tempo": "64.38-65.96", "Text": ["For Natalia!", null]},
-    "6": {"_tempo": "66.29-67.42", "Text": ["For Ethan!", null]},
-    "7": {"_tempo": "68.42-69.46", "Text": ["Jason!", null]},
-    "8": {"_tempo": "69.79-70.54", "Text": ["Karin!", null]},
-    "9": {"_tempo": "71.21-72.42", "Text": ["Vaelus!", null]},
-    "10": {"_tempo": "90.42-91.75", "Text": ["Hah.", null]},
-    "11": {"_tempo": "91.75-94.46", "Text": ["Like moths to the flame...", null]},
-    "12": {"_tempo": "94.92-97.29", "Text": ["How pathetic and deplorable.", null]},
-    "13": {"_tempo": "106.88-110.12", "Text": ["All units, stand by! Omega Shield at full power!", null]},
-    "14": {"_tempo": "129.00-130.38", "Text": ["What?", null]},
-    "15": {"_tempo": "134.12-135.12", "Text": ["Forward!", null]},
-    "16": {"_tempo": "145.62-147.67", "Text": ["All ships, follow the Balder...", null]},
-    "17": {"_tempo": "148.00-150.42", "Text": ["Prepare to breach the Atlantic Eye!", null]}
-  },
-  "video:External/VideoPC/Movie50009.usm": {
-    "_nome": "50009 v4.8阿德莱德S级动态漫-让我们未来再会吧",
-    "0": {"_tempo": "1.50-2.54", "Text": ["We're almost there.", null]},
-    "1": {"_tempo": "11.79-12.79", "Text": ["I remember...", null]},
-    "2": {"_tempo": "16.17-17.29", "Text": ["It should be here.", null]},
-    "3": {"_tempo": "18.58-21.75", "Text": ["Reboot Ananke, send us back to the future...", null]},
-    "4": {"_tempo": "22.00-24.92", "Text": ["...And bury everything here... deep within your heart.", null]},
-    "5": {"_tempo": "25.42-27.83", "Text": ["Hey...Can you do that?", null]},
-    "6": {"_tempo": "29.83-30.54", "Text": ["I can.", null]},
-    "7": {"_tempo": "42.71-43.21", "Text": ["Hey!", null]},
-    "8": {"_tempo": "45.08-46.33", "Text": ["Don't disappoint me.", null]},
-    "9": {"_tempo": "46.83-47.58", "Text": ["Never...", null]},
-    "10": {"_tempo": "48.29-51.88", "Text": ["And... I'll always be proud of you.", null]},
-    "11": {"_tempo": "52.33-53.12", "Text": ["And you.", null]},
-    "12": {"_tempo": "55.71-59.54", "Text": ["Even if I can't know you, I'll start looking out for you from this day on.", null]},
-    "13": {"_tempo": "59.54-62.12", "Text": ["Ananke is the inevitable will of the universe.", null]},
-    "14": {"_tempo": "62.12-65.42", "Text": ["My conviction... won't shine any less bright.", null]},
-    "15": {"_tempo": "68.21-68.58", "Text": ["\"Bang.\"", null]}
-  },
   "video:External/VideoPC/Movie50010.usm": {
-    "_nome": "50010 v7.0卡俄斯主线S级动态漫-尼科拉之死",
+    "_nome": "v7.0卡俄斯主线S级动态漫-尼科拉之死",
+    "_ids": "50010",
     "0": {"_tempo": "0.54-5.83", "Text": ["Turn it counterclockwise three times, and the Omega Core will explode.", null]},
     "1": {"_tempo": "8.58-9.58", "Text": ["...Commander?", null]},
     "2": {"_tempo": "11.04-16.08", "Text": ["Yes, soldiers. I am asking you to sacrifice yourselves.", null]},
@@ -1121,7 +330,8 @@
     "31": {"_tempo": "245.12-247.83", "Text": ["...to the stars.", null]}
   },
   "video:External/VideoPC/Movie50011.usm": {
-    "_nome": "50011 v7.1卡俄斯主线S级动态漫-卡俄斯成神",
+    "_nome": "v7.1卡俄斯主线S级动态漫-卡俄斯成神",
+    "_ids": "50011",
     "0": {"_tempo": "0.58-1.83", "Text": ["And so,", null]},
     "1": {"_tempo": "2.71-5.04", "Text": ["life turns into a seed.", null]},
     "2": {"_tempo": "6.88-10.54", "Text": ["Sinking deeper, and deeper into the soil.", null]},
@@ -1144,103 +354,5 @@
     "19": {"_tempo": "169.29-171.33", "Text": ["From this moment on,", null]},
     "20": {"_tempo": "171.83-176.33", "Text": ["every new life buds from her branches,", null]},
     "21": {"_tempo": "176.71-182.58", "Text": ["and every passing soul returns to her roots.", null]}
-  },
-  "video:External/VideoPC/BigWorld/SkyGarden/Movie100001.usm": {
-    "_nome": "Movie100001.usm",
-    "0": {"_tempo": "10.43-12.07", "Text": ["Gray Raven Commandant.", null]},
-    "1": {"_tempo": "16.37-20.67", "Text": ["Identity verification complete—Gray Raven Commandant.", null]},
-    "2": {"_tempo": "20.97-24.73", "Text": ["Access to military transit station authorized.", null]},
-    "3": {"_tempo": "25.03-29.43", "Text": ["Approaching Section B-2167: Commercial District.", null]},
-    "4": {"_tempo": "29.67-31.63", "Text": ["May your day be productive.", null]}
-  },
-  "video:External/VideoPC/BigWorld/SkyGarden/Movie100002.usm": {
-    "_nome": "Movie100002.usm",
-    "0": {"_tempo": "0.67-1.80", "Text": ["Commandant...", null]},
-    "1": {"_tempo": "30.90-33.70", "Text": ["Commandant, hold on to my hand!", null]},
-    "2": {"_tempo": "36.97-44.10", "Text": ["We might return to the beginning, or the end, or wind up on a completely new path.", null]},
-    "3": {"_tempo": "44.10-49.73", "Text": ["But when we open our eyes again, we'll find each other, won't we?", null]},
-    "4": {"_tempo": "50.00-56.50", "Text": ["No matter how this ends, Commandant, I'll be there, waiting for you.", null]}
-  },
-  "video:External/VideoPC/BigWorld/SkyGarden/Movie100003.usm": {
-    "_nome": "Movie100003.usm",
-    "0": {"_tempo": "13.83-15.40", "Text": ["There you are, Commandant.", null]}
-  },
-  "video:External/VideoPC/BigWorld/SkyGarden/Movie100201.usm": {
-    "_nome": "Movie100201.usm",
-    "0": {"_tempo": "6.25-9.25", "Text": ["60，80……50.", null]},
-    "1": {"_tempo": "9.25-11.00", "Text": ["Stabilize the frame!", null]},
-    "2": {"_tempo": "36.25-37.75", "Text": ["High-frequency fluctuations in the frame!", null]},
-    "3": {"_tempo": "37.75-39.38", "Text": ["Enable emergency mode!", null]},
-    "4": {"_tempo": "41.50-43.50", "Text": ["You're not a worthy vessel.", null]},
-    "5": {"_tempo": "45.50-46.54", "Text": ["You don't get to...", null]},
-    "6": {"_tempo": "47.25-49.38", "Text": ["represent \"Sophiasburgh.\"", null]}
-  },
-  "video:External/VideoPC/BigWorld/SkyGarden/Movie100202.usm": {
-    "_nome": "Movie100202.usm",
-    "0": {"_tempo": "1.92-3.38", "Text": ["Running final checks.", null]},
-    "1": {"_tempo": "3.38-4.38", "Text": ["Vitals normal,", null]},
-    "2": {"_tempo": "4.38-5.67", "Text": ["connection stable,", null]},
-    "3": {"_tempo": "5.67-7.29", "Text": ["machine ID verified.", null]},
-    "4": {"_tempo": "10.88-12.38", "Text": ["Dive subject: Rosetta.", null]},
-    "5": {"_tempo": "12.38-14.12", "Text": ["Anchor point in M.I.N.D. confirmed.", null]},
-    "6": {"_tempo": "15.62-16.79", "Text": ["Initiating dive!", null]}
-  },
-  "video:External/VideoPC/BigWorld/SkyGarden/Movie100204.usm": {
-    "_nome": "Movie100204.usm",
-    "0": {"_tempo": "8.03-9.47", "Text": ["That move... ", null]},
-    "1": {"_tempo": "9.87-11.83", "Text": ["You're the Construct who attacked us back in the Arctic, aren't you?", null]},
-    "2": {"_tempo": "11.87-13.60", "Text": ["This world is still fractured. ", null]},
-    "3": {"_tempo": "14.73-19.70", "Text": ["Babylonia is nothing more than a bubble drifting through space.", null]},
-    "4": {"_tempo": "21.23-23.20", "Text": ["You over there, Commandant, listen closely. ", null]},
-    "5": {"_tempo": "23.83-28.73", "Text": ["I am Zack, sixth ruler of Sophiasburgh, the Frostheart Emperor.", null]},
-    "6": {"_tempo": "30.73-37.80", "Text": ["This time, I will lead the forgotten dead and bring this world under one rule.", null]}
-  },
-  "video:External/VideoPC/BigWorld/SkyGarden/Movie100209.usm": {
-    "_nome": "Movie100209.usm",
-    "0": {"_tempo": "8.03-9.47", "Text": ["That move... ", null]},
-    "1": {"_tempo": "9.87-11.83", "Text": ["You're the Construct who attacked us back in the Arctic, aren't you?", null]},
-    "2": {"_tempo": "11.87-13.60", "Text": ["This world is still fractured. ", null]},
-    "3": {"_tempo": "14.73-19.70", "Text": ["Babylonia is nothing more than a bubble drifting through space.", null]},
-    "4": {"_tempo": "21.23-23.20", "Text": ["You over there, Commandant, listen closely. ", null]},
-    "5": {"_tempo": "23.83-28.73", "Text": ["I am Zack, sixth ruler of Sophiasburgh, the Frostheart Emperor.", null]},
-    "6": {"_tempo": "30.73-37.80", "Text": ["This time, I will lead the forgotten dead and bring this world under one rule.", null]}
-  },
-  "video:External/VideoPC/BigWorld/SkyGarden/Movie100210.usm": {
-    "_nome": "Movie100210.usm",
-    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", null]},
-    "1": {"_tempo": "4.47-9.17", "Text": ["for outstanding performance and distinguished service during the F.O.S.Homecoming Campaign,", null]},
-    "2": {"_tempo": "9.23-12.03", "Text": ["is hereby awarded the Medal of Highest Honor.", null]},
-    "3": {"_tempo": "12.60-14.40", "Text": ["And for saving my students,", null]},
-    "4": {"_tempo": "14.53-18.77", "Text": ["safeguarding the future of Babylonia itself, you have my thanks.", null]},
-    "5": {"_tempo": "18.90-21.23", "Text": ["On behalf of the military command,", null]},
-    "6": {"_tempo": "21.30-25.23", "Text": ["I express our deepest respect to every soldier who fought with valor", null]},
-    "7": {"_tempo": "25.23-28.77", "Text": ["and served with selflessness in this campaign.", null]},
-    "8": {"_tempo": "29.30-32.00", "Text": ["Though unknown dangers still await,", null]},
-    "9": {"_tempo": "32.00-36.20", "Text": ["I am confident that nothing can halt our advance now.", null]},
-    "10": {"_tempo": "36.70-40.33", "Text": ["Humanity will overcome the Punishing Virus", null]},
-    "11": {"_tempo": "40.37-43.17", "Text": ["and reclaim our homeland—", null]},
-    "12": {"_tempo": "43.30-45.90", "Text": ["our Earth!", null]},
-    "13": {"_tempo": "45.90-51.17", "Text": ["Finally, let me conclude today's ceremony with these words:", null]},
-    "14": {"_tempo": "51.77-53.40", "Text": ["—May peace", null]},
-    "15": {"_tempo": "53.53-57.83", "Text": ["be with every child of Earth!", null]}
-  },
-  "video:External/VideoPC/BigWorld/SkyGarden/Movie100213.usm": {
-    "_nome": "Movie100213.usm",
-    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", null]},
-    "1": {"_tempo": "4.47-9.17", "Text": ["for outstanding performance and distinguished service during the F.O.S.Homecoming Campaign,", null]},
-    "2": {"_tempo": "9.23-12.03", "Text": ["is hereby awarded the Medal of Highest Honor.", null]},
-    "3": {"_tempo": "12.60-14.40", "Text": ["And for saving my students,", null]},
-    "4": {"_tempo": "14.53-18.77", "Text": ["safeguarding the future of Babylonia itself, you have my thanks.", null]},
-    "5": {"_tempo": "18.90-21.23", "Text": ["On behalf of the military command,", null]},
-    "6": {"_tempo": "21.30-25.23", "Text": ["I express our deepest respect to every soldier who fought with valor", null]},
-    "7": {"_tempo": "25.23-28.77", "Text": ["and served with selflessness in this campaign.", null]},
-    "8": {"_tempo": "29.30-32.00", "Text": ["Though unknown dangers still await,", null]},
-    "9": {"_tempo": "32.00-36.20", "Text": ["I am confident that nothing can halt our advance now.", null]},
-    "10": {"_tempo": "36.70-40.33", "Text": ["Humanity will overcome the Punishing Virus", null]},
-    "11": {"_tempo": "40.37-43.17", "Text": ["and reclaim our homeland—", null]},
-    "12": {"_tempo": "43.30-45.90", "Text": ["our Earth!", null]},
-    "13": {"_tempo": "45.90-51.17", "Text": ["Finally, let me conclude today's ceremony with these words:", null]},
-    "14": {"_tempo": "51.77-53.40", "Text": ["—May peace", null]},
-    "15": {"_tempo": "53.53-57.83", "Text": ["be with every child of Earth!", null]}
   }
 }

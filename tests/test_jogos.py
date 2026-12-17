@@ -51,6 +51,28 @@ class FormatoTextosPGR(unittest.TestCase):
         self.assertEqual(s, '{\n  "c": {\n    "1": {"_quem": "Lee", "Text": ["Hi", "Oi"]}\n  }\n}\n')
 
 
+class CenaNovaPGR(unittest.TestCase):
+    """Cenas no formato novo (client/movie/drama): lista de textos + parte binária que aponta pela posição."""
+    def setUp(self):
+        self.T = _modulo('PGR', 'textos')
+        textos = ['HD00001BA', 'Assets/Product/Texture/x.png', 'Hello there.', 'Lucia']
+        self.buf = struct.pack('<HH', 14, len(textos)) + b''.join(t.encode() + b'\0' for t in textos) + \
+            struct.pack('<5I', 2, 99, 1, 2, 3)
+
+    def test_ler_e_tabela(self):
+        self.assertEqual(self.T.ler_drama(self.buf)[2], 'Hello there.')
+        cab, lin = ['Id', 'Text'], [[str(i), s] for i, s in enumerate(self.T.ler_drama(self.buf))]
+        alvo = [l[1] for l in lin if self.T.celula_alvo('x' + self.T.DRAMA + 'y.bytes', cab, l, 'Text', l[1])]
+        self.assertNotIn('Assets/Product/Texture/x.png', alvo)
+        self.assertIn('Hello there.', alvo)
+
+    def test_gravar_mantem_a_parte_binaria(self):
+        novo = self.T.gravar_drama(self.buf, lambda i, v: 'Olá, ação.' if i == 2 else None)
+        self.assertEqual(self.T.ler_drama(novo)[2], 'Olá, ação.')
+        self.assertEqual(novo[-20:], self.buf[-20:])
+        self.assertEqual(self.T.gravar_drama(self.buf, lambda i, v: None), self.buf)
+
+
 class MemoriaPGR(unittest.TestCase):
     def test_manter_simbolos_rotulos_em_chines_e_nomes(self):
         M = _modulo('PGR', 'memoria')
