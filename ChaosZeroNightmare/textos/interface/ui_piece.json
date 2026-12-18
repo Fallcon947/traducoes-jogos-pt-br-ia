@@ -39,7 +39,7 @@
   "ui_piece_making": ["Craft", "Fabricar"],
   "ui_piece_remove": ["Dismantle", "Desmontar"],
   "ui_piece_reinforce": ["Upgrade", "Aprimorar"],
-  "ui_piece_making_set": ["Set Effect", "Definir Efeito"],
+  "ui_piece_making_set": ["Set Effect", "Efeito de Conjunto"],
   "ui_piece_making_material": ["Required Materials", "Materiais necessários"],
   "ui_piece_recommend": ["Equip Recommended", "Equipar recomendado"],
   "ui_piece_reinforce_max_level": ["Max upgrade level reached.", "Nível máximo de aprimoramento alcançado."],
