@@ -3022,5 +3022,856 @@
   "variantes": [],
   "status": "aprovado",
   "traduzir": false
+ },
+ {
+  "termo": "Looty",
+  "traducao": "Looty",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "criatura de luz que acompanha o grupo em Vida em Chamas (Burning Life); nome próprio",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Lepidola",
+  "traducao": "Lepidola",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Chevalier dos Invasores que rejeita a Legião (asas violeta); feminina: \"tola Lepidola\", não \"tolo\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Formica",
+  "traducao": "Formica",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Chevalier comandante da Legião, a lança da Legião",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Mosus",
+  "traducao": "Mosus",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "pesquisador da Estrela Sombria, o Robô de Musgo",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Waltraute",
+  "traducao": "Waltraute",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "chefe; rival de Rossweisse",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Luscus",
+  "traducao": "Luscus",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe do Interior do Caos (fraqueza: o olho)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Bercula",
+  "traducao": "Bercula",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "chefe Invasor (carapaça)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Kentris",
+  "traducao": "Kentris",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "chefe de Distorção da Nebulosa",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Cruelborn",
+  "traducao": "Cruelborn",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "chefe de Distorção da Nebulosa",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Aavarck",
+  "traducao": "Aavarck",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "chefe do Interior do Caos (carapaça)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Sir Kowalski",
+  "traducao": "Sir Kowalski",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "\"o Sir Kowalski\"; nome próprio",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Herald of Judgment",
+  "traducao": "Arauto do Julgamento",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "avatar de Diallos; título do episódio 11",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Family Head",
+  "traducao": "Chefe de Família",
+  "categoria": "tratamento",
+  "genero": "m",
+  "notas": "título dos líderes de família (ex.: Chefe de Família Blazebell); também o chefe do Vazio",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Slaughter",
+  "traducao": "Massacre",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe anjo de Diallos (lança elétrica); \"o Massacre\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dominion",
+  "traducao": "Dominação",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "chefe anjo de Diallos com auréola; não confundir com \"Dominion of Kyrken\" (Domínio de Kyrken)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Sweet Dream",
+  "traducao": "Doce Sonho",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "criatura do Vazio que devora mentes",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Golden Mane",
+  "traducao": "Juba Dourada",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "chefe leonina caçada por Tiana; título do episódio 9",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Plague Lord",
+  "traducao": "Senhor da Peste",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe de Distorção da Nebulosa",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Sorrowful Godfather",
+  "traducao": "Padrinho Pesaroso",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe do Vazio que devora olhos",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Gloomy Godmother",
+  "traducao": "Madrinha Sombria",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "chefe do Vazio (Dádiva da Natureza)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Colossus",
+  "traducao": "Colosso",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe da Grande Fenda",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Punisher of Resentment",
+  "traducao": "Punidor do Ressentimento",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe do Interior do Caos e da Grande Fenda",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Woman Within the Fog",
+  "traducao": "Mulher na Névoa",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "líder da seita da Ordem do Caos; título do episódio 13",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Suppressed Servant",
+  "traducao": "Servo Suprimido",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe da Grande Fenda",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Wailing Prodigal",
+  "traducao": "Pródigo Lamurioso",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe; a simulação é \"Desafio - Um Pródigo Lamurioso\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Elemental Spirit",
+  "traducao": "Espírito Elemental",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe da floresta em Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Forest Guardian",
+  "traducao": "Guardião da Floresta",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "julga forasteiros com a Roda da Ordem",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Senior Vassal",
+  "traducao": "Vassalo Ancião",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "espírito da floresta (escama)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Mad Artist",
+  "traducao": "Artista Louco",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "cultista que transforma pessoas em arte",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Eternal Queen",
+  "traducao": "Rainha Eterna",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "soberana da Legião dos Invasores",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Vine Lord",
+  "traducao": "Senhor das Vinhas",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "monstro de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Evil Spirit Dullahan",
+  "traducao": "Espírito Maligno Dullahan",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "monstro de Vida em Chamas; padrão \"Evil Spirit X\" = \"Espírito Maligno X\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Evil Spirit Salamander",
+  "traducao": "Espírito Maligno Salamandra",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "monstro de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Evil Spirit Argos",
+  "traducao": "Espírito Maligno Argos",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "monstro de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Evil Spirit Alraune",
+  "traducao": "Espírito Maligno Alraune",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "monstro de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Elemental Bogart",
+  "traducao": "Bogart Elemental",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "monstro de Vida em Chamas; padrão \"Elemental X\" = \"X Elemental\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Elemental Phoenix",
+  "traducao": "Fênix Elemental",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "monstro de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Spirit Kefox",
+  "traducao": "Espírito Kefox",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "monstro de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fairy Lava",
+  "traducao": "Fada Lava",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "monstro de Vida em Chamas; padrão \"Fairy X\" = \"Fada X\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fairy Gremlin",
+  "traducao": "Fada Gremlin",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "monstro de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Wolves Bane",
+  "traducao": "Mata-Lobos",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "predador do Caos",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dark Grip",
+  "traducao": "Garra Sombria",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "monstro",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Seraphim of Pain",
+  "traducao": "Serafim da Dor",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "monstro",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Volcanic Bomb",
+  "traducao": "Bomba Vulcânica",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "monstro de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Gloomy Beast",
+  "traducao": "Fera Sombria",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "monstro",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Winged Humanoid Beast",
+  "traducao": "Fera Humanoide Alada",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "monstro",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Scout Identifier",
+  "traducao": "Identificador Batedor",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "monstro",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Azureflame",
+  "traducao": "Chama Azul",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "prefixo de monstros: \"Azureflame Bullet\" = \"Bala de Chama Azul\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Legion",
+  "traducao": "Legião",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "o exército dos Invasores",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chevalier",
+  "traducao": "Chevalier",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "título dos guerreiros de elite da Legião; comum de dois gêneros (\"a Chevalier Formica\")",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Shell Bug",
+  "traducao": "Inseto-Concha",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "espécie de Invasor",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Abyssal Bug",
+  "traducao": "Inseto Abissal",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "espécie de Invasor",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Kaguya Pharmaceutical",
+  "traducao": "Kaguya Pharmaceutical",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "empresa farmacêutica; nome próprio, como na maior parte do PT",
+  "variantes": [
+   "Farmacêutica Kaguya",
+   "Kaguya Farmacêutica"
+  ],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "World Tree",
+  "traducao": "Árvore do Mundo",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "árvore cujos esporos são os Lumen",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Sacred Tree",
+  "traducao": "Árvore Sagrada",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "árvore que ligava as florestas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Eternal Flame",
+  "traducao": "Chama Eterna",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área não identificada de Vida em Chamas; também equipamentos (Chama Eterna Pálida, Brilhante)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Multiplying Form",
+  "traducao": "Forma que se Multiplica",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área não identificada de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Memory Garden",
+  "traducao": "Jardim da Memória",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área não identificada de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Distorted Life",
+  "traducao": "Vida Distorcida",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área não identificada de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Memory Thief",
+  "traducao": "Ladrão de Memórias",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área não identificada de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Transference of Sadness",
+  "traducao": "Transferência da Tristeza",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área não identificada de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Traces of Obliteration",
+  "traducao": "Vestígios da Aniquilação",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área não identificada de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Stalk of Life",
+  "traducao": "Haste da Vida",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área não identificada de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Lumen Trap",
+  "traducao": "Armadilha de Lumen",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área não identificada de Vida em Chamas (Dark Star Lumen Trap = Armadilha de Lumen da Estrela Sombria)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Spirit Embracing Light",
+  "traducao": "Espírito que Abraça a Luz",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área não identificada de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Luminus's Call",
+  "traducao": "Chamado de Luminus",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área não identificada de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Embers of Life",
+  "traducao": "Brasas da Vida",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "origem da floresta; item do evento",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Essence of Evolution",
+  "traducao": "Essência da Evolução",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "essência que sincroniza os Invasores com a Legião",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Flower of Life",
+  "traducao": "Flor da Vida",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "flor que expande a floresta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Wheel of Order",
+  "traducao": "Roda da Ordem",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "com ela o Guardião da Floresta julga",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Primordial Discord",
+  "traducao": "Discórdia Primordial",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "origem da Discórdia, na Bíblia da Ordem do Caos",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Teachings of the Void",
+  "traducao": "Ensinamentos do Vazio",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "doutrina do Vazio",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Bloodstone",
+  "traducao": "Pedra de Sangue",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "pedra da Ordem do Caos; Crimson Bloodstone = Pedra de Sangue Carmesim",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chimeranite",
+  "traducao": "Chimeranite",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "mineral dos experimentos da Kaguya Pharmaceutical; nome próprio, como na maior parte do PT",
+  "variantes": [
+   "Quimeranita"
+  ],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Full Metal Hurricane",
+  "traducao": "Furacão de Metal",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta; aparece em Dados Salvos e Epifanias",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Frost Charge",
+  "traducao": "Investida Gélida",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta; aparece em Dados Salvos e Epifanias",
+  "variantes": [
+   "Carga Gélida"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shelter Strike",
+  "traducao": "Golpe de Abrigo",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta; aparece em Dados Salvos e potenciais",
+  "variantes": [
+   "Golpe Abrigo"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dark Mist Sword",
+  "traducao": "Espada da Névoa Sombria",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta e técnica",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Soul Riff",
+  "traducao": "Riff da Alma",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Oath of Vanity",
+  "traducao": "Juramento da Vaidade",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Flashbang",
+  "traducao": "Granada de Atordoamento",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dice Trick",
+  "traducao": "Truque dos Dados",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Mana Field",
+  "traducao": "Campo de Mana",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Greatsword",
+  "traducao": "Espadão",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "tipo de carta (\"cartas Espadão\")",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dark Blade",
+  "traducao": "Lâmina Sombria",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Blessing of Waves",
+  "traducao": "Bênção das Ondas",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Machine Gun",
+  "traducao": "Metralhadora",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Knife Toss",
+  "traducao": "Arremesso de Faca",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Friends from Fairy Tales",
+  "traducao": "Amigos dos Contos de Fadas",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Energy Charge",
+  "traducao": "Carga de Energia",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Contaminated Spore",
+  "traducao": "Esporo Contaminado",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta de Vida em Chamas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Water Barrier",
+  "traducao": "Barreira de Água",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta",
+  "variantes": [],
+  "status": "proposta"
  }
 ]
