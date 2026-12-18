@@ -52,6 +52,28 @@ def legendas(caminho, idioma=INGLES):
     return r
 
 
+def duracao(caminho):
+    """Duração do vídeo de um .usm em segundos, pelo tempo do último quadro (blocos @SFV de dados: tempo e taxa
+    em centésimos de quadro por segundo, um quadro = 100), ou None se não houver imagem."""
+    ultimo = None
+    with open(caminho, 'rb') as fh:
+        if os.fstat(fh.fileno()).st_size == 0:
+            return None
+        d = mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ)
+        try:
+            p = d.find(b'@SFV')
+            while p >= 0:
+                tam = struct.unpack_from('>I', d, p + 4)[0]
+                if d[p + 15] & 3 == 0:
+                    ultimo = struct.unpack_from('>II', d, p + 16)
+                p = d.find(b'@SFV', p + 8 + tam)
+        finally:
+            d.close()
+    if not ultimo or not ultimo[1]:
+        return None
+    return round((ultimo[0] + 100) / ultimo[1], 3)
+
+
 def _ler(args):
     caminho, rel = args
     try:

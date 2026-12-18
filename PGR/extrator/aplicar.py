@@ -246,6 +246,28 @@ def legendas_dos_videos():
     return r
 
 
+def duracoes_dos_videos(jogo):
+    """{'_duracoes.tsv': bytes}: Id<TAB>duração (s)<TAB>arquivo no disco<TAB>nome (MovieNNNNN.usm) de cada vídeo com legenda transcrita
+    (textos/legendas/). Na história da 7.0.0 o C# toca o vídeo sem dizer o Id ao Lua: o vigia do xluavideomanager
+    reconhece o vídeo pelo arquivo, se o achar no player, ou pela duração (GetCurMovieLength)."""
+    import legendas_video as LV
+    ids = {n[:-4] for n in T.indice().get('legendas', {})}
+    if not ids:
+        return {}
+    tit = LV.titulos(); linhas = set()
+    for arq, nomes in LV.videos_do_manifesto(jogo).items():
+        quais = {i for n in nomes for i, _ in tit.get(n, []) if i in ids}
+        if not quais:
+            continue
+        caminho = next((c for c in (os.path.join(jogo, PREF + p, arq) for p in ('document/matrix', 'resource/matrix'))
+                        if os.path.exists(c)), None)
+        dur = LV.duracao(caminho) if caminho else None
+        if dur:
+            linhas.update(f'{i}\t{dur:.3f}\t{arq}\t{os.path.basename(nomes[0])}' for i in quais)
+    cab = '# PGR PT-BR | vídeos com legenda transcrita: Id<tab>duração (s)<tab>arquivo no disco<tab>nome do vídeo'
+    return {'_duracoes.tsv': ('\n'.join([cab] + sorted(linhas, key=lambda l: int(l.split('\t')[0]))) + '\n').encode('utf-8')}
+
+
 def _ler(nome):
     return open(os.path.join(RECURSOS, nome), 'rb').read()
 
@@ -418,7 +440,7 @@ def main():
                           patched_sha256=h))
         blobs_extra[f'objects/{h}.tsv'] = dados
     ref = next(iter(T.indice().get('legendas', {}).values()), None)     # bundle de referência das legendas
-    for nome, dados in sorted(legendas_dos_videos().items()):
+    for nome, dados in sorted({**legendas_dos_videos(), **duracoes_dos_videos(jogo)}.items()):
         h = sha(dados)
         files.append(dict(path='PGR-PTBR/Legendas/' + nome, source=PREF + ref, blob=f'objects/{h}.tsv', size=len(dados),
                           baseline_sha256=sha(original(jogo, PREF + ref, nossos)), original_sha256=None,
