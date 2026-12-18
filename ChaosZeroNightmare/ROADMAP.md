@@ -20,14 +20,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-18 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**69,3% traduzido**: 121.782 de 175.742 textos (53.960 pendentes). Arquivos: 229 de 261 completos; faltam 32 (0 🔄 parciais e 32 ⬜ não iniciados).
+**69,4% traduzido**: 122.040 de 175.742 textos (53.702 pendentes). Arquivos: 230 de 261 completos; faltam 31 (0 🔄 parciais e 31 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 15.609 / 15.609 | 0 | 34 / 0 / 0 | 0 |
 | historia | 100,0% | 77.623 / 77.623 | 0 | 27 / 0 / 0 | 0 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
-| tabelas | 22,7% | 15.873 / 69.833 | 53.960 | 74 / 0 / 32 | 32 |
+| tabelas | 23,1% | 16.131 / 69.833 | 53.702 | 75 / 0 / 31 | 31 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -209,7 +209,7 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 11. Demais tabelas (`tabelas/` restantes) — ⬜ [muito alto]
 
-<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 25,4% (11.527 de 45.379 textos); 33.852 pendentes em 27 de 96 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 26,0% (11.785 de 45.379 textos); 33.594 pendentes em 26 de 96 arquivo(s).<!-- /etapa -->
 
 ~45 mil textos, ~400 mil palavras: itens, conquistas, missões, cidade, tutoriais, tooltips, codex, arquivo,
 eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Priorizar o que aparece em menus
@@ -268,7 +268,7 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## tabelas
 
-22,7% traduzido · 53.960 pendentes · 32 arquivo(s) faltando (0 🔄, 32 ⬜) e 74 ✅ completo(s).
+23,1% traduzido · 53.702 pendentes · 31 arquivo(s) faltando (0 🔄, 31 ⬜) e 75 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -303,5 +303,4 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `tabelas/hidden.json` | 0,0% | 304 | 304 |
 | ⬜ | `tabelas/shortcut.json` | 0,0% | 299 | 299 |
 | ⬜ | `tabelas/chapter.json` | 0,0% | 267 | 267 |
-| ⬜ | `tabelas/name.json` | 0,0% | 258 | 258 |
 <!-- mapa:fim -->
