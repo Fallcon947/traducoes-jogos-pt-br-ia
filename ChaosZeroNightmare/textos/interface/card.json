@@ -6,7 +6,7 @@
   "card_def": ["Defense", "Defesa"],
   "card_skill": ["Skill", "Habilidade"],
   "card_soul": ["Soul", "Alma"],
-  "card_abnorm": ["Status Ailment", "Ailmento de status"],
+  "card_abnorm": ["Status Ailment", "Efeito Negativo"],
   "card_select_up": ["Card to upgrade", "Carta para aprimorar"],
   "card_select_delete": ["Card to remove", "Carta para remover"],
   "card_place_deck": ["Draw Pile", "Pilha de Compra"],
