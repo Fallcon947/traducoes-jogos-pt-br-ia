@@ -506,7 +506,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Friends from Fairy Tales* | Amigos dos Contos de Fadas | masc. | carta | — |
 | Frost Charge* | Investida Gélida | fem. | carta; aparece em Dados Salvos e Epifanias | Carga Gélida |
 | Full Metal Hurricane* | Furacão de Metal | masc. | carta; aparece em Dados Salvos e Epifanias | — |
-| Greatsword* | Espadão | masc. | tipo de carta ("cartas Espadão") | — |
+| Greatsword* | Espadão | masc. | tipo de carta ("cartas Espadão"); a arma de Renoa, Greatsword Aquila, é "Montante Aquila" | — |
 | Hunter* | Caçador | masc. | classe | — |
 | Knife Toss* | Arremesso de Faca | masc. | carta | — |
 | Machine Gun* | Metralhadora | fem. | carta | — |

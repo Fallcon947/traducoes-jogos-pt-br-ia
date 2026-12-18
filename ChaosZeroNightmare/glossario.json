@@ -3158,7 +3158,8 @@
   "genero": "m",
   "notas": "chefe anjo de Diallos (lança elétrica); \"o Massacre\"",
   "variantes": [],
-  "status": "proposta"
+  "status": "proposta",
+  "maiusculas": true
  },
  {
   "termo": "Dominion",
@@ -3176,7 +3177,8 @@
   "genero": "m",
   "notas": "criatura do Vazio que devora mentes",
   "variantes": [],
-  "status": "proposta"
+  "status": "proposta",
+  "maiusculas": true
  },
  {
   "termo": "Golden Mane",
@@ -3595,7 +3597,8 @@
   "genero": "m",
   "notas": "área não identificada de Vida em Chamas",
   "variantes": [],
-  "status": "proposta"
+  "status": "proposta",
+  "maiusculas": true
  },
  {
   "termo": "Stalk of Life",
@@ -3798,7 +3801,7 @@
   "traducao": "Espadão",
   "categoria": "carta",
   "genero": "m",
-  "notas": "tipo de carta (\"cartas Espadão\")",
+  "notas": "tipo de carta (\"cartas Espadão\"); a arma de Renoa, Greatsword Aquila, é \"Montante Aquila\"",
   "variantes": [],
   "status": "proposta"
  },
