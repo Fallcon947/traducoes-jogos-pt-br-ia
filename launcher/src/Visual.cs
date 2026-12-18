@@ -13,18 +13,42 @@ using System.Security.Cryptography;
 using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
-// Ícone de cada jogo: <Pasta>/icone.png, se houver; senão, o do executável do jogo instalado.
+// Ícone de cada jogo. Enquanto procura a pasta (e se não a achar), o cartão mostra em preto e branco o
+// <Pasta>/icone.png do pacote; achada a pasta, mostra colorido o ícone do executável do jogo (ou o icone.png).
 // Sem nenhum dos dois, a tela desenha as iniciais do jogo (o repositório não leva arte dos jogos).
 public static class Icones {
     [DllImport("user32.dll", CharSet = CharSet.Unicode)]
     static extern int PrivateExtractIcons(string arquivo, int indice, int cx, int cy, IntPtr[] icones, int[] ids, int quantidade, int flags);
     [DllImport("user32.dll")] static extern bool DestroyIcon(IntPtr icone);
 
+    // Ícone colorido do jogo achado: o do executável na pasta do jogo; sem ele, o icone.png do pacote.
     public static Image Carregar(Jogo jogo, string pastaJogo) {
+        return DaPasta(jogo, pastaJogo) ?? DoPacote(jogo);
+    }
+
+    public static Image DoPacote(Jogo jogo) {
         try {
             string png = Path.Combine(jogo.Base, "icone.png");
             if (File.Exists(png)) using (var s = Image.FromFile(png)) return new Bitmap(s);
         } catch { }
+        return null;
+    }
+
+    // Cópia em tons de cinza (luminância), com a transparência do original.
+    public static Image Cinza(Image img) {
+        if (img == null) return null;
+        var bmp = new Bitmap(img.Width, img.Height);
+        var m = new System.Drawing.Imaging.ColorMatrix(new[] {
+            new[] { 0.299f, 0.299f, 0.299f, 0, 0 }, new[] { 0.587f, 0.587f, 0.587f, 0, 0 }, new[] { 0.114f, 0.114f, 0.114f, 0, 0 },
+            new[] { 0f, 0, 0, 1, 0 }, new[] { 0f, 0, 0, 0, 1 } });
+        using (var g = Graphics.FromImage(bmp)) using (var a = new System.Drawing.Imaging.ImageAttributes()) {
+            a.SetColorMatrix(m);
+            g.DrawImage(img, new Rectangle(0, 0, img.Width, img.Height), 0, 0, img.Width, img.Height, GraphicsUnit.Pixel, a);
+        }
+        return bmp;
+    }
+
+    static Image DaPasta(Jogo jogo, string pastaJogo) {
         if (string.IsNullOrEmpty(pastaJogo)) return null;
         string exe = Path.Combine(pastaJogo, jogo.Exe);
         if (!File.Exists(exe)) return null;
@@ -62,14 +86,28 @@ public static class Visual {
         return s.Length == 0 ? "?" : s;
     }
 
-    public static void Icone(Graphics g, Image icone, Jogo jogo, RectangleF r) {
+    // cinza: jogo ainda não achado (as iniciais saem em cinza; o ícone já vem em cinza de Icones.Cinza).
+    public static void Icone(Graphics g, Image icone, Jogo jogo, RectangleF r, bool cinza = false) {
         g.SmoothingMode = SmoothingMode.AntiAlias; g.InterpolationMode = InterpolationMode.HighQualityBicubic;
         if (icone != null) { g.DrawImage(icone, r); return; }
+        Color cor = cinza ? Color.FromArgb(120, 126, 138) : Destaque;
         using (var p = Arredondado(r, r.Width * 0.22f))
-        using (var b = new LinearGradientBrush(r, ControlPaint.Light(Destaque, 0.15f), ControlPaint.Dark(Destaque, 0.2f), 45f)) g.FillPath(b, p);
+        using (var b = new LinearGradientBrush(r, ControlPaint.Light(cor, 0.15f), ControlPaint.Dark(cor, 0.2f), 45f)) g.FillPath(b, p);
         using (var f = new Font("Segoe UI Semibold", r.Height * 0.34f, GraphicsUnit.Pixel))
         using (var fmt = new StringFormat { Alignment = StringAlignment.Center, LineAlignment = StringAlignment.Center })
             g.DrawString(Iniciais(jogo.Nome), f, Brushes.White, r, fmt);
+    }
+
+    // Anel de carregamento no centro de r, sobre um disco escuro: um arco que gira (angulo em graus).
+    public static void Carregando(Graphics g, RectangleF r, float angulo) {
+        g.SmoothingMode = SmoothingMode.AntiAlias;
+        float lado = Math.Min(r.Width, r.Height) * 0.46f, espessura = Math.Max(3f, lado * 0.09f);
+        var disco = new RectangleF(r.X + (r.Width - lado) / 2, r.Y + (r.Height - lado) / 2, lado, lado);
+        using (var b = new SolidBrush(Color.FromArgb(170, Fundo))) g.FillEllipse(b, disco);
+        disco.Inflate(-lado * 0.2f, -lado * 0.2f);
+        using (var trilho = new Pen(Color.FromArgb(70, 255, 255, 255), espessura)) g.DrawEllipse(trilho, disco);
+        using (var arco = new Pen(DestaqueSobre, espessura) { StartCap = LineCap.Round, EndCap = LineCap.Round })
+            g.DrawArc(arco, disco, angulo, 100);
     }
 
     public static BotaoPlano Botao(string texto, bool primario) { return new BotaoPlano(texto, primario); }
@@ -173,19 +211,37 @@ public class PainelDesenho : Panel {
 }
 
 // Cartão clicável de um jogo na tela inicial.
+// Enquanto procura a pasta, mostra o ícone em preto e branco com um anel de carregamento; achada a pasta,
+// o ícone colorido (Icone). Sem pasta, fica o preto e branco.
 public class CartaoJogo : Control {
     public readonly Jogo Jogo;
-    public Image Icone;
+    public Image Icone;                   // colorido, da pasta do jogo; null enquanto não acha
+    public readonly Image IconeCinza;     // icone.png do pacote em tons de cinza
     public string Estado = "Procurando a pasta do jogo...";
     public Color CorEstado = Visual.TextoFraco;
-    bool sobre;
+    bool sobre, procurando = true;
+    float giro;
+    readonly Timer relogio = new Timer { Interval = 30 };
+
+    public bool Procurando {
+        get { return procurando; }
+        set { procurando = value; relogio.Enabled = value; Invalidate(); }
+    }
 
     public CartaoJogo(Jogo jogo) {
         Jogo = jogo;
+        using (var original = Icones.DoPacote(jogo)) IconeCinza = Icones.Cinza(original);
+        relogio.Tick += (s, e) => { giro = (giro + 9) % 360; Invalidate(new Rectangle((Width - 112) / 2, 28, 112, 112)); };
+        relogio.Enabled = true;
         SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer |
                  ControlStyles.ResizeRedraw | ControlStyles.Selectable, true);
         BackColor = Visual.Fundo; Size = new Size(230, 282); Margin = new Padding(0, 0, 24, 24);
         Cursor = Cursors.Hand; TabStop = true; AccessibleName = jogo.Nome; AccessibleRole = AccessibleRole.PushButton;
+    }
+
+    protected override void Dispose(bool disposing) {
+        if (disposing) { relogio.Dispose(); if (IconeCinza != null) IconeCinza.Dispose(); }
+        base.Dispose(disposing);
     }
 
     protected override void OnMouseEnter(EventArgs e) { sobre = true; Invalidate(); base.OnMouseEnter(e); }
@@ -209,7 +265,10 @@ public class CartaoJogo : Control {
             using (var pen = new Pen(ativo ? Visual.Destaque : Visual.Borda, ativo ? 2f : 1f)) g.DrawPath(pen, p);
         }
         const float lado = 108;
-        Visual.Icone(g, Icone, Jogo, new RectangleF((Width - lado) / 2, 30, lado, lado));
+        var ri = new RectangleF((Width - lado) / 2, 30, lado, lado);
+        bool achado = !procurando && Icone != null;
+        Visual.Icone(g, achado ? Icone : IconeCinza, Jogo, ri, !achado);
+        if (procurando) Visual.Carregando(g, ri, giro);
         using (var fmt = new StringFormat { Alignment = StringAlignment.Center, Trimming = StringTrimming.EllipsisWord }) {
             using (var f = new Font("Segoe UI Semibold", 12.5f)) using (var b = new SolidBrush(Visual.Texto))
                 g.DrawString(Jogo.Nome, f, b, new RectangleF(14, 154, Width - 28, 52), fmt);
