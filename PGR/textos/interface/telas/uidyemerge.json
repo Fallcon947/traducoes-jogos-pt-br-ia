@@ -1,7 +1,7 @@
 {
   "prefab:resource/matrix/544c16dd51ccc413.uab": {
     "_nome": "assets/product/ui/prefab/uidyemerge/uidyemergepopuptips.prefab",
-    "-8661992297499420374": {"m_Text": ["Tips", "Dicas"]},
+    "-8661992297499420374": {"m_Text": ["Tips", "Aviso"]},
     "-7897465268057400694": {"m_Text": ["Incomplete", "Incompleto"]},
     "-7893558086822900077": {"m_Text": ["Clear 1-1 in Hard Difficulty", "Concluir 1-1 na dificuldade Difícil"]},
     "-5770807233803106499": {"m_Text": ["Back", "Voltar"]},
@@ -48,11 +48,11 @@
   "prefab:resource/matrix/f660a035b238a19d.uab": {
     "_nome": "assets/product/ui/prefab/uidyemerge/uidyemergegame.prefab",
     "-6790701588748663991": {"m_Text": ["Reawakening", "Despertar renovado"]},
-    "3170186999060413889": {"m_Text": ["Tips", "Dicas"]},
+    "3170186999060413889": {"m_Text": ["Tips", "Aviso"]},
     "-9210096330790698381": {"m_Text": ["Next Stage", "Próxima etapa"]},
     "-7972648804324665988": {"m_Text": ["Main", "Principal"]},
     "-7190561412980893322": {"m_Text": ["Back", "Voltar"]},
-    "-6777275905147040071": {"m_Text": ["Tips", "Dicas"]},
+    "-6777275905147040071": {"m_Text": ["Tips", "Aviso"]},
     "-4452701439564501956": {"m_Text": ["Back", "Voltar"]},
     "-4122570686314833813": {"m_Text": ["Main", "Principal"]},
     "-3513105843269515022": {"m_Text": ["Main", "Principal"]},

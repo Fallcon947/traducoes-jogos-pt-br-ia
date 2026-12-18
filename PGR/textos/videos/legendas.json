@@ -1,358 +1,310 @@
 {
-  "video:External/VideoPC/Movie10018.usm": {
-    "_nome": "Refugee Luna in 520 version",
-    "_ids": "10018",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10020.usm": {
-    "_nome": "Summer Event Vera Banner",
-    "_ids": "10022",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10056.usm": {
-    "_nome": "Noan Update Animated Cutscene",
-    "_ids": "10056",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10071.usm": {
-    "_nome": "Lee: Hyperreal_Story_Lee Calculation & Navigation",
-    "_ids": "10071",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10072.usm": {
-    "_nome": "3rd Year Anniversary S Ayla Version_Story Cutscene",
-    "_ids": "10072",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10075.usm": {
-    "_nome": "Lucia: Crimson Weave Version_Execution of Boss",
-    "_ids": "10075",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10080.usm": {
-    "_nome": "No. 21: Feral Version_Boss Deployed",
-    "_ids": "10080",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10081.usm": {
-    "_nome": "No. 21: Feral Version_Boss Phase Change",
-    "_ids": "10081",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10082.usm": {
-    "_nome": "No. 21: Feral Version_Text Story Cutscene",
-    "_ids": "10082",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
   "video:External/VideoPC/Movie10085.usm": {
     "_nome": "A Noctis Version_Western Town Deployment Timeline Modified Video",
     "_ids": "10085",
-    "0": {"_tempo": "30.98-33.58", "Text": ["Hey. where are you going? ", null]},
-    "1": {"_tempo": "35.10-41.37", "Text": ["(C'mon. loser! Haha. hit me! C'mon! Here! Huh?! Aargh!)\\nAre you picking a fight?\\n(Ha? Why are you gawking like that? You aren't afraid. are you?)\\n(Haha! C'mon. y'all! Bring it on!)\\n(How embarrassing! C'mon! Hit here!)", null]},
-    "2": {"_tempo": "44.63-45.93", "Text": ["What the heck!", null]}
-  },
-  "video:External/VideoPC/Movie10086.usm": {
-    "_nome": "Echo Version_Echo on the Operating Table",
-    "_ids": "10086",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10087.usm": {
-    "_nome": "Echo Version_Echo Jumps off the Transport Craft",
-    "_ids": "10087",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10088.usm": {
-    "_nome": "Echo Version_Echo Kicks the Captain",
-    "_ids": "10088",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10089.usm": {
-    "_nome": "Echo Version_Echo Dragged Away by Lee's Commandant on Screen",
-    "_ids": "10089",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10105.usm": {
-    "_nome": "S Watanabe Version_Boss Entering",
-    "_ids": "10105",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
+    "0": {"_tempo": "30.98-33.58", "Text": ["Hey. where are you going? ", "Ei. Aonde você pensa que vai?"]},
+    "1": {"_tempo": "35.10-41.37", "Text": ["(C'mon. loser! Haha. hit me! C'mon! Here! Huh?! Aargh!)\\nAre you picking a fight?\\n(Ha? Why are you gawking like that? You aren't afraid. are you?)\\n(Haha! C'mon. y'all! Bring it on!)\\n(How embarrassing! C'mon! Hit here!)", "(Vem, perdedor! Haha. Me bate! Vem! Aqui! Hã?! Aaah!)\\nTá procurando briga?\\n(Hã? Por que tá me encarando assim? Não tá com medo, tá?)\\n(Haha! Vem, todo mundo! Podem vir!)\\n(Que vergonha! Vem! Bate aqui!)"]},
+    "2": {"_tempo": "44.63-45.93", "Text": ["What the heck!", "Mas que droga!"]}
   },
   "video:External/VideoPC/Movie10117.usm": {
     "_nome": "S Qu_Text Copy CG",
     "_ids": "10117",
-    "0": {"_tempo": "0.33-2.96", "Text": ["About to reach the self-check termination threshold.", null]},
-    "1": {"_tempo": "3.00-3.75", "Text": ["Huaxu...", null]},
-    "2": {"_tempo": "4.62-5.38", "Text": ["When the countdown ends...", null]},
-    "3": {"_tempo": "7.92-9.92", "Text": ["What will happen?", null]},
-    "4": {"_tempo": "9.92-11.92", "Text": ["The future is unknown.", null]},
-    "5": {"_tempo": "13.71-15.17", "Text": ["The future...", null]},
-    "6": {"_tempo": "37.75-39.21", "Text": ["Tabula Akasha", null]},
-    "7": {"_tempo": "39.21-40.62", "Text": ["Self-check has been terminated.", null]},
-    "8": {"_tempo": "41.08-42.12", "Text": ["Huaxu! ", null]},
-    "9": {"_tempo": "42.71-43.75", "Text": ["Farewell, Qu.", null]},
-    "10": {"_tempo": "44.58-45.79", "Text": ["It's time for you to go back.", null]},
-    "11": {"_tempo": "48.50-51.25", "Text": ["Warning! Tabula Akasha data error.", null]},
-    "12": {"_tempo": "52.96-55.54", "Text": ["Tabula Akasha...", null]},
-    "13": {"_tempo": "56.17-58.79", "Text": ["I just saw... Kowloong... is in danger.", null]}
-  },
-  "video:External/VideoPC/Movie10118.usm": {
-    "_nome": "Teddy: Decryptor_Boss Deployed",
-    "_ids": "10118",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10119.usm": {
-    "_nome": "Teddy: Decryptor_Boss Phase Change",
-    "_ids": "10119",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10125.usm": {
-    "_nome": "S Luna_Stage_Boss Phase Change",
-    "_ids": "10125",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10127.usm": {
-    "_nome": "S Luna_Text Cutscene",
-    "_ids": "10127",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
+    "0": {"_tempo": "0.33-2.96", "Text": ["About to reach the self-check termination threshold.", "Prestes a atingir o limite de encerramento do autodiagnóstico."]},
+    "1": {"_tempo": "3.00-3.75", "Text": ["Huaxu...", "Huaxu..."]},
+    "2": {"_tempo": "4.62-5.38", "Text": ["When the countdown ends...", "Quando a contagem regressiva acabar..."]},
+    "3": {"_tempo": "7.92-9.92", "Text": ["What will happen?", "O que vai acontecer?"]},
+    "4": {"_tempo": "9.92-11.92", "Text": ["The future is unknown.", "O futuro é desconhecido."]},
+    "5": {"_tempo": "13.71-15.17", "Text": ["The future...", "O futuro..."]},
+    "6": {"_tempo": "37.75-39.21", "Text": ["Tabula Akasha", "Tabula Akasha"]},
+    "7": {"_tempo": "39.21-40.62", "Text": ["Self-check has been terminated.", "Autodiagnóstico encerrado."]},
+    "8": {"_tempo": "41.08-42.12", "Text": ["Huaxu! ", "Huaxu! "]},
+    "9": {"_tempo": "42.71-43.75", "Text": ["Farewell, Qu.", "Adeus, Qu."]},
+    "10": {"_tempo": "44.58-45.79", "Text": ["It's time for you to go back.", "É hora de você voltar."]},
+    "11": {"_tempo": "48.50-51.25", "Text": ["Warning! Tabula Akasha data error.", "Alerta! Erro nos dados da Tabula Akasha."]},
+    "12": {"_tempo": "52.96-55.54", "Text": ["Tabula Akasha...", "Tabula Akasha..."]},
+    "13": {"_tempo": "56.17-58.79", "Text": ["I just saw... Kowloong... is in danger.", "Eu acabei de ver... Kowloong... está em perigo."]}
   },
   "video:External/VideoPC/Movie10128.usm": {
     "_nome": "S Luna_Text Cutscene (PV Cut)",
     "_ids": "10128",
-    "0": {"_tempo": "0.28-1.75", "Text": ["We're still disconnected.", null]},
-    "1": {"_tempo": "1.93-3.53", "Text": ["What's taking Babylonia so long...", null]},
-    "2": {"_tempo": "3.77-4.58", "Text": ["Wait,", null]},
-    "3": {"_tempo": "4.70-6.05", "Text": ["what's that?", null]},
-    "4": {"_tempo": "9.27-9.98", "Text": ["Warning", null]},
-    "5": {"_tempo": "10.17-11.75", "Text": ["Abnormal Punishing concentration", null]},
-    "6": {"_tempo": "12.38-13.13", "Text": ["Warning", null]},
-    "7": {"_tempo": "13.27-14.57", "Text": ["Abnormal Punishing concentration", null]},
-    "8": {"_tempo": "15.18-16.37", "Text": ["That direction...", null]},
-    "9": {"_tempo": "17.02-18.58", "Text": ["It's the Inver-Hetero Tower!", null]}
-  },
-  "video:External/VideoPC/Movie10135.usm": {
-    "_nome": "S Hanying_Stage 4CG Fake Lee's Attack",
-    "_ids": "10135",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10136.usm": {
-    "_nome": "S Hanying_Stage 5CG Elevator Skirmish",
-    "_ids": "10136",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10141.usm": {
-    "_nome": "S万事_BOSS入场",
-    "_ids": "10141",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10147.usm": {
-    "_nome": "S Fire Lucia_TL",
-    "_ids": "10147",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10149.usm": {
-    "_nome": "S Fire Lucia_Phase Change 1: Pursuit Across Dimensions",
-    "_ids": "10149",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10150.usm": {
-    "_nome": "S Fire Lucia_Phase Change 2: Out of the Rift",
-    "_ids": "10150",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10154.usm": {
-    "_nome": "A Yata_Boss Entering",
-    "_ids": "10154",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10158.usm": {
-    "_nome": "S Nanami TL_Luna Snow Walk",
-    "_ids": "10158",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10160.usm": {
-    "_nome": "S Nanami TL_Multiple Nanami Convergence",
-    "_ids": "10160",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10169.usm": {
-    "_nome": "The Merciful One_Boss Entering",
-    "_ids": "10169",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10171.usm": {
-    "_nome": "The Merciful One_Text Cutscene",
-    "_ids": "10171",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10175.usm": {
-    "_nome": "Selena_Boss Entering",
-    "_ids": "10175",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10176.usm": {
-    "_nome": "Selena_Boss Phase Change",
-    "_ids": "10176",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
+    "0": {"_tempo": "0.28-1.75", "Text": ["We're still disconnected.", "Continuamos sem conexão."]},
+    "1": {"_tempo": "1.93-3.53", "Text": ["What's taking Babylonia so long...", "Por que Babylonia está demorando tanto..."]},
+    "2": {"_tempo": "3.77-4.58", "Text": ["Wait,", "Espera,"]},
+    "3": {"_tempo": "4.70-6.05", "Text": ["what's that?", "o que é aquilo?"]},
+    "4": {"_tempo": "9.27-9.98", "Text": ["Warning", "Aviso"]},
+    "5": {"_tempo": "10.17-11.75", "Text": ["Abnormal Punishing concentration", "Concentração anormal de Punishing"]},
+    "6": {"_tempo": "12.38-13.13", "Text": ["Warning", "Aviso"]},
+    "7": {"_tempo": "13.27-14.57", "Text": ["Abnormal Punishing concentration", "Concentração anormal de Punishing"]},
+    "8": {"_tempo": "15.18-16.37", "Text": ["That direction...", "Essa direção..."]},
+    "9": {"_tempo": "17.02-18.58", "Text": ["It's the Inver-Hetero Tower!", "É a Torre Inver-Hetero!"]}
   },
   "video:External/VideoPC/Movie10233.usm": {
     "_nome": "V7.0BOSS入场男指",
     "_ids": "10233",
-    "0": {"_tempo": "6.60-13.07", "Text": ["When the Punishing Virus harvests a civilization, they drift through the Fog, arriving here.", null]},
-    "1": {"_tempo": "14.57-21.03", "Text": ["And now, they shall become the stepping stones to transcend the Filtering.", null]}
+    "0": {"_tempo": "6.60-13.07", "Text": ["When the Punishing Virus harvests a civilization, they drift through the Fog, arriving here.", "Quando o Vírus Punishing colhe uma civilização, ela vaga pela Névoa até chegar aqui."]},
+    "1": {"_tempo": "14.57-21.03", "Text": ["And now, they shall become the stepping stones to transcend the Filtering.", "E agora vão se tornar os degraus para transcender a Filtragem."]}
   },
   "video:External/VideoPC/Movie10234.usm": {
     "_nome": "V7.0BOSS入场女指",
     "_ids": "10234",
-    "0": {"_tempo": "6.60-13.07", "Text": ["When the Punishing Virus harvests a civilization, they drift through the Fog, arriving here.", null]},
-    "1": {"_tempo": "14.57-21.03", "Text": ["And now, they shall become the stepping stones to transcend the Filtering.", null]},
-    "2": {"_tempo": "25.53-28.53", "Text": ["The Understanding Sefirah is embracing the contaminating memetic.", null]},
-    "3": {"_tempo": "29.07-36.00", "Text": ["Though our goals align, I'm afraid we must stand on opposing sides.", null]},
-    "4": {"_tempo": "36.07-39.73", "Text": ["The contaminating memetic has not fulfilled its purpose.", null]},
-    "5": {"_tempo": "39.73-43.47", "Text": ["If you're inclined to seek mutual destruction...", null]},
-    "6": {"_tempo": "44.00-47.33", "Text": ["Then come and take it yourself.", null]}
+    "0": {"_tempo": "6.60-13.07", "Text": ["When the Punishing Virus harvests a civilization, they drift through the Fog, arriving here.", "Quando o Vírus Punishing colhe uma civilização, ela vaga pela Névoa até chegar aqui."]},
+    "1": {"_tempo": "14.57-21.03", "Text": ["And now, they shall become the stepping stones to transcend the Filtering.", "E agora vão se tornar os degraus para transcender a Filtragem."]},
+    "2": {"_tempo": "25.53-28.53", "Text": ["The Understanding Sefirah is embracing the contaminating memetic.", "A Sefirah Compreensiva está abraçando a memética contaminante."]},
+    "3": {"_tempo": "29.07-36.00", "Text": ["Though our goals align, I'm afraid we must stand on opposing sides.", "Embora nossos objetivos coincidam, receio que estejamos em lados opostos."]},
+    "4": {"_tempo": "36.07-39.73", "Text": ["The contaminating memetic has not fulfilled its purpose.", "A memética contaminante ainda não cumpriu seu propósito."]},
+    "5": {"_tempo": "39.73-43.47", "Text": ["If you're inclined to seek mutual destruction...", "Se você está disposto à destruição mútua..."]},
+    "6": {"_tempo": "44.00-47.33", "Text": ["Then come and take it yourself.", "Então venha tomá-la você mesmo."]}
   },
   "video:External/VideoPC/Movie10235.usm": {
     "_nome": "V7.0文案过场男指",
     "_ids": "10235",
-    "0": {"_tempo": "9.25-16.21", "Text": ["Allow me to show you—the path to civilization's ultimate end.", null]},
-    "1": {"_tempo": "19.04-26.00", "Text": ["When disaster strikes, primal fear follows.", null]},
-    "2": {"_tempo": "27.79-36.29", "Text": ["Despair—that is the ultimate truth of \"understanding\" all life.", null]},
-    "3": {"_tempo": "67.42-71.25", "Text": ["Civilizations across every universe have proven...", null]},
-    "4": {"_tempo": "72.08-78.00", "Text": ["that only through my path will they endure.", null]},
-    "5": {"_tempo": "80.33-89.88", "Text": ["Those who perished with their civilizations, along with their despairing wills, all lend me their support.", null]},
-    "6": {"_tempo": "99.12-106.62", "Text": ["I will \"understand\" every flaw in the individual. I will accept every fragility of life.", null]},
-    "7": {"_tempo": "108.17-116.96", "Text": ["I will carry the life of every civilization to transcend the great Filtering, with a single unified will!", null]},
-    "8": {"_tempo": "118.46-123.12", "Text": ["And you!! You cannot control this predetermined fate either!!!", null]},
-    "9": {"_tempo": "132.58-137.25", "Text": ["No single person can stand against the emotions of an entire universe.", null]},
-    "10": {"_tempo": "139.79-143.46", "Text": ["What's buried in this land is more than just despair.", null]},
-    "11": {"_tempo": "144.96-149.38", "Text": ["When calamity descends, someone always rises to meet it.", null]},
-    "12": {"_tempo": "151.92-160.21", "Text": ["That which gave you and me life, and which let us grow, was nothing more than countless tiny acts of courage.", null]},
-    "13": {"_tempo": "162.75-166.42", "Text": ["I can carry every \"hope\" buried here.", null]},
-    "14": {"_tempo": "168.67-173.08", "Text": ["Every Dominik, every vanguard from every world... will grant me their strength.", null]},
-    "15": {"_tempo": "179.96-185.42", "Text": ["I will lead those children who have returned home—and shatter your delusions.", null]}
+    "0": {"_tempo": "9.25-16.21", "Text": ["Allow me to show you—the path to civilization's ultimate end.", "Permita-me mostrar—o caminho para o fim derradeiro da civilização."]},
+    "1": {"_tempo": "19.04-26.00", "Text": ["When disaster strikes, primal fear follows.", "Quando o desastre chega, o medo primordial vem atrás."]},
+    "2": {"_tempo": "27.79-36.29", "Text": ["Despair—that is the ultimate truth of \"understanding\" all life.", "Desespero—essa é a verdade derradeira de \"compreender\" toda a vida."]},
+    "3": {"_tempo": "67.42-71.25", "Text": ["Civilizations across every universe have proven...", "Civilizações de todos os universos provaram..."]},
+    "4": {"_tempo": "72.08-78.00", "Text": ["that only through my path will they endure.", "que só pelo meu caminho elas vão perdurar."]},
+    "5": {"_tempo": "80.33-89.88", "Text": ["Those who perished with their civilizations, along with their despairing wills, all lend me their support.", "Os que pereceram com suas civilizações, com suas vontades desesperadas, todos me dão seu apoio."]},
+    "6": {"_tempo": "99.12-106.62", "Text": ["I will \"understand\" every flaw in the individual. I will accept every fragility of life.", "Vou \"compreender\" cada falha do indivíduo. Vou aceitar cada fragilidade da vida."]},
+    "7": {"_tempo": "108.17-116.96", "Text": ["I will carry the life of every civilization to transcend the great Filtering, with a single unified will!", "Vou levar a vida de cada civilização a transcender a grande Filtragem, com uma única vontade unificada!"]},
+    "8": {"_tempo": "118.46-123.12", "Text": ["And you!! You cannot control this predetermined fate either!!!", "E você!! Você também não pode controlar este destino predeterminado!!!"]},
+    "9": {"_tempo": "132.58-137.25", "Text": ["No single person can stand against the emotions of an entire universe.", "Ninguém sozinho pode enfrentar as emoções de um universo inteiro."]},
+    "10": {"_tempo": "139.79-143.46", "Text": ["What's buried in this land is more than just despair.", "O que está enterrado nesta terra é mais do que desespero."]},
+    "11": {"_tempo": "144.96-149.38", "Text": ["When calamity descends, someone always rises to meet it.", "Quando a calamidade desce, sempre há quem se levante para enfrentá-la."]},
+    "12": {"_tempo": "151.92-160.21", "Text": ["That which gave you and me life, and which let us grow, was nothing more than countless tiny acts of courage.", "O que deu vida a você e a mim, e nos deixou crescer, não foi nada além de incontáveis pequenos atos de coragem."]},
+    "13": {"_tempo": "162.75-166.42", "Text": ["I can carry every \"hope\" buried here.", "Eu posso carregar cada \"esperança\" enterrada aqui."]},
+    "14": {"_tempo": "168.67-173.08", "Text": ["Every Dominik, every vanguard from every world... will grant me their strength.", "Cada Dominik, cada vanguarda de cada mundo... vai me dar sua força."]},
+    "15": {"_tempo": "179.96-185.42", "Text": ["I will lead those children who have returned home—and shatter your delusions.", "Vou guiar as crianças que voltaram para casa—e despedaçar suas ilusões."]}
   },
   "video:External/VideoPC/Movie10236.usm": {
     "_nome": "V7.0文案过场女指",
     "_ids": "10236",
-    "0": {"_tempo": "9.25-16.21", "Text": ["Allow me to show you—the path to civilization's ultimate end.", null]},
-    "1": {"_tempo": "19.04-26.00", "Text": ["When disaster strikes, primal fear follows.", null]},
-    "2": {"_tempo": "27.79-36.29", "Text": ["Despair—that is the ultimate truth of \"understanding\" all life.", null]},
-    "3": {"_tempo": "67.42-71.25", "Text": ["Civilizations across every universe have proven...", null]},
-    "4": {"_tempo": "72.08-78.00", "Text": ["that only through my path will they endure.", null]},
-    "5": {"_tempo": "80.33-89.88", "Text": ["Those who perished with their civilizations, along with their despairing wills, all lend me their support.", null]},
-    "6": {"_tempo": "99.12-106.62", "Text": ["I will \"understand\" every flaw in the individual. I will accept every fragility of life.", null]},
-    "7": {"_tempo": "108.17-116.96", "Text": ["I will carry the life of every civilization to transcend the great Filtering, with a single unified will!", null]},
-    "8": {"_tempo": "118.46-123.12", "Text": ["And you!! You cannot control this predetermined fate either!!!", null]},
-    "9": {"_tempo": "132.58-137.25", "Text": ["No single person can stand against the emotions of an entire universe.", null]},
-    "10": {"_tempo": "139.79-143.46", "Text": ["What's buried in this land is more than just despair.", null]},
-    "11": {"_tempo": "144.96-149.38", "Text": ["When calamity descends, someone always rises to meet it.", null]},
-    "12": {"_tempo": "151.92-160.21", "Text": ["That which gave you and me life, and which let us grow, was nothing more than countless tiny acts of courage.", null]},
-    "13": {"_tempo": "162.75-166.42", "Text": ["I can carry every \"hope\" buried here.", null]},
-    "14": {"_tempo": "168.67-173.08", "Text": ["Every Dominik, every vanguard from every world... will grant me their strength.", null]},
-    "15": {"_tempo": "179.96-185.42", "Text": ["I will lead those children who have returned home—and shatter your delusions.", null]}
+    "0": {"_tempo": "9.25-16.21", "Text": ["Allow me to show you—the path to civilization's ultimate end.", "Permita-me mostrar—o caminho para o fim derradeiro da civilização."]},
+    "1": {"_tempo": "19.04-26.00", "Text": ["When disaster strikes, primal fear follows.", "Quando o desastre chega, o medo primordial vem atrás."]},
+    "2": {"_tempo": "27.79-36.29", "Text": ["Despair—that is the ultimate truth of \"understanding\" all life.", "Desespero—essa é a verdade derradeira de \"compreender\" toda a vida."]},
+    "3": {"_tempo": "67.42-71.25", "Text": ["Civilizations across every universe have proven...", "Civilizações de todos os universos provaram..."]},
+    "4": {"_tempo": "72.08-78.00", "Text": ["that only through my path will they endure.", "que só pelo meu caminho elas vão perdurar."]},
+    "5": {"_tempo": "80.33-89.88", "Text": ["Those who perished with their civilizations, along with their despairing wills, all lend me their support.", "Os que pereceram com suas civilizações, com suas vontades desesperadas, todos me dão seu apoio."]},
+    "6": {"_tempo": "99.12-106.62", "Text": ["I will \"understand\" every flaw in the individual. I will accept every fragility of life.", "Vou \"compreender\" cada falha do indivíduo. Vou aceitar cada fragilidade da vida."]},
+    "7": {"_tempo": "108.17-116.96", "Text": ["I will carry the life of every civilization to transcend the great Filtering, with a single unified will!", "Vou levar a vida de cada civilização a transcender a grande Filtragem, com uma única vontade unificada!"]},
+    "8": {"_tempo": "118.46-123.12", "Text": ["And you!! You cannot control this predetermined fate either!!!", "E você!! Você também não pode controlar este destino predeterminado!!!"]},
+    "9": {"_tempo": "132.58-137.25", "Text": ["No single person can stand against the emotions of an entire universe.", "Ninguém sozinho pode enfrentar as emoções de um universo inteiro."]},
+    "10": {"_tempo": "139.79-143.46", "Text": ["What's buried in this land is more than just despair.", "O que está enterrado nesta terra é mais do que desespero."]},
+    "11": {"_tempo": "144.96-149.38", "Text": ["When calamity descends, someone always rises to meet it.", "Quando a calamidade desce, sempre há quem se levante para enfrentá-la."]},
+    "12": {"_tempo": "151.92-160.21", "Text": ["That which gave you and me life, and which let us grow, was nothing more than countless tiny acts of courage.", "O que deu vida a você e a mim, e nos deixou crescer, não foi nada além de incontáveis pequenos atos de coragem."]},
+    "13": {"_tempo": "162.75-166.42", "Text": ["I can carry every \"hope\" buried here.", "Eu posso carregar cada \"esperança\" enterrada aqui."]},
+    "14": {"_tempo": "168.67-173.08", "Text": ["Every Dominik, every vanguard from every world... will grant me their strength.", "Cada Dominik, cada vanguarda de cada mundo... vai me dar sua força."]},
+    "15": {"_tempo": "179.96-185.42", "Text": ["I will lead those children who have returned home—and shatter your delusions.", "Vou guiar as crianças que voltaram para casa—e despedaçar suas ilusões."]}
   },
   "video:External/VideoPC/Movie10237.usm": {
     "_nome": "V7.0boss战结束",
     "_ids": "10237",
-    "0": {"_tempo": "15.79-24.00", "Text": ["Arius... contaminating memetic—this is the apocalypse humanity has brought you!!", null]}
+    "0": {"_tempo": "15.79-24.00", "Text": ["Arius... contaminating memetic—this is the apocalypse humanity has brought you!!", "Arius... memética contaminante—este é o apocalipse que a humanidade trouxe para você!!"]}
   },
   "video:External/VideoPC/Movie10238.usm": {
     "_nome": "V7.0boss一转二",
     "_ids": "10238",
-    "0": {"_tempo": "0.00-1.83", "Text": ["The time has come.", null]},
-    "1": {"_tempo": "2.30-8.13", "Text": ["Ancient wishes of fallen civilizations—become one with me.", null]},
-    "2": {"_tempo": "13.47-20.23", "Text": ["Perhaps killing each other like savages doesn't quite demonstrate the full scope of this calamity.", null]},
-    "3": {"_tempo": "23.23-35.93", "Text": ["So, go see for yourself—everything I have foreseen, and the inevitable end of every civilization.", null]}
+    "0": {"_tempo": "0.00-1.83", "Text": ["The time has come.", "Chegou a hora."]},
+    "1": {"_tempo": "2.30-8.13", "Text": ["Ancient wishes of fallen civilizations—become one with me.", "Antigos desejos de civilizações caídas: tornem-se um comigo."]},
+    "2": {"_tempo": "13.47-20.23", "Text": ["Perhaps killing each other like savages doesn't quite demonstrate the full scope of this calamity.", "Talvez matar uns aos outros como selvagens não mostre toda a dimensão desta calamidade."]},
+    "3": {"_tempo": "23.23-35.93", "Text": ["So, go see for yourself—everything I have foreseen, and the inevitable end of every civilization.", "Então vá ver com seus próprios olhos: tudo o que previ e o fim inevitável de toda civilização."]}
   },
   "video:External/VideoPC/Movie10239.usm": {
     "_nome": "V7.0boss三转四",
     "_ids": "10239",
-    "0": {"_tempo": "6.10-8.30", "Text": ["I'm so close...", null]},
-    "1": {"_tempo": "12.17-19.17", "Text": ["Every Agent Zero before you knew nothing of the Punishing Virus's ultimate design.", null]},
-    "2": {"_tempo": "19.30-22.17", "Text": ["Resplendent, boundless \"Understanding\"—", null]},
-    "3": {"_tempo": "22.40-25.10", "Text": ["embrace this graveyard in my stead!", null]},
-    "4": {"_tempo": "25.73-28.97", "Text": ["The grief and despair of civilizations past and future...", null]},
-    "5": {"_tempo": "29.53-32.23", "Text": ["Let it all be heaped upon me.", null]},
-    "6": {"_tempo": "47.00-48.57", "Text": ["Bear witness!", null]},
-    "7": {"_tempo": "50.07-61.43", "Text": ["The moment when all returns to silence.", null]}
+    "0": {"_tempo": "6.10-8.30", "Text": ["I'm so close...", "Estou tão perto..."]},
+    "1": {"_tempo": "12.17-19.17", "Text": ["Every Agent Zero before you knew nothing of the Punishing Virus's ultimate design.", "Nenhum Agente Zero antes de você conhecia o desígnio final do Vírus Punishing."]},
+    "2": {"_tempo": "19.30-22.17", "Text": ["Resplendent, boundless \"Understanding\"—", "Resplandecente e infinita \"Compreensão\"—"]},
+    "3": {"_tempo": "22.40-25.10", "Text": ["embrace this graveyard in my stead!", "abrace este cemitério no meu lugar!"]},
+    "4": {"_tempo": "25.73-28.97", "Text": ["The grief and despair of civilizations past and future...", "O luto e o desespero das civilizações passadas e futuras..."]},
+    "5": {"_tempo": "29.53-32.23", "Text": ["Let it all be heaped upon me.", "Que tudo isso recaia sobre mim."]},
+    "6": {"_tempo": "47.00-48.57", "Text": ["Bear witness!", "Testemunhe!"]},
+    "7": {"_tempo": "50.07-61.43", "Text": ["The moment when all returns to silence.", "O momento em que tudo volta ao silêncio."]}
   },
   "video:External/VideoPC/Movie10240.usm": {
     "_nome": "Aerial Combat Begins",
     "_ids": "10240",
-    "0": {"_tempo": "0.30-6.60", "Text": ["If the Filtering is inevitable, what difference is there between destruction and rebirth?", null]},
-    "1": {"_tempo": "7.57-15.37", "Text": ["I shall lead all beings through the silence, so they may be reborn from the ashes.", null]},
-    "2": {"_tempo": "16.07-19.40", "Text": ["Your madness ends here, Arius.", null]},
-    "3": {"_tempo": "20.03-23.07", "Text": ["I will make sure of it myself.", null]}
+    "0": {"_tempo": "0.30-6.60", "Text": ["If the Filtering is inevitable, what difference is there between destruction and rebirth?", "Se a Filtragem é inevitável, que diferença há entre destruição e renascimento?"]},
+    "1": {"_tempo": "7.57-15.37", "Text": ["I shall lead all beings through the silence, so they may be reborn from the ashes.", "Conduzirei todos os seres pelo silêncio, para que renasçam das cinzas."]},
+    "2": {"_tempo": "16.07-19.40", "Text": ["Your madness ends here, Arius.", "Sua loucura acaba aqui, Arius."]},
+    "3": {"_tempo": "20.03-23.07", "Text": ["I will make sure of it myself.", "Vou garantir isso pessoalmente."]}
   },
   "video:External/VideoPC/Movie10243.usm": {
     "_nome": "V7.0空战混剪",
     "_ids": "10243",
-    "0": {"_tempo": "0.00-0.00", "Text": ["​", null]}
+    "0": {"_tempo": "0.00-0.00", "Text": ["​", "​"]}
   },
   "video:External/VideoPC/Movie10244.usm": {
     "_nome": "7.0囚笼玛格丽特入场",
     "_ids": "10244",
-    "0": {"_tempo": "0.00-0.00", "Text": ["​", null]}
+    "0": {"_tempo": "0.00-0.00", "Text": ["​", "​"]}
   },
   "video:External/VideoPC/Movie50010.usm": {
     "_nome": "v7.0卡俄斯主线S级动态漫-尼科拉之死",
     "_ids": "50010",
-    "0": {"_tempo": "0.54-5.83", "Text": ["Turn it counterclockwise three times, and the Omega Core will explode.", null]},
-    "1": {"_tempo": "8.58-9.58", "Text": ["...Commander?", null]},
-    "2": {"_tempo": "11.04-16.08", "Text": ["Yes, soldiers. I am asking you to sacrifice yourselves.", null]},
-    "3": {"_tempo": "16.83-20.67", "Text": ["I am asking you to honor the oath you swore beneath the flag,", null]},
-    "4": {"_tempo": "20.96-23.58", "Text": ["and lay down your lives for victory.", null]},
-    "5": {"_tempo": "24.12-27.46", "Text": ["I am asking all of you to become Dominik.", null]},
-    "6": {"_tempo": "28.46-32.54", "Text": ["The Mutated Punishing Virus might wear the same face as ours,", null]},
-    "7": {"_tempo": "32.96-37.88", "Text": ["But we, true humans, are capable of what they are not—", null]},
-    "8": {"_tempo": "38.58-43.29", "Text": ["We conquer fear, and sacrifice ourselves where it counts.", null]},
-    "9": {"_tempo": "45.54-46.96", "Text": ["...You can't be serious.", null]},
-    "10": {"_tempo": "48.54-54.08", "Text": ["We're not Constructs... this suicidal attack is meaningless!", null]},
-    "11": {"_tempo": "63.71-66.92", "Text": ["Tell me. How did this war begin?", null]},
-    "12": {"_tempo": "69.33-72.25", "Text": ["What is it that took away everything you held dear?!", null]},
-    "13": {"_tempo": "74.04-79.08", "Text": ["To the Punishing Virus, we humans are despicable!", null]},
-    "14": {"_tempo": "80.33-84.04", "Text": ["This war has never approved that life has any meaning!", null]},
-    "15": {"_tempo": "85.46-90.38", "Text": ["And yet, you've kept fighting all this time. Why?", null]},
-    "16": {"_tempo": "92.08-99.88", "Text": ["Our fallen comrades, all those bodies heaped in the trenches—what did they die for?", null]},
-    "17": {"_tempo": "101.00-107.71", "Text": ["Gray Raven stands at our backs. All of humanity is waiting for the signal to strike back.", null]},
-    "18": {"_tempo": "108.25-112.00", "Text": ["To forge every meaningless sacrifice into victory—", null]},
-    "19": {"_tempo": "112.79-115.00", "Text": ["That is something only we can do!", null]},
-    "20": {"_tempo": "116.33-122.38", "Text": ["That is the only meaning behind every drop of blood we have shed!", null]},
-    "21": {"_tempo": "122.92-130.33", "Text": ["So, open fire! Unleash your fury, and give meaning to every man and woman we have lost!", null]},
-    "22": {"_tempo": "130.33-132.79", "Text": ["For the stars we may never reach—", null]},
-    "23": {"_tempo": "133.54-138.04", "Text": ["Roar, then lay down your lives.", null]},
-    "24": {"_tempo": "185.71-188.50", "Text": ["Charge toward death itself!", null]},
-    "25": {"_tempo": "189.12-194.42", "Text": ["Race across the plains, scale the mountains! For the final victory—", null]},
-    "26": {"_tempo": "195.46-199.75", "Text": ["Roar with everything you have! Burn with everything you are!!!", null]},
-    "27": {"_tempo": "208.33-215.04", "Text": ["1400... 593... 58.", null]},
-    "28": {"_tempo": "217.46-226.17", "Text": ["Every soul bound for the stars... is ready to blaze.", null]},
-    "29": {"_tempo": "232.00-234.33", "Text": ["May every child of Earth...", null]},
-    "30": {"_tempo": "240.75-242.17", "Text": ["sail...", null]},
-    "31": {"_tempo": "245.12-247.83", "Text": ["...to the stars.", null]}
+    "0": {"_tempo": "0.54-5.83", "Text": ["Turn it counterclockwise three times, and the Omega Core will explode.", "Gire três vezes no sentido anti-horário, e o Núcleo Ômega vai explodir."]},
+    "1": {"_tempo": "8.58-9.58", "Text": ["...Commander?", "...Comandante?"]},
+    "2": {"_tempo": "11.04-16.08", "Text": ["Yes, soldiers. I am asking you to sacrifice yourselves.", "Sim, soldados. Estou pedindo que se sacrifiquem."]},
+    "3": {"_tempo": "16.83-20.67", "Text": ["I am asking you to honor the oath you swore beneath the flag,", "Estou pedindo que honrem o juramento que fizeram diante da bandeira"]},
+    "4": {"_tempo": "20.96-23.58", "Text": ["and lay down your lives for victory.", "e deem a vida pela vitória."]},
+    "5": {"_tempo": "24.12-27.46", "Text": ["I am asking all of you to become Dominik.", "Estou pedindo que todos vocês se tornem Dominik."]},
+    "6": {"_tempo": "28.46-32.54", "Text": ["The Mutated Punishing Virus might wear the same face as ours,", "O Vírus Punishing Mutado pode ter o mesmo rosto que nós,"]},
+    "7": {"_tempo": "32.96-37.88", "Text": ["But we, true humans, are capable of what they are not—", "Mas nós, os verdadeiros humanos, somos capazes do que eles não são—"]},
+    "8": {"_tempo": "38.58-43.29", "Text": ["We conquer fear, and sacrifice ourselves where it counts.", "Vencemos o medo e nos sacrificamos onde importa."]},
+    "9": {"_tempo": "45.54-46.96", "Text": ["...You can't be serious.", "...Não pode estar falando sério."]},
+    "10": {"_tempo": "48.54-54.08", "Text": ["We're not Constructs... this suicidal attack is meaningless!", "Não somos Constructos... este ataque suicida não tem sentido!"]},
+    "11": {"_tempo": "63.71-66.92", "Text": ["Tell me. How did this war begin?", "Diga. Como esta guerra começou?"]},
+    "12": {"_tempo": "69.33-72.25", "Text": ["What is it that took away everything you held dear?!", "O que foi que tirou tudo o que vocês mais amavam?!"]},
+    "13": {"_tempo": "74.04-79.08", "Text": ["To the Punishing Virus, we humans are despicable!", "Para o Vírus Punishing, nós, humanos, somos desprezíveis!"]},
+    "14": {"_tempo": "80.33-84.04", "Text": ["This war has never approved that life has any meaning!", "Esta guerra nunca admitiu que a vida tem algum sentido!"]},
+    "15": {"_tempo": "85.46-90.38", "Text": ["And yet, you've kept fighting all this time. Why?", "E mesmo assim vocês continuaram lutando todo esse tempo. Por quê?"]},
+    "16": {"_tempo": "92.08-99.88", "Text": ["Our fallen comrades, all those bodies heaped in the trenches—what did they die for?", "Nossos companheiros caídos, todos aqueles corpos amontoados nas trincheiras—morreram por quê?"]},
+    "17": {"_tempo": "101.00-107.71", "Text": ["Gray Raven stands at our backs. All of humanity is waiting for the signal to strike back.", "O Gray Raven está às nossas costas. A humanidade inteira espera o sinal para contra-atacar."]},
+    "18": {"_tempo": "108.25-112.00", "Text": ["To forge every meaningless sacrifice into victory—", "Forjar cada sacrifício sem sentido em vitória—"]},
+    "19": {"_tempo": "112.79-115.00", "Text": ["That is something only we can do!", "Isso é algo que só nós podemos fazer!"]},
+    "20": {"_tempo": "116.33-122.38", "Text": ["That is the only meaning behind every drop of blood we have shed!", "É o único sentido de cada gota de sangue que derramamos!"]},
+    "21": {"_tempo": "122.92-130.33", "Text": ["So, open fire! Unleash your fury, and give meaning to every man and woman we have lost!", "Então abram fogo! Soltem a sua fúria e deem sentido a cada homem e mulher que perdemos!"]},
+    "22": {"_tempo": "130.33-132.79", "Text": ["For the stars we may never reach—", "Pelas estrelas que talvez nunca alcancemos—"]},
+    "23": {"_tempo": "133.54-138.04", "Text": ["Roar, then lay down your lives.", "Rujam, e depois deem a vida."]},
+    "24": {"_tempo": "185.71-188.50", "Text": ["Charge toward death itself!", "Avancem rumo à própria morte!"]},
+    "25": {"_tempo": "189.12-194.42", "Text": ["Race across the plains, scale the mountains! For the final victory—", "Cruzem as planícies, escalem as montanhas! Pela vitória final—"]},
+    "26": {"_tempo": "195.46-199.75", "Text": ["Roar with everything you have! Burn with everything you are!!!", "Rujam com tudo o que têm! Queimem com tudo o que são!!!"]},
+    "27": {"_tempo": "208.33-215.04", "Text": ["1400... 593... 58.", "1400... 593... 58."]},
+    "28": {"_tempo": "217.46-226.17", "Text": ["Every soul bound for the stars... is ready to blaze.", "Cada alma rumo às estrelas... está pronta para arder."]},
+    "29": {"_tempo": "232.00-234.33", "Text": ["May every child of Earth...", "Que cada filho da Terra..."]},
+    "30": {"_tempo": "240.75-242.17", "Text": ["sail...", "navegue..."]},
+    "31": {"_tempo": "245.12-247.83", "Text": ["...to the stars.", "...até as estrelas."]}
   },
   "video:External/VideoPC/Movie50011.usm": {
     "_nome": "v7.1卡俄斯主线S级动态漫-卡俄斯成神",
     "_ids": "50011",
-    "0": {"_tempo": "0.58-1.83", "Text": ["And so,", null]},
-    "1": {"_tempo": "2.71-5.04", "Text": ["life turns into a seed.", null]},
-    "2": {"_tempo": "6.88-10.54", "Text": ["Sinking deeper, and deeper into the soil.", null]},
-    "3": {"_tempo": "13.25-17.25", "Text": ["Time stumbles aimlessly through the dark.", null]},
-    "4": {"_tempo": "19.58-20.54", "Text": ["And then...", null]},
-    "5": {"_tempo": "22.04-24.17", "Text": ["she hears a song.", null]},
-    "6": {"_tempo": "26.96-30.54", "Text": ["A voice calls out for a dream to come.", null]},
-    "7": {"_tempo": "126.92-131.46", "Text": ["Day after day, she hears endless cries.", null]},
-    "8": {"_tempo": "131.46-134.12", "Text": ["She feels boundless pain.", null]},
-    "9": {"_tempo": "134.12-137.25", "Text": ["She witnesses countless regrets.", null]},
-    "10": {"_tempo": "137.42-143.17", "Text": ["Thousands... millions... billions of them.", null]},
-    "11": {"_tempo": "144.92-149.08", "Text": ["Until she can no longer separate her own heart,", null]},
-    "12": {"_tempo": "150.04-151.83", "Text": ["her own memories, from theirs.", null]},
-    "13": {"_tempo": "151.83-153.54", "Text": ["I want to embrace them all.", null]},
-    "14": {"_tempo": "153.54-156.62", "Text": ["She leaves \"herself\" behind,", null]},
-    "15": {"_tempo": "156.62-158.62", "Text": ["and becomes all of \"us.\"", null]},
-    "16": {"_tempo": "158.62-161.12", "Text": ["I want to save them all.", null]},
-    "17": {"_tempo": "162.54-165.17", "Text": ["Her body turns into a trunk.", null]},
-    "18": {"_tempo": "165.50-169.12", "Text": ["Her mind expands into a forest.", null]},
-    "19": {"_tempo": "169.29-171.33", "Text": ["From this moment on,", null]},
-    "20": {"_tempo": "171.83-176.33", "Text": ["every new life buds from her branches,", null]},
-    "21": {"_tempo": "176.71-182.58", "Text": ["and every passing soul returns to her roots.", null]}
+    "0": {"_tempo": "0.58-1.83", "Text": ["And so,", "E assim,"]},
+    "1": {"_tempo": "2.71-5.04", "Text": ["life turns into a seed.", "a vida se torna semente."]},
+    "2": {"_tempo": "6.88-10.54", "Text": ["Sinking deeper, and deeper into the soil.", "Afundando cada vez mais no solo."]},
+    "3": {"_tempo": "13.25-17.25", "Text": ["Time stumbles aimlessly through the dark.", "O tempo tropeça sem rumo pela escuridão."]},
+    "4": {"_tempo": "19.58-20.54", "Text": ["And then...", "E então..."]},
+    "5": {"_tempo": "22.04-24.17", "Text": ["she hears a song.", "ela ouve uma canção."]},
+    "6": {"_tempo": "26.96-30.54", "Text": ["A voice calls out for a dream to come.", "Uma voz chama por um sonho que há de vir."]},
+    "7": {"_tempo": "126.92-131.46", "Text": ["Day after day, she hears endless cries.", "Dia após dia, ela ouve gritos sem fim."]},
+    "8": {"_tempo": "131.46-134.12", "Text": ["She feels boundless pain.", "Ela sente uma dor sem limites."]},
+    "9": {"_tempo": "134.12-137.25", "Text": ["She witnesses countless regrets.", "Ela testemunha incontáveis arrependimentos."]},
+    "10": {"_tempo": "137.42-143.17", "Text": ["Thousands... millions... billions of them.", "Milhares... milhões... bilhões deles."]},
+    "11": {"_tempo": "144.92-149.08", "Text": ["Until she can no longer separate her own heart,", "Até não conseguir mais separar o próprio coração,"]},
+    "12": {"_tempo": "150.04-151.83", "Text": ["her own memories, from theirs.", "as próprias memórias, das deles."]},
+    "13": {"_tempo": "151.83-153.54", "Text": ["I want to embrace them all.", "Quero abraçar todos eles."]},
+    "14": {"_tempo": "153.54-156.62", "Text": ["She leaves \"herself\" behind,", "Ela deixa \"a si mesma\" para trás"]},
+    "15": {"_tempo": "156.62-158.62", "Text": ["and becomes all of \"us.\"", "e se torna todos \"nós\"."]},
+    "16": {"_tempo": "158.62-161.12", "Text": ["I want to save them all.", "Quero salvar todos eles."]},
+    "17": {"_tempo": "162.54-165.17", "Text": ["Her body turns into a trunk.", "Seu corpo se torna um tronco."]},
+    "18": {"_tempo": "165.50-169.12", "Text": ["Her mind expands into a forest.", "Sua mente se expande numa floresta."]},
+    "19": {"_tempo": "169.29-171.33", "Text": ["From this moment on,", "Deste momento em diante,"]},
+    "20": {"_tempo": "171.83-176.33", "Text": ["every new life buds from her branches,", "cada nova vida brota de seus galhos,"]},
+    "21": {"_tempo": "176.71-182.58", "Text": ["and every passing soul returns to her roots.", "e cada alma que parte volta às suas raízes."]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100001.usm": {
+    "_nome": "Babylonia Opening Video",
+    "_ids": "100001",
+    "0": {"_tempo": "10.43-12.07", "Text": ["Gray Raven Commandant.", "Comandante da Gray Raven."]},
+    "1": {"_tempo": "16.37-20.67", "Text": ["Identity verification complete—Gray Raven Commandant.", "Verificação de identidade concluída: Comandante da Gray Raven."]},
+    "2": {"_tempo": "20.97-24.73", "Text": ["Access to military transit station authorized.", "Acesso à estação de trânsito militar autorizado."]},
+    "3": {"_tempo": "25.03-29.43", "Text": ["Approaching Section B-2167: Commercial District.", "Aproximando-se do Setor B-2167: Distrito Comercial."]},
+    "4": {"_tempo": "29.67-31.63", "Text": ["May your day be productive.", "Tenha um dia produtivo."]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100002.usm": {
+    "_nome": "Lucia: Pyroath Affection Story",
+    "_ids": "100002",
+    "0": {"_tempo": "0.67-1.80", "Text": ["Commandant...", "Comandante..."]},
+    "1": {"_tempo": "30.90-33.70", "Text": ["Commandant, hold on to my hand!", "Comandante, segure a minha mão!"]},
+    "2": {"_tempo": "36.97-44.10", "Text": ["We might return to the beginning, or the end, or wind up on a completely new path.", "Podemos voltar ao começo, ou ao fim, ou acabar num caminho totalmente novo."]},
+    "3": {"_tempo": "44.10-49.73", "Text": ["But when we open our eyes again, we'll find each other, won't we?", "Mas, quando abrirmos os olhos de novo, vamos nos encontrar, não vamos?"]},
+    "4": {"_tempo": "50.00-56.50", "Text": ["No matter how this ends, Commandant, I'll be there, waiting for you.", "Não importa como isso termine, Comandante, eu vou estar lá, esperando por você."]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100003.usm": {
+    "_nome": "Babylonia Opening Story 2",
+    "_ids": "100003",
+    "0": {"_tempo": "13.83-15.40", "Text": ["There you are, Commandant.", "Aí está você, Comandante."]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100201.usm": {
+    "_nome": "Rosetta Opening Motion Comic 1",
+    "_ids": "100201",
+    "0": {"_tempo": "6.25-9.25", "Text": ["60，80……50.", "60，80……50."]},
+    "1": {"_tempo": "9.25-11.00", "Text": ["Stabilize the frame!", "Estabilizem o frame!"]},
+    "2": {"_tempo": "36.25-37.75", "Text": ["High-frequency fluctuations in the frame!", "Flutuações de alta frequência no frame!"]},
+    "3": {"_tempo": "37.75-39.38", "Text": ["Enable emergency mode!", "Ativem o modo de emergência!"]},
+    "4": {"_tempo": "41.50-43.50", "Text": ["You're not a worthy vessel.", "Você não é um receptáculo digno."]},
+    "5": {"_tempo": "45.50-46.54", "Text": ["You don't get to...", "Você não tem o direito de..."]},
+    "6": {"_tempo": "47.25-49.38", "Text": ["represent \"Sophiasburgh.\"", "representar \"Sophiasburgh\"."]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100202.usm": {
+    "_nome": "Rosetta Deep Dive Motion Comic 2",
+    "_ids": "100202",
+    "0": {"_tempo": "1.92-3.38", "Text": ["Running final checks.", "Executando as verificações finais."]},
+    "1": {"_tempo": "3.38-4.38", "Text": ["Vitals normal,", "Sinais vitais normais,"]},
+    "2": {"_tempo": "4.38-5.67", "Text": ["connection stable,", "conexão estável,"]},
+    "3": {"_tempo": "5.67-7.29", "Text": ["machine ID verified.", "ID da máquina verificado."]},
+    "4": {"_tempo": "10.88-12.38", "Text": ["Dive subject: Rosetta.", "Sujeito do mergulho: Rosetta."]},
+    "5": {"_tempo": "12.38-14.12", "Text": ["Anchor point in M.I.N.D. confirmed.", "Ponto de ancoragem na M.I.N.D. confirmado."]},
+    "6": {"_tempo": "15.62-16.79", "Text": ["Initiating dive!", "Iniciando o mergulho!"]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100204.usm": {
+    "_nome": "v4.2 Rosetta Babylonia Prologue - 13",
+    "_ids": "100204",
+    "0": {"_tempo": "8.03-9.47", "Text": ["That move... ", "Esse golpe... "]},
+    "1": {"_tempo": "9.87-11.83", "Text": ["You're the Construct who attacked us back in the Arctic, aren't you?", "Você é o Constructo que nos atacou lá no Ártico, não é?"]},
+    "2": {"_tempo": "11.87-13.60", "Text": ["This world is still fractured. ", "Este mundo continua fraturado. "]},
+    "3": {"_tempo": "14.73-19.70", "Text": ["Babylonia is nothing more than a bubble drifting through space.", "Babylonia não passa de uma bolha à deriva no espaço."]},
+    "4": {"_tempo": "21.23-23.20", "Text": ["You over there, Commandant, listen closely. ", "Você aí, Comandante, ouça bem. "]},
+    "5": {"_tempo": "23.83-28.73", "Text": ["I am Zack, sixth ruler of Sophiasburgh, the Frostheart Emperor.", "Eu sou Zack, sexto soberano de Sophiasburgh, o Imperador Frostheart."]},
+    "6": {"_tempo": "30.73-37.80", "Text": ["This time, I will lead the forgotten dead and bring this world under one rule.", "Desta vez, vou liderar os mortos esquecidos e pôr este mundo sob um só domínio."]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100209.usm": {
+    "_nome": "v4.2罗塞塔空花序章-13男指",
+    "_ids": "100209",
+    "0": {"_tempo": "8.03-9.47", "Text": ["That move... ", "Esse golpe... "]},
+    "1": {"_tempo": "9.87-11.83", "Text": ["You're the Construct who attacked us back in the Arctic, aren't you?", "Você é o Constructo que nos atacou lá no Ártico, não é?"]},
+    "2": {"_tempo": "11.87-13.60", "Text": ["This world is still fractured. ", "Este mundo continua fraturado. "]},
+    "3": {"_tempo": "14.73-19.70", "Text": ["Babylonia is nothing more than a bubble drifting through space.", "Babylonia não passa de uma bolha à deriva no espaço."]},
+    "4": {"_tempo": "21.23-23.20", "Text": ["You over there, Commandant, listen closely. ", "Você aí, Comandante, ouça bem. "]},
+    "5": {"_tempo": "23.83-28.73", "Text": ["I am Zack, sixth ruler of Sophiasburgh, the Frostheart Emperor.", "Eu sou Zack, sexto soberano de Sophiasburgh, o Imperador Frostheart."]},
+    "6": {"_tempo": "30.73-37.80", "Text": ["This time, I will lead the forgotten dead and bring this world under one rule.", "Desta vez, vou liderar os mortos esquecidos e pôr este mundo sob um só domínio."]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100210.usm": {
+    "_nome": "v4.5法奥斯历程结尾视频-17男指",
+    "_ids": "100210",
+    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", "Por decreto oficial: ao Comandante do Gray Raven, "]},
+    "1": {"_tempo": "4.47-9.17", "Text": ["for outstanding performance and distinguished service during the F.O.S.Homecoming Campaign,", "pelo desempenho excepcional e pelos serviços distintos na Campanha de Retorno da F.O.S.,"]},
+    "2": {"_tempo": "9.23-12.03", "Text": ["is hereby awarded the Medal of Highest Honor.", "é concedida a Medalha de Honra Máxima."]},
+    "3": {"_tempo": "12.60-14.40", "Text": ["And for saving my students,", "E por salvar meus alunos"]},
+    "4": {"_tempo": "14.53-18.77", "Text": ["safeguarding the future of Babylonia itself, you have my thanks.", "e proteger o futuro da própria Babylonia, você tem a minha gratidão."]},
+    "5": {"_tempo": "18.90-21.23", "Text": ["On behalf of the military command,", "Em nome do comando militar,"]},
+    "6": {"_tempo": "21.30-25.23", "Text": ["I express our deepest respect to every soldier who fought with valor", "expresso nosso mais profundo respeito a cada soldado que lutou com bravura"]},
+    "7": {"_tempo": "25.23-28.77", "Text": ["and served with selflessness in this campaign.", "e serviu com abnegação nesta campanha."]},
+    "8": {"_tempo": "29.30-32.00", "Text": ["Though unknown dangers still await,", "Embora perigos desconhecidos ainda nos aguardem,"]},
+    "9": {"_tempo": "32.00-36.20", "Text": ["I am confident that nothing can halt our advance now.", "estou confiante de que nada pode deter o nosso avanço agora."]},
+    "10": {"_tempo": "36.70-40.33", "Text": ["Humanity will overcome the Punishing Virus", "A humanidade vai vencer o Vírus Punishing"]},
+    "11": {"_tempo": "40.37-43.17", "Text": ["and reclaim our homeland—", "e retomar o nosso lar—"]},
+    "12": {"_tempo": "43.30-45.90", "Text": ["our Earth!", "a nossa Terra!"]},
+    "13": {"_tempo": "45.90-51.17", "Text": ["Finally, let me conclude today's ceremony with these words:", "Por fim, encerro a cerimônia de hoje com estas palavras:"]},
+    "14": {"_tempo": "51.77-53.40", "Text": ["—May peace", "—Que a paz"]},
+    "15": {"_tempo": "53.53-57.83", "Text": ["be with every child of Earth!", "esteja com cada filho da Terra!"]}
+  },
+  "video:External/VideoPC/BigWorld/SkyGarden/Movie100213.usm": {
+    "_nome": "v4.5法奥斯历程结尾视频-17女指",
+    "_ids": "100213",
+    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", "Por decreto oficial: ao Comandante do Gray Raven, "]},
+    "1": {"_tempo": "4.47-9.17", "Text": ["for outstanding performance and distinguished service during the F.O.S.Homecoming Campaign,", "pelo desempenho excepcional e pelos serviços distintos na Campanha de Retorno da F.O.S.,"]},
+    "2": {"_tempo": "9.23-12.03", "Text": ["is hereby awarded the Medal of Highest Honor.", "é concedida a Medalha de Honra Máxima."]},
+    "3": {"_tempo": "12.60-14.40", "Text": ["And for saving my students,", "E por salvar meus alunos"]},
+    "4": {"_tempo": "14.53-18.77", "Text": ["safeguarding the future of Babylonia itself, you have my thanks.", "e proteger o futuro da própria Babylonia, você tem a minha gratidão."]},
+    "5": {"_tempo": "18.90-21.23", "Text": ["On behalf of the military command,", "Em nome do comando militar,"]},
+    "6": {"_tempo": "21.30-25.23", "Text": ["I express our deepest respect to every soldier who fought with valor", "expresso nosso mais profundo respeito a cada soldado que lutou com bravura"]},
+    "7": {"_tempo": "25.23-28.77", "Text": ["and served with selflessness in this campaign.", "e serviu com abnegação nesta campanha."]},
+    "8": {"_tempo": "29.30-32.00", "Text": ["Though unknown dangers still await,", "Embora perigos desconhecidos ainda nos aguardem,"]},
+    "9": {"_tempo": "32.00-36.20", "Text": ["I am confident that nothing can halt our advance now.", "estou confiante de que nada pode deter o nosso avanço agora."]},
+    "10": {"_tempo": "36.70-40.33", "Text": ["Humanity will overcome the Punishing Virus", "A humanidade vai vencer o Vírus Punishing"]},
+    "11": {"_tempo": "40.37-43.17", "Text": ["and reclaim our homeland—", "e retomar o nosso lar—"]},
+    "12": {"_tempo": "43.30-45.90", "Text": ["our Earth!", "a nossa Terra!"]},
+    "13": {"_tempo": "45.90-51.17", "Text": ["Finally, let me conclude today's ceremony with these words:", "Por fim, encerro a cerimônia de hoje com estas palavras:"]},
+    "14": {"_tempo": "51.77-53.40", "Text": ["—May peace", "—Que a paz"]},
+    "15": {"_tempo": "53.53-57.83", "Text": ["be with every child of Earth!", "esteja com cada filho da Terra!"]}
   }
 }

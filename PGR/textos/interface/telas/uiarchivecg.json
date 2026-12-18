@@ -2,7 +2,7 @@
   "prefab:resource/matrix/37c0dbf0ff56f5b0.uab": {
     "_nome": "assets/product/ui/prefab/uiarchivecg.prefab",
     "-9084238132444565178": {"m_Text": ["Main", "Início"]},
-    "-9000175073280184393": {"m_Text": ["Collection Rate", "Taxa de cobrança"]},
+    "-9000175073280184393": {"m_Text": ["Collection Rate", "Coleta"]},
     "-8874233899286471318": {"m_Text": ["Main", "Início"]},
     "-5716415023493816640": {"m_Text": ["Main", "Início"]},
     "-5550714137474358926": {"m_Text": ["Main", "Início"]},

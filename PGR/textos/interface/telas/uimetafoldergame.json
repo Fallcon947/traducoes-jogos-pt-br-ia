@@ -12,8 +12,8 @@
     "-204003086548764454": {"m_Text": ["Send to USB Drive", "Enviar para o pendrive"]},
     "3923763060283998599": {"m_Text": ["Cancel", "Cancelar"]},
     "4431108120712799789": {"m_Text": ["Delete BETA.txt?", "Excluir BETA.txt?"]},
-    "6524948990883999125": {"m_Text": ["Tips", "Dicas"]},
-    "9217051464366178093": {"m_Text": ["Tips", "Dicas"]}
+    "6524948990883999125": {"m_Text": ["Tips", "Aviso"]},
+    "9217051464366178093": {"m_Text": ["Tips", "Aviso"]}
   },
   "prefab:resource/matrix/9ba7884d141b1bde.uab": {
     "_nome": "assets/product/ui/prefab/uimetafoldergame/uimetafoldergamedeletetips.prefab",

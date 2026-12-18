@@ -121,7 +121,7 @@ Nada que dependa da máquina fica no código: as pastas dos jogos vêm de argume
   - arquivos binários do jogo (`*.resS`, `*.uab`), incluindo os de `PGR/recursos/`;
   - código de terceiros em `ChaosZeroNightmare/referencias/`.
 
-  Para montar o pacote do PGR, copie de um release os arquivos de `PGR/recursos/` listados em `indice.json` (os `.resS` e o `xuivideoplayer.lua.bytes`).
+  Para montar o pacote do PGR, copie de um release os arquivos de `PGR/recursos/` listados em `indice.json` (os `.resS` e os scripts `.lua.bytes` dos players de vídeo).
 - Não escreva caminhos da sua máquina, nomes ou e-mails em código, documentação ou commits. Os commits deste repositório usam a identidade local configurada nele (`git config user.name` e `user.email`), não a global.
 
 ## Launcher
@@ -146,7 +146,7 @@ Os montadores (`PGR/extrator/aplicar.py --gravar` e `ChaosZeroNightmare/extrator
 
 A tela inicial mostra um cartão por jogo, em ordem alfabética, com:
 
-- o ícone (`<Pasta>/icone.png` ou o do exe do jogo instalado);
+- o ícone: enquanto o launcher procura a pasta do jogo, o `<Pasta>/icone.png` em preto e branco com um anel de carregamento; achada a pasta, o ícone do exe do jogo instalado, colorido (sem exe, o `icone.png` colorido); sem pasta, fica o preto e branco;
 - a versão instalada do jogo;
 - a compatibilidade com a tradução: em verde, se a versão instalada é a de `traducao.json` e os índices de recursos conferem com o `manifest.json`; em amarelo, se o jogo mudou e é preciso esperar uma nova versão da tradução;
 - a data da última atualização da tradução ("Atualizada em 08/12/2026"), do `atualizado_em` do pacote.
@@ -184,7 +184,7 @@ O motor (`Installer`) é o mesmo para todos: confere o manifest, faz backup dos 
 **Atualizar por cima.** Uma versão nova da tradução se aplica sobre outra já instalada, sem restaurar antes. O arquivo do jogo é aceito quando é o original, a versão do pacote, um hash de `previous_files` ou a tradução que o próprio launcher gravou antes: o `patched_sha256` do diário, sobre o mesmo original (`baseline_sha256`) que o pacote novo espera. Nos arquivos por trechos com outros trechos, os trechos antigos voltam do backup, e o backup é refeito com os trechos da versão nova. Arquivo mexido por terceiros continua recusado.
 
 Linha de comando: `TraducoesPTBR.exe [--jogo <id>] --verify|--apply|--baixar|--restore|--validate-restore|--detectar <pasta> [saida]`. `--apply` e `--baixar` baixam o pacote se preciso; `--verify` usa só o que já estiver no disco.
-Sem `--jogo`, usa `pgr`. Também aceita `--consultar-atualizacoes <saida>` e `--preview` (grava `launcher-inicio.png` e um `launcher-jogo-<id>.png` por jogo ao lado do exe; ficam fora do git).
+Sem `--jogo`, usa `pgr`. Também aceita `--consultar-atualizacoes <saida>` e `--preview` (grava `launcher-procurando.png`, antes de achar as pastas, `launcher-inicio.png` e um `launcher-jogo-<id>.png` por jogo ao lado do exe; ficam fora do git).
 
 Para compilar (todos os `launcher/src/*.cs`, com o `csc.exe` do .NET Framework 4 que vem no Windows):
 

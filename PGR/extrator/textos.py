@@ -133,6 +133,60 @@ def ler_drama(buf):
     return textos
 
 
+def quem_drama(buf):
+    """{posição do texto: {'_tipo', '_quem'}} de uma cena no formato novo, lido da parte binária.
+
+    Depois dos textos vêm os nós da cena, cada um com cabeçalho u16 tipo, u16 número, u16 número do
+    próximo e 4 bytes; os textos são apontados por u16 = posição na lista + 1 (0 = nenhum).
+      307 (mostra a fala): u16 quem fala, u16 texto, u32 Id da voz (share/audio/cv.csv); quem 0 = narração;
+      303 (fala do Comandante): u8, u16 texto;
+      803 (opção de escolha): u16 texto.
+    Os nós têm tamanhos variados e não há índice deles, então são achados pelo cabeçalho (tipo e
+    número seguido do próximo); o texto e o nome têm de existir na lista.
+    Saída como nas cenas antigas: '301' com '_quem' ('' = narração) para falas; '302' para o que o
+    Comandante diz ou escolhe; 'nome' para textos que só aparecem como quem fala. Um texto repetido
+    falado por mais de um personagem leva os nomes separados por ' / '."""
+    import struct
+    textos = ler_drama(buf)
+    if textos is None:
+        return {}
+    n = len(textos); p = 4 + sum(len(t.encode('utf-8')) + 1 for t in textos)
+
+    def nos(tipo):
+        o = p; marca = struct.pack('<H', tipo)
+        while True:
+            o = buf.find(marca, o)
+            if o < 0 or o + 14 > len(buf):
+                return
+            k, prox = struct.unpack_from('<HH', buf, o + 2)
+            if prox == k + 1:
+                yield o
+            o += 1
+    falas = {}; comandante = set()
+    for o in nos(307):
+        quem, txt = struct.unpack_from('<HH', buf, o + 10)
+        if quem <= n and 1 <= txt <= n and quem != txt:
+            nomes = falas.setdefault(txt - 1, [])
+            nome = textos[quem - 1] if quem else ''
+            if nome not in nomes:
+                nomes.append(nome)
+    for tipo, desl in ((303, 11), (803, 10)):
+        for o in nos(tipo):
+            txt = struct.unpack_from('<H', buf, o + desl)[0]
+            if 1 <= txt <= n:
+                comandante.add(txt - 1)
+    so_nomes = {v for ns in falas.values() for v in ns if v}
+    r = {}
+    for i, t in enumerate(textos):
+        if i in falas:
+            r[i] = {'_quem': ' / '.join(falas[i]), '_tipo': '301'}
+        elif i in comandante:
+            r[i] = {'_tipo': '302'}
+        elif t in so_nomes:
+            r[i] = {'_tipo': 'nome'}
+    return r
+
+
 def gravar_drama(buf, troca):
     """Cena no formato novo com os textos trocados: troca(posição, texto) devolve o novo texto ou None.
     A parte binária aponta para os textos pela posição na lista (não por bytes), então fica como está."""

@@ -1,7 +1,7 @@
-# PGR PT-BR v1.8.3 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.8.4 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 87,1% dos textos do jogo traduzidos** (788.719 de 905.327). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 87,1% dos textos do jogo traduzidos** (789.070 de 905.506). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
 Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**. O botão **Atualizações**, na tela inicial, consulta versões novas no GitHub.
@@ -16,8 +16,7 @@ Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mo
 - **Combate e itens:** dicas, objetivos e mensagens das fases de combate; nomes, descrições e lore de todos os itens.
 - **Ainda em inglês:** parte das habilidades dos personagens e dos CUBs, e textos encontrados depois da v1.2 (eventos dos modos de jogo, descrições de fases e chefes, dormitório). Por isso a porcentagem caiu de 98,8% para cerca de 87%: o total de textos aumentou, não houve perda de tradução.
 - **Ainda em inglês desde a versão 7.0.0 do jogo:**
-  - as 45 cenas no formato novo de história (por exemplo, a chegada ao Mt. Huaiwu e a abertura "Across myths and prophecies…"): já extraídas e prontas para traduzir;
-  - as legendas gravadas dentro de 46 vídeos (por exemplo, "I shall lead all beings through the silence…"): também prontas para traduzir. As dos vídeos do mundo aberto (Babylonia) usam outro player e continuam em inglês.
+  - as 45 cenas no formato novo de história (por exemplo, a chegada ao Mt. Huaiwu e a abertura "Across myths and prophecies…"): já extraídas e prontas para traduzir.
 
 ## Como instalar
 
@@ -27,6 +26,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.8.4):** todas as legendas dos vídeos em português (351 falas). Entram as legendas que vinham gravadas em inglês nos vídeos (o Noctis no Velho Oeste, o alerta de Babylonia da S Luna, o capítulo 45 com Arius, a chegada a Babylonia no mundo aberto, a cerimônia da F.O.S.) e as falas desenhadas na própria imagem de 10 vídeos: os PVs da Fronteira Calcinada, da Névoa e da Phylotree de Ousia, os vídeos de recrutamento da Alpha, da Lucia e do Mercy, e as cenas da Haicma e da Bambinata. Os painéis de vídeo do mundo aberto e os vídeos das cenas novas de história passam a mostrar as nossas legendas. Na interface, textos que vazavam da caixa ou estavam errados foram corrigidos ("Aviso" nas confirmações, "Coleta" e "Personagens" no Arquivo, "Encontros" no Manual do Inimigo). Basta aplicar por cima.
 - **Dezembro de 2026 (v1.8.3):** os eventos de combate e as falas durante as batalhas (cerca de 12 mil textos) voltam traduzidos: o pacote agora avisa ao jogo para não conferir a integridade desses dois arquivos. Nos vídeos que têm legenda em português, a legenda em inglês gravada no vídeo deixa de aparecer junto. O pacote já sabe gravar as cenas no formato novo e as legendas gravadas nos vídeos, que entram traduzidas nas próximas versões. Basta aplicar por cima.
 - **Dezembro de 2026 (v1.8.2):** corrige o travamento em "Initializing game" das v1.8 e v1.8.1. Desde a 7.0.0, o jogo confere a integridade de alguns arquivos de combate, e os traduzidos eram recusados. Por isso, os eventos de combate e as falas dentro das batalhas voltam a ficar em inglês. Em compensação, cerca de 200 telas que a atualização do jogo tinha apagado voltam traduzidas. O player de vídeo foi refeito sobre a versão 7.0.0 do jogo, com as legendas. Basta aplicar por cima. Continuam em inglês as 45 cenas no formato novo da 7.0.0 e as legendas gravadas nos vídeos (veja "Ainda em inglês desde a versão 7.0.0 do jogo", acima).
 - **Dezembro de 2026 (v1.8.1):** compatível com o patch do jogo de 17/12/2026 (a versão continua 7.0.0). A tradução é a mesma da v1.8; o patch trouxe só tabelas internas de combate e arquivos do download inicial, sem textos exibidos.

@@ -7,14 +7,14 @@ Uso:
 Os vídeos CRI (.usm) trazem as legendas em blocos @SBT, uma trilha por idioma (0 japonês, 1 chinês simplificado,
 2 inglês, 3 chinês tradicional, 4 coreano). Cada fala tem início e duração em quadros (taxa no próprio bloco).
 O nome do arquivo no disco é um hash; o matrixmanifest diz qual vídeo ele é (External/Video/<nome>.usm), e
-client/video/*videoconfig (extracao/) dá o Id e o título.
+client/video/videoconfig e client/bigworld/common/video/bigworldvideoconfig (extracao/) dão o Id e o título.
 
 Formato em textos/videos/legendas.json: container "video:External/Video<...>/<nome>.usm", com "_nome" (título),
-"_ids" (Ids da VideoConfig que tocam o vídeo) e uma linha por fala ("0", "1"...), com "_tempo" ("início-fim" em
+"_ids" (Ids das tabelas de vídeo que tocam o vídeo) e uma linha por fala ("0", "1"...), com "_tempo" ("início-fim" em
 segundos) e "Text": [EN, PT]. Ao regravar, o PT de uma fala segue a fala com o mesmo EN no mesmo vídeo; fala com
 EN novo fica pendente.
-Ficam de fora os vídeos sem Id na VideoConfig (mundo aberto: outro player, que não lê nossas legendas) e os Ids que
-já têm legenda transcrita em textos/legendas/<Id>.tsv.
+Ficam de fora os vídeos sem Id nessas tabelas, os Ids que já têm legenda transcrita em textos/legendas/<Id>.tsv e
+os vídeos cujas falas em inglês estão vazias (a legenda deles, se houver, é desenhada: legendas_desenhadas.py).
 O aplicar.py gera, para cada Id, um PGR-PTBR/Legendas/<Id>.tsv com as falas (as não traduzidas em inglês), quando
 o vídeo tem ao menos uma traduzida; o player esconde a legenda do vídeo enquanto mostra a nossa.
 Só lê a pasta do jogo; nunca grava nela. Lê todos os vídeos (cerca de 25 GB): leva alguns minutos.
@@ -51,6 +51,36 @@ def legendas(caminho, idioma=INGLES):
         finally:
             d.close()
     return r
+
+
+def blocos(d):
+    """[(posição, assinatura, tamanho)] dos blocos de um .usm, em sequência desde o início (CRID, @SFV, @SFA, @SBT...).
+    Procurar a assinatura no arquivo não serve: "@SFV" aparece antes no CRID, que lista os fluxos."""
+    i = 0; n = len(d)
+    while i + 16 <= n:
+        tam = struct.unpack_from('>I', d, i + 4)[0]
+        yield i, bytes(d[i:i + 4]), tam
+        i += 8 + tam
+
+
+def duracao(caminho):
+    """Duração do vídeo de um .usm em segundos, pelos blocos @SFV de imagem (tempo e taxa de cada quadro), ou None.
+    A taxa é quadros por segundo x 100; o passo do tempo por quadro varia com ela, então é medido."""
+    tempos = []; taxa = 0
+    with open(caminho, 'rb') as fh:
+        if os.fstat(fh.fileno()).st_size == 0:
+            return None
+        d = mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ)
+        try:
+            for p, sig, tam in blocos(d):
+                if sig == b'@SFV' and d[p + 15] & 3 == 0:
+                    t, taxa = struct.unpack_from('>II', d, p + 16); tempos.append(t)
+        finally:
+            d.close()
+    passos = sorted(b - a for a, b in zip(tempos, tempos[1:]) if b > a)
+    if not passos or not taxa:
+        return None
+    return round((max(tempos) / passos[len(passos) // 2] + 1) / (taxa / 100), 3)
 
 
 def _ler(args):
@@ -90,14 +120,17 @@ def videos_do_manifesto(jogo):
 
 
 def titulos():
-    """{External/Video<...>/<nome>.usm: [(Id, Título)]} da VideoConfig, a tabela do player que mostra nossas
-    legendas (xuivideoplayer). Os vídeos do mundo aberto (bigworldvideoconfig) usam outro player e ficam de fora."""
+    """{External/Video<...>/<nome>.usm: [(Id, Título)]} da VideoConfig e da BigWorldVideoConfig (mundo aberto,
+    Ids a partir de 100001). Os players dos dois (xuivideoplayer e os painéis xuibigworldpreview*video) leem a
+    legenda nossa pelo Id."""
     r = {}
-    p = os.path.join(T.EXTRACAO, 'client', 'video', 'videoconfig.csv')
-    for l in csv.DictReader(open(p, encoding='utf-8-sig')):
-        for col in ('VideoUrlPc', 'VideoUrl'):
-            if l.get(col) and (l['Id'], l['Title']) not in r.get(l[col], []):
-                r.setdefault(l[col], []).append((l['Id'], l['Title']))
+    for partes in (('client', 'video', 'videoconfig.csv'),
+                   ('client', 'bigworld', 'common', 'video', 'bigworldvideoconfig.csv')):
+        p = os.path.join(T.EXTRACAO, *partes)
+        for l in csv.DictReader(open(p, encoding='utf-8-sig')):
+            for col in ('VideoUrlPc', 'VideoUrl'):
+                if l.get(col) and (l['Id'], l['Title']) not in r.get(l[col], []):
+                    r.setdefault(l[col], []).append((l['Id'], l['Title']))
     return r
 
 
@@ -124,7 +157,8 @@ def main():
         for k, (rel, subs, erro) in enumerate(pool.imap_unordered(_ler, [(c, n) for n, c in arqs.items()]), 1):
             if erro:
                 erros.append((rel, erro))
-            elif subs:
+            elif any(t.strip() for _, _, t in subs):  # só falas vazias: a legenda, se houver, é desenhada
+                                                       # (legendas_desenhadas.py)
                 achados[rel] = subs
             if k % 100 == 0:
                 print(f'  {k}/{len(arqs)}', flush=True)
