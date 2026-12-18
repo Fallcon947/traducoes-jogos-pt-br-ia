@@ -18,16 +18,16 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-18 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**68,0% traduzido**: 119.500 de 175.742 textos (56.242 pendentes). Arquivos: 219 de 261 completos; faltam 42 (0 🔄 parciais e 42 ⬜ não iniciados).
+**71,5% traduzido**: 125.574 de 175.742 textos (50.168 pendentes). Arquivos: 239 de 261 completos; faltam 22 (2 🔄 parciais e 20 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 15.609 / 15.609 | 0 | 34 / 0 / 0 | 0 |
 | historia | 100,0% | 77.623 / 77.623 | 0 | 27 / 0 / 0 | 0 |
 | interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
-| tabelas | 19,5% | 13.591 / 69.833 | 56.242 | 64 / 0 / 42 | 42 |
+| tabelas | 28,2% | 19.665 / 69.833 | 50.168 | 84 / 2 / 20 | 22 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -179,7 +179,7 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 
 ## 8. Cartas, combatentes e combate (`tabelas/card`, `combatant`, `keyword`, `ego`, `relic`, `savedata`, `stat`, `class`) — ⬜ [muito alto]
 
-<!-- etapa: tabelas/card.json tabelas/combatant.json tabelas/keyword.json tabelas/ego.json tabelas/relic.json tabelas/savedata.json tabelas/stat.json tabelas/class.json -->**Progresso:** 1,4% (155 de 10.876 textos); 10.721 pendentes em 6 de 8 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/card.json tabelas/combatant.json tabelas/keyword.json tabelas/ego.json tabelas/relic.json tabelas/savedata.json tabelas/stat.json tabelas/class.json -->**Progresso:** 10,0% (1.092 de 10.876 textos); 9.784 pendentes em 3 de 8 arquivo(s).<!-- /etapa -->
 
 ~12 mil textos, ~95 mil palavras. Descrições com muitas marcações (`$Shield$`, `<color_orange>`, `{0}`):
 o QA de marcas é essencial. Seguir o glossário à risca (palavras-chave de carta). Vem cedo porque aparece em
@@ -209,7 +209,7 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 11. Demais tabelas (`tabelas/` restantes) — ⬜ [muito alto]
 
-<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 21,4% (9.689 de 45.379 textos); 35.690 pendentes em 35 de 96 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 32,7% (14.826 de 45.379 textos); 30.553 pendentes em 18 de 96 arquivo(s).<!-- /etapa -->
 
 ~45 mil textos, ~400 mil palavras: itens, conquistas, missões, cidade, tutoriais, tooltips, codex, arquivo,
 eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Priorizar o que aparece em menus
@@ -262,13 +262,13 @@ arquivo.
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-17; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-18; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
 ## tabelas
 
-19,5% traduzido · 56.242 pendentes · 42 arquivo(s) faltando (0 🔄, 42 ⬜) e 64 ✅ completo(s).
+28,2% traduzido · 50.168 pendentes · 22 arquivo(s) faltando (2 🔄, 20 ⬜) e 84 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -285,7 +285,6 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `tabelas/supporter.json` | 0,0% | 1.400 | 1.400 |
 | ⬜ | `tabelas/quest.json` | 0,0% | 1.345 | 1.345 |
 | ⬜ | `tabelas/achievement.json` | 0,0% | 1.207 | 1.207 |
-| ⬜ | `tabelas/relic.json` | 0,0% | 1.169 | 1.169 |
 | ⬜ | `tabelas/fate.json` | 0,0% | 1.015 | 1.015 |
 | ⬜ | `tabelas/tutorial.json` | 0,0% | 1.006 | 1.006 |
 | ⬜ | `tabelas/monster.json` | 0,0% | 979 | 979 |
@@ -293,25 +292,6 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 | ⬜ | `tabelas/speech.json` | 0,0% | 858 | 858 |
 | ⬜ | `tabelas/i.json` | 0,0% | 810 | 810 |
 | ⬜ | `tabelas/partner.json` | 0,0% | 594 | 594 |
-| ⬜ | `tabelas/chaos.json` | 0,0% | 590 | 590 |
-| ⬜ | `tabelas/battle.json` | 0,0% | 550 | 550 |
-| ⬜ | `tabelas/ego.json` | 0,0% | 488 | 488 |
-| ⬜ | `tabelas/season.json` | 0,0% | 377 | 377 |
-| ⬜ | `tabelas/r.json` | 0,0% | 355 | 355 |
-| ⬜ | `tabelas/tt.json` | 0,0% | 330 | 330 |
-| ⬜ | `tabelas/codex.json` | 0,0% | 320 | 320 |
-| ⬜ | `tabelas/hidden.json` | 0,0% | 304 | 304 |
-| ⬜ | `tabelas/shortcut.json` | 0,0% | 299 | 299 |
-| ⬜ | `tabelas/chapter.json` | 0,0% | 267 | 267 |
-| ⬜ | `tabelas/assault.json` | 0,0% | 258 | 258 |
-| ⬜ | `tabelas/name.json` | 0,0% | 258 | 258 |
-| ⬜ | `tabelas/piece.json` | 0,0% | 244 | 244 |
-| ⬜ | `tabelas/archive.json` | 0,0% | 234 | 234 |
-| ⬜ | `tabelas/keyword.json` | 0,0% | 233 | 233 |
-| ⬜ | `tabelas/assult.json` | 0,0% | 231 | 231 |
-| ⬜ | `tabelas/medal.json` | 0,0% | 230 | 230 |
-| ⬜ | `tabelas/obtain.json` | 0,0% | 216 | 216 |
-| ⬜ | `tabelas/ui.json` | 0,0% | 214 | 214 |
-| ⬜ | `tabelas/marble.json` | 0,0% | 211 | 211 |
-| ⬜ | `tabelas/savedata.json` | 0,0% | 211 | 211 |
+| 🔄 | `tabelas/relic.json` | 0,4% | 1.164 | 1.169 |
+| 🔄 | `tabelas/chaos.json` | 40,5% | 351 | 590 |
 <!-- mapa:fim -->

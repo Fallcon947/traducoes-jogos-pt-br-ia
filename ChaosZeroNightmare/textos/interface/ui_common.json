@@ -122,7 +122,7 @@
   "ui_common_reset": ["Reset", "Redefinir"],
   "ui_common_count_owned": ["Owned", "Possuído"],
   "ui_common_confirm": ["Confirm", "Confirmar"],
-  "ui_common_set_buff": ["Set Effect", "Definir Efeito"],
+  "ui_common_set_buff": ["Set Effect", "Efeito de Conjunto"],
   "ui_common_count_craft": ["Crafting count", "Qtd. a fabricar"],
   "ui_common_craft": ["Craft", "Fabricar"],
   "ui_common_style_type_background": ["Background", "Fundo"],
