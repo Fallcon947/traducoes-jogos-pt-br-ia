@@ -1,7 +1,7 @@
 {
   "prefab:resource/matrix/d473adfb79a07701.uab": {
     "_nome": "assets/product/ui/prefab/uiloginverification.prefab",
-    "-8722997692335702418": {"m_Text": ["Tips", "Dicas"]},
+    "-8722997692335702418": {"m_Text": ["Tips", "Aviso"]},
     "-8528673387662132170": {"m_Text": ["Connection Error.\nReconnect?", "Erro de conexão.\nReconectar?"]},
     "-7975782650271708031": {"m_Text": ["Cancel", "Cancelar"]},
     "-7885679089176791996": {"m_Text": ["Confirm", "Confirmar"]},
@@ -21,7 +21,7 @@
     "2519641101405014252": {"m_Text": ["Recent Login", "Login recente"]},
     "3274238206026454135": {"m_Text": ["Confirm", "Confirmar"]},
     "3579907646634276185": {"m_Text": ["Desktop Server", "Servidor Desktop"]},
-    "4226731241586518371": {"m_Text": ["Tips", "Dicas"]},
+    "4226731241586518371": {"m_Text": ["Tips", "Aviso"]},
     "4477888085374789794": {"m_Text": ["Current Login Account", "Conta de login atual"]},
     "5349244728240375195": {"m_Text": ["Recommended Login", "Login recomendado"]},
     "5607569341039354881": {"m_Text": ["Confirm", "Confirmar"]},

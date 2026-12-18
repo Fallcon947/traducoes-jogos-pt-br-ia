@@ -288,7 +288,7 @@
     "_nome": "assets/product/ui/prefab/uitheatre4/uitheatre4popupattacktips.prefab",
     "-8968977341318302475": {"m_Text": ["Current Defense Points: 5", "Pontos de defesa atuais: 5"]},
     "-8567962531898449969": {"m_Text": ["Defense Points lost: 3", "Pontos de defesa perdidos: 3"]},
-    "-3227060955266323521": {"m_Text": ["Tips", "Dicas"]},
+    "-3227060955266323521": {"m_Text": ["Tips", "Aviso"]},
     "317173700254756705": {"m_Text": ["Garrison Point will be attacked soon!", "Garrison Point será atacado em breve!"]},
     "1919446831297968046": {"m_Text": ["Do not show again during this session", "Não mostrar novamente durante esta sessão"]}
   },
@@ -561,7 +561,7 @@
     "-839681441125808692": {"m_Text": ["Cancel", "Cancelar"]},
     "3238993164840060944": {"m_Text": ["Confirm", "Confirmar"]},
     "6794804540714064199": {"m_Text": ["Cancel", "Cancelar"]},
-    "8265860595752545618": {"m_Text": ["Tips", "Dicas"]},
+    "8265860595752545618": {"m_Text": ["Tips", "Aviso"]},
     "8631694830532366569": {"m_Text": ["Do not show again today", "Não mostrar novamente hoje"]}
   },
   "prefab:resource/matrix/b6f9047c5b387be6.uab": {

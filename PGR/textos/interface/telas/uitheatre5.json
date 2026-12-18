@@ -115,7 +115,7 @@
     "-1621198218504194250": {"m_Text": ["End Game", "Encerrar jogo"]},
     "-1446764918891201396": {"m_Text": ["Grade Description", "Descrição da nota"]},
     "-876217462296104397": {"m_Text": ["Current", "Atual"]},
-    "-86227419341520018": {"m_Text": ["Tips", "Dicas"]},
+    "-86227419341520018": {"m_Text": ["Tips", "Aviso"]},
     "172021395397351988": {"m_Text": ["Play Story", "Reproduzir história"]},
     "565366142860900609": {"m_Text": ["End Game", "Encerrar jogo"]},
     "2634567086030884553": {"m_Text": ["Play Story", "Reproduzir história"]},
@@ -272,7 +272,7 @@
     "2419275488887686954": {"m_Text": ["Collectible limit reached. Replace it?", "Limite de colecionáveis atingido. Substituir?"]},
     "4326560405605440546": {"m_Text": ["Confirm", "Confirmar"]},
     "6662865124085031016": {"m_Text": ["Cancel", "Cancelar"]},
-    "7517346695376959588": {"m_Text": ["Tips", "Dicas"]},
+    "7517346695376959588": {"m_Text": ["Tips", "Aviso"]},
     "7702652146202742008": {"m_Text": ["Cancel", "Cancelar"]}
   },
   "prefab:resource/matrix/500ce9de01d4cc4e.uab": {

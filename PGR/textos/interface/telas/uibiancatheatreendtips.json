@@ -1,7 +1,7 @@
 {
   "prefab:resource/matrix/459a442fd4134086.uab": {
     "_nome": "assets/product/ui/prefab/uibiancatheatreendtips.prefab",
-    "-8490226132878600476": {"m_Text": ["Tips", "Dicas"]},
+    "-8490226132878600476": {"m_Text": ["Tips", "Aviso"]},
     "1319293234435953689": {"m_Text": ["Cancel", "Cancelar"]},
     "1722563465022274413": {"m_Text": ["Confirm", "Confirmar"]},
     "2401444432475020691": {"m_Text": ["Cancel", "Cancelar"]},
