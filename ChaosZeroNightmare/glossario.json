@@ -3731,14 +3731,15 @@
  },
  {
   "termo": "Shelter Strike",
-  "traducao": "Golpe de Abrigo",
+  "traducao": "Golpe de Baluarte",
   "categoria": "carta",
   "genero": "m",
-  "notas": "carta; aparece em Dados Salvos e potenciais",
+  "notas": "carta de Maribell; \"Shelter\" nas cartas dela vira Baluarte (Shelter Defense = Defesa de Baluarte, Shelter Kick = Chute de Baluarte, Shelter Hold = Resistência de Baluarte, Shelter Lock = Trava de Baluarte, Maribell Shelter MK.II = Baluarte Maribell MK.II); nas falas é só \"escudo\"",
   "variantes": [
-   "Golpe Abrigo"
+   "Golpe Abrigo",
+   "Golpe de Abrigo"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Dark Mist Sword",

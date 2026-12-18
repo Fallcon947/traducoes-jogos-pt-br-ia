@@ -98,7 +98,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-400 termos (237 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+400 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -517,7 +517,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Oath of Vanity | Juramento da Vaidade | masc. | carta | — |
 | Psionic* | Psíquico | masc. | classe | — |
 | Ranger* | Patrulheiro | masc. | classe | — |
-| Shelter Strike* | Golpe de Abrigo | masc. | carta; aparece em Dados Salvos e potenciais | Golpe Abrigo |
+| Shelter Strike | Golpe de Baluarte | masc. | carta de Maribell; "Shelter" nas cartas dela vira Baluarte (Shelter Defense = Defesa de Baluarte, Shelter Kick = Chute de Baluarte, Shelter Hold = Resistência de Baluarte, Shelter Lock = Trava de Baluarte, Maribell Shelter MK.II = Baluarte Maribell MK.II); nas falas é só "escudo" | Golpe Abrigo, Golpe de Abrigo |
 | Signature Card | Carta Exclusiva | fem. |  | — |
 | Skill Card | Carta de Habilidade | fem. |  | — |
 | Soul Riff | Riff da Alma | masc. | carta | — |
@@ -885,5 +885,8 @@ uma vez com `lotes.py revisar --busca`).
      **Fada X**.
    - **Lepidola** é feminina ("a Invasora roxa", "tola Lepidola"); **Chevalier** serve aos dois gêneros.
    - **Sir Kowalski** como os cavaleiros de Haven: "Sir", nunca "Sr." ou "senhor".
+   - **Baluarte**: "Shelter" nas cartas de Maribell (Golpe de Baluarte, Defesa de Baluarte, Resistência de Baluarte,
+     Trava de Baluarte, Chute de Baluarte, Baluarte Maribell MK.II). Nas falas ela só diz "meu escudo"; não use
+     "Abrigo" nem "Escudo" (Shield é o efeito).
    - **Investida Gélida** (Frost Charge) e **Espadão** (Greatsword, tipo de carta). A arma de Khalipe é "o Montante
      Aquila".
