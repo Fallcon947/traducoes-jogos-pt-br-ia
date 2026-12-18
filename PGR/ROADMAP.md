@@ -18,9 +18,9 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-18 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**87,1% traduzido**: 788.746 de 905.398 textos (116.652 pendentes). Arquivos: 1213 de 1309 completos; faltam 96 (59 🔄 parciais e 37 ⬜ não iniciados).
+**87,1% traduzido**: 788.746 de 905.506 textos (116.760 pendentes). Arquivos: 1213 de 1310 completos; faltam 97 (59 🔄 parciais e 38 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -53,7 +53,7 @@ Atualizado em 2026-12-17 por `python extrator/lotes.py estado`. O que falta, arq
 | modos | 27,1% | 24.102 / 88.894 | 64.792 | 0 / 41 / 35 | 76 |
 | personagens | 84,2% | 80.430 / 95.551 | 15.121 | 3 / 7 / 0 | 7 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
-| videos | 11,1% | 27 / 243 | 216 | 0 / 1 / 0 | 1 |
+| videos | 7,7% | 27 / 351 | 324 | 0 / 1 / 1 | 2 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -285,20 +285,23 @@ A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e p
 
 ### 11.2 Legendas gravadas nos vídeos (`textos/videos/`)
 
-<!-- etapa: videos/ -->**Progresso:** 11,1% (27 de 243 textos); 216 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+<!-- etapa: videos/ -->**Progresso:** 7,7% (27 de 351 textos); 324 pendentes em 2 de 2 arquivo(s).<!-- /etapa -->
 
-Extraídas por `legendas_video.py` (blocos `@SBT` dos `.usm`, trilha em inglês), uma linha por fala, com os tempos: 243 falas de 55 vídeos, 9 deles do mundo aberto (71 falas). Ficaram de fora os 76 vídeos que já têm legenda transcrita em `textos/legendas/`.
+Extraídas por `legendas_video.py` (blocos `@SBT` dos `.usm`, trilha em inglês), uma linha por fala, com os tempos: 212 falas de 24 vídeos, 9 deles do mundo aberto (71 falas). Ficaram de fora os 76 vídeos que já têm legenda transcrita em `textos/legendas/` e os que só têm falas vazias no `@SBT`.
+
+As legendas desenhadas na imagem (sem `@SBT`) ficam em `videos/desenhadas.json`, lidas por OCR por `legendas_desenhadas.py`: 537 vídeos analisados, falas em inglês em 10, quase todos PVs e cenas de personagem (20004, 20009, 20011, 80001, 80008, 80010...). O EN já foi conferido nos recortes e corrigido à mão onde o OCR errou.
 
 1. ✅ Mostrar no jogo: o `aplicar.py` gera um `PGR-PTBR/Legendas/<Id>.tsv` por vídeo com alguma fala traduzida, e o nosso script do player esconde a legenda do vídeo enquanto mostra a nossa (isso também tira o inglês que aparecia junto nos 76 vídeos transcritos). Falta o teste no jogo. **[pouco]**
 2. ⬜ Traduzir por lotes (`lotes.py novo <qtd> videos/`). **[pouco]**
 3. 🔄 Vídeos do mundo aberto: os painéis de prévia (`xuibigworldpreviewvideo` e `xuibigworldpreviewfullscreenvideo`, versões nossas em `recursos/`) leem o mesmo `PGR-PTBR/Legendas/<Id>.tsv`; os Ids vêm da `bigworldvideoconfig`. Falta o teste no jogo, que depende de alguma fala traduzida (sem nenhuma, o TSV não é gerado). **[pouco]**
+4. ✅ Achar os vídeos com legenda desenhada e extrair o texto (`legendas_desenhadas.py`, OCR do Windows). Falta traduzir e testar no jogo; na história, o vigia do `xluavideomanager` mostra a legenda pelo `VideoId` do player. **[pouco]**
 
 ---
 
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-17; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-18; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
@@ -2701,13 +2704,31 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## videos
 
-11,1% traduzido · 216 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 0 ✅ completo(s).
+7,7% traduzido · 324 pendentes · 2 arquivo(s) faltando (1 🔄, 1 ⬜) e 0 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| 🔄 | `videos/legendas.json` | 11,1% | 216 | 243 |
+| ⬜ | `videos/desenhadas.json` | 0,0% | 139 | 139 |
+| 🔄 | `videos/legendas.json` | 12,7% | 185 | 212 |
 
-<details><summary><code>videos/legendas.json</code>: 49 tabela(s) com pendências</summary>
+<details><summary><code>videos/desenhadas.json</code>: 10 tabela(s) com pendências</summary>
+
+| | Tabela | % | Pendentes | Total |
+|---|---|---:|---:|---:|
+| ⬜ | `Movie20011.usm` | 0,0% | 40 | 40 |
+| ⬜ | `Movie20004.usm` | 0,0% | 31 | 31 |
+| ⬜ | `Movie20009.usm` | 0,0% | 23 | 23 |
+| ⬜ | `Movie80008.usm` | 0,0% | 18 | 18 |
+| ⬜ | `Movie80010.usm` | 0,0% | 10 | 10 |
+| ⬜ | `Movie10065.usm` | 0,0% | 5 | 5 |
+| ⬜ | `Movie10052.usm` | 0,0% | 4 | 4 |
+| ⬜ | `Movie80001.usm` | 0,0% | 4 | 4 |
+| ⬜ | `Movie10010.usm` | 0,0% | 2 | 2 |
+| ⬜ | `Movie10066.usm` | 0,0% | 2 | 2 |
+
+</details>
+
+<details><summary><code>videos/legendas.json</code>: 18 tabela(s) com pendências</summary>
 
 | | Tabela | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -2726,37 +2747,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `Movie10234.usm` | 0,0% | 7 | 7 |
 | ⬜ | `Movie100002.usm` | 0,0% | 5 | 5 |
 | ⬜ | `Movie10233.usm` | 0,0% | 2 | 2 |
-| ⬜ | `Movie10018.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10020.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10056.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10071.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10072.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10075.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10080.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10081.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10082.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10086.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10087.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10088.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10089.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10105.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10118.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10119.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10125.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10127.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10135.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10136.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10141.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10147.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10149.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10150.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10154.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10158.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10160.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10169.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10171.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10175.usm` | 0,0% | 1 | 1 |
-| ⬜ | `Movie10176.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10237.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10243.usm` | 0,0% | 1 | 1 |
 | ⬜ | `Movie10244.usm` | 0,0% | 1 | 1 |

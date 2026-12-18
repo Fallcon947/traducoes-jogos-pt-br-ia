@@ -1,80 +1,10 @@
 {
-  "video:External/VideoPC/Movie10018.usm": {
-    "_nome": "Refugee Luna in 520 version",
-    "_ids": "10018",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10020.usm": {
-    "_nome": "Summer Event Vera Banner",
-    "_ids": "10022",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10056.usm": {
-    "_nome": "Noan Update Animated Cutscene",
-    "_ids": "10056",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10071.usm": {
-    "_nome": "Lee: Hyperreal_Story_Lee Calculation & Navigation",
-    "_ids": "10071",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10072.usm": {
-    "_nome": "3rd Year Anniversary S Ayla Version_Story Cutscene",
-    "_ids": "10072",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10075.usm": {
-    "_nome": "Lucia: Crimson Weave Version_Execution of Boss",
-    "_ids": "10075",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10080.usm": {
-    "_nome": "No. 21: Feral Version_Boss Deployed",
-    "_ids": "10080",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10081.usm": {
-    "_nome": "No. 21: Feral Version_Boss Phase Change",
-    "_ids": "10081",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10082.usm": {
-    "_nome": "No. 21: Feral Version_Text Story Cutscene",
-    "_ids": "10082",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
   "video:External/VideoPC/Movie10085.usm": {
     "_nome": "A Noctis Version_Western Town Deployment Timeline Modified Video",
     "_ids": "10085",
     "0": {"_tempo": "30.98-33.58", "Text": ["Hey. where are you going? ", "Ei. Aonde você pensa que vai?"]},
     "1": {"_tempo": "35.10-41.37", "Text": ["(C'mon. loser! Haha. hit me! C'mon! Here! Huh?! Aargh!)\\nAre you picking a fight?\\n(Ha? Why are you gawking like that? You aren't afraid. are you?)\\n(Haha! C'mon. y'all! Bring it on!)\\n(How embarrassing! C'mon! Hit here!)", "(Vem, perdedor! Haha. Me bate! Vem! Aqui! Hã?! Aaah!)\\nTá procurando briga?\\n(Hã? Por que tá me encarando assim? Não tá com medo, tá?)\\n(Haha! Vem, todo mundo! Podem vir!)\\n(Que vergonha! Vem! Bate aqui!)"]},
     "2": {"_tempo": "44.63-45.93", "Text": ["What the heck!", "Mas que droga!"]}
-  },
-  "video:External/VideoPC/Movie10086.usm": {
-    "_nome": "Echo Version_Echo on the Operating Table",
-    "_ids": "10086",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10087.usm": {
-    "_nome": "Echo Version_Echo Jumps off the Transport Craft",
-    "_ids": "10087",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10088.usm": {
-    "_nome": "Echo Version_Echo Kicks the Captain",
-    "_ids": "10088",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10089.usm": {
-    "_nome": "Echo Version_Echo Dragged Away by Lee's Commandant on Screen",
-    "_ids": "10089",
-    "0": {"_tempo": "0.17-0.30", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10105.usm": {
-    "_nome": "S Watanabe Version_Boss Entering",
-    "_ids": "10105",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10117.usm": {
     "_nome": "S Qu_Text Copy CG",
@@ -94,26 +24,6 @@
     "12": {"_tempo": "52.96-55.54", "Text": ["Tabula Akasha...", null]},
     "13": {"_tempo": "56.17-58.79", "Text": ["I just saw... Kowloong... is in danger.", null]}
   },
-  "video:External/VideoPC/Movie10118.usm": {
-    "_nome": "Teddy: Decryptor_Boss Deployed",
-    "_ids": "10118",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10119.usm": {
-    "_nome": "Teddy: Decryptor_Boss Phase Change",
-    "_ids": "10119",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10125.usm": {
-    "_nome": "S Luna_Stage_Boss Phase Change",
-    "_ids": "10125",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10127.usm": {
-    "_nome": "S Luna_Text Cutscene",
-    "_ids": "10127",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
   "video:External/VideoPC/Movie10128.usm": {
     "_nome": "S Luna_Text Cutscene (PV Cut)",
     "_ids": "10128",
@@ -127,71 +37,6 @@
     "7": {"_tempo": "13.27-14.57", "Text": ["Abnormal Punishing concentration", "Concentração anormal de Punishing"]},
     "8": {"_tempo": "15.18-16.37", "Text": ["That direction...", "Essa direção..."]},
     "9": {"_tempo": "17.02-18.58", "Text": ["It's the Inver-Hetero Tower!", "É a Torre Inver-Hetero!"]}
-  },
-  "video:External/VideoPC/Movie10135.usm": {
-    "_nome": "S Hanying_Stage 4CG Fake Lee's Attack",
-    "_ids": "10135",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10136.usm": {
-    "_nome": "S Hanying_Stage 5CG Elevator Skirmish",
-    "_ids": "10136",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10141.usm": {
-    "_nome": "S万事_BOSS入场",
-    "_ids": "10141",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10147.usm": {
-    "_nome": "S Fire Lucia_TL",
-    "_ids": "10147",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10149.usm": {
-    "_nome": "S Fire Lucia_Phase Change 1: Pursuit Across Dimensions",
-    "_ids": "10149",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10150.usm": {
-    "_nome": "S Fire Lucia_Phase Change 2: Out of the Rift",
-    "_ids": "10150",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10154.usm": {
-    "_nome": "A Yata_Boss Entering",
-    "_ids": "10154",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10158.usm": {
-    "_nome": "S Nanami TL_Luna Snow Walk",
-    "_ids": "10158",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10160.usm": {
-    "_nome": "S Nanami TL_Multiple Nanami Convergence",
-    "_ids": "10160",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10169.usm": {
-    "_nome": "The Merciful One_Boss Entering",
-    "_ids": "10169",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10171.usm": {
-    "_nome": "The Merciful One_Text Cutscene",
-    "_ids": "10171",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10175.usm": {
-    "_nome": "Selena_Boss Entering",
-    "_ids": "10175",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
-  },
-  "video:External/VideoPC/Movie10176.usm": {
-    "_nome": "Selena_Boss Phase Change",
-    "_ids": "10176",
-    "0": {"_tempo": "8.50-12.13", "Text": ["", null]}
   },
   "video:External/VideoPC/Movie10233.usm": {
     "_nome": "V7.0BOSS入场男指",

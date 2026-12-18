@@ -209,25 +209,27 @@ def recursos():
 
 
 def legendas_dos_videos():
-    """{<Id>.tsv: bytes} das legendas gravadas nos vídeos (textos/videos/legendas.json), no formato de
-    textos/legendas/: um arquivo por Id da VideoConfig, só para vídeos com ao menos uma fala traduzida (as outras
-    falas vão em inglês, porque o player esconde a legenda do vídeo enquanto mostra a nossa). Um Id que tem
-    legenda transcrita em textos/legendas/ fica com ela."""
-    p = os.path.join(T.TEXTOS, 'videos', 'legendas.json')
-    if not os.path.exists(p):
+    """{<Id>.tsv: bytes} das legendas dos vídeos em textos/videos/ (legendas.json, em texto no .usm, e
+    desenhadas.json, lidas da imagem), no formato de textos/legendas/: um arquivo por Id da VideoConfig, só para
+    vídeos com ao menos uma fala traduzida (as outras falas vão em inglês, porque o player esconde a legenda do vídeo
+    enquanto mostra a nossa). Um Id que tem legenda transcrita em textos/legendas/ fica com ela."""
+    d = os.path.join(T.TEXTOS, 'videos')
+    if not os.path.isdir(d):
         return {}
     manuais = set(T.indice().get('legendas', {}))
     r = {}; pares = {}
 
     def tsv(s):
         return s.replace('\r', '').replace('\t', ' ').replace('\n', '\\N').replace('\\n', '\\N')
-    for chave, cont in T.ler(p).items():
+    conteudo = [(n, chave, cont) for n in sorted(os.listdir(d)) if n.endswith('.json')
+                for chave, cont in T.ler(os.path.join(d, n)).items()]
+    for arquivo, chave, cont in conteudo:
         falas = [v for k, v in cont.items() if not k.startswith('_')]
         if not any(v['Text'][1] is not None for v in falas):
             continue
         for v in falas:
             en, pt = v['Text']
-            if pt is not None and en.strip() and pt != en:
+            if arquivo == 'legendas.json' and pt is not None and en.strip() and pt != en:
                 pares.setdefault(tsv(en.strip()), tsv(pt))
         linhas = []
         for v in falas:
@@ -247,11 +249,11 @@ def legendas_dos_videos():
 
 
 def duracoes_dos_videos(jogo):
-    """{'_duracoes.tsv': bytes}: Id<TAB>duração (s)<TAB>arquivo no disco<TAB>nome (MovieNNNNN.usm) de cada vídeo com legenda transcrita
-    (textos/legendas/). Na história da 7.0.0 o C# toca o vídeo sem dizer o Id ao Lua: o vigia do xluavideomanager
+    """{'_duracoes.tsv': bytes}: Id<TAB>duração (s)<TAB>arquivo no disco<TAB>nome (MovieNNNNN.usm) de cada vídeo com legenda nossa
+    (textos/legendas/ ou textos/videos/). Na história da 7.0.0 o C# toca o vídeo sem dizer o Id ao Lua: o vigia do xluavideomanager
     reconhece o vídeo pelo arquivo, se o achar no player, ou pela duração (GetCurMovieLength)."""
     import legendas_video as LV
-    ids = {n[:-4] for n in T.indice().get('legendas', {})}
+    ids = {n[:-4] for n in list(T.indice().get('legendas', {})) + list(legendas_dos_videos()) if n[:1] != '_'}
     if not ids:
         return {}
     tit = LV.titulos(); linhas = set()
