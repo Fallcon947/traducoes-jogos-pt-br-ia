@@ -1,4 +1,4 @@
-# PGR PT-BR v1.9 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.9.1 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 88,6% dos textos do jogo traduzidos** (802.520 de 905.506). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -24,6 +24,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.9.1):** cerca de 2.500 textos a mais traduzidos (contribuição da comunidade): telas e regras de vários modos e eventos menores (corrida, xadrez, Pokémon, tocador de músicas, sinal de rádio, lojas e recompensas, login e calendário de eventos), mais missões e trajes. O nome Phylotree volta a ficar em inglês em todo o jogo (algumas telas e resumos mostravam "Filoárvore"). Basta aplicar por cima.
 - **Dezembro de 2026 (v1.9):** toda a história traduzida. Entram as 45 cenas no formato novo da 7.0.0 (cerca de 11 mil falas): o capítulo 45 da história principal, "Let There Be Tomorrow", o evento The Sword Within e as cenas da história da Chaos e da Marcy com a Lucia. A personagem Chaos, que aparecia como "Caos" nos capítulos 24 a 44, no Arquivo e nas fases, agora tem o nome original. Basta aplicar por cima.
 - **Dezembro de 2026 (v1.8.4):** todas as legendas dos vídeos em português (351 falas). Entram as legendas que vinham gravadas em inglês nos vídeos (o Noctis no Velho Oeste, o alerta de Babylonia da S Luna, o capítulo 45 com Arius, a chegada a Babylonia no mundo aberto, a cerimônia da F.O.S.) e as falas desenhadas na própria imagem de 10 vídeos: os PVs da Fronteira Calcinada, da Névoa e da Phylotree de Ousia, os vídeos de recrutamento da Alpha, da Lucia e do Mercy, e as cenas da Haicma e da Bambinata. Os painéis de vídeo do mundo aberto e os vídeos das cenas novas de história passam a mostrar as nossas legendas. Na interface, textos que vazavam da caixa ou estavam errados foram corrigidos ("Aviso" nas confirmações, "Coleta" e "Personagens" no Arquivo, "Encontros" no Manual do Inimigo). Basta aplicar por cima.
 - **Dezembro de 2026 (v1.8.3):** os eventos de combate e as falas durante as batalhas (cerca de 12 mil textos) voltam traduzidos: o pacote agora avisa ao jogo para não conferir a integridade desses dois arquivos. Nos vídeos que têm legenda em português, a legenda em inglês gravada no vídeo deixa de aparecer junto. O pacote já sabe gravar as cenas no formato novo e as legendas gravadas nos vídeos, que entram traduzidas nas próximas versões. Basta aplicar por cima.
