@@ -1,16 +1,16 @@
 {
   "assets/temp/bytes/share/mentorship/manifestotag.tab.bytes": {
-    "1": {"Tab": ["Casual Monthly Pass holder", null]},
-    "2": {"Tab": ["Phantom Pain Cage highscore", null]},
-    "3": {"Tab": ["Dominate the War Zone", null]},
-    "4": {"Tab": ["Play for story", null]},
-    "5": {"Tab": ["Play for characters", null]}
+    "1": {"Tab": ["Casual Monthly Pass holder", "Assinante do Passe Mensal Casual"]},
+    "2": {"Tab": ["Phantom Pain Cage highscore", "Recorde na Jaula da Dor Fantasma"]},
+    "3": {"Tab": ["Dominate the War Zone", "Domine a Zona de Guerra"]},
+    "4": {"Tab": ["Play for story", "Jogar pela história"]},
+    "5": {"Tab": ["Play for characters", "Jogar pelos personagens"]}
   },
   "assets/temp/bytes/share/mentorship/onlinetag.tab.bytes": {
-    "1": {"Tab": ["Morning", null]},
-    "2": {"Tab": ["Noon", null]},
-    "3": {"Tab": ["Afternoon", null]},
-    "4": {"Tab": ["Evening", null]},
-    "5": {"Tab": ["All day", null]}
+    "1": {"Tab": ["Morning", "Manhã"]},
+    "2": {"Tab": ["Noon", "Meio-dia"]},
+    "3": {"Tab": ["Afternoon", "Tarde"]},
+    "4": {"Tab": ["Evening", "Noite"]},
+    "5": {"Tab": ["All day", "O dia todo"]}
   }
 }

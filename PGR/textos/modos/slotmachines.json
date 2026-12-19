@@ -1,25 +1,25 @@
 {
   "assets/temp/bytes/share/slotmachines/slotmachinesrules.tab.bytes": {
-    "1": {"Title": ["Draw Instructions", "Instruções do sorteio"], "Desc": ["Receive at least one Secret Version for every [10] Detections.", null]},
-    "2": {"Title": ["Obtain Tokens", "Obter tokens"], "Desc": ["The Tidal Shells required for detection can be acquired through event missions.", null]},
-    "3": {"Title": ["Point Exchange", "Troca de pontos"], "Desc": ["Summer Specials:\\n [Wanshi] [Lee]: 120 Pts\\n [Lucia] [Hanying] [Teddy]: 120 Pts\\n [Shark-speare]: 250 Pts\\n Coast Exclusive:\\n [Wanshi] [Lee]: 250 Pts\\n [Lucia] [Hanying] [Teddy]: 250 Pts\\n [Shark-speare]: 400 Pts.", null]},
-    "5": {"Title": ["Draw Rate", "Taxa de empate"], "Desc": ["All Mystery Box draw rates are equal.", null]},
-    "6": {"Title": ["Draw Instructions", "Instruções do sorteio"], "Desc": ["One hidden ice drink [Shark Ice] guaranteed every [10 orders].", null]},
-    "7": {"Title": ["Obtain Token", "Obter token"], "Desc": ["The [Dessert Coupons] required for orders can be acquired through event missions.", null]},
-    "8": {"Title": ["Point Exchange", "Troca de pontos"], "Desc": ["Shark-Shaved Ice Cart:\\n250 Points: [Shark Ice]\\n120 Points: [Milk Ice], [Coffee Ice],\\n[Watermelon Ice], [Honeydew Ice], [Mint Ice]", null]},
-    "9": {"Title": ["Point Exchange", "Troca de pontos"], "Desc": ["Special Ice Cart:\\n400 Points: [Shark Ice]\\n250 Points: [Milk Ice], [Coffee Ice],\\n[Watermelon Ice], [Honeydew Ice], [Mint Ice]", null]},
-    "10": {"Title": ["Draw Rate", "Taxa de empate"], "Desc": ["All ice drink draw rates are equal.", null]}
+    "1": {"Title": ["Draw Instructions", "Instruções do sorteio"], "Desc": ["Receive at least one Secret Version for every [10] Detections.", "Receba pelo menos uma Versão Secreta a cada [10] Detecções."]},
+    "2": {"Title": ["Obtain Tokens", "Obter tokens"], "Desc": ["The Tidal Shells required for detection can be acquired through event missions.", "As Conchas de Maré necessárias para a detecção podem ser obtidas em missões do evento."]},
+    "3": {"Title": ["Point Exchange", "Troca de pontos"], "Desc": ["Summer Specials:\\n [Wanshi] [Lee]: 120 Pts\\n [Lucia] [Hanying] [Teddy]: 120 Pts\\n [Shark-speare]: 250 Pts\\n Coast Exclusive:\\n [Wanshi] [Lee]: 250 Pts\\n [Lucia] [Hanying] [Teddy]: 250 Pts\\n [Shark-speare]: 400 Pts.", "Especiais de Verão:\\n [Wanshi] [Lee]: 120 Pts\\n [Lucia] [Hanying] [Teddy]: 120 Pts\\n [Shark-speare]: 250 Pts\\n Exclusivo do Litoral:\\n [Wanshi] [Lee]: 250 Pts\\n [Lucia] [Hanying] [Teddy]: 250 Pts\\n [Shark-speare]: 400 Pts."]},
+    "5": {"Title": ["Draw Rate", "Taxa de empate"], "Desc": ["All Mystery Box draw rates are equal.", "Todas as taxas de sorteio das Caixas Misteriosas são iguais."]},
+    "6": {"Title": ["Draw Instructions", "Instruções do sorteio"], "Desc": ["One hidden ice drink [Shark Ice] guaranteed every [10 orders].", "Uma bebida gelada oculta [Gelo de Tubarão] garantida a cada [10 pedidos]."]},
+    "7": {"Title": ["Obtain Token", "Obter token"], "Desc": ["The [Dessert Coupons] required for orders can be acquired through event missions.", "Os [Cupons de Sobremesa] necessários para os pedidos podem ser obtidos em missões do evento."]},
+    "8": {"Title": ["Point Exchange", "Troca de pontos"], "Desc": ["Shark-Shaved Ice Cart:\\n250 Points: [Shark Ice]\\n120 Points: [Milk Ice], [Coffee Ice],\\n[Watermelon Ice], [Honeydew Ice], [Mint Ice]", "Carrinho de Raspadinha de Tubarão:\\n250 Pontos: [Gelo de Tubarão]\\n120 Pontos: [Gelo de Leite], [Gelo de Café],\\n[Gelo de Melancia], [Gelo de Melão], [Gelo de Menta]"]},
+    "9": {"Title": ["Point Exchange", "Troca de pontos"], "Desc": ["Special Ice Cart:\\n400 Points: [Shark Ice]\\n250 Points: [Milk Ice], [Coffee Ice],\\n[Watermelon Ice], [Honeydew Ice], [Mint Ice]", "Carrinho de Raspadinha Especial:\\n400 Pontos: [Gelo de Tubarão]\\n250 Pontos: [Gelo de Leite], [Gelo de Café],\\n[Gelo de Melancia], [Gelo de Melão], [Gelo de Menta]"]},
+    "10": {"Title": ["Draw Rate", "Taxa de empate"], "Desc": ["All ice drink draw rates are equal.", "Todas as taxas de sorteio das bebidas geladas são iguais."]}
   },
   "assets/temp/bytes/share/slotmachines/slotmachines.tab.bytes": {
-    "1": {"Name": ["Summer Specials", null], "NextMachineBtnText": ["Coast Exclusive", null]},
-    "2": {"Name": ["Coast Exclusive", null], "NextMachineBtnText": ["Summer Specials", null]},
-    "3": {"Name": ["Thanksgiving Special Detector", null], "NextMachineBtnText": ["Special Ice Cart", null], "UnlockTips": ["One hidden item [Shark Ice - 250 Points] guaranteed every 10 orders", null]},
-    "4": {"Name": ["Energy Detector", null], "NextMachineBtnText": ["Shark-Shaved Ice Cart", null], "LockTips": ["Unlocks after the previous ice cart reaches max points.", null], "UnlockTips": ["One hidden item [Shark Ice - 400 Points] guaranteed every 10 orders", null]},
-    "5": {"Name": ["Common Detector", null], "NextMachineBtnText": ["Wide-Range Detector", null]},
-    "6": {"Name": ["Wide-Range Detector", null], "NextMachineBtnText": ["Common Detector", null]},
-    "7": {"Name": ["Summer Specials", null], "NextMachineBtnText": ["Summer Specials", null]},
-    "8": {"Name": ["Coast Exclusive", null], "NextMachineBtnText": ["Coast Exclusive", null]},
-    "9": {"Name": ["Shark-Shaved Ice Cart", null], "NextMachineBtnText": ["Special Ice Cart", null], "UnlockTips": ["One hidden item [Shark Ice - 250 Points] guaranteed every 10 orders", null]},
-    "10": {"Name": ["Special Ice Cart", null], "NextMachineBtnText": ["Shark-Shaved Ice Cart", null], "LockTips": ["Unlocks after the previous ice cart reaches max points.", null], "UnlockTips": ["One hidden item [Shark Ice - 400 Points] guaranteed every 10 orders", null]}
+    "1": {"Name": ["Summer Specials", "Especiais de Verão"], "NextMachineBtnText": ["Coast Exclusive", "Exclusivo do Litoral"]},
+    "2": {"Name": ["Coast Exclusive", "Exclusivo do Litoral"], "NextMachineBtnText": ["Summer Specials", "Especiais de Verão"]},
+    "3": {"Name": ["Thanksgiving Special Detector", "Detector Especial de Ação de Graças"], "NextMachineBtnText": ["Special Ice Cart", "Carrinho de Raspadinha Especial"], "UnlockTips": ["One hidden item [Shark Ice - 250 Points] guaranteed every 10 orders", "Um item oculto [Gelo de Tubarão - 250 Pontos] garantido a cada 10 pedidos"]},
+    "4": {"Name": ["Energy Detector", "Detector de Energia"], "NextMachineBtnText": ["Shark-Shaved Ice Cart", "Carrinho de Raspadinha de Tubarão"], "LockTips": ["Unlocks after the previous ice cart reaches max points.", "Desbloqueia quando o carrinho de raspadinha anterior atingir a pontuação máxima."], "UnlockTips": ["One hidden item [Shark Ice - 400 Points] guaranteed every 10 orders", "Um item oculto [Gelo de Tubarão - 400 Pontos] garantido a cada 10 pedidos"]},
+    "5": {"Name": ["Common Detector", "Detector Comum"], "NextMachineBtnText": ["Wide-Range Detector", "Detector de Longo Alcance"]},
+    "6": {"Name": ["Wide-Range Detector", "Detector de Longo Alcance"], "NextMachineBtnText": ["Common Detector", "Detector Comum"]},
+    "7": {"Name": ["Summer Specials", "Especiais de Verão"], "NextMachineBtnText": ["Summer Specials", "Especiais de Verão"]},
+    "8": {"Name": ["Coast Exclusive", "Exclusivo do Litoral"], "NextMachineBtnText": ["Coast Exclusive", "Exclusivo do Litoral"]},
+    "9": {"Name": ["Shark-Shaved Ice Cart", "Carrinho de Raspadinha de Tubarão"], "NextMachineBtnText": ["Special Ice Cart", "Carrinho de Raspadinha Especial"], "UnlockTips": ["One hidden item [Shark Ice - 250 Points] guaranteed every 10 orders", "Um item oculto [Gelo de Tubarão - 250 Pontos] garantido a cada 10 pedidos"]},
+    "10": {"Name": ["Special Ice Cart", "Carrinho de Raspadinha Especial"], "NextMachineBtnText": ["Shark-Shaved Ice Cart", "Carrinho de Raspadinha de Tubarão"], "LockTips": ["Unlocks after the previous ice cart reaches max points.", "Desbloqueia quando o carrinho de raspadinha anterior atingir a pontuação máxima."], "UnlockTips": ["One hidden item [Shark Ice - 400 Points] guaranteed every 10 orders", "Um item oculto [Gelo de Tubarão - 400 Pontos] garantido a cada 10 pedidos"]}
   }
 }

@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-19 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**88,4% traduzido**: 800.059 de 905.506 textos (105.447 pendentes). Arquivos: 1219 de 1310 completos; faltam 91 (56 🔄 parciais e 35 ⬜ não iniciados).
+**88,6% traduzido**: 802.520 de 905.506 textos (102.986 pendentes). Arquivos: 1267 de 1310 completos; faltam 43 (37 🔄 parciais e 6 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -49,9 +49,9 @@ Atualizado em 2026-12-19 por `python extrator/lotes.py estado`. O que falta, arq
 | interface | 100,0% | 14.680 / 14.680 | 0 | 7 / 0 / 0 | 0 |
 | interface/telas | 100,0% | 46.584 / 46.584 | 0 | 803 / 0 / 0 | 0 |
 | itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
-| missoes | 79,0% | 81.514 / 103.119 | 21.605 | 1 / 7 / 0 | 7 |
-| modos | 27,1% | 24.102 / 88.894 | 64.792 | 0 / 41 / 35 | 76 |
-| personagens | 84,2% | 80.430 / 95.551 | 15.121 | 3 / 7 / 0 | 7 |
+| missoes | 79,3% | 81.755 / 103.119 | 21.364 | 5 / 3 / 0 | 3 |
+| modos | 29,5% | 26.242 / 88.894 | 62.652 | 42 / 28 / 6 | 34 |
+| personagens | 84,3% | 80.510 / 95.551 | 15.041 | 5 / 5 / 0 | 5 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
 | videos | 100,0% | 351 / 351 | 0 | 2 / 0 / 0 | 0 |
 <!-- estado:fim -->
@@ -234,7 +234,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 74,2% (303.479 de 408.926 textos); 105.447 pendentes em 91 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 74,8% (305.940 de 408.926 textos); 102.986 pendentes em 43 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -242,11 +242,11 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 
 1. ✅ Tutoriais, dicas de combate e itens (v1.1 e v1.2), menos os textos novos abaixo.
 2. 🔄 Modos de jogo (`modos/`): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
-   <!-- etapa: modos/ -->**Progresso:** 27,1% (24.102 de 88.894 textos); 64.792 pendentes em 76 de 76 arquivo(s).<!-- /etapa -->
+   <!-- etapa: modos/ -->**Progresso:** 29,5% (26.242 de 88.894 textos); 62.652 pendentes em 34 de 76 arquivo(s).<!-- /etapa -->
 3. 🔄 Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
-   <!-- etapa: missoes/ -->**Progresso:** 79,0% (81.514 de 103.119 textos); 21.605 pendentes em 7 de 8 arquivo(s).<!-- /etapa -->
+   <!-- etapa: missoes/ -->**Progresso:** 79,3% (81.755 de 103.119 textos); 21.364 pendentes em 3 de 8 arquivo(s).<!-- /etapa -->
 4. 🔄 Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
-   <!-- etapa: personagens/ -->**Progresso:** 84,2% (80.430 de 95.551 textos); 15.121 pendentes em 7 de 10 arquivo(s).<!-- /etapa -->
+   <!-- etapa: personagens/ -->**Progresso:** 84,3% (80.510 de 95.551 textos); 15.041 pendentes em 5 de 10 arquivo(s).<!-- /etapa -->
 5. 🔄 Arquivo (`arquivo/archive.json`: lore de memórias, armas, CUBs, CGs e cartas). **[alto]**
    <!-- etapa: arquivo/ -->**Progresso:** ✅ 100% (13.643 textos em 1 arquivo(s)).<!-- /etapa -->
 6. 🔄 Combate (`combate/fight.json`: frases exibidas em combate e diálogos de fase). **[alto]**
@@ -347,17 +347,13 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## missoes
 
-79,0% traduzido · 21.605 pendentes · 7 arquivo(s) faltando (7 🔄, 0 ⬜) e 1 ✅ completo(s).
+79,3% traduzido · 21.364 pendentes · 3 arquivo(s) faltando (3 🔄, 0 ⬜) e 5 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | 🔄 | `missoes/fuben.json` | 66,4% | 20.607 | 61.276 |
 | 🔄 | `missoes/signin.json` | 34,4% | 425 | 648 |
 | 🔄 | `missoes/scoretower.json` | 0,3% | 332 | 333 |
-| 🔄 | `missoes/skytower.json` | 96,2% | 108 | 2.836 |
-| 🔄 | `missoes/newactivitycalendar.json` | 18,8% | 52 | 64 |
-| 🔄 | `missoes/task.json` | 99,8% | 49 | 27.917 |
-| 🔄 | `missoes/activity.json` | 74,8% | 32 | 127 |
 
 <details><summary><code>missoes/fuben.json</code>: 301 tabela(s) com pendências</summary>
 
@@ -693,45 +689,9 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 </details>
 
-<details><summary><code>missoes/skytower.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `skytowerordermodel.tab.bytes` | 0,0% | 56 | 56 |
-| ⬜ | `skytowernpc.tab.bytes` | 0,0% | 52 | 52 |
-
-</details>
-
-<details><summary><code>missoes/newactivitycalendar.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `newactivitycalendarkind.tab.bytes` | 0,0% | 36 | 36 |
-| ⬜ | `newactivitycalendarclientconfig.tab.bytes` | 0,0% | 16 | 16 |
-
-</details>
-
-<details><summary><code>missoes/task.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `newplayertasktalk.tab.bytes` | 0,0% | 42 | 42 |
-| ⬜ | `newplayertaskgroup.tab.bytes` | 0,0% | 7 | 7 |
-
-</details>
-
-<details><summary><code>missoes/activity.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `activity.tab.bytes` | 49,1% | 28 | 55 |
-| ⬜ | `activitylink.tab.bytes` | 0,0% | 4 | 4 |
-
-</details>
-
 ## modos
 
-27,1% traduzido · 64.792 pendentes · 76 arquivo(s) faltando (41 🔄, 35 ⬜) e 0 ✅ completo(s).
+29,5% traduzido · 62.652 pendentes · 34 arquivo(s) faltando (28 🔄, 6 ⬜) e 42 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -741,35 +701,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `modos/regression2.json` | 0,0% | 369 | 369 |
 | ⬜ | `modos/theatre6pvp.json` | 0,0% | 258 | 258 |
 | ⬜ | `modos/baseequip.json` | 0,0% | 216 | 216 |
-| ⬜ | `modos/attrib.json` | 0,0% | 171 | 171 |
-| ⬜ | `modos/activitybrief.json` | 0,0% | 127 | 127 |
-| ⬜ | `modos/report.json` | 0,0% | 114 | 114 |
-| ⬜ | `modos/holdregression.json` | 0,0% | 101 | 101 |
-| ⬜ | `modos/bountytask.json` | 0,0% | 81 | 81 |
-| ⬜ | `modos/dailylottery.json` | 0,0% | 72 | 72 |
-| ⬜ | `modos/hostel.json` | 0,0% | 70 | 70 |
-| ⬜ | `modos/newbirthdayplot.json` | 0,0% | 57 | 57 |
-| ⬜ | `modos/pay.json` | 0,0% | 48 | 48 |
-| ⬜ | `modos/radiosign.json` | 0,0% | 28 | 28 |
-| ⬜ | `modos/medal.json` | 0,0% | 24 | 24 |
-| ⬜ | `modos/regression4.json` | 0,0% | 24 | 24 |
-| ⬜ | `modos/login.json` | 0,0% | 22 | 22 |
-| ⬜ | `modos/festivalactivity.json` | 0,0% | 20 | 20 |
-| ⬜ | `modos/clickcleargame.json` | 0,0% | 16 | 16 |
-| ⬜ | `modos/team.json` | 0,0% | 16 | 16 |
-| ⬜ | `modos/calendar.json` | 0,0% | 14 | 14 |
-| ⬜ | `modos/reviewactivity.json` | 0,0% | 13 | 13 |
-| ⬜ | `modos/emojishield.json` | 0,0% | 11 | 11 |
-| ⬜ | `modos/mentorship.json` | 0,0% | 10 | 10 |
-| ⬜ | `modos/achievement.json` | 0,0% | 8 | 8 |
-| ⬜ | `modos/camera.json` | 0,0% | 7 | 7 |
-| ⬜ | `modos/pixelgame.json` | 0,0% | 6 | 6 |
-| ⬜ | `modos/skinvote.json` | 0,0% | 6 | 6 |
-| ⬜ | `modos/weekchallenge.json` | 0,0% | 5 | 5 |
-| ⬜ | `modos/guardcamp.json` | 0,0% | 4 | 4 |
-| ⬜ | `modos/musicscene.json` | 0,0% | 4 | 4 |
-| ⬜ | `modos/reward.json` | 0,0% | 4 | 4 |
-| ⬜ | `modos/boardeffect.json` | 0,0% | 1 | 1 |
 | 🔄 | `modos/miniactivity.json` | 13,2% | 12.077 | 13.917 |
 | 🔄 | `modos/statussyncfight.json` | 21,8% | 9.148 | 11.705 |
 | 🔄 | `modos/dormitory.json` | 14,3% | 4.628 | 5.401 |
@@ -798,19 +729,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `modos/guildwar.json` | 60,9% | 304 | 777 |
 | 🔄 | `modos/video.json` | 32,3% | 293 | 433 |
 | 🔄 | `modos/goldenminer.json` | 78,5% | 209 | 972 |
-| 🔄 | `modos/musicplayer.json` | 16,5% | 192 | 230 |
-| 🔄 | `modos/race.json` | 39,3% | 156 | 257 |
-| 🔄 | `modos/chesspursuit.json` | 8,4% | 131 | 143 |
-| 🔄 | `modos/guildsign.json` | 14,9% | 131 | 154 |
-| 🔄 | `modos/pokemon.json` | 25,0% | 81 | 108 |
-| 🔄 | `modos/lifetree.json` | 12,8% | 75 | 86 |
-| 🔄 | `modos/wheelchairmanual.json` | 20,5% | 58 | 73 |
-| 🔄 | `modos/linkcraft.json` | 10,9% | 49 | 55 |
-| 🔄 | `modos/config.json` | 4,2% | 46 | 48 |
-| 🔄 | `modos/uimain.json` | 13,5% | 45 | 52 |
-| 🔄 | `modos/regression3.json` | 28,1% | 41 | 57 |
-| 🔄 | `modos/slotmachines.json` | 20,5% | 35 | 44 |
-| 🔄 | `modos/switchablescene.json` | 27,3% | 16 | 22 |
 
 <details><summary><code>modos/punishaar.json</code>: 11 tabela(s) com pendências</summary>
 
@@ -878,116 +796,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `theatre6pvpclientconfig.tab.bytes` | 0,0% | 30 | 30 |
 | ⬜ | `theatre6pvpconfig.tab.bytes` | 0,0% | 16 | 16 |
 | ⬜ | `theatre6pvprank.tab.bytes` | 0,0% | 9 | 9 |
-
-</details>
-
-<details><summary><code>modos/report.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `reporttag.tab.bytes` | 0,0% | 104 | 104 |
-| ⬜ | `reportentry.tab.bytes` | 0,0% | 10 | 10 |
-
-</details>
-
-<details><summary><code>modos/holdregression.json</code>: 5 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `holdregressiontask.tab.bytes` | 0,0% | 61 | 61 |
-| ⬜ | `holdregressioninvite.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `holdregressionactivity.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `holdregressionclientconfig.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `holdregressionshareconfig.tab.bytes` | 0,0% | 3 | 3 |
-
-</details>
-
-<details><summary><code>modos/bountytask.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `bountytask.tab.bytes` | 0,0% | 64 | 64 |
-| ⬜ | `bountytaskrandomevent.tab.bytes` | 0,0% | 17 | 17 |
-
-</details>
-
-<details><summary><code>modos/dailylottery.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `dailylotteryreward.tab.bytes` | 0,0% | 60 | 60 |
-| ⬜ | `dailylottery.tab.bytes` | 0,0% | 12 | 12 |
-
-</details>
-
-<details><summary><code>modos/hostel.json</code>: 5 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `functiondevice.tab.bytes` | 0,0% | 36 | 36 |
-| ⬜ | `hosteldevicenode.tab.bytes` | 0,0% | 14 | 14 |
-| ⬜ | `furnitureviewangle.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `hostelrest.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `hostelroomnode.tab.bytes` | 0,0% | 4 | 4 |
-
-</details>
-
-<details><summary><code>modos/radiosign.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `radiosigncontent.tab.bytes` | 0,0% | 21 | 21 |
-| ⬜ | `radiosignclientconfig.tab.bytes` | 0,0% | 7 | 7 |
-
-</details>
-
-<details><summary><code>modos/regression4.json</code>: 5 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `regression4clientconfig.tab.bytes` | 0,0% | 13 | 13 |
-| ⬜ | `regression4activityoverview.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `regression4passporttypeinfo.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `regression4survey.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `regression4passportactivity.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/login.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `logincode.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `loginprotect.tab.bytes` | 0,0% | 4 | 4 |
-
-</details>
-
-<details><summary><code>modos/festivalactivity.json</code>: 4 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `collectwords.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `smasheggsbuffitem.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `collectwordsreward.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `springfestivalactivity.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/mentorship.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `manifestotag.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `onlinetag.tab.bytes` | 0,0% | 5 | 5 |
-
-</details>
-
-<details><summary><code>modos/skinvote.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `skinvotenamegroup.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `skinvoteactivityclient.tab.bytes` | 0,0% | 2 | 2 |
 
 </details>
 
@@ -2402,139 +2210,9 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 </details>
 
-<details><summary><code>modos/race.json</code>: 6 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `racecharacterskill.tab.bytes` | 22,7% | 99 | 128 |
-| 🔄 | `racecharacter.tab.bytes` | 20,0% | 28 | 35 |
-| ⬜ | `raceroundclient.tab.bytes` | 0,0% | 11 | 11 |
-| ⬜ | `racehomenews.tab.bytes` | 0,0% | 8 | 8 |
-| 🔄 | `raceclientconfig.tab.bytes` | 76,0% | 6 | 25 |
-| ⬜ | `racesignalball.tab.bytes` | 0,0% | 4 | 4 |
-
-</details>
-
-<details><summary><code>modos/chesspursuit.json</code>: 4 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `chesspursuitcard.tab.bytes` | 0,0% | 72 | 72 |
-| ⬜ | `chesspursuitcardeffect.tab.bytes` | 0,0% | 30 | 30 |
-| ⬜ | `chesspursuitboss.tab.bytes` | 0,0% | 17 | 17 |
-| ⬜ | `chesspursuitmapgroup.tab.bytes` | 0,0% | 12 | 12 |
-
-</details>
-
-<details><summary><code>modos/guildsign.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `guildsignevent.tab.bytes` | 0,0% | 94 | 94 |
-| 🔄 | `guildsign.tab.bytes` | 2,6% | 37 | 38 |
-
-</details>
-
-<details><summary><code>modos/pokemon.json</code>: 3 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `pokemonmonsterskill.tab.bytes` | 11,9% | 52 | 59 |
-| ⬜ | `pokemonmonster.tab.bytes` | 0,0% | 25 | 25 |
-| ⬜ | `pokemonactivity.tab.bytes` | 0,0% | 4 | 4 |
-
-</details>
-
-<details><summary><code>modos/lifetree.json</code>: 4 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `lifetreecharactercatalog.tab.bytes` | 7,1% | 52 | 56 |
-| 🔄 | `lifetreecharacter.tab.bytes` | 8,3% | 11 | 12 |
-| ⬜ | `lifetreeconstellation.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `lifetreeclientconfig.tab.bytes` | 0,0% | 3 | 3 |
-
-</details>
-
-<details><summary><code>modos/wheelchairmanual.json</code>: 8 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `wheelchairmanualclientconfig.tab.bytes` | 26,1% | 17 | 23 |
-| ⬜ | `wheelchairmanualguideactivity.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `wheelchairmanualbattlepassplan.tab.bytes` | 0,0% | 7 | 7 |
-| 🔄 | `wheelchairmanualtabs.tab.bytes` | 41,7% | 7 | 12 |
-| ⬜ | `wheelchairmanualguideweekactivity.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `wheelchairmanualguidekind.tab.bytes` | 0,0% | 4 | 4 |
-| 🔄 | `wheelchairmanualbattlepassmanual.tab.bytes` | 50,0% | 3 | 6 |
-| ⬜ | `wheelchairmanualpassportprefab.tab.bytes` | 0,0% | 2 | 2 |
-
-</details>
-
-<details><summary><code>modos/linkcraft.json</code>: 5 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `linkcraftskill.tab.bytes` | 27,3% | 16 | 22 |
-| ⬜ | `linkcraftstage.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `linkcraftclientconfig.tab.bytes` | 0,0% | 14 | 14 |
-| ⬜ | `linkcraftchapter.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `linkcraftlink.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/config.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `clientconfig.tab.bytes` | 5,3% | 36 | 38 |
-| ⬜ | `config.tab.bytes` | 0,0% | 10 | 10 |
-
-</details>
-
-<details><summary><code>modos/uimain.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `activitybtn.tab.bytes` | 13,7% | 44 | 51 |
-| ⬜ | `activitytoasthall.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/regression3.json</code>: 6 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `regression3newcontent.tab.bytes` | 0,0% | 16 | 16 |
-| 🔄 | `regression3clientconfig.tab.bytes` | 59,3% | 11 | 27 |
-| ⬜ | `regression3activityoverview.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `regression3passporttypeinfo.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `regression3survey.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `regression3passportactivity.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/slotmachines.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `slotmachines.tab.bytes` | 0,0% | 26 | 26 |
-| 🔄 | `slotmachinesrules.tab.bytes` | 50,0% | 9 | 18 |
-
-</details>
-
-<details><summary><code>modos/switchablescene.json</code>: 2 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `switchablesceneclientconfig.tab.bytes` | 23,1% | 10 | 13 |
-| 🔄 | `switchablescenesettings.tab.bytes` | 33,3% | 6 | 9 |
-
-</details>
-
 ## personagens
 
-84,2% traduzido · 15.121 pendentes · 7 arquivo(s) faltando (7 🔄, 0 ⬜) e 3 ✅ completo(s).
+84,3% traduzido · 15.041 pendentes · 5 arquivo(s) faltando (5 🔄, 0 ⬜) e 5 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -2543,8 +2221,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `personagens/trust.json` | 71,9% | 1.980 | 7.041 |
 | 🔄 | `personagens/headportrait.json` | 52,4% | 306 | 643 |
 | 🔄 | `personagens/weaponfashion.json` | 14,5% | 300 | 351 |
-| 🔄 | `personagens/fashion.json` | 89,2% | 75 | 697 |
-| 🔄 | `personagens/exhibition.json` | 97,5% | 5 | 202 |
 
 <details><summary><code>personagens/character.json</code>: 13 tabela(s) com pendências</summary>
 
@@ -2584,24 +2260,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `characterinformation.tab.bytes` | 51,0% | 509 | 1.038 |
 | 🔄 | `characterstory.tab.bytes` | 49,6% | 484 | 960 |
 | ⬜ | `trustgameposition.tab.bytes` | 0,0% | 4 | 4 |
-
-</details>
-
-<details><summary><code>personagens/fashion.json</code>: 3 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `fashionseries.tab.bytes` | 2,2% | 44 | 45 |
-| 🔄 | `fashioncolor.tab.bytes` | 28,6% | 20 | 28 |
-| ⬜ | `fashionsuit.tab.bytes` | 0,0% | 11 | 11 |
-
-</details>
-
-<details><summary><code>personagens/exhibition.json</code>: 1 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `exhibitionlevel.tab.bytes` | 0,0% | 5 | 5 |
 
 </details>
 <!-- mapa:fim -->

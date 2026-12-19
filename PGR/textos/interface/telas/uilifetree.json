@@ -57,7 +57,7 @@
   "prefab:resource/matrix/65488d9efe385281.uab": {
     "_nome": "assets/product/ui/prefab/uilifetree/uilifetreemain.prefab",
     "-9160917497298352283": {"m_Text": ["Claimed", "Resgatado"]},
-    "-7650361617331822786": {"m_Text": ["Phylotree", "Filoárvore"]},
+    "-7650361617331822786": {"m_Text": ["Phylotree", "Phylotree"]},
     "-4805166587600204845": {"m_Text": ["Main", "Início"]},
     "-3021995145962767273": {"m_Text": ["Main", "Início"]},
     "-2050276098824711770": {"m_Text": ["Consciousness Tide", "Maré de Consciência"]},
@@ -69,7 +69,7 @@
     "4647189886196518140": {"m_Text": ["Main", "Início"]},
     "4867954200401665823": {"m_Text": ["Back", "Voltar"]},
     "6191645369348419116": {"m_Text": ["Consciousness Tide", "Maré de Consciência"]},
-    "6703071098267971952": {"m_Text": ["Phylotree", "Filoárvore"]},
+    "6703071098267971952": {"m_Text": ["Phylotree", "Phylotree"]},
     "7767177385871611572": {"m_Text": ["Main", "Início"]},
     "8056899910402775150": {"m_Text": ["Main", "Início"]},
     "8835915451768945902": {"m_Text": ["Back", "Voltar"]}

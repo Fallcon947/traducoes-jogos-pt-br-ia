@@ -1,20 +1,20 @@
 {
   "assets/temp/bytes/share/team/teamprefabtag.tab.bytes": {
-    "1": {"Text": ["Phantom Pain Cage", null]},
-    "2": {"Text": ["War Zone", null]},
-    "3": {"Text": ["Other", null]},
-    "4": {"Text": ["Physical", null]},
-    "5": {"Text": ["Fire", null]},
-    "6": {"Text": ["Ice", null]},
-    "7": {"Text": ["Lightning", null]},
-    "8": {"Text": ["Dark", null]},
-    "9": {"Text": ["Nihil", null]},
-    "10": {"Text": ["Ultima Slash", null]},
-    "11": {"Text": ["Ignition", null]},
-    "12": {"Text": ["Glaciation", null]},
-    "13": {"Text": ["Plasma Beam", null]},
-    "14": {"Text": ["Darkflow", null]},
-    "15": {"Text": ["Disruption", null]},
-    "16": {"Text": ["Raydiance", null]}
+    "1": {"Text": ["Phantom Pain Cage", "Jaula da Dor Fantasma"]},
+    "2": {"Text": ["War Zone", "Zona de Guerra"]},
+    "3": {"Text": ["Other", "Outro"]},
+    "4": {"Text": ["Physical", "Físico"]},
+    "5": {"Text": ["Fire", "Fogo"]},
+    "6": {"Text": ["Ice", "Gelo"]},
+    "7": {"Text": ["Lightning", "Raio"]},
+    "8": {"Text": ["Dark", "Sombrio"]},
+    "9": {"Text": ["Nihil", "Nada"]},
+    "10": {"Text": ["Ultima Slash", "Corte Supremo"]},
+    "11": {"Text": ["Ignition", "Ignição"]},
+    "12": {"Text": ["Glaciation", "Glaciação"]},
+    "13": {"Text": ["Plasma Beam", "Feixe de Plasma"]},
+    "14": {"Text": ["Darkflow", "Fluxo Sombrio"]},
+    "15": {"Text": ["Disruption", "Interrupção"]},
+    "16": {"Text": ["Raydiance", "Radiância"]}
   }
 }

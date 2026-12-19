@@ -1027,7 +1027,7 @@
     "-6434462645717843968": {"m_Text": ["Awaken", "Despertar"]},
     "-5757998971432023313": {"m_Text": ["Train", "Treinar"]},
     "-4669351640785910015": {"m_Text": ["Skill", "Habilidade"]},
-    "-2842209209097779196": {"m_Text": ["Phylotree", "Filoárvore"]},
+    "-2842209209097779196": {"m_Text": ["Phylotree", "Phylotree"]},
     "-2112668187666407721": {"m_Text": ["Back", "Voltar"]},
     "-1778298068528470431": {"m_Text": ["BP:", "PA:"]},
     "-1427051645327094599": {"m_Text": ["Base Stats", "Estatísticas básicas"]},
@@ -1056,7 +1056,7 @@
     "-2393870060282990025": {"m_Text": ["Unlock", "Desbloquear"]},
     "-1419470790564771381": {"m_Text": ["Base Stats", "Estatísticas básicas"]},
     "-1359101893152622053": {"m_Text": ["Level", "Nível"]},
-    "-1264836169747961503": {"m_Text": ["Phylotree", "Filoárvore"]},
+    "-1264836169747961503": {"m_Text": ["Phylotree", "Phylotree"]},
     "-924166449513272006": {"m_Text": ["Level", "Nível"]},
     "-680727070908868618": {"m_Text": ["Close Up", "Close"]},
     "-623586612983899630": {"m_Text": ["Obtain", "Obter"]},
@@ -1083,7 +1083,7 @@
     "7350076065494918160": {"m_Text": ["Close Up", "Close"]},
     "7702634518939358542": {"m_Text": ["Title", "Título"]},
     "7752735263964033855": {"m_Text": ["Crimson Weave", "Tecido Carmesim"]},
-    "8185782392813295723": {"m_Text": ["Phylotree", "Filoárvore"]},
+    "8185782392813295723": {"m_Text": ["Phylotree", "Phylotree"]},
     "9136873365636099310": {"m_Text": ["Back", "Voltar"]}
   },
   "prefab:resource/matrix/2835b4e293755b2d.uab": {

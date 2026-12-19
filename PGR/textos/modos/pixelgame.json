@@ -1,10 +1,10 @@
 {
   "assets/temp/bytes/client/pixelgame/pacman/pacmanstory.tab.bytes": {
-    "1001": {"TxtTalk": ["Speech Content 1", null]},
-    "1002": {"TxtTalk": ["Speech Content 2", null]},
-    "2001": {"TxtTalk": ["Speech Content 3", null]},
-    "2002": {"TxtTalk": ["Speech Content 4", null]},
-    "3001": {"TxtTalk": ["Speech Content 5", null]},
-    "3002": {"TxtTalk": ["Speech Content 6", null]}
+    "1001": {"TxtTalk": ["Speech Content 1", "Conteúdo da Fala 1"]},
+    "1002": {"TxtTalk": ["Speech Content 2", "Conteúdo da Fala 2"]},
+    "2001": {"TxtTalk": ["Speech Content 3", "Conteúdo da Fala 3"]},
+    "2002": {"TxtTalk": ["Speech Content 4", "Conteúdo da Fala 4"]},
+    "3001": {"TxtTalk": ["Speech Content 5", "Conteúdo da Fala 5"]},
+    "3002": {"TxtTalk": ["Speech Content 6", "Conteúdo da Fala 6"]}
   }
 }
