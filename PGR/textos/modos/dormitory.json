@@ -928,7 +928,7 @@
     "1411003": {"Name": ["Kurumi Tokisaki", null], "NameLast": ["Kurumi Tokisaki", null]},
     "1421003": {"Name": ["Adelyde: Anabasis", null], "NameLast": ["Anabasis", null]},
     "1431003": {"Name": ["Leia: Fortunaster", null], "NameLast": ["Fortunaster", null]},
-    "1441003": {"Name": ["Chaos", "Caos"], "NameLast": ["Chaos", "Caos"]}
+    "1441003": {"Name": ["Chaos", "Chaos"], "NameLast": ["Chaos", "Chaos"]}
   },
   "assets/temp/bytes/share/dormitory/furniture/furnituretype.tab.bytes": {
     "25001": {"MajorName": ["Refit", "Reinstalar"], "MinorName": ["Floor", "Piso"], "CategoryName": ["Floor", "Piso"]},

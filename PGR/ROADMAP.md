@@ -18,15 +18,15 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-18 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-19 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**87,1% traduzido**: 789.070 de 905.506 textos (116.436 pendentes). Arquivos: 1215 de 1310 completos; faltam 95 (58 🔄 parciais e 37 ⬜ não iniciados).
+**88,4% traduzido**: 800.059 de 905.506 textos (105.447 pendentes). Arquivos: 1219 de 1310 completos; faltam 91 (56 🔄 parciais e 35 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | arquivo | 100,0% | 13.643 / 13.643 | 0 | 1 / 0 / 0 | 0 |
 | combate | 85,4% | 22.906 / 26.835 | 3.929 | 0 / 1 / 0 | 1 |
-| historia/01 Historia principal | 94,9% | 147.231 / 155.099 | 7.868 | 45 / 0 / 1 | 1 |
+| historia/01 Historia principal | 100,0% | 155.099 / 155.099 | 0 | 46 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
 | historia/03 Floating Record | 100,0% | 68.678 / 68.678 | 0 | 17 / 0 / 0 | 0 |
 | historia/04 Arcade Anima | 100,0% | 5.878 / 5.878 | 0 | 6 / 0 / 0 | 0 |
@@ -36,7 +36,7 @@ Atualizado em 2026-12-18 por `python extrator/lotes.py estado`. O que falta, arq
 | historia/09 Golden Vortex | 100,0% | 1.441 / 1.441 | 0 | 4 / 0 / 0 | 0 |
 | historia/10 Border Pact | 100,0% | 1.712 / 1.712 | 0 | 8 / 0 / 0 | 0 |
 | historia/11 Eventos | 100,0% | 29.859 / 29.859 | 0 | 36 / 0 / 0 | 0 |
-| historia/12 Eventos festivos | 96,4% | 34.528 / 35.817 | 1.289 | 34 / 0 / 1 | 1 |
+| historia/12 Eventos festivos | 100,0% | 35.817 / 35.817 | 0 | 35 / 0 / 0 | 0 |
 | historia/13 Adaptation Fitting | 100,0% | 715 / 715 | 0 | 2 / 0 / 0 | 0 |
 | historia/14 Colaboracoes | 100,0% | 7.232 / 7.232 | 0 | 4 / 0 / 0 | 0 |
 | historia/15 Interpretacao alternativa | 100,0% | 3.949 / 3.949 | 0 | 4 / 0 / 0 | 0 |
@@ -44,7 +44,7 @@ Atualizado em 2026-12-18 por `python extrator/lotes.py estado`. O que falta, arq
 | historia/17 Multiversal Chronicles | 100,0% | 16.191 / 16.191 | 0 | 2 / 0 / 0 | 0 |
 | historia/Afinidade | 100,0% | 56.554 / 56.554 | 0 | 135 / 0 / 0 | 0 |
 | historia/Outras | 100,0% | 4.072 / 4.072 | 0 | 16 / 0 / 0 | 0 |
-| historia/Sem capitulo | 67,3% | 3.762 / 5.594 | 1.832 | 6 / 2 / 0 | 2 |
+| historia/Sem capitulo | 100,0% | 5.594 / 5.594 | 0 | 8 / 0 / 0 | 0 |
 | historia/resumos.json | 100,0% | 6.549 / 6.549 | 0 | 1 / 0 / 0 | 0 |
 | interface | 100,0% | 14.680 / 14.680 | 0 | 7 / 0 / 0 | 0 |
 | interface/telas | 100,0% | 46.584 / 46.584 | 0 | 803 / 0 / 0 | 0 |
@@ -160,7 +160,7 @@ Feitas por script, com a IA conferindo só uma amostra:
 
 ## 7. Pendências pequenas — ✅ concluída
 
-<!-- etapa: historia/ interface/ !historia/resumos.json -->**Progresso:** 97,8% (485.240 de 496.229 textos); 10.989 pendentes em 4 de 1197 arquivo(s).<!-- /etapa -->
+<!-- etapa: historia/ interface/ !historia/resumos.json -->**Progresso:** ✅ 100% (496.229 textos em 1197 arquivo(s)).<!-- /etapa -->
 
 História, interface e telas sem pendências (dezembro de 2026). Novas pendências dessas áreas, depois de uma atualização do jogo, entram pela etapa 1. As cenas no formato novo da 7.0.0 entraram depois e são a etapa 11 (por isso a história aparece abaixo de 100% aqui).
 
@@ -275,7 +275,7 @@ A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e p
 
 ### 11.1 Cenas no formato novo (`client/movie/drama/datas/`)
 
-<!-- etapa: historia/ !historia/resumos.json -->**Progresso:** 97,5% (423.976 de 434.965 textos); 10.989 pendentes em 4 de 387 arquivo(s).<!-- /etapa -->
+<!-- etapa: historia/ !historia/resumos.json -->**Progresso:** ✅ 100% (434.965 textos em 387 arquivo(s)).<!-- /etapa -->
 
 45 cenas, 10.989 textos: o capítulo 45 da história principal (`historia/01 Historia principal/046 45. Let There Be Tomorrow.json`, 31 cenas), o evento `historia/12 Eventos festivos/036 The Sword Within.json` (7 cenas) e 7 cenas sem capítulo no jogo (`historia/Sem capitulo/hg.json` e `zx.json`). As pendências de `historia/` são todas destas cenas.
 
@@ -301,7 +301,7 @@ As legendas desenhadas na imagem (sem `@SBT`) ficam em `videos/desenhadas.json`,
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-18; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-19; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
@@ -341,104 +341,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `mainlineeventboard.tab.bytes` | 0,0% | 2 | 2 |
 | ⬜ | `ctscene05301track0.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `ctscene05301track1.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-## historia/01 Historia principal
-
-94,9% traduzido · 7.868 pendentes · 1 arquivo(s) faltando (0 🔄, 1 ⬜) e 45 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `historia/01 Historia principal/046 45. Let There Be Tomorrow.json` | 0,0% | 7.868 | 7.868 |
-
-<details><summary><code>historia/01 Historia principal/046 45. Let There Be Tomorrow.json</code>: 31 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `zx07214ba.bytes` | 0,0% | 591 | 591 |
-| ⬜ | `zx07211ba.bytes` | 0,0% | 534 | 534 |
-| ⬜ | `zx07226ba.bytes` | 0,0% | 457 | 457 |
-| ⬜ | `zx07229ba.bytes` | 0,0% | 398 | 398 |
-| ⬜ | `zx07230ba.bytes` | 0,0% | 394 | 394 |
-| ⬜ | `zx07216ba.bytes` | 0,0% | 363 | 363 |
-| ⬜ | `zx07225ba.bytes` | 0,0% | 326 | 326 |
-| ⬜ | `zx07207ba.bytes` | 0,0% | 322 | 322 |
-| ⬜ | `zx07222ba.bytes` | 0,0% | 320 | 320 |
-| ⬜ | `zx07210ba.bytes` | 0,0% | 308 | 308 |
-| ⬜ | `zx07202ba.bytes` | 0,0% | 286 | 286 |
-| ⬜ | `zx07206ba.bytes` | 0,0% | 275 | 275 |
-| ⬜ | `zx07223ba.bytes` | 0,0% | 256 | 256 |
-| ⬜ | `zx07209ba.bytes` | 0,0% | 251 | 251 |
-| ⬜ | `zx07217ba.bytes` | 0,0% | 233 | 233 |
-| ⬜ | `zx07203ba.bytes` | 0,0% | 224 | 224 |
-| ⬜ | `zx07213ba.bytes` | 0,0% | 223 | 223 |
-| ⬜ | `zx07215ba.bytes` | 0,0% | 216 | 216 |
-| ⬜ | `zx07221ba.bytes` | 0,0% | 215 | 215 |
-| ⬜ | `zx07205ba.bytes` | 0,0% | 213 | 213 |
-| ⬜ | `zx07224ba.bytes` | 0,0% | 211 | 211 |
-| ⬜ | `zx07220ba.bytes` | 0,0% | 171 | 171 |
-| ⬜ | `zx07212ba.bytes` | 0,0% | 170 | 170 |
-| ⬜ | `zx07208ba.bytes` | 0,0% | 167 | 167 |
-| ⬜ | `zx07218ea.bytes` | 0,0% | 163 | 163 |
-| ⬜ | `zx07219ba.bytes` | 0,0% | 130 | 130 |
-| ⬜ | `zx07231ba.bytes` | 0,0% | 128 | 128 |
-| ⬜ | `zx07204ba.bytes` | 0,0% | 124 | 124 |
-| ⬜ | `zx07204ea.bytes` | 0,0% | 117 | 117 |
-| ⬜ | `zx07227ba.bytes` | 0,0% | 66 | 66 |
-| ⬜ | `zx07201ea.bytes` | 0,0% | 16 | 16 |
-
-</details>
-
-## historia/12 Eventos festivos
-
-96,4% traduzido · 1.289 pendentes · 1 arquivo(s) faltando (0 🔄, 1 ⬜) e 34 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `historia/12 Eventos festivos/036 The Sword Within.json` | 0,0% | 1.289 | 1.289 |
-
-<details><summary><code>historia/12 Eventos festivos/036 The Sword Within.json</code>: 7 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `hd05801ba.bytes` | 0,0% | 288 | 288 |
-| ⬜ | `hd05802ba.bytes` | 0,0% | 238 | 238 |
-| ⬜ | `hd05804ba.bytes` | 0,0% | 203 | 203 |
-| ⬜ | `hd05805ba.bytes` | 0,0% | 199 | 199 |
-| ⬜ | `hd05803ba.bytes` | 0,0% | 183 | 183 |
-| ⬜ | `hd05806ea.bytes` | 0,0% | 95 | 95 |
-| ⬜ | `hd05806ba.bytes` | 0,0% | 83 | 83 |
-
-</details>
-
-## historia/Sem capitulo
-
-67,3% traduzido · 1.832 pendentes · 2 arquivo(s) faltando (2 🔄, 0 ⬜) e 6 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `historia/Sem capitulo/hg.json` | 2,0% | 1.810 | 1.846 |
-| 🔄 | `historia/Sem capitulo/zx.json` | 99,0% | 22 | 2.110 |
-
-<details><summary><code>historia/Sem capitulo/hg.json</code>: 6 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `hg17101ba.bytes` | 0,0% | 414 | 414 |
-| ⬜ | `hg17103ba.bytes` | 0,0% | 412 | 412 |
-| ⬜ | `hg17104ba.bytes` | 0,0% | 412 | 412 |
-| ⬜ | `hg17102ba.bytes` | 0,0% | 330 | 330 |
-| ⬜ | `hg17105ea.bytes` | 0,0% | 128 | 128 |
-| ⬜ | `hg17106ba.bytes` | 0,0% | 114 | 114 |
-
-</details>
-
-<details><summary><code>historia/Sem capitulo/zx.json</code>: 1 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `zx07211bb.bytes` | 0,0% | 22 | 22 |
 
 </details>
 

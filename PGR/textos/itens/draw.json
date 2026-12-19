@@ -4418,7 +4418,7 @@
     "1411003": {"Desc": ["Kurumi Tokisaki", "Kurumi Tokisaki"]},
     "1421003": {"Desc": ["Adelyde", "Adelyde"]},
     "1431003": {"Desc": ["Leia: Fortunaster", "Leia: Fortunaster"]},
-    "1441003": {"Desc": ["Chaos", "Caos"]}
+    "1441003": {"Desc": ["Chaos", "Chaos"]}
   },
   "assets/temp/bytes/client/draw/drawshow.tab.bytes": {
     "0": {"TypeText": ["Item", "Item"]},
