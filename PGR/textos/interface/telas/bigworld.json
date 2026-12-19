@@ -102,7 +102,7 @@
     "4077083886849601914": {"m_Text": ["Continue", "Continuar"]},
     "4268059867944175314": {"m_Text": ["The Shopping District is a bit empty. Hope it can be busier with more customers.", "O Shopping District está um pouco vazio. Espero que possa ser mais movimentado com mais clientes."]},
     "4481942276581755289": {"m_Text": ["Store Income", "Receita da loja"]},
-    "4745945357834752526": {"m_Text": ["Tips", "Dicas"]},
+    "4745945357834752526": {"m_Text": ["Tips", "Aviso"]},
     "5326783281529826522": {"m_Text": ["Continue", "Continuar"]},
     "5594864741377535555": {"m_Text": ["Configured Text", "Configured Text"]},
     "5625263589901638599": {"m_Text": ["Configured Text", "Configured Text"]},
@@ -278,7 +278,7 @@
     "-1470171033407064121": {"m_Text": ["Confirm", "Confirmar"]},
     "-297785386307770618": {"m_Text": ["Cancel", "Cancelar"]},
     "1899753665480960256": {"m_Text": ["Confirm", "Confirmar"]},
-    "6119152973460075207": {"m_Text": ["Tips", "Dicas"]}
+    "6119152973460075207": {"m_Text": ["Tips", "Aviso"]}
   },
   "prefab:resource/matrix/2a8e74fa275d869f.uab": {
     "_nome": "assets/product/ui/componentprefab/bigworld/common/uicommon/character/uibigworldcharacterlist.prefab",

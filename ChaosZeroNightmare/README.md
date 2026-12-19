@@ -1,7 +1,7 @@
-# CZN PT-BR v0.9 — tradução de Chaos Zero Nightmare (em desenvolvimento)
+# CZN PT-BR v0.10 — tradução de Chaos Zero Nightmare (em desenvolvimento)
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 68,0% dos textos do jogo traduzidos** (119.500 de 175.742). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 71,5% dos textos do jogo traduzidos** (125.574 de 175.742). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
 Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a interface, as cenas e todas as histórias do jogo: principal, secundárias, visitas, Trauma Codes, amizade, aconselhamento, mensagens e eventos. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
@@ -14,9 +14,9 @@ Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a in
 - **Cenas** (cerca de 15.600 textos), **visitas** (cerca de 3.700 falas) e os **Trauma Codes** 1004, 1041, 1052, 1062, 30048 e 30134 (cerca de 7.500 falas).
 - **Histórias de amizade** (cerca de 5.400 falas), **mensagens** dos personagens (cerca de 4.700), os momentos dos **eventos ao vivo** (cerca de 440) e a versão antiga da parte 1 da história principal (cerca de 2.600).
 - **Aconselhamento** (cerca de 13.800 falas) e as histórias dos **eventos** (cerca de 9 mil).
-- **Tabelas menores** (cerca de 13.600 textos): condições e efeitos de status, descrições, loja, gacha, correio, configurações, missões, ajuda, classes, ranques, potencial, modos e os eventos de sistema.
-- **Ainda em inglês:** os nomes e descrições de cartas, tooltips, itens, personagens e encontros. Por isso, algumas telas misturam os dois idiomas: as palavras-chave de carta (como "Exhaust" e "Retain") vêm dessas tabelas e continuam em inglês mesmo dentro de textos já traduzidos.
-- Ficam no original os nomes próprios: personagens, cartas, habilidades e títulos de temporada.
+- **Tabelas** (cerca de 19.700 textos): condições e efeitos de status, descrições, loja, gacha, correio, configurações, missões, ajuda, classes, ranques, potencial, modos, eventos de sistema, medalhas, palavras-chave, arquivo, peças, nomes, capítulos, atalhos, códice, temporadas, Ego, batalha e parte dos equipamentos do Caos.
+- **Ainda em inglês:** os nomes e descrições de cartas, tooltips, itens, relíquias, personagens e encontros. Por isso, algumas telas misturam os dois idiomas: as palavras-chave de carta (como "Exhaust" e "Retain") vêm dessas tabelas e continuam em inglês mesmo dentro de textos já traduzidos.
+- Ficam no original os nomes de personagens e os títulos de temporada. Os nomes de cartas passam a ser traduzidos, aos poucos, junto com as tabelas.
 
 ## Como instalar
 
@@ -30,6 +30,7 @@ O launcher guarda um backup dos arquivos originais; preserve-o para poder usar *
 
 ## Mudanças
 
+- **v0.10:** mais 20 tabelas traduzidas (cerca de 6 mil textos): medalhas, palavras-chave, arquivo, peças, nomes, capítulos, atalhos, códice, temporadas, Ego, batalha e parte dos equipamentos do Caos. O glossário ganhou 92 nomes de monstros, chefes, áreas e cartas, e os textos antigos foram alinhados a eles: Farmacêutica Kaguya, Chimeranite, Fada Lava, Sir Kowalski e os nomes das cartas que aparecem na interface. As cartas Shelter da Maribell viraram Baluarte (Golpe de Baluarte, Defesa de Baluarte). A Lepidola passou ao feminino nas histórias, Heidemarie aparece como prefeita e "Set Effect" virou "Efeito de Conjunto". Com o launcher v1.6, basta clicar em **Aplicar tradução** por cima da versão anterior.
 - **v0.9:** traduzidas as primeiras tabelas do jogo, 60 arquivos (cerca de 9.200 textos novos): condições e efeitos de status, descrições, loja, gacha, correio, mensagens, configurações, missões, ajuda, teclado, classes, ranques, potencial, modos de jogo e eventos de sistema. Corrigidas falas das visitas que usavam linguagem neutra com "x" ("adultx", "sozinhx", "amigues"). Cartas, itens, tooltips, personagens e encontros continuam em inglês.
 - **v0.8:** a parte 1 da história principal e as secundárias dela revisadas por contexto, capítulo a capítulo (cerca de 170 falas corrigidas). Agora a Monarca Sagrada aparece no feminino, Judas e Christian são "Sir", e "Vossa Santidade" é usado ao falar com ela. Traduzidos os títulos dos episódios, o mapa da história, os resumos e as condições de desbloqueio (cerca de 670 textos). Em todo o jogo, "Waypoint" virou "Ponto de Retorno" e Arkhianon passou a ser "a Arkhianon". Com o launcher v1.5, basta clicar em **Aplicar tradução** por cima da versão anterior.
 - **v0.7:** todas as histórias do jogo traduzidas (60,3% dos textos), com cerca de 22.800 falas novas feitas por colaboradores: aconselhamento e histórias dos eventos. Na revisão, cerca de 80 falas deixaram de dar gênero ao Comandante, e duas falas trocadas foram corrigidas. Com o launcher v1.5, basta clicar em **Aplicar tradução** por cima da versão anterior.

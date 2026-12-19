@@ -33,10 +33,12 @@ def _ler_bundle(args):
     for c, obj in env.container.items():
         if c not in conts or obj.type.name != 'TextAsset':
             continue
-        tab = T.ler_tabela(obj.read().m_Script.encode('utf-8', 'surrogateescape'))
+        bruto = obj.read().m_Script.encode('utf-8', 'surrogateescape')
+        tab = T.ler_tabela(bruto)
         if tab is None:
             continue
         cab, linhas = tab; ex = cols_existentes.get(c, {}); r = {}
+        quem = T.quem_drama(bruto) if T.DRAMA in c else {}
         for k, lin in zip(T.chaves_linhas(linhas), linhas):
             d = {}
             for col, v in zip(cab, lin):
@@ -47,6 +49,8 @@ def _ler_bundle(args):
                     d['_tipo'] = str(lin[cab.index('Type')])
                     if d['_tipo'] == '301' and 'Params[1]' in cab:
                         d['_quem'] = lin[cab.index('Params[1]')]
+                elif quem and str(k).isdigit():
+                    d.update(quem.get(int(k), {}))
                 r[k] = d
         tabs[c] = r
     pref = None

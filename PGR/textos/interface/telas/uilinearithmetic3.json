@@ -16,7 +16,7 @@
     "3016230395455369379": {"m_Text": ["Try Again", "Tentar de novo"]},
     "3635363535476606746": {"m_Text": ["Confirm", "Confirmar"]},
     "4636548452662221640": {"m_Text": ["Next Stage", "Próxima etapa"]},
-    "9069769758243946061": {"m_Text": ["Tips", "Dicas"]}
+    "9069769758243946061": {"m_Text": ["Tips", "Aviso"]}
   },
   "prefab:resource/matrix/792c7c9619f21e6b.uab": {
     "_nome": "assets/product/ui/componentprefab/uilinearithmetic3/uilinearithmetic3gridcarriage.prefab",
@@ -24,7 +24,7 @@
     "-5925887392562836256": {"m_Text": ["Back", "Voltar"]},
     "-5148052080608842682": {"m_Text": ["Back", "Voltar"]},
     "-5051847768373879642": {"m_Text": ["OFF", "DESLIGADO"]},
-    "-3862981595574374860": {"m_Text": ["Tips", "Dicas"]},
+    "-3862981595574374860": {"m_Text": ["Tips", "Aviso"]},
     "-3325486055803162263": {"m_Text": ["Main", "Início"]},
     "-1035396900566925899": {"m_Text": ["OFF", "DESLIGADO"]},
     "231683359455052141": {"m_Text": ["Back", "Voltar"]},
@@ -37,9 +37,9 @@
     "2739900804738681390": {"m_Text": ["Back", "Voltar"]},
     "4962655684708078977": {"m_Text": ["Main", "Início"]},
     "5135236091711562986": {"m_Text": ["Goals", "Metas"]},
-    "6787702564849013606": {"m_Text": ["Tips", "Dicas"]},
+    "6787702564849013606": {"m_Text": ["Tips", "Aviso"]},
     "7007671690383985145": {"m_Text": ["Stage Title", "Título do estágio"]},
-    "7801334882887176367": {"m_Text": ["Tips", "Dicas"]},
+    "7801334882887176367": {"m_Text": ["Tips", "Aviso"]},
     "7846935084482866674": {"m_Text": ["Main", "Início"]},
     "8177773417062469458": {"m_Text": ["Details", "Detalhes"]}
   },

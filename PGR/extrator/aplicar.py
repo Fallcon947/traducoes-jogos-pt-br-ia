@@ -77,11 +77,12 @@ def original(jogo, path, nossos):
     raise RuntimeError('original indisponível (instalado o traduzido e sem backup do launcher): ' + path)
 
 
-def matrix(jogo):
+def matrix(jogo, nossos=frozenset()):
     """(bundles do jogo, bundles que ele confere por CRC), pelo matrixmanifest (bundle sem extensão em
     <document|resource>/matrix, lista [nomes, ..., crcs, ...]). CRC 0 = não confere. A partir da 7.0.0, um bundle
     com CRC remontado faz o jogo travar em "Initializing game" (log: XBundle Load failed (BadCrc)). Um .uab que não
-    está na lista é sobra de versão antiga (ex.: reposto do backup ao restaurar) e o jogo não o usa."""
+    está na lista é sobra de versão antiga (ex.: reposto do backup ao restaurar) e o jogo não o usa.
+    Com nossos (hashes_nossos), lê o matrixmanifest original: o instalado pela tradução tem os CRCs zerados."""
     import msgpack
     from bundle_pgr import abrir
     todos = set(); r = set()
@@ -93,7 +94,7 @@ def matrix(jogo):
             if '.' in n or n in ('index', 'InPkgIndex'):
                 continue
             try:
-                env = abrir(open(os.path.join(d, n), 'rb').read())
+                env = abrir(original(jogo, PREF + pasta + '/' + n, nossos))
                 obj = dict(env.container.items()).get('assets/temp/matrix/matrixmanifest.bytes')
             except Exception:
                 continue
@@ -208,29 +209,65 @@ def recursos():
 
 
 def legendas_dos_videos():
-    """{<Id>.tsv: bytes} das legendas gravadas nos vídeos (textos/videos/legendas.json), no formato de
-    textos/legendas/: um arquivo por Id da VideoConfig, só para vídeos com ao menos uma fala traduzida (as outras
-    falas vão em inglês, porque o player esconde a legenda do vídeo enquanto mostra a nossa). Um Id que tem
-    legenda transcrita em textos/legendas/ fica com ela."""
-    p = os.path.join(T.TEXTOS, 'videos', 'legendas.json')
-    if not os.path.exists(p):
+    """{<Id>.tsv: bytes} das legendas dos vídeos em textos/videos/ (legendas.json, em texto no .usm, e
+    desenhadas.json, lidas da imagem), no formato de textos/legendas/: um arquivo por Id da VideoConfig, só para
+    vídeos com ao menos uma fala traduzida (as outras falas vão em inglês, porque o player esconde a legenda do vídeo
+    enquanto mostra a nossa). Um Id que tem legenda transcrita em textos/legendas/ fica com ela."""
+    d = os.path.join(T.TEXTOS, 'videos')
+    if not os.path.isdir(d):
         return {}
     manuais = set(T.indice().get('legendas', {}))
-    r = {}
-    for chave, cont in T.ler(p).items():
+    r = {}; pares = {}
+
+    def tsv(s):
+        return s.replace('\r', '').replace('\t', ' ').replace('\n', '\\N').replace('\\n', '\\N')
+    conteudo = [(n, chave, cont) for n in sorted(os.listdir(d)) if n.endswith('.json')
+                for chave, cont in T.ler(os.path.join(d, n)).items()]
+    for arquivo, chave, cont in conteudo:
         falas = [v for k, v in cont.items() if not k.startswith('_')]
         if not any(v['Text'][1] is not None for v in falas):
             continue
+        for v in falas:
+            en, pt = v['Text']
+            if arquivo == 'legendas.json' and pt is not None and en.strip() and pt != en:
+                pares.setdefault(tsv(en.strip()), tsv(pt))
         linhas = []
         for v in falas:
             ini, fim = v['_tempo'].split('-')
-            txt = (v['Text'][1] if v['Text'][1] is not None else v['Text'][0]).replace('\r', '').replace('\n', '\\N')
+            txt = (v['Text'][1] if v['Text'][1] is not None else v['Text'][0]).replace('\r', '').replace('\n', '\\N').replace('\\n', '\\N')
             linhas.append(f'{ini}\t{fim}\t{txt}')
         for i in cont.get('_ids', '').split():
             if i + '.tsv' not in manuais:
                 cab = f"# PGR PT-BR | {cont.get('_nome', '')} | VideoConfig {i}"
                 r[i + '.tsv'] = ('\n'.join([cab] + linhas) + '\n').encode('utf-8')
+    # tabela EN -> PT para os vídeos que o C# toca sem tela Lua (cenas novas): o vigia do xluavideomanager troca
+    # o texto da legenda do próprio vídeo (SubtitlesText) pelo PT
+    if pares:
+        cab = '# PGR PT-BR | legendas gravadas nos vídeos: EN<tab>PT'
+        r['_textos.tsv'] = ('\n'.join([cab] + [f'{en}\t{pt}' for en, pt in sorted(pares.items())]) + '\n').encode('utf-8')
     return r
+
+
+def duracoes_dos_videos(jogo):
+    """{'_duracoes.tsv': bytes}: Id<TAB>duração (s)<TAB>arquivo no disco<TAB>nome (MovieNNNNN.usm) de cada vídeo com legenda nossa
+    (textos/legendas/ ou textos/videos/). Na história da 7.0.0 o C# toca o vídeo sem dizer o Id ao Lua: o vigia do xluavideomanager
+    reconhece o vídeo pelo arquivo, se o achar no player, ou pela duração (GetCurMovieLength)."""
+    import legendas_video as LV
+    ids = {n[:-4] for n in list(T.indice().get('legendas', {})) + list(legendas_dos_videos()) if n[:1] != '_'}
+    if not ids:
+        return {}
+    tit = LV.titulos(); linhas = set()
+    for arq, nomes in LV.videos_do_manifesto(jogo).items():
+        quais = {i for n in nomes for i, _ in tit.get(n, []) if i in ids}
+        if not quais:
+            continue
+        caminho = next((c for c in (os.path.join(jogo, PREF + p, arq) for p in ('document/matrix', 'resource/matrix'))
+                        if os.path.exists(c)), None)
+        dur = LV.duracao(caminho) if caminho else None
+        if dur:
+            linhas.update(f'{i}\t{dur:.3f}\t{arq}\t{os.path.basename(nomes[0])}' for i in quais)
+    cab = '# PGR PT-BR | vídeos com legenda transcrita: Id<tab>duração (s)<tab>arquivo no disco<tab>nome do vídeo'
+    return {'_duracoes.tsv': ('\n'.join([cab] + sorted(linhas, key=lambda l: int(l.split('\t')[0]))) + '\n').encode('utf-8')}
 
 
 def _ler(nome):
@@ -359,7 +396,7 @@ def main():
     pb = por_bundle(); rec = recursos()
     for b in rec['bundles']:
         pb.setdefault(b, {})
-    _, crcs = matrix(jogo); esperado = sha1_do_indice(jogo)
+    _, crcs = matrix(jogo, nossos); esperado = sha1_do_indice(jogo)
     tarefas = []
     for rel in sorted(pb):
         m = mont.get(PREF + rel, {}); a = antigos.get(PREF + rel)
@@ -405,7 +442,7 @@ def main():
                           patched_sha256=h))
         blobs_extra[f'objects/{h}.tsv'] = dados
     ref = next(iter(T.indice().get('legendas', {}).values()), None)     # bundle de referência das legendas
-    for nome, dados in sorted(legendas_dos_videos().items()):
+    for nome, dados in sorted({**legendas_dos_videos(), **duracoes_dos_videos(jogo)}.items()):
         h = sha(dados)
         files.append(dict(path='PGR-PTBR/Legendas/' + nome, source=PREF + ref, blob=f'objects/{h}.tsv', size=len(dados),
                           baseline_sha256=sha(original(jogo, PREF + ref, nossos)), original_sha256=None,

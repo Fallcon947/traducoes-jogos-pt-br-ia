@@ -7,3 +7,13 @@ lz4==4.4.5           # PGR: blocos dos bundles
 msgpack==1.2.4       # PGR: tabelas binárias
 pycryptodome==4.7.0  # PGR (cifra) e launcher/release.py (assinatura do catálogo)
 Pillow==13.0.0       # imagens do PGR e launcher/assets/gerar_icone.py
+# PGR, legendas desenhadas nos vídeos (extrator/legendas_desenhadas.py): decodificar a imagem e ler o texto (OCR do Windows)
+numpy==2.5.5
+av==19.1.0
+winrt-runtime==4.2.1; sys_platform == "win32"
+winrt-Windows.Foundation==4!10.0.28000.3231; sys_platform == "win32"
+winrt-Windows.Foundation.Collections==4!10.0.28000.3231; sys_platform == "win32"
+winrt-Windows.Globalization==4!10.0.28000.3231; sys_platform == "win32"
+winrt-Windows.Graphics.Imaging==4!10.0.28000.3231; sys_platform == "win32"
+winrt-Windows.Media.Ocr==4!10.0.28000.3231; sys_platform == "win32"
+winrt-Windows.Storage.Streams==4!10.0.28000.3231; sys_platform == "win32"

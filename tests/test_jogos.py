@@ -72,6 +72,21 @@ class CenaNovaPGR(unittest.TestCase):
         self.assertEqual(novo[-20:], self.buf[-20:])
         self.assertEqual(self.T.gravar_drama(self.buf, lambda i, v: None), self.buf)
 
+    def test_quem_fala(self):
+        # nós: cabeçalho (tipo, número, próximo, 4 bytes) e corpo; textos apontados pela posição + 1
+        textos = ['Lucia', 'Hello there.', 'The wind blows.', '(Nod)', 'Which way?']
+        buf = struct.pack('<HH', 14, len(textos)) + b''.join(t.encode() + b'\0' for t in textos) + \
+            struct.pack('<HHHI', 307, 0, 1, 0) + struct.pack('<HHI', 1, 2, 100024457) + \
+            struct.pack('<HHHI', 307, 1, 2, 0) + struct.pack('<HHI', 0, 3, 0) + \
+            struct.pack('<HHHI', 303, 2, 3, 0) + struct.pack('<BHB', 1, 4, 0) + \
+            struct.pack('<HHHI', 803, 3, 4, 0) + struct.pack('<H', 5) + b'\0' * 14
+        q = self.T.quem_drama(buf)
+        self.assertEqual(q[0], {'_tipo': 'nome'})
+        self.assertEqual(q[1], {'_quem': 'Lucia', '_tipo': '301'})
+        self.assertEqual(q[2], {'_quem': '', '_tipo': '301'})
+        self.assertEqual(q[3], {'_tipo': '302'})
+        self.assertEqual(q[4], {'_tipo': '302'})
+
 
 class MemoriaPGR(unittest.TestCase):
     def test_manter_simbolos_rotulos_em_chines_e_nomes(self):

@@ -98,7 +98,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-304 termos (142 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+400 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -106,6 +106,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 |---|---|---|---|---|
 | Captain | Comandante |  | o protagonista (pode ser homem ou mulher): "Comandante" serve aos dois; não use adjetivos com gênero referidos a ele | — |
 | Excellency | Excelência | fem. | tratamento dos Crux Cardinalis: "Your Excellency" = "Vossa Excelência"; "His/Her Excellency" = "Sua Excelência" | — |
+| Family Head | Chefe de Família | masc. | título dos líderes de família (ex.: Chefe de Família Blazebell); também o chefe do Vazio | — |
 | Holiness | Santidade | fem. | "Your Holiness" (falando com a pessoa) = "Vossa Santidade"; "Her/His Holiness" (falando dela) = "Sua Santidade" | — |
 | Holy Monarch | Monarca Sagrada | fem. | governante de Haven, hoje Azelante: "a Monarca Sagrada"; no masculino só para o cargo em geral ("o primeiro Monarca Sagrado") | — |
 
@@ -113,6 +114,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
 |---|---|---|---|---|
+| Aavarck | (manter) |  | chefe do Interior do Caos (carapaça) | — |
 | Adelheid* | (manter) | fem. | garota que materializa contos de fadas; resgatada de piratas por Amir; fala com metáforas de contos | — |
 | Akad* | (manter) | masc. | androide doméstico que sonha em fazer parte de uma família | — |
 | Alyssa* | (manter) | fem. | fabricante de poções atrapalhada (Ironrain); alonga o fim das frases | — |
@@ -121,6 +123,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Arabella* | (manter) | fem. | personagem central da história (sem biografia no jogo) | — |
 | Asteria* | (manter) |  | faroleira que guia a Ark pelo espaço; o inglês usa "they": use formas neutras | — |
 | Azelante* | (manter) | fem. | a jovem Monarca Sagrada de Haven, filha de Sir Christian e Dama Daphne; "Lady Azelante" (criança) = "senhorita Azelante" | — |
+| Bercula | (manter) | fem. | chefe Invasor (carapaça) | — |
 | Beryl* | (manter) | fem. | comandante prodígio que quer parecer adulta; neta de uma soldado lendária; adora barras de chocolate | — |
 | Blanche* | (manter) | fem. | vampira enfermeira ("Rainha do Sangue") que evita sugar sangue | — |
 | Blazebell* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
@@ -128,36 +131,62 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Cassius* | (manter) | masc. | mágico que quer enganar o mundo; busca a imortalidade ("o mundo é uma ilusão") | — |
 | Chizuru* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Christian* | (manter) | masc. | pai de Azelante, herói da Geração Dourada de Haven, morto na Ruína Profetizada; "Sir Christian", nunca "Sr." ou "senhor Christian" | Sr. Christian, senhor Christian |
+| Colossus | Colosso | masc. | chefe da Grande Fenda | — |
+| Cruelborn | (manter) |  | chefe de Distorção da Nebulosa | — |
 | Dahlia* | (manter) | fem. | personagem central da história (sem biografia no jogo) | — |
 | Daphne* | (manter) | fem. | mãe de Azelante, da Geração Dourada de Haven; "Lady Daphne" = "Dama Daphne" | — |
+| Dark Grip | Garra Sombria | fem. | monstro | — |
 | Diallos | (manter) |  | divindade suprema dos Holy Crusaders | — |
 | Diana* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Dominion | Dominação | fem. | chefe anjo de Diallos com auréola; não confundir com "Dominion of Kyrken" (Domínio de Kyrken) | — |
 | Elaine* | (manter) | fem. | trabalha com o Comandante no Sistema Zero | — |
+| Elemental Bogart | Bogart Elemental | masc. | monstro de Vida em Chamas; padrão "Elemental X" = "X Elemental" | — |
+| Elemental Phoenix | Fênix Elemental | fem. | monstro de Vida em Chamas | — |
+| Elemental Spirit | Espírito Elemental | masc. | chefe da floresta em Vida em Chamas | — |
 | Eloise* | (manter) | fem. | chefe da equipe técnica da Terrascion na SS Nightmare; fria por fora, admira o Comandante | — |
 | Emilie* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Eternal Queen | Rainha Eterna | fem. | soberana da Legião dos Invasores | — |
 | Euphina* | (manter) | fem. | arma biológica da Klein Bio (Peltion), com medo de ficar sem função | — |
+| Evil Spirit Alraune | Espírito Maligno Alraune | masc. | monstro de Vida em Chamas | — |
+| Evil Spirit Argos | Espírito Maligno Argos | masc. | monstro de Vida em Chamas | — |
+| Evil Spirit Dullahan | Espírito Maligno Dullahan | masc. | monstro de Vida em Chamas; padrão "Evil Spirit X" = "Espírito Maligno X" | — |
+| Evil Spirit Salamander | Espírito Maligno Salamandra | masc. | monstro de Vida em Chamas | — |
+| Fairy Gremlin | Fada Gremlin | fem. | monstro de Vida em Chamas | — |
+| Fairy Lava | Fada Lava | fem. | monstro de Vida em Chamas; padrão "Fairy X" = "Fada X" | — |
 | Fei* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Florence* | (manter) | fem. | agente da SS Nightmare que manipula plantas; quer devolver a vida vegetal à Terra | — |
+| Forest Guardian | Guardião da Floresta | masc. | julga forasteiros com a Roda da Ordem | — |
+| Formica | (manter) | fem. | Chevalier comandante da Legião, a lança da Legião | — |
 | Gaya* | (manter) | fem. | ex-cobaia GA01; resgatada pelo Comandante, vive na SS Nightmare; procura Narja | — |
+| Gloomy Beast | Fera Sombria | fem. | monstro | — |
+| Gloomy Godmother | Madrinha Sombria | fem. | chefe do Vazio (Dádiva da Natureza) | — |
+| Golden Mane | Juba Dourada | fem. | chefe leonina caçada por Tiana; título do episódio 9 | — |
 | Haru* | (manter) | fem. | cadete naval de Clear Harbor; gentil, raramente se irrita; come muito, adora doces | — |
 | Heidemarie* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Herald of Judgment | Arauto do Julgamento | masc. | avatar de Diallos; título do episódio 11 | — |
 | Hilde* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Hugo* | (manter) | masc. | faz-tudo da Azure Merchant Guild (Hugo's Solutions, na Caravan Ark); preguiçoso fora do trabalho | — |
 | Iris* | (manter) | fem. | controla sombras; perdeu a família num acidente e ficou muda por anos; fala pouco e curto | — |
 | Judas* | (manter) | masc. | Crux Cardinalis de Haven, herói da Geração Dourada e protetor de Azelante; "Sir Judas" (sem artigo: "de Sir Judas"), nunca "Sr." ou "senhor Judas" | Sr. Judas, senhor Judas |
 | Karl* | (manter) | masc. | "lobo leal" da White Altair; calado, fiel a Khalipe a ponto de exagerar | — |
 | Kayron* | (manter) | masc. | Desperto sem memória do passado; quer paz; salvou a vida de Bria | — |
+| Kentris | (manter) |  | chefe de Distorção da Nebulosa | — |
 | Khalipe* | (manter) | fem. | líder da White Altair; carisma gentil, sobrecarregada pela Familia | — |
 | Kyrken* | (manter) |  | divindade de quem Rossweisse é Apóstola | — |
+| Lepidola | (manter) | fem. | Chevalier dos Invasores que rejeita a Legião (asas violeta); feminina: "tola Lepidola", não "tolo" | — |
+| Looty | (manter) | masc. | criatura de luz que acompanha o grupo em Vida em Chamas (Burning Life); nome próprio | — |
 | Lucas* | (manter) | masc. | aventureiro animado e atrevido; gêmeo mais velho de Luke; pinta o cabelo de vermelho | — |
 | Luche* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Luke* | (manter) | masc. | tático frio e direto, gentil por dentro; gêmeo mais novo de Lucas | — |
 | Luminus | (manter) |  | personagem da história | — |
+| Luscus | (manter) | masc. | chefe do Interior do Caos (fraqueza: o olho) | — |
+| Mad Artist | Artista Louco | masc. | cultista que transforma pessoas em arte | — |
 | Magna* | (manter) | fem. | aventureira da White Altair; busca emoção e tesouros, com alegria infantil | — |
 | Maribell* | (manter) | fem. | "Escudo que Abraça": ar distraído, cuida dos outros e abraça quem está sofrendo | — |
 | Mei Lin* | (manter) | fem. | última discípula da tribo Xiang, da Terra; segue o ensinamento de "amar a todos" | — |
 | Mika* | (manter) | fem. | estudante e combatente; detesta violência, mas luta no lugar de alguém que admirava; responsável | — |
 | Milia* | (manter) | fem. | manipula o tempo (White Altair); fala de si na 3ª pessoa por causa da Fissura Temporal | — |
+| Mosus | (manter) | masc. | pesquisador da Estrela Sombria, o Robô de Musgo | — |
 | Narja* | (manter) | fem. | ex-cobaia NA02 de Peltion; exausta e desiludida; procura Gaya | — |
 | Nia* | (manter) | fem. | autoproclamada maior estrela do rock do universo; confiante, alegre e muito curiosa | — |
 | Nine* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
@@ -165,6 +194,8 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Orlea* | (manter) | fem. | sacerdotisa que manipula a luz e vê o futuro; emoções contidas, aura enigmática; trabalha com Quinto | — |
 | Owen* | (manter) | masc. | garoto que treina com a lança herdada do pai para cumprir uma promessa | — |
 | Parthena* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Plague Lord | Senhor da Peste | masc. | chefe de Distorção da Nebulosa | — |
+| Punisher of Resentment | Punidor do Ressentimento | masc. | chefe do Interior do Caos e da Grande Fenda | — |
 | Quinto* | (manter) |  | parceiro de trabalho de Orlea; gênero não confirmado | — |
 | Rei* | (manter) | fem. | agente jovem e animada da Terrascion, estudante da SS Edenity; excêntrica, fã da marca "Coco" | — |
 | Renoa* | (manter) | fem. | "Poetisa da Rosa Negra": agente de elite da SS Justitia, fria e de sensibilidade delicada; escreve poesia; quem mais fala na história | — |
@@ -172,18 +203,34 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Rita* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Rossweisse* | (manter) | fem. | Apóstola de Kyrken ("a Apóstola") | — |
 | Sara* | (manter) | fem. | arqueira de força descomunal e muito medrosa (White Altair) | — |
+| Scout Identifier | Identificador Batedor | masc. | monstro | — |
 | Selena* | (manter) | fem. | atiradora de elite da White Altair, tão discreta que todos esquecem dela | — |
+| Senior Vassal | Vassalo Ancião | masc. | espírito da floresta (escama) | — |
+| Seraphim of Pain | Serafim da Dor | masc. | monstro | — |
 | Seraphion | (manter) |  | chefe de Distorção da Nebulosa | — |
 | Sereniel* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Siegrune* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Sig* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
+| Sir Kowalski | (manter) | masc. | "o Sir Kowalski"; nome próprio | — |
+| Slaughter | Massacre | masc. | chefe anjo de Diallos (lança elétrica); "o Massacre" | — |
 | Solia* | (manter) | fem. | pioneira da família Leos (Sileyma); excêntrica, gentil do seu jeito | — |
+| Sorrowful Godfather | Padrinho Pesaroso | masc. | chefe do Vazio que devora olhos | — |
+| Spirit Kefox | Espírito Kefox | masc. | monstro de Vida em Chamas | — |
+| Suppressed Servant | Servo Suprimido | masc. | chefe da Grande Fenda | — |
+| Sweet Dream | Doce Sonho | masc. | criatura do Vazio que devora mentes | — |
 | T350-RS* | (manter) |  | robô de combate da Ironrain, apelidado "Lata" (Tin Can); pronome "it" no inglês | — |
 | Tenebria* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Tiphera* | (manter) | fem. | personagem da história (sem biografia no jogo) | — |
 | Tressa* | (manter) | fem. | agente da SS Nightmare perseguida pelo azar; sente culpa por envolver os outros | — |
 | Veronica* | (manter) | fem. | coelha criada por um pai rato, em crise de identidade; quer ser vilã da Black Spica, mas faz o bem | — |
 | Viadeus | (manter) |  | chefe de Distorção da Nebulosa | — |
+| Vine Lord | Senhor das Vinhas | masc. | monstro de Vida em Chamas | — |
+| Volcanic Bomb | Bomba Vulcânica | fem. | monstro de Vida em Chamas | — |
+| Wailing Prodigal | Pródigo Lamurioso | masc. | chefe; a simulação é "Desafio - Um Pródigo Lamurioso" | — |
+| Waltraute | (manter) | fem. | chefe; rival de Rossweisse | — |
+| Winged Humanoid Beast | Fera Humanoide Alada | fem. | monstro | — |
+| Wolves Bane | Mata-Lobos | masc. | predador do Caos | — |
+| Woman Within the Fog | Mulher na Névoa | fem. | líder da seita da Ordem do Caos; título do episódio 13 | — |
 | Yuki* | (manter) | fem. | vice-diretora do SID; brincalhona e provocadora, séria quando precisa | — |
 | Yuri* | (manter) | fem. | pirralha da Black Spica, engenheira talentosa que só faz pegadinhas | — |
 | Zero* | (manter) |  | IA do Projeto Caos Zero que roda o Sistema Zero (no texto também aparece em "Zero In", mecânica) | — |
@@ -192,22 +239,27 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
 |---|---|---|---|---|
+| Abyssal Bug | Inseto Abissal | masc. | espécie de Invasor | — |
 | Apostle* | Apóstolo | masc. | ser além do véu escolhido pelos deuses; no feminino, "Apóstola" (Rossweisse) | — |
 | Arkhianon | (manter) |  | central de operações dos Protos do Império, na Ark Trion; sempre no feminino e com artigo ("a Arkhianon", "da Arkhianon", "na Arkhianon"); "Empire Arkhianon" = "a Arkhianon do Império"; o passe "Suprimentos Arkhianon" fica sem artigo | o Arkhianon, do Arkhianon, no Arkhianon |
 | Azure* | (manter) |  | espécie da Stella Familia de sangue mais puro | — |
 | Azure Merchant Guild* | Guilda Mercante Azure | fem. | guilda só da espécie Azure, sediada na Caravan Ark | — |
 | Black Spica | (manter) |  | Familia que aceita qualquer serviço que pague bem | — |
 | Chaos Expeditionary Alliance of Neutral Nations | Aliança Expedicionária do Caos das Nações Neutras | fem. |  | — |
+| Chevalier | (manter) | masc. | título dos guerreiros de elite da Legião; comum de dois gêneros ("a Chevalier Formica") | — |
 | Empire | Império | masc. |  | — |
 | Familia* | (manter) | fem. | cada grupo da Stella Familia ("a Familia") | — |
 | Herald* | Arauto | masc. | ser além do véu que age em nome dos deuses | — |
 | Holy Crusaders | Cruzados Sagrados | masc. |  | — |
 | Invaders | Invasores | masc. |  | — |
 | Ironrain | (manter) |  | aliança de Arks que se declarou independente do Império Xera | — |
+| Kaguya Pharmaceutical | Farmacêutica Kaguya | fem. | empresa farmacêutica ("a Farmacêutica Kaguya") | Kaguya Farmacêutica |
+| Legion | Legião | fem. | o exército dos Invasores | — |
 | Nihilum | (manter) |  | facção de monstros | — |
 | Peltion* | (manter) |  | Ark livre comandada por corporações; ex-membro da Terrascion | — |
 | Progenitor* | (manter) | masc. | ancestrais abençoados pelas estrelas, origem da Stella Familia | — |
 | Seven Kings | Sete Reis | masc. | os sete líderes dos piratas e fora da lei; fica "Sete Reis" mesmo com integrantes mulheres, como Elia | Sete Soberanas, Sete Soberanos |
+| Shell Bug | Inseto-Concha | masc. | espécie de Invasor | — |
 | Sileyma* | (manter) |  | espécie dos "Descendentes dos Deuses" | — |
 | Special Investigations Department* | Departamento de Investigações Especiais | masc. | da Terrascion; a sigla SID fica como está | — |
 | Stella Familia* | (manter) | fem. | raça descendente dos "Progenitores"; nome próprio, como Black Spica | Família Stella, Facção Stella Familia |
@@ -228,25 +280,38 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Chaos Galaxy* | Galáxia do Caos | fem. |  | — |
 | City of Mist* | Cidade da Névoa | fem. | Caos no planeta Siren | — |
 | Dellang Shop | Loja Dellang | fem. |  | — |
+| Distorted Life | Vida Distorcida | fem. | área não identificada de Vida em Chamas | — |
 | Earth* | Terra | fem. | berço da humanidade, abandonada em 36 horas por causa do Caos | — |
 | Edenity | (manter) |  | a nave escola SS Edenity | — |
 | Elvera* | (manter) |  | planeta gêmeo de Speitz | — |
 | Epione Center* | Centro Epione | masc. | centro médico de saúde mental dos agentes | — |
+| Eternal Flame | Chama Eterna | fem. | área não identificada de Vida em Chamas; também equipamentos (Chama Eterna Pálida, Brilhante) | — |
 | Haven | (manter) |  | Ark central dos Holy Crusaders | — |
 | Kaleidoscope Hatchery | Incubadora Caleidoscópio | fem. |  | — |
 | Laboratory 0 | Laboratório 0 | masc. |  | — |
 | Laino* | (manter) |  | planeta do sistema Poseidon, lar dos elementais | — |
+| Lumen Trap | Armadilha de Lumen | fem. | área não identificada de Vida em Chamas (Dark Star Lumen Trap = Armadilha de Lumen da Estrela Sombria) | — |
+| Luminus's Call | Chamado de Luminus | masc. | área não identificada de Vida em Chamas | — |
+| Memory Garden | Jardim da Memória | masc. | área não identificada de Vida em Chamas | — |
+| Memory Thief | Ladrão de Memórias | masc. | área não identificada de Vida em Chamas | — |
+| Multiplying Form | Forma que se Multiplica | fem. | área não identificada de Vida em Chamas | — |
 | Nightmare | (manter) | fem. | a nave (SS Nightmare): "a Nightmare" | — |
+| Sacred Tree | Árvore Sagrada | fem. | árvore que ligava as florestas | — |
 | Silence Street* | Rua do Silêncio | fem. | Caos de pequeno porte na Terra | — |
 | Siren* | (manter) |  | planeta enevoado do sistema Poseidon | — |
 | Speitz | (manter) |  | planeta do cinturão Silk Road | — |
+| Spirit Embracing Light | Espírito que Abraça a Luz | masc. | área não identificada de Vida em Chamas | — |
 | SS Justitia* | (manter) | fem. | nave de Renoa e Wilhelmina: "a SS Justitia" | — |
+| Stalk of Life | Haste da Vida | fem. | área não identificada de Vida em Chamas | — |
 | Swamp of Judgment* | Pântano do Julgamento | masc. | Caos no subterrâneo de Laino | — |
 | The Blue Pot* | o Pote Azul | masc. | Caos de pequeno porte na Terra | — |
 | The Foretold Ruin* | a Ruína Profetizada | fem. | Caos de porte ultragrande na Terra | — |
 | Theater of Illusions | Teatro das Ilusões | masc. |  | — |
+| Traces of Obliteration | Vestígios da Aniquilação | masc. | área não identificada de Vida em Chamas | — |
+| Transference of Sadness | Transferência da Tristeza | fem. | área não identificada de Vida em Chamas | — |
 | Twin Star's Shadow* | Sombra das Estrelas Gêmeas | fem. | Caos de médio porte entre Speitz e Elvera | — |
 | Unidentified Area | Área Não Identificada | fem. |  | — |
+| World Tree | Árvore do Mundo | fem. | árvore cujos esporos são os Lumen | — |
 
 **Conceitos do mundo**
 
@@ -257,6 +322,8 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Agent | Agente |  |  | — |
 | Ark* | Arca | fem. | as naves-cidade das facções: "a Arca", plural "Arcas" (forma que a interface já usa); nos nomes próprios fica "Ark" (Cidade Ark, Ark Trion) | — |
 | Awakened One* | Desperto | masc. |  | — |
+| Azureflame | Chama Azul | fem. | prefixo de monstros: "Azureflame Bullet" = "Bala de Chama Azul" | — |
+| Bloodstone | Pedra de Sangue | fem. | pedra da Ordem do Caos; Crimson Bloodstone = Pedra de Sangue Carmesim | — |
 | Breakdown | Colapso | masc. | colapso mental | — |
 | Chaos | Caos | masc. | confirmado no teste C | — |
 | Chaos Bloom* | Expansão do Caos | fem. | o avanço do Caos a partir do núcleo | — |
@@ -268,15 +335,19 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Chaos relic | relíquia do Caos | fem. | objeto ligado ao Caos, como o que Judas usa em Haven; nunca "artefato" | artefato do Caos |
 | Chaos Storm* | Tempestade do Caos | fem. |  | — |
 | Chaos Zero Project* | Projeto Caos Zero | masc. |  | — |
+| Chimeranite | (manter) | masc. | mineral dos experimentos da Kaguya Pharmaceutical; nome próprio, como na maior parte do PT | Quimeranita |
 | Combatant | Combatente |  | confirmado no teste C | — |
 | Counseling | Aconselhamento | masc. | sessões com os Combatentes | — |
 | Credits | Créditos | masc. | moeda | — |
 | Dark Star | Estrela Sombria | fem. |  | — |
 | Deep Trauma* | Trauma Profundo | masc. |  | — |
 | Distortion | Distorção | fem. |  | — |
+| Embers of Life | Brasas da Vida | fem. | origem da floresta; item do evento | — |
 | Epiphany | Epifania | fem. |  | — |
+| Essence of Evolution | Essência da Evolução | fem. | essência que sincroniza os Invasores com a Legião | — |
 | Faint Memory | Memória Esmaecida | fem. | pontos dos Dados Salvos (lost_data); plural Memórias Esmaecidas. Não é o Desmaio do combate | Memória de Desmaio |
 | Fate | Destino | masc. |  | — |
+| Flower of Life | Flor da Vida | fem. | flor que expande a floresta | — |
 | Galactic Disaster | Desastre Galáctico | masc. |  | — |
 | Harmonization | Harmonização | fem. |  | — |
 | Hyperspace | Hiperespaço | masc. |  | — |
@@ -291,6 +362,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Oblivion* | Esquecimento | masc. | sintoma da exposição ao Caos: perda de memória | Oblivion |
 | Partner | Parceiro | masc. |  | — |
 | Policy | Política | fem. | políticas da Cidade Ark | — |
+| Primordial Discord | Discórdia Primordial | fem. | origem da Discórdia, na Bíblia da Ordem do Caos | — |
 | Prism Module | Módulo Prisma | masc. |  | — |
 | Protos | (manter) |  | arma contra o Caos criada pelo Império; o protagonista é um Protos; invariável ("um Protos", "uma Protos") | — |
 | Rare Species | Espécie Rara | fem. |  | — |
@@ -299,15 +371,18 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Save Data | Dados Salvos | masc. | mecânica que guarda o deck | — |
 | Singularity* | Singularidade | fem. |  | — |
 | Stress | Estresse | masc. |  | — |
+| Teachings of the Void | Ensinamentos do Vazio | masc. | doutrina do Vazio | — |
 | Transmitter* | Transmissor | masc. |  | — |
 | Void | Vazio | masc. | também é atributo | — |
 | Waypoint | Ponto de Retorno | masc. | ponto instalado no Caos para reabastecer e voltar à nave; também o ícone do mapa; "Waypoint Recall" (Torre) = "Retorno" | Ponto de Passagem, Ponto de Teleporte, Ponto de Rota |
+| Wheel of Order | Roda da Ordem | fem. | com ela o Guardião da Floresta julga | — |
 | Zero System | Sistema Zero | masc. |  | — |
 
 **Modos, menus e sistemas**
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
 |---|---|---|---|---|
+| Amplified Distress Signal | Sinal de Socorro Amplificado | masc. | nome dos gachas de destaque ("Sinal de Socorro Amplificado: Haru"); aprovado na v0.9 | — |
 | Battle Mission | Missão de Batalha | fem. |  | — |
 | Captain Level | Nível de Comandante | masc. |  | — |
 | Chapter | Capítulo | masc. |  | — |
@@ -317,6 +392,8 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Equipment | Equipamento | masc. |  | — |
 | Event Encounter | Encontro de Evento | masc. |  | — |
 | Operation Command | Comando Operacional | masc. | confirmado no teste C | — |
+| Rate Up | Chance Aumentada | fem. | gacha e banners: "Resgate com Chance Aumentada"; aprovado na v0.9 | Aumento de Taxa, Aumento de Chance |
+| Rearguard | Retaguarda | fem. | segunda equipe contra o chefe do Desastre, par da Vanguarda; aprovado na v0.9 | — |
 | Rescue | Resgate | masc. | gacha; confirmado no teste C | — |
 | Season* | Temporada | fem. |  | — |
 | Simulation | Simulação | fem. | confirmado no teste C | — |
@@ -394,6 +471,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Reload* | Recarregar |  | o substantivo é "Recarga" | Reload |
 | Resolve* | Determinação | fem. | par de Morale (Moral) | — |
 | Retain | Reter |  | palavra-chave de carta | — |
+| Safeguard | Salvaguarda | fem. | efeito do chefe no ranking do Desastre; nas histórias, "safeguard" comum é "proteção"; aprovado na v0.9 | — |
 | Scorched* | Chamuscado | masc. |  | — |
 | Shield | Escudo | masc. |  | — |
 | Shock | Choque | masc. |  | — |
@@ -414,22 +492,40 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 |---|---|---|---|---|
 | Attack Card | Carta de Ataque | fem. |  | — |
 | Basic Card | Carta Básica | fem. |  | — |
+| Blessing of Waves | Bênção das Ondas | fem. | carta | — |
 | Common Card | Carta Comum | fem. |  | — |
+| Contaminated Spore | Esporo Contaminado | masc. | carta de Vida em Chamas | — |
 | Controller* | Controlador | masc. | classe | — |
+| Dark Blade | Lâmina Sombria | fem. | carta | — |
+| Dark Mist Sword | Espada da Névoa Sombria | fem. | carta e técnica | — |
+| Dice Trick | Truque dos Dados | masc. | carta | — |
 | Ego | (manter) | masc. |  | — |
 | Ego Skill | Habilidade de Ego | fem. |  | — |
+| Energy Charge | Carga de Energia | fem. | carta | — |
+| Flashbang | Granada de Atordoamento | fem. | carta | — |
+| Friends from Fairy Tales | Amigos dos Contos de Fadas | masc. | carta | — |
+| Frost Charge | Investida Gélida | fem. | carta; aparece em Dados Salvos e Epifanias | Carga Gélida |
+| Full Metal Hurricane | Furacão de Metal | masc. | carta; aparece em Dados Salvos e Epifanias | — |
+| Greatsword | Espadão | masc. | tipo de carta ("cartas Espadão"); a arma de Khalipe, Greatsword Aquila, é "o Montante Aquila" | — |
 | Hunter* | Caçador | masc. | classe | — |
+| Knife Toss | Arremesso de Faca | masc. | carta | — |
+| Machine Gun | Metralhadora | fem. | carta | — |
+| Mana Field | Campo de Mana | masc. | carta | — |
 | Monster Card* | Carta de Monstro | fem. |  | — |
 | Mutant* | Mutante |  |  | — |
 | Neutral Card* | Carta Neutra | fem. |  | — |
+| Oath of Vanity | Juramento da Vaidade | masc. | carta | — |
 | Psionic* | Psíquico | masc. | classe | — |
 | Ranger* | Patrulheiro | masc. | classe | — |
+| Shelter Strike | Golpe de Baluarte | masc. | carta de Maribell; "Shelter" nas cartas dela vira Baluarte (Shelter Defense = Defesa de Baluarte, Shelter Kick = Chute de Baluarte, Shelter Hold = Resistência de Baluarte, Shelter Lock = Trava de Baluarte, Maribell Shelter MK.II = Baluarte Maribell MK.II); nas falas é só "escudo" | Golpe Abrigo, Golpe de Abrigo |
 | Signature Card | Carta Exclusiva | fem. |  | — |
 | Skill Card | Carta de Habilidade | fem. |  | — |
+| Soul Riff | Riff da Alma | masc. | carta | — |
 | Status Ailment* | Efeito Negativo | masc. | cartas de efeito negativo | Ailmento de status, Problema de Status |
 | Striker* | Atacante |  | classe | — |
 | Upgrade Card | Carta de Aprimoramento | fem. |  | — |
 | Vanguard* | Vanguarda | fem. | classe | — |
+| Water Barrier | Barreira de Água | fem. | carta | — |
 
 **Atributos**
 
@@ -771,3 +867,26 @@ uma vez com `lotes.py revisar --busca`).
      "Retorno".
    - Os capítulos da parte 1 levam os nomes do mapa novo (`nw_story_map_chapter`: "O Pote Azul", "Haven, a
      Cidade Sagrada"...). A tabela antiga (`story_map_chapter`) fica traduzida pelo próprio inglês.
+4. **Tabelas (17/12/2026)**. Decisões depois da v0.9:
+   - **Nomes de cartas são traduzidos** (`<u>Anchor Shot</u>` → `<u>Tiro Ancorado</u>`), com o mesmo nome em todo o
+     jogo: em `tabelas/card.json` e onde a carta for citada (descrições, tooltips, histórias, interface). Ao
+     traduzir `card.json`, confira os nomes já usados nas tabelas da v0.9 e atualize os textos antigos que ainda
+     trazem o nome em inglês. Nomes de personagens continuam no original.
+   - **Rate Up** → **Chance Aumentada** ("Resgate com Chance Aumentada", "Combatente com Chance Aumentada – Haru").
+     "Pickup" continua **Destaque** ("Resgate em Destaque").
+   - **Sinal de Socorro Amplificado** (Amplified Distress Signal), **Retaguarda** (Rearguard, par da Vanguarda no
+     Desastre) e **Salvaguarda** (Safeguard, efeito do chefe) aprovados.
+5. **Glossário de nomes (18/12/2026)**. Aprovados 91 nomes de monstros, chefes, áreas, conceitos e cartas, para que
+   `card.json`, `monster.json`, `relic.json` e `encounter.json` sigam os nomes já usados nas tabelas:
+   - **Farmacêutica Kaguya** (Kaguya Pharmaceutical), no feminino ("da Farmacêutica Kaguya"). O nome de quem fala
+     ("Kaguya Pharmaceutical Researcher") vem do extrator e não muda.
+   - **Chimeranite** fica em inglês, no masculino ("o Chimeranite"); nunca "Quimeranita".
+   - Padrões de monstros: "Evil Spirit X" → **Espírito Maligno X**; "Elemental X" → **X Elemental**; "Fairy X" →
+     **Fada X**.
+   - **Lepidola** é feminina ("a Invasora roxa", "tola Lepidola"); **Chevalier** serve aos dois gêneros.
+   - **Sir Kowalski** como os cavaleiros de Haven: "Sir", nunca "Sr." ou "senhor".
+   - **Baluarte**: "Shelter" nas cartas de Maribell (Golpe de Baluarte, Defesa de Baluarte, Resistência de Baluarte,
+     Trava de Baluarte, Chute de Baluarte, Baluarte Maribell MK.II). Nas falas ela só diz "meu escudo"; não use
+     "Abrigo" nem "Escudo" (Shield é o efeito).
+   - **Investida Gélida** (Frost Charge) e **Espadão** (Greatsword, tipo de carta). A arma de Khalipe é "o Montante
+     Aquila".

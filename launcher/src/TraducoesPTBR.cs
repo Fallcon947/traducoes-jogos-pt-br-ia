@@ -43,10 +43,7 @@ public class Launcher : Form {
         MontarInicio(); MontarTelaJogo();
         Controls.Add(telaJogo); Controls.Add(inicio);
         telaJogo.Visible = false;
-        Shown += async (s, e) => {
-            await System.Threading.Tasks.Task.Run(() => DetectarTudo());
-            foreach (var c in cartoes) c.Invalidate();
-        };
+        Shown += async (s, e) => { await System.Threading.Tasks.Task.Run(() => DetectarTudo()); };
     }
 
     // ---- tela inicial: um cartão por jogo, em ordem alfabética
@@ -107,8 +104,9 @@ public class Launcher : Form {
         iconeJogo.Paint += (s, e) => {
             if (atual == null) return;
             Image ic; icones.TryGetValue(atual.Id, out ic);
+            var c = cartoes.FirstOrDefault(x => x.Jogo == atual);
             float lado = Math.Min(iconeJogo.Width, iconeJogo.Height);
-            Visual.Icone(e.Graphics, ic, atual, new RectangleF(0, (iconeJogo.Height - lado) / 2, lado, lado));
+            Visual.Icone(e.Graphics, ic ?? (c != null ? c.IconeCinza : null), atual, new RectangleF(0, (iconeJogo.Height - lado) / 2, lado, lado), ic == null);
         };
         var textos = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.TopDown, WrapContents = false, BackColor = Visual.Fundo, Padding = new Padding(0, 14, 0, 0) };
         titulo = Rotulo("", 22f, true, Visual.Texto);
@@ -174,17 +172,25 @@ public class Launcher : Form {
         help.Click += (s, e) => MessageBox.Show(this, Textos.Ajuda(atual), atual.Nome + " · Primeiros passos", MessageBoxButtons.OK, MessageBoxIcon.Information);
     }
 
-    // Pasta, ícone, versão instalada e compatibilidade de cada jogo (só lê registro e disco). Roda fora da thread da interface.
+    // Pasta, ícone, versão instalada e compatibilidade de cada jogo (só lê registro e disco). Roda fora da thread da interface;
+    // cada cartão deixa o ícone em preto e branco com o anel de carregamento assim que o seu jogo termina. Achada a pasta,
+    // o ícone fica colorido; senão, continua em preto e branco.
     void DetectarTudo() {
         Catalogos.Atualizar();   // sem conexão, vale o último catálogo guardado (ou só os pacotes locais)
         foreach (var c in cartoes) {
             var j = c.Jogo;
             string pasta = Deteccao.Pasta(j);
-            Image ic = Icones.Carregar(j, pasta);
+            Image ic = string.IsNullOrEmpty(pasta) ? null : Icones.Carregar(j, pasta);
             var sit = Situacao.Avaliar(j, pasta);
             lock (pastas) { if (!pastas.ContainsKey(j.Id)) pastas[j.Id] = pasta; icones[j.Id] = ic; situacoes[j.Id] = sit; }
-            c.Icone = ic; c.Estado = sit.Cartao(j); c.CorEstado = sit.Cor;
+            var cartao = c;
+            NaInterface(() => { cartao.Icone = ic; cartao.Estado = sit.Cartao(j); cartao.CorEstado = sit.Cor; cartao.Procurando = false; });
         }
+    }
+
+    void NaInterface(Action a) {
+        if (IsDisposed) return;
+        if (InvokeRequired) BeginInvoke(a); else a();
     }
 
     void AbrirJogo(Jogo j) {
@@ -310,10 +316,13 @@ public class Launcher : Form {
             } catch (Exception e) { if (args.Length >= 3) File.WriteAllText(args[2], e.ToString(), Encoding.UTF8); return 1; }
         }
         Application.EnableVisualStyles(); Application.SetCompatibleTextRenderingDefault(false);
-        // --preview: grava launcher-inicio.png e um launcher-jogo-<id>.png por jogo ao lado do exe (sem aplicar nada).
+        // --preview: grava launcher-procurando.png (antes de achar as pastas), launcher-inicio.png e um launcher-jogo-<id>.png
+    // por jogo ao lado do exe (sem aplicar nada).
         if (args.Length == 1 && args[0] == "--preview") {
             using (var window = new Launcher()) {
-                window.Show(); window.DetectarTudo(); Application.DoEvents();
+                window.Show(); Application.DoEvents();
+                SavePreview(window, "procurando");
+                window.DetectarTudo(); Application.DoEvents();
                 SavePreview(window, "inicio");
                 foreach (var c in window.cartoes.ToList()) { window.AbrirJogo(c.Jogo); SavePreview(window, "jogo-" + c.Jogo.Id); }
                 window.Close();
