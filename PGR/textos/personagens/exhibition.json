@@ -146,10 +146,10 @@
     "254": {"GroupName": ["Mysterious Mechanoid", "Mecanóide Misterioso"]}
   },
   "assets/temp/bytes/client/exhibition/exhibitionlevel.tab.bytes": {
-    "1": {"Desc": ["The default status of a member.", null]},
-    "2": {"Desc": ["Awakens new appearance and coating.", null]},
-    "3": {"Desc": ["Awakens new appearance and coating.", null]},
-    "4": {"Desc": ["Awakens Ultima skill: get 3 Signal Orbs at start.", null]},
-    "5": {"Desc": ["Awaken to enhance the Halo device, customize the Orb color, and allow the member to be stationed in Sequence Pact.", null]}
+    "1": {"Desc": ["The default status of a member.", "O estado padrão de um membro."]},
+    "2": {"Desc": ["Awakens new appearance and coating.", "Desperta nova aparência e revestimento."]},
+    "3": {"Desc": ["Awakens new appearance and coating.", "Desperta nova aparência e revestimento."]},
+    "4": {"Desc": ["Awakens Ultima skill: get 3 Signal Orbs at start.", "Desperta a habilidade Ultima: ganha 3 Orbes de Sinal no início."]},
+    "5": {"Desc": ["Awaken to enhance the Halo device, customize the Orb color, and allow the member to be stationed in Sequence Pact.", "Desperte para aprimorar o dispositivo Halo, personalizar a cor do Orbe e permitir que o membro seja alocado no Sequence Pact."]}
   }
 }

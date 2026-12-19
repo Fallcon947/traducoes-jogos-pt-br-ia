@@ -1,34 +1,34 @@
 {
   "assets/temp/bytes/share/regression4/regression4passportactivity.tab.bytes": {
-    "1": {"Name": ["Raven's Return", null]}
+    "1": {"Name": ["Raven's Return", "Retorno do Raven"]}
   },
   "assets/temp/bytes/share/regression4/regression4passporttypeinfo.tab.bytes": {
-    "1": {"Name": ["Homecoming Gifts", null]},
-    "2": {"Name": ["Homecoming Gala", null], "BuyDesc": ["Use Black Card x%s to unlock <color=#00bdff>Homecoming Gala</color>?\\n<size=30>Available until <color=#00bdff>%s minutes</color> before the event ends.</size>", null]}
+    "1": {"Name": ["Homecoming Gifts", "Presentes do Retorno"]},
+    "2": {"Name": ["Homecoming Gala", "Gala do Retorno"], "BuyDesc": ["Use Black Card x%s to unlock <color=#00bdff>Homecoming Gala</color>?\\n<size=30>Available until <color=#00bdff>%s minutes</color> before the event ends.</size>", "Usar Cartão Negro x%s para desbloquear <color=#00bdff>Gala do Retorno</color>?\\n<size=30>Disponível até <color=#00bdff>%s minutos</color> antes do fim do evento.</size>"]}
   },
   "assets/temp/bytes/share/regression4/regression4survey.tab.bytes": {
-    "1": {"LockTips": ["Unlocks on the 1st day after returning.", null]},
-    "2": {"LockTips": ["Unlocks on the 7th day after returning.", null]}
+    "1": {"LockTips": ["Unlocks on the 1st day after returning.", "Desbloqueia no 1º dia após o retorno."]},
+    "2": {"LockTips": ["Unlocks on the 7th day after returning.", "Desbloqueia no 7º dia após o retorno."]}
   },
   "assets/temp/bytes/client/regression4/regression4activityoverview.tab.bytes": {
-    "1": {"Name": ["Raven's Return", null]},
-    "2": {"Name": ["Letter Records", null]},
-    "3": {"Name": ["Homecoming Missions", null]},
-    "4": {"Name": ["Homecoming Picks", null]},
-    "5": {"Name": ["Return Support", null]}
+    "1": {"Name": ["Raven's Return", "Retorno do Raven"]},
+    "2": {"Name": ["Letter Records", "Registros de cartas"]},
+    "3": {"Name": ["Homecoming Missions", "Missões de Retorno"]},
+    "4": {"Name": ["Homecoming Picks", "Seleções de Retorno"]},
+    "5": {"Name": ["Return Support", "Suporte para devolução"]}
   },
   "assets/temp/bytes/client/regression4/regression4clientconfig.tab.bytes": {
-    "PassTips": {"Values[0]": ["Earn up to <Icon=2|52|52/>2100 and<Icon=50005|52|52/> 1000", null]},
-    "TaskTitle": {"Values[0]": ["Homecoming Missions", null]},
-    "TaskEndTime": {"Values[0]": ["Remaining: <color=#0e70bd>%s</color>%s", null], "Values[1]": ["Unlock <color=#0e70bd>%s</color>%s", null]},
-    "StopPayPassportTips": {"Values[0]": ["Not enough time remaining to unlock.", null]},
-    "NoRewardAvailableTips": {"Values[0]": ["No claimable rewards", null]},
-    "RepeatSignTips": {"Values[0]": ["Signed in. Cannot sign in again.", null]},
-    "ShopSellOutTips": {"Values[0]": ["Item sold out", null]},
-    "SurveyAchievedTips": {"Values[0]": ["Survey completed", null]},
-    "BoostDoubleTitle": {"Values[0]": ["Double Simulation Score", null]},
-    "BoostDoubleEndText": {"Values[0]": ["Completed", null]},
-    "BoostCanLiverTitle": {"Values[0]": ["Exclusive Service Mission", null]},
-    "BoostCanLiverEndText": {"Values[0]": ["Completed", null]}
+    "PassTips": {"Values[0]": ["Earn up to <Icon=2|52|52/>2100 and<Icon=50005|52|52/> 1000", "Ganhe até <Icon=2|52|52/>2100 e <Icon=50005|52|52/> 1000"]},
+    "TaskTitle": {"Values[0]": ["Homecoming Missions", "Missões de Retorno"]},
+    "TaskEndTime": {"Values[0]": ["Remaining: <color=#0e70bd>%s</color>%s", "Restante: <color=#0e70bd>%s</color>%s"], "Values[1]": ["Unlock <color=#0e70bd>%s</color>%s", "Desbloqueia em <color=#0e70bd>%s</color>%s"]},
+    "StopPayPassportTips": {"Values[0]": ["Not enough time remaining to unlock.", "Tempo restante insuficiente para desbloquear."]},
+    "NoRewardAvailableTips": {"Values[0]": ["No claimable rewards", "Nenhuma recompensa exigível"]},
+    "RepeatSignTips": {"Values[0]": ["Signed in. Cannot sign in again.", "Login já registrado. Não é possível registrá-lo novamente."]},
+    "ShopSellOutTips": {"Values[0]": ["Item sold out", "Item esgotado"]},
+    "SurveyAchievedTips": {"Values[0]": ["Survey completed", "Pesquisa concluída"]},
+    "BoostDoubleTitle": {"Values[0]": ["Double Simulation Score", "Pontuação de Simulação em Dobro"]},
+    "BoostDoubleEndText": {"Values[0]": ["Completed", "Concluído"]},
+    "BoostCanLiverTitle": {"Values[0]": ["Exclusive Service Mission", "Missão de Serviço Exclusiva"]},
+    "BoostCanLiverEndText": {"Values[0]": ["Completed", "Concluído"]}
   }
 }

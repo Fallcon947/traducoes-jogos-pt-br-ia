@@ -1,27 +1,27 @@
 {
   "assets/temp/bytes/share/festivalactivity/springfestivalactivity.tab.bytes": {
-    "1": {"Name": ["New Year Event", null]}
+    "1": {"Name": ["New Year Event", "Evento de Ano Novo"]}
   },
   "assets/temp/bytes/share/festivalactivity/smasheggs/smasheggsbuffitem.tab.bytes": {
-    "1": {"Name": ["Silver Hammer", null]},
-    "2": {"Name": ["Golden Hammer", null]},
-    "3": {"Name": ["Fortune Bag", null], "Desc": ["150% chance to stun the Fortune Giver", null]},
-    "4": {"Name": ["Lucky Money", null], "Desc": ["200% chance to stun the Fortune Giver", null]},
-    "5": {"Name": ["Charm", null], "Desc": ["Protects the player from losing points after a failed attack on the Fortune Giver.", null]}
+    "1": {"Name": ["Silver Hammer", "Martelo de Prata"]},
+    "2": {"Name": ["Golden Hammer", "Martelo Dourado"]},
+    "3": {"Name": ["Fortune Bag", "Saco da Fortuna"], "Desc": ["150% chance to stun the Fortune Giver", "150% de chance de atordoar o Doador da Fortuna"]},
+    "4": {"Name": ["Lucky Money", "Dinheiro da Sorte"], "Desc": ["200% chance to stun the Fortune Giver", "200% de chance de atordoar o Doador da Fortuna"]},
+    "5": {"Name": ["Charm", "Amuleto"], "Desc": ["Protects the player from losing points after a failed attack on the Fortune Giver.", "Protege o jogador de perder pontos após um ataque falho ao Doador da Fortuna."]}
   },
   "assets/temp/bytes/share/festivalactivity/collectwords/collectwords.tab.bytes": {
-    "62301": {"Name": ["Ya", null]},
-    "62302": {"Name": ["Rang", null]},
-    "62303": {"Name": ["Ying", null]},
-    "62304": {"Name": ["Sui", null]},
-    "62305": {"Name": ["Tu", null]},
-    "62306": {"Name": ["Su", null]},
-    "62307": {"Name": ["Nuan", null]},
-    "62308": {"Name": ["Chun", null]},
-    "62309": {"Name": ["Empty Paper", null]}
+    "62301": {"Name": ["Ya", "Ya"]},
+    "62302": {"Name": ["Rang", "Tocou"]},
+    "62303": {"Name": ["Ying", "Ying"]},
+    "62304": {"Name": ["Sui", "Sui"]},
+    "62305": {"Name": ["Tu", "Tu"]},
+    "62306": {"Name": ["Su", "Su"]},
+    "62307": {"Name": ["Nuan", "Nuan"]},
+    "62308": {"Name": ["Chun", "Chun"]},
+    "62309": {"Name": ["Empty Paper", "Papel vazio"]}
   },
   "assets/temp/bytes/share/festivalactivity/collectwords/collectwordsreward.tab.bytes": {
-    "1": {"Name": ["1st Line - Ya Rang Ying Sui", null]},
-    "2": {"Name": ["2nd Line - Tu Su Nuan Chun", null]}
+    "1": {"Name": ["1st Line - Ya Rang Ying Sui", "1ª Linha - Ya Rang Ying Sui"]},
+    "2": {"Name": ["2nd Line - Tu Su Nuan Chun", "2ª Linha - Tu Su Nuan Chun"]}
   }
 }

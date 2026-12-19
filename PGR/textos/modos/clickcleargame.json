@@ -1,8 +1,8 @@
 {
   "assets/temp/bytes/share/clickcleargame/clickcleargamestage.tab.bytes": {
-    "1": {"Name": ["East General", null], "NormalTypeDesc": ["Find all the Corrupted:", null], "SpecialTypeDesc": ["Find Kamui's portrait:", null], "RewardConditionDesc": ["Complete East General's Find and Tag challenge", null]},
-    "2": {"Name": ["South General", null], "NormalTypeDesc": ["Find all the Corrupted:", null], "SpecialTypeDesc": ["Find the Ultima Omniframe Portrait:", null], "RewardConditionDesc": ["Complete South General's Find and Tag challenge", null]},
-    "3": {"Name": ["West General", null], "NormalTypeDesc": ["Find all the Corrupted:", null], "SpecialTypeDesc": ["Find the Omniframe Coating Portrait:", null], "RewardConditionDesc": ["Complete West General's Find and Tag challenge", null]},
-    "4": {"Name": ["North General", null], "NormalTypeDesc": ["Find all the Corrupted:", null], "SpecialTypeDesc": ["Find all of Nanami's portraits:", null], "RewardConditionDesc": ["Complete North General's Find and Tag challenge", null]}
+    "1": {"Name": ["East General", "General do Leste"], "NormalTypeDesc": ["Find all the Corrupted:", "Encontre todos os Corrompidos:"], "SpecialTypeDesc": ["Find Kamui's portrait:", "Encontre o retrato do Kamui:"], "RewardConditionDesc": ["Complete East General's Find and Tag challenge", "Complete o desafio de Encontrar e Marcar do General Leste"]},
+    "2": {"Name": ["South General", "General do Sul"], "NormalTypeDesc": ["Find all the Corrupted:", "Encontre todos os Corrompidos:"], "SpecialTypeDesc": ["Find the Ultima Omniframe Portrait:", "Encontre o Retrato do Omniframe Ultima:"], "RewardConditionDesc": ["Complete South General's Find and Tag challenge", "Complete o desafio de Encontrar e Marcar do General Sul"]},
+    "3": {"Name": ["West General", "Oeste Geral"], "NormalTypeDesc": ["Find all the Corrupted:", "Encontre todos os Corrompidos:"], "SpecialTypeDesc": ["Find the Omniframe Coating Portrait:", "Encontre o Retrato do Revestimento de Omniframe:"], "RewardConditionDesc": ["Complete West General's Find and Tag challenge", "Complete o desafio de Encontrar e Marcar do General Oeste"]},
+    "4": {"Name": ["North General", "General do Norte"], "NormalTypeDesc": ["Find all the Corrupted:", "Encontre todos os Corrompidos:"], "SpecialTypeDesc": ["Find all of Nanami's portraits:", "Encontre todos os retratos da Nanami:"], "RewardConditionDesc": ["Complete North General's Find and Tag challenge", "Complete o desafio de Encontrar e Marcar do General Norte"]}
   }
 }

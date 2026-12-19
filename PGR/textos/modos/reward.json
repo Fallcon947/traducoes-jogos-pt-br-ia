@@ -1,6 +1,6 @@
 {
   "assets/temp/bytes/client/reward/rewardconfirm.tab.bytes": {
-    "2": {"Title": ["<size=80>Duplicate Omniframes</size>", null], "Content": ["Omniframes owned among options. Confirm and the duplicate ones will be <color=#0E70BD>converted</color> to <color=#0E70BD>Inver-Shards</color> of the corresponding amount. Continue?", null]},
-    "4": {"Title": ["<size=80>Duplicate Coatings</size>", null], "Content": ["The option includes Coatings you already own. If you confirm, the duplicate Coatings will be <color=#0E70BD>converted</color> into a certain number of <color=#0E70BD>Coating Blueprints</color>. Proceed?", null]}
+    "2": {"Title": ["<size=80>Duplicate Omniframes</size>", "<size=80>Omniframes duplicados</size>"], "Content": ["Omniframes owned among options. Confirm and the duplicate ones will be <color=#0E70BD>converted</color> to <color=#0E70BD>Inver-Shards</color> of the corresponding amount. Continue?", "Há Omniframes que você já possui entre as opções. Confirme e os duplicados serão <color=#0E70BD>convertidos</color> em <color=#0E70BD>Inver-Shards</color> na quantidade correspondente. Continuar?"]},
+    "4": {"Title": ["<size=80>Duplicate Coatings</size>", "<size=80>Revestimentos duplicados</size>"], "Content": ["The option includes Coatings you already own. If you confirm, the duplicate Coatings will be <color=#0E70BD>converted</color> into a certain number of <color=#0E70BD>Coating Blueprints</color>. Proceed?", "A opção inclui Revestimentos que você já possui. Se confirmar, os Revestimentos duplicados serão <color=#0E70BD>convertidos</color> em uma certa quantidade de <color=#0E70BD>Projetos de Revestimento</color>. Continuar?"]}
   }
 }

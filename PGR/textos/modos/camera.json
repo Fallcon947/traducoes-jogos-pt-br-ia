@@ -1,11 +1,11 @@
 {
   "assets/temp/bytes/client/camera/cameraparam.tab.bytes": {
-    "UIdomitory": {"Desc": ["Testing Function Room", null]},
-    "Room": {"Desc": ["Room", null]},
-    "room1": {"Desc": ["Guild Dormitory Hall", null]},
-    "Scene03405": {"Desc": ["Scene03405 Spring Festival Atmosphere Guild", null]},
-    "BlackRockChess": {"Desc": ["BLACK★ROCK SHOOTER Chess 3D Camera", null]},
-    "Scene03804": {"Desc": ["Scene03804v2.6 Summer Vibe Guild", null]},
-    "Zhiwuyuan": {"Desc": ["Zhiwuyuan", null]}
+    "UIdomitory": {"Desc": ["Testing Function Room", "Sala de Testes de Funções"]},
+    "Room": {"Desc": ["Room", "Sala"]},
+    "room1": {"Desc": ["Guild Dormitory Hall", "Salão do Dormitório da Guilda"]},
+    "Scene03405": {"Desc": ["Scene03405 Spring Festival Atmosphere Guild", "Cena03405 Clima de Festival da Primavera da Guilda"]},
+    "BlackRockChess": {"Desc": ["BLACK★ROCK SHOOTER Chess 3D Camera", "Câmera 3D de Xadrez BLACK★ROCK SHOOTER"]},
+    "Scene03804": {"Desc": ["Scene03804v2.6 Summer Vibe Guild", "Cena03804v2.6 Clima de Verão da Guilda"]},
+    "Zhiwuyuan": {"Desc": ["Zhiwuyuan", "Zhiwuyuan"]}
   }
 }

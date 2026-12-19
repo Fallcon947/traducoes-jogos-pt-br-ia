@@ -1,45 +1,45 @@
 {
   "assets/temp/bytes/share/linkcraft/linkcraftskill.tab.bytes": {
-    "1": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"], "Name": ["Searing Missile I", null], "Desc": ["Summons 1 missile, <color=#9B372F>removing Swamp blocks and inflicting a medium amount of Combustible</color>, triggering the attack skill of the next chain.", null]},
-    "2": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"], "Name": ["Searing Missile II", null], "Desc": ["Summons 1 missile, <color=#9B372F>removing Swamp blocks and inflicting a medium amount of Combustible</color>, triggering the attack skill of the next chain.", null]},
-    "3": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"], "Name": ["Searing Missile III", null], "Desc": ["Summons 1 missile, <color=#9B372F>removing Swamp blocks and inflicting a medium amount of Combustible</color>, triggering the attack skill of the next chain.", null]},
-    "4": {"UnlockTips": ["Clear CRA-V to unlock", "Limpe o CRA-V para desbloquear"], "Name": ["Lava Burst", null], "Desc": ["Creates a cross-shaped Lava block. <color=#9B372F>Standing on it inflicts a small amount of Combustible and reduces the switch cooldown</color>, triggering the attack skill of the next chain.", null]},
-    "6": {"UnlockTips": ["Clear CRA-VI to unlock", "Limpe o CRA-VI para desbloquear"], "Name": ["Power Overload", null], "Desc": ["<color=#9B372F>Significantly increases the size</color> of missiles, Lava, and Explosive Projections <color=#9B372F>in subsequent chains</color> (their damage remains the same).", null]},
-    "8": {"UnlockTips": ["Clear CRA-II to unlock", "Limpe o CRA-II para desbloquear"], "Name": ["Power Compensation", null], "Desc": ["<color=#9B372F>Significantly increases the quantity</color> of missiles, Lava, and Explosive Projections <color=#9B372F>in subsequent chains</color>.", null]},
-    "5": {"Name": ["Inferno Strike", null], "Desc": ["Summons an Explosive Projection that <color=#9B372F>attacks a single target and inflicts a large amount of Combustible</color>, triggering the attack skill of the next chain.", null]},
-    "7": {"Name": ["Unrelenting Will", null], "Desc": ["<color=#9B372F>Significantly increases the damage</color> of missiles, Lava, and Explosive Projections <color=#9B372F>in subsequent chains</color>.", null]}
+    "1": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"], "Name": ["Searing Missile I", "Míssil Incandescente I"], "Desc": ["Summons 1 missile, <color=#9B372F>removing Swamp blocks and inflicting a medium amount of Combustible</color>, triggering the attack skill of the next chain.", "Invoca 1 míssil, <color=#9B372F>removendo blocos de Pântano e infligindo uma quantidade média de Combustível</color>, acionando a habilidade de ataque da próxima corrente."]},
+    "2": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"], "Name": ["Searing Missile II", "Míssil Incandescente II"], "Desc": ["Summons 1 missile, <color=#9B372F>removing Swamp blocks and inflicting a medium amount of Combustible</color>, triggering the attack skill of the next chain.", "Invoca 1 míssil, <color=#9B372F>removendo blocos de Pântano e infligindo uma quantidade média de Combustível</color>, acionando a habilidade de ataque da próxima corrente."]},
+    "3": {"UnlockTips": ["Unlocked by default", "Desbloqueado por padrão"], "Name": ["Searing Missile III", "Míssil Incandescente III"], "Desc": ["Summons 1 missile, <color=#9B372F>removing Swamp blocks and inflicting a medium amount of Combustible</color>, triggering the attack skill of the next chain.", "Invoca 1 míssil, <color=#9B372F>removendo blocos de Pântano e infligindo uma quantidade média de Combustível</color>, acionando a habilidade de ataque da próxima corrente."]},
+    "4": {"UnlockTips": ["Clear CRA-V to unlock", "Limpe o CRA-V para desbloquear"], "Name": ["Lava Burst", "Explosão de Lava"], "Desc": ["Creates a cross-shaped Lava block. <color=#9B372F>Standing on it inflicts a small amount of Combustible and reduces the switch cooldown</color>, triggering the attack skill of the next chain.", "Cria um bloco de Lava em forma de cruz. <color=#9B372F>Ficar em cima dele inflige uma pequena quantidade de Combustível e reduz o tempo de recarga da troca</color>, acionando a habilidade de ataque da próxima corrente."]},
+    "6": {"UnlockTips": ["Clear CRA-VI to unlock", "Limpe o CRA-VI para desbloquear"], "Name": ["Power Overload", "Sobrecarga de Poder"], "Desc": ["<color=#9B372F>Significantly increases the size</color> of missiles, Lava, and Explosive Projections <color=#9B372F>in subsequent chains</color> (their damage remains the same).", "<color=#9B372F>Aumenta significativamente o tamanho</color> dos mísseis, da Lava e das Projeções Explosivas <color=#9B372F>nas correntes seguintes</color> (o dano permanece o mesmo)."]},
+    "8": {"UnlockTips": ["Clear CRA-II to unlock", "Limpe o CRA-II para desbloquear"], "Name": ["Power Compensation", "Compensação de Poder"], "Desc": ["<color=#9B372F>Significantly increases the quantity</color> of missiles, Lava, and Explosive Projections <color=#9B372F>in subsequent chains</color>.", "<color=#9B372F>Aumenta significativamente a quantidade</color> de mísseis, Lava e Projeções Explosivas <color=#9B372F>nas correntes seguintes</color>."]},
+    "5": {"Name": ["Inferno Strike", "Golpe do Inferno"], "Desc": ["Summons an Explosive Projection that <color=#9B372F>attacks a single target and inflicts a large amount of Combustible</color>, triggering the attack skill of the next chain.", "Invoca uma Projeção Explosiva que <color=#9B372F>ataca um único alvo e inflige uma grande quantidade de Combustível</color>, acionando a habilidade de ataque da próxima corrente."]},
+    "7": {"Name": ["Unrelenting Will", "Vontade Incessante"], "Desc": ["<color=#9B372F>Significantly increases the damage</color> of missiles, Lava, and Explosive Projections <color=#9B372F>in subsequent chains</color>.", "<color=#9B372F>Aumenta significativamente o dano</color> dos mísseis, da Lava e das Projeções Explosivas <color=#9B372F>nas correntes seguintes</color>."]}
   },
   "assets/temp/bytes/share/linkcraft/linkcraftchapter.tab.bytes": {
-    "1": {"Name": ["Normal Stage", null]},
-    "2": {"Name": ["Hard Stage", null]}
+    "1": {"Name": ["Normal Stage", "Fase normal"]},
+    "2": {"Name": ["Hard Stage", "Estágio Difícil"]}
   },
   "assets/temp/bytes/share/linkcraft/linkcraftlink.tab.bytes": {
-    "1": {"Name": ["Loop of Fire", null]}
+    "1": {"Name": ["Loop of Fire", "Laço de Fogo"]}
   },
   "assets/temp/bytes/share/linkcraft/linkcraftstage.tab.bytes": {
-    "1": {"AffixDesc[0]": ["Ignition Tutorial Stage", null]},
-    "2": {"AffixDesc[0]": ["Link Tutorial Stage", null], "AffixDesc[1]": ["<color=#0D70BC>Swamp Floor</color>: Contaminates Signal Orbs while you stand on it. Remove it with Fireball or Lava Floor.", null]},
-    "3": {"AffixDesc[0]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", null]},
-    "4": {"AffixDesc[0]": ["<color=#0D70BC>Rattan Armor</color>: Trigger Ignition to remove it. Enemies with <color=#0D70BC>Rattan Armor</color> take reduced damage and contaminate Signal Orbs.", null], "AffixDesc[1]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", null]},
-    "5": {"AffixDesc[0]": ["<color=#0D70BC>Rattan Armor</color>: Trigger Ignition to remove it. Enemies with <color=#0D70BC>Rattan Armor</color> take reduced damage and contaminate Signal Orbs.", null], "AffixDesc[1]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", null]},
-    "6": {"AffixDesc[0]": ["<color=#0D70BC>Heavy Watermelon</color>: Appears in group and dies after being Ignited for 5s.", null]},
-    "7": {"AffixDesc[0]": ["<color=#0D70BC>Rattan Armor</color>: Can be removed with Ignition. Enemies with <color=#0D70BC>Rattan Armor</color> take reduced damage and contaminate Signal Orbs.", null], "AffixDesc[1]": ["<color=#0D70BC>Swamp Floor</color>: Contaminates Signal Orbs while you stand on it. Remove it with Fireball or Lava Floor.", null]},
-    "8": {"AffixDesc[0]": ["<color=#0D70BC>Swamp Floor</color>: Contaminates Signal Orbs while you stand on it. Remove it with Fireball or Lava Floor.", null], "AffixDesc[1]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", null]},
-    "9": {"AffixDesc[0]": ["<color=#0D70BC>Heavy Watermelon</color>: Appears in group and dies after being Ignited for 5s.", null], "AffixDesc[1]": ["<color=#0D70BC>Mega Watermelon</color>: After defeating 20 smaller Watermelons, the Mega Watermelon will appear.", null]},
-    "10": {"AffixDesc[0]": ["<color=#0D70BC>The Dominator</color>: A Golden Age deity who dominates <color=#0D70BC>Swamp Floor</color> and <color=#0D70BC>Rattan Armor</color>.", null]}
+    "1": {"AffixDesc[0]": ["Ignition Tutorial Stage", "Fase Tutorial de Ignição"]},
+    "2": {"AffixDesc[0]": ["Link Tutorial Stage", "Fase Tutorial de Conexão"], "AffixDesc[1]": ["<color=#0D70BC>Swamp Floor</color>: Contaminates Signal Orbs while you stand on it. Remove it with Fireball or Lava Floor.", "<color=#0D70BC>Piso do Pântano</color>: Contamina Orbes de Sinal enquanto você estiver em cima dele. Remova-o com Bola de Fogo ou Piso de Lava."]},
+    "3": {"AffixDesc[0]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", "<color=#0D70BC>Hidráulico Autodestrutivo</color>: Explode ao morrer. Contamina Orbes de Sinal se você for atingido pela explosão."]},
+    "4": {"AffixDesc[0]": ["<color=#0D70BC>Rattan Armor</color>: Trigger Ignition to remove it. Enemies with <color=#0D70BC>Rattan Armor</color> take reduced damage and contaminate Signal Orbs.", "<color=#0D70BC>Armadura de Vime</color>: Acione Ignição para removê-la. Inimigos com <color=#0D70BC>Armadura de Vime</color> recebem dano reduzido e contaminam Orbes de Sinal."], "AffixDesc[1]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", "<color=#0D70BC>Hidráulico Autodestrutivo</color>: Explode ao morrer. Contamina Orbes de Sinal se você for atingido pela explosão."]},
+    "5": {"AffixDesc[0]": ["<color=#0D70BC>Rattan Armor</color>: Trigger Ignition to remove it. Enemies with <color=#0D70BC>Rattan Armor</color> take reduced damage and contaminate Signal Orbs.", "<color=#0D70BC>Armadura de Vime</color>: Acione Ignição para removê-la. Inimigos com <color=#0D70BC>Armadura de Vime</color> recebem dano reduzido e contaminam Orbes de Sinal."], "AffixDesc[1]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", "<color=#0D70BC>Hidráulico Autodestrutivo</color>: Explode ao morrer. Contamina Orbes de Sinal se você for atingido pela explosão."]},
+    "6": {"AffixDesc[0]": ["<color=#0D70BC>Heavy Watermelon</color>: Appears in group and dies after being Ignited for 5s.", "<color=#0D70BC>Melancia Pesada</color>: Aparece em grupo e morre após ficar em Ignição por 5 s."]},
+    "7": {"AffixDesc[0]": ["<color=#0D70BC>Rattan Armor</color>: Can be removed with Ignition. Enemies with <color=#0D70BC>Rattan Armor</color> take reduced damage and contaminate Signal Orbs.", "<color=#0D70BC>Armadura de Vime</color>: Pode ser removida com Ignição. Inimigos com <color=#0D70BC>Armadura de Vime</color> recebem dano reduzido e contaminam Orbes de Sinal."], "AffixDesc[1]": ["<color=#0D70BC>Swamp Floor</color>: Contaminates Signal Orbs while you stand on it. Remove it with Fireball or Lava Floor.", "<color=#0D70BC>Piso do Pântano</color>: Contamina Orbes de Sinal enquanto você estiver em cima dele. Remova-o com Bola de Fogo ou Piso de Lava."]},
+    "8": {"AffixDesc[0]": ["<color=#0D70BC>Swamp Floor</color>: Contaminates Signal Orbs while you stand on it. Remove it with Fireball or Lava Floor.", "<color=#0D70BC>Piso do Pântano</color>: Contamina Orbes de Sinal enquanto você estiver em cima dele. Remova-o com Bola de Fogo ou Piso de Lava."], "AffixDesc[1]": ["<color=#0D70BC>Self-Destructing Hydraulic</color>: Explodes upon death. Contaminates Signal Orbs if you are caught by the explosion.", "<color=#0D70BC>Hidráulico Autodestrutivo</color>: Explode ao morrer. Contamina Orbes de Sinal se você for atingido pela explosão."]},
+    "9": {"AffixDesc[0]": ["<color=#0D70BC>Heavy Watermelon</color>: Appears in group and dies after being Ignited for 5s.", "<color=#0D70BC>Melancia Pesada</color>: Aparece em grupo e morre após ficar em Ignição por 5 s."], "AffixDesc[1]": ["<color=#0D70BC>Mega Watermelon</color>: After defeating 20 smaller Watermelons, the Mega Watermelon will appear.", "<color=#0D70BC>Mega Melancia</color>: Após derrotar 20 Melancias menores, a Mega Melancia aparecerá."]},
+    "10": {"AffixDesc[0]": ["<color=#0D70BC>The Dominator</color>: A Golden Age deity who dominates <color=#0D70BC>Swamp Floor</color> and <color=#0D70BC>Rattan Armor</color>.", "<color=#0D70BC>O Dominador</color>: Uma divindade da Era de Ouro que domina o <color=#0D70BC>Piso do Pântano</color> e a <color=#0D70BC>Armadura de Vime</color>."]}
   },
   "assets/temp/bytes/client/linkcraft/linkcraftclientconfig.tab.bytes": {
-    "TipsSkillHadUsed": {"Value[0]": ["Skill already equipped.", null]},
-    "ProcessTip": {"Value[0]": ["Progress: {0}%", null]},
-    "StageUnLockTip": {"Value[0]": ["Complete the previous stage to unlock", null]},
-    "LinkSkillLessTip": {"Value[0]": ["All link skills should be ready", null]},
-    "SkillType": {"Value[0]": ["Buffs", null], "Value[1]": ["Attacks", null]},
-    "EditSkillUse": {"Value[0]": ["Equip", null]},
-    "EditSkillSwitch": {"Value[0]": ["Equip", null]},
-    "LinkOrderingInvalidTips": {"Value[0]": ["You cannot end it with a buff skill", null]},
-    "LinkCannotSubimtTips": {"Value[0]": ["Invalid link configurations. Cancel changes?", null], "Value[1]": ["Abandon and exit", null]},
-    "LinkCannotSubimtTipsTitle": {"Value[0]": ["Tips", null]},
-    "LinkSkillWearSuccessTips": {"Value[0]": ["Equipped", null]},
-    "NewSkillTips": {"Value[0]": ["Unlock {0} skill", null]}
+    "TipsSkillHadUsed": {"Value[0]": ["Skill already equipped.", "Habilidade já equipada."]},
+    "ProcessTip": {"Value[0]": ["Progress: {0}%", "Progresso: {0}%"]},
+    "StageUnLockTip": {"Value[0]": ["Complete the previous stage to unlock", "Conclua a etapa anterior para desbloquear"]},
+    "LinkSkillLessTip": {"Value[0]": ["All link skills should be ready", "Todas as habilidades de conexão devem estar prontas"]},
+    "SkillType": {"Value[0]": ["Buffs", "Melhorias"], "Value[1]": ["Attacks", "Ataques"]},
+    "EditSkillUse": {"Value[0]": ["Equip", "Equipar"]},
+    "EditSkillSwitch": {"Value[0]": ["Equip", "Equipar"]},
+    "LinkOrderingInvalidTips": {"Value[0]": ["You cannot end it with a buff skill", "Você não pode encerrar com uma habilidade de melhoria"]},
+    "LinkCannotSubimtTips": {"Value[0]": ["Invalid link configurations. Cancel changes?", "Configurações de conexão inválidas. Cancelar alterações?"], "Value[1]": ["Abandon and exit", "Abandonar e sair"]},
+    "LinkCannotSubimtTipsTitle": {"Value[0]": ["Tips", "Dicas"]},
+    "LinkSkillWearSuccessTips": {"Value[0]": ["Equipped", "Equipado"]},
+    "NewSkillTips": {"Value[0]": ["Unlock {0} skill", "Desbloquear habilidade {0}"]}
   }
 }
