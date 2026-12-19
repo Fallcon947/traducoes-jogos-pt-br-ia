@@ -1,4 +1,4 @@
-# PGR PT-BR v1.8.4 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.9 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 88,4% dos textos do jogo traduzidos** (800.059 de 905.506). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -8,15 +8,13 @@ Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mo
 
 ## O que está traduzido
 
-- **História:** todas as cenas no formato antigo (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade) e 97 vídeos com legendas (14 delas vindas do PGR Localizer, do colaborador DridTy).
+- **História:** todas as cenas (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade), inclusive as 45 no formato novo da 7.0.0, e 97 vídeos com legendas (14 delas vindas do PGR Localizer, do colaborador DridTy).
 - **Interface:** menus, mensagens, erros do servidor e textos fixos das telas.
 - **Outros textos:** missões, conquistas, condições, eventos, resumos de capítulo e das cenas puladas, termos das cenas e créditos dos vídeos. Ficam no original os nomes próprios, os títulos de capítulos e eventos e os marcadores de editor ("New Text", "Placeholder text"), que o jogo substitui em tempo de execução.
 - **Tutoriais:** todos os passos dos tutoriais, guias de personagem e guias de funções.
 - **Arquivo:** toda a lore do Arquivo: armas, memórias, CUBs, inimigos, e-mails e histórias.
 - **Combate e itens:** dicas, objetivos e mensagens das fases de combate; nomes, descrições e lore de todos os itens.
-- **Ainda em inglês:** parte das habilidades dos personagens e dos CUBs, e textos encontrados depois da v1.2 (eventos dos modos de jogo, descrições de fases e chefes, dormitório). Por isso a porcentagem caiu de 98,8% para cerca de 87%: o total de textos aumentou, não houve perda de tradução.
-- **Ainda em inglês desde a versão 7.0.0 do jogo:**
-  - as 45 cenas no formato novo de história (por exemplo, a chegada ao Mt. Huaiwu e a abertura "Across myths and prophecies…"): já extraídas e prontas para traduzir.
+- **Ainda em inglês:** parte das habilidades dos personagens e dos CUBs, e textos encontrados depois da v1.2 (eventos dos modos de jogo, descrições de fases e chefes, dormitório). Por isso a porcentagem caiu de 98,8% para cerca de 88%: o total de textos aumentou, não houve perda de tradução.
 
 ## Como instalar
 
@@ -26,6 +24,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.9):** toda a história traduzida. Entram as 45 cenas no formato novo da 7.0.0 (cerca de 11 mil falas): o capítulo 45 da história principal, "Let There Be Tomorrow", o evento The Sword Within e as cenas da história da Chaos e da Marcy com a Lucia. A personagem Chaos, que aparecia como "Caos" nos capítulos 24 a 44, no Arquivo e nas fases, agora tem o nome original. Basta aplicar por cima.
 - **Dezembro de 2026 (v1.8.4):** todas as legendas dos vídeos em português (351 falas). Entram as legendas que vinham gravadas em inglês nos vídeos (o Noctis no Velho Oeste, o alerta de Babylonia da S Luna, o capítulo 45 com Arius, a chegada a Babylonia no mundo aberto, a cerimônia da F.O.S.) e as falas desenhadas na própria imagem de 10 vídeos: os PVs da Fronteira Calcinada, da Névoa e da Phylotree de Ousia, os vídeos de recrutamento da Alpha, da Lucia e do Mercy, e as cenas da Haicma e da Bambinata. Os painéis de vídeo do mundo aberto e os vídeos das cenas novas de história passam a mostrar as nossas legendas. Na interface, textos que vazavam da caixa ou estavam errados foram corrigidos ("Aviso" nas confirmações, "Coleta" e "Personagens" no Arquivo, "Encontros" no Manual do Inimigo). Basta aplicar por cima.
 - **Dezembro de 2026 (v1.8.3):** os eventos de combate e as falas durante as batalhas (cerca de 12 mil textos) voltam traduzidos: o pacote agora avisa ao jogo para não conferir a integridade desses dois arquivos. Nos vídeos que têm legenda em português, a legenda em inglês gravada no vídeo deixa de aparecer junto. O pacote já sabe gravar as cenas no formato novo e as legendas gravadas nos vídeos, que entram traduzidas nas próximas versões. Basta aplicar por cima.
 - **Dezembro de 2026 (v1.8.2):** corrige o travamento em "Initializing game" das v1.8 e v1.8.1. Desde a 7.0.0, o jogo confere a integridade de alguns arquivos de combate, e os traduzidos eram recusados. Por isso, os eventos de combate e as falas dentro das batalhas voltam a ficar em inglês. Em compensação, cerca de 200 telas que a atualização do jogo tinha apagado voltam traduzidas. O player de vídeo foi refeito sobre a versão 7.0.0 do jogo, com as legendas. Basta aplicar por cima. Continuam em inglês as 45 cenas no formato novo da 7.0.0 e as legendas gravadas nos vídeos (veja "Ainda em inglês desde a versão 7.0.0 do jogo", acima).

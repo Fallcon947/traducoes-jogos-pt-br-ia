@@ -138,6 +138,7 @@ Têm fim; as concluídas vêm primeiro.
 - ✅ QA de integridade em `../common/integridade.py` (acento corrompido, inglês misturado, marcas duplicadas e de enchimento) e sugestão automática de acentos (`lotes.py revisar --sugerir`).
 - ✅ Progresso por arquivo e por tabela neste roadmap (`lotes.py estado`).
 - ✅ Data da última atualização da tradução na tela inicial e na do jogo (launcher v1.3).
+- ✅ Etapa 11: as 45 cenas no formato novo da 7.0.0 e as legendas gravadas nos vídeos (v1.8.4 e v1.9); nome da Chaos corrigido na história.
 - ✅ Motor comum dos lotes e do QA (`../common/lotes.py`, `../common/qa.py`), verificação automática dos pull requests e testes (`../tests/`).
 
 ## 5. Correções em massa já conhecidas — ✅ concluída
@@ -269,7 +270,7 @@ Para cada vídeo com fala: gravar `textos/legendas/<Id>.tsv`, pôr no `traducao/
 
 Antes de transcrever um vídeo, veja se ele já está em `textos/videos/legendas.json` (etapa 11.2): ali o jogo já traz a fala em inglês com os tempos.
 
-## 11. Cenas no formato novo e legendas gravadas nos vídeos (7.0.0) — 🔄 prontas para traduzir, [alto]
+## 11. Cenas no formato novo e legendas gravadas nos vídeos (7.0.0) — ✅ concluída (v1.9)
 
 A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e parte dos vídeos traz a legenda gravada no próprio `.usm`. As duas já estão em `textos/` com PT `null` e o `aplicar.py` grava as duas (dezembro de 2026): agora é só traduzir e testar no jogo. Formatos em "Como o jogo guarda os textos" no `AGENTS.md`.
 
@@ -281,7 +282,7 @@ A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e p
 
 1. ✅ Gravação no jogo: o `aplicar.py` reescreve a lista de textos da cena (`textos.gravar_drama`); a parte binária aponta para os textos pela posição na lista e fica intacta. Falta só o teste no jogo com o primeiro lote traduzido. **[pouco]**
 2. ✅ Quem fala: decifrado na parte binária (`textos.quem_drama`, formato no `AGENTS.md`). O `atualizar.py` grava `_quem` e `_tipo` nas cenas: 9.661 falas com quem fala (vazio = narração), 837 falas e escolhas do Comandante (`302`), 357 nomes e 134 letreiros sem informação. **[médio]**
-3. ⬜ Traduzir por lotes (`lotes.py novo <qtd> "historia/01 Historia principal/046"` etc.). A lista tem a mesma fala mais de uma vez (texto simples e com rich text): traduza as duas igual. **[alto]**
+3. ✅ Traduzir por lotes (`lotes.py novo <qtd> "historia/01 Historia principal/046"` etc.). A lista tem a mesma fala mais de uma vez (texto simples e com rich text): traduza as duas igual. **[alto]**
 
 ### 11.2 Legendas gravadas nos vídeos (`textos/videos/`)
 
