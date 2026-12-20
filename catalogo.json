@@ -428,5 +428,13 @@
       }
     ]
   },
-  "gerado_em": "2026-12-20T04:02:21"
+  "gerado_em": "2026-12-20T10:40:35",
+  "launcher": {
+    "versao": "1.8",
+    "tag": "v1.8",
+    "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/v1.8/TraducoesPTBR-v1.8.zip",
+    "sha256": "1d02cc45822de49c203aad4b4192b03821f558a9078efbc92a017dd71aa29873",
+    "tamanho": 111760,
+    "exe_sha256": "9ec498412d013e7631a195c083a797de54146d2a7b98017e9af612f49ee578b1"
+  }
 }
