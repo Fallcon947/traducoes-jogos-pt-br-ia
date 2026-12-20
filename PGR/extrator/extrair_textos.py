@@ -166,13 +166,26 @@ def main():
             nossos.update(f['patched_sha256'] for f in m['files'])
             nossos.update(x['patched_sha256'] for x in m.get('previous_files', []))
             alvo = {f['path'].split('StreamingAssets/')[-1] for f in m['files']}
+        # Cópia de document/matrix com SHA-1 diferente do índice do jogo, com a versão de resource/ ao lado, é
+        # sobra antiga (ex.: reposta do backup ao restaurar depois que o jogo a tirou de document/): o jogo não a usa
+        # e ela não pode encobrir a de resource/.
+        import hashlib
+        from aplicar import sha1_do_indice
+        esperado = sha1_do_indice(os.path.dirname(os.path.dirname(os.path.abspath(G))))
+        sobras = []
         for sub in ('document/matrix', 'resource/matrix'):
             d = os.path.join(G, sub)
             for n in sorted(os.listdir(d)):
                 if n.endswith('.uab'):
                     rot = sub + '/' + n
                     alt = os.path.join(bk, sub, n) if rot in alvo and os.path.exists(os.path.join(bk, sub, n)) else None
+                    if (sub == 'document/matrix' and alt is None and rot in esperado
+                            and os.path.exists(os.path.join(G, 'resource/matrix', n))
+                            and hashlib.sha1(open(os.path.join(d, n), 'rb').read()).hexdigest() != esperado[rot]):
+                        sobras.append(rot); continue
                     fases[sub.split('/')[0]].append((os.path.join(d, n), rot, alt))
+        if sobras:
+            print(f'cópias antigas em document/matrix ignoradas (o jogo usa a de resource/): {len(sobras)}', sobras[:3])
     # resource primeiro, document depois: a versão de document (que o jogo usa) prevalece na saída
     total = sum(map(len, fases.values())); k = 0
     with mp.Pool(max(2, (os.cpu_count() or 4) - 2), initializer=_iniciar, initargs=(nossos,)) as pool:

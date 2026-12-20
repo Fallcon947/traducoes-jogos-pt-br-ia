@@ -9917,6 +9917,7 @@
     "862427": {"Desc": ["Requires Commandant Lv.20", "Requer Comandante Lv.20"]},
     "862428": {"Desc": ["Register before 12/17 at 04:59 to unlock", "Cadastre-se antes de 17/12 às 04:59 para desbloquear"]},
     "862430": {"Desc": ["Achieve an all-time high of Grade 2 in Deepcode Battle", "Alcance o recorde de Grau 2 na Batalha Deepcode"]},
-    "862431": {"Desc": ["Achieve an all-time high of Grade 3 in Deepcode Battle", "Alcance o recorde de Grau 3 na Batalha Deepcode"]}
+    "862431": {"Desc": ["Achieve an all-time high of Grade 3 in Deepcode Battle", "Alcance o recorde de Grau 3 na Batalha Deepcode"]},
+    "387": {"Desc": ["Own Character Chaos", null]}
   }
 }

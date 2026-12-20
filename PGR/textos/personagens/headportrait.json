@@ -368,6 +368,7 @@
     "9090028": {"Name": ["Portrait Frame - Divine Blessing: Prayer", "Moldura de Retrato - Bênção Divina: Prece"]},
     "9090029": {"Name": ["Portrait Frame - The Sword's Reflection", "Moldura de Retrato - O Reflexo da Espada"]},
     "9090030": {"Name": ["Portrait Frame - Fruit of the Golden Bough", "Moldura de Retrato - Fruto do Ramo Dourado"]},
-    "9090031": {"Name": ["Portrait Frame - Wind Chaser", "Moldura de Retrato - Caçador do Vento"]}
+    "9090031": {"Name": ["Portrait Frame - Wind Chaser", "Moldura de Retrato - Caçador do Vento"]},
+    "9091061": {"Name": ["Look! The funhouse mirror", null]}
   }
 }
