@@ -22,6 +22,7 @@ public class Launcher : Form {
     BarraProgresso progress;
     BotaoPlano voltar, browse, apply, restore, help, updates;
     string enderecoAtualizacao;
+    EntradaLauncher launcherNovo;   // launcher mais novo no catálogo (o botão Atualizações vira "Atualizar para v...")
     bool busy;
     Jogo atual;
     readonly List<CartaoJogo> cartoes = new List<CartaoJogo>();
@@ -78,8 +79,14 @@ public class Launcher : Form {
                 catch { statusInicio.Text = "Abra os lançamentos pelo endereço: " + Atualizacoes.Repositorio + "/releases"; }
                 return;
             }
-            ResultadoAtualizacao resultado = null;
-            await Run((path, avisar) => { resultado = Atualizacoes.Consultar(); return resultado.Mensagem; }, statusInicio);
+            ResultadoAtualizacao resultado = null; EntradaLauncher nova = launcherNovo;
+            if (nova == null)
+                await Run((path, avisar) => {
+                    Catalogos.Atualizar(); nova = AutoAtualizacao.Disponivel();
+                    if (nova != null) return "Launcher v" + nova.versao + " disponível.";
+                    resultado = Atualizacoes.Consultar(); return resultado.Mensagem;
+                }, statusInicio);
+            if (nova != null) { await AtualizarLauncher(nova); return; }
             if (resultado != null && resultado.Disponivel) { enderecoAtualizacao = resultado.Endereco; updates.Text = "Ver lançamento"; }
         };
         rodape.Controls.Add(statusInicio, 0, 0); rodape.Controls.Add(updates, 1, 0);
@@ -175,8 +182,31 @@ public class Launcher : Form {
     // Pasta, ícone, versão instalada e compatibilidade de cada jogo (só lê registro e disco). Roda fora da thread da interface;
     // cada cartão deixa o ícone em preto e branco com o anel de carregamento assim que o seu jogo termina. Achada a pasta,
     // o ícone fica colorido; senão, continua em preto e branco.
+    // Pergunta, baixa e troca o exe pelo launcher novo do catálogo; sem permissão na pasta, abre a página do release.
+    async System.Threading.Tasks.Task AtualizarLauncher(EntradaLauncher nova) {
+        if (MessageBox.Show(this, Textos.ConfirmarAtualizacao(nova.versao), "Atualizar o launcher",
+                            MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button1) != DialogResult.Yes) return;
+        bool trocado = false, semPermissao = false;
+        await Run((path, avisar) => {
+            try { string r = AutoAtualizacao.Instalar(nova, avisar); trocado = true; return r; }
+            catch (SemPermissao) { semPermissao = true; throw; }
+        }, statusInicio);
+        if (trocado) {
+            if (AutoAtualizacao.Reabrir()) { Close(); return; }
+            statusInicio.Text = "Launcher atualizado para a v" + nova.versao + ". Feche e abra de novo para usar a versão nova.";
+        } else if (semPermissao) {
+            launcherNovo = null; enderecoAtualizacao = AutoAtualizacao.Pagina(nova); updates.Text = "Ver lançamento";
+        }
+    }
+
     void DetectarTudo() {
         Catalogos.Atualizar();   // sem conexão, vale o último catálogo guardado (ou só os pacotes locais)
+        var nova = AutoAtualizacao.Disponivel();
+        if (nova != null) NaInterface(() => {
+            if (enderecoAtualizacao != null) return;
+            launcherNovo = nova; updates.Text = "Atualizar para v" + nova.versao;
+            if (!busy) statusInicio.Text = "Launcher v" + nova.versao + " disponível: clique em Atualizar para v" + nova.versao + ".";
+        });
         foreach (var c in cartoes) {
             var j = c.Jogo;
             string pasta = Deteccao.Pasta(j);
@@ -301,6 +331,14 @@ public class Launcher : Form {
     // Linha de comando: [--jogo <id>] --verify|--apply|--baixar|--restore|--validate-restore|--detectar <pasta> [saida].
     // Sem --jogo, usa o PGR.
     [STAThread] public static int Main(string[] args) {
+        AutoAtualizacao.LimparSobras();   // TraducoesPTBR.exe.old de uma atualização anterior
+        // --atualizar-launcher <saida>: baixa e troca o exe pelo launcher mais novo do catálogo, sem abrir a janela.
+        if (args.Length == 2 && args[0] == "--atualizar-launcher") {
+            try {
+                Catalogos.Atualizar(); var nova = AutoAtualizacao.Disponivel();
+                File.WriteAllText(args[1], nova == null ? "Nenhuma versão mais recente no catálogo." : AutoAtualizacao.Instalar(nova, null), Encoding.UTF8); return 0;
+            } catch (Exception erro) { File.WriteAllText(args[1], erro.Message, Encoding.UTF8); return 1; }
+        }
         if (args.Length == 2 && args[0] == "--consultar-atualizacoes") {
             try { var resultado = Atualizacoes.Consultar(); File.WriteAllText(args[1], resultado.Mensagem, Encoding.UTF8); return 0; }
             catch (Exception erro) { File.WriteAllText(args[1], erro.Message, Encoding.UTF8); return 1; }

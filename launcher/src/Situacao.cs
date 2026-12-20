@@ -121,6 +121,9 @@ public static class Textos {
         if (liberados >= 1 << 20) s += " Backups de restaurações anteriores apagados: " + (liberados >> 20) + " MB liberados.";
         return s + " O backup desta instalação foi guardado numa pasta com o sufixo \"restaurado\".";
     }
+    public static string ConfirmarAtualizacao(string versao) {
+        return "Há um launcher novo: v" + versao + ".\n\nAtualizar agora? O launcher baixa a versão nova, confere pelo catálogo assinado, troca o próprio arquivo e abre de novo. As traduções aplicadas nos jogos não mudam.";
+    }
     public static string ConfirmarRestauracao(Jogo j) {
         return "Restaurar os arquivos originais de " + j.Nome + "?\n\nA tradução sai do jogo. Para voltar a ela, basta clicar em Aplicar tradução de novo.";
     }
