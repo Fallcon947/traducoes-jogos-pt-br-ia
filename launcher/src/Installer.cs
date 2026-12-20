@@ -229,6 +229,11 @@ public static class Installer {
                 CheckReference(root, f, m, registered);
             }
         }
+        // Arquivos que saíram do pacote: os que ainda têm a tradução antiga voltam ao original pelo backup.
+        if (journal != null) foreach (var b in Orfaos(m, journal)) {
+            updateNeeded = true;
+            if (OrfaoTraduzido(root, b) && !BackupOk(Path.Combine(root, BackupName), b)) throw new Exception("Backup ausente ou corrompido: " + b.path);
+        }
         return journal != null ? (updateNeeded ? "Instalação compatível. Os recursos serão atualizados ou repostos, preservando o backup original." : "PT-BR já instalado. Arquivos e backup conferidos.") : "Compatível: índices, originais e pacote conferidos. Pronto para aplicar.";
     }
     public static string Apply(string path) { return Apply(path, null); }
@@ -237,7 +242,7 @@ public static class Installer {
         Closed(); string root = Root(path); string status = Verify(root, avisar, 0, 40);
         Manifest m = Load();
         bool upgrading = File.Exists(JournalPath(root));
-        if (upgrading && m.files.All(f => File.Exists(Safe(root,f.path)) && Hash(Safe(root,f.path)) == f.patched_sha256)) return status;
+        if (upgrading && Orfaos(m, ReadJournal(root)).Count == 0 && m.files.All(f => File.Exists(Safe(root,f.path)) && Hash(Safe(root,f.path)) == f.patched_sha256)) return status;
         string backupRoot = Path.Combine(root, BackupName);
         if (!upgrading && Directory.Exists(backupRoot) && Directory.EnumerateFileSystemEntries(backupRoot).Any()) throw new Exception("A pasta de backup já contém arquivos sem registro. Preserve-a antes de continuar.");
         var j = upgrading ? ReadJournal(root) : new Journal { root = root };
@@ -302,7 +307,11 @@ public static class Installer {
         }
         j.complete=false; SaveJournal(root, j);
         var gravacao = new Etapa(avisar, "Aplicando a tradução...", 60, 100, m.files);
+        var orfaos = upgrading ? Orfaos(m, j) : new List<BackupEntry>();
         try {
+            // Arquivos que esta versão não traduz mais: a tradução antiga sai (o original volta) e eles saem do diário.
+            foreach (var b in orfaos) if (OrfaoTraduzido(root, b)) RestoreOne(backupRoot, root, b);
+            if (orfaos.Count > 0) { j.files.RemoveAll(orfaos.Contains); SaveJournal(root, j); }
             foreach (var f in m.files) {
                 gravacao.Avancar(f);
                 string dst=Safe(root,f.path); Directory.CreateDirectory(Path.GetDirectoryName(dst));
@@ -311,19 +320,36 @@ public static class Installer {
                 if (Hash(dst)!=f.patched_sha256) throw new Exception("Falha ao conferir arquivo aplicado: " + f.path);
             }
             j.complete=true; SaveJournal(root,j);
+            foreach (var b in orfaos) ApagarBackup(backupRoot, b);
         } catch (Exception e) {
             try { RestoreFiles(root,j,false); } catch (Exception rollback) { throw new Exception(e.Message + "\r\nA restauração automática não terminou: " + rollback.Message + "\r\nO backup foi preservado. Use Restaurar tudo."); }
             throw new Exception("A aplicação falhou e os originais foram restaurados. " + e.Message);
         }
         return Textos.Aplicado(Atual);
     }
-    // Arquivo que o jogo substituiu depois da instalação (não é mais o traduzido nem o original registrado):
-    // a tradução já não está nele e o backup é de uma versão antiga do jogo. Fica como está, sem restaurar.
+    // Arquivo que o jogo substituiu ou apagou depois da instalação (não é mais o traduzido nem o original registrado):
+    // a tradução já não está nele e o backup é de uma versão antiga do jogo. Fica como está, sem restaurar. Repor um
+    // arquivo apagado deixaria no jogo uma cópia antiga que ele não usa mais (ex.: bundles que a 7.0.0 tirou de
+    // document/matrix do PGR); se o jogo ainda precisar dele, ele mesmo baixa de novo.
     static bool AtualizadoPeloJogo(string root, BackupEntry b) {
         string dst = Safe(root, b.path);
-        if (!File.Exists(dst)) return false;
+        if (!File.Exists(dst)) return b.existed && !Directory.Exists(dst);
         string atual = Hash(dst);
         return atual != b.patched_sha256 && (!b.existed || atual != b.sha256);
+    }
+    // Arquivos do diário que este pacote não grava mais (nem usa como referência): saíram da tradução.
+    static List<BackupEntry> Orfaos(Manifest m, Journal j) {
+        var usados = new HashSet<string>(m.files.Select(f => f.path), StringComparer.OrdinalIgnoreCase);
+        foreach (var f in m.files) if (f.source != null) usados.Add(f.source);
+        return j.files.Where(b => !usados.Contains(b.path)).ToList();
+    }
+    // O órfão ainda tem a tradução antiga gravada por este launcher: volta ao original ao aplicar por cima.
+    static bool OrfaoTraduzido(string root, BackupEntry b) { string d = Safe(root, b.path); return File.Exists(d) && Hash(d) == b.patched_sha256; }
+    static void ApagarBackup(string backupRoot, BackupEntry b) {
+        try {
+            if (b.ranges == null) { string s = SavedPath(backupRoot, b.path); if (File.Exists(s)) File.Delete(s); }
+            else foreach (var r in b.ranges) { string s = SavedRange(backupRoot, b.path, r); if (File.Exists(s)) File.Delete(s); }
+        } catch { }
     }
     // Peso de um arquivo no progresso da restauração: o tamanho dele no jogo (é o que se confere e regrava).
     static long Peso(string root, BackupEntry b) { try { var f = new FileInfo(Safe(root, b.path)); return Math.Max(1, f.Exists ? f.Length : 1); } catch { return 1; } }
