@@ -282,7 +282,14 @@ Passos para publicar a tradução de um jogo:
 
 Não é preciso mexer no código do launcher nem recompilar para publicar uma tradução.
 
-Para o launcher: `python launcher/release.py compilar`, depois `python launcher/release.py launcher`, e publique o ZIP com a tag `v<versão>`. O botão **Atualizações** compara essa tag com `Atualizacoes.VersaoAtual`.
+Para o launcher:
+
+1. Suba `Atualizacoes.VersaoAtual` e rode `python launcher/release.py compilar`.
+2. `python launcher/release.py launcher`: grava `dist/TraducoesPTBR-v<versão>.zip` e a entrada `launcher` do `catalogo.json` (versão, endereço, tamanho e SHA-256 do ZIP, SHA-256 do exe), e assina.
+3. `python launcher/release.py publicar launcher --notas <arquivo.md>`: cria o release `v<versão>` com esse ZIP.
+4. Commite e envie `catalogo.json` e `catalogo.sig`.
+
+**Atualização automática (v1.8+).** Ao abrir, o launcher compara a entrada `launcher` do catálogo assinado com `Atualizacoes.VersaoAtual`; se houver versão nova, o botão **Atualizações** vira **Atualizar para v…**. Com a confirmação do usuário, `AutoAtualizacao` baixa o ZIP, confere o tamanho e o SHA-256 do catálogo, extrai o exe (conferido pelo `exe_sha256`), renomeia o exe em execução para `TraducoesPTBR.exe.old`, põe o novo no lugar e o abre; a abertura seguinte apaga o `.old`. Sem permissão de escrita na pasta (ex.: `Program Files`), mostra a página do release. Sem a entrada no catálogo, o botão consulta os releases do GitHub como antes. Linha de comando: `--atualizar-launcher <saida>`. Os launchers até a v1.7 ignoram a entrada `launcher`.
 
 A chave privada do catálogo fica fora do repositório, no caminho de `CATALOGO_CHAVE_PRIVADA` (`.env`; padrão `%USERPROFILE%\.traducoes-ptbr\catalogo_privada.pem`). Sem ela não dá para publicar versões que os launchers aceitem: guarde uma cópia segura. Se ela vazar, gere outra (`release.py chave`, depois de apagar a antiga), recompile e publique um launcher novo. Os antigos deixam de aceitar o catálogo.
 

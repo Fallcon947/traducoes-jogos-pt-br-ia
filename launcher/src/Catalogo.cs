@@ -20,10 +20,16 @@ public class EntradaCatalogo {
     public long tamanho;
     public Dictionary<string, string> indices;
 }
+// Versão mais recente do próprio launcher (release.py launcher): ZIP do release v<versao> e o exe dentro dele.
+public class EntradaLauncher {
+    public string versao, tag, url, sha256, exe_sha256;
+    public long tamanho;
+}
 public class Catalogo {
     public int formato;
     public string repositorio, gerado_em;
     public Dictionary<string, EntradaCatalogo[]> jogos;
+    public EntradaLauncher launcher;
 }
 
 public static class Catalogos {

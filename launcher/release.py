@@ -7,16 +7,21 @@ Rode a partir da raiz do repositório, com o Python 3.14 do projeto (requirement
   python launcher/release.py preparar pgr [--versao 1.3]
                                                 # confere o que falta antes de "pacote" (e troca a versão)
   python launcher/release.py pacote pgr         # dist/PGR-v<versão>.zip + entrada em catalogo.json (assinado)
-  python launcher/release.py launcher           # dist/TraducoesPTBR-v<versão>.zip (exe + LEIA-ME)
+  python launcher/release.py launcher           # dist/TraducoesPTBR-v<versão>.zip (exe + LEIA-ME) + entrada "launcher"
+                                                # em catalogo.json (assinado)
   python launcher/release.py assinar            # assina de novo o catalogo.json (depois de editá-lo à mão)
   python launcher/release.py conferir           # confere a assinatura e os ZIPs de dist/ citados no catálogo
   python launcher/release.py publicar pgr       # cria o release <id>-v<versão> no GitHub com o ZIP (usa o gh)
+  python launcher/release.py publicar launcher --notas notas.md
+                                                # cria o release v<versão> do launcher com o ZIP (usa o gh)
 
 Como funciona:
 - o pacote de cada jogo vai num release próprio do GitHub (tag "pgr-v1.0", "czn-v0.1"...), com um ZIP que
   contém a pasta do jogo (<Pasta>/manifest.json, payload/, traducao.json, README.md como LEIA-ME.md com links para o GitHub, icone.png);
 - catalogo.json (na raiz, no git) lista para cada jogo as versões publicadas: versão da tradução, versão do
   jogo, data da última atualização da tradução (atualizado_em, do traducao.json), endereço e SHA-256 do ZIP, SHA-256 do manifest e os índices do jogo que o pacote exige;
+- a entrada "launcher" do catálogo traz a versão mais recente do launcher (endereço, tamanho e SHA-256 do ZIP e
+  SHA-256 do exe): a partir da v1.8, o launcher baixa, confere e troca o próprio exe por ela;
 - catalogo.sig é a assinatura RSA (PKCS#1 v1.5, SHA-256) do catalogo.json, em base64. O launcher só aceita
   um catálogo com assinatura válida pela chave pública embutida nele, e só aceita um pacote baixado cujo
   ZIP e manifest batem com o catálogo;
@@ -301,7 +306,28 @@ def cmd_launcher():
     with zipfile.ZipFile(destino, 'w', zipfile.ZIP_DEFLATED) as z:
         z.write(exe, 'TraducoesPTBR.exe')
         z.writestr('LEIA-ME.md', leia_me_para_zip(os.path.join(RAIZ, 'README.md')))   # nome em português, links para o GitHub
-    print(f'{nome}: {os.path.getsize(destino) / 1e6:.2f} MB (tag sugerida: v{versao_launcher()})')
+    v = versao_launcher()
+    print(f'{nome}: {os.path.getsize(destino) / 1e6:.2f} MB (tag: v{v})')
+    # entrada "launcher" do catálogo: os launchers a partir da v1.8 se atualizam sozinhos por ela
+    cat = ler_catalogo()
+    cat['launcher'] = {'versao': v, 'tag': f'v{v}',
+                       'url': f'https://github.com/{REPOSITORIO}/releases/download/v{v}/{nome}',
+                       'sha256': sha256_arquivo(destino), 'tamanho': os.path.getsize(destino),
+                       'exe_sha256': sha256_arquivo(exe)}
+    gravar_catalogo(cat)
+    print(f'próximo passo: python launcher/release.py publicar launcher --notas <arquivo>; depois commite catalogo.json e catalogo.sig')
+
+
+def cmd_publicar_launcher(notas):
+    e = ler_catalogo().get('launcher') or sys.exit('o catálogo não tem a entrada do launcher: rode "launcher" antes')
+    local = os.path.join(DIST, e['url'].rsplit('/', 1)[1])
+    if not os.path.exists(local) or sha256_arquivo(local) != e['sha256']:
+        raise SystemExit(f'{local} ausente ou diferente do catálogo: rode "launcher" de novo')
+    cmd = ['gh', 'release', 'create', e['tag'], local, '--repo', REPOSITORIO,
+           '--title', f'Traduções PT-BR — launcher v{e["versao"]}', '--notes-file', notas]
+    print('executando:', ' '.join(cmd[:4]), '...')
+    subprocess.run(cmd, check=True)
+    print('publicado. Commite e envie catalogo.json e catalogo.sig: os launchers v1.8+ se atualizam por ele.')
 
 
 def cmd_conferir():
@@ -351,6 +377,8 @@ def main():
         assinar(open(CATALOGO, 'rb').read())
     elif cmd == 'conferir':
         cmd_conferir()
+    elif cmd == 'publicar' and len(args) == 4 and args[1] == 'launcher' and args[2] == '--notas':
+        cmd_publicar_launcher(args[3])
     elif cmd == 'publicar' and len(args) == 2:
         cmd_publicar(args[1])
     else:
