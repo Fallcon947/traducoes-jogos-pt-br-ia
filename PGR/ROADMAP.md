@@ -83,7 +83,7 @@ O PGR recebe atualizações de recursos sem mudar a versão e, às vezes, versõ
 3. Traduzir o que ficou pendente (`lotes.py resumo`). Costuma ser **[pouco]**; um evento grande novo pode chegar a **[médio]**.
 4. Publicar (etapa 4).
 
-Última vez: ✅ dezembro de 2026 (jogo 7.0.0). Cerca de 8 mil textos novos e 1.486 com EN alterado, todos traduzidos (`lotes.py novo --desde <commit anterior ao extrator>`); 53 prefabs religados aos bundles novos e 218 bundles de telas antigas removidos pelo jogo. As 45 cenas do formato novo (`client/movie/drama/`) ainda não são extraídas.
+Última vez: ✅ patch de recursos de 20/12/2026 (v1.9.2): 2 textos novos e o `matrixmanifest` novo, com o CRC dos bundles de combate zerado de novo. Antes: dezembro de 2026 (jogo 7.0.0). Cerca de 8 mil textos novos e 1.486 com EN alterado, todos traduzidos (`lotes.py novo --desde <commit anterior ao extrator>`); 53 prefabs religados aos bundles novos e 218 bundles de telas antigas removidos pelo jogo. As 45 cenas do formato novo (`client/movie/drama/`) ainda não são extraídas.
 
 ## 2. QA contínuo — [mínimo] por etapa
 

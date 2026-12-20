@@ -1,4 +1,4 @@
-# PGR PT-BR v1.9.1 — tradução de Punishing: Gray Raven
+# PGR PT-BR v1.9.2 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 88,6% dos textos do jogo traduzidos** (802.522 de 905.508). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -24,6 +24,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v1.9.2):** compatível com o patch de recursos do jogo de 20/12/2026 (a versão continua 7.0.0). Com a v1.9.1 aplicada, esse patch fazia o jogo parar na tela inicial: ele troca a lista que confere os arquivos de combate, e a tradução deles era recusada. Se o jogo travou, use **Restaurar original**, abra o jogo uma vez para concluir a atualização e depois aplique a v1.9.2. Também entram os 2 textos novos do patch.
 - **Dezembro de 2026 (v1.9.1):** cerca de 2.500 textos a mais traduzidos (contribuição da comunidade): telas e regras de vários modos e eventos menores (corrida, xadrez, Pokémon, tocador de músicas, sinal de rádio, lojas e recompensas, login e calendário de eventos), mais missões e trajes. O nome Phylotree volta a ficar em inglês em todo o jogo (algumas telas e resumos mostravam "Filoárvore"). Basta aplicar por cima.
 - **Dezembro de 2026 (v1.9):** toda a história traduzida. Entram as 45 cenas no formato novo da 7.0.0 (cerca de 11 mil falas): o capítulo 45 da história principal, "Let There Be Tomorrow", o evento The Sword Within e as cenas da história da Chaos e da Marcy com a Lucia. A personagem Chaos, que aparecia como "Caos" nos capítulos 24 a 44, no Arquivo e nas fases, agora tem o nome original. Basta aplicar por cima.
 - **Dezembro de 2026 (v1.8.4):** todas as legendas dos vídeos em português (351 falas). Entram as legendas que vinham gravadas em inglês nos vídeos (o Noctis no Velho Oeste, o alerta de Babylonia da S Luna, o capítulo 45 com Arius, a chegada a Babylonia no mundo aberto, a cerimônia da F.O.S.) e as falas desenhadas na própria imagem de 10 vídeos: os PVs da Fronteira Calcinada, da Névoa e da Phylotree de Ousia, os vídeos de recrutamento da Alpha, da Lucia e do Mercy, e as cenas da Haicma e da Bambinata. Os painéis de vídeo do mundo aberto e os vídeos das cenas novas de história passam a mostrar as nossas legendas. Na interface, textos que vazavam da caixa ou estavam errados foram corrigidos ("Aviso" nas confirmações, "Coleta" e "Personagens" no Arquivo, "Encontros" no Manual do Inimigo). Basta aplicar por cima.
