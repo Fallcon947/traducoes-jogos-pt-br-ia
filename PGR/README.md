@@ -1,7 +1,7 @@
 # PGR PT-BR v1.9.2 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 95,4% dos textos do jogo traduzidos** (863.676 de 905.508). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 96,4% dos textos do jogo traduzidos** (872.824 de 905.508). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
 Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**. O botão **Atualizações**, na tela inicial, consulta versões novas no GitHub.
@@ -14,7 +14,7 @@ Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mo
 - **Tutoriais:** todos os passos dos tutoriais, guias de personagem e guias de funções.
 - **Arquivo:** toda a lore do Arquivo: armas, memórias, CUBs, inimigos, e-mails e histórias.
 - **Combate e itens:** dicas, objetivos e mensagens das fases de combate; nomes, descrições e lore de todos os itens.
-- **Ainda em inglês:** textos encontrados depois da v1.2, em três arquivos: descrições de fases e missões e parte dos eventos e modos de jogo.
+- **Ainda em inglês:** textos encontrados depois da v1.2, em dois arquivos: descrições de fases e missões e parte dos eventos e modos de jogo.
 
 ## Como instalar
 
