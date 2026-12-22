@@ -20,12 +20,12 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**91,1% traduzido**: 824.979 de 905.508 textos (80.529 pendentes). Arquivos: 1298 de 1310 completos; faltam 12 (12 🔄 parciais e 0 ⬜ não iniciados).
+**93,0% traduzido**: 842.182 de 905.508 textos (63.326 pendentes). Arquivos: 1303 de 1310 completos; faltam 7 (7 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | arquivo | 100,0% | 13.643 / 13.643 | 0 | 1 / 0 / 0 | 0 |
-| combate | 85,4% | 22.906 / 26.835 | 3.929 | 0 / 1 / 0 | 1 |
+| combate | 100,0% | 26.835 / 26.835 | 0 | 1 / 0 / 0 | 0 |
 | historia/01 Historia principal | 100,0% | 155.099 / 155.099 | 0 | 46 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
 | historia/03 Floating Record | 100,0% | 68.678 / 68.678 | 0 | 17 / 0 / 0 | 0 |
@@ -50,8 +50,8 @@ Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arq
 | interface/telas | 100,0% | 46.584 / 46.584 | 0 | 803 / 0 / 0 | 0 |
 | itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
 | missoes | 80,0% | 82.513 / 103.120 | 20.607 | 7 / 1 / 0 | 1 |
-| modos | 51,0% | 45.356 / 88.894 | 43.538 | 68 / 8 / 0 | 8 |
-| personagens | 87,0% | 83.097 / 95.552 | 12.455 | 8 / 2 / 0 | 2 |
+| modos | 61,6% | 54.802 / 88.894 | 34.092 | 71 / 5 / 0 | 5 |
+| personagens | 91,0% | 86.925 / 95.552 | 8.627 | 9 / 1 / 0 | 1 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
 | videos | 100,0% | 351 / 351 | 0 | 2 / 0 / 0 | 0 |
 <!-- estado:fim -->
@@ -234,7 +234,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 80,3% (328.399 de 408.928 textos); 80.529 pendentes em 12 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 84,5% (345.602 de 408.928 textos); 63.326 pendentes em 7 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -242,15 +242,15 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 
 1. ✅ Tutoriais, dicas de combate e itens (v1.1 e v1.2), menos os textos novos abaixo.
 2. 🔄 Modos de jogo (`modos/`): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
-   <!-- etapa: modos/ -->**Progresso:** 51,0% (45.356 de 88.894 textos); 43.538 pendentes em 8 de 76 arquivo(s).<!-- /etapa -->
+   <!-- etapa: modos/ -->**Progresso:** 61,6% (54.802 de 88.894 textos); 34.092 pendentes em 5 de 76 arquivo(s).<!-- /etapa -->
 3. 🔄 Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
    <!-- etapa: missoes/ -->**Progresso:** 80,0% (82.513 de 103.120 textos); 20.607 pendentes em 1 de 8 arquivo(s).<!-- /etapa -->
 4. 🔄 Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
-   <!-- etapa: personagens/ -->**Progresso:** 87,0% (83.097 de 95.552 textos); 12.455 pendentes em 2 de 10 arquivo(s).<!-- /etapa -->
+   <!-- etapa: personagens/ -->**Progresso:** 91,0% (86.925 de 95.552 textos); 8.627 pendentes em 1 de 10 arquivo(s).<!-- /etapa -->
 5. 🔄 Arquivo (`arquivo/archive.json`: lore de memórias, armas, CUBs, CGs e cartas). **[alto]**
    <!-- etapa: arquivo/ -->**Progresso:** ✅ 100% (13.643 textos em 1 arquivo(s)).<!-- /etapa -->
 6. 🔄 Combate (`combate/fight.json`: frases exibidas em combate e diálogos de fase). **[alto]**
-   <!-- etapa: combate/ -->**Progresso:** 85,4% (22.906 de 26.835 textos); 3.929 pendentes em 1 de 1 arquivo(s).<!-- /etapa -->
+   <!-- etapa: combate/ -->**Progresso:** ✅ 100% (26.835 textos em 1 arquivo(s)).<!-- /etapa -->
 7. 🔄 Itens (`itens/`, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais e resumos da história. **[alto]**
    - `itens/`: <!-- etapa: itens/ -->**Progresso:** ✅ 100% (30.278 textos em 11 arquivo(s)).<!-- /etapa -->
    - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** ✅ 100% (44.057 textos em 3 arquivo(s)).<!-- /etapa -->
@@ -305,45 +305,6 @@ As legendas desenhadas na imagem (sem `@SBT`) ficam em `videos/desenhadas.json`,
 Gerado por `python extrator/lotes.py estado` em 2026-12-22; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
-
-## combate
-
-85,4% traduzido · 3.929 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 0 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `combate/fight.json` | 85,4% | 3.929 | 26.835 |
-
-<details><summary><code>combate/fight.json</code>: 24 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `words.tab.bytes` | 0,0% | 1.417 | 1.417 |
-| 🔄 | `fightmovietalkactor.tab.bytes` | 0,1% | 1.079 | 1.080 |
-| 🔄 | `npcaffix.tab.bytes` | 32,4% | 774 | 1.145 |
-| 🔄 | `npccv.tab.bytes` | 5,2% | 183 | 193 |
-| ⬜ | `mappintemplate.tab.bytes` | 0,0% | 64 | 64 |
-| 🔄 | `movietalk000024.tab.bytes` | 49,2% | 63 | 124 |
-| ⬜ | `capturev217npcaction.tab.bytes` | 0,0% | 50 | 50 |
-| ⬜ | `staticmappin.tab.bytes` | 0,0% | 43 | 43 |
-| 🔄 | `movietalk000009.tab.bytes` | 43,2% | 42 | 74 |
-| 🔄 | `fightrollchar.tab.bytes` | 11,1% | 40 | 45 |
-| ⬜ | `mainlineeventboardclue.tab.bytes` | 0,0% | 40 | 40 |
-| ⬜ | `customuisize.tab.bytes` | 0,0% | 35 | 35 |
-| ⬜ | `capturev217sticker.tab.bytes` | 0,0% | 25 | 25 |
-| ⬜ | `metafolderfilesystem.tab.bytes` | 0,0% | 15 | 15 |
-| ⬜ | `bufftips.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `fightconfig.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `metafoldergametext.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `customui.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `mainlineeventboardconnect.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `metafoldergameinstance.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `strongpointdata.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `mainlineeventboard.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `ctscene05301track0.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `ctscene05301track1.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
 
 ## missoes
 
@@ -663,7 +624,7 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## modos
 
-51,0% traduzido · 43.538 pendentes · 8 arquivo(s) faltando (8 🔄, 0 ⬜) e 68 ✅ completo(s).
+61,6% traduzido · 34.092 pendentes · 5 arquivo(s) faltando (5 🔄, 0 ⬜) e 71 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
@@ -672,9 +633,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `modos/dormitory.json` | 14,3% | 4.628 | 5.401 |
 | 🔄 | `modos/theatre3.json` | 42,7% | 4.220 | 7.371 |
 | 🔄 | `modos/theatre5.json` | 18,6% | 4.019 | 4.938 |
-| 🔄 | `modos/roguesim.json` | 15,4% | 3.523 | 4.164 |
-| 🔄 | `modos/trpg.json` | 18,5% | 3.504 | 4.297 |
-| 🔄 | `modos/bigworld.json` | 28,0% | 2.419 | 3.359 |
 
 <details><summary><code>modos/miniactivity.json</code>: 184 tabela(s) com pendências</summary>
 
@@ -1579,150 +1537,13 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 </details>
 
-<details><summary><code>modos/roguesim.json</code>: 22 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `roguesimevent.tab.bytes` | 29,6% | 774 | 1.100 |
-| 🔄 | `roguesimbuff.tab.bytes` | 12,1% | 767 | 873 |
-| 🔄 | `roguesimeventoption.tab.bytes` | 10,2% | 578 | 644 |
-| 🔄 | `roguesimcitylevel.tab.bytes` | 12,0% | 285 | 324 |
-| 🔄 | `roguesimprop.tab.bytes` | 2,6% | 227 | 233 |
-| 🔄 | `roguesimillustrate.tab.bytes` | 21,5% | 183 | 233 |
-| ⬜ | `roguesimtask.tab.bytes` | 0,0% | 170 | 170 |
-| 🔄 | `roguesimlandform.tab.bytes` | 9,4% | 126 | 139 |
-| ⬜ | `roguesimmainlevel.tab.bytes` | 0,0% | 123 | 123 |
-| ⬜ | `roguesimtip.tab.bytes` | 0,0% | 56 | 56 |
-| ⬜ | `roguesimarea.tab.bytes` | 0,0% | 50 | 50 |
-| ⬜ | `roguesimterrain.tab.bytes` | 0,0% | 44 | 44 |
-| ⬜ | `roguesimstage.tab.bytes` | 0,0% | 30 | 30 |
-| 🔄 | `roguesimbuilding.tab.bytes` | 10,3% | 26 | 29 |
-| ⬜ | `roguesimtoken.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `roguesimloadingtips.tab.bytes` | 0,0% | 17 | 17 |
-| ⬜ | `roguesimcommodity.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `roguesimresource.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `roguesimcommoditybubble.tab.bytes` | 0,0% | 11 | 11 |
-| ⬜ | `roguesimscoretitle.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `roguesimpropshowlabel.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `roguesimactivity.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/trpg.json</code>: 23 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `trpgmazecard.tab.bytes` | 8,5% | 2.512 | 2.745 |
-| ⬜ | `trpgtarget.tab.bytes` | 0,0% | 268 | 268 |
-| ⬜ | `trpgtruthroad.tab.bytes` | 0,0% | 187 | 187 |
-| ⬜ | `trpgsecondmainstage.tab.bytes` | 0,0% | 115 | 115 |
-| ⬜ | `trpgbuff.tab.bytes` | 0,0% | 106 | 106 |
-| ⬜ | `trpgreward.tab.bytes` | 0,0% | 61 | 61 |
-| ⬜ | `trpgmazelayer.tab.bytes` | 0,0% | 45 | 45 |
-| ⬜ | `4.tab.bytes` | 0,0% | 30 | 30 |
-| ⬜ | `trpgtruthroadgroup.tab.bytes` | 0,0% | 30 | 30 |
-| 🔄 | `1.tab.bytes` | 13,0% | 20 | 23 |
-| 🔄 | `2.tab.bytes` | 23,1% | 20 | 26 |
-| 🔄 | `3.tab.bytes` | 23,1% | 20 | 26 |
-| ⬜ | `trpgsecondarea.tab.bytes` | 0,0% | 19 | 19 |
-| ⬜ | `trpgexamineactiontype.tab.bytes` | 0,0% | 17 | 17 |
-| ⬜ | `trpgtargetlink.tab.bytes` | 0,0% | 15 | 15 |
-| ⬜ | `trpgmaze.tab.bytes` | 0,0% | 14 | 14 |
-| ⬜ | `trpgthirdarea.tab.bytes` | 0,0% | 11 | 11 |
-| ⬜ | `trpgmainarea.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `trpgrole.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `trpgmemoirstory.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `trpgpanelplottab.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `trpgboss.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `trpgexamineactiondifficult.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/bigworld.json</code>: 70 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `sgcafecustomer.tab.bytes` | 2,5% | 579 | 594 |
-| 🔄 | `sgstreetbuff.tab.bytes` | 13,6% | 204 | 236 |
-| 🔄 | `bigworldtext.tab.bytes` | 1,1% | 186 | 188 |
-| ⬜ | `sgstreetpromotion.tab.bytes` | 0,0% | 140 | 140 |
-| ⬜ | `sgdronegamebehavior.tab.bytes` | 0,0% | 120 | 120 |
-| 🔄 | `bigworldaimemory.tab.bytes` | 48,9% | 94 | 184 |
-| ⬜ | `sgstreetfeedback.tab.bytes` | 0,0% | 94 | 94 |
-| 🔄 | `sgdormfurniture.tab.bytes` | 31,7% | 84 | 123 |
-| ⬜ | `sgdronegamestartarget.tab.bytes` | 0,0% | 84 | 84 |
-| 🔄 | `sgstreetcustomereventemergency.tab.bytes` | 11,2% | 79 | 89 |
-| 🔄 | `sgstreettask.tab.bytes` | 9,4% | 58 | 64 |
-| 🔄 | `bigworldhelpcoursedetail.tab.bytes` | 48,1% | 54 | 104 |
-| ⬜ | `sgstreetnews.tab.bytes` | 0,0% | 50 | 50 |
-| ⬜ | `sgstreetbillboard.tab.bytes` | 0,0% | 40 | 40 |
-| ⬜ | `bigworldguidecomplete.tab.bytes` | 0,0% | 39 | 39 |
-| ⬜ | `bigworldguidegroup.tab.bytes` | 0,0% | 39 | 39 |
-| 🔄 | `sgstreetstageres.tab.bytes` | 29,2% | 34 | 48 |
-| 🔄 | `bigworlditem.tab.bytes` | 5,9% | 32 | 34 |
-| ⬜ | `sgstreetshop.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `sgcafeconfig.tab.bytes` | 0,0% | 26 | 26 |
-| ⬜ | `sgdronegamestage.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `sgstreetmascot.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `sgcafebufflist.tab.bytes` | 0,0% | 20 | 20 |
-| ⬜ | `sgstreetreview.tab.bytes` | 0,0% | 20 | 20 |
-| ⬜ | `sgstreetgrapevine.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `sgdormconfig.tab.bytes` | 0,0% | 17 | 17 |
-| ⬜ | `sgcafestage.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `bigworldphotographfilters.tab.bytes` | 0,0% | 15 | 15 |
-| ⬜ | `sgdronegamedialogue.tab.bytes` | 0,0% | 14 | 14 |
-| ⬜ | `sgdronegamedronedisplay.tab.bytes` | 0,0% | 14 | 14 |
-| ⬜ | `bigworldmaparea.tab.bytes` | 0,0% | 13 | 13 |
-| ⬜ | `bigworldvideoconfig.tab.bytes` | 0,0% | 11 | 11 |
-| 🔄 | `bigworlddiypart.tab.bytes` | 72,2% | 10 | 36 |
-| ⬜ | `sgcafetag.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `sgstreetshopattr.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `sgdronegamechapter.tab.bytes` | 0,0% | 8 | 8 |
-| 🔄 | `bigworldnews.tab.bytes` | 22,2% | 7 | 9 |
-| ⬜ | `bigworldmapareagroup.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `sgcafenpcshow.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `sgstreetcustomerparam.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `sgstreetinsideshopgrocerygoods.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `sgstreetstage.tab.bytes` | 0,0% | 6 | 6 |
-| 🔄 | `bigworldphotographactions.tab.bytes` | 37,5% | 5 | 8 |
-| 🔄 | `sgdormfashion.tab.bytes` | 54,5% | 5 | 11 |
-| ⬜ | `sgdronegameconfig.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `bigworldactivity.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `bigworldcoursecoregroup.tab.bytes` | 0,0% | 4 | 4 |
-| 🔄 | `bigworldcoursetask.tab.bytes` | 88,9% | 4 | 36 |
-| 🔄 | `bigworldsettype.tab.bytes` | 55,6% | 4 | 9 |
-| ⬜ | `scene_main_mapdata.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `scene_main_mapdata_pc.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `bigworldcourseversion.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `bigworldmap.tab.bytes` | 0,0% | 3 | 3 |
-| 🔄 | `bigworldtextdialog.tab.bytes` | 50,0% | 3 | 6 |
-| ⬜ | `sgdormfurniturehandbooktype.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `sgstreetinsideshopfoodchef.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `skygardenheavyartilleryfiretext.tab.bytes` | 0,0% | 3 | 3 |
-| 🔄 | `bigworldcoursecontent.tab.bytes` | 85,7% | 2 | 14 |
-| 🔄 | `bigworldcoursecoreelement.tab.bytes` | 81,8% | 2 | 11 |
-| ⬜ | `bigworlddiyoutfit.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `bigworldmapoverview.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `sgcafechapter.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `sgdormarea.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `bigworldopenfunctionmain.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `relink02_qizi_mapdata.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `relink02_qizi_mapdata_pc.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `scene_atlantic_mapdata.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `scene_atlantic_mapdata_pc.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `sgcafeactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `sgstreetresource.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
 ## personagens
 
-87,0% traduzido · 12.455 pendentes · 2 arquivo(s) faltando (2 🔄, 0 ⬜) e 8 ✅ completo(s).
+91,0% traduzido · 8.627 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 9 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | 🔄 | `personagens/character.json` | 83,6% | 8.627 | 52.444 |
-| 🔄 | `personagens/partner.json` | 37,8% | 3.828 | 6.159 |
 
 <details><summary><code>personagens/character.json</code>: 13 tabela(s) com pendências</summary>
 
@@ -1741,16 +1562,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | 🔄 | `characterskillgate.tab.bytes` | 50,0% | 6 | 12 |
 | ⬜ | `charactersorttag.tab.bytes` | 0,0% | 5 | 5 |
 | ⬜ | `uiskillobservationmagicinfocontroller.tab.bytes` | 0,0% | 2 | 2 |
-
-</details>
-
-<details><summary><code>personagens/partner.json</code>: 3 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `partnerskillinfo.tab.bytes` | 38,0% | 3.740 | 6.035 |
-| 🔄 | `partner.tab.bytes` | 44,3% | 44 | 79 |
-| 🔄 | `partnermodel.tab.bytes` | 2,2% | 44 | 45 |
 
 </details>
 <!-- mapa:fim -->
