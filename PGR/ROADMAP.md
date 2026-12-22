@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**96,4% traduzido**: 872.824 de 905.508 textos (32.684 pendentes). Arquivos: 1308 de 1310 completos; faltam 2 (2 🔄 parciais e 0 ⬜ não iniciados).
+**97,7% traduzido**: 884.901 de 905.508 textos (20.607 pendentes). Arquivos: 1309 de 1310 completos; faltam 1 (1 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -50,7 +50,7 @@ Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arq
 | interface/telas | 100,0% | 46.584 / 46.584 | 0 | 803 / 0 / 0 | 0 |
 | itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
 | missoes | 80,0% | 82.513 / 103.120 | 20.607 | 7 / 1 / 0 | 1 |
-| modos | 86,4% | 76.817 / 88.894 | 12.077 | 75 / 1 / 0 | 1 |
+| modos | 100,0% | 88.894 / 88.894 | 0 | 76 / 0 / 0 | 0 |
 | personagens | 100,0% | 95.552 / 95.552 | 0 | 10 / 0 / 0 | 0 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
 | videos | 100,0% | 351 / 351 | 0 | 2 / 0 / 0 | 0 |
@@ -234,7 +234,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 92,0% (376.244 de 408.928 textos); 32.684 pendentes em 2 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 95,0% (388.321 de 408.928 textos); 20.607 pendentes em 1 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -242,7 +242,7 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 
 1. ✅ Tutoriais, dicas de combate e itens (v1.1 e v1.2), menos os textos novos abaixo.
 2. 🔄 Modos de jogo (`modos/`): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
-   <!-- etapa: modos/ -->**Progresso:** 86,4% (76.817 de 88.894 textos); 12.077 pendentes em 1 de 76 arquivo(s).<!-- /etapa -->
+   <!-- etapa: modos/ -->**Progresso:** ✅ 100% (88.894 textos em 76 arquivo(s)).<!-- /etapa -->
 3. 🔄 Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
    <!-- etapa: missoes/ -->**Progresso:** 80,0% (82.513 de 103.120 textos); 20.607 pendentes em 1 de 8 arquivo(s).<!-- /etapa -->
 4. 🔄 Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
@@ -619,205 +619,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `supertoweractivity.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `transfinitetoweractivity.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `worldbossactivity.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-## modos
-
-86,4% traduzido · 12.077 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 75 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `modos/miniactivity.json` | 13,2% | 12.077 | 13.917 |
-
-<details><summary><code>modos/miniactivity.json</code>: 184 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `colortableevent.tab.bytes` | 0,0% | 1.587 | 1.587 |
-| ⬜ | `pcgeffects.tab.bytes` | 0,0% | 1.400 | 1.400 |
-| 🔄 | `doomsdayevent.tab.bytes` | 33,9% | 973 | 1.471 |
-| ⬜ | `rpgmakergamestage.tab.bytes` | 0,0% | 968 | 968 |
-| ⬜ | `colortablepoint.tab.bytes` | 0,0% | 615 | 615 |
-| ⬜ | `pcgmonsterbehavior.tab.bytes` | 0,0% | 397 | 397 |
-| 🔄 | `colortabledrama.tab.bytes` | 3,5% | 328 | 340 |
-| 🔄 | `colortableeffect.tab.bytes` | 11,8% | 261 | 296 |
-| ⬜ | `pokerguessing2character.tab.bytes` | 0,0% | 259 | 259 |
-| ⬜ | `connectinglinestage.tab.bytes` | 0,0% | 238 | 238 |
-| ⬜ | `game2048board.tab.bytes` | 0,0% | 233 | 233 |
-| ⬜ | `linearithmeticstage.tab.bytes` | 0,0% | 188 | 188 |
-| ⬜ | `rpgmakergamehintdialogbox.tab.bytes` | 0,0% | 182 | 182 |
-| ⬜ | `rpgmakergamehintline.tab.bytes` | 0,0% | 182 | 182 |
-| 🔄 | `doomsdaystageplace.tab.bytes` | 0,6% | 161 | 162 |
-| ⬜ | `whitevalentinesdaystory.tab.bytes` | 0,0% | 144 | 144 |
-| ⬜ | `rpgmakergamerole.tab.bytes` | 0,0% | 134 | 134 |
-| ⬜ | `colortablebuffdetail.tab.bytes` | 0,0% | 131 | 131 |
-| 🔄 | `pokerguessing2stageperform.tab.bytes` | 2,3% | 129 | 132 |
-| ⬜ | `pcgtoken.tab.bytes` | 0,0% | 126 | 126 |
-| ⬜ | `pcgmonster.tab.bytes` | 0,0% | 125 | 125 |
-| 🔄 | `temple2grid.tab.bytes` | 2,3% | 125 | 128 |
-| ⬜ | `luckytenant2chess.tab.bytes` | 0,0% | 120 | 120 |
-| ⬜ | `pcgcards.tab.bytes` | 0,0% | 98 | 98 |
-| 🔄 | `pcgstage.tab.bytes` | 38,5% | 96 | 156 |
-| ⬜ | `temple2block.tab.bytes` | 0,0% | 84 | 84 |
-| 🔄 | `fangkuaistage.tab.bytes` | 10,8% | 83 | 93 |
-| ⬜ | `colortablestage.tab.bytes` | 0,0% | 80 | 80 |
-| 🔄 | `anniversarypreheatingcontent.tab.bytes` | 1,3% | 77 | 78 |
-| ⬜ | `rpgmakergamemodel.tab.bytes` | 0,0% | 74 | 74 |
-| 🔄 | `temple2bubble.tab.bytes` | 17,4% | 71 | 86 |
-| ⬜ | `luckytenantstagetask.tab.bytes` | 0,0% | 70 | 70 |
-| ⬜ | `linearithmeticcell.tab.bytes` | 0,0% | 67 | 67 |
-| ⬜ | `temple2rule.tab.bytes` | 0,0% | 66 | 66 |
-| ⬜ | `pokerguessingrole.tab.bytes` | 0,0% | 64 | 64 |
-| 🔄 | `doomsdaytask.tab.bytes` | 6,3% | 59 | 63 |
-| ⬜ | `colortablestageendstory.tab.bytes` | 0,0% | 56 | 56 |
-| ⬜ | `invertcardstage.tab.bytes` | 0,0% | 56 | 56 |
-| ⬜ | `pcgcharacter.tab.bytes` | 0,0% | 54 | 54 |
-| ⬜ | `colortablehandbook.tab.bytes` | 0,0% | 52 | 52 |
-| ⬜ | `doomsdayweather.tab.bytes` | 0,0% | 52 | 52 |
-| ⬜ | `temple2blockoption.tab.bytes` | 0,0% | 51 | 51 |
-| ⬜ | `doomsdaybuilding.tab.bytes` | 0,0% | 50 | 50 |
-| ⬜ | `connectinglinehead.tab.bytes` | 0,0% | 49 | 49 |
-| ⬜ | `templefairstage.tab.bytes` | 0,0% | 48 | 48 |
-| 🔄 | `luckytenantchess.tab.bytes` | 2,2% | 44 | 45 |
-| ⬜ | `whitevalentinesdayevent.tab.bytes` | 0,0% | 44 | 44 |
-| 🔄 | `bagorganizeevent.tab.bytes` | 2,4% | 41 | 42 |
-| ⬜ | `fangkuaicharacter.tab.bytes` | 0,0% | 41 | 41 |
-| ⬜ | `arrangementgamemusic.tab.bytes` | 0,0% | 40 | 40 |
-| ⬜ | `doomsdaystageending.tab.bytes` | 0,0% | 40 | 40 |
-| ⬜ | `envelopecharacter.tab.bytes` | 0,0% | 40 | 40 |
-| ⬜ | `fangkuaiitem.tab.bytes` | 0,0% | 40 | 40 |
-| ⬜ | `luckytenant2chessskill.tab.bytes` | 0,0% | 38 | 38 |
-| ⬜ | `rpgmakergamehinticon.tab.bytes` | 0,0% | 38 | 38 |
-| ⬜ | `bagorganizeeventresult.tab.bytes` | 0,0% | 37 | 37 |
-| ⬜ | `whitevalentinesdayrole.tab.bytes` | 0,0% | 36 | 36 |
-| ⬜ | `fingerguessingstage.tab.bytes` | 0,0% | 35 | 35 |
-| ⬜ | `colortableeventcondition.tab.bytes` | 0,0% | 33 | 33 |
-| ⬜ | `doomsdayweathermode.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `muralsharepainting.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `pacman2entity.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `doomsdayreporttext.tab.bytes` | 0,0% | 29 | 29 |
-| ⬜ | `connectinglinebubble.tab.bytes` | 0,0% | 28 | 28 |
-| ⬜ | `doomsdaystage.tab.bytes` | 0,0% | 28 | 28 |
-| ⬜ | `fangkuaistagegroup.tab.bytes` | 0,0% | 25 | 25 |
-| 🔄 | `game2048buff.tab.bytes` | 47,9% | 25 | 48 |
-| ⬜ | `pokerguessing2card.tab.bytes` | 0,0% | 25 | 25 |
-| 🔄 | `bodycombinegamestage.tab.bytes` | 27,3% | 24 | 33 |
-| ⬜ | `luckytenantstage.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `game2048boardshow.tab.bytes` | 0,0% | 23 | 23 |
-| ⬜ | `rpgmakergamechapter.tab.bytes` | 0,0% | 23 | 23 |
-| ⬜ | `colortablestageeffect.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `temple2stage.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `game2048clientconfig.tab.bytes` | 0,0% | 21 | 21 |
-| ⬜ | `livwarmsoundsactivitystagelocal.tab.bytes` | 0,0% | 21 | 21 |
-| ⬜ | `luckytenantchesscondition.tab.bytes` | 0,0% | 20 | 20 |
-| 🔄 | `nonogramchapterclient.tab.bytes` | 25,0% | 18 | 24 |
-| ⬜ | `connectinglinechapter.tab.bytes` | 0,0% | 17 | 17 |
-| ⬜ | `temple2chat.tab.bytes` | 0,0% | 17 | 17 |
-| ⬜ | `bagorganizegoodsrule.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `colortablecaptain.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `colortablemap.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `christmastreeornaments.tab.bytes` | 0,0% | 15 | 15 |
-| ⬜ | `temple2map.tab.bytes` | 0,0% | 15 | 15 |
-| ⬜ | `arrangementgameselection.tab.bytes` | 0,0% | 14 | 14 |
-| ⬜ | `fangkuaiactivity.tab.bytes` | 0,0% | 13 | 13 |
-| 🔄 | `accumulateexpendactivity.tab.bytes` | 40,0% | 12 | 20 |
-| 🔄 | `combaccumulateexpendactivity.tab.bytes` | 33,3% | 12 | 18 |
-| ⬜ | `doomsdayresourceallot.tab.bytes` | 0,0% | 12 | 12 |
-| 🔄 | `dyemergechapter.tab.bytes` | 50,0% | 12 | 24 |
-| ⬜ | `fangkuaiarchieve.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `linearithmeticchapter.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `luckytenant2bond.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `pcgchapter.tab.bytes` | 0,0% | 11 | 11 |
-| ⬜ | `pcgcharactertag.tab.bytes` | 0,0% | 11 | 11 |
-| ⬜ | `accumulatedconsumedrawprobshow.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `bagorganizeclientconfig.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `game2048blocktype.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `luckytenantchessskill.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `rpgmakergameanimation.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `colortablewincondition.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `composegoods.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `livwarmactivitystagelocal.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `pickflipitemtypeconfig.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `temple2npc.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `versiongiftactivity.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `fangkuaiclientconfig.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `pickfliptextrule.tab.bytes` | 0,0% | 8 | 8 |
-| 🔄 | `turntableactivity.tab.bytes` | 50,0% | 8 | 16 |
-| ⬜ | `fangkuaichapter.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `livwarmexttimeline.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `luckytenant2chapter.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `newyearlucklevel.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `rpgmakergameskilltype.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `accumulatedconsumedrawrule.tab.bytes` | 0,0% | 6 | 6 |
-| 🔄 | `anniversarypreheatinggroup.tab.bytes` | 14,3% | 6 | 7 |
-| ⬜ | `connectinglineactivity.tab.bytes` | 0,0% | 6 | 6 |
-| 🔄 | `dragpuzzleactivitypuzzle.tab.bytes` | 85,4% | 6 | 41 |
-| ⬜ | `foolsdaymaininterface.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `pcgteam.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `couplet.tab.bytes` | 0,0% | 5 | 5 |
-| 🔄 | `dyemergeclientconfig.tab.bytes` | 16,7% | 5 | 6 |
-| ⬜ | `hitmouseactivity.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `hitmousegame.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `pacman2stagetips.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `rpgmakergamechaptergroup.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `rpgmakergamedeathtitle.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `accumulatedconsumedrawactivitydetail.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `dicegameeasteregg.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `fingerguessingactivity.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `hitmousestage.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `luckytenanttag.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `minesweepingchapter.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `pokerguessingactivity.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `whitevalentinesdayattr.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `accumulateexpendshopactivity.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `bagorganizechapter.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `doomsdaybroadcast.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `gamecollection.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `linearithmeticactivity.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `map1000099.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `nonogramactivity.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `pacman2activity.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `pcgactivity.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `rpgmakergametrigger.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `templefairchapter.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `accumulatedconsumedrawrewardtype.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `colortablechapter.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `composeclientconfig.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `doomsdayactivity.tab.bytes` | 0,0% | 2 | 2 |
-| 🔄 | `dragpuzzleactivitypassword.tab.bytes` | 66,7% | 2 | 6 |
-| ⬜ | `foolsdayclearoutconfig.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `livwarmextactivity.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `luckytenant2activity.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `map1000101.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `rpgmakergameplaymaindownhint.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `scratchticketactivity.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `temple2chapter.tab.bytes` | 0,0% | 2 | 2 |
-| 🔄 | `anniversaryactivity.tab.bytes` | 90,0% | 1 | 10 |
-| ⬜ | `arrangementgamecontrol.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `bagorganizeactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `christmastree.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `colortableactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `colortableshop.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `concertpreheatingactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `concertpreheatingstage.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `coupletactivitybase.tab.bytes` | 0,0% | 1 | 1 |
-| 🔄 | `dyemergeactivity.tab.bytes` | 50,0% | 1 | 2 |
-| ⬜ | `foolsdayactivitybroadcast.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `linearithmeticclientconfig.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `luckytenantactivity.tab.bytes` | 0,0% | 1 | 1 |
-| 🔄 | `luckytenantchesstype.tab.bytes` | 50,0% | 1 | 2 |
-| ⬜ | `map1010101.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `map1010301.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `map2010101.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `musicgameactivity.tab.bytes` | 0,0% | 1 | 1 |
-| 🔄 | `newyearluckactivity.tab.bytes` | 50,0% | 1 | 2 |
-| ⬜ | `pickflipactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `rhythmgamecontrol.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `rpgmakergamerandomdialogbox.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `temple2activity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `templefairactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `whitevalentinesdayconfig.tab.bytes` | 0,0% | 1 | 1 |
 
 </details>
 <!-- mapa:fim -->
