@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**93,0% traduzido**: 842.182 de 905.508 textos (63.326 pendentes). Arquivos: 1303 de 1310 completos; faltam 7 (7 🔄 parciais e 0 ⬜ não iniciados).
+**94,4% traduzido**: 855.049 de 905.508 textos (50.459 pendentes). Arquivos: 1306 de 1310 completos; faltam 4 (4 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -50,7 +50,7 @@ Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arq
 | interface/telas | 100,0% | 46.584 / 46.584 | 0 | 803 / 0 / 0 | 0 |
 | itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
 | missoes | 80,0% | 82.513 / 103.120 | 20.607 | 7 / 1 / 0 | 1 |
-| modos | 61,6% | 54.802 / 88.894 | 34.092 | 71 / 5 / 0 | 5 |
+| modos | 76,1% | 67.669 / 88.894 | 21.225 | 74 / 2 / 0 | 2 |
 | personagens | 91,0% | 86.925 / 95.552 | 8.627 | 9 / 1 / 0 | 1 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
 | videos | 100,0% | 351 / 351 | 0 | 2 / 0 / 0 | 0 |
@@ -234,7 +234,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 84,5% (345.602 de 408.928 textos); 63.326 pendentes em 7 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 87,7% (358.469 de 408.928 textos); 50.459 pendentes em 4 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -242,7 +242,7 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 
 1. ✅ Tutoriais, dicas de combate e itens (v1.1 e v1.2), menos os textos novos abaixo.
 2. 🔄 Modos de jogo (`modos/`): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
-   <!-- etapa: modos/ -->**Progresso:** 61,6% (54.802 de 88.894 textos); 34.092 pendentes em 5 de 76 arquivo(s).<!-- /etapa -->
+   <!-- etapa: modos/ -->**Progresso:** 76,1% (67.669 de 88.894 textos); 21.225 pendentes em 2 de 76 arquivo(s).<!-- /etapa -->
 3. 🔄 Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
    <!-- etapa: missoes/ -->**Progresso:** 80,0% (82.513 de 103.120 textos); 20.607 pendentes em 1 de 8 arquivo(s).<!-- /etapa -->
 4. 🔄 Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
@@ -624,15 +624,12 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 
 ## modos
 
-61,6% traduzido · 34.092 pendentes · 5 arquivo(s) faltando (5 🔄, 0 ⬜) e 71 ✅ completo(s).
+76,1% traduzido · 21.225 pendentes · 2 arquivo(s) faltando (2 🔄, 0 ⬜) e 74 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | 🔄 | `modos/miniactivity.json` | 13,2% | 12.077 | 13.917 |
 | 🔄 | `modos/statussyncfight.json` | 21,8% | 9.148 | 11.705 |
-| 🔄 | `modos/dormitory.json` | 14,3% | 4.628 | 5.401 |
-| 🔄 | `modos/theatre3.json` | 42,7% | 4.220 | 7.371 |
-| 🔄 | `modos/theatre5.json` | 18,6% | 4.019 | 4.938 |
 
 <details><summary><code>modos/miniactivity.json</code>: 184 tabela(s) com pendências</summary>
 
@@ -1448,92 +1445,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `sceneobjecttexts_600106.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `sceneobjecttexts_90006.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `sceneobjecttexts_90009.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-<details><summary><code>modos/dormitory.json</code>: 17 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `furniture.tab.bytes` | 0,9% | 1.994 | 2.012 |
-| 🔄 | `furniturereward.tab.bytes` | 0,9% | 994 | 1.003 |
-| 🔄 | `dormcharacterrecovery.tab.bytes` | 1,0% | 475 | 480 |
-| 🔄 | `questfiledetail.tab.bytes` | 33,5% | 342 | 514 |
-| ⬜ | `quest.tab.bytes` | 0,0% | 322 | 322 |
-| 🔄 | `dormcharacterstyle.tab.bytes` | 8,9% | 173 | 190 |
-| 🔄 | `furnituresuit.tab.bytes` | 1,1% | 91 | 92 |
-| ⬜ | `furnitureadditionalattr.tab.bytes` | 0,0% | 78 | 78 |
-| ⬜ | `questannouncerdetail.tab.bytes` | 0,0% | 52 | 52 |
-| ⬜ | `dormpetbehaviour.tab.bytes` | 0,0% | 34 | 34 |
-| ⬜ | `dormtemplate.tab.bytes` | 0,0% | 34 | 34 |
-| ⬜ | `dormcharacterreward.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `dormshowevent.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `dormfurnituretagtype.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `dormbgm.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `dormcharactermood.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `dormtemplategroup.tab.bytes` | 0,0% | 2 | 2 |
-
-</details>
-
-<details><summary><code>modos/theatre3.json</code>: 25 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `theatre3event.tab.bytes` | 64,8% | 1.188 | 3.379 |
-| ⬜ | `theatre3equip.tab.bytes` | 0,0% | 677 | 677 |
-| ⬜ | `theatre3item.tab.bytes` | 0,0% | 638 | 638 |
-| 🔄 | `theatre3fightnode.tab.bytes` | 46,4% | 613 | 1.143 |
-| 🔄 | `theatre3characterending.tab.bytes` | 25,0% | 354 | 472 |
-| ⬜ | `theatre3equipsuit.tab.bytes` | 0,0% | 225 | 225 |
-| 🔄 | `theatre3nodeshop.tab.bytes` | 22,8% | 98 | 127 |
-| ⬜ | `theatre3gold.tab.bytes` | 0,0% | 70 | 70 |
-| 🔄 | `theatre3strengthentree.tab.bytes` | 36,8% | 60 | 95 |
-| ⬜ | `theatre3itembox.tab.bytes` | 0,0% | 50 | 50 |
-| ⬜ | `theatre3chapter.tab.bytes` | 0,0% | 42 | 42 |
-| ⬜ | `theatre3qubituptxt.tab.bytes` | 0,0% | 36 | 36 |
-| ⬜ | `theatre3clientconfig.tab.bytes` | 0,0% | 35 | 35 |
-| ⬜ | `theatre3qubiteffect.tab.bytes` | 0,0% | 27 | 27 |
-| ⬜ | `theatre3equipbox.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `theatre3qubitlevel.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `theatre3ending.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `theatre3difficulty.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `theatre3settlefactor.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `theatre3effectgroupdesc.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `theatre3itemtype.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `theatre3chaptergroup.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `theatre3charactergroup.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `theatre3equipsuittype.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `theatre3task.tab.bytes` | 0,0% | 2 | 2 |
-
-</details>
-
-<details><summary><code>modos/theatre5.json</code>: 23 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `theatre5pveevent.tab.bytes` | 33,2% | 1.698 | 2.543 |
-| 🔄 | `theatre5item.tab.bytes` | 1,3% | 881 | 893 |
-| ⬜ | `theatre5pvededuceclue.tab.bytes` | 0,0% | 403 | 403 |
-| ⬜ | `theatre5pvededucequestion.tab.bytes` | 0,0% | 225 | 225 |
-| ⬜ | `theatre5pvescenechat.tab.bytes` | 0,0% | 156 | 156 |
-| ⬜ | `theatre5pveeventoption.tab.bytes` | 0,0% | 93 | 93 |
-| ⬜ | `theatre5clientconfig.tab.bytes` | 0,0% | 84 | 84 |
-| ⬜ | `theatre5story.tab.bytes` | 0,0% | 82 | 82 |
-| ⬜ | `theatre5pvefight.tab.bytes` | 0,0% | 77 | 77 |
-| ⬜ | `theatre5missioncondition.tab.bytes` | 0,0% | 70 | 70 |
-| ⬜ | `theatre5pvestorylinecontent.tab.bytes` | 0,0% | 55 | 55 |
-| ⬜ | `theatre5config.tab.bytes` | 0,0% | 47 | 47 |
-| ⬜ | `theatre5mission.tab.bytes` | 0,0% | 38 | 38 |
-| ⬜ | `theatre5character.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `theatre5shop.tab.bytes` | 0,0% | 17 | 17 |
-| ⬜ | `theatre5itemtag.tab.bytes` | 0,0% | 13 | 13 |
-| ⬜ | `theatre5rank.tab.bytes` | 0,0% | 13 | 13 |
-| ⬜ | `theatre5pveending.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `theatre5shopnpcchat.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `theatre5attrshow.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `theatre5itemkeyword.tab.bytes` | 0,0% | 5 | 5 |
-| 🔄 | `theatre5currency.tab.bytes` | 20,0% | 4 | 5 |
-| ⬜ | `theatre5pvestoryline.tab.bytes` | 0,0% | 1 | 1 |
 
 </details>
 
