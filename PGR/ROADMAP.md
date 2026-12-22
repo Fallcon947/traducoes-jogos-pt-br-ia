@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**94,4% traduzido**: 855.049 de 905.508 textos (50.459 pendentes). Arquivos: 1306 de 1310 completos; faltam 4 (4 🔄 parciais e 0 ⬜ não iniciados).
+**95,4% traduzido**: 863.676 de 905.508 textos (41.832 pendentes). Arquivos: 1307 de 1310 completos; faltam 3 (3 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -51,7 +51,7 @@ Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arq
 | itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
 | missoes | 80,0% | 82.513 / 103.120 | 20.607 | 7 / 1 / 0 | 1 |
 | modos | 76,1% | 67.669 / 88.894 | 21.225 | 74 / 2 / 0 | 2 |
-| personagens | 91,0% | 86.925 / 95.552 | 8.627 | 9 / 1 / 0 | 1 |
+| personagens | 100,0% | 95.552 / 95.552 | 0 | 10 / 0 / 0 | 0 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
 | videos | 100,0% | 351 / 351 | 0 | 2 / 0 / 0 | 0 |
 <!-- estado:fim -->
@@ -234,7 +234,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 ## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 87,7% (358.469 de 408.928 textos); 50.459 pendentes em 4 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 89,8% (367.096 de 408.928 textos); 41.832 pendentes em 3 de 111 arquivo(s).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
@@ -246,7 +246,7 @@ Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas c
 3. 🔄 Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
    <!-- etapa: missoes/ -->**Progresso:** 80,0% (82.513 de 103.120 textos); 20.607 pendentes em 1 de 8 arquivo(s).<!-- /etapa -->
 4. 🔄 Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
-   <!-- etapa: personagens/ -->**Progresso:** 91,0% (86.925 de 95.552 textos); 8.627 pendentes em 1 de 10 arquivo(s).<!-- /etapa -->
+   <!-- etapa: personagens/ -->**Progresso:** ✅ 100% (95.552 textos em 10 arquivo(s)).<!-- /etapa -->
 5. 🔄 Arquivo (`arquivo/archive.json`: lore de memórias, armas, CUBs, CGs e cartas). **[alto]**
    <!-- etapa: arquivo/ -->**Progresso:** ✅ 100% (13.643 textos em 1 arquivo(s)).<!-- /etapa -->
 6. 🔄 Combate (`combate/fight.json`: frases exibidas em combate e diálogos de fase). **[alto]**
@@ -1445,34 +1445,6 @@ Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória do
 | ⬜ | `sceneobjecttexts_600106.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `sceneobjecttexts_90006.tab.bytes` | 0,0% | 1 | 1 |
 | ⬜ | `sceneobjecttexts_90009.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
-
-## personagens
-
-91,0% traduzido · 8.627 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 9 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `personagens/character.json` | 83,6% | 8.627 | 52.444 |
-
-<details><summary><code>personagens/character.json</code>: 13 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `characterskillupgradedetail.tab.bytes` | 51,1% | 5.229 | 10.688 |
-| 🔄 | `enhanceskillupgradedes.tab.bytes` | 73,3% | 2.282 | 8.550 |
-| 🔄 | `characterskillteach.tab.bytes` | 57,0% | 323 | 752 |
-| 🔄 | `characterskillqualityapart.tab.bytes` | 46,0% | 307 | 568 |
-| 🔄 | `characterskillexchangedes.tab.bytes` | 46,7% | 200 | 375 |
-| 🔄 | `character.tab.bytes` | 69,9% | 82 | 272 |
-| 🔄 | `enhanceskillpos.tab.bytes` | 4,8% | 60 | 63 |
-| ⬜ | `charactercute.tab.bytes` | 0,0% | 59 | 59 |
-| ⬜ | `characterobstriggermagic.tab.bytes` | 0,0% | 54 | 54 |
-| ⬜ | `charactergeneralskill.tab.bytes` | 0,0% | 18 | 18 |
-| 🔄 | `characterskillgate.tab.bytes` | 50,0% | 6 | 12 |
-| ⬜ | `charactersorttag.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `uiskillobservationmagicinfocontroller.tab.bytes` | 0,0% | 2 | 2 |
 
 </details>
 <!-- mapa:fim -->
