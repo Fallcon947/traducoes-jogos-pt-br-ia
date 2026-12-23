@@ -461,6 +461,7 @@
   "categoria": "faccao",
   "genero": null,
   "notas": "plural Catadores",
+  "contexto": "pessoa que vive de catar nas ruínas; \"scavenger hunt\" = caça ao tesouro",
   "variantes": [
    "carniceiros",
    "caxugas"
@@ -631,6 +632,7 @@
   "categoria": "conceito",
   "genero": "m",
   "notas": "",
+  "contexto": "só o substantivo; o verbo \"to construct\" = construir",
   "variantes": [
    "Construct",
    "Constructs"
@@ -672,6 +674,7 @@
   "categoria": "conceito",
   "genero": "m",
   "notas": "corpo do Construct",
+  "contexto": "só o corpo do Constructo; quadro de animação (\"dodge frames\") = quadro; de foto = moldura; \"time frame\" = período; corpo humano (\"thin frame\") = corpo",
   "variantes": [
    "quadro",
    "moldura",
@@ -930,7 +933,8 @@
   "traducao": "Golpe de Assinatura",
   "categoria": "combate",
   "genero": "m",
-  "notas": "ataque supremo, gasta Energia de Assinatura; \"Signature\" sozinho = Assinatura",
+  "notas": "ataque supremo, gasta Energia de Assinatura",
+  "contexto": "\"Signature\" sozinho ou em rótulo (\"Signature - X\") = Assinatura",
   "variantes": [
    "Movimento de Assinatura",
    "Movimentos de Assinatura"
@@ -953,7 +957,8 @@
   "traducao": "3-Ping",
   "categoria": "combate",
   "genero": "m",
-  "notas": "jogada com 3 orbes iguais (também 1-Ping e 2-Ping); o verbo \"to ping\" = ativar (seção 12)",
+  "notas": "jogada com 3 orbes iguais (também 1-Ping e 2-Ping)",
+  "contexto": "nome da jogada; o verbo \"to ping\" sobre o orbe = ativar (seção 12)",
   "variantes": [
    "pingar",
    "pingado",
@@ -1014,7 +1019,8 @@
   "traducao": "Fúria",
   "categoria": "combate",
   "genero": "f",
-  "notas": "\"Modo Fúria\", \"Forma Fúria\"; não vale para \"Berserker\" (nome)",
+  "notas": "\"Modo Fúria\", \"Forma Fúria\"",
+  "contexto": "estado de combate; não vale para \"Berserker\" (nome); em nome de arma ou inimigo = Furioso(a) (\"Fusão Furiosa\")",
   "variantes": [
    "Modo Berserk",
    "Forma Berserk"
@@ -1075,7 +1081,8 @@
   "traducao": "Teletransporte",
   "categoria": "combate",
   "genero": "m",
-  "notas": "o verbo continua \"teleportar-se\"",
+  "notas": "",
+  "contexto": "substantivo; o verbo = teleportar-se",
   "variantes": [
    "Teleporte"
   ],
@@ -1110,6 +1117,7 @@
   "categoria": "carta",
   "genero": "m",
   "notas": "classe de personagem",
+  "contexto": "só a classe; \"Fish Tank\" = aquário",
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
@@ -1130,6 +1138,7 @@
   "categoria": "carta",
   "genero": "m",
   "notas": "classe de personagem",
+  "contexto": "só a classe; ajuda ou reforço em geral = apoio (\"Força de Apoio\", \"Reforços de Apoio\")",
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
@@ -1140,6 +1149,7 @@
   "categoria": "carta",
   "genero": "f",
   "notas": "classe de personagem",
+  "contexto": "só a classe; a tropa que vai à frente = vanguarda, em minúscula",
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
@@ -1169,7 +1179,8 @@
   "traducao": "Rompedor",
   "categoria": "carta",
   "genero": "m",
-  "notas": "classe de personagem; não vale para nomes próprios (Heaven Breaker, Helm Breaker)",
+  "notas": "classe de personagem",
+  "contexto": "só a classe; em nome próprio, traduza pelo sentido (\"Heaven Breaker\" = Quebra-Céus)",
   "variantes": [
    "Disjuntor",
    "Omniframes Quebradores"
@@ -1195,7 +1206,8 @@
   "traducao": "Vigor",
   "categoria": "interface",
   "genero": "m",
-  "notas": "também no Dormitório; \"Resistência\" fica para Resistance",
+  "notas": "também no Dormitório",
+  "contexto": "atributo ou energia do personagem; \"Resistência\" fica para Resistance",
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
@@ -1205,7 +1217,8 @@
   "traducao": "Afinidade",
   "categoria": "interface",
   "genero": "f",
-  "notas": "o sistema de Afinidade; o sentimento, em diálogo, traduz-se pelo contexto",
+  "notas": "o sistema de Afinidade",
+  "contexto": "só o sistema; o sentimento, em diálogo = afeto, carinho",
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
@@ -1313,7 +1326,8 @@
   "traducao": "Madame",
   "categoria": "tratamento",
   "genero": "f",
-  "notas": "forma de tratamento com nome (\"Madame Monzano\")",
+  "notas": "forma de tratamento",
+  "contexto": "com nome ou como apelido da personagem (\"Madame Monzano\", \"a Madame\"); só como tratamento = senhora",
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
@@ -1355,6 +1369,19 @@
   ],
   "status": "aprovado",
   "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Pinion",
+  "traducao": "Asa",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "nome poético, no Revestimento \"Asa Estígia\" (Stygian Pinion)",
+  "contexto": "asa ou pena de ave; a peça mecânica (engrenagem) = pinhão",
+  "variantes": [
+   "Pinhão Estígio"
+  ],
+  "status": "proposta",
   "maiusculas": true
  }
 ]

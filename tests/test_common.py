@@ -141,6 +141,14 @@ class QAComum(unittest.TestCase):
                  variantes=[], status='aprovado'),
         ])
 
+    def test_glossario_contexto(self):
+        t = {'termo': 'Pinion', 'traducao': 'Asa', 'categoria': 'conceito', 'genero': 'f', 'notas': '',
+             'contexto': 'asa de ave; a peça = pinhão', 'variantes': [], 'status': 'aprovado'}
+        self.assertEqual(G.validar([t]), [])
+        self.assertEqual(G.formatar([t]), ['Pinion = Asa (fem.) [contexto: asa de ave; a peça = pinhão]'])
+        self.assertIn('| Pinion | Asa | fem. |  | asa de ave; a peça = pinhão | — |', G.tabela([t]))
+        self.assertTrue(G.validar([dict(t, contexto=1)]))
+
     def test_glossario(self):
         self.assertEqual(Q.glossario('A Construct', 'Um Construto', self.g), [])
         self.assertEqual(Q.glossario('A Construct', 'Um robô', self.g), ['glossario:Construct'])

@@ -87,7 +87,7 @@ Não crie outros `.md` de instruções (notas, instruções por tarefa, glossár
 **Glossário.** Todo jogo segue o mesmo padrão:
 
 - `glossario.json` é a fonte. A seção 2 do `TRANSLATION_GUIDE.md` é gerada dele por `lotes.py glossario` (o `estado` também roda), entre os marcadores `<!-- glossario:inicio ... -->` e `<!-- glossario:fim -->`; não edite a tabela à mão.
-- Cada termo tem os campos `termo`, `traducao`, `categoria`, `genero` (`m`, `f` ou `null`), `notas`, `variantes` (formas erradas já vistas no PT, que o QA aponta) e `status` (`aprovado` ou `proposta`). Opcionais: `traduzir: false` (fica em inglês) e `maiusculas: true` (casa só a grafia exata). As categorias e a validação estão em `common/glossario.py`.
+- Cada termo tem os campos `termo`, `traducao`, `categoria`, `genero` (`m`, `f` ou `null`), `notas`, `variantes` (formas erradas já vistas no PT, que o QA aponta) e `status` (`aprovado` ou `proposta`). Opcionais: `contexto` (quando a tradução muda com o sentido da palavra: em que caso vale e o que usar nos outros), `traduzir: false` (fica em inglês) e `maiusculas: true` (casa só a grafia exata). As categorias e a validação estão em `common/glossario.py`.
 - O glossário cobre: tratamento e títulos; todos os personagens com fala (nome, gênero para a concordância e quem são); facções, lugares e conceitos do mundo; modos e sistemas; combate e atributos; termos de interface que se repetem.
 - Termo novo entra como `proposta`; só o usuário o passa a `aprovado`, e a decisão vai para o guia.
 - O guia de cada jogo traz, além do glossário: regras gerais, cenário, personagens e vozes, interface, erros recorrentes, onde consultar contexto e o fluxo dos lotes.
