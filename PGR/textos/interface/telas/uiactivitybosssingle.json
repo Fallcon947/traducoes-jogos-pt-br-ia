@@ -369,7 +369,7 @@
   },
   "prefab:resource/matrix/322b0d5bc5d8fd5c.uab": {
     "_nome": "assets/product/ui/prefab/uiactivitybosssingle/uiactivitybosssinglesettlement.prefab",
-    "-5951177805836831202": {"m_Text": ["Costs character Stamina and challenge attempts", "Consome Stamina do personagem e tentativas de desafio"]},
+    "-5951177805836831202": {"m_Text": ["Costs character Stamina and challenge attempts", "Consome Vigor do personagem e tentativas de desafio"]},
     "-5817901428478294408": {"m_Text": ["Back", "Voltar"]},
     "-3176729584251643992": {"m_Text": ["Machina: <size=68>Environment Name</size>", "Machina: <size=68>Nome do ambiente</size>"]},
     "-7931046975519242866": {"m_Text": ["Back", "Voltar"]},

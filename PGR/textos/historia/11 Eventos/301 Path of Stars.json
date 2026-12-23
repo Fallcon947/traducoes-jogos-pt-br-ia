@@ -410,7 +410,7 @@
     "_nome": "Shipyard - 3",
     "4": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["I knew something was off...", "Eu sabia que algo estava errado..."]},
     "5": {"_quem": "", "_tipo": "301", "Params[2]": ["Seems like the abandoned unmanned factory is back in operation...", "Parece que a fábrica abandonada está de volta à operação..."]},
-    "7": {"_quem": "", "_tipo": "301", "Params[2]": ["But what comes off the assembly line are no ordinary Mechanoids, but the Corrupted with high Punishing levels.", "Mas o que sai da linha de montagem não são mecanóides comuns, mas os Corrompidos com altos níveis de punição."]},
+    "7": {"_quem": "", "_tipo": "301", "Params[2]": ["But what comes off the assembly line are no ordinary Mechanoids, but the Corrupted with high Punishing levels.", "Mas o que sai da linha de montagem não são mecanoides comuns, mas os Corrompidos com altos níveis de Punishing."]},
     "8": {"_tipo": "302", "Params[1]": ["Let's go check it out.", "Vamos dar uma olhada."]},
     "9": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Yeah, that's the only way to find out what happened.", "Sim, é o único jeito de descobrir o que aconteceu."]},
     "12": {"_quem": "", "_tipo": "301", "Params[2]": ["The Corrupted increase in number the closer you get to the factory...", "Quanto mais você se aproxima da fábrica, mais Corrompidos aparecem..."]},

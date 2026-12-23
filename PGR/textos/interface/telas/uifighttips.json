@@ -22,7 +22,7 @@
   },
   "prefab:resource/matrix/4a71118dbb2654b3.uab": {
     "_nome": "assets/product/ui/uifightprefab/uifighttips/panelsoloreformtip.prefab",
-    "-3901121756895987730": {"m_Text": ["Before casting Signature Move, summon 10 additional", "Antes de usar o Movimento de Assinatura, invoque 10 adicionais"]},
+    "-3901121756895987730": {"m_Text": ["Before casting Signature Move, summon 10 additional", "Antes de usar o Golpe de Assinatura, invoque 10 adicionais"]},
     "5060604016235509681": {"m_Text": ["Mission Description", "Descrição da missão"]},
     "5689659679094953498": {"m_Text": ["Completed", "Concluído"]}
   },
@@ -48,7 +48,7 @@
     "4224351874589652124": {"m_Text": ["Skill Details", "Detalhes da habilidade"]},
     "4562449896354745033": {"m_Text": ["Return to Details", "Voltar aos detalhes"]},
     "4627923396661101858": {"m_Text": ["Auto\nRecover Orb", "Recuperar\nOrbe auto"]},
-    "6117445012208480996": {"m_Text": ["Any 3-Ping + Any Red Orb ", "Qualquer Ping 3 + qualquer Orbe Vermelho "]},
+    "6117445012208480996": {"m_Text": ["Any 3-Ping + Any Red Orb ", "Qualquer 3-Ping + qualquer Orbe Vermelho "]},
     "7163244968548289139": {"m_Text": ["Build defense facilities to prepare for the next wave of attack", "Construa instalações de defesa para se preparar para a próxima onda de ataque"]},
     "7232504230920910759": {"m_Text": ["Trigger [Lotus - Dual Blades] twice, max eighteen characters.", "Ative [Lotus - Dual Blades] duas vezes, máx. de dezoito caracteres."]},
     "8170223137446560359": {"m_Text": ["Refer to how the Custom Button follows the NPC skeleton and the Custom Button link.", "Consulte como o Botão Personalizado segue o esqueleto do NPC e o link do Botão Personalizado."]},
@@ -137,7 +137,7 @@
   "prefab:resource/matrix/feff370158fb6a4d.uab": {
     "_nome": "assets/product/ui/uifightprefab/uifighttips/panelinfomation.prefab",
     "-7726391466339777281": {"m_Text": ["An economic union formed by the trading ports around the Arctic Circle. One of the biggest four economic entities in the Golden Age.", "Uma união econômica formada pelos portos comerciais ao redor do Círculo Polar Ártico. Uma das quatro maiores entidades econômicas da Era de Ouro."]},
-    "1476581765183634119": {"m_Text": ["Arctic Route Union", "União da Rota do Ártico"]},
+    "1476581765183634119": {"m_Text": ["Arctic Route Union", "União da Rota Ártica"]},
     "8434798390127648519": {"m_Text": ["Name", "Nome"]}
   }
 }

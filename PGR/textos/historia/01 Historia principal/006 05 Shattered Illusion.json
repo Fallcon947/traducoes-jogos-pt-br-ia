@@ -86,7 +86,7 @@
   "assets/temp/bytes/client/movie/movies/moviezx00505ba.tab.bytes": {
     "_nome": "True Form",
     "5": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["This won't do. Turning them off by hand is too inefficient. There might be up to hundreds of these devices here.", "Isso não vai servir. Desligá-los à mão é muito ineficiente. Pode haver centenas desses dispositivos aqui."]},
-    "6": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Can't we just use EMP grenades like in the Museum Estate?", "Não podemos usar granadas EMP como no Museu Estate?"]},
+    "6": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Can't we just use EMP grenades like in the Museum Estate?", "Não podemos usar granadas PEM como no Museu Estate?"]},
     "7": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["That's Strike Hawk equipment. Not Gray Raven.", "É o equipamento Strike Hawk. Não Gray Raven."]},
     "8": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["But I know you have a habit of holding onto at least one of any new devices you find.", "Mas sei que você tem o hábito de segurar pelo menos um dos dispositivos que encontrar."]},
     "10": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["You really are something else, Captain.", "Você é mesmo demais, Capitão."]},
@@ -227,7 +227,7 @@
     "51": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Please, she's our friend and we really want to find her!", "Por favor, ela é nossa amiga e queremos muito encontrá-la!"]},
     "57": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Please, Nanami.", "Por favor, Nanami."]},
     "60": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["I remember! Just now! Over—there! Go find her then.", "Lembrei! Agora há pouco! Por... ali! Vão encontrá-la."]},
-    "61": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Remember to let me see your M.I.N.D. next time!", "Lembrem de me deixar ver suas M.I.N.D.s da próxima vez!"]}
+    "61": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Remember to let me see your M.I.N.D. next time!", "Lembrem de me deixar ver sua M.I.N.D.s da próxima vez!"]}
   },
   "assets/temp/bytes/client/movie/movies/moviezx00510ba.tab.bytes": {
     "_nome": "Lost Sword",

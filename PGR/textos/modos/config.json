@@ -47,7 +47,7 @@
     "BeaconServer": {"Value": ["Beacon Server", "Servidor Farol"]},
     "TestServer": {"Value": ["Testing Server", "Servidor de Testes"]},
     "GuildInitialName": {"Value": ["Command Bureau", "Gabinete de Comando"]},
-    "GuildInitDeclaration": {"Value": ["Command Bureau Manifesto", "Manifesto da Central de Comando"]},
+    "GuildInitDeclaration": {"Value": ["Command Bureau Manifesto", "Manifesto do Gabinete de Comando"]},
     "RefundAutoBanReason": {"Value": ["Refund Misconduct", "Reembolso por Conduta Indevida"]},
     "InitTeamName": {"Value": ["Team", "Equipe"]}
   }

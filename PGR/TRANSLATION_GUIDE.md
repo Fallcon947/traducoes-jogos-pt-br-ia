@@ -41,6 +41,8 @@ No PGR, os nomes de personagens e de frames ficam em inglês; as regras própria
 ### 2.1. Como usar
 
 - Cada termo tem uma só tradução. Use a coluna "PT-BR (usar)"; "(manter)" quer dizer que fica em inglês.
+- A coluna "Contexto" diz quando a tradução vale e o que usar nos outros sentidos da palavra. Leia a frase antes de
+  aplicar o termo: se o sentido for outro, siga o contexto, mesmo que o QA sinalize.
 - O lote mostra, na linha `#glossário`, os termos que aparecem nos textos dele.
 - O QA sinaliza o texto em que o termo do EN não aparece com a tradução padronizada (tipo `glossario`) e o texto
   que usa uma das formas da coluna "Variantes (corrigir)" (`glossario` no CZN, `variante` no PGR). Para corrigir:
@@ -76,6 +78,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | `notas` | sim | quem é ou o que é, plural, artigo, contexto; `""` se não houver |
 | `variantes` | sim | formas erradas já vistas no PT, que o QA aponta; `[]` se não houver |
 | `status` | sim | `"aprovado"` (decidido pelo usuário) ou `"proposta"` |
+| `contexto` | não | quando a tradução muda com o sentido da palavra: em que caso vale e o que usar nos outros |
 | `traduzir` | não | `false`: fica em inglês |
 | `maiusculas` | não | `true`: casa só com a grafia exata ("Order", "Heal") e não com a palavra comum |
 
@@ -88,185 +91,186 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-128 termos (97 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+129 termos (98 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| Chosen One | o Escolhido |  | título do Comandante em Begin Anew; decisão: manter | — |
-| Commandant | Comandante |  |  | comandante (minúsculo como título) |
-| Madam | Madame | fem. | forma de tratamento com nome ("Madame Monzano") | — |
-| The Merciful One | o Misericordioso |  | Ishmael; título no masculino; o pronome continua "ela" | a Misericordiosa |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| Chosen One | o Escolhido |  | título do Comandante em Begin Anew; decisão: manter | — | — |
+| Commandant | Comandante |  |  | — | comandante (minúsculo como título) |
+| Madam | Madame | fem. | forma de tratamento | com nome ou como apelido da personagem ("Madame Monzano", "a Madame"); só como tratamento = senhora | — |
+| The Merciful One | o Misericordioso |  | Ishmael; título no masculino; o pronome continua "ela" | — | a Misericordiosa |
 
 **Personagens**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| Alpha* | (manter) | fem. | irmã de Lucia | — |
-| Asimov* | (manter) | masc. | CTO de Babylonia | — |
-| Bianca* | (manter) | fem. | Purifying Force | — |
-| Camu* | (manter) | masc. | consciência agressiva dentro de Kamui | — |
-| Changyu* | (manter) | masc. | Akdilek | — |
-| Chrome* | (manter) | masc. | capitão da Strike Hawk | — |
-| Froggie | (manter) |  | sapo dos desenhos e pelúcias | Sapinho |
-| Gabriel* | (manter) | masc. | Ascendant arrogante | — |
-| Gestalt* | (manter) |  | IA central de Babylonia | — |
-| Hassen* | (manter) | masc. | presidente de Babylonia | — |
-| Huaxu* | (manter) | masc. | IA de Kowloong | — |
-| Ishmael* | (manter) | fem. | "o Misericordioso" (título no masculino; pronome "ela") | — |
-| Jamilah* | (manter) | fem. | Akdilek; negociante | — |
-| Kamui* | (manter) | masc. | Strike Hawk; animado (Camu é a consciência agressiva dentro dele) | — |
-| Karenina* | (manter) | fem. | Engineering Force | — |
-| Lamia* | (manter) | fem. | Ascendant manipuladora | — |
-| Lee* | (manter) | masc. | atirador e técnico da Gray Raven; sarcástico; irmão de Murray | — |
-| Liv* | (manter) | fem. | suporte e médica da Gray Raven; tímida e gentil | — |
-| Lucia* | (manter) | fem. | líder de campo da Gray Raven; calma, leal; irmã de Luna | — |
-| Luna* | (manter) | fem. | irmã de Lucia; Ascendant/Agent | — |
-| Murray* | (manter) | masc. | irmão de Lee | — |
-| Nanami* | (manter) | fem. | Construct alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa | — |
-| Nikola* | (manter) | masc. | comandante militar de Babylonia | — |
-| No. 21 | (manter) | fem. |  | Nº 21 |
-| Noctis* | (manter) |  | Cerberus; brigão e orgulhoso (gênero a confirmar) | — |
-| Qu* | (manter) | fem. | Monarca de Kowloong ("Lady Qu") | — |
-| Roland* | (manter) | masc. | Ascendant teatral | — |
-| Sophia* | (manter) | fem. | Akdilek | — |
-| Teddy* | (manter) |  | vice-capitã da Engineering Force (gênero a confirmar) | — |
-| Vera* | (manter) | fem. | capitã do Cerberus; sarcástica | — |
-| Vonnegut* | (manter) | masc. | Agent | — |
-| Wanshi* | (manter) |  | Strike Hawk; preguiçoso e sonolento (gênero a confirmar) | — |
-| Watanabe* | (manter) | masc. | líder dos Forsaken | — |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| Alpha* | (manter) | fem. | irmã de Lucia | — | — |
+| Asimov* | (manter) | masc. | CTO de Babylonia | — | — |
+| Bianca* | (manter) | fem. | Purifying Force | — | — |
+| Camu* | (manter) | masc. | consciência agressiva dentro de Kamui | — | — |
+| Changyu* | (manter) | masc. | Akdilek | — | — |
+| Chrome* | (manter) | masc. | capitão da Strike Hawk | — | — |
+| Froggie | (manter) |  | sapo dos desenhos e pelúcias | — | Sapinho |
+| Gabriel* | (manter) | masc. | Ascendant arrogante | — | — |
+| Gestalt* | (manter) |  | IA central de Babylonia | — | — |
+| Hassen* | (manter) | masc. | presidente de Babylonia | — | — |
+| Huaxu* | (manter) | masc. | IA de Kowloong | — | — |
+| Ishmael* | (manter) | fem. | "o Misericordioso" (título no masculino; pronome "ela") | — | — |
+| Jamilah* | (manter) | fem. | Akdilek; negociante | — | — |
+| Kamui* | (manter) | masc. | Strike Hawk; animado (Camu é a consciência agressiva dentro dele) | — | — |
+| Karenina* | (manter) | fem. | Engineering Force | — | — |
+| Lamia* | (manter) | fem. | Ascendant manipuladora | — | — |
+| Lee* | (manter) | masc. | atirador e técnico da Gray Raven; sarcástico; irmão de Murray | — | — |
+| Liv* | (manter) | fem. | suporte e médica da Gray Raven; tímida e gentil | — | — |
+| Lucia* | (manter) | fem. | líder de campo da Gray Raven; calma, leal; irmã de Luna | — | — |
+| Luna* | (manter) | fem. | irmã de Lucia; Ascendant/Agent | — | — |
+| Murray* | (manter) | masc. | irmão de Lee | — | — |
+| Nanami* | (manter) | fem. | Construct alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa | — | — |
+| Nikola* | (manter) | masc. | comandante militar de Babylonia | — | — |
+| No. 21 | (manter) | fem. |  | — | Nº 21 |
+| Noctis* | (manter) |  | Cerberus; brigão e orgulhoso (gênero a confirmar) | — | — |
+| Qu* | (manter) | fem. | Monarca de Kowloong ("Lady Qu") | — | — |
+| Roland* | (manter) | masc. | Ascendant teatral | — | — |
+| Sophia* | (manter) | fem. | Akdilek | — | — |
+| Teddy* | (manter) |  | vice-capitã da Engineering Force (gênero a confirmar) | — | — |
+| Vera* | (manter) | fem. | capitã do Cerberus; sarcástica | — | — |
+| Vonnegut* | (manter) | masc. | Agent | — | — |
+| Wanshi* | (manter) |  | Strike Hawk; preguiçoso e sonolento (gênero a confirmar) | — | — |
+| Watanabe* | (manter) | masc. | líder dos Forsaken | — | — |
 
 **Facções, organizações e espécies**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| Agent | Agente |  | da Ascension Network | — |
-| Arctic Route Union | União da Rota Ártica | fem. |  | União da Rota do Ártico |
-| Ascendant | Ascendente |  | com maiúscula; plural Ascendentes | ascendentes |
-| Ascension Network | Rede de Ascensão | fem. |  | dos Rede de Ascensão |
-| Cerberus | (manter) | masc. | esquadrão | — |
-| Church of Machina | Igreja de Machina |  |  | — |
-| Command Bureau | Gabinete de Comando | masc. |  | Bureau de Comando, Departamento de Comando |
-| Control Court | Tribunal de Controle |  |  | — |
-| Dark Aries | (manter) | fem. | esquadrão | Áries Sombrio |
-| Engineering Force | Força de Engenharia |  |  | — |
-| Forsaken | Abandonados |  |  | Renegados |
-| Gray Raven | (manter) | fem. | esquadrão: "a Gray Raven", "o esquadrão Gray Raven" | — |
-| Hetero-Hive Mother | Mãe da Heterocolmeia | fem. |  | Hetero-Colmeia |
-| Mechanoid | Mecanoide | masc. | sem acento (Acordo Ortográfico) | Mecanóide, Mecanóides |
-| Nozzle | (manter) | masc. | inimigo; nome próprio | Bocal |
-| Parliament | Parlamento |  |  | — |
-| Purifying Force | Força Purificadora |  |  | Força de Purificação |
-| Scavenger | Catador |  | plural Catadores | carniceiros, caxugas |
-| Science Council | Conselho Científico |  |  | Conselho de Ciência(s) |
-| squad | esquadrão |  |  | equipe (aceitável em fala informal) |
-| Strike Hawk | (manter) | fem. | esquadrão | — |
-| Support Force | Força de Apoio |  |  | — |
-| Task Force | Força-Tarefa |  |  | — |
-| Transcendant | Transcendente |  |  | transcendente |
-| WGAA | (manter) |  |  | — |
-| World Government | Governo Mundial |  |  | — |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| Agent | Agente |  | da Ascension Network | — | — |
+| Arctic Route Union | União da Rota Ártica | fem. |  | — | União da Rota do Ártico |
+| Ascendant | Ascendente |  | com maiúscula; plural Ascendentes | — | ascendentes |
+| Ascension Network | Rede de Ascensão | fem. |  | — | dos Rede de Ascensão |
+| Cerberus | (manter) | masc. | esquadrão | — | — |
+| Church of Machina | Igreja de Machina |  |  | — | — |
+| Command Bureau | Gabinete de Comando | masc. |  | — | Bureau de Comando, Departamento de Comando |
+| Control Court | Tribunal de Controle |  |  | — | — |
+| Dark Aries | (manter) | fem. | esquadrão | — | Áries Sombrio |
+| Engineering Force | Força de Engenharia |  |  | — | — |
+| Forsaken | Abandonados |  |  | — | Renegados |
+| Gray Raven | (manter) | fem. | esquadrão: "a Gray Raven", "o esquadrão Gray Raven" | — | — |
+| Hetero-Hive Mother | Mãe da Heterocolmeia | fem. |  | — | Hetero-Colmeia |
+| Mechanoid | Mecanoide | masc. | sem acento (Acordo Ortográfico) | — | Mecanóide, Mecanóides |
+| Nozzle | (manter) | masc. | inimigo; nome próprio | — | Bocal |
+| Parliament | Parlamento |  |  | — | — |
+| Purifying Force | Força Purificadora |  |  | — | Força de Purificação |
+| Scavenger | Catador |  | plural Catadores | pessoa que vive de catar nas ruínas; "scavenger hunt" = caça ao tesouro | carniceiros, caxugas |
+| Science Council | Conselho Científico |  |  | — | Conselho de Ciência(s) |
+| squad | esquadrão |  |  | — | equipe (aceitável em fala informal) |
+| Strike Hawk | (manter) | fem. | esquadrão | — | — |
+| Support Force | Força de Apoio |  |  | — | — |
+| Task Force | Força-Tarefa |  |  | — | — |
+| Transcendant | Transcendente |  |  | — | transcendente |
+| WGAA | (manter) |  |  | — | — |
+| World Government | Governo Mundial |  |  | — | — |
 
 **Lugares e naves**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| Babylonia | (manter) | fem. | estação orbital: "a Babylonia" | — |
-| Clean Zone | Zona Limpa |  |  | zona limpa |
-| Conservation Area | Área de Conservação |  |  | — |
-| Dead Zone | Zona Morta |  |  | zona limpa |
-| Hetero-Tower | Torre Hetero |  |  | — |
-| Hetero-Zone | Zona Hetero |  |  | — |
-| Inver-Hetero Tower | Torre Inver-Hetero |  |  | — |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| Babylonia | (manter) | fem. | estação orbital: "a Babylonia" | — | — |
+| Clean Zone | Zona Limpa |  |  | — | zona limpa |
+| Conservation Area | Área de Conservação |  |  | — | — |
+| Dead Zone | Zona Morta |  |  | — | zona limpa |
+| Hetero-Tower | Torre Hetero |  |  | — | — |
+| Hetero-Zone | Zona Hetero |  |  | — | — |
+| Inver-Hetero Tower | Torre Inver-Hetero |  |  | — | — |
 
 **Conceitos do mundo**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| Co-Bot | (manter) |  |  | — |
-| Construct | Constructo | masc. |  | Construct, Constructs |
-| Corrupted | Corrompidos |  |  | — |
-| Deep M.I.N.D. | M.I.N.D. Profunda |  |  | — |
-| EMP | PEM |  |  | — |
-| frame | (manter) | masc. | corpo do Construct | quadro, moldura, chassi |
-| Golden Age | Era de Ouro | fem. |  | do Era de Ouro, dos Era de Ouro |
-| Gravity core | núcleo gravitacional |  |  | — |
-| Hetero-Creature | Heterocriatura |  |  | criatura Hetero, Criaturas Hetero |
-| Hetero-Humanoid | Hetero-Humanoide |  |  | — |
-| Hetero-Sapiens | (manter) |  |  | — |
-| Inver-Device | Dispositivo Inver |  |  | dispositivos de Inver, Dispositivo Inver (minúsculas) |
-| Iso-Device | Dispositivo Iso |  | grafia antiga | — |
-| link chamber | câmara de conexão |  |  | — |
-| M.I.N.D. | (manter) | fem. |  | o M.I.N.D. |
-| M.I.N.D. deviation | desvio de M.I.N.D. |  |  | M.I.N.D. de desvios |
-| M.I.N.D. link | conexão de M.I.N.D. |  | também "M.I.N.D. connection" | — |
-| Mind Beacon | Farol Mental |  |  | Beacon Mente, MÍNIMAS BEM-VINDO |
-| Omega File | Arquivo Ômega |  |  | — |
-| Omega Weapon | Arma Ômega |  |  | — |
-| Omniframe | (manter) |  |  | — |
-| Phantom Tracer | (manter) |  |  | — |
-| Polyphage | Polífago |  |  | — |
-| Punishing Virus | Vírus Punishing |  | singular | os Vírus Punishing, aos Vírus Punishing |
-| Red Tide | Maré Vermelha |  |  | Maré Corrupta ou Vermelha |
-| Sagemachina | (manter) |  |  | Sátima |
-| Spear of F.O.S. | Lança da F.O.S. |  |  | — |
-| Tabula Akasha | (manter) | fem. |  | Tábua Akasha |
-| Uniframe | (manter) |  |  | — |
-| zero-point reactor | reator de ponto zero |  |  | — |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| Co-Bot | (manter) |  |  | — | — |
+| Construct | Constructo | masc. |  | só o substantivo; o verbo "to construct" = construir | Construct, Constructs |
+| Corrupted | Corrompidos |  |  | — | — |
+| Deep M.I.N.D. | M.I.N.D. Profunda |  |  | — | — |
+| EMP | PEM |  |  | — | — |
+| frame | (manter) | masc. | corpo do Construct | só o corpo do Constructo; quadro de animação ("dodge frames") = quadro; de foto = moldura; "time frame" = período; corpo humano ("thin frame") = corpo | quadro, moldura, chassi |
+| Golden Age | Era de Ouro | fem. |  | — | do Era de Ouro, dos Era de Ouro |
+| Gravity core | núcleo gravitacional |  |  | — | — |
+| Hetero-Creature | Heterocriatura |  |  | — | criatura Hetero, Criaturas Hetero |
+| Hetero-Humanoid | Hetero-Humanoide |  |  | — | — |
+| Hetero-Sapiens | (manter) |  |  | — | — |
+| Inver-Device | Dispositivo Inver |  |  | — | dispositivos de Inver, Dispositivo Inver (minúsculas) |
+| Iso-Device | Dispositivo Iso |  | grafia antiga | — | — |
+| link chamber | câmara de conexão |  |  | — | — |
+| M.I.N.D. | (manter) | fem. |  | — | o M.I.N.D. |
+| M.I.N.D. deviation | desvio de M.I.N.D. |  |  | — | M.I.N.D. de desvios |
+| M.I.N.D. link | conexão de M.I.N.D. |  | também "M.I.N.D. connection" | — | — |
+| Mind Beacon | Farol Mental |  |  | — | Beacon Mente, MÍNIMAS BEM-VINDO |
+| Omega File | Arquivo Ômega |  |  | — | — |
+| Omega Weapon | Arma Ômega |  |  | — | — |
+| Omniframe | (manter) |  |  | — | — |
+| Phantom Tracer | (manter) |  |  | — | — |
+| Pinion | Asa | fem. | nome poético, no Revestimento "Asa Estígia" (Stygian Pinion) | asa ou pena de ave; a peça mecânica (engrenagem) = pinhão | Pinhão Estígio |
+| Polyphage | Polífago |  |  | — | — |
+| Punishing Virus | Vírus Punishing |  | singular | — | os Vírus Punishing, aos Vírus Punishing |
+| Red Tide | Maré Vermelha |  |  | — | Maré Corrupta ou Vermelha |
+| Sagemachina | (manter) |  |  | — | Sátima |
+| Spear of F.O.S. | Lança da F.O.S. |  |  | — | — |
+| Tabula Akasha | (manter) | fem. |  | — | Tábua Akasha |
+| Uniframe | (manter) |  |  | — | — |
+| zero-point reactor | reator de ponto zero |  |  | — | — |
 
 **Modos, menus e sistemas**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| Corrupted Tide | Maré Corrompida | fem. |  | Maré corrompida |
-| Phantom Pain Cage | Jaula da Dor Fantasma | fem. |  | — |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| Corrupted Tide | Maré Corrompida | fem. |  | — | Maré corrompida |
+| Phantom Pain Cage | Jaula da Dor Fantasma | fem. |  | — | — |
 
 **Combate e efeitos**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| 3-Ping | (manter) | masc. | jogada com 3 orbes iguais (também 1-Ping e 2-Ping); o verbo "to ping" = ativar (seção 12) | pingar, pingado, pingados |
-| Berserk | Fúria | fem. | "Modo Fúria", "Forma Fúria"; não vale para "Berserker" (nome) | Modo Berserk, Forma Berserk |
-| Core Passive | Núcleo Passivo | masc. |  | Passiva Central |
-| Dodge Gauge | Barra de Esquiva | fem. |  | Medidor de Esquiva |
-| Finishing Move | Golpe Final | masc. |  | Movimento de Finalização |
-| Hypermatrix | Hipermatriz | fem. |  | Hipermatrix |
-| Matrix | Matriz | fem. | plural: Matrizes | Matrix |
-| Ping Skill | Habilidade de Ping | fem. |  | — |
-| Signal Orb | Orbe de Sinal |  |  | — |
-| Signature Energy | Energia de Assinatura | fem. |  | — |
-| Signature Move | Golpe de Assinatura | masc. | ataque supremo, gasta Energia de Assinatura; "Signature" sozinho = Assinatura | Movimento de Assinatura, Movimentos de Assinatura |
-| Super Armor | Super Armadura | fem. |  | Superarmadura |
-| Teleport | Teletransporte | masc. | o verbo continua "teleportar-se" | Teleporte |
-| Ultima Slash | Corte Ultima | masc. |  | Corte Supremo |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| 3-Ping | (manter) | masc. | jogada com 3 orbes iguais (também 1-Ping e 2-Ping) | nome da jogada; o verbo "to ping" sobre o orbe = ativar (seção 12) | pingar, pingado, pingados |
+| Berserk | Fúria | fem. | "Modo Fúria", "Forma Fúria" | estado de combate; não vale para "Berserker" (nome); em nome de arma ou inimigo = Furioso(a) ("Fusão Furiosa") | Modo Berserk, Forma Berserk |
+| Core Passive | Núcleo Passivo | masc. |  | — | Passiva Central |
+| Dodge Gauge | Barra de Esquiva | fem. |  | — | Medidor de Esquiva |
+| Finishing Move | Golpe Final | masc. |  | — | Movimento de Finalização |
+| Hypermatrix | Hipermatriz | fem. |  | — | Hipermatrix |
+| Matrix | Matriz | fem. | plural: Matrizes | — | Matrix |
+| Ping Skill | Habilidade de Ping | fem. |  | — | — |
+| Signal Orb | Orbe de Sinal |  |  | — | — |
+| Signature Energy | Energia de Assinatura | fem. |  | — | — |
+| Signature Move | Golpe de Assinatura | masc. | ataque supremo, gasta Energia de Assinatura | "Signature" sozinho ou em rótulo ("Signature - X") = Assinatura | Movimento de Assinatura, Movimentos de Assinatura |
+| Super Armor | Super Armadura | fem. |  | — | Superarmadura |
+| Teleport | Teletransporte | masc. |  | substantivo; o verbo = teleportar-se | Teleporte |
+| Ultima Slash | Corte Ultima | masc. |  | — | Corte Supremo |
 
 **Cartas e classes**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| Amplifier | Amplificador | masc. | classe de personagem | — |
-| Annihilator | Aniquilador | masc. | classe de personagem | — |
-| Attacker | Atacante | masc. | classe de personagem | — |
-| Breaker | Rompedor | masc. | classe de personagem; não vale para nomes próprios (Heaven Breaker, Helm Breaker) | Disjuntor, Omniframes Quebradores |
-| Observer | Observador | masc. | classe de personagem | — |
-| Overlinker | Interligador | masc. | classe de personagem | Overlinker, Overlinkers |
-| Support | Suporte | masc. | classe de personagem | — |
-| Tank | Tanque | masc. | classe de personagem | — |
-| Vanguard | Vanguarda | fem. | classe de personagem | — |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| Amplifier | Amplificador | masc. | classe de personagem | — | — |
+| Annihilator | Aniquilador | masc. | classe de personagem | — | — |
+| Attacker | Atacante | masc. | classe de personagem | — | — |
+| Breaker | Rompedor | masc. | classe de personagem | só a classe; em nome próprio, traduza pelo sentido ("Heaven Breaker" = Quebra-Céus) | Disjuntor, Omniframes Quebradores |
+| Observer | Observador | masc. | classe de personagem | — | — |
+| Overlinker | Interligador | masc. | classe de personagem | — | Overlinker, Overlinkers |
+| Support | Suporte | masc. | classe de personagem | só a classe; ajuda ou reforço em geral = apoio ("Força de Apoio", "Reforços de Apoio") | — |
+| Tank | Tanque | masc. | classe de personagem | só a classe; "Fish Tank" = aquário | — |
+| Vanguard | Vanguarda | fem. | classe de personagem | só a classe; a tropa que vai à frente = vanguarda, em minúscula | — |
 
 **Atributos**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| CRIT Rate | Taxa CRIT | fem. |  | Taxa de CRIT |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| CRIT Rate | Taxa CRIT | fem. |  | — | Taxa de CRIT |
 
 **Interface**
 
-| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
-|---|---|---|---|---|
-| Affection | Afinidade | fem. | o sistema de Afinidade; o sentimento, em diálogo, traduz-se pelo contexto | — |
-| Stamina | Vigor | masc. | também no Dormitório; "Resistência" fica para Resistance | — |
+| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
+|---|---|---|---|---|---|
+| Affection | Afinidade | fem. | o sistema de Afinidade | só o sistema; o sentimento, em diálogo = afeto, carinho | — |
+| Stamina | Vigor | masc. | também no Dormitório | atributo ou energia do personagem; "Resistência" fica para Resistance | — |
 <!-- glossario:fim -->
 
 ### 2.6. Regras próprias do PGR
@@ -612,6 +616,11 @@ Decisões de estilo e de termos tomadas pelo usuário. Os termos aprovados ficam
    artigo não libera adjetivo com gênero: a regra 2 da seção 1 continua valendo.
 8. **Nomes de Revestimentos** iguais aos de `personagens/fashion.json`, em todos os arquivos. Nomes de personagem ou
    de frame que aparecem nas mesmas listas (BLACK★ROCK SHOOTER, Daybreak) ficam em inglês.
+9. **Nomes fixos.** BLACK★ROCK SHOOTER (franquia) fica sempre em inglês; Heaven Breaker (chefe) é "Quebra-Céus";
+   Berserk Fusion (arma) é "Fusão Furiosa".
+10. **Contexto antes do glossário.** Uma palavra pode ter mais de um sentido ("Pinion" é asa, não a peça mecânica). O campo
+    `contexto` do glossário (coluna "Contexto") diz quando a tradução vale; leia a frase antes de aplicá-la.
+11. **"Signature - X"** (rótulo de habilidade) é "Assinatura - X"; o nome da habilidade fica como já estiver.
 
 
 ---

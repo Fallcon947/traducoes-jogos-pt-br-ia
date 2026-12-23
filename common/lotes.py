@@ -24,7 +24,8 @@ Uso (a partir da pasta do jogo, com o Python do projeto):
       e o importar copia o PT para as outras N-1 ocorrências (gravar o id de uma delas no _pt.json vale mais).
       Um EN só de pontuação ("...", "!?", "—") já sai com o PT igual ao EN e não é listado.
       Grava traducao/lotes/L0001.json (o lote). O tradutor grava traducao/lotes/L0001_pt.json = {id: PT}.
-  python extrator/lotes.py revisar <qtd> [prefixo] [--qa TIPO] [--busca REGEX] [--chaves k1,k2] [--sugerir]
+  python extrator/lotes.py revisar <qtd> [prefixo] [--qa TIPO] [--busca REGEX] [--chaves k1,k2] [--desde COMMIT]
+                                     [--sugerir | --regras ARQUIVO]
       lote de textos JÁ traduzidos, para corrigir: os sinalizados pelo último qa.py (--qa acento, --qa misto...),
       os que casam com a expressão (no EN ou no PT) ou as chaves dadas. Cada item mostra o EN e o PT atual
       ("  PT: ..."). O tradutor grava em L0001_pt.json só os ids que mudam; os outros ficam como estão. Um EN
@@ -33,6 +34,12 @@ Uso (a partir da pasta do jogo, com o Python do projeto):
       --sugerir (para --qa acento/acento?): troca os '?' pela palavra acentuada mais comum de textos/ e os '?'
       soltos por "à", "—" ou "é" conforme o contexto, e já grava no L0001_pt.json os textos resolvidos por
       inteiro; lista só os que faltam. Confira o L0001_pt.json antes de importar (ex.: "dá"/"dê").
+      --desde: só os textos cujo PT mudou desde o commit (ex.: origin/main, para corrigir só o que o branch traduziu).
+      --regras (troca de um termo do glossário em muitos textos): arquivo JSON com uma lista de
+      [regex do EN, regex do PT, substituição], aplicadas em ordem a cada PT cujo EN casa com a primeira ("" = todos;
+      grupos com \\1). O lote só leva os textos que mudam, já gravados no L0001_pt.json, e a saída mostra quantos
+      cada regra mudou, com exemplos. Confira, rode o qa.py --lote e importe. Grave o arquivo de regras em
+      traducao/lotes/ (fora do git) e apague-o no fim.
   python extrator/lotes.py importar L0001
       leva o PT do lote (memória + L0001_pt.json) para textos/, só onde o EN ainda confere, e apaga o lote.
       Recusa o lote inteiro se o L0001_pt.json não for UTF-8/JSON válido ou se algum PT vier corrompido
@@ -417,11 +424,50 @@ def ver(jogo, alvo='', estado='', busca='', limite=200):
     print(f'# {n} texto(s)')
 
 
-def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
+def ler_regras(caminho):
+    """Regras de troca: lista JSON de [regex do EN, regex do PT, substituição]. Encerra se alguma não servir."""
+    try:
+        with open(caminho, encoding='utf-8') as f:
+            brutas = json.load(f)
+        regras = [(re.compile(en), re.compile(pt), por) for en, pt, por in brutas]
+        for _, pt, por in regras:
+            re.compile(pt.pattern + '|').sub(por, '')   # confere os grupos citados na substituição
+    except (OSError, ValueError, TypeError, IndexError, re.error) as e:
+        sys.exit(f'--regras: {caminho} não serve ({e}). Formato: [["regex do EN", "regex do PT", "substituição"], ...]')
+    return regras
+
+
+def agrupar_regras(regras):
+    """[(regex do EN, índices das regras com ela)]: cada regex do EN é testada uma vez por texto, mesmo repetida."""
+    indices = collections.defaultdict(list)
+    for n, (rx_en, _, _) in enumerate(regras):
+        indices[rx_en].append(n)
+    return list(indices.items())
+
+
+def aplicar_regras(regras, grupos, en, pt):
+    """(PT com as trocas, índices das regras que mudaram algo). `grupos` vem de agrupar_regras."""
+    usadas = []
+    for n in sorted(n for rx_en, ns in grupos if rx_en.search(en or '') for n in ns):
+        _, rx_pt, por = regras[n]
+        novo_pt = rx_pt.sub(por, pt)
+        if novo_pt != pt:
+            pt = novo_pt
+            usadas.append(n)
+    return pt, usadas
+
+
+def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False, regras='', desde=''):
     """Lote de textos já traduzidos para correção (do último qa.json, de uma busca ou de chaves)."""
     lista = set(c.strip() for c in chaves.split(',') if c.strip())
-    if not (qa or busca or lista):
-        sys.exit('diga o que revisar: --qa TIPO, --busca REGEX ou --chaves k1,k2')
+    if not (qa or busca or lista or regras):
+        sys.exit('diga o que revisar: --qa TIPO, --busca REGEX, --chaves k1,k2 ou --regras ARQUIVO')
+    if sugerir and regras:
+        sys.exit('use --sugerir ou --regras, não os dois')
+    if desde and _git(jogo.RAIZ, 'rev-parse', '--verify', desde + '^{commit}') is None:
+        sys.exit(f'--desde: commit {desde} não encontrado')
+    trocas = ler_regras(regras) if regras else []
+    grupos = agrupar_regras(trocas)
     conferir_branch(jogo, 'revisar')
     problemas = {}
     if qa:
@@ -438,7 +484,8 @@ def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
             return
     rx = re.compile(busca, re.I) if busca else None
     ab = abertos(jogo)
-    itens = []
+    itens, pts, exemplos = [], {}, collections.defaultdict(list)
+    velho, arq_velho = {}, None
     for x in jogo.entradas(prefixo):
         i = jogo.id(x)
         if x['pt'] is None or i in ab:
@@ -449,6 +496,18 @@ def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
             continue
         if lista and x['chave'] not in lista:
             continue
+        if desde:
+            if x['arq'] != arq_velho:
+                velho, arq_velho = _antes_de(jogo, desde, x['arq']), x['arq']
+            if velho.get(i, (None, None))[1] == x['pt']:
+                continue
+        if trocas:
+            novo_pt, usadas = aplicar_regras(trocas, grupos, x['en'], x['pt'])
+            if novo_pt == x['pt']:
+                continue
+            pts[str(len(itens) + 1)] = novo_pt
+            for n in usadas:
+                exemplos[n].append((x['pt'], novo_pt))
         itens.append(dict(x, revisao=problemas.get(i, 'revisao')))
         if len(itens) >= qtd:
             break
@@ -458,6 +517,18 @@ def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False):
     nome = proximo_nome(jogo)
     lote = {str(i): x for i, x in enumerate(itens, 1)}
     resolvidos = {}
+    if trocas:
+        with open(os.path.join(jogo.LOTES, nome + '_pt.json'), 'w', encoding='utf-8', newline='\n') as f:
+            json.dump(pts, f, ensure_ascii=False, indent=1)
+        with open(os.path.join(jogo.LOTES, nome + '.json'), 'w', encoding='utf-8') as f:
+            json.dump(lote, f, ensure_ascii=False, indent=0)
+        print(f'# lote de revisão {nome}: {len(pts)} texto(s) já corrigidos no {nome}_pt.json (confira, rode o '
+              'qa.py --lote e importe)')
+        for n, (rx_en, rx_pt, por) in enumerate(trocas):
+            print(f'regra {n + 1}: {len(exemplos[n])} texto(s)  {rx_pt.pattern} → {por}')
+            for a, b in exemplos[n][:2]:
+                print(f'  - {linha(a)[:160]}\n  + {linha(b)[:160]}')
+        return
     if sugerir:
         vocab = I.vocabulario(x['pt'] for x in jogo.entradas())
         resolvidos = I.preencher_sugestoes(lote, vocab, os.path.join(jogo.LOTES, nome + '_pt.json'))
@@ -620,7 +691,7 @@ def main(jogo, extras=None, doc=None):
         ver(jogo, args[0] if args else '', opc.get('estado', ''), opc.get('busca', ''), int(opc.get('limite', 200)))
     elif cmd == 'revisar' and args:
         revisar(jogo, int(args[0]), args[1] if len(args) > 1 else '', opc.get('qa', ''), opc.get('busca', ''),
-                opc.get('chaves', ''), 'sugerir' in opc)
+                opc.get('chaves', ''), 'sugerir' in opc, opc.get('regras', ''), opc.get('desde', ''))
     elif cmd == 'formatar':
         formatar(jogo)
     else:

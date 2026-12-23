@@ -15,7 +15,7 @@
     "25": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["...Can't get you to stay away if we try.", "Não pode ficar longe se tentarmos."]},
     "26": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["You better help out if you're coming with me! Don't let me catch you slacking!", "É melhor você ajudar se vier comigo! Não me deixe te pegar relaxando!"]},
     "28": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Okey-dokey! Nanami will help—a lot!", "Certo! Nanami vai ajudar... muito!"]},
-    "34": {"_quem": "", "_tipo": "301", "Params[2]": ["A large wave of mechanoid guards appears through the mirage in the distance...", "Uma grande onda de guardas mecanóides aparece através da miragem à distância..."]},
+    "34": {"_quem": "", "_tipo": "301", "Params[2]": ["A large wave of mechanoid guards appears through the mirage in the distance...", "Uma grande onda de guardas mecanoides aparece através da miragem à distância..."]},
     "38": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Time to prove yourself...", "Hora de provar que você mesmo..."]},
     "39": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Let's go, Nanami!", "Vamos, Nanami!"]},
     "42": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["OH～YEAH!!!", "AH～SIM!!!"]}
@@ -144,7 +144,7 @@
     "18": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["...What?!", "...O quê?!"]},
     "21": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["You, me, every invader... Nat sees us all. When Nanami hacked into her network, I synced with her \"vision.\"", "Você, eu, todos os invasores... Nat nos vê. Quando Nanami invadiram a rede dela, eu sincronizei com a \"visão\"."]},
     "23": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["How about Roland? Did you see him?", "E Roland? Você o viu?"]},
-    "25": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Nat could see everyone but Roland... But Nanami also found the Gray Ravens and Commandant taken by Nat! Nanami wants to save Commandant!", "Nat podia ver todos, menos Roland... Mas Nanami também encontraram os corvos cinzentos e Comandante capturados por Nat! Nanami quer salvar Comandante!"]},
+    "25": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Nat could see everyone but Roland... But Nanami also found the Gray Ravens and Commandant taken by Nat! Nanami wants to save Commandant!", "Nat podia ver todos, menos Roland... Mas Nanami também encontraram os Gray Ravens e Comandante capturados por Nat! Nanami quer salvar Comandante!"]},
     "27": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["What the hell, Gray Raven?!", "Que diabos, Gray Raven?"]},
     "29": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["If their commandant has been taken, we'll have to rethink our whole operation... But our comms is not working, and Babylonia doesn't know yet...", "Se o comandante deles foi levado, teremos que repensar toda a nossa operação... Mas nossa comunicação não está funcionando, e Babylonia ainda não sabe..."]},
     "31": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Forget Roland! Saving Gray Raven is our priority! Rescuing Commandant is more important than everything else!", "Esqueça Roland! Salvar Gray Raven é nossa prioridade! Resgatar Comandante é mais importante que tudo!"]},
