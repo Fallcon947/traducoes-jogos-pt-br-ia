@@ -4714,7 +4714,7 @@
     "228": {"_tipo": "302", "Params[1]": ["I think so too.", "Eu também acho."]},
     "229": {"_tipo": "302", "Params[1]": ["But I don't think he's who we think he is. That person...", "Mas não acho que ele seja quem pensamos que é. Essa pessoa..."]},
     "230": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Yeah, that person sacrificed himself.", "Sim, essa pessoa se sacrificou."]},
-    "231": {"_tipo": "302", "Params[1]": ["How's Bianca?", "Como está o Bianca?"]},
+    "231": {"_tipo": "302", "Params[1]": ["How's Bianca?", "Como está a Bianca?"]},
     "233": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["She's in critical condition. She took a big hit trying to protect the others.", "Ela está em estado crítico. Ela levou um grande golpe tentando proteger os outros."]},
     "234": {"_quem": "", "_tipo": "301", "Params[2]": ["Lucia frowns.", "Lucia caretas."]},
     "235": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["That agent has yet to reveal his true strength. He just prefers to be defensive.", "Aquele agente ainda não revelou sua verdadeira força. Ele prefere ser defensivo."]},

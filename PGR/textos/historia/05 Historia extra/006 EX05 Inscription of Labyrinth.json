@@ -1179,7 +1179,7 @@
     "87": {"_quem": "", "_tipo": "301", "Params[2]": ["You begin to hear countless screams. Footsteps appear beside you, and you feel a force pushing you. Light, but resolute.", "Você começa a ouvir inúmeros gritos. Passos aparecem ao seu lado, e você sente uma força empurrando você. Leve, mas resoluta."]},
     "88": {"_quem": "", "_tipo": "301", "Params[2]": ["That... is Lucia.", "Isso... É Lucia."]},
     "89": {"_quem": "", "_tipo": "301", "Params[2]": ["You cannot help but start moving. The wind howls next to your face as fear and confusion are about to drown you.", "Não pode deixar de se mexer. O vento uiva ao seu lado, pois o medo e a confusão estão prestes a afogá-lo."]},
-    "90": {"_quem": "", "_tipo": "301", "Params[2]": ["You open your eyes to find yourself at the end of the colorful corridor. In your palm is a small hand as the young Lucia holds you.", "Você abre os olhos para se encontrar no final do corredor colorido. Na sua mão está uma mão pequena, enquanto o jovem Lucia te segura."]},
+    "90": {"_quem": "", "_tipo": "301", "Params[2]": ["You open your eyes to find yourself at the end of the colorful corridor. In your palm is a small hand as the young Lucia holds you.", "Você abre os olhos para se encontrar no final do corredor colorido. Na sua mão está uma mão pequena, enquanto a jovem Lucia te segura."]},
     "91": {"_quem": "???", "_tipo": "301", "Params[2]": ["Follow me—", "Siga-me—"]}
   },
   "assets/temp/bytes/client/movie/movies/moviezx02009ba.tab.bytes": {
@@ -1283,7 +1283,7 @@
     "22": {"_tipo": "302", "Params[1]": ["No...", "Não..."]},
     "23": {"_quem": "", "_tipo": "301", "Params[2]": ["You subconsciously cover your mouth, trying desperately not to scream.", "Você cobre sua boca inconscientemente, tentando desesperadamente não gritar."]},
     "24": {"_quem": "", "_tipo": "301", "Params[2]": ["After a few seconds, or maybe longer, the body shifts, followed by a painful moan.", "Depois de alguns segundos, ou talvez mais, o corpo muda, seguido de um lamento doloroso."]},
-    "25": {"_quem": "", "_tipo": "301", "Params[2]": ["The young Lucia crawls on the floor, her tiny arms supporting her body as she slowly climbs up.", "O jovem Lucia rasteja no chão, seus bracinhos sustentando seu corpo enquanto ela lentamente sobe."]},
+    "25": {"_quem": "", "_tipo": "301", "Params[2]": ["The young Lucia crawls on the floor, her tiny arms supporting her body as she slowly climbs up.", "A jovem Lucia rasteja no chão, seus bracinhos sustentando seu corpo enquanto ela lentamente sobe."]},
     "26": {"_quem": "", "_tipo": "301", "Params[2]": ["Blood drips down her temple, dying her eyes, collars, and fingers red.", "Sangue escorre pela têmpora, morrendo seus olhos, colarinhos e dedos vermelhos."]},
     "28": {"_quem": "", "_tipo": "301", "Params[2]": ["Weakly you cry out, powerless to do anything.", "Você chora fracamente, impotente para fazer qualquer coisa."]},
     "29": {"_quem": "", "_tipo": "301", "Params[2]": ["But the horror is not over. A large shadow cast from the top of the stairs shrouds Lucia's body. She cannot even stand straight.", "Mas o horror não acabou. Uma grande sombra lançada do topo das escadas cobre Lucia de corpo. Ela não consegue nem ficar em pé."]},

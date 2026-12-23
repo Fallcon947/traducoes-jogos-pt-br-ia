@@ -371,7 +371,7 @@
     "40": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["Commandant! Are you feeling alright?!", "Comandante! Você está se sentindo bem?"]},
     "41": {"_tipo": "302", "Params[1]": ["I think I'm in a similar situation to yours.", "Acho que estou em uma situação parecida com a sua."]},
     "42": {"_quem": "", "_tipo": "301", "Params[2]": ["Despite the odd feelings, you still manage to function to a degree.", "Apesar dos sentimentos estranhos, você ainda consegue funcionar em um grau."]},
-    "43": {"_tipo": "302", "Params[1]": ["Where is Nanami?", "Onde está o Nanami?"]},
+    "43": {"_tipo": "302", "Params[1]": ["Where is Nanami?", "Onde está a Nanami?"]},
     "44": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["She was way ahead of us and disappeared with the \"bunny.\"", "Ela estava bem à nossa frente e desapareceu com o \"macho\"."]},
     "45": {"_tipo": "302", "Params[1]": ["It's dangerous if we just wander about here.", "É perigoso se andarmos por aqui."]},
     "47": {"_quem": "???", "_tipo": "301", "Params[2]": ["Dangerous? Hahaha! No, no, no—quite the opposite, in fact. The opposite!", "Perigoso? Hahaha! Não, não, não... bem o oposto, na verdade. O oposto!"]},

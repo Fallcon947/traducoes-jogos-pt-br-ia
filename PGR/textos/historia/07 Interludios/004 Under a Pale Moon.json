@@ -128,7 +128,7 @@
     "60": {"_quem": "Researcher", "_tipo": "301", "Params[1]": ["Researcher", "Pesquisador"], "Params[2]": ["Construct Model: BPN-08?Memory: Liv?Beginning modification.", "Constructo Modelo: BPN-08 Memória: Liv?"]},
     "63": {"_quem": "", "_tipo": "301", "Params[2]": ["Knock... knock... knock...", "Bata... Toc... Toc..."]},
     "65": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["A... soldier?", "Um... soldado?"]},
-    "67": {"_quem": "Soldier", "_tipo": "301", "Params[1]": ["Soldier", "Soldado"], "Params[2]": ["Hello, ma'am. Pardon me, but is this Liv's home?", "Olá, senhora. Desculpe, mas este é o Liv?"]},
+    "67": {"_quem": "Soldier", "_tipo": "301", "Params[1]": ["Soldier", "Soldado"], "Params[2]": ["Hello, ma'am. Pardon me, but is this Liv's home?", "Olá, senhora. Desculpe, mas esta é a Liv?"]},
     "69": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["...Yes, but... Dear, get over here...", "Sim, mas... Querida, venha aqui..."]},
     "72": {"_quem": "Father", "_tipo": "301", "Params[1]": ["Father", "Pai"], "Params[2]": ["What is it?", "O que é isso?"]},
     "73": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["I think it's about Liv...", "Acho que é cerca de Liv..."]},

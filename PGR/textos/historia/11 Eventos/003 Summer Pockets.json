@@ -257,7 +257,7 @@
   "assets/temp/bytes/client/movie/movies/movieyr01304eb.tab.bytes": {
     "_nome": "War on Beach",
     "3": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee, who has successfully protected the watermelon, comes over with it in his arms.", "Lee, que tem protegido com sucesso a melancia, vem com ela em seus braços."]},
-    "4": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee, hugging a watermelon and kicking up sand as he dashes through the beach, and the Nanami on his tail, raising her chainsaw like a psychopath—you cannot help but laugh at this absurd sight.", "Lee, abraçando uma melancia e levantando areia enquanto ele corre pela praia, e o Nanami em sua cauda, levantando sua motosserra como um psicopata - você não pode deixar de rir desta visão absurda."]},
+    "4": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee, hugging a watermelon and kicking up sand as he dashes through the beach, and the Nanami on his tail, raising her chainsaw like a psychopath—you cannot help but laugh at this absurd sight.", "Lee, abraçando uma melancia e levantando areia enquanto ele corre pela praia, e a Nanami em sua cauda, levantando sua motosserra como um psicopata - você não pode deixar de rir desta visão absurda."]},
     "6": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I never thought Lee would...", "Nunca pensei que Lee..."]},
     "7": {"_tipo": "302", "Params[1]": ["I thought he'd be against it.", "Achei que ele fosse contra."], "Params[3]": ["He's unexpectedly into it.", "Ele está inesperadamente envolvido nisso."]},
     "8": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Yep, but Lee right now looks like he's enjoying it.", "Sim, mas Lee parece que ele está gostando."]},

@@ -36,7 +36,7 @@
     "105": {"_tipo": "302", "Params[1]": ["Vera! Vera!", "Vera! Vera!"]},
     "109": {"_quem": "", "_tipo": "301", "Params[2]": ["The human lunges forward, pressing down on the wound in Vera's chest, but blood continues to surge out like a fountain.", "O humano se lança para frente, pressionando a ferida no peito de Vera, mas o sangue continua a surgir como uma fonte."]},
     "112": {"_quem": "", "_tipo": "301", "Params[2]": ["The heavy snowfall quickly blankets Vera's body like white mourning flowers, diluting her blood and freezing it into pink ice.", "A forte queda de neve rapidamente cobre o corpo de Vera como flores brancas de luto, diluindo seu sangue e congelando-o em gelo rosa."]},
-    "119": {"_quem": "Haynes", "_tipo": "301", "Params[2]": ["She said this would be the bad ending, the story that belongs to <b>this Vera</b>.", "Ela disse que este seria o final ruim, a história que pertence a <b>este Vera</b>."]},
+    "119": {"_quem": "Haynes", "_tipo": "301", "Params[2]": ["She said this would be the bad ending, the story that belongs to <b>this Vera</b>.", "Ela disse que este seria o final ruim, a história que pertence a <b>esta Vera</b>."]},
     "126": {"_tipo": "302", "Params[1]": ["No... No! You can't just...", "Não... Não! Você não pode simplesmente..."]},
     "133": {"_quem": "Haynes", "_tipo": "301", "Params[2]": ["Ah... You're right. In the bad ending, she doesn't actually meet her end here, like this:", "Ah... Você está certo. No final ruim, ela não encontra seu fim aqui, assim:"]},
     "140": {"_quem": "", "_tipo": "301", "Params[2]": ["Crash!", "Crash!"]},

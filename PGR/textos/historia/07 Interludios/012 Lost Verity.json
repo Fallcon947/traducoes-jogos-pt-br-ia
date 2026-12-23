@@ -175,7 +175,7 @@
     "27": {"_quem": "Citizen A", "_tipo": "301", "Params[1]": ["Citizen A", "Cidadão A"], "Params[2]": ["It's been way more peaceful ever since that witch left.", "Está muito mais calmo desde que aquela bruxa partiu."]},
     "29": {"_quem": "Citizen B", "_tipo": "301", "Params[1]": ["Citizen B", "Cidadão B"], "Params[2]": ["Father Leon is too merciful in my opinion. We should've had her executed there on the spot! Who knows what disasters she's bringing to people elsewhere now.", "Padre Leon é muito misericordioso na minha opinião. Devíamos tê-la executado lá no local! Quem sabe que desastres ela está trazendo para as pessoas em outro lugar agora."]},
     "31": {"_quem": "Citizen C", "_tipo": "301", "Params[1]": ["Citizen C", "Cidadão C"], "Params[2]": ["Hmph, she's lucky she got away. If she ever comes back, I'll kill her myself.", "Hmph, ela teve sorte de ter escapado. Se ela voltar, eu mesma a mato."]},
-    "33": {"_quem": "", "_tipo": "301", "Params[2]": ["A Bianca in rags creeps out from the shadows after the three angry citizens left.", "Um Bianca em trapos sai das sombras depois que os três cidadãos zangados partiram."]},
+    "33": {"_quem": "", "_tipo": "301", "Params[2]": ["A Bianca in rags creeps out from the shadows after the three angry citizens left.", "Uma Bianca em trapos sai das sombras depois que os três cidadãos zangados partiram."]},
     "37": {"_quem": "", "_tipo": "301", "Params[2]": ["She weakly staggers through the main street, but quickens her pace when she hears another conversation taking place nearby, dodging into an alley on the other side.", "Ela vaga pela rua principal, mas acelera o ritmo quando ouve outra conversa acontecendo por perto, esquivando-se para um beco do outro lado."]},
     "38": {"_quem": "", "_tipo": "301", "Params[2]": ["Bianca only let out her breath after confirming the people talking had passed by. Relaxing, she sits down on the ground, leaning on the wall.", "Bianca só deixaram o fôlego dela depois de confirmar que as pessoas que falavam haviam passado. Relaxando, ela se senta no chão, encostada na parede."]},
     "40": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Did I do... the right thing?", "Eu fiz... A coisa certa?"]},
@@ -375,7 +375,7 @@
   "assets/temp/bytes/client/movie/movies/moviejz10406bs.tab.bytes": {
     "_nome": "The Ending",
     "2": {"_quem": "", "_tipo": "301", "Params[2]": ["City 173, Daedalus - 04:44 AM", "Cidade 173, Daedalus - 04: 44 AM"]},
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["A Bianca covered in electricity finally arrives in front of Wen, leaving a trail of Daedalus member corpses behind her.", "Um Bianca coberto de eletricidade finalmente chega na frente de Wen, deixando um rastro de cadáveres de membros da Daedalus atrás dela."]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["A Bianca covered in electricity finally arrives in front of Wen, leaving a trail of Daedalus member corpses behind her.", "Uma Bianca coberta de eletricidade finalmente chega na frente de Wen, deixando um rastro de cadáveres de membros da Daedalus atrás dela."]},
     "6": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["It's over, Wen.", "Acabou, Wen."]},
     "9": {"_quem": "Wen", "_tipo": "301", "Params[2]": ["Do you remember when you first came to this office?", "Lembra-se quando veio a este escritório?"]},
     "11": {"_quem": "", "_tipo": "301", "Params[2]": ["Wen ignores Bianca and strolls over to the window with his cane in hand.", "Wen ignora Bianca e caminha até a janela com a bengala na mão."]},

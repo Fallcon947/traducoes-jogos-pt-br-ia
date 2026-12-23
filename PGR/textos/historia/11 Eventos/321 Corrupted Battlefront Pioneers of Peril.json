@@ -90,7 +90,7 @@
     "25": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Yes, I'm still outside...", "Sim, ainda estou lá fora..."]},
     "27": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I was adjusting my Levi-Gun's trailing mode to get through the narrow opening when the gate suddenly regained power and closed. I couldn't stop it in time.", "Eu estava ajustando o modo de fuga do meu Levi-Gun para passar pela abertura estreita quando o portão de repente recuperou a energia e fechou. Não pude parar a tempo."]},
     "28": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["After the gate shut, there was immediately a powerful signal interference inside the facility. I couldn't determine your exact location or contact you.", "Após o fechamento do portão, houve imediatamente uma interferência de sinal poderosa dentro da instalação. Não consegui determinar sua localização exata ou contatar você."]},
-    "29": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["What happened on your side? Where's Lucia?", "O que aconteceu do seu lado? Onde está o Lucia?"]},
+    "29": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["What happened on your side? Where's Lucia?", "O que aconteceu do seu lado? Onde está a Lucia?"]},
     "30": {"_tipo": "302", "Params[1]": ["(Explain the situation)", "(Explicar a situação)"]},
     "32": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I can't believe it...", "Não acredito..."]},
     "34": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Based on Liv's account, we were likely affected by the interference right as we entered the facility at the entrance itself.", "Baseado na conta de Liv, provavelmente fomos afetados pela interferência... ao entrarmos na própria entrada."]},

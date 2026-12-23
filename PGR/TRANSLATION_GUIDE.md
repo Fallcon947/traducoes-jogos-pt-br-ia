@@ -91,7 +91,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-129 termos (98 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+129 termos (129 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -106,39 +106,39 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
-| Alpha* | (manter) | fem. | irmã de Lucia | — | — |
-| Asimov* | (manter) | masc. | CTO de Babylonia | — | — |
-| Bianca* | (manter) | fem. | Purifying Force | — | — |
-| Camu* | (manter) | masc. | consciência agressiva dentro de Kamui | — | — |
-| Changyu* | (manter) | masc. | Akdilek | — | — |
-| Chrome* | (manter) | masc. | capitão da Strike Hawk | — | — |
+| Alpha | (manter) | fem. | irmã de Lucia | — | — |
+| Asimov | (manter) | masc. | CTO de Babylonia | — | — |
+| Bianca | (manter) | fem. | Força Purificadora | — | — |
+| Camu | (manter) | masc. | consciência agressiva dentro de Kamui | — | — |
+| Changyu | (manter) | masc. | Akdilek | — | — |
+| Chrome | (manter) | masc. | capitão da Strike Hawk | — | — |
 | Froggie | (manter) |  | sapo dos desenhos e pelúcias | — | Sapinho |
-| Gabriel* | (manter) | masc. | Ascendant arrogante | — | — |
-| Gestalt* | (manter) |  | IA central de Babylonia | — | — |
-| Hassen* | (manter) | masc. | presidente de Babylonia | — | — |
-| Huaxu* | (manter) | masc. | IA de Kowloong | — | — |
-| Ishmael* | (manter) | fem. | "o Misericordioso" (título no masculino; pronome "ela") | — | — |
-| Jamilah* | (manter) | fem. | Akdilek; negociante | — | — |
-| Kamui* | (manter) | masc. | Strike Hawk; animado (Camu é a consciência agressiva dentro dele) | — | — |
-| Karenina* | (manter) | fem. | Engineering Force | — | — |
-| Lamia* | (manter) | fem. | Ascendant manipuladora | — | — |
-| Lee* | (manter) | masc. | atirador e técnico da Gray Raven; sarcástico; irmão de Murray | — | — |
-| Liv* | (manter) | fem. | suporte e médica da Gray Raven; tímida e gentil | — | — |
-| Lucia* | (manter) | fem. | líder de campo da Gray Raven; calma, leal; irmã de Luna | — | — |
-| Luna* | (manter) | fem. | irmã de Lucia; Ascendant/Agent | — | — |
-| Murray* | (manter) | masc. | irmão de Lee | — | — |
-| Nanami* | (manter) | fem. | Construct alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa | — | — |
-| Nikola* | (manter) | masc. | comandante militar de Babylonia | — | — |
+| Gabriel | (manter) | masc. | Ascendente arrogante | — | — |
+| Gestalt | (manter) |  | IA central de Babylonia; o jogo a trata por "it"; "a Gestalt" | — | — |
+| Hassen | (manter) | masc. | presidente de Babylonia | — | — |
+| Huaxu | (manter) | fem. | IA de Kowloong; "a Huaxu" | — | — |
+| Ishmael | (manter) | fem. | "o Misericordioso" (título no masculino; pronome "ela") | — | — |
+| Jamilah | (manter) | fem. | Akdilek; negociante | — | — |
+| Kamui | (manter) | masc. | Strike Hawk; animado (Camu é a consciência agressiva dentro dele) | — | — |
+| Karenina | (manter) | fem. | Força de Engenharia | — | — |
+| Lamia | (manter) | fem. | Ascendente manipuladora | — | — |
+| Lee | (manter) | masc. | atirador e técnico da Gray Raven; sarcástico; irmão de Murray | — | — |
+| Liv | (manter) | fem. | suporte e médica da Gray Raven; tímida e gentil | — | — |
+| Lucia | (manter) | fem. | líder de campo da Gray Raven; calma, leal; irmã de Luna | — | — |
+| Luna | (manter) | fem. | irmã de Lucia; Ascendente e Agente | — | — |
+| Murray | (manter) | masc. | irmão de Lee | — | — |
+| Nanami | (manter) | fem. | Constructo alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa | — | — |
+| Nikola | (manter) | masc. | comandante militar de Babylonia | — | — |
 | No. 21 | (manter) | fem. |  | — | Nº 21 |
-| Noctis* | (manter) |  | Cerberus; brigão e orgulhoso (gênero a confirmar) | — | — |
-| Qu* | (manter) | fem. | Monarca de Kowloong ("Lady Qu") | — | — |
-| Roland* | (manter) | masc. | Ascendant teatral | — | — |
-| Sophia* | (manter) | fem. | Akdilek | — | — |
-| Teddy* | (manter) |  | vice-capitã da Engineering Force (gênero a confirmar) | — | — |
-| Vera* | (manter) | fem. | capitã do Cerberus; sarcástica | — | — |
-| Vonnegut* | (manter) | masc. | Agent | — | — |
-| Wanshi* | (manter) |  | Strike Hawk; preguiçoso e sonolento (gênero a confirmar) | — | — |
-| Watanabe* | (manter) | masc. | líder dos Forsaken | — | — |
+| Noctis | (manter) | masc. | Cerberus; brigão e orgulhoso | — | — |
+| Qu | (manter) | fem. | Monarca de Kowloong ("Lady Qu") | — | — |
+| Roland | (manter) | masc. | Ascendente teatral | — | — |
+| Sophia | (manter) | fem. | Akdilek | — | — |
+| Teddy | (manter) | fem. | vice-capitã da Força de Engenharia | — | — |
+| Vera | (manter) | fem. | capitã do Cerberus; sarcástica | — | — |
+| Vonnegut | (manter) | masc. | Agente | — | — |
+| Wanshi | (manter) | masc. | Strike Hawk; preguiçoso e sonolento | — | — |
+| Watanabe | (manter) | masc. | líder dos Abandonados | — | — |
 
 **Facções, organizações e espécies**
 
@@ -621,6 +621,8 @@ Decisões de estilo e de termos tomadas pelo usuário. Os termos aprovados ficam
 10. **Contexto antes do glossário.** Uma palavra pode ter mais de um sentido ("Pinion" é asa, não a peça mecânica). O campo
     `contexto` do glossário (coluna "Contexto") diz quando a tradução vale; leia a frase antes de aplicá-la.
 11. **"Signature - X"** (rótulo de habilidade) é "Assinatura - X"; o nome da habilidade fica como já estiver.
+12. **Gênero dos personagens.** Vale o da coluna "Gênero" do glossário, também em artigos e adjetivos ("a pequena Luna",
+    "onde está o Wanshi"). Huaxu é "a Huaxu". Gestalt não tem gênero no inglês ("it"); em português, use "a Gestalt".
 
 
 ---
