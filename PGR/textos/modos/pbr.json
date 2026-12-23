@@ -280,7 +280,7 @@
     "77": {"StatsName": ["Combo Duration", "Duração do combo"]},
     "78": {"StatsName": ["Knockback", "Repulsão"]},
     "49": {"StatsName": ["Lifesteal Efficiency", "Eficiência de roubo de vida"]},
-    "20": {"StatsName": ["Dodge Gauge Limit", "Limite do medidor de esquiva"]},
+    "20": {"StatsName": ["Dodge Gauge Limit", "Limite da Barra de Esquiva"]},
     "3": {"StatsName": ["Speed", "Velocidade"]},
     "1": {"StatsName": ["Max HP", "Máx. PV"]},
     "145": {"StatsName": ["Luck", "Sorte"]},

@@ -543,7 +543,7 @@
     "69": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["As before, you can confirm the receipt of the message by sending me a feedback.", "Como antes, você pode confirmar o recebimento da mensagem me enviando um retorno."]},
     "72": {"_quem": "Murray", "_tipo": "301", "Params[2]": ["Alright.", "Tudo bem."]},
     "73": {"_quem": "Murray", "_tipo": "301", "Params[2]": ["Then, let me be your mission support from now on.", "Então, deixe-me ser o apoio de vocês nesta missão daqui em diante."]},
-    "78": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Frame maintenance complete. Commandant, let's keep moving.", "Manutenção do frame concluída. Comandante, vamos continuar."]},
+    "78": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Frame maintenance complete. Commandant, let's keep moving.", "Manutenção do frame concluído. Comandante, vamos continuar."]},
     "79": {"_tipo": "302", "Params[1]": ["Let's go.", "Vamos."]},
     "82": {"_quem": "Lucia & Lee & Liv", "_tipo": "301", "Params[2]": ["Roger!", "Rogério!"]}
   },

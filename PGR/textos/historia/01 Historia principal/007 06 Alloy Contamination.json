@@ -345,7 +345,7 @@
     "8": {"_quem": "???", "_tipo": "301", "Params[2]": ["When he loses hold, his frame will become empowered by the virus and also begin attacking humans.", "Quando ele perder a força, seu frame será fortalecido pelo vírus e também começará a atacar humanos."]},
     "9": {"_quem": "???", "_tipo": "301", "Params[2]": ["If that's so, do you need my help, Bianca?", "Se for assim, precisa da minha ajuda, Bianca?"]},
     "10": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["No, Karenina. As external aid from the Engineering Force, your mission is to ensure the complete destruction of the Punishing Virus factory.", "Não, Karenina. Como ajuda externa da Força de Engenharia, sua missão é garantir a destruição completa da fábrica Vírus Punishing."]},
-    "11": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Only your secondary mission is to help us retrieve any corrupted frames.", "Só sua missão secundária é nos ajudar a recuperar qualquer armação corrompida."]},
+    "11": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Only your secondary mission is to help us retrieve any corrupted frames.", "Só sua missão secundária é nos ajudar a recuperar qualquer frame corrompido."]},
     "12": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["But, it seems like someone's impeding your work now.", "Mas parece que alguém está impedindo seu trabalho agora."]},
     "15": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Kamui... Can you walk?", "Kamui... Consegue andar?"]},
     "16": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'll make you an opening.", "Vou fazer uma abertura."]}

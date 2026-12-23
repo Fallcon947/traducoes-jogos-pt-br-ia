@@ -22,7 +22,7 @@
     "58": {"_quem": "Bonnie", "_tipo": "301", "Params[2]": ["Toby, if you're free, come lend a hand and give your commandant some peace.", "Toby, se estiver livre, venha ajudar e dar paz ao seu comandante."]},
     "60": {"_quem": "Toby", "_tipo": "301", "Params[2]": ["On it, on it—", "- Estou a tratar disso."]},
     "64": {"_quem": "Toby", "_tipo": "301", "Params[2]": ["I gotta go help them out with the Sacred Prayer Ritual. I'll leave the meds the Holy Maiden left for you here. Don't forget to take it.", "Tenho que ajudá-los com o ritual de oração sagrada. Vou deixar os remédios que a Santa Dama deixou para você aqui. Não esqueça de pegar."]},
-    "65": {"_tipo": "302", "Params[1]": ["Where's Bianca?", "Onde está o Bianca?"]},
+    "65": {"_tipo": "302", "Params[1]": ["Where's Bianca?", "Onde está a Bianca?"]},
     "66": {"_quem": "Toby", "_tipo": "301", "Params[2]": ["The Holy Maiden went out before the morning prayer as usual.", "A Santa Dama saiu antes da oração da manhã, como de costume."]},
     "67": {"_quem": "Toby", "_tipo": "301", "Params[2]": ["You going again today? It's been days... Doubt she'll hear a word you say this time either...", "Vai de novo hoje? Já faz dias... Duvido que ela ouça uma palavra que você diz desta vez."]},
     "68": {"_tipo": "302", "Params[1]": ["\"Father, you're back?\" Before leaving the church, you hear Bonnie's surprised voice in the distance.", "\"Pai, você voltou?\" Antes de sair da igreja, você ouve a voz surpresa de Bonnie à distância."]},

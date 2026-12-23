@@ -23,7 +23,7 @@
     "26": {"_quem": "Forsaken", "_tipo": "301", "Params[1]": ["Forsaken", "Abandonado"], "Params[2]": ["Sorry, sir! I misunderstood your intent...", "Desculpe, senhor! Eu não entendi sua intenção..."]},
     "28": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["I told you before. No pandering on the battlefield.", "Eu já te disse antes. Nada de paquerar no campo de batalha."]},
     "30": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Take this opportunity to prepare your rations, especially water!", "Aproveitem esta oportunidade para preparar suas rações, especialmente água!"]},
-    "31": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["All those who're locked inside are the human members of the Forsaken. They're likely all dehydrated at this point.", "Todos os que estão presos lá dentro são os membros humanos do Abandonado. Provavelmente estão todos desidratados neste momento."]}
+    "31": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["All those who're locked inside are the human members of the Forsaken. They're likely all dehydrated at this point.", "Todos os que estão presos lá dentro são os membros humanos dos Abandonados. Provavelmente estão todos desidratados neste momento."]}
   },
   "assets/temp/bytes/client/movie/movies/moviets00116ba.tab.bytes": {
     "_nome": "Risk Transfer",
@@ -70,7 +70,7 @@
     "23": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Listen, this stops now. I've got better things to do than chase the Purifying Force.", "Ouça, isso acaba agora. Tenho coisas melhores para fazer do que perseguir a Força Purificadora."]},
     "24": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["If you care about your team, then let them know—let all of Nikola's minions know...", "Se você se importa com a sua equipe, então deixe-os saber  Nikola Os servos sabem..."]},
     "26": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Don't get in my way.", "Não fique no meu caminho."]},
-    "27": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Or the Forsaken will show no mercy.", "Ou o Abandonado não mostrará misericórdia."]},
+    "27": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Or the Forsaken will show no mercy.", "Ou os Abandonados não mostrarão misericórdia."]},
     "30": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Looks like you still won't tell me what you're really up to...", "Parece que ainda não me diz o que está tramando..."]},
     "31": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Then there's only one option... to do this the Purifying Force way.", "Então só há uma opção... para fazer isso a Força Purificadora."]}
   },
@@ -102,7 +102,7 @@
     "8": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["This...", "Este..."]},
     "10": {"_quem": "", "_tipo": "301", "Params[2]": ["Inside the shell of the guard is a Forsaken pendant, the string that holds it already snapped.", "Dentro da concha do guarda está um pingente Abandonados, a corda que a segura já quebrou."]},
     "12": {"_quem": "??", "_tipo": "301", "Params[2]": ["Your technique is impressive...", "Sua técnica é impressionante..."]},
-    "15": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["(Stares at the mechanoid head calmly) ...", "(Começa na cabeça mecanóide calmamente)..."]},
+    "15": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["(Stares at the mechanoid head calmly) ...", "(Começa na cabeça mecanoide calmamente)..."]},
     "17": {"_quem": "??", "_tipo": "301", "Params[2]": ["...Few have entered this place by only taking down a dozen of my guards.", "...Poucos entraram neste lugar, derrubando apenas uma dúzia de meus guardas."]},
     "19": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["What... are you?", "O que... Você está?"]},
     "21": {"_quem": "??", "_tipo": "301", "Params[2]": ["Relax. I am only here because you got me curious.", "Relaxe. Só estou aqui porque você me deixou curioso."]},
@@ -112,7 +112,7 @@
     "27": {"_quem": "??", "_tipo": "301", "Params[2]": ["And you might not be finding what you are looking for. Am I right?", "E você pode não estar encontrando o que está procurando. Estou certo?"]},
     "28": {"_quem": "??", "_tipo": "301", "Params[2]": ["Your chances too low. Your clues too few.", "Suas chances são muito baixas. Suas pistas são muito poucas."]},
     "32": {"_quem": "??", "_tipo": "301", "Params[2]": ["Oh, by the way—please continue this assassination technique of yours. I must take a closer look at it once I am done with what I am doing. It may... come in handy.", "A propósito, por favor, continue com essa sua técnica de assassinato. Tenho que dar uma olhada mais de perto assim que terminar o que estou fazendo. Pode... Venha a calhar."]},
-    "34": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe stares at the mechanoid head for a while before realizing that whoever has been talking is long gone.", "Watanabe olha para a cabeça mecanóide por um tempo antes de perceber que quem quer que tenha falado já se foi há muito tempo."]},
+    "34": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe stares at the mechanoid head for a while before realizing that whoever has been talking is long gone.", "Watanabe olha para a cabeça mecanoide por um tempo antes de perceber que quem quer que tenha falado já se foi há muito tempo."]},
     "36": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["What the hell... What kind of trick is that...", "Que diabos... Que tipo de truque é esse..."]},
     "38": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["(Clutches the pendant) Whatever. I'm running out of time...", "Tanto faz. Estou ficando sem tempo..."]}
   },
@@ -123,7 +123,7 @@
     "7": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["You want to see Liv, right? Here... I will show you the image.", "Você quer ver Liv, certo? Aqui... Vou mostrar-lhe a imagem."]},
     "8": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["Liv is in the northeastern part of the desert, a temporary base of your Joint Task Force.", "Liv está na parte nordeste do deserto, uma base temporária da sua Força-Tarefa Conjunta."]},
     "9": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["As you can tell, my servants are lying deep underneath the sand, observing everything.", "Como pode ver, meus criados estão deitados debaixo da areia, observando tudo."]},
-    "10": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["The Joint Task Force, the Gray Ravens, the Goldfinches, the Purifying Force... I can see your every move.", "A Força-Tarefa Conjunta, os Corvos Cinzas, os Finches Dourados, a Força Purificadora... Posso ver cada movimento seu."]},
+    "10": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["The Joint Task Force, the Gray Ravens, the Goldfinches, the Purifying Force... I can see your every move.", "A Força-Tarefa Conjunta, os Gray Ravens, os Finches Dourados, a Força Purificadora... Posso ver cada movimento seu."]},
     "11": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["The moment you entered my domain, you have been under my watchful eyes.", "No momento em que entrou no meu domínio, você esteve sob meus olhos vigilantes."]},
     "13": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Liv is...", "Liv é..."]},
     "15": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["You are not yet worthy to speak in front of me.", "Você ainda não é digno de falar na minha frente."]},
@@ -167,7 +167,7 @@
     "20": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["There's no time to explain... Get our guys out of here!", "Não há tempo para explicar... Tire nossos homens daqui!"]},
     "21": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["We're not going to get any useful information out of them like this.", "Não vamos conseguir nenhuma informação útil deles assim."]},
     "24": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Let them go home. I'll help the Purifying Force take out the guards with the rest of the Forsaken.", "Deixe-os ir para casa. Ajudarei a Força Purificadora a derrubar os guardas com o resto dos Abandonados."]},
-    "25": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["If they remember anything while they're leaving, I swear on the Forsaken's honor, we won't hide it from the Purifying Force.", "Se lembrarem de algo enquanto vão embora, juro pela honra do Abandonado, não esconderemos da Força Purificadora."]},
+    "25": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["If they remember anything while they're leaving, I swear on the Forsaken's honor, we won't hide it from the Purifying Force.", "Se lembrarem de algo enquanto vão embora, juro pela honra dos Abandonados, não esconderemos da Força Purificadora."]},
     "28": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Let's hope so. You know how the Purifying Force works.", "Esperemos que sim. Você sabe como a Força Purificadora funciona."]},
     "29": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Forsakens! Get our people out now!", "Abandonados! Tire nosso pessoal daqui agora!"]}
   },
@@ -199,7 +199,7 @@
     "14": {"_quem": "Forsaken B", "_tipo": "301", "Params[1]": ["Forsaken B", "Abandonado B"], "Params[2]": ["If you go back on this, they might not help us later.", "Se voltar atrás, talvez não nos ajudem mais tarde."]},
     "15": {"_quem": "Forsaken A", "_tipo": "301", "Params[1]": ["Forsaken A", "Abandonado A"], "Params[2]": ["Sir!", "Senhor!"]},
     "19": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Stop wasting time!", "Pare de perder tempo!"]},
-    "20": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["When the Forsaken make a promise, we keep it.", "Quando o Abandonado prometer, nós o manteremos."]},
+    "20": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["When the Forsaken make a promise, we keep it.", "Quando os Abandonados prometem, nós o manteremos."]},
     "22": {"_quem": "Forsaken A", "_tipo": "301", "Params[1]": ["Forsaken A", "Abandonado A"], "Params[2]": ["...Mister!", "...Senhor!"]},
     "25": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["(Turns away and leaves) That's enough.", "(Vira as costas e vai embora) Já chega."]},
     "30": {"_quem": "Forsaken B", "_tipo": "301", "Params[1]": ["Forsaken B", "Abandonado B"], "Params[2]": ["Please, sir... at least take a few elite members with you, just to be safe.", "Por favor, senhor... Leve alguns membros de elite com você, só para garantir."]}
@@ -215,7 +215,7 @@
     "13": {"_quem": "Delirious Forsaken", "_tipo": "301", "Params[1]": ["Delirious Forsaken", "Abandonado Delirante"], "Params[2]": ["Won't do it again... w-won't do it again!", "Não vai fazer de novo... Não vai fazer de novo!"]},
     "15": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["I've removed the circular component in gold, which seems to be a piece of hardware-hacking device.", "Removi o componente circular em ouro, que parece ser um dispositivo de hardware."]},
     "16": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Combat logs of the Goldfinches also show that their hardware was hacked before their M.I.N.D.s were destroyed.", "Registros de combate dos Goldfinches também mostram que seu hardware foi hackeado antes de suas M.I.N.D.s foram destruídos."]},
-    "18": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["...Perhaps all these mechanoid guards are also the victims of the Golden Vortex like these humans.", "...talvez todos esses guardas mecanóides sejam também vítimas do Vortex Dourado como esses humanos."]},
+    "18": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["...Perhaps all these mechanoid guards are also the victims of the Golden Vortex like these humans.", "...talvez todos esses guardas mecanoides sejam também vítimas do Vortex Dourado como esses humanos."]},
     "19": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["I can't do nothing when they're all suffering here.", "Não posso fazer nada quando todos sofrem aqui."]}
   },
   "assets/temp/bytes/client/movie/movies/moviets00127ba.tab.bytes": {
@@ -233,7 +233,7 @@
     "24": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Take the others, but not him. He's the only one who can talk.", "Leve os outros, mas não ele. Ele é o único que pode falar."]},
     "25": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["I need to know exactly what happened here.", "Preciso saber exatamente o que aconteceu aqui."]},
     "26": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["People's lives are more important than intel. Give me him, and I'll give you everything I know.", "A vida das pessoas é mais importante que a informação. Dê-me ele, e eu lhe darei tudo o que sei."]},
-    "27": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["The Forsaken don't make promises to the Purifying Force.", "O Abandonado não faz promessas à Força Purificadora."]},
+    "27": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["The Forsaken don't make promises to the Purifying Force.", "Os Abandonados não fazem promessas à Força Purificadora."]},
     "29": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Go, or we fire.", "Vá, ou atiramos."]},
     "31": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Babylonia hasn't changed at all.", "Babylonia não mudou nada."]},
     "32": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["This is exactly why I can't stand you people.", "É exatamente por isso que não suporto vocês."]},
@@ -242,7 +242,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviets00128ba.tab.bytes": {
     "_nome": "Golden Antibody",
-    "4": {"_quem": "", "_tipo": "301", "Params[2]": ["The retriever has analyzed the skin tissues of the Forsaken and isolated two components.", "O Retriever analisou os tecidos da pele do Abandonado e isolou dois componentes."]},
+    "4": {"_quem": "", "_tipo": "301", "Params[2]": ["The retriever has analyzed the skin tissues of the Forsaken and isolated two components.", "O Retriever analisou os tecidos da pele dos Abandonados e isolou dois componentes."]},
     "5": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["That... that can't be!", "Isso... Não pode ser!"]},
     "7": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["There's the Punishing Virus... and the antigen...", "Há o Vírus Punishing... e o antígeno..."]},
     "8": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["From the residues of the two elements in him, he must have been injected with both the virus and the antigen during his time here for over three months.", "Pelos resíduos dos dois elementos nele, ele deve ter sido injetado com o vírus e o antígeno durante o tempo que esteve aqui por mais de três meses."]},

@@ -6,7 +6,7 @@
     "6": {"_quem": "Celica", "_tipo": "301", "Params[1]": ["Celica", "Celica"], "Params[2]": ["You're here, 【kuroname】.", "Você está aqui, 【kuroname】."]},
     "7": {"_tipo": "302", "Params[1]": ["What's the matter?", "O que houve?"]},
     "8": {"_quem": "Celica", "_tipo": "301", "Params[1]": ["Celica", "Celica"], "Params[2]": ["Here's what's going on...", "Eis o que está acontecendo..."]},
-    "10": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Hmm... Will the envoy from Akdilek become a new member of the Gray Ravens?", "Hmm... O enviado de Akdilek se tornará um novo membro dos Corvos Cinzentos?"]},
+    "10": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Hmm... Will the envoy from Akdilek become a new member of the Gray Ravens?", "Hmm... O enviado de Akdilek se tornará um novo membro dos Gray Ravens?"]},
     "13": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["I'm not sure for how long, but it appears so.", "Não sei por quanto tempo, mas parece que sim."]},
     "14": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["After all, it was a request from the Akdilek leader. It'd be impolite to refuse.", "Afinal, foi um pedido do líder Akdilek. Seria indelicado recusar."]},
     "17": {"_quem": "Celica", "_tipo": "301", "Params[1]": ["Celica", "Celica"], "Params[2]": ["Alright, I'll bring her in.", "Tudo bem, eu a trarei."]},

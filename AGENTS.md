@@ -87,7 +87,7 @@ Não crie outros `.md` de instruções (notas, instruções por tarefa, glossár
 **Glossário.** Todo jogo segue o mesmo padrão:
 
 - `glossario.json` é a fonte. A seção 2 do `TRANSLATION_GUIDE.md` é gerada dele por `lotes.py glossario` (o `estado` também roda), entre os marcadores `<!-- glossario:inicio ... -->` e `<!-- glossario:fim -->`; não edite a tabela à mão.
-- Cada termo tem os campos `termo`, `traducao`, `categoria`, `genero` (`m`, `f` ou `null`), `notas`, `variantes` (formas erradas já vistas no PT, que o QA aponta) e `status` (`aprovado` ou `proposta`). Opcionais: `traduzir: false` (fica em inglês) e `maiusculas: true` (casa só a grafia exata). As categorias e a validação estão em `common/glossario.py`.
+- Cada termo tem os campos `termo`, `traducao`, `categoria`, `genero` (`m`, `f` ou `null`), `notas`, `variantes` (formas erradas já vistas no PT, que o QA aponta) e `status` (`aprovado` ou `proposta`). Opcionais: `contexto` (quando a tradução muda com o sentido da palavra: em que caso vale e o que usar nos outros), `traduzir: false` (fica em inglês) e `maiusculas: true` (casa só a grafia exata). As categorias e a validação estão em `common/glossario.py`.
 - O glossário cobre: tratamento e títulos; todos os personagens com fala (nome, gênero para a concordância e quem são); facções, lugares e conceitos do mundo; modos e sistemas; combate e atributos; termos de interface que se repetem.
 - Termo novo entra como `proposta`; só o usuário o passa a `aprovado`, e a decisão vai para o guia.
 - O guia de cada jogo traz, além do glossário: regras gerais, cenário, personagens e vozes, interface, erros recorrentes, onde consultar contexto e o fluxo dos lotes.
@@ -219,6 +219,7 @@ Os comandos de cada jogo cobrem o trabalho de tradução. **Não crie scripts, l
 | Corrigir o que o QA sinalizou | `python extrator/qa.py` → `lotes.py revisar <qtd> --qa <tipo>` → grave só os ids que mudam no `_pt.json` → `qa.py --lote` → `importar` |
 | Corrigir acentos corrompidos | `lotes.py revisar <qtd> --qa acento --sugerir` (ou `--busca REGEX --sugerir`): a ferramenta já grava no `_pt.json` o que resolveu ("Puni??o" → "Punição", " ? " → "à", "—" ou "é"); confira, corrija à mão só o que ela listar e importe |
 | Corrigir textos já traduzidos por busca | `lotes.py revisar <qtd> [prefixo] --busca REGEX` (ou `--chaves k1,k2`) |
+| Trocar um termo em muitos textos | `lotes.py revisar <qtd> [prefixo] --regras traducao/lotes/regras.json [--desde origin/main]`: aplica uma lista de `[regex do EN, regex do PT, substituição]` e já grava no `_pt.json` só os textos que mudam (com `--desde`, só os que o branch traduziu); confira os exemplos de cada regra, rode `qa.py --lote` e importe. Cuide da concordância com regras próprias ("do Medidor" → "da Barra") |
 | Corrigir um texto só | edite a linha em `textos/` com a ferramenta de edição de arquivos (o EN nunca) e rode `qa.py` |
 | Consertar o formato de `textos/` | `python extrator/lotes.py formatar` |
 | Conferir o branch antes do PR | `python ../common/verificar_pr.py`: a mesma verificação que roda no PR (abaixo) |

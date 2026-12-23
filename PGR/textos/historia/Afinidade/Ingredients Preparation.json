@@ -28,7 +28,7 @@
     "89": {"_tipo": "302", "Params[1]": ["(Activate the terminal)", "(Ativar o terminal)"]},
     "91": {"_tipo": "304", "Params[0]": [">>>>>>>>Locating satellite signal...", ">>>>>>>> Localização do sinal de satélite..."]},
     "93": {"_tipo": "304", "Params[0]": [">>>>>>>>Locating failed.", ">>>>>>>> Falha na localização."]},
-    "95": {"_tipo": "304", "Params[0]": [">>>>>>>>Reassessing Punishing concentration...", ">>>>>>>> Reavaliando a concentração de punição..."]},
+    "95": {"_tipo": "304", "Params[0]": [">>>>>>>>Reassessing Punishing concentration...", ">>>>>>>> Reavaliando a concentração de Punishing..."]},
     "97": {"_tipo": "304", "Params[0]": [">>>>>>>>Detection result: Low viral intensity.", ">>>>>>>> Resultado da detecção: baixa intensidade viral."]},
     "98": {"_tipo": "302", "Params[1]": ["(Hold the terminal up high)", "(Mantenha o terminal alto)"], "Params[3]": ["(Restart the terminal)", "(Reiniciar o terminal)"]},
     "100": {"_quem": "", "_tipo": "301", "Params[2]": ["After a moment of waiting, nothing changes. The ripple-shaped pattern remains fixed at the origin point, displaying a glaring exclamation mark.", "Depois de um momento de espera, nada muda. O padrão em forma de ondulação permanece fixo no ponto de origem, mostrando um ponto de exclamação."]},

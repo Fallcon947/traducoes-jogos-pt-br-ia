@@ -1,7 +1,7 @@
 {
   "prefab:resource/matrix/097214d97d476e8a.uab": {
     "_nome": "assets/product/ui/prefab/uiguildbossdiff.prefab",
-    "-9014449356903106277": {"m_Text": ["Unlocks at Command Bureau Lv.4", "Desbloqueia no Command Bureau Lv.4"]},
+    "-9014449356903106277": {"m_Text": ["Unlocks at Command Bureau Lv.4", "Desbloqueia no Gabinete de Comando Lv.4"]},
     "-8544152289380059847": {"m_Text": ["Points This Turn:", "Pontos neste turno:"]},
     "-8378983105223194527": {"m_Text": ["Unlock Requirement: Clear EX1-01", "Requisito: Concluir EX1-01"]},
     "-7843378699696344551": {"m_Text": ["Affix Name", "Nome do afixo"]},

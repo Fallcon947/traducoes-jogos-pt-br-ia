@@ -39,8 +39,8 @@
   "assets/temp/bytes/client/movie/movies/moviezx00801ea.tab.bytes": {
     "_nome": "Dawn",
     "5": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Is it still intact?", "Ainda está intacto?"]},
-    "6": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["There's a large amount of serum inside, and a new frame.", "Há muito soro aqui dentro e uma estrutura nova."]},
-    "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It's a frame for Lucia!", "É uma estrutura para Lucia!"]},
+    "6": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["There's a large amount of serum inside, and a new frame.", "Há muito soro aqui dentro e um frame novo."]},
+    "7": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It's a frame for Lucia!", "É um frame para Lucia!"]},
     "9": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["How generous of HQ this time.", "O quartel-general foi generoso desta vez."]},
     "10": {"_tipo": "302", "Params[1]": ["Go on then, Lucia.", "Vá em frente, Lucia."]},
     "12": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I... Please excuse me for a moment.", "Eu... Com licença por um momento."]},
@@ -49,7 +49,7 @@
     "19": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Cough, I'd like to refrain from answering.", "Cof... Prefiro não responder."]},
     "24": {"_quem": "", "_tipo": "301", "Params[2]": ["One moment later.", "Um instante depois."]},
     "27": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Are the adjustments going well?", "Os ajustes estão indo bem?"]},
-    "29": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["It's a good frame.", "É uma boa estrutura."]},
+    "29": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["It's a good frame.", "É um bom frame."]},
     "31": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It fits you well, Lucia—", "Combina com você, Lucia..."]},
     "33": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Is that... so... It's just that the appearance is... a bit...", "É... mesmo...? Só acho que a aparência é... um pouco..."]},
     "34": {"_tipo": "302", "Params[1]": ["Change is good once in a while.", "Mudar faz bem de vez em quando."]},
@@ -58,7 +58,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviezx00802ba.tab.bytes": {
     "_nome": "Potential Unlocked",
-    "4": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["M.I.N.D. connection with the new frame is stable. No issues yet.", "A conexão da M.I.N.D. com a nova estrutura está estável. Nenhum problema por enquanto."]},
+    "4": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["M.I.N.D. connection with the new frame is stable. No issues yet.", "A conexão da M.I.N.D. com o novo frame está estável. Nenhum problema por enquanto."]},
     "5": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["This way.", "Por aqui."]},
     "6": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["The Corrupted on our path are increasing in numbers. Likely left behind by Roland to hinder us.", "Há cada vez mais Corrompidos no caminho. Roland provavelmente os deixou para nos atrasar."]},
     "7": {"_tipo": "302", "Params[1]": ["Avoid confrontation if possible.", "Evitem confrontos se possível."]},
@@ -118,7 +118,7 @@
     "15": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Looks like Roland really doesn't want us to reach Kamui before him.", "Parece que Roland realmente não quer que cheguemos a Kamui antes dele."]},
     "17": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["We can't let Kamui fall into the hands of the Ascendants.", "Não podemos deixar Kamui cair nas mãos dos Ascendentes."]},
     "18": {"_tipo": "302", "Params[1]": ["Defeat it and move on.", "Derrotem-no e avancem."]},
-    "21": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'll put this new frame HQ provided me with to good use.", "Vou aproveitar bem a nova estrutura que o quartel-general me deu."]},
+    "21": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'll put this new frame HQ provided me with to good use.", "Vou aproveitar bem o novo frame que o quartel-general me deu."]},
     "22": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Keep in mind the time, we have to finish this quickly.", "Lembrem-se do tempo. Precisamos terminar isso depressa."]},
     "24": {"_quem": "Roseblade", "_tipo": "301", "Params[2]": ["I will not let you stand in my master's path.", "Não permitirei que fiquem no caminho do meu mestre."]},
     "25": {"_quem": "Roseblade", "_tipo": "301", "Params[2]": ["I am Roseblade, and you shall not pass.", "Sou Roseblade, e vocês não passarão."]}

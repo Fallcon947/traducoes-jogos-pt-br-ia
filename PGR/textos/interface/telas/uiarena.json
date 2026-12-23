@@ -64,7 +64,7 @@
     "_nome": "assets/product/ui/prefab/uiarena/uiarenasettlement.prefab",
     "-6626874733434720017": {"m_Text": ["Leave Battle", "Sair da batalha"]},
     "-3955461495293797540": {"m_Text": ["Restart", "Reiniciar"]},
-    "-3367574577354822226": {"m_Text": ["Costs character Stamina and challenge attempts", "Custa resistência do personagem e tentativas de desafio"]},
+    "-3367574577354822226": {"m_Text": ["Costs character Stamina and challenge attempts", "Custa Vigor do personagem e tentativas de desafio"]},
     "-2324923202049018863": {"m_Text": ["Current Points", "Pontos Atuais"]},
     "-1961257350276191377": {"m_Text": ["Restart", "Reiniciar"]},
     "-376989007540839571": {"m_Text": ["Character Used", "Caractere usado"]},

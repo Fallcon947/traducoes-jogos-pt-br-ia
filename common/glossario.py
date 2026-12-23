@@ -15,12 +15,13 @@ Cada termo é um objeto com estes campos:
 | variantes | sim | formas erradas já vistas no PT; o QA acusa quando aparecem sem a forma certa |
 | status | sim | "aprovado" ou "proposta" (sugerida, aguardando o usuário) |
 | traduzir | não | false = fica em inglês (nomes próprios); o QA confere que o termo aparece igual no PT |
+| contexto | não | quando a tradução muda conforme o sentido da palavra: em que caso vale e o que usar nos outros |
 | maiusculas | não | true = só casa com a grafia exata (nomes que também são palavras comuns, como "Order") |
 
     g = carregar(caminho)            # lista de termos, com 'padrao' (regex) compilado
     compilar(g)                      # compila 'padrao' numa lista já carregada
     termos_em(texto_en, g)           # termos presentes no texto (para mostrar num lote)
-    formatar(termos)                 # linhas "EN = PT (masc.) [notas]"
+    formatar(termos)                 # linhas "EN = PT (masc.) [notas] [contexto: ...]"
     variantes_em(texto_pt, g)        # termos cujas variantes erradas aparecem no PT
     validar(g)                       # problemas de formato (lista de mensagens)
     atualizar_guia(guia, g)          # regrava a tabela da seção 2 do guia, entre GUIA_INICIO e GUIA_FIM
@@ -47,6 +48,8 @@ GUIA_FIM = '<!-- glossario:fim -->'
 PADRAO = '''### 2.1. Como usar
 
 - Cada termo tem uma só tradução. Use a coluna "PT-BR (usar)"; "(manter)" quer dizer que fica em inglês.
+- A coluna "Contexto" diz quando a tradução vale e o que usar nos outros sentidos da palavra. Leia a frase antes de
+  aplicar o termo: se o sentido for outro, siga o contexto, mesmo que o QA sinalize.
 - O lote mostra, na linha `#glossário`, os termos que aparecem nos textos dele.
 - O QA sinaliza o texto em que o termo do EN não aparece com a tradução padronizada (tipo `glossario`) e o texto
   que usa uma das formas da coluna "Variantes (corrigir)" (`glossario` no CZN, `variante` no PGR). Para corrigir:
@@ -73,6 +76,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | `notas` | sim | quem é ou o que é, plural, artigo, contexto; `""` se não houver |
 | `variantes` | sim | formas erradas já vistas no PT, que o QA aponta; `[]` se não houver |
 | `status` | sim | `"aprovado"` (decidido pelo usuário) ou `"proposta"` |
+| `contexto` | não | quando a tradução muda com o sentido da palavra: em que caso vale e o que usar nos outros |
 | `traduzir` | não | `false`: fica em inglês |
 | `maiusculas` | não | `true`: casa só com a grafia exata ("Order", "Heal") e não com a palavra comum |
 
@@ -132,6 +136,8 @@ def formatar(termos):
             s += f" ({'masc.' if x['genero'] == 'm' else 'fem.'})"
         if x.get('notas'):
             s += f" [{x['notas']}]"
+        if x.get('contexto'):
+            s += f" [contexto: {x['contexto']}]"
         if x.get('status') == 'proposta':
             s += ' {proposta}'
         out.append(s)
@@ -166,6 +172,8 @@ def validar(g):
             erros.append(f'{nome}: status deve ser "aprovado" ou "proposta"')
         if not isinstance(x.get('variantes', []), list):
             erros.append(f'{nome}: variantes deve ser uma lista')
+        if not isinstance(x.get('contexto', ''), str):
+            erros.append(f'{nome}: contexto deve ser um texto')
         if (nome.lower(), x.get('categoria')) in vistos:
             erros.append(f'{nome}: repetido na mesma categoria')
         vistos.add((nome.lower(), x.get('categoria')))
@@ -187,13 +195,14 @@ def tabela(g):
         termos = sorted((x for x in g if x.get('categoria') == cat), key=lambda x: x['termo'].lower())
         if not termos:
             continue
-        linhas += ['', f'**{titulo}**', '', '| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |',
-                   '|---|---|---|---|---|']
+        linhas += ['', f'**{titulo}**', '', '| Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |',
+                   '|---|---|---|---|---|---|']
         for x in termos:
             pt = '(manter)' if x.get('traduzir') is False or x['traducao'] == x['termo'] else x['traducao']
             marca = '*' if x.get('status') == 'proposta' else ''
             linhas.append(f"| {_celula(x['termo'])}{marca} | {_celula(pt)} | {gen.get(x.get('genero'), '')} | "
-                          f"{_celula(x.get('notas'))} | {_celula(', '.join(x.get('variantes') or [])) or '—'} |")
+                          f"{_celula(x.get('notas'))} | {_celula(x.get('contexto')) or '—'} | "
+                          f"{_celula(', '.join(x.get('variantes') or [])) or '—'} |")
     return linhas
 
 

@@ -112,7 +112,7 @@
     "222": {"_quem": "Helentine", "_tipo": "301", "Params[2]": ["Right.", "Certo."]},
     "224": {"_quem": "", "_tipo": "301", "Params[2]": ["Servants nearby begin clearing the table. Helentine glances at the clock on the wall.", "Os criados próximos começam a limpar a mesa. Helentine olha para o relógio na parede."]},
     "226": {"_quem": "Helentine", "_tipo": "301", "Params[2]": ["Look at the time. Sorry, but I need my afternoon rest. Would you like to get some sleep as well?", "Olhe para a hora. Desculpe, mas preciso descansar. Gostaria de dormir um pouco também?"]},
-    "227": {"_tipo": "302", "Params[1]": ["You're quite spontaneous generally...", "Você é muito espontâneo, geralmente..."], "Params[3]": ["(Could this be a complication of her M.I.N.D. issues?)", "(Isso poderia ser uma complicação de suas M.I.N.D. edições?)"]},
+    "227": {"_tipo": "302", "Params[1]": ["You're quite spontaneous generally...", "Você é muito espontâneo, geralmente..."], "Params[3]": ["(Could this be a complication of her M.I.N.D. issues?)", "(Isso poderia ser uma complicação dos problemas de sua M.I.N.D.?)"]},
     "228": {"_tipo": "302", "Params[1]": ["I'm surprised you're so strict about your sleep schedule.", "Estou surpreso que seja tão rigoroso sobre seu horário de sono."]},
     "229": {"_quem": "Helentine", "_tipo": "301", "Params[2]": ["I need to head back now, or I'll be late.", "Preciso voltar agora, ou vou me atrasar."]},
     "230": {"_tipo": "302", "Params[1]": ["Let me walk you back.", "Deixe-me acompanhá-lo de volta."]},

@@ -2,7 +2,7 @@
   "prefab:resource/matrix/a03af252d7841a03.uab": {
     "_nome": "assets/product/ui/prefab/uitheatre3quantummaster.prefab",
     "-8440333434686622817": {"m_Text": ["All members' Signaler Skill <color=#0fffe7><size=26>increases to +5</size></color>.", "A habilidade de sinalização de todos os membros <color=#0fffe7><size=26>aumenta para +5</size></color>."]},
-    "-7266332367780377320": {"m_Text": ["Frame Name", "Nome do quadro"]},
+    "-7266332367780377320": {"m_Text": ["Frame Name", "Nome do frame"]},
     "-7244181702019316092": {"m_Text": ["Not yet available", "Ainda não disponível"]},
     "-6314971471404212746": {"m_Text": ["Ending Description", "Descrição final"]},
     "-5315093398715326849": {"m_Text": ["Back", "Voltar"]},
