@@ -612,6 +612,9 @@ Decisões de estilo e de termos tomadas pelo usuário. Os termos aprovados ficam
    artigo não libera adjetivo com gênero: a regra 2 da seção 1 continua valendo.
 8. **Nomes de Revestimentos** iguais aos de `personagens/fashion.json`, em todos os arquivos. Nomes de personagem ou
    de frame que aparecem nas mesmas listas (BLACK★ROCK SHOOTER, Daybreak) ficam em inglês.
+9. **Nomes fixos.** BLACK★ROCK SHOOTER (franquia) fica sempre em inglês; Heaven Breaker (chefe) é "Quebra-Céus";
+   Berserk Fusion (arma) é "Fusão Furiosa".
+10. **"Signature - X"** (rótulo de habilidade) é "Assinatura - X"; o nome da habilidade fica como já estiver.
 
 
 ---

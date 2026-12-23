@@ -54,7 +54,7 @@
     "79": {"_quem": "", "_tipo": "301", "Params[2]": ["For some reason, your gaze is drawn to a girl-looking avatar.", "Por alguma razão, seu olhar é atraído por um avatar com aparência de menina."]},
     "80": {"_quem": "", "_tipo": "301", "Params[2]": ["The girl carries a black longsword and a cannon, with uneven twin tails adorning her hair. She casually drapes a coat over her shoulders, with a huge star symbol on the back.", "A garota carrega uma espada preta e um canhão, com caudas gêmeas irregulares adornando seu cabelo. Ela casualmente esconde um casaco sobre seus ombros, com um símbolo de estrela enorme nas costas."]},
     "81": {"_quem": "", "_tipo": "301", "Params[2]": ["While other avatars are simply labeled as \"Human 01\" or \"\"Construct 02\"\", hers stands out with the distinctive name of \"BLACK★ROCK SHOOTER\".", "Enquanto outros avatares são simplesmente rotulados como \"Humanos 01\" ou \"\" Constructo 02 \", o seu se destaca com o nome distintivo de \"BLACK★ROCK SHOOTER\"."]},
-    "82": {"_tipo": "302", "Params[1]": ["BLACK★ROCK SHOOTER...", "Shooter preto-rock..."]},
+    "82": {"_tipo": "302", "Params[1]": ["BLACK★ROCK SHOOTER...", "BLACK★ROCK SHOOTER..."]},
     "83": {"_quem": "", "_tipo": "301", "Params[2]": ["As you quietly murmur this peculiar name, it feels strangely familiar despite being utterly foreign.", "Enquanto você murmura silenciosamente esse nome peculiar, ele se sente estranhamente familiar apesar de ser totalmente estrangeiro."]},
     "89": {"_quem": "Leonie", "_tipo": "301", "Params[2]": ["Ah, you noticed it too?", "Você também notou?"]},
     "90": {"_tipo": "302", "Params[1]": ["What's with this avatar?", "O que há com esse avatar?"]},
@@ -282,7 +282,7 @@
     "60": {"_tipo": "302", "Params[1]": ["Where's Vanessa?", "Onde está o Vanessa?"]},
     "62": {"_quem": "Leonie", "_tipo": "301", "Params[2]": ["Seems like she got caught up with something at the Engineering Force, so she won't be around for the whole day.", "Parece que ela se envolveu com algo na Força de Engenharia, então ela não ficará por perto o dia todo."]},
     "64": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Don't underestimate Nanami's power, Commandant. I've completed all the hidden missions and unlocked all the special units. You might be strong, but remember, it's not just about the stats of the virtual avatar.", "Não subestime o poder de Nanami, Comandante. Eu completei todas as missões escondidas e desbloqueei todas as unidades especiais. Você pode ser forte, mas lembre-se, não é só sobre as estatísticas do avatar virtual."]},
-    "66": {"_quem": "Leonie", "_tipo": "301", "Params[2]": ["You say whatever you want, but I've poured my heart and soul into BLACK★ROCK SHOOTER. She won't go down that easily!", "Você diz o que quiser, mas eu derramei meu coração e alma em preto rock shooter. Ela não vai descer tão facilmente!"]},
+    "66": {"_quem": "Leonie", "_tipo": "301", "Params[2]": ["You say whatever you want, but I've poured my heart and soul into BLACK★ROCK SHOOTER. She won't go down that easily!", "Você diz o que quiser, mas eu derramei meu coração e alma em BLACK★ROCK SHOOTER. Ela não vai descer tão facilmente!"]},
     "67": {"_tipo": "302", "Params[1]": ["...Does anyone still remember our original objective was to find bugs?", "Alguém ainda se lembra que nosso objetivo original era encontrar insetos?"]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd02705ea.tab.bytes": {
