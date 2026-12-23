@@ -209,7 +209,7 @@
     "RefreshNum": {"Desc": ["Distress Signal Refresh Count", "Contagem de atualizações dos Sinais de Socorro"]},
     "RaceFlag": {"Desc": ["Collection Mark", "Marca de coleção"]},
     "RaceRateAddByManualPass": {"Desc": ["Manual completion increases the probability of rare mark random groups.", "A conclusão manual aumenta a probabilidade dos grupos aleatórios de marcas raras."]},
-    "RaceRateAddByPhysicalCost": {"Desc": ["For every {参数1} Stamina consumed, increases the drop rate of {参数2} in the corresponding {参数3} mark drop group (in basis points).", "For every {参数1} Stamina consumed, increases the drop rate of {参数2} in the corresponding {参数3} mark drop group (in basis points)."]},
+    "RaceRateAddByPhysicalCost": {"Desc": ["For every {参数1} Stamina consumed, increases the drop rate of {参数2} in the corresponding {参数3} mark drop group (in basis points).", "A cada {参数1} de Vigor consumido, aumenta a taxa de obtenção de {参数2} no grupo de recompensas da marca {参数3} correspondente (em pontos-base)."]},
     "AuctionCoin": {"Desc": ["Auction House Token", "Ficha da Casa de Leilões"]},
     "ItemRoomLimit": {"Desc": ["Collection Room Limit", "Limite da Sala de Coleção"]}
   },
