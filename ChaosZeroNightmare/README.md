@@ -1,7 +1,7 @@
 # CZN PT-BR v0.10 — tradução de Chaos Zero Nightmare (em desenvolvimento)
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 68,6% dos textos do jogo traduzidos** (125.160 de 182.472). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 73,0% dos textos do jogo traduzidos** (133.245 de 182.472). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
 Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a interface, as cenas e todas as histórias do jogo: principal, secundárias, visitas, Trauma Codes, amizade, aconselhamento, mensagens e eventos. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
