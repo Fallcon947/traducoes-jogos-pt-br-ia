@@ -64,7 +64,7 @@
     "51": {"_tipo": "302", "Params[1]": ["You already know there isn't.", "Você já sabe que não há."]},
     "53": {"_quem": "", "_tipo": "301", "Params[2]": ["Adelyde falls silent.", "Adelyde fica em silêncio."]},
     "54": {"_quem": "", "_tipo": "301", "Params[2]": ["She does know. The words were only meant to comfort you, though she isn't sure why she felt compelled to say them.", "Ela sabe. As palavras só foram feitas para confortá-lo, embora ela não tenha certeza por que se sentiu obrigada a dizer."]},
-    "56": {"_quem": "Adelyde", "_tipo": "301", "Params[2]": ["You need to understand this. Under F.O.S. simulation regulations, dying in the tactical simulation system can damage your consciousness.", "Você precisa entender isso. Sob o FOS. Regras de simulação, morrer no sistema de simulação tática pode danificar sua consciência."]},
+    "56": {"_quem": "Adelyde", "_tipo": "301", "Params[2]": ["You need to understand this. Under F.O.S. simulation regulations, dying in the tactical simulation system can damage your consciousness.", "Você precisa entender isso. Sob a F.O.S. Regras de simulação, morrer no sistema de simulação tática pode danificar sua consciência."]},
     "58": {"_quem": "Adelyde", "_tipo": "301", "Params[2]": ["I'm getting you out of here.", "Vou tirar você daqui."]},
     "59": {"_tipo": "302", "Params[1]": ["That's the second time you've said that.", "É a segunda vez que diz isso."]},
     "60": {"_tipo": "302", "Params[1]": ["\"Repeat the lesson until the student remembers it.\"", "\"Repete a lição até que o aluno se lembre.\""]},

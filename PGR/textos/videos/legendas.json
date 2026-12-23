@@ -158,7 +158,7 @@
     "14": {"_tempo": "80.33-84.04", "Text": ["This war has never approved that life has any meaning!", "Esta guerra nunca admitiu que a vida tem algum sentido!"]},
     "15": {"_tempo": "85.46-90.38", "Text": ["And yet, you've kept fighting all this time. Why?", "E mesmo assim vocês continuaram lutando todo esse tempo. Por quê?"]},
     "16": {"_tempo": "92.08-99.88", "Text": ["Our fallen comrades, all those bodies heaped in the trenches—what did they die for?", "Nossos companheiros caídos, todos aqueles corpos amontoados nas trincheiras—morreram por quê?"]},
-    "17": {"_tempo": "101.00-107.71", "Text": ["Gray Raven stands at our backs. All of humanity is waiting for the signal to strike back.", "O Gray Raven está às nossas costas. A humanidade inteira espera o sinal para contra-atacar."]},
+    "17": {"_tempo": "101.00-107.71", "Text": ["Gray Raven stands at our backs. All of humanity is waiting for the signal to strike back.", "A Gray Raven está às nossas costas. A humanidade inteira espera o sinal para contra-atacar."]},
     "18": {"_tempo": "108.25-112.00", "Text": ["To forge every meaningless sacrifice into victory—", "Forjar cada sacrifício sem sentido em vitória—"]},
     "19": {"_tempo": "112.79-115.00", "Text": ["That is something only we can do!", "Isso é algo que só nós podemos fazer!"]},
     "20": {"_tempo": "116.33-122.38", "Text": ["That is the only meaning behind every drop of blood we have shed!", "É o único sentido de cada gota de sangue que derramamos!"]},
@@ -270,7 +270,7 @@
   "video:External/VideoPC/BigWorld/SkyGarden/Movie100210.usm": {
     "_nome": "v4.5法奥斯历程结尾视频-17男指",
     "_ids": "100210",
-    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", "Por decreto oficial: ao Comandante do Gray Raven, "]},
+    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", "Por decreto oficial: ao Comandante da Gray Raven, "]},
     "1": {"_tempo": "4.47-9.17", "Text": ["for outstanding performance and distinguished service during the F.O.S.Homecoming Campaign,", "pelo desempenho excepcional e pelos serviços distintos na Campanha de Retorno da F.O.S.,"]},
     "2": {"_tempo": "9.23-12.03", "Text": ["is hereby awarded the Medal of Highest Honor.", "é concedida a Medalha de Honra Máxima."]},
     "3": {"_tempo": "12.60-14.40", "Text": ["And for saving my students,", "E por salvar meus alunos"]},
@@ -290,7 +290,7 @@
   "video:External/VideoPC/BigWorld/SkyGarden/Movie100213.usm": {
     "_nome": "v4.5法奥斯历程结尾视频-17女指",
     "_ids": "100213",
-    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", "Por decreto oficial: ao Comandante do Gray Raven, "]},
+    "0": {"_tempo": "1.80-4.43", "Text": ["By official decree: Gray Raven Commandant, ", "Por decreto oficial: ao Comandante da Gray Raven, "]},
     "1": {"_tempo": "4.47-9.17", "Text": ["for outstanding performance and distinguished service during the F.O.S.Homecoming Campaign,", "pelo desempenho excepcional e pelos serviços distintos na Campanha de Retorno da F.O.S.,"]},
     "2": {"_tempo": "9.23-12.03", "Text": ["is hereby awarded the Medal of Highest Honor.", "é concedida a Medalha de Honra Máxima."]},
     "3": {"_tempo": "12.60-14.40", "Text": ["And for saving my students,", "E por salvar meus alunos"]},

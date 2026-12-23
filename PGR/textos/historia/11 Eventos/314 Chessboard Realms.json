@@ -1,7 +1,7 @@
 {
   "assets/temp/bytes/client/movie/movies/moviehd02701ba.tab.bytes": {
     "_nome": "WGAA Again...",
-    "3": {"_tipo": "107", "Params[0]": ["Babylonia", "Babylonia"], "Params[1]": ["World Government Association of Art", "Associação Governamental Mundial de Arte"]},
+    "3": {"_tipo": "107", "Params[0]": ["Babylonia", "Babylonia"], "Params[1]": ["World Government Association of Art", "Associação de Arte do Governo Mundial"]},
     "6": {"_quem": "???", "_tipo": "301", "Params[2]": ["Say cheese!", "Diga queijo!"]},
     "7": {"_tipo": "302", "Params[1]": ["Hmm?", "Hum?"], "Params[3]": ["Hold on—", "Espere—"]},
     "11": {"_quem": "", "_tipo": "301", "Params[2]": ["Right as you step into WGAA, you're greeted by the snap sound of a camera.", "Quando você entra na WGAA, você é saudado pelo som de uma câmera."]},
@@ -49,7 +49,7 @@
     "68": {"_tipo": "302", "Params[1]": ["Chess?", "Xadrez?"]},
     "70": {"_quem": "Leonie", "_tipo": "301", "Params[2]": ["I just copied it from our generic asset pool. Now, pick an avatar you'd like to use for the dive!", "Acabei de copiar do nosso grupo de ativos genéricos. Agora, escolha um avatar que você gostaria de usar para o mergulho!"]},
     "76": {"_quem": "", "_tipo": "301", "Params[2]": ["Leonie swipes her finger across the screen, and in the blink of an eye, dozens of pre-set avatars appear before you.", "Leonie passa o dedo pela tela, e num piscar de olhos, dezenas de avatares pré-definidos aparecem diante de você."]},
-    "77": {"_quem": "", "_tipo": "301", "Params[2]": ["The options are so varied, ranging from regular humans and Constructs to anthropomorphized animals and mechanoids, making it difficult for you to make a choice.", "As opções são tão variadas, que vão de humanos regulares e Constructos até animais antropomorfizados e mecanóides, tornando difícil para você fazer uma escolha."]},
+    "77": {"_quem": "", "_tipo": "301", "Params[2]": ["The options are so varied, ranging from regular humans and Constructs to anthropomorphized animals and mechanoids, making it difficult for you to make a choice.", "As opções são tão variadas, que vão de humanos regulares e Constructos até animais antropomorfizados e mecanoides, tornando difícil para você fazer uma escolha."]},
     "78": {"_tipo": "302", "Params[1]": ["What's this...?", "O que é isso...?"]},
     "79": {"_quem": "", "_tipo": "301", "Params[2]": ["For some reason, your gaze is drawn to a girl-looking avatar.", "Por alguma razão, seu olhar é atraído por um avatar com aparência de menina."]},
     "80": {"_quem": "", "_tipo": "301", "Params[2]": ["The girl carries a black longsword and a cannon, with uneven twin tails adorning her hair. She casually drapes a coat over her shoulders, with a huge star symbol on the back.", "A garota carrega uma espada preta e um canhão, com caudas gêmeas irregulares adornando seu cabelo. Ela casualmente esconde um casaco sobre seus ombros, com um símbolo de estrela enorme nas costas."]},
@@ -195,7 +195,7 @@
     "53": {"_tipo": "302", "Params[1]": ["Without you, the test progress wouldn't have been as speedy.", "Sem você, o progresso do teste não teria sido tão rápido."]},
     "55": {"_quem": "Vanessa", "_tipo": "301", "Params[2]": ["It's the WGAA that gets to enjoy all the perks and benefits. What exactly gives you the grounds to thank me?", "É o WGAA que pode desfrutar de todas as vantagens e benefícios. O que exatamente te dá o motivo para me agradecer?"]},
     "56": {"_tipo": "302", "Params[1]": ["It just occurred to me... We've also faced off like this in the past, haven't we?", "Acabei de me lembrar... Também enfrentamos isso no passado, não é?"]},
-    "57": {"_tipo": "302", "Params[1]": ["In a tactical simulation class at F.O.S.", "Em uma aula de simulação tática na FOS."]},
+    "57": {"_tipo": "302", "Params[1]": ["In a tactical simulation class at F.O.S.", "Em uma aula de simulação tática na F.O.S."]},
     "58": {"_quem": "Vanessa", "_tipo": "301", "Params[2]": ["Oh, really? Are you talking about that humiliating history of you being utterly defeated by me in the tactical simulation? Well, in that case, I suppose you do owe me a thanks.", "Sério? Está falando da humilhante história de você ter sido derrotado por mim na simulação tática? Nesse caso, suponho que me deve um agradecimento."]},
     "59": {"_tipo": "302", "Params[1]": ["About that, it seems like our recollections don't quite align.", "Sobre isso, parece que nossas lembranças não se alinham."]},
     "61": {"_quem": "Vanessa", "_tipo": "301", "Params[2]": ["In the last game, the victor would have been me if it weren't for the software crash.", "No último jogo, o vencedor teria sido eu se não fosse pelo acidente de software."]},
@@ -213,7 +213,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehd02704ba.tab.bytes": {
     "_nome": "The Melancholic Hamlet",
-    "3": {"_tipo": "107", "Params[0]": ["Babylonia", "Babylonia"], "Params[1]": ["World Government Association of Art", "Associação Governamental Mundial de Arte"]},
+    "3": {"_tipo": "107", "Params[0]": ["Babylonia", "Babylonia"], "Params[1]": ["World Government Association of Art", "Associação de Arte do Governo Mundial"]},
     "6": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Ta-da! Applause—for Nanami's grand entrance! Ayla Boo, ready to witness the power of Nanami evolved to her strongest form?!", "Ta-da! Aplausos para a grande entrada de Nanami! Ayla Boo, pronto para testemunhar o poder de Nanami evoluiu para sua forma mais forte?!"]},
     "8": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Eh? Ayla Boo?", "Eh? Ayla Vaia?"]},
     "10": {"_quem": "??", "_tipo": "301", "Params[2]": ["Sorry, Ayla isn't here right now.", "Desculpe, Ayla não está aqui agora."]},

@@ -182,7 +182,7 @@
     "425": {"_quem": "Leia", "_tipo": "301", "Params[2]": ["Like, your neckerchief?", "Tipo, seu lenço?"]},
     "427": {"_quem": "Leia", "_tipo": "301", "Params[2]": ["The shelf feels too bare right now. Something about it just seems off.", "A prateleira parece muito despida agora. Algo sobre isso parece estranho."]},
     "428": {"_tipo": "302", "Params[1]": ["(Remove your neckerchief and give it to her)", "Tire seu lenço e dê a ela."]},
-    "431": {"_quem": "Leia", "_tipo": "301", "Params[2]": ["Wrapped in Gray Raven Commandant's neckerchief, the bottle has nothing to fear!", "Envolto em Gray Raven Comandante pescoço, a garrafa não tem nada a temer!"]},
+    "431": {"_quem": "Leia", "_tipo": "301", "Params[2]": ["Wrapped in Gray Raven Commandant's neckerchief, the bottle has nothing to fear!", "Envolto em Comandante da Gray Raven pescoço, a garrafa não tem nada a temer!"]},
     "432": {"_quem": "", "_tipo": "301", "Params[2]": ["Leia wears the look of someone whose scheme just came together perfectly.", "Leia usa o olhar de alguém cujo esquema acabou de se encaixar perfeitamente."]},
     "433": {"_tipo": "302", "Params[1]": ["I actually have a lot more just like it...", "Na verdade, tenho muito mais igual..."]},
     "434": {"_quem": "", "_tipo": "301", "Params[2]": ["Leia sets your gift beside the sand art bottle and smiles, pleased with herself.", "Leia coloca seu presente ao lado da garrafa de areia e sorri, satisfeito com ela mesma."]},

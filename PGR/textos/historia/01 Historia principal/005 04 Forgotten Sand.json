@@ -76,7 +76,7 @@
     "9": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Do you have any other equipment that might help with the situation?", "Você tem algum outro equipamento que possa ajudar nesta situação?"]},
     "10": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Other equipment... Lemme see...", "Outro equipamento... Deixe-me ver..."]},
     "13": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["(Closes in) Commandant, I think it's about time we expand our tool repertoire for missions as well...", "(Aproxima-se) Comandante, acho que está na hora de ampliarmos nosso conjunto de ferramentas para as missões..."]},
-    "17": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Only some EMP grenades left...", "Só restam algumas granadas de pulso eletromagnético..."]},
+    "17": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Only some EMP grenades left...", "Só restam algumas granadas de PEM..."]},
     "20": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["EMP... Would those be helpful in the current situation, Commandant?", "Pulso eletromagnético... Isso ajudaria nesta situação, Comandante?"]},
     "21": {"_tipo": "302", "Params[1]": ["I don't think so.", "Acho que não."], "Params[3]": ["Probably.", "Provavelmente."]},
     "24": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Commandant, your answer's too hazy! Of course it's helpful!", "Comandante, sua resposta é muito vaga! Claro que ajuda!"]},

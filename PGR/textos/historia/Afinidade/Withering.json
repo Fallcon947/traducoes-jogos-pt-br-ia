@@ -54,7 +54,7 @@
     "200": {"_quem": "", "_tipo": "301", "Params[2]": ["The human staggers, nearly falling to their knees—but manages to stay upright—using the \"village's finest sword\" for support.", "O humano cambaleia, quase caindo de joelhos, mas consegue ficar em pé, usando a \"melhor espada da vila\" para apoio."]},
     "201": {"_tipo": "302", "Params[1]": ["I still wish to be your dance partner.", "Ainda quero ser sua parceira de dança."]},
     "202": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["You're such... an idiot!", "Você é tão... Um idiota!"]},
-    "203": {"_tipo": "302", "Params[1]": ["Right now, I am not a puppet fabricated by Punishing,", "Agora, não sou um fantoche fabricado por punição."]},
+    "203": {"_tipo": "302", "Params[1]": ["Right now, I am not a puppet fabricated by Punishing,", "Agora, não sou um fantoche fabricado por Punishing."]},
     "204": {"_tipo": "302", "Params[1]": ["nor a hero from any legend,", "Nem um herói de qualquer lenda,"]},
     "205": {"_tipo": "302", "Params[1]": ["much less a phantom long lost in the past.", "muito menos um fantasma há muito perdido no passado."]},
     "206": {"_tipo": "302", "Params[1]": ["I am 【kuroname】.", "Eu sou 【kuroname】."]},

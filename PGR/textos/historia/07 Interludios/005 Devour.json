@@ -76,7 +76,7 @@
     "11": {"_quem": "Guard", "_tipo": "301", "Params[1]": ["Guard", "Guarda"], "Params[2]": ["Take aim, ready to fire!", "Apontar, pronto para atirar!"]},
     "12": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Nanami!", "Nanami!"]},
     "13": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Don't shoot! Nanami, she's a... good child...", "Não atire! Nanami, ela é uma... Boa criança..."]},
-    "14": {"_quem": "Guard", "_tipo": "301", "Params[1]": ["Guard", "Guarda"], "Params[2]": ["She's a mechanoid! If a mechanoid is infected—", "Ela é uma mecanóide! Se um mecanóide está infectado..."]},
+    "14": {"_quem": "Guard", "_tipo": "301", "Params[1]": ["Guard", "Guarda"], "Params[2]": ["She's a mechanoid! If a mechanoid is infected—", "Ela é uma mecanoide! Se um mecanoide está infectado..."]},
     "15": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["No! She won't! She's fighting for us... Can't you see?", "Não! Ela não vai! Ela está lutando por nós... Não vê?"]},
     "16": {"_quem": "Guard", "_tipo": "301", "Params[1]": ["Guard", "Guarda"]},
     "17": {"_quem": "Father", "_tipo": "301", "Params[1]": ["Father", "Pai"], "Params[2]": ["Nanami!", "Nanami!"]},

@@ -117,7 +117,7 @@
     "29": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Please reconsider, Commandant.", "Por favor, reconsidere, Comandante."]},
     "32": {"_quem": "Construct Soldier", "_tipo": "301", "Params[1]": ["Construct Soldier", "Soldado Constructo"], "Params[2]": ["Alright, that should be all. Good luck, and may we meet again on a better occasion...", "Muito bem, acho que é tudo. Boa sorte. Que possamos nos encontrar de novo em circunstâncias melhores..."]},
     "35": {"_quem": "System", "_tipo": "301", "Params[1]": ["System", "Sistema"], "Params[2]": ["Recalibrating neural link parameters...", "Recalibrando os parâmetros do vínculo neural..."]},
-    "36": {"_quem": "System", "_tipo": "301", "Params[1]": ["System", "Sistema"], "Params[2]": ["M.I.N.D. deviation coefficient decreased by 0.015...", "Coeficiente de desvio da M.I.N.D. reduzido em 0.015..."]},
+    "36": {"_quem": "System", "_tipo": "301", "Params[1]": ["System", "Sistema"], "Params[2]": ["M.I.N.D. deviation coefficient decreased by 0.015...", "Coeficiente de desvio de M.I.N.D. reduzido em 0.015..."]},
     "37": {"_quem": "System", "_tipo": "301", "Params[1]": ["System", "Sistema"], "Params[2]": ["Consciousness: Lucia, online...", "Consciência: Lucia, conectada..."]},
     "39": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Ugh!", "Ah!"]},
     "44": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Are you still in pain? I've treated more of your wounds...", "Você ainda está com dor? Tratei mais alguns dos seus ferimentos..."]},

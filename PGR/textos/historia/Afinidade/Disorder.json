@@ -7,7 +7,7 @@
     "10": {"_quem": "", "_tipo": "301", "Params[2]": ["This place looks really hidden from a distance.", "Este lugar parece realmente escondido de longe."]},
     "11": {"_quem": "", "_tipo": "301", "Params[2]": ["The plaza was clearly built for Golden Age fighter jets, suggesting that this \"Dark Room\" was designed with combat in mind.", "A praça foi construída para Era de Ouro caças, sugerindo que esta \"Sala Escura\" foi projetada com combate em mente."]},
     "12": {"_quem": "", "_tipo": "301", "Params[2]": ["Lucia starts scanning the area's Punishing Virus concentration after getting off the transport craft.", "Lucia começa a varredura da área Vírus Punishing concentração após sair da nave de transporte."]},
-    "15": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant, the Punishing density is higher than the data Lee sent back a few days ago.", "Comandante, a densidade de punição é maior do que os dados Lee enviados de volta há alguns dias."]},
+    "15": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant, the Punishing density is higher than the data Lee sent back a few days ago.", "Comandante, a densidade de Punishing é maior do que os dados Lee enviados de volta há alguns dias."]},
     "16": {"_tipo": "302", "Params[1]": ["Looks like Hutu's intel was right.", "Parece que a informação do Hutu estava certa."]},
     "17": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I should look around first.", "Eu deveria dar uma olhada primeiro."]},
     "19": {"_quem": "Pilot", "_tipo": "301", "Params[1]": ["Pilot", "Piloto"], "Params[2]": ["The comms loss is worrying—this looks serious. 【kuroname】, do you need backup?", "A perda de comunicação é preocupante. Isso parece sério. 【kuroname】, você precisa de apoio?"]},

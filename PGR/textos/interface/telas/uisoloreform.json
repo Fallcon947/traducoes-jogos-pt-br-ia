@@ -2,10 +2,10 @@
   "prefab:resource/matrix/2a5859990b6d6af3.uab": {
     "_nome": "assets/product/ui/prefab/uisoloreform/uisoloreformsettlement.prefab",
     "-7230308450609558074": {"m_Text": ["Clear Time", "Tempo de limpeza"]},
-    "-6818262694104954829": {"m_Text": ["Before casting Signature Move, summon 10 additional Whirlpools.", "Antes de lançar Signature Move, convoque 10 Whirlpools adicionais."]},
+    "-6818262694104954829": {"m_Text": ["Before casting Signature Move, summon 10 additional Whirlpools.", "Antes de lançar Golpe de Assinatura, convoque 10 Whirlpools adicionais."]},
     "-5825787652884953190": {"m_Text": ["Challenge Again", "Desafie novamente"]},
     "-5616930254176487111": {"m_Text": ["Challenge Again", "Desafie novamente"]},
-    "-4146091337293261202": {"m_Text": ["Before casting Signature Move, summon 10 additional Whirlpools.", "Antes de lançar Signature Move, convoque 10 Whirlpools adicionais."]},
+    "-4146091337293261202": {"m_Text": ["Before casting Signature Move, summon 10 additional Whirlpools.", "Antes de lançar Golpe de Assinatura, convoque 10 Whirlpools adicionais."]},
     "-3212366794382882455": {"m_Text": ["Back", "Voltar"]},
     "-1950116669675143534": {"m_Text": ["Battle Results", "Resultados da Batalha"]},
     "1865555911206943998": {"m_Text": ["1-1 Unleashed Torrents", "1-1 torrentes liberados"]},
@@ -17,7 +17,7 @@
   "prefab:resource/matrix/3549d9d709763e8f.uab": {
     "_nome": "assets/product/ui/uifightprefab/uisoloreform/uisoloreformkillrate.prefab",
     "-8782705654270042340": {"m_Text": ["Execution Successful", "Execução bem-sucedida"]},
-    "1448529703649321771": {"m_Text": ["Before casting Signature Move, summon 10 additional", "Antes de usar o Movimento de Assinatura, invoque 10 adicionais"]},
+    "1448529703649321771": {"m_Text": ["Before casting Signature Move, summon 10 additional", "Antes de usar o Golpe de Assinatura, invoque 10 adicionais"]},
     "5096695251587629546": {"m_Text": ["Completed", "Concluído"]}
   },
   "prefab:resource/matrix/539843b9ffb4b1ee.uab": {
@@ -94,9 +94,9 @@
     "-8938750925733101418": {"m_Text": ["Challenge Again", "Desafie novamente"]},
     "-7840447887431545708": {"m_Text": ["Back", "Voltar"]},
     "-6179195801249641100": {"m_Text": ["Deal 2000 DMG at Rating A", "Deal 2000 Dano na classificação A"]},
-    "-1621647158118144800": {"m_Text": ["Before casting Signature Move, summon 10 additional Whirlpools.", "Antes de lançar Signature Move, convoque 10 Whirlpools adicionais."]},
+    "-1621647158118144800": {"m_Text": ["Before casting Signature Move, summon 10 additional Whirlpools.", "Antes de lançar Golpe de Assinatura, convoque 10 Whirlpools adicionais."]},
     "449284381666910047": {"m_Text": ["Back", "Voltar"]},
-    "4456810086925235391": {"m_Text": ["Before casting Signature Move, summon 10 additional Whirlpools.", "Antes de lançar Signature Move, convoque 10 Whirlpools adicionais."]},
+    "4456810086925235391": {"m_Text": ["Before casting Signature Move, summon 10 additional Whirlpools.", "Antes de lançar Golpe de Assinatura, convoque 10 Whirlpools adicionais."]},
     "4713126673001439005": {"m_Text": ["Back", "Voltar"]},
     "6276280992133597415": {"m_Text": ["Challenge Again", "Desafie novamente"]},
     "8067632471324871266": {"m_Text": ["Challenge Again", "Desafie novamente"]}

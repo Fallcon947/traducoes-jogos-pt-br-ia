@@ -2,8 +2,8 @@
   "assets/temp/bytes/share/bountytask/bountytask.tab.bytes": {
     "1": {"Name": ["Sister", "Irmã"], "Desc": ["Constructs have gone missing in this area. Investigate the site.", "Constructos desapareceram nesta área. Investigue o local."]},
     "2": {"Name": ["Firefighter", "Bombeiro"], "Desc": ["Powerful Firefighter detected. Neutralize target.", "Bombeiro Poderoso detectado. Neutralize o alvo."]},
-    "3": {"Name": ["Nozzle", "Bocal"], "Desc": ["Corrupted are gathering around an inactive Nozzle. Investigate the area.", "Corrompidos estão se reunindo em torno de um Bocal inativo. Investigue a área."]},
-    "4": {"Name": ["Nozzle", "Bocal"], "Desc": ["Corrupted are gathering around an inactive Nozzle. Investigate the area.", "Corrompidos estão se reunindo em torno de um Bocal inativo. Investigue a área."]},
+    "3": {"Name": ["Nozzle", "Nozzle"], "Desc": ["Corrupted are gathering around an inactive Nozzle. Investigate the area.", "Corrompidos estão se reunindo em torno de um Nozzle inativo. Investigue a área."]},
+    "4": {"Name": ["Nozzle", "Nozzle"], "Desc": ["Corrupted are gathering around an inactive Nozzle. Investigate the area.", "Corrompidos estão se reunindo em torno de um Nozzle inativo. Investigue a área."]},
     "5": {"Name": ["Musashi IX", "Musashi IX"], "Desc": ["Uninfected Musashi IX detected. Recover it before the Corrupted can get to it.", "Musashi IX não infectado detectado. Recupere-o antes que os Corrompidos o alcancem."]},
     "6": {"Name": ["Musashi IX", "Musashi IX"], "Desc": ["Uninfected Musashi IX detected. Recover it before the Corrupted can get to it.", "Musashi IX não infectado detectado. Recupere-o antes que os Corrompidos o alcancem."]},
     "7": {"Name": ["Royal guard", "Guarda Real"], "Desc": ["Large numbers of Royal Guards have appeared. Neutralize them.", "Grande número de Guardas Reais apareceu. Neutralize-os."]},

@@ -1579,7 +1579,7 @@
   },
   "assets/temp/bytes/client/skytower/skytowernpc.tab.bytes": {
     "101": {"Name": ["Pointy", "Pontudo"]},
-    "102": {"Name": ["Nozzle", "Bocal"]},
+    "102": {"Name": ["Nozzle", "Nozzle"]},
     "103": {"Name": ["Repairer", "Reparador"]},
     "104": {"Name": ["Kemuri", "Kemuri"]},
     "105": {"Name": ["Roseblade", "Lâmina Rosa"]},
@@ -1617,7 +1617,7 @@
     "32": {"Name": ["Lamia", "Lamia"]},
     "33": {"Name": ["Vera", "Vera"]},
     "34": {"Name": ["Noctis", "Noctis"]},
-    "35": {"Name": ["No. 21", "Nº 21"]},
+    "35": {"Name": ["No. 21", "No. 21"]},
     "36": {"Name": ["Bridget", "Bridget"]},
     "37": {"Name": ["Yata", "Yata"]},
     "38": {"Name": ["Discord", "Discord"]},

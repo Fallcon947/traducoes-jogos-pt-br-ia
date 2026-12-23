@@ -4357,9 +4357,9 @@
     "1041005": {"_antes": {"TagText": ["Dark Carry", "Atacante Sombrio"]}, "TagText": ["Dark DPS", "DPS de Trevas"]},
     "1531005": {"_antes": {"TagText": ["Physical Carry", "Atacante Físico"]}, "TagText": ["Physical DPS", "DPS Físico"]},
     "1321003": {"TagText": ["All-Round Support", "Suporte Versátil"]},
-    "1071005": {"TagText": ["Physical Breaker", "Quebrador Físico"]},
-    "1141004": {"TagText": ["Dark Breaker", "Quebrador de Trevas"]},
-    "1061004": {"TagText": ["Fire Breaker", "Quebrador de Fogo"]}
+    "1071005": {"TagText": ["Physical Breaker", "Rompedor Físico"]},
+    "1141004": {"TagText": ["Dark Breaker", "Rompedor de Trevas"]},
+    "1061004": {"TagText": ["Fire Breaker", "Rompedor de Fogo"]}
   },
   "assets/temp/bytes/client/draw/drawroleperformanceexport.tab.bytes": {
     "1011003": {"Desc": ["Lee: Entropy", "Lee: Entropia"]},

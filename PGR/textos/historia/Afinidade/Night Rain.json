@@ -19,7 +19,7 @@
     "35": {"_quem": "", "_tipo": "301", "Params[2]": ["After a beat, you offer the cub to Veronica.", "Depois de uma batida, você oferece o filhote para Veronica."]},
     "37": {"_quem": "Veronica", "_tipo": "301", "Params[1]": ["Veronica", "Veronica"], "Params[2]": ["What are you doing?", "O que você está fazendo?"]},
     "38": {"_tipo": "302", "Params[1]": ["He's on the ropes—we're out of time.", "Ele está na corda bamba, estamos sem tempo."]},
-    "39": {"_tipo": "302", "Params[1]": ["The best shot we have is for you to hold him and crank up your frame to generate a controlled, gentle warmth.", "A melhor chance que temos é você segurá-lo e aumentar sua estrutura para gerar um calor controlado e suave."]},
+    "39": {"_tipo": "302", "Params[1]": ["The best shot we have is for you to hold him and crank up your frame to generate a controlled, gentle warmth.", "A melhor chance que temos é você segurá-lo e aumentar seu frame para gerar um calor controlado e suave."]},
     "41": {"_quem": "", "_tipo": "301", "Params[2]": ["Veronica doesn't say a word or move to take the cub, just stares at you with a cold, blank look.", "Veronica não diz uma palavra ou se move para pegar o filhote, só olha para você com um olhar frio e em branco."]},
     "42": {"_tipo": "302", "Params[1]": ["(No use talking to a brick wall...)", "Não adianta falar com uma parede de tijolos..."]},
     "50": {"_quem": "", "_tipo": "301", "Params[2]": ["You brush aside Veronica's sudden icy glare, place the cub right in her arms, and start furiously scrolling on your terminal.", "Você esquece o brilho gelado da Veronica, coloca o filhote nos braços dela e começa a rolar furiosamente no seu terminal."]},

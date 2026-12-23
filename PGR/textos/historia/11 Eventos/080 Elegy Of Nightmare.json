@@ -64,11 +64,11 @@
     "83": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Sleeping Beauty...? Someone has a twisted sense of humor.", "Bela Adormecida? Alguém tem um senso de humor distorcido."]},
     "85": {"_quem": "Staessen", "_tipo": "301", "Params[2]": ["Here's the situation: I'll help you dive into the Virtual M.I.N.D., and the rest is up to you.", "A situação é a seguinte: vou ajudá-lo a mergulhar no Virtual M.I.N.D., e o resto é com você."]},
     "86": {"_quem": "Staessen", "_tipo": "301", "Params[2]": ["...Let's put an end to this nightmare.", "Vamos acabar com esse pesadelo."]},
-    "88": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant, the Gray Ravens are ready. Awaiting your orders.", "Comandante, os Corvos Cinzentos estão prontos. Aguardando suas ordens."]},
-    "89": {"_tipo": "302", "Params[1]": ["Gray Ravens, move out.", "Corvos Cinzentos, saiam."]},
+    "88": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant, the Gray Ravens are ready. Awaiting your orders.", "Comandante, os Gray Ravens estão prontos. Aguardando suas ordens."]},
+    "89": {"_tipo": "302", "Params[1]": ["Gray Ravens, move out.", "Gray Ravens, saiam."]},
     "91": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Activating the Deep Dive Virtual M.I.N.D. System. Beginning synchronization—", "Ativando o Sistema Virtual de Mergulho Profundo M.I.N.D. Iniciando sincronização..."]},
     "92": {"_quem": "", "_tipo": "301", "Params[2]": [">>>Injecting stabilizer", ">>>"]},
-    "93": {"_quem": "", "_tipo": "301", "Params[2]": [">>>Calibrating M.I.N.D. deviation……80%——90%——99.8%——", ">>> Calibrando M.I.N.D. desvio... 80% -- 90% -- 99.8% --"]},
+    "93": {"_quem": "", "_tipo": "301", "Params[2]": [">>>Calibrating M.I.N.D. deviation……80%——90%——99.8%——", ">>> Calibrando desvio de M.I.N.D.... 80% -- 90% -- 99.8% --"]},
     "94": {"_quem": "", "_tipo": "301", "Params[2]": ["……Virtual avatar created.", "......Avatar virtual criado."]},
     "95": {"_tipo": "302", "Params[1]": ["(Activate remote link)", "(Ativar link remoto)"]},
     "96": {"_quem": "", "_tipo": "301", "Params[2]": ["Commencing deep dive.", "Iniciando mergulho profundo."]}
@@ -140,7 +140,7 @@
   "assets/temp/bytes/client/movie/movies/moviesj00103ba.tab.bytes": {
     "_nome": "Elegy Of Nightmare - 3",
     "5": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["The abnormal signal should be coming from this area. The increase in bionics should indicate that we are approaching the core.", "O sinal anormal deve estar vindo desta área. O aumento da biônica deve indicar que estamos nos aproximando do núcleo."]},
-    "6": {"_tipo": "302", "Params[1]": ["Stay alert. Keep an eye on the status of your M.I.N.D. at all times.", "Fique alerta. Fique de olho no status de suas M.I.N.D. o tempo todo."]},
+    "6": {"_tipo": "302", "Params[1]": ["Stay alert. Keep an eye on the status of your M.I.N.D. at all times.", "Fique alerta. Fique de olho no status de sua M.I.N.D. o tempo todo."]},
     "8": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Those were...", "Esses foram..."]},
     "10": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["...It's best not to think too much about things in the bionics' Virtual M.I.N.D.", "...É melhor não pensar muito sobre as coisas no Virtual M.I.N.D. da biônica."]},
     "12": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Don't put any extra burden on the commandant. Clear the remaining Amberia data in this area ASAP to end the battle.", "Não coloque nenhum fardo extra no comandante. Limpe os dados de Amberia nesta área o mais rápido possível para terminar a batalha."]},
@@ -420,7 +420,7 @@
     "10": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Seems like they don't want us getting any closer to the core.", "Parece que não querem que cheguemos mais perto do núcleo."]},
     "11": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Sorry... But we gotta put an end to this nightmare.", "Desculpe... Mas temos que acabar com esse pesadelo."]},
     "12": {"_tipo": "302", "Params[1]": ["Prepare to engage!", "Preparem-se para atacar!"]},
-    "14": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Gray Ravens, prepare to engage!", "Corvos Cinzentos, preparem-se para atacar!"]},
+    "14": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Gray Ravens, prepare to engage!", "Gray Ravens, preparem-se para atacar!"]},
     "15": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["We'll be sure to wake you up this time, Amberia.", "Vamos ter certeza de acordá-la desta vez, Amberia."]}
   },
   "assets/temp/bytes/client/movie/movies/moviesj00112ba.tab.bytes": {

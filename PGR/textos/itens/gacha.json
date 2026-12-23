@@ -215,8 +215,8 @@
     "Alpha700PackageName": {"Value[0]": ["Lacquered Gourd Flask", "Cantil de Cabaça Laqueada"]},
     "Alpha700PackageDesc": {"Value[0]": ["A flask Alpha has carried for years. More often than not, it holds no liquor, just a little clear water drawn from whatever river she comes across.", "Um cantil que Alpha carrega há anos. Na maioria das vezes, não guarda bebida nenhuma, só um pouco de água limpa tirada de qualquer rio que ela encontre."]},
     "Alpha700AdvanceTitle": {"Value[0]": ["Advanced Details", "Detalhes Avançados"]},
-    "Alpha700MechanismDesc": {"Value[0]": ["This flask has witnessed her journey from the first swing of her blade to the eight hundred and first. After equipping The Sword's Reflection coating, its appearance will change with each Signature Move cast.", "Este cantil testemunhou a jornada dela, do primeiro golpe de lâmina ao octingentésimo primeiro. Com o revestimento O Reflexo da Espada equipado, a aparência dele muda a cada Movimento de Assinatura usado."]},
-    "Alpha700CountRuleDesc": {"Value[0]": ["This displays the number of Signature Move cast, up to [100000].", "Mostra o número de Movimentos de Assinatura usados, até [100000]."]},
+    "Alpha700MechanismDesc": {"Value[0]": ["This flask has witnessed her journey from the first swing of her blade to the eight hundred and first. After equipping The Sword's Reflection coating, its appearance will change with each Signature Move cast.", "Este cantil testemunhou a jornada dela, do primeiro golpe de lâmina ao octingentésimo primeiro. Com o revestimento O Reflexo da Espada equipado, a aparência dele muda a cada Golpe de Assinatura usado."]},
+    "Alpha700CountRuleDesc": {"Value[0]": ["This displays the number of Signature Move cast, up to [100000].", "Mostra o número de Golpes de Assinatura usados, até [100000]."]},
     "Alpha700LogWeaponFashionDesc": {"Value[0]": ["* <color=#0E70BD>Weapon Coatings</color> can be obtained from [Milestone Rewards].", "* Os <color=#0E70BD>Revestimentos de Arma</color> podem ser obtidos nas [Recompensas de Marco]."]}
   }
 }

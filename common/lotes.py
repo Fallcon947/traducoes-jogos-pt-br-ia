@@ -437,15 +437,23 @@ def ler_regras(caminho):
     return regras
 
 
-def aplicar_regras(regras, en, pt):
-    """(PT com as trocas, índices das regras que mudaram algo)."""
+def agrupar_regras(regras):
+    """[(regex do EN, índices das regras com ela)]: cada regex do EN é testada uma vez por texto, mesmo repetida."""
+    indices = collections.defaultdict(list)
+    for n, (rx_en, _, _) in enumerate(regras):
+        indices[rx_en].append(n)
+    return list(indices.items())
+
+
+def aplicar_regras(regras, grupos, en, pt):
+    """(PT com as trocas, índices das regras que mudaram algo). `grupos` vem de agrupar_regras."""
     usadas = []
-    for n, (rx_en, rx_pt, por) in enumerate(regras):
-        if rx_en.search(en or ''):
-            novo_pt = rx_pt.sub(por, pt)
-            if novo_pt != pt:
-                pt = novo_pt
-                usadas.append(n)
+    for n in sorted(n for rx_en, ns in grupos if rx_en.search(en or '') for n in ns):
+        _, rx_pt, por = regras[n]
+        novo_pt = rx_pt.sub(por, pt)
+        if novo_pt != pt:
+            pt = novo_pt
+            usadas.append(n)
     return pt, usadas
 
 
@@ -459,6 +467,7 @@ def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False, re
     if desde and _git(jogo.RAIZ, 'rev-parse', '--verify', desde + '^{commit}') is None:
         sys.exit(f'--desde: commit {desde} não encontrado')
     trocas = ler_regras(regras) if regras else []
+    grupos = agrupar_regras(trocas)
     conferir_branch(jogo, 'revisar')
     problemas = {}
     if qa:
@@ -493,7 +502,7 @@ def revisar(jogo, qtd, prefixo='', qa='', busca='', chaves='', sugerir=False, re
             if velho.get(i, (None, None))[1] == x['pt']:
                 continue
         if trocas:
-            novo_pt, usadas = aplicar_regras(trocas, x['en'], x['pt'])
+            novo_pt, usadas = aplicar_regras(trocas, grupos, x['en'], x['pt'])
             if novo_pt == x['pt']:
                 continue
             pts[str(len(itens) + 1)] = novo_pt
