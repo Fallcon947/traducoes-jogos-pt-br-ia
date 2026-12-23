@@ -292,8 +292,8 @@
     "CannotStationedWithMaxTips": {"Values[0]": ["Stage garrison limit reached", "Limite de guarnição da fase atingido"]}
   },
   "assets/temp/bytes/client/guildwar/guildwarrankingtype.tab.bytes": {
-    "1": {"Name": ["Command Bureau Ranking", "Classificação do Bureau de Comando"]},
-    "2": {"Name": ["Command Bureau Ranking", "Classificação do Bureau de Comando"]},
+    "1": {"Name": ["Command Bureau Ranking", "Classificação do Gabinete de Comando"]},
+    "2": {"Name": ["Command Bureau Ranking", "Classificação do Gabinete de Comando"]},
     "3": {"Name": ["Command Bureau Report", "Relatório do Gabinete de Comando"]},
     "4": {"Name": ["Total Reports", "Total de Relatórios"]},
     "5": {"Name": ["First Round Report", "Relatório da Primeira Rodada"]},

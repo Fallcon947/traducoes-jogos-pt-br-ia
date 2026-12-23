@@ -60,7 +60,7 @@
     "104": {"Desc": ["Lightning members must be deployed.", "Membros de Raio precisam estar em campo."]},
     "105": {"Desc": ["Dark members must be deployed.", "Membros Sombrios precisam estar em campo."]},
     "106": {"Desc": ["Nihil members must be deployed.", "Membros Nihil precisam estar em campo."]},
-    "201": {"Desc": ["Members with Ultima Slash Effect must be deployed.", "Membros com o efeito Corte Supremo precisam estar em campo."]},
+    "201": {"Desc": ["Members with Ultima Slash Effect must be deployed.", "Membros com o efeito Corte Ultima precisam estar em campo."]},
     "202": {"Desc": ["Members with Ignition Effect must be deployed.", "Membros com o efeito Ignição precisam estar em campo."]},
     "203": {"Desc": ["Members with Glaciation Effect must be deployed.", "Membros com o efeito Glaciação precisam estar em campo."]},
     "204": {"Desc": ["Members with Plasma Beam Effect must be deployed.", "Membros com o efeito Feixe de Plasma precisam estar em campo."]},

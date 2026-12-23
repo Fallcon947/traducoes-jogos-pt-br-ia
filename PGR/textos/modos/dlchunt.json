@@ -118,7 +118,7 @@
     "Attack": {"Des": ["Attack", "Ataque"]},
     "AttackIntensity": {"Des": ["Attack Boost", "Aumento de Ataque"]},
     "DefensePierceP": {"Des": ["Defense Piercing", "Perfuração de Defesa"]},
-    "CritP": {"Des": ["CRIT Rate", "Taxa de CRIT"]},
+    "CritP": {"Des": ["CRIT Rate", "Taxa CRIT"]},
     "CritResistanceP": {"Des": ["CRIT Resistance", "Resistência a CRIT"]},
     "CritDmgRateP": {"Des": ["CRIT DMG Rate", "Multiplicador de Dano CRIT"]},
     "CritDmgRateReductionP": {"Des": ["CRIT DMG Rate Reduction", "Redução do Multiplicador de Dano CRIT"]},
@@ -145,12 +145,12 @@
     "SignalSkillDmgAmpP": {"Des": ["Signal Orb Skill DMG Bonus", "Bônus de Dano de Habilidade de Orbe de Sinal"]},
     "CoreSkillDmgAmpP": {"Des": ["Core Skill DMG Bonus", "Bônus de Dano de Habilidade Principal"]},
     "NormalAtkDmgAmpP": {"Des": ["Basic Attack Skill DMG Bonus", "Bônus de Dano de Ataque Básico"]},
-    "ExSkillDmgAmpP": {"Des": ["Signature Move DMG Bonus", "Bônus de Dano do Movimento de Assinatura"]},
+    "ExSkillDmgAmpP": {"Des": ["Signature Move DMG Bonus", "Bônus de Dano do Golpe de Assinatura"]},
     "HuntSkillDmgAmpP": {"Des": ["Anchor Skill DMG Bonus", "Bônus de Dano de Habilidade de Âncora"]},
     "SignalSkillDmgReductionP": {"Des": ["Signal Orb Skill DMG Reduction", "Redução de Dano de Habilidade de Orbe de Sinal"]},
     "SpecialSkillDmgReductionP": {"Des": ["Special Skill DMG Reduction", "Redução de Dano de Habilidade Especial"]},
     "NormalAtkDmgReductionP": {"Des": ["Basic Attack Skill DMG Reduction", "Redução de Dano de Ataque Básico"]},
-    "ExSkillDmgReductionP": {"Des": ["Signature Move DMG Reduction", "Redução de Dano do Movimento de Assinatura"]},
+    "ExSkillDmgReductionP": {"Des": ["Signature Move DMG Reduction", "Redução de Dano do Golpe de Assinatura"]},
     "HuntSkillDmgReductionP": {"Des": ["Anchor Skill DMG Reduction", "Redução de Dano de Habilidade de Âncora"]},
     "ThreatRate": {"Des": ["Aggro converted from DMG", "Aggro convertido do Dano"]},
     "CharacterValue": {"Des": ["Character Value", "Valor do Personagem"]},
@@ -174,7 +174,7 @@
   },
   "assets/temp/bytes/client/dlchunt/character/skill/dlchuntskillteach.tab.bytes": {
     "1021001": {"Title": ["Lotus - Dual Blades", "Lótus - Lâminas Duplas"], "HeadLine[0]": ["Lotus - Dual Blades: <color=#0d70bc>Any 3-Ping + Red Orb Ping</color>", "Lótus - Lâminas Duplas: <color=#0d70bc>Qualquer 3-Ping + Ping Orbe Vermelho</color>"], "Description[0]": ["Lucia: Lotus enters Burst Form when a Red Orb is pinged within 4s after any 3-Ping, replacing Basic Attacks with <color=#FF6347>Dual Blades</color>. Lotus - Dual Blades: Attacks the enemy multiple times, dealing Physical DMG.", "Lucia: Lotus entra na Forma Explosiva ao fazer um ping de Orbe Vermelho até 4 s depois de qualquer 3-Ping, trocando os Ataques Básicos por <color=#FF6347>Lâminas Duplas</color>. Lótus - Lâminas Duplas: ataca o inimigo várias vezes, causando Dano Físico."]},
-    "1071002": {"Title": ["Artillery Tactics", "Táticas de Artilharia"], "HeadLine[0]": ["Artillery Tactics: <color=#0d70bc>Three 3-Pings + Tap Basic Attack</color>", "Artillery Tactics: <color=#0d70bc>Três 3-Pings + Toque em Ataque Básico</color>"], "Description[0]": ["After <color=#FF6347>3</color> 3-Pings or a Signature Move, Karenina: Blast will enter the <color=#FF6347>Burst Form</color> and her next Basic Attack will become a ranged artillery attack.", "Depois de <color=#FF6347>3</color> 3-Pings ou de um Movimento de Assinatura, Karenina: Blast entra na <color=#FF6347>Forma Explosiva</color>, e o seu próximo Ataque Básico vira um ataque de artilharia à distância."]},
+    "1071002": {"Title": ["Artillery Tactics", "Táticas de Artilharia"], "HeadLine[0]": ["Artillery Tactics: <color=#0d70bc>Three 3-Pings + Tap Basic Attack</color>", "Artillery Tactics: <color=#0d70bc>Três 3-Pings + Toque em Ataque Básico</color>"], "Description[0]": ["After <color=#FF6347>3</color> 3-Pings or a Signature Move, Karenina: Blast will enter the <color=#FF6347>Burst Form</color> and her next Basic Attack will become a ranged artillery attack.", "Depois de <color=#FF6347>3</color> 3-Pings ou de um Golpe de Assinatura, Karenina: Blast entra na <color=#FF6347>Forma Explosiva</color>, e o seu próximo Ataque Básico vira um ataque de artilharia à distância."]},
     "1041003": {"Title": ["Critical Moment", "Momento Crítico"], "HeadLine[0]": ["Critical Moment: <color=#0d70bc>Yellow Orb 3-Ping + Blue Orb Ping</color>", "Momento Crítico: <color=#0d70bc>3-Ping de Orbe Amarelo + Ping Orbe Azul</color>"], "HeadLine[1]": ["Lightning Arrow: <color=#0d70bc>Sniping Form + Tap Basic Attack</color>", "Lightning Arrow: <color=#0d70bc>Forma de Franco-Atirador + Toque em Ataque Básico</color>"], "HeadLine[2]": ["Critical Moment: <color=#0d70bc>Sniping Form + Tap Dodge</color>", "Critical Moment: <color=#0d70bc>Forma de Franco-Atirador + Toque em Esquivar</color>"], "Description[0]": ["Enters the <color=#FF6347>Sniping Form</color> upon performing a Blue Orb ping after a Red Orb 3-Ping.", "Entra na <color=#FF6347>Forma de Franco-Atirador</color> ao fazer um ping de Orbe Azul depois de um 3-Ping de Orbe Vermelho."], "Description[1]": ["Basic Attacks launched in the <color=#FF6347>Sniping Form</color> will fire a long-range Lightning Arrow that deals Lightning DMG to the target. Exits the Sniping Form <color=#FF6347>6s</color> later or after <color=#FF6347>6</color> arrows are fired. Basic Attacks launched in the <color=#FF6347>Sniping Form</color> will not restore Signal Orbs.", "Os Ataques Básicos na <color=#FF6347>Forma de Franco-Atirador</color> disparam uma Flecha de Raio de longo alcance que causa Dano de Raio ao alvo. Sai da Forma de Franco-Atirador após <color=#FF6347>6 s</color> ou depois de disparar <color=#FF6347>6</color> flechas. Os Ataques Básicos na <color=#FF6347>Forma de Franco-Atirador</color> não restauram Orbes de Sinal."], "Description[2]": ["Dodging in the <color=#FF6347>Sniping Form</color> will reduce the charge time of the next Basic Attack.", "Esquivar na <color=#FF6347>Forma de Franco-Atirador</color> reduz o tempo de carga do próximo Ataque Básico."]}
   },
   "assets/temp/bytes/client/dlchunt/character/skill/dlchuntskilltypeinfo.tab.bytes": {
@@ -228,7 +228,7 @@
     "23024001": {"Name": ["Pure Stress", "Tensão Pura"]}
   },
   "assets/temp/bytes/client/dlchunt/chip/dlchuntchipmagic.tab.bytes": {
-    "5001001": {"Desc": ["CRIT Rate increases by {0}%.", "A Taxa de CRIT aumenta em {0}%."]},
+    "5001001": {"Desc": ["CRIT Rate increases by {0}%.", "A Taxa CRIT aumenta em {0}%."]},
     "5001002": {"Name": ["Polarization", "Polarização"], "Desc": ["CRIT DMG increases by {0}%.", "O Dano CRIT aumenta em {0}%."]},
     "5002001": {"Name": ["Energization", "Energização"], "Desc": ["Attack Boost increases by {0}.", "O Aumento de Ataque sobe em {0}."]},
     "5002002": {"Name": ["Enhancement", "Aprimoramento"], "Desc": ["ATK increases by {0}%.", "O ATQ aumenta em {0}%."]},
@@ -238,7 +238,7 @@
     "5004002": {"Name": ["Super Core", "Supernúcleo"], "Desc": ["Core Passive DMG increases by {0}%.", "O Dano do Núcleo Passivo aumenta em {0}%."]},
     "5005001": {"Name": ["Stress", "Tensão"], "Desc": ["Physical DMG Increases by {0}%.", "O Dano Físico aumenta em {0}%."]},
     "5005002": {"Name": ["Assault", "Assalto"], "Desc": ["Basic Attack DMG increases by {0}%.", "O Dano de Ataque Básico aumenta em {0}%."]},
-    "4001000": {"Desc": ["CRIT Rate increases by {0}%.", "A Taxa de CRIT aumenta em {0}%."]},
+    "4001000": {"Desc": ["CRIT Rate increases by {0}%.", "A Taxa CRIT aumenta em {0}%."]},
     "4002000": {"Name": ["Energization", "Energização"], "Desc": ["Attack Boost increases by {0}.", "O Aumento de Ataque sobe em {0}."]},
     "4003000": {"Name": ["Stress", "Tensão"], "Desc": ["Physical DMG Increases by {0}%.", "O Dano Físico aumenta em {0}%."]}
   },

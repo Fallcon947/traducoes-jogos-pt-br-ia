@@ -699,7 +699,7 @@
     "10808": {"Content": ["Until then, Conductor.", "Até lá, Regente."]},
     "10908": {"Content": ["Goodbye, Commandant.", "Adeus, Comandante."]},
     "11008": {"Content": ["Nothing else? Fine.", "Mais nada? Tudo bem."]},
-    "30002": {"Content": ["Why am I here, you ask? What if I said it's to oversee the United Command Bureau's work? What's your take?", "Quer saber por que estou aqui? E se eu disser que é para supervisionar o trabalho do Departamento de Comando Unificado? O que você acha?"]},
+    "30002": {"Content": ["Why am I here, you ask? What if I said it's to oversee the United Command Bureau's work? What's your take?", "Quer saber por que estou aqui? E se eu disser que é para supervisionar o trabalho do Gabinete de Comando Unificado? O que você acha?"]},
     "30004": {"Content": ["I'll be sticking around, so no dodging me, okay?", "Vou ficar por aqui, então nada de fugir de mim, ok?"]},
     "30102": {"Content": ["Today marks the start of the New Year, a day we're supposed to relax. Liv and I paid a visit to your lounge this morning, but you were already out.", "Hoje começa o Ano-Novo, um dia em que deveríamos relaxar. A Liv e eu passamos na sua sala de descanso de manhã, mas você já tinha saído."]},
     "30103": {"Content": ["Lee figured you'd either be networking with fellow commandants at the Bureau or honing your skills at the range. Having checked the range, I thought I'd come here to check.", "Lee achou que você estaria fazendo contatos com outros comandantes no Departamento ou treinando no estande de tiro. Como já conferi o estande, resolvi vir ver aqui."]},
@@ -957,7 +957,7 @@
     "7": {"Name": ["Whalesong Isle", "Ilha do Canto da Baleia"]}
   },
   "assets/temp/bytes/share/guilddorm/guilddormroomthemelabel.tab.bytes": {
-    "1": {"Name": ["Classic Cabin", "Cabana Clássica"], "Content": ["Babylonia Command Bureau's classic situation room.", "A clássica sala de situação do Departamento de Comando da Babylonia."]},
+    "1": {"Name": ["Classic Cabin", "Cabana Clássica"], "Content": ["Babylonia Command Bureau's classic situation room.", "A clássica sala de situação do Gabinete de Comando da Babylonia."]},
     "2": {"Name": ["Classic Loudspeaker", "Alto-falante Clássico"], "Content": ["Let's play a vintage song from the Golden Age.", "Vamos tocar uma música antiga da Era de Ouro."]},
     "3": {"Name": ["Social Interaction", "Interação Social"], "Content": ["Let's gather everyone around and have fun!", "Vamos reunir todo mundo e nos divertir!"]},
     "4": {"Name": ["Sea Isle", "Ilha Marítima"], "Content": ["Beach activity. Surfing or speedboating?", "Atividade de praia. Surfe ou lancha?"]},

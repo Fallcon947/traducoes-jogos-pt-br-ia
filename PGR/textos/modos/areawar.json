@@ -195,7 +195,7 @@
     "54": {"Name": ["Strategic Block", "Bloco Estratégico"], "LevelDesc": ["Elite", "Elite"]},
     "55": {"Name": ["Supply Block", "Bloco de fornecimento"], "LevelDesc": ["Minigame: Tag", "Minijogo: Pega-Pega"]},
     "56": {"Name": ["Dark Block", "Bloco Sombrio"], "LevelDesc": ["Madorea", "Madorea"]},
-    "57": {"Name": ["Dark Block", "Bloco Sombrio"], "LevelDesc": ["Madam Monzano", "Senhora Monzano"]},
+    "57": {"Name": ["Dark Block", "Bloco Sombrio"], "LevelDesc": ["Madam Monzano", "Madame Monzano"]},
     "58": {"Name": ["Dark Block", "Bloco Sombrio"], "LevelDesc": ["Gwynplaine", "Gwynplaine"]}
   },
   "assets/temp/bytes/share/areawar/areawarconfig.tab.bytes": {
