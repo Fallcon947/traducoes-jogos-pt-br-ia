@@ -45,5 +45,19 @@
   "evts0403b@s4o_100_2": ["It has not ended.", "Ela não terminou."],
   "evts0403b@s4o_300_2": ["What kind of melody will you hear then,", "Que melodia vocês vão ouvir então,"],
   "evts0403b@s3o_100_3": ["and perhaps the lightness<br>is what makes it strange.", "e talvez a leveza<br>seja o que a torna estranha."],
-  "evts0403b@s3o_200_3": ["Without a doubt.", "Sem dúvida."]
+  "evts0403b@s3o_200_3": ["Without a doubt.", "Sem dúvida."],
+  "evts0403b@ent_650_1": ["You have walked<br>the same path as I.", null],
+  "evts0403b@ent_650_2": ["Having drifted through many melodies...", null],
+  "evts0403b@ent_660_1": ["Now, which melody<br>has captured you...", null],
+  "evts0403b@ent_660_2": ["<o>It is time to listen.</>", null],
+  "evts0403b@ent_300_3": ["I too have listened for a long time.<br>To their melodies.", null],
+  "evts0403b@ent_400_3": ["You must have felt it.<br><o>As it should be.</>", null],
+  "evts0403b@ent_500_3": ["Feelings are<br>more honest than words.", null],
+  "evts0403b@ent_650_3": ["You have walked the same path as I.<br>Having drifted through many melodies...", null],
+  "evts0403b@ent_660_3": ["Now, which melody has captured you?<br><o>It is time to listen.</>", null],
+  "evts0403b@ent_51_4": ["You've made it this far. Well then.", null],
+  "evts0403b@ent_600_4": ["That feeling of yours, you <o>must<br>never forget.</>", null],
+  "evts0403b@ent_700_4": ["And so, I shall ask.", null],
+  "evts0403b@s3o_100_5": ["...You look burdened.<br>Then again, perhaps it would be stranger if you did not.", null],
+  "evts0403b@s3o_200_5": ["Neither believing nor doubting.<br>Perhaps it may be the most honest thing.", null]
 }

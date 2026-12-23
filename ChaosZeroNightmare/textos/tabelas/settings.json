@@ -151,5 +151,7 @@
   "settings_option@title@mouse_combat_use_card": ["Select Card Target", "Selecionar alvo da carta"],
   "settings_option@title@mouse_combat_wheel": ["View Next Card", "Ver próxima carta"],
   "settings_option@title@mouse_cancel": ["Go Back", "Voltar"],
-  "settings_option@title@key_common_quick_menu": ["Quick Menu", "Menu rápido"]
+  "settings_option@title@key_common_quick_menu": ["Quick Menu", "Menu rápido"],
+  "settings_option@title@card_skin_noti_popup": ["Display the card skin pack opening confirmation pop-up", null],
+  "settings_option@title@season_chaos_hard_accel_popup": ["Displays a confirmation popup for Delegation during Galactic Disaster Seasonal Chaos on Disaster Difficulty", null]
 }

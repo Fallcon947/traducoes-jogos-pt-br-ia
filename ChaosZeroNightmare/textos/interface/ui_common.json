@@ -251,5 +251,7 @@
   "ui_common_musicbox_type": ["Disc", "Disco"],
   "ui_common_remain_time_suffix": ["Remaining", "Restante"],
   "ui_common_item_fast_use": ["Would you like to use the Selection Ticket immediately?", "Deseja usar o Bilhete de Seleção agora?"],
-  "ui_common_download_data_not_own": ["You do not own this Combatant.", "Você não possui este Combatente."]
+  "ui_common_download_data_not_own": ["You do not own this Combatant.", "Você não possui este Combatente."],
+  "ui_common_filter_fate_rarity_chaos": ["Discord", null],
+  "ui_common_filter_fate_rarity_signature": ["Exclusive", null]
 }

@@ -17,7 +17,7 @@
   "chapter_achievement@desc@chapter_02_01": ["Clear Story Chapter 2. EP \"Ark City\"", "Conclua a História, Capítulo 2. EP \"Cidade Ark\""],
   "chapter_achievement@desc@chapter_02_02": ["Complete {0} Excursion(s) with an Agent in Ark City", "Faça {0} Excursão(ões) com um Agente na Cidade Ark"],
   "chapter_achievement@desc@chapter_02_03": ["Approve policies {0} times in Ark City", "Aprove políticas {0} vezes na Cidade Ark"],
-  "chapter_achievement@desc@chapter_02_04": ["Order coffee 1 time at the Ark City [Garden Café]", "Peça café 1 vez no [Café do Jardim] da Cidade Ark"],
+  "chapter_achievement@desc@chapter_02_04": ["Order coffee 1 time at the Ark City [Garden Cafe]", null],
   "chapter_achievement@desc@chapter_02_05": ["Raise any {0} Combatant(s) to level 20", "Leve {0} Combatente(s) quaisquer ao nível 20"],
   "chapter_achievement@desc@chapter_03_01": ["Raise any {0} Partner(s) to level 20", "Leve {0} Parceiro(s) quaisquer ao nível 20"],
   "chapter_achievement@desc@chapter_03_02": ["Complete [Potential] Simulation {0} time(s)", "Conclua a Simulação [Potencial] {0} vez(es)"],
@@ -40,7 +40,7 @@
   "chapter_achievement@desc@chapter_06_03": ["Complete {0} Excursion(s) with an Agent in Ark City", "Faça {0} Excursão(ões) com um Agente na Cidade Ark"],
   "chapter_achievement@desc@chapter_06_04": ["Approve policies {0} time(s) in Ark City", "Aprove políticas {0} vez(es) na Cidade Ark"],
   "chapter_achievement@desc@chapter_06_05": ["Clear \"3rd Basin\" in Dimensional Dawn", "Conclua a \"3ª Bacia\" em Alvorada Dimensional"],
-  "chapter_achievement@desc@chapter_07_01": ["Order coffee {0} time(s) at the Ark City [Garden Café]", "Peça café {0} vez(es) no [Café do Jardim] da Cidade Ark"],
+  "chapter_achievement@desc@chapter_07_01": ["Order coffee {0} time(s) at the Ark City [Garden Cafe]", null],
   "chapter_achievement@desc@chapter_07_02": ["Order food {0} time(s) at the Ark City [Starshine Diner]", "Peça comida {0} vez(es) na [Lanchonete Brilho Estelar] da Cidade Ark"],
   "chapter_achievement@desc@chapter_07_03": ["Raise any {0} Combatant(s) to level 40", "Leve {0} Combatente(s) quaisquer ao nível 40"],
   "chapter_achievement@desc@chapter_07_04": ["Raise any {0} Partner(s) to level 40", "Leve {0} Parceiro(s) quaisquer ao nível 40"],
@@ -265,5 +265,12 @@
   "chapter_achievement@desc@trauma_code_06_04": ["Complete all achievement rewards for Event Battle 3", "Receba todas as recompensas de conquista da Batalha do Evento 3"],
   "chapter_achievement@desc@trauma_code_06_05": ["Complete all achievement rewards for Event Battle 4", "Receba todas as recompensas de conquista da Batalha do Evento 4"],
   "chapter_achievement@desc@trauma_code_06_06": ["Complete all achievement rewards for Event Battle 5", "Receba todas as recompensas de conquista da Batalha do Evento 5"],
-  "chapter_achievement@desc@chapter_03_10": ["Clear Simulation {0} time(s)", "Conclua a Simulação {0} vez(es)"]
+  "chapter_achievement@desc@chapter_03_10": ["Clear Simulation {0} time(s)", "Conclua a Simulação {0} vez(es)"],
+  "chapter_achievement@desc@zero_orb_achievement_070": ["Clear Celestial Bulwark Difficulty 4", null],
+  "chapter_achievement@desc@zero_orb_achievement_071": ["Clear Celestial Bulwark Difficulty 5", null],
+  "chapter_achievement@desc@zero_orb_achievement_072": ["Clear Celestial Bulwark Difficulty 6", null],
+  "chapter_achievement@desc@zero_orb_achievement_073": ["Clear Celestial Bulwark Difficulty 7", null],
+  "chapter_achievement@desc@zero_orb_achievement_074": ["Clear Celestial Bulwark Difficulty 8", null],
+  "chapter_achievement@desc@zero_orb_achievement_075": ["Clear Celestial Bulwark Difficulty 9", null],
+  "chapter_achievement@desc@zero_orb_achievement_076": ["Clear Celestial Bulwark Difficulty 10", null]
 }

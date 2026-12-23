@@ -53,5 +53,6 @@
   "event_return_overclock_sticker_02": ["{0}x Rewards", "{0}x recompensas"],
   "event_261021_1year_unigram_1": ["A surprise...?", "Uma surpresa...?"],
   "event_spolier_check_30136": ["This event takes place after <color_orange>[Galactic Disaster Season 5: A Promise Upon the Snow]</> – Chapter <color_orange>2</>. <color_orange> #11 [Return]</>.<br>Would you like to view it now?", "Este evento ocorre após <color_orange>[Desastre Galáctico — Temporada 5: A Promise Upon the Snow]</> – Capítulo <color_orange>2</>. <color_orange> #11 [Return]</>.<br>Quer assistir agora?"],
-  "event_idle_tycoon_rooty_label": ["New Event! [Rules of Good Order]", "Novo evento! [Regras da Boa Ordem]"]
+  "event_idle_tycoon_rooty_label": ["New Event! [Rules of Good Order]", "Novo evento! [Regras da Boa Ordem]"],
+  "event_chaos_assault_season_1": ["Clear Sortie 12 times", null]
 }

@@ -20,7 +20,7 @@
   "ui_remnants_boss_playing_turn": ["Current turn count", "Turnos Atuais"],
   "ui_remnants_boss_result_score": ["Final Score", "Pontuação Final"],
   "ui_remnants_boss_result_damage": ["Damage Dealt to Bosses", "Dano causado aos chefes"],
-  "ui_remnants_boss_retry_desc": ["After escaping, you will no longer be able to return to the stage in progress.<br>Are you sure you wish to proceed with <color_orange>escape</>?", "Após escapar, você não poderá voltar à fase em andamento.<br>Tem certeza de que deseja <color_orange>escapar</>?"],
+  "ui_remnants_boss_retry_desc": ["Even if you escape, the score you have earned so far will be reflected in the results.<br><br>Are you sure you want to <color_orange>escape</>?", null],
   "ui_remnants_boss_txt_score": ["Current Record", "Registro Atual"],
   "ui_remnants_boss_not_select": ["This combatant is currently participating in another Full-Scale Offensive.", "Este Combatente está participando de outra Ofensiva em Larga Escala."],
   "ui_remnants_boss_out_of_service": ["Full-Scale Offensive period has ended.", "O período da Ofensiva em Larga Escala terminou."],

@@ -78,5 +78,7 @@
   "ui_build_preset_shortcut_btn_move": ["Edit", "Editar"],
   "ui_build_preset_auto_paste_popup_desc": ["The <color_orange>{0}</> Deck Code is copied to the clipboard.<br>Would you like to go to Build Preset?", "O Código de Deck <color_orange>{0}</> foi copiado para a área de transferência.<br>Deseja ir para Build Preset?"],
   "ui_build_preset_s05_season_power_popup_desc": ["<color_orange>{0}</> card(s) have currently been added.<br>Would you like to remove the card(s) and add this one?", "No momento, <color_orange>{0}</> carta(s) foram adicionadas.<br>Deseja remover a(s) carta(s) e adicionar esta?"],
-  "ui_build_preset_ingame_origin_warning_desc": ["The current Build Preset has more <color_orange>{0}</> cards.<br>Would you like to obtain the Unique Card?<br>Unique Cards cannot be duplicated.", "O Build Preset atual tem mais <color_orange>{0}</> cartas.<br>Deseja obter a Carta Única?<br>Cartas Únicas não podem ser duplicadas."]
+  "ui_build_preset_ingame_origin_warning_desc": ["The current Build Preset has more <color_orange>{0}</> cards.<br>Would you like to obtain the Unique Card?<br>Unique Cards cannot be duplicated.", "O Build Preset atual tem mais <color_orange>{0}</> cartas.<br>Deseja obter a Carta Única?<br>Cartas Únicas não podem ser duplicadas."],
+  "ui_build_preset_s06_cook_card_already": ["You already own the same Dish Card.", null],
+  "ui_build_preset_s06_cook_card_full": ["You have reached the max number of Dish Cards.", null]
 }

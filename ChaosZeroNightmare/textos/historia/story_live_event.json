@@ -434,5 +434,14 @@
   "vo_30138_story_moment_11": ["...Is it okay if I hold your hand?", "...Tudo bem se eu segurar sua mão?", "Dahlia"],
   "vo_30138_story_moment_12": ["Your hand is so warm, Captain... Hehe.", "Sua mão é tão quente, Comandante... Hehe.", "Dahlia"],
   "vo_30138_story_moment_13": ["Thank you for watching the first snow with me, Captain.", "Obrigada por ver a primeira neve comigo, Comandante.", "Dahlia"],
-  "vo_30138_story_moment_14": ["Do you think we can watch next year's first snow together too?", "Acha que podemos ver a primeira neve do ano que vem juntos também?", "Dahlia"]
+  "vo_30138_story_moment_14": ["Do you think we can watch next year's first snow together too?", "Acha que podemos ver a primeira neve do ano que vem juntos também?", "Dahlia"],
+  "vo_30142_story_moment_01": ["Oh, welcome, Captain.", null, "Ethea"],
+  "vo_30142_story_moment_02": ["I was trying to show you a new dish, but it ended up being a failure.", null, "Ethea"],
+  "vo_30142_story_moment_03": ["What went wrong, I wonder? The heat? Or maybe the order in which I added the ingredients?", null, "Ethea"],
+  "vo_30142_story_moment_04": ["I just can't figure it out...", null, "Ethea"],
+  "vo_30142_story_moment_05": ["Hm? Captain, why are you looking away?", null, "Ethea"],
+  "vo_30142_story_moment_06": ["Oh, you're hungry, aren't you!", null, "Ethea"],
+  "vo_30142_story_moment_07": ["I'm terribly sorry, but the only food left is what's on me... Would this do?", null, "Ethea"],
+  "vo_30142_story_moment_08": ["Even if it's a failed dish, it's still food, after all.", null, "Ethea"],
+  "vo_30142_story_moment_09": ["Here, have as much as you'd like!", null, "Ethea"]
 }

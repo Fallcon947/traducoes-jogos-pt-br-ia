@@ -138,6 +138,5 @@
   "ui_savedata_disassemble_check_desc_lock_or_bookmark_preset": ["This Save Data is currently in a <color_orange>Team Preset and is locked or favorited</>.<br>Do you still want to dismantle it?<br><br>Dismantled Save Data cannot be recovered.", "Estes Dados Salvos estão numa <color_orange>predefinição de equipe e bloqueados ou favoritados</>.<br>Deseja desmontá-los?<br><br>Dados desmontados não podem ser recuperados."],
   "ui_savedata_edit_msg_origin_full": ["Cannot apply the Signature Epiphany as there is a Signature Card.", "Não é possível aplicar a Epifania Exclusiva enquanto houver uma Carta Exclusiva."],
   "ui_savedata_edit_partner_spark_no_unique": ["You do not have any Mythic Cards to apply an Epiphany to.", "Você não possui Cartas Míticas para aplicar uma Epifania."],
-  "ui_savedata_edit_partner_spark_not_available": ["There are no Support Epiphanies to apply.", "Não há Epifanias de Apoio para aplicar."],
-  "ui_savedata_goods_equip_desc_no_shortcut": ["The <color_orange>{0}</> Save Data has been downloaded.", "Dados Salvos <color_orange>{0}</> baixados."]
+  "ui_savedata_edit_partner_spark_not_available": ["There are no Support Epiphanies to apply.", "Não há Epifanias de Apoio para aplicar."]
 }

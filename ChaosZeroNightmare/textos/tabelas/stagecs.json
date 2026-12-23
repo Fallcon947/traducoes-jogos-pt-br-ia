@@ -68,5 +68,7 @@
   "stagecs@name@ds05_oracle": ["Revealed Covenant", "Pacto Revelado"],
   "stagecs@desc@ds05_oracle": ["+<color_orange>25</>% Epiphany Chance<br>Increase chance for a Rare Unidentified Area to appear by <color_orange>100</>%", "+<color_orange>25</>% de Chance de Epifania<br>Aumenta em <color_orange>100</>% a chance de surgir uma Área Não Identificada Rara"],
   "stagecs@name@scs_00075": ["Crystallized Memory", "Memória Cristalizada"],
-  "stagecs@desc@scs_00075": ["For every <color_orange>1</> [Shattered Memory] obtained during the current Chaos run, increase Damage Amount, Heal Amount, and Shield Strength of allies by <color_orange>5</>%", "Para cada <color_orange>1</> [Memória Estilhaçada] obtida durante a incursão atual no Caos, aumenta em <color_orange>5</>% a Quantidade de Dano, a Quantidade de Cura e a Força do Escudo dos aliados"]
+  "stagecs@desc@scs_00075": ["For every <color_orange>1</> [Shattered Memory] obtained during the current Chaos run, increase Damage Amount, Heal Amount, and Shield Strength of allies by <color_orange>5</>%", "Para cada <color_orange>1</> [Memória Estilhaçada] obtida durante a incursão atual no Caos, aumenta em <color_orange>5</>% a Quantidade de Dano, a Quantidade de Cura e a Força do Escudo dos aliados"],
+  "stagecs@name@scs_00076": ["Feast on Monsters, Feast on Chaos.", null],
+  "stagecs@desc@scs_00076": ["When a Dish Card is activated during battle, Recover <cc>8</>% of Max HP and Draw <cc>1</>", null]
 }

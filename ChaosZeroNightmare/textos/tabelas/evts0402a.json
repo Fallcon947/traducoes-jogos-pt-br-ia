@@ -45,5 +45,11 @@
   "evts0402a@s1o_30_1": ["Do not lose those eyes<br>until the very end.", "Não percam esse olhar<br>até o fim."],
   "evts0402a@s1o_10_2": ["Do not let it go just yet.", "Não a deixem ir ainda."],
   "evts0402a@s1o_20_2": ["To come this far...", "Chegar até aqui..."],
-  "evts0402a@s1o_10_3": ["That weight<br>will prove who you are.", "Esse peso<br>vai provar quem vocês são."]
+  "evts0402a@s1o_10_3": ["That weight<br>will prove who you are.", "Esse peso<br>vai provar quem vocês são."],
+  "evts0402a@s1o_10_4": ["You've come all this way bearing that weight.<br>Do not let it go just yet.", null],
+  "evts0402a@ent_800_5": ["Your melody...", null],
+  "evts0402a@ent_800_6": ["has changed a little.", null],
+  "evts0402a@s1o_20_5": ["You have walked that rugged road alone<br>all the way here.", null],
+  "evts0402a@s1o_200_4": ["But, whether it was for you...", null],
+  "evts0402a@s1o_200_5": ["...or for them, I know not.", null]
 }

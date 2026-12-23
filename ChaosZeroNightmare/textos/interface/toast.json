@@ -39,5 +39,7 @@
   "toast_msg_disable_auto_progress": ["The Auto-Proceed feature is currently unavailable.", "O recurso de Avanço Automático está indisponível no momento."],
   "toast_assault_penalty_select_ban": ["Cannot be selected due to Risk Modifiers.", "Não é possível selecionar devido aos Modificadores de Risco."],
   "toast_msg_disable_battle_speed": ["The fast-forward feature is currently unavailable.", "O recurso de avanço rápido está indisponível no momento."],
-  "toast_msg_multiplay_always_on": ["This feature is always active in Joint Operations.", "Este recurso está sempre ativo nas Operações Conjuntas."]
+  "toast_msg_multiplay_always_on": ["This feature is always active in Joint Operations.", "Este recurso está sempre ativo nas Operações Conjuntas."],
+  "toast_s6_workshop_level_unlock": ["All missions must be completed to unlock the next progress level.", null],
+  "toast_s6_workshop_story_unlock": ["These Research Notes have not been unlocked yet.", null]
 }

@@ -318,5 +318,13 @@
   "codex_bonus@name@planet_107": ["Pagna Coordinate System", "Sistema de Coordenadas Pagna"],
   "codex_coordinate@coordinate_title@zero_orb_coord_061": ["Kaleidoscope Hatchery", "Incubadora Caleidoscópio"],
   "codex_coordinate@coordinate_title@zero_orb_coord_062": ["Kaleidoscope Hatchery", "Incubadora Caleidoscópio"],
-  "codex_coordinate@coordinate_title@zero_orb_coord_063": ["Kaleidoscope Hatchery", "Incubadora Caleidoscópio"]
+  "codex_coordinate@coordinate_title@zero_orb_coord_063": ["Kaleidoscope Hatchery", "Incubadora Caleidoscópio"],
+  "codex_coordinate@coordinate_title@zero_orb_coord_064": ["Celestial Bulwark", null],
+  "codex_coordinate@coordinate_title@zero_orb_coord_065": ["Celestial Bulwark", null],
+  "codex_coordinate@coordinate_title@zero_orb_coord_066": ["Celestial Bulwark", null],
+  "codex_coordinate@coordinate_title@zero_orb_coord_067": ["Celestial Bulwark", null],
+  "codex_coordinate@coordinate_title@zero_orb_coord_068": ["Celestial Bulwark", null],
+  "codex_coordinate@coordinate_title@zero_orb_coord_069": ["Celestial Bulwark", null],
+  "codex_coordinate@coordinate_title@zero_orb_coord_070": ["Celestial Bulwark", null],
+  "codex_bonus@name@planet_108": ["Nivalis Coordinate System", null]
 }

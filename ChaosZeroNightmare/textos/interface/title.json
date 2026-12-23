@@ -71,5 +71,7 @@
   "title_rooty_manage_equip_01_04": ["Clover of the Forest", "Trevo da Floresta"],
   "title_rooty_manage_stage_01_09": ["The Great Management Method", "O Grande Método de Administração"],
   "title_rooty_manage_stage_01_10": ["I Used to Be a Guest Like You.", "Eu também já fui visitante como você."],
-  "title_edit_partner_spark_select": ["Apply Partner Support Epiphany", "Aplicar Epifania de Suporte do Parceiro"]
+  "title_edit_cooking_add": ["Add Dish", null],
+  "title_edit_partner_spark_select": ["Apply Partner Support Epiphany", "Aplicar Epifania de Suporte do Parceiro"],
+  "title_edit_cooking_upgrade": ["Upgrade a Dish", null]
 }

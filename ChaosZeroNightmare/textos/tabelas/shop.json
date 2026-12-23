@@ -75,7 +75,7 @@
   "shop_product@popup_name@chaos_26": ["15,000 Units", "15.000 Unidades"],
   "shop_product@popup_name@chaos_27": ["10,000 Units", "10.000 Unidades"],
   "shop_product@popup_name@dup_max_ssr_12": ["Prism Lens x10", "Lente Prisma x10"],
-  "shop_product@popup_name@dup_max_ssr_13": ["Multidimensional Alignment Material x2", "Material de Alinhamento Multidimensional x2"],
+  "shop_product@popup_name@dup_max_ssr_13": ["Multidimensional Alignment Material x4", null],
   "shop_product@popup_name@chaos_04": ["Traces of Memory x20", "Vestígios de Memória x20"],
   "shop_product@popup_name@chaos_22": ["Advanced Battle Memory x5", "Memória de Batalha Avançada x5"],
   "shop_product@popup_name@chaos_23": ["Advanced Support Data x5", "Dados de Apoio Avançados x5"],
@@ -145,6 +145,12 @@
   "shop_schedule@content_desc@card_skin_pickup_261111": ["Card Skin 261111 Pack", "Pacote de Skins de Carta 261111"],
   "shop_product@popup_name@gpg_unit5": ["50,000 Units", "50.000 Unidades"],
   "shop_product@popup_name@gpg_unit10": ["100,000 Units", "100.000 Unidades"],
+  "shop_schedule@content_desc@pick_up_261223": ["Integrated 261223 Shop-Related Schedule", null],
   "shop_product@popup_name@gpg_gacha_ticket_2_1ea": ["Rescue Anchor x1", "Âncora de Resgate x1"],
-  "shop_product@popup_name@gpg_gacha_ticket_2_3ea": ["Rescue Anchor x3", "Âncora de Resgate x3"]
+  "shop_product@popup_name@gpg_gacha_ticket_2_3ea": ["Rescue Anchor x3", "Âncora de Resgate x3"],
+  "shop_category@category_title@shop_disaster_4": ["4th Supply", null],
+  "shop_category@category_title@shop_card_skin_s004_1": ["Innocent Indulgence", null],
+  "shop_category@category_title@shop_card_skin_s004_2": ["Angel of Revelry", null],
+  "shop_product@popup_name@dup_max_ssr_25": ["Memorial Quartz x2", null],
+  "shop_product@popup_name@dup_max_ssr_26": ["Shuffling Quartz x1", null]
 }

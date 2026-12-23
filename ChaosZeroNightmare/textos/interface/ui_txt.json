@@ -18,7 +18,7 @@
   "ui_txt_unlock_condition_embody_chaos_clear": ["Complete <color_orange>[{0}]</> Chaos Manifestation on <color_orange>{1}</> difficulty", "Conclua a Manifestação do Caos <color_orange>[{0}]</> na dificuldade <color_orange>{1}</>"],
   "ui_txt_unlock_condition_chaos_seek": ["Chaos [{0}] Observation", "Observação do Caos [{0}]"],
   "ui_txt_unlock_condition_battle_story_clear": ["Clear Chapter {0}, {1} {2}", "Conclua Capítulo {0}, {1} {2}"],
-  "ui_txt_unlock_condition_disaster_chaos_clear": ["Galactic Disaster - Clear the Chaos, {0}, on <color_orange>Stage {1}</>", "Desastre Galáctico - Conclua o Caos {0} no <color_orange>Estágio {1}</>"],
+  "ui_txt_unlock_condition_disaster_chaos_clear": ["Chaos - [{0}] Clear <color_orange>Difficulty {1}</>", null],
   "ui_txt_unlock_condition_disaster_chaos_clear_anything": ["Complete Chaos - [{0}]", "Conclua o Caos - [{0}]"],
   "ui_txt_unlock_condition_battle_hard_story_clear": ["Clear Chapter {0} Hard, {1} {2}", "Conclua Capítulo {0} Difícil, {1} {2}"],
   "ui_txt_season_pass_warning": ["Rewards can no longer be claimed once the Arkhianon Supply period ends.", "Não será possível resgatar recompensas após o fim dos Suprimentos Arkhianon."],

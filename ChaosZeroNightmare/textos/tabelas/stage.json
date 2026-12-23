@@ -42,5 +42,7 @@
   "stage_component@stage_desc@1060001": ["A theater where human thoughts become the stage, and illusions devour the space. In the silence after the curtain falls, nightmares drift in search of an audience.", "Um teatro onde os pensamentos humanos viram palco e as ilusões devoram o espaço. No silêncio depois que a cortina cai, pesadelos vagam em busca de plateia."],
   "stage_component@stage_name@1080001": ["The Kaleidoscope Hatchery", "A Incubadora Caleidoscópio"],
   "stage_component@stage_desc@1080001": ["A place where gems and metals shine, creating a beautiful, mesmerizing spectacle. Within countless kaleidoscopes, the invaders undergo molting and evolve anew.", "Um lugar onde gemas e metais brilham, criando um espetáculo belo e hipnotizante. Dentro de incontáveis caleidoscópios, os invasores passam pela muda e evoluem de novo."],
-  "stage_component@stage_desc@1100001": ["A massive Chaos whose overlapping cores form a barrier. Amid the frozen ruins, justice and discipline become the only law.", "Um Caos colossal cujos núcleos sobrepostos formam uma barreira. Entre as ruínas congeladas, a justiça e a disciplina são a única lei."]
+  "stage_component@stage_desc@1100001": ["A massive Chaos whose overlapping cores form a barrier. Amid the frozen ruins, justice and discipline become the only law.", "Um Caos colossal cujos núcleos sobrepostos formam uma barreira. Entre as ruínas congeladas, a justiça e a disciplina são a única lei."],
+  "stage_component@stage_desc@1200001": ["A Chaos where strange replication and endless evolution spread through the undergrowth. Within boundless vitality, everything twists without end.", null],
+  "stage_component@stage_name@1100001": ["Celestial Bulwark", null]
 }
