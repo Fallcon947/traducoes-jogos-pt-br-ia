@@ -25,7 +25,7 @@ lotes com um jogo de mentira, sem precisar dos textos de nenhum jogo.
 | Peça | Hoje em | Quando migrar |
 |---|---|---|
 | Formato de `manifest.json` + `payload/` | `PGR/extrator/aplicar.py` e `ChaosZeroNightmare/extrator/pacote.py` | Quando um terceiro jogo precisar. |
-| Regras de "manter original" e de variáveis da memória | `PGR/extrator/memoria.py` (o CZN usa só marcações e números) | Se o CZN passar a usar modelos com variáveis. |
+| Regras de "manter original" e de variáveis da memória | `PGR/extrator/memoria.py` (o CZN usa só números, `RE_NUMERO` em `extrator/lotes.py`) | Se o CZN passar a usar outras variáveis nos modelos. |
 
 O launcher (motor de aplicar, restaurar e fazer backup, catálogo e download dos pacotes) já é comum e fica em `launcher/`, com o `release.py`, que compila o launcher e monta os releases.
 
