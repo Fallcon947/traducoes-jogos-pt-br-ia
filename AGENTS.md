@@ -219,6 +219,7 @@ Os comandos de cada jogo cobrem o trabalho de tradução. **Não crie scripts, l
 | Corrigir o que o QA sinalizou | `python extrator/qa.py` → `lotes.py revisar <qtd> --qa <tipo>` → grave só os ids que mudam no `_pt.json` → `qa.py --lote` → `importar` |
 | Corrigir acentos corrompidos | `lotes.py revisar <qtd> --qa acento --sugerir` (ou `--busca REGEX --sugerir`): a ferramenta já grava no `_pt.json` o que resolveu ("Puni??o" → "Punição", " ? " → "à", "—" ou "é"); confira, corrija à mão só o que ela listar e importe |
 | Corrigir textos já traduzidos por busca | `lotes.py revisar <qtd> [prefixo] --busca REGEX` (ou `--chaves k1,k2`) |
+| Trocar um termo em muitos textos | `lotes.py revisar <qtd> [prefixo] --regras traducao/lotes/regras.json [--desde origin/main]`: aplica uma lista de `[regex do EN, regex do PT, substituição]` e já grava no `_pt.json` só os textos que mudam (com `--desde`, só os que o branch traduziu); confira os exemplos de cada regra, rode `qa.py --lote` e importe. Cuide da concordância com regras próprias ("do Medidor" → "da Barra") |
 | Corrigir um texto só | edite a linha em `textos/` com a ferramenta de edição de arquivos (o EN nunca) e rode `qa.py` |
 | Consertar o formato de `textos/` | `python extrator/lotes.py formatar` |
 | Conferir o branch antes do PR | `python ../common/verificar_pr.py`: a mesma verificação que roda no PR (abaixo) |

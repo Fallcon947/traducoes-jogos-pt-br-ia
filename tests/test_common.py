@@ -282,6 +282,28 @@ class Lotes(unittest.TestCase):
         dados = self.jogo.ler('historia/cap4.json')
         self.assertEqual([dados[k][1] for k in 'abcd'], ['Obrigada.', 'Obrigada.', 'Grata.', 'Valeu.'])
 
+    def test_revisar_regras(self):
+        self.jogo.gravar('historia/cap5.json', {
+            'a': ['Fill the Dodge Gauge.', 'Encha o Medidor de Esquiva.', 'Lucia'],
+            'b': ['A pressure meter.', 'Encha o Medidor de Esquiva.', 'Lucia'],   # o EN não casa: fica como está
+            'c': ['Dodge Gauge', None, 'Lucia'],                                  # pendente: fora da revisão
+        })
+        os.makedirs(self.jogo.LOTES, exist_ok=True)
+        p = os.path.join(self.jogo.LOTES, 'regras.json')
+        with open(p, 'w', encoding='utf-8') as f:
+            json.dump([['Dodge Gauge', r'\bo Medidor (de Esquiva)', r'a Barra \1']], f)
+        saida = self._rodar(L.revisar, self.jogo, 10, 'historia/cap5', regras=p)
+        self.assertIn('1 texto(s) já corrigidos', saida)
+        self.assertIn("'gravados': 1", self._rodar(L.importar, self.jogo, 'L0001'))
+        dados = self.jogo.ler('historia/cap5.json')
+        self.assertEqual([dados[k][1] for k in 'abc'],
+                         ['Encha a Barra de Esquiva.', 'Encha o Medidor de Esquiva.', None])
+        self.assertIn('nada para revisar', self._rodar(L.revisar, self.jogo, 10, 'historia/cap5', regras=p))
+        with open(p, 'w', encoding='utf-8') as f:
+            json.dump([['', 'Barra', r'\3']], f)    # grupo que não existe
+        with self.assertRaises(SystemExit):
+            self._rodar(L.revisar, self.jogo, 10, regras=p)
+
     def test_so_pontuacao(self):
         self.jogo.gravar('historia/cap3.json', {
             'a': ['...', None, 'Lucia'],
