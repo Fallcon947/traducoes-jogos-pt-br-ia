@@ -175,7 +175,7 @@
     "9": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["No... This can't be...", "Não... Isso não pode ser..."]},
     "10": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["This can't be... Father—Father Snow...?", "Isso não pode ser... Padre Snow...?"]},
     "11": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Father is a... mechanoid...?", "O pai é um... Mecanoide...?"]},
-    "16": {"_quem": "Snow", "_tipo": "301", "Params[1]": ["Snow", "Neve"], "Params[2]": ["...Th-that's not the same Bianca. I... I've eaten already.", "...não é o mesmo Bianca. Eu... Eu já comi."]},
+    "16": {"_quem": "Snow", "_tipo": "301", "Params[1]": ["Snow", "Neve"], "Params[2]": ["...Th-that's not the same Bianca. I... I've eaten already.", "...não é a mesma Bianca. Eu... Eu já comi."]},
     "17": {"_quem": "Snow", "_tipo": "301", "Params[1]": ["Snow", "Neve"], "Params[2]": ["Am I qualified... as your guardian...", "Eu sou qualificado... como seu guardião..."]},
     "20": {"_quem": "Commotion", "_tipo": "301", "Params[1]": ["Commotion", "Comoção"], "Params[2]": ["...Those goddamned mechanic monsters! You're still talking about religion in this day and age?", "Aqueles malditos monstros mecânicos! Ainda está falando de religião hoje em dia?"]},
     "21": {"_quem": "Commotion", "_tipo": "301", "Params[1]": ["Commotion", "Comoção"], "Params[2]": ["Look around you!... And what do we have? Who's gonna save us?...", "Olhe ao seu redor! E o que temos? Quem vai nos salvar?"]},

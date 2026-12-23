@@ -1066,7 +1066,7 @@
     "25": {"_tipo": "302", "Params[1]": ["Let's start running!", "Vamos começar a correr!"], "Params[3]": ["Are you really the Demon King!", "Você é mesmo o Rei Demônio!"]},
     "26": {"_quem": "Demon King", "_tipo": "301", "Params[1]": ["Demon King", "Rei Demônio"], "Params[2]": ["Wait a sec! Look at your strange outfit... You are the Holy Maiden, I mean, Liv's friends, aren't you?", "Espere um segundo! Olhe para sua roupa estranha... Você é a Santa Dama, quero dizer, Liv amigos, não é?"]},
     "27": {"_quem": "Demon King", "_tipo": "301", "Params[1]": ["Demon King", "Rei Demônio"], "Params[2]": ["I may look small, but I am smart... That's not the point! You are Liv's friends, aren't you?", "Posso parecer pequena, mas sou inteligente... Não é essa a questão! Vocês são Liv amigos, não são?"]},
-    "29": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["How does he know Liv's name? Is he really the Demon King?", "Como ele sabe o nome do Liv? Ele é mesmo o Rei Demônio?"]},
+    "29": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["How does he know Liv's name? Is he really the Demon King?", "Como ele sabe o nome da Liv? Ele é mesmo o Rei Demônio?"]},
     "31": {"_quem": "Demon King", "_tipo": "301", "Params[1]": ["Demon King", "Rei Demônio"], "Params[2]": ["Help me get rid of these soldiers first. I'll tell you everything later, please!", "Ajude-me a me livrar desses soldados primeiro. Eu te conto tudo mais tarde, por favor!"]},
     "33": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant, let's help this Heteromer first.", "Comandante, vamos ajudar esse Héteromer primeiro."]}
   },

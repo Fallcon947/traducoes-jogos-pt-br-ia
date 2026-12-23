@@ -222,7 +222,7 @@
     "25": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Hm... But Nanami likes this new frame.", "Hm... Mas Nanami gosta deste novo frame."]},
     "26": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Nanami knew Commandant would like it!", "Nanami sabiam que Comandante gostariam!"]},
     "27": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Anyway, since Nanami finally has a new frame, remember to bring Nanami along on the next mission, Commandant!", "De qualquer forma, desde Nanami finalmente tem um novo frame, lembre-se de trazer Nanami na próxima missão, Comandante!"]},
-    "28": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["More people need to see this new Nanami, hehe.", "Mais pessoas precisam ver este novo Nanami, hehe."]}
+    "28": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["More people need to see this new Nanami, hehe.", "Mais pessoas precisam ver esta nova Nanami, hehe."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehg10502bs.tab.bytes": {
     "_nome": "Nanami: Pulse II",
@@ -455,7 +455,7 @@
     "17": {"_quem": "Robotic Voice", "_tipo": "301", "Params[1]": ["Robotic Voice", "Voz Robótica"], "Params[2]": ["Good evening, citizen 【kuroname】.", "Boa noite, cidadão 【kuroname】."]},
     "18": {"_quem": "", "_tipo": "301", "Params[2]": ["The voice sounds extremely familiar to a Babylonia resident like you.", "A voz soa extremamente familiar para um  Babylonia  residente como você."]},
     "19": {"_quem": "", "_tipo": "301", "Params[2]": ["It belongs to the super AI \"Gestalt\".", "Pertence ao Super Al \"Gestalt\"."]},
-    "20": {"_quem": "", "_tipo": "301", "Params[2]": ["But it is not the real Gestalt who is talking to you. It is just one of the things that Maple is able to simulate.", "Mas não é o verdadeiro Gestalt que está falando com você. É apenas uma das coisas que Maple é capaz de simular."]},
+    "20": {"_quem": "", "_tipo": "301", "Params[2]": ["But it is not the real Gestalt who is talking to you. It is just one of the things that Maple is able to simulate.", "Mas não é a verdadeira Gestalt que está falando com você. É apenas uma das coisas que Maple é capaz de simular."]},
     "21": {"_quem": "Gestalt", "_tipo": "301", "Params[2]": ["First of all, happy birthday.", "Primeiro de tudo, feliz aniversário."]},
     "24": {"_quem": "", "_tipo": "301", "Params[2]": ["You hear brief fireworks.", "Você ouve fogos de artifício."]},
     "25": {"_quem": "Gestalt", "_tipo": "301", "Params[2]": ["According to the World Government's \"Citizen Welfare Act\", Chapter 3, Article 291, every citizen connected to Gestalt has the legal right to be matched to others after reaching the physical age of 18.", "De acordo com a \"Lei de Bem-Estar dos Cidadãos\" do Governo Mundial, capítulo 3, artigo 291, todo cidadão ligado à Gestalt tem o direito legal de ser igualado aos outros depois de atingir a idade física de 18."]},
@@ -1344,7 +1344,7 @@
     "144": {"_tipo": "302", "Params[1]": ["You're... a knight?", "Você é... Um cavaleiro?"]},
     "145": {"_quem": "Huge Mecha Rider", "_tipo": "301", "Params[2]": ["Don't make such a fuss. This is Lady Nanami's wish.", "Não faça tanto barulho. Este é o desejo de Lady Nanami."]},
     "146": {"_quem": "", "_tipo": "301", "Params[2]": ["The little girl hides fearfully behind you, yet can't help but take a peek at the knight.", "A garotinha se esconde terrivelmente atrás de você, mas não pode deixar de dar uma olhada no cavaleiro."]},
-    "147": {"_tipo": "302", "Params[1]": ["Where's Nanami? How is she?", "Onde está o Nanami? Como ela está?"]},
+    "147": {"_tipo": "302", "Params[1]": ["Where's Nanami? How is she?", "Onde está a Nanami? Como ela está?"]},
     "148": {"_quem": "Huge Mecha Rider", "_tipo": "301", "Params[2]": ["Lady Nanami is out of danger now.", "Lady Nanami está fora de perigo agora."]},
     "149": {"_quem": "Huge Mecha Rider", "_tipo": "301", "Params[2]": ["She sent me to let you all know that you need to head as far north as you can since the lava is coming.", "Ela me mandou avisar que precisam ir o mais ao norte possível, já que a lava está chegando."]},
     "150": {"_tipo": "302", "Params[1]": ["The lava?", "A lava?"]},

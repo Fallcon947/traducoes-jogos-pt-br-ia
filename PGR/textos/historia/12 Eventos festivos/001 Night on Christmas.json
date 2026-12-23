@@ -265,7 +265,7 @@
     "40": {"_quem": "", "_tipo": "301", "Params[2]": ["(Static)", "(estático)"]},
     "43": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Lee, the snow is letting up. Any problems over there?", "Lee, a neve está caindo. Algum problema por lá?"]},
     "45": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["The White Kuroro's running low on cogs. We've got another two or three minutes at most. Move on to the next phase ASAP, Lucia.", "O Kuroro Branco está sem engrenagens. Temos mais dois ou três minutos no máximo. Passe para a próxima fase o mais rápido possível, Lucia."]},
-    "46": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I still don't know where Nanami is. Things aren't looking good.", "Ainda não sei onde fica o Nanami. As coisas não estão boas."]},
+    "46": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I still don't know where Nanami is. Things aren't looking good.", "Ainda não sei onde fica a Nanami. As coisas não estão boas."]},
     "47": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'll go get her. Try to hold out a little longer. You got this, Lee.", "Vou buscá-la. Tente aguentar mais um pouco. Você consegue, Lee."]},
     "50": {"_quem": "", "_tipo": "301", "Params[2]": ["Beep—", "Bipe—"]}
   },

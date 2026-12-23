@@ -37,7 +37,7 @@
   "genero": "f",
   "notas": "irmã de Lucia",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -48,7 +48,7 @@
   "genero": "m",
   "notas": "CTO de Babylonia",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -56,9 +56,9 @@
   "traducao": "Bianca",
   "categoria": "personagem",
   "genero": "f",
-  "notas": "Purifying Force",
+  "notas": "Força Purificadora",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -68,7 +68,7 @@
   "genero": "m",
   "notas": "consciência agressiva dentro de Kamui",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -78,7 +78,7 @@
   "genero": "m",
   "notas": "Akdilek",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -88,7 +88,7 @@
   "genero": "m",
   "notas": "capitão da Strike Hawk",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -96,9 +96,9 @@
   "traducao": "Gabriel",
   "categoria": "personagem",
   "genero": "m",
-  "notas": "Ascendant arrogante",
+  "notas": "Ascendente arrogante",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -106,9 +106,9 @@
   "traducao": "Gestalt",
   "categoria": "personagem",
   "genero": null,
-  "notas": "IA central de Babylonia",
+  "notas": "IA central de Babylonia; o jogo a trata por \"it\"; \"a Gestalt\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -118,17 +118,17 @@
   "genero": "m",
   "notas": "presidente de Babylonia",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
   "termo": "Huaxu",
   "traducao": "Huaxu",
   "categoria": "personagem",
-  "genero": "m",
-  "notas": "IA de Kowloong",
+  "genero": "f",
+  "notas": "IA de Kowloong; \"a Huaxu\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -138,7 +138,7 @@
   "genero": "f",
   "notas": "\"o Misericordioso\" (título no masculino; pronome \"ela\")",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -148,7 +148,7 @@
   "genero": "f",
   "notas": "Akdilek; negociante",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -158,7 +158,7 @@
   "genero": "m",
   "notas": "Strike Hawk; animado (Camu é a consciência agressiva dentro dele)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -166,9 +166,9 @@
   "traducao": "Karenina",
   "categoria": "personagem",
   "genero": "f",
-  "notas": "Engineering Force",
+  "notas": "Força de Engenharia",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -176,9 +176,9 @@
   "traducao": "Lamia",
   "categoria": "personagem",
   "genero": "f",
-  "notas": "Ascendant manipuladora",
+  "notas": "Ascendente manipuladora",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -188,7 +188,7 @@
   "genero": "m",
   "notas": "atirador e técnico da Gray Raven; sarcástico; irmão de Murray",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -199,7 +199,7 @@
   "genero": "f",
   "notas": "suporte e médica da Gray Raven; tímida e gentil",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -210,7 +210,7 @@
   "genero": "f",
   "notas": "líder de campo da Gray Raven; calma, leal; irmã de Luna",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -218,9 +218,9 @@
   "traducao": "Luna",
   "categoria": "personagem",
   "genero": "f",
-  "notas": "irmã de Lucia; Ascendant/Agent",
+  "notas": "irmã de Lucia; Ascendente e Agente",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -230,7 +230,7 @@
   "genero": "m",
   "notas": "irmão de Lee",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -238,9 +238,9 @@
   "traducao": "Nanami",
   "categoria": "personagem",
   "genero": "f",
-  "notas": "Construct alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa",
+  "notas": "Constructo alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -250,17 +250,17 @@
   "genero": "m",
   "notas": "comandante militar de Babylonia",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
   "termo": "Noctis",
   "traducao": "Noctis",
   "categoria": "personagem",
-  "genero": null,
-  "notas": "Cerberus; brigão e orgulhoso (gênero a confirmar)",
+  "genero": "m",
+  "notas": "Cerberus; brigão e orgulhoso",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -270,7 +270,7 @@
   "genero": "f",
   "notas": "Monarca de Kowloong (\"Lady Qu\")",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -279,9 +279,9 @@
   "traducao": "Roland",
   "categoria": "personagem",
   "genero": "m",
-  "notas": "Ascendant teatral",
+  "notas": "Ascendente teatral",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -291,17 +291,17 @@
   "genero": "f",
   "notas": "Akdilek",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
   "termo": "Teddy",
   "traducao": "Teddy",
   "categoria": "personagem",
-  "genero": null,
-  "notas": "vice-capitã da Engineering Force (gênero a confirmar)",
+  "genero": "f",
+  "notas": "vice-capitã da Força de Engenharia",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -312,7 +312,7 @@
   "genero": "f",
   "notas": "capitã do Cerberus; sarcástica",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -320,19 +320,19 @@
   "traducao": "Vonnegut",
   "categoria": "personagem",
   "genero": "m",
-  "notas": "Agent",
+  "notas": "Agente",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
   "termo": "Wanshi",
   "traducao": "Wanshi",
   "categoria": "personagem",
-  "genero": null,
-  "notas": "Strike Hawk; preguiçoso e sonolento (gênero a confirmar)",
+  "genero": "m",
+  "notas": "Strike Hawk; preguiçoso e sonolento",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -340,9 +340,9 @@
   "traducao": "Watanabe",
   "categoria": "personagem",
   "genero": "m",
-  "notas": "líder dos Forsaken",
+  "notas": "líder dos Abandonados",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {

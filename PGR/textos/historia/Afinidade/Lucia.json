@@ -92,7 +92,7 @@
     "18": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Training... Are you talking about the training Lee mentioned before?", "Treinar... Está falando do treinamento que Lee mencionou antes?"]},
     "19": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Smile...", "Sorria..."]},
     "20": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Understood, I'll try my best.", "Entendido, vou tentar o meu melhor."]},
-    "21": {"_tipo": "302", "Params[1]": ["Objective: To be able to interact with the puppy normally!", "Objetivo: ser capaz de interagir com o cachorro normalmente!"], "Params[3]": ["Objective: To create a Lucia that everyone loves!", "Para criar um Lucia que todos amam!"]},
+    "21": {"_tipo": "302", "Params[1]": ["Objective: To be able to interact with the puppy normally!", "Objetivo: ser capaz de interagir com o cachorro normalmente!"], "Params[3]": ["Objective: To create a Lucia that everyone loves!", "Para criar uma Lucia que todos amam!"]},
     "22": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Understood.", "Entendido."]},
     "24": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant, the difficulty of this mission may be too high for me right now...", "Comandante, a dificuldade desta missão pode ser muito alta para mim agora..."]}
   },
@@ -289,7 +289,7 @@
     "17": {"_tipo": "302", "Params[1]": ["You're afraid of change?", "Você tem medo de mudar?"], "Params[3]": ["I won't allow that.", "Não vou permitir isso."]},
     "18": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'm afraid.", "Estou com medo."]},
     "19": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I know, which is why I can only try to make myself forget these feelings.", "Eu sei, por isso só posso tentar esquecer esses sentimentos."]},
-    "20": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["If I accepted them, I may become an entirely different Lucia than I am now.", "Se eu os aceitar, posso me tornar um Lucia completamente diferente do que sou agora."]},
+    "20": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["If I accepted them, I may become an entirely different Lucia than I am now.", "Se eu os aceitar, posso me tornar uma Lucia completamente diferente do que sou agora."]},
     "21": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Is it really alright for someone like me to feel like that?", "Alguém como eu pode se sentir assim?"]},
     "22": {"_tipo": "302", "Params[1]": ["You are you, Lucia.", "Você é você, Lucia."], "Params[3]": ["I'll still be by your side no matter what happens.", "Ainda estarei ao seu lado, não importa o que aconteça."]},
     "23": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["You're always like that...", "Você é sempre assim..."]},
@@ -506,7 +506,7 @@
     "30": {"_tipo": "302", "Params[1]": ["Then how should I help you?", "Então como devo ajudá-lo?"], "Params[3]": ["There's no need to force it.", "Não precisa forçar."]},
     "31": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'm... I don't think I'm forcing anything. I'm just... trying to treasure what I still hold.", "Eu sou... Não acho que estou forçando nada. Eu só... Tentando valorizar o que ainda tenho."]},
     "32": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Well... Could you please observe my movements, Commandant?", "Bem... Poderia observar meus movimentos, Comandante?"]},
-    "33": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["The memories in my M.I.N.D. show that the old Lucia has trained under your supervision before. Hence, you should be familiar with Lucia's attack patterns and postures.", "As memórias em minha M.I.N.D. mostram que o antigo Lucia treinou sob sua supervisão antes. Assim, você deve estar familiarizado com os padrões de ataque e posturas de Lucia."]},
+    "33": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["The memories in my M.I.N.D. show that the old Lucia has trained under your supervision before. Hence, you should be familiar with Lucia's attack patterns and postures.", "As memórias em minha M.I.N.D. mostram que a antiga Lucia treinou sob sua supervisão antes. Assim, você deve estar familiarizado com os padrões de ataque e posturas de Lucia."]},
     "34": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["You can guide me to better synchronize my frame reflexes with the previous iteration of my consciousness, and I can adapt to this body much faster and reclaim its lost strength.", "Você pode me guiar para sincronizar melhor meus reflexos com a iteração anterior da minha consciência, e eu posso me adaptar a este corpo muito mais rápido e recuperar sua força perdida."]},
     "35": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["So...", "Então..."]},
     "39": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Sorry, Commandant, could I trouble you to come here for a moment?", "Desculpe, Comandante, posso incomodá-la para vir aqui por um momento?"]},
@@ -617,7 +617,7 @@
     "86": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant, while I cannot verify what Ayla has said, please refrain from overt physical contact with others in public spaces.", "Comandante, embora eu não possa verificar o que Ayla disse, por favor, evite contato físico evidente com outros em espaços públicos."]},
     "87": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["For your safety, of course... Right!", "Para sua segurança, é claro... Certo!"]},
     "91": {"_quem": "", "_tipo": "301", "Params[2]": ["Having run out of words, Lucia disappears around a corner, and you are left with Ayla, whose look of amusement fills the hallway.", "Após ficar sem palavras, Lucia desaparecem em uma esquina, e você fica com Ayla, cujo olhar de diversão enche o corredor."]},
-    "92": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["I was just trying a harmless prank on dear Lucia, but now... My, my, Commandant, seems like you're in troubled waters...", "Estava apenas tentando uma brincadeira inofensiva no querido Lucia, mas agora... Nossa, Comandante, parece que você está em águas conturbadas..."]}
+    "92": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["I was just trying a harmless prank on dear Lucia, but now... My, my, Commandant, seems like you're in troubled waters...", "Estava apenas tentando uma brincadeira inofensiva na querida Lucia, mas agora... Nossa, Comandante, parece que você está em águas conturbadas..."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehg10204bs.tab.bytes": {
     "_nome": "Lucia: Plume IV",
@@ -729,7 +729,7 @@
     "18": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["...As much as I would like to say \"yes\", I left it up to the support staff, in the interest of your health.", "Por mais que eu queira dizer \"sim\", deixei para o pessoal de apoio, no interesse da sua saúde."]},
     "19": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["It should be good. I didn't get to taste-test, but I trust the chefs.", "Deve ser bom. Eu não cheguei a provar o gosto, mas eu confio nos chefs."]},
     "20": {"_quem": "", "_tipo": "301", "Params[2]": ["While you eat, you listen to Lucia talk at length about current events.", "Enquanto você come, você ouve Lucia falar longamente sobre eventos atuais."]},
-    "21": {"_quem": "", "_tipo": "301", "Params[2]": ["Once, you were worried about her turning into a different person after the procedure. But from her words and actions, the new Lucia is simply a little more \"playful.\"", "Uma vez, você estava preocupado com ela se tornando uma pessoa diferente depois do procedimento. Mas, pelas palavras e ações dela, o novo Lucia é apenas um pouco mais \"jogante\"."]},
+    "21": {"_quem": "", "_tipo": "301", "Params[2]": ["Once, you were worried about her turning into a different person after the procedure. But from her words and actions, the new Lucia is simply a little more \"playful.\"", "Uma vez, você estava preocupado com ela se tornando uma pessoa diferente depois do procedimento. Mas, pelas palavras e ações dela, a nova Lucia é apenas um pouco mais \"jogante\"."]},
     "23": {"_quem": "", "_tipo": "301", "Params[2]": ["As the moon rises high, Lucia suddenly goes quiet, her eyes closing as if in prayer.", "Quando a lua sobe, Lucia de repente se cala, seus olhos se fecham como em oração."]},
     "24": {"_tipo": "302", "Params[1]": ["What are you doing?", "O que você está fazendo?"], "Params[3]": ["Are you tired?", "Você está cansado?"]},
     "25": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'm summoning the aliens, Commandant. Want to join in?", "Estou convocando os alienígenas, Comandante. Quer se juntar a nós?"]},

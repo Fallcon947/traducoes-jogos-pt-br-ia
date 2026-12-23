@@ -425,7 +425,7 @@
     "56": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Well then, allow me, your trusty squire, to clear the danger ahead for you!", "Então, permita-me, seu escudeiro fiel, limpar o perigo que está à sua frente!"]},
     "58": {"_quem": "", "_tipo": "301", "Params[2]": ["Kamui sets down the picnic basket and steps directly onto the stones in the stream. Turning around, he extends a hand to you.", "Kamui coloca a cesta de piquenique e pisa diretamente nas pedras no córrego. Virando-se, ele estende uma mão para você."]},
     "59": {"_tipo": "302", "Params[1]": ["(Reach out in response)", "(Aproxime-se em resposta)"], "Params[3]": ["Let's do this together!", "Vamos fazer isso juntos!"]},
-    "60": {"_quem": "", "_tipo": "301", "Params[2]": ["Warmth spreads from Kamui's palm as he grips your hand firmly.", "A temperatura se espalha da palma da Kamui enquanto ele segura sua mão firmemente."]},
+    "60": {"_quem": "", "_tipo": "301", "Params[2]": ["Warmth spreads from Kamui's palm as he grips your hand firmly.", "A temperatura se espalha da palma do Kamui enquanto ele segura sua mão firmemente."]},
     "63": {"_quem": "", "_tipo": "301", "Params[2]": ["Stepping onto the stones with all the confidence of a hero...", "Entrando nas pedras com toda a confiança de um herói..."]},
     "66": {"_quem": "", "_tipo": "301", "Params[2]": ["You immediately lose balance on the slick moss before finding solid footing, and your hand slips from Kamui's grasp.", "Você perde o equilíbrio imediatamente no musgo liso antes de encontrar pé firme, e sua mão desliza de Kamui de alcance."]},
     "68": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["【kuroname】!", "【kuroname】!"]},

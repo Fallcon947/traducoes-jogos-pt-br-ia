@@ -187,7 +187,7 @@
   "assets/temp/bytes/client/movie/movies/moviejz10206eb.tab.bytes": {
     "_nome": "Lingering Warmth",
     "4": {"_quem": "Human Soldier", "_tipo": "301", "Params[1]": ["Human Soldier", "Soldado Humano"], "Params[2]": ["If we hadn't found you on the road, you would have already been dead.", "Se não tivéssemos te encontrado na estrada, já estaria morto."]},
-    "6": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Luna... Where's Luna?", "Luna... Onde está o Luna?"]},
+    "6": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Luna... Where's Luna?", "Luna... Onde está a Luna?"]},
     "8": {"_quem": "Human Soldier", "_tipo": "301", "Params[1]": ["Human Soldier", "Soldado Humano"]},
     "10": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["Your sister, her procedure failed.", "Sua irmã, o procedimento falhou."]},
     "13": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Failed...", "Falha..."]},
