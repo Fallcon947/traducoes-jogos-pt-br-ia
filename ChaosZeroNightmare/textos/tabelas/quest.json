@@ -1313,7 +1313,7 @@
   "quest_system@title@tuto_quest_004": ["The Path to Mastery", null],
   "quest_system@desc@tuto_quest_001": ["To settle in a new galaxy, you need to have the skills. Use the simulation room training to train your fighters.", null],
   "quest_system@desc@tuto_quest_002": ["Partners are just as important as agents who participate directly in combat. Use the Simulation Room training to strengthen your partners.", null],
-  "quest_system@desc@tuto_quest_003": ["Our combatants possess unknown powers. You can awaken their latent abilities using special materials obtained from ego research in the simulation room. It will surely help us on the journey ahead.", null],
+  "quest_system@desc@tuto_quest_003": ["Our combatants possess unknown powers. You can awaken their latent abilities using special materials obtained from ego research in the simulation room. It will surely help us on the journey ahead.", "Nossos combatentes têm poderes desconhecidos. Você pode despertar as habilidades latentes deles com materiais especiais obtidos na pesquisa de ego da sala de simulação. Isso com certeza vai nos ajudar na jornada que temos pela frente."],
   "quest_system@desc@tuto_quest_004": ["Combatants can reach higher stages through promotion. Train them through simulations and promotion tests in the Simulation Room.", null],
   "quest_system@quest_subject_name@complete": ["Complete", null],
   "quest_system@client_text@1": ["Mission complete. Returning to ship.", null],
@@ -1344,5 +1344,5 @@
   "quest_system@condition_name@chaos_mission_quest_12": ["Make contact with Anis at the heart of Chaos", null],
   "quest_system@condition_name@chaos_mission_quest_13": ["Track the Herald of Judgment and Recapture Sig", null],
   "quest_system@condition_name@chaos_mission_quest_14": ["Check the Final Ending", null],
-  "quest_system@condition_name@chaos_mission_quest_15": ["Tracking the Stolen Cartridge", null]
+  "quest_system@condition_name@chaos_mission_quest_15": ["Tracking the Stolen Cartridge", "No Rastro do Cartucho Roubado"]
 }

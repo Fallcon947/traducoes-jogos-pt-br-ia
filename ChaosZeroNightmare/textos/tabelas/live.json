@@ -170,8 +170,8 @@
   "live_event_lobby@voice_text@live_event_lobby_30138_1": ["Wow, look over there, Captain. Snowflake lights! They're so pretty...", "Uau, olha ali, Comandante. Luzes de floco de neve! São tão bonitas..."],
   "live_event_lobby@voice_text@live_event_lobby_30138_2": ["Thank you for watching the first snow with me, Captain.", "Obrigada por ver a primeira neve comigo, Comandante."],
   "live_event_lobby@voice_text@live_event_lobby_30138_3": ["Do you think we can watch next year's first snow together too?", "Acha que podemos ver a primeira neve do ano que vem juntos também?"],
-  "live_event@name@live_event_30142": ["A Flavor That Melts Your Clothes", null],
-  "live_event_lobby@voice_text@live_event_lobby_30142_1": ["Oh, welcome, Captain.", null],
-  "live_event_lobby@voice_text@live_event_lobby_30142_2": ["I'm terribly sorry, but the only food left is what's on me... Would this do?", null],
-  "live_event_lobby@voice_text@live_event_lobby_30142_3": ["Here, have as much as you'd like!", null]
+  "live_event@name@live_event_30142": ["A Flavor That Melts Your Clothes", "Um Sabor de Derreter as Roupas"],
+  "live_event_lobby@voice_text@live_event_lobby_30142_1": ["Oh, welcome, Captain.", "Ah, que bom que veio, Comandante."],
+  "live_event_lobby@voice_text@live_event_lobby_30142_2": ["I'm terribly sorry, but the only food left is what's on me... Would this do?", "Sinto muito mesmo, mas a única comida que sobrou é a que está comigo... Serve?"],
+  "live_event_lobby@voice_text@live_event_lobby_30142_3": ["Here, have as much as you'd like!", "Toma, coma o quanto quiser!"]
 }

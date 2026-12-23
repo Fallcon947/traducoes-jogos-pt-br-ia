@@ -834,7 +834,7 @@
   "char_info@specialty@20036_info": ["Sensitive hearing", null],
   "char_info@specialty@20038_info": ["Communications Relay", null],
   "char_info@background_text@20001_info": ["<color_darkgray>Genius with the intelligence of Starlight.</><br>The youngest genius currently in Terrascion. While not necessarily the best, she is certainly the youngest. She often insists that she must protect Seraphim and Ponopoko as their mother. Interestingly, Seraphim and Ponopoko seem to want to protect Arwen in return, indicating a mutually supportive relationship.", null],
-  "char_info@background_text@20002_info": ["<color_darkgray>Peltion's test subject.</><br>Once known by the designation GA01 during her time as a test subject. After escaping the lab that created her, she experienced various ordeals before being rescued by the captain and now resides on the SS Nightmare. She is searching for Narja, another test subject created in the same lab.", null],
+  "char_info@background_text@20002_info": ["<color_darkgray>Peltion's test subject.</><br>Once known by the designation GA01 during her time as a test subject. After escaping the lab that created her, she experienced various ordeals before being rescued by the captain and now resides on the SS Nightmare. She is searching for Narja, another test subject created in the same lab.", "<color_darkgray>Cobaia de Peltion.</><br>Era conhecida pela designação GA01 na época em que era cobaia. Depois de fugir do laboratório que a criou, passou por várias provações até ser resgatada pelo Comandante e hoje vive na SS Nightmare. Ela procura Narja, outra cobaia criada no mesmo laboratório."],
   "char_info@background_text@20003_info": ["<color_darkgray>A careless potion maker.</><br>She's affiliated with the Ironrain Antelope Research Lab and has extensive knowledge regarding medicine and potions, but she's still inexperienced and prone to making mistakes. She finds joy in helping others with her abilities. She has a habit of stretching the ends of her sentences.", null],
   "char_info@background_text@20004_info": ["<color_darkgray>Mechanical engineer of the Buffalo Bomb Squad.</><br>Although part of the bomb squad, she is more interested in the production and deployment of machines and missiles than explosives. Capable of handling all sorts of machinery, her favorite is the Ultimate Missile Turret. A severe workaholic, she often compulsively maintains her machines.", null],
   "char_info@background_text@20005_info": ["<color_darkgray>Ambition of Innos.</><br>She is a genius who overcame frailty and helplessness with ambition, determination, and extraordinary intelligence. She obtained a forbidden grimoire and now wields the power of an unknown entity. Despite the risks associated with this power and her personality flaws, Eishlen is undeniably a key figure in Sileyma.", null],
@@ -3332,9 +3332,9 @@
   "char_base@name@30136": ["Blazebell", null],
   "char_base@name@30137": ["Vivian", null],
   "char_base@name@30139": ["Edelyn", null],
-  "char_combatant@dice_technique_desc@30142@array_1": ["Let me show you the analytical skills of a Chaos Provisioner!", null],
-  "char_combatant@dice_technique_desc@30142@array_2": ["Analysis is the most important thing when it comes to improving your survival odds.", null],
-  "char_base@name@30142": ["Ethea", null],
-  "char_base@english_name@30142": ["Ethea", null],
-  "char_base@name@30143": ["Tonya", null]
+  "char_combatant@dice_technique_desc@30142@array_1": ["Let me show you the analytical skills of a Chaos Provisioner!", "Vou mostrar a capacidade de análise de uma Fornecedora do Caos!"],
+  "char_combatant@dice_technique_desc@30142@array_2": ["Analysis is the most important thing when it comes to improving your survival odds.", "Análise é o mais importante para aumentar as chances de sobreviver."],
+  "char_base@name@30142": ["Ethea", "Ethea"],
+  "char_base@english_name@30142": ["Ethea", "Ethea"],
+  "char_base@name@30143": ["Tonya", "Tonya"]
 }
