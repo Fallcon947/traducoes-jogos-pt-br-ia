@@ -88,7 +88,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-91 termos (60 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+128 termos (97 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -96,6 +96,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 |---|---|---|---|---|
 | Chosen One | o Escolhido |  | título do Comandante em Begin Anew; decisão: manter | — |
 | Commandant | Comandante |  |  | comandante (minúsculo como título) |
+| Madam | Madame | fem. | forma de tratamento com nome ("Madame Monzano") | — |
 | The Merciful One | o Misericordioso |  | Ishmael; título no masculino; o pronome continua "ela" | a Misericordiosa |
 
 **Personagens**
@@ -108,6 +109,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Camu* | (manter) | masc. | consciência agressiva dentro de Kamui | — |
 | Changyu* | (manter) | masc. | Akdilek | — |
 | Chrome* | (manter) | masc. | capitão da Strike Hawk | — |
+| Froggie | (manter) |  | sapo dos desenhos e pelúcias | Sapinho |
 | Gabriel* | (manter) | masc. | Ascendant arrogante | — |
 | Gestalt* | (manter) |  | IA central de Babylonia | — |
 | Hassen* | (manter) | masc. | presidente de Babylonia | — |
@@ -124,6 +126,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Murray* | (manter) | masc. | irmão de Lee | — |
 | Nanami* | (manter) | fem. | Construct alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa | — |
 | Nikola* | (manter) | masc. | comandante militar de Babylonia | — |
+| No. 21 | (manter) | fem. |  | Nº 21 |
 | Noctis* | (manter) |  | Cerberus; brigão e orgulhoso (gênero a confirmar) | — |
 | Qu* | (manter) | fem. | Monarca de Kowloong ("Lady Qu") | — |
 | Roland* | (manter) | masc. | Ascendant teatral | — |
@@ -139,14 +142,20 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
 |---|---|---|---|---|
 | Agent | Agente |  | da Ascension Network | — |
+| Arctic Route Union | União da Rota Ártica | fem. |  | União da Rota do Ártico |
 | Ascendant | Ascendente |  | com maiúscula; plural Ascendentes | ascendentes |
 | Ascension Network | Rede de Ascensão | fem. |  | dos Rede de Ascensão |
 | Cerberus | (manter) | masc. | esquadrão | — |
 | Church of Machina | Igreja de Machina |  |  | — |
+| Command Bureau | Gabinete de Comando | masc. |  | Bureau de Comando, Departamento de Comando |
 | Control Court | Tribunal de Controle |  |  | — |
+| Dark Aries | (manter) | fem. | esquadrão | Áries Sombrio |
 | Engineering Force | Força de Engenharia |  |  | — |
 | Forsaken | Abandonados |  |  | Renegados |
 | Gray Raven | (manter) | fem. | esquadrão: "a Gray Raven", "o esquadrão Gray Raven" | — |
+| Hetero-Hive Mother | Mãe da Heterocolmeia | fem. |  | Hetero-Colmeia |
+| Mechanoid | Mecanoide | masc. | sem acento (Acordo Ortográfico) | Mecanóide, Mecanóides |
+| Nozzle | (manter) | masc. | inimigo; nome próprio | Bocal |
 | Parliament | Parlamento |  |  | — |
 | Purifying Force | Força Purificadora |  |  | Força de Purificação |
 | Scavenger | Catador |  | plural Catadores | carniceiros, caxugas |
@@ -176,7 +185,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
 |---|---|---|---|---|
 | Co-Bot | (manter) |  |  | — |
-| Construct | Constructo | masc. |  | — |
+| Construct | Constructo | masc. |  | Construct, Constructs |
 | Corrupted | Corrompidos |  |  | — |
 | Deep M.I.N.D. | M.I.N.D. Profunda |  |  | — |
 | EMP | PEM |  |  | — |
@@ -202,14 +211,62 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Red Tide | Maré Vermelha |  |  | Maré Corrupta ou Vermelha |
 | Sagemachina | (manter) |  |  | Sátima |
 | Spear of F.O.S. | Lança da F.O.S. |  |  | — |
+| Tabula Akasha | (manter) | fem. |  | Tábua Akasha |
 | Uniframe | (manter) |  |  | — |
 | zero-point reactor | reator de ponto zero |  |  | — |
+
+**Modos, menus e sistemas**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Corrupted Tide | Maré Corrompida | fem. |  | Maré corrompida |
+| Phantom Pain Cage | Jaula da Dor Fantasma | fem. |  | — |
 
 **Combate e efeitos**
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
 |---|---|---|---|---|
+| 3-Ping | (manter) | masc. | jogada com 3 orbes iguais (também 1-Ping e 2-Ping); o verbo "to ping" = ativar (seção 12) | pingar, pingado, pingados |
+| Berserk | Fúria | fem. | "Modo Fúria", "Forma Fúria"; não vale para "Berserker" (nome) | Modo Berserk, Forma Berserk |
+| Core Passive | Núcleo Passivo | masc. |  | Passiva Central |
+| Dodge Gauge | Barra de Esquiva | fem. |  | Medidor de Esquiva |
+| Finishing Move | Golpe Final | masc. |  | Movimento de Finalização |
+| Hypermatrix | Hipermatriz | fem. |  | Hipermatrix |
+| Matrix | Matriz | fem. | plural: Matrizes | Matrix |
+| Ping Skill | Habilidade de Ping | fem. |  | — |
 | Signal Orb | Orbe de Sinal |  |  | — |
+| Signature Energy | Energia de Assinatura | fem. |  | — |
+| Signature Move | Golpe de Assinatura | masc. | ataque supremo, gasta Energia de Assinatura; "Signature" sozinho = Assinatura | Movimento de Assinatura, Movimentos de Assinatura |
+| Super Armor | Super Armadura | fem. |  | Superarmadura |
+| Teleport | Teletransporte | masc. | o verbo continua "teleportar-se" | Teleporte |
+| Ultima Slash | Corte Ultima | masc. |  | Corte Supremo |
+
+**Cartas e classes**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Amplifier | Amplificador | masc. | classe de personagem | — |
+| Annihilator | Aniquilador | masc. | classe de personagem | — |
+| Attacker | Atacante | masc. | classe de personagem | — |
+| Breaker | Rompedor | masc. | classe de personagem; não vale para nomes próprios (Heaven Breaker, Helm Breaker) | Disjuntor, Omniframes Quebradores |
+| Observer | Observador | masc. | classe de personagem | — |
+| Overlinker | Interligador | masc. | classe de personagem | Overlinker, Overlinkers |
+| Support | Suporte | masc. | classe de personagem | — |
+| Tank | Tanque | masc. | classe de personagem | — |
+| Vanguard | Vanguarda | fem. | classe de personagem | — |
+
+**Atributos**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| CRIT Rate | Taxa CRIT | fem. |  | Taxa de CRIT |
+
+**Interface**
+
+| Inglês | PT-BR (usar) | Gênero | Notas | Variantes (corrigir) |
+|---|---|---|---|---|
+| Affection | Afinidade | fem. | o sistema de Afinidade; o sentimento, em diálogo, traduz-se pelo contexto | — |
+| Stamina | Vigor | masc. | também no Dormitório; "Resistência" fica para Resistance | — |
 <!-- glossario:fim -->
 
 ### 2.6. Regras próprias do PGR
@@ -544,6 +601,17 @@ Decisões de estilo e de termos tomadas pelo usuário. Os termos aprovados ficam
 3. Esquadrões: "o esquadrão Gray Raven", "a Gray Raven" (seção 2.6).
 4. Pendentes: "Iron Maiden" (hoje "Donzela de Ferro"; ficar em inglês como os outros nomes próprios?) e títulos
    compostos com nome ("Capitão Gunnar", mantidos traduzidos).
+5. **Ping.** Não é a latência da rede: é gastar orbes para usar a habilidade deles.
+   - Nome da jogada ou do sistema: fica "Ping" ("3-Ping", "Habilidade de Ping", "Barra de Pings").
+   - Verbo sobre o orbe ("ping a Red Orb", "orbs pinged"): **ativar** ("ativar um Orbe Vermelho", "orbes ativados").
+     Nunca "pingar" nem "tocar". Se a frase também tiver "trigger", use "acionar" para ele ("ativar orbes aciona...").
+   - "Tap" é o toque na tela: "Toque em Orbe Vermelho".
+6. **Classes** sempre em português: Atacante, Tanque, Suporte, Amplificador, Vanguarda, Aniquilador, Observador,
+   Rompedor (Breaker) e Interligador (Overlinker). Nomes próprios com "Breaker" (Heaven Breaker) não são a classe.
+7. **"the commandant"** no meio da frase leva artigo: "o/do/ao Comandante" ("causa 3 de Dano ao Comandante"). O
+   artigo não libera adjetivo com gênero: a regra 2 da seção 1 continua valendo.
+8. **Nomes de Revestimentos** iguais aos de `personagens/fashion.json`, em todos os arquivos. Nomes de personagem ou
+   de frame que aparecem nas mesmas listas (BLACK★ROCK SHOOTER, Daybreak) ficam em inglês.
 
 
 ---
@@ -601,7 +669,7 @@ Termos de interface já usados no jogo, com o número de ocorrências quando o l
 | Leia | (manter) | 29 |
 | Ping Blue Orb | Ping Orbe Azul | 29 |
 | Affectionate Melody | Melodia Afetuosa | 28 |
-| Signature Move | Movimento de Assinatura | 28 |
+| Signature Move | Golpe de Assinatura | 28 |
 | Camu | (manter) | 26 |
 | Jetavie | (manter) | 26 |
 | Simulated Siege | Cerco Simulado | 25 |

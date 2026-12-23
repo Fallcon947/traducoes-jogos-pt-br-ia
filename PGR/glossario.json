@@ -631,7 +631,10 @@
   "categoria": "conceito",
   "genero": "m",
   "notas": "",
-  "variantes": [],
+  "variantes": [
+   "Construct",
+   "Constructs"
+  ],
   "status": "aprovado",
   "maiusculas": true
  },
@@ -921,5 +924,437 @@
   "notas": "",
   "variantes": [],
   "status": "aprovado"
+ },
+ {
+  "termo": "Signature Move",
+  "traducao": "Golpe de Assinatura",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "ataque supremo, gasta Energia de Assinatura; \"Signature\" sozinho = Assinatura",
+  "variantes": [
+   "Movimento de Assinatura",
+   "Movimentos de Assinatura"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Signature Energy",
+  "traducao": "Energia de Assinatura",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "3-Ping",
+  "traducao": "3-Ping",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "jogada com 3 orbes iguais (também 1-Ping e 2-Ping); o verbo \"to ping\" = ativar (seção 12)",
+  "variantes": [
+   "pingar",
+   "pingado",
+   "pingados"
+  ],
+  "status": "aprovado",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Ping Skill",
+  "traducao": "Habilidade de Ping",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Core Passive",
+  "traducao": "Núcleo Passivo",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Passiva Central"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Finishing Move",
+  "traducao": "Golpe Final",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Movimento de Finalização"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Super Armor",
+  "traducao": "Super Armadura",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Superarmadura"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Berserk",
+  "traducao": "Fúria",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "\"Modo Fúria\", \"Forma Fúria\"; não vale para \"Berserker\" (nome)",
+  "variantes": [
+   "Modo Berserk",
+   "Forma Berserk"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Ultima Slash",
+  "traducao": "Corte Ultima",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Corte Supremo"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Dodge Gauge",
+  "traducao": "Barra de Esquiva",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Medidor de Esquiva"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Matrix",
+  "traducao": "Matriz",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "plural: Matrizes",
+  "variantes": [
+   "Matrix"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Hypermatrix",
+  "traducao": "Hipermatriz",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Hipermatrix"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Teleport",
+  "traducao": "Teletransporte",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "o verbo continua \"teleportar-se\"",
+  "variantes": [
+   "Teleporte"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "CRIT Rate",
+  "traducao": "Taxa CRIT",
+  "categoria": "atributo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Taxa de CRIT"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Attacker",
+  "traducao": "Atacante",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe de personagem",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Tank",
+  "traducao": "Tanque",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe de personagem",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Amplifier",
+  "traducao": "Amplificador",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe de personagem",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Support",
+  "traducao": "Suporte",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe de personagem",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Vanguard",
+  "traducao": "Vanguarda",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "classe de personagem",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Annihilator",
+  "traducao": "Aniquilador",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe de personagem",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Observer",
+  "traducao": "Observador",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe de personagem",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Breaker",
+  "traducao": "Rompedor",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe de personagem; não vale para nomes próprios (Heaven Breaker, Helm Breaker)",
+  "variantes": [
+   "Disjuntor",
+   "Omniframes Quebradores"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Overlinker",
+  "traducao": "Interligador",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "classe de personagem",
+  "variantes": [
+   "Overlinker",
+   "Overlinkers"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Stamina",
+  "traducao": "Vigor",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "também no Dormitório; \"Resistência\" fica para Resistance",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Affection",
+  "traducao": "Afinidade",
+  "categoria": "interface",
+  "genero": "f",
+  "notas": "o sistema de Afinidade; o sentimento, em diálogo, traduz-se pelo contexto",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Corrupted Tide",
+  "traducao": "Maré Corrompida",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Maré corrompida"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Phantom Pain Cage",
+  "traducao": "Jaula da Dor Fantasma",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Command Bureau",
+  "traducao": "Gabinete de Comando",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Bureau de Comando",
+   "Departamento de Comando"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Arctic Route Union",
+  "traducao": "União da Rota Ártica",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "União da Rota do Ártico"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Hetero-Hive Mother",
+  "traducao": "Mãe da Heterocolmeia",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Hetero-Colmeia"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Mechanoid",
+  "traducao": "Mecanoide",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "sem acento (Acordo Ortográfico)",
+  "variantes": [
+   "Mecanóide",
+   "Mecanóides"
+  ],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Nozzle",
+  "traducao": "Nozzle",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "inimigo; nome próprio",
+  "variantes": [
+   "Bocal"
+  ],
+  "status": "aprovado",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Dark Aries",
+  "traducao": "Dark Aries",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "esquadrão",
+  "variantes": [
+   "Áries Sombrio"
+  ],
+  "status": "aprovado",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Madam",
+  "traducao": "Madame",
+  "categoria": "tratamento",
+  "genero": "f",
+  "notas": "forma de tratamento com nome (\"Madame Monzano\")",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "No. 21",
+  "traducao": "No. 21",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Nº 21"
+  ],
+  "status": "aprovado",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Froggie",
+  "traducao": "Froggie",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "sapo dos desenhos e pelúcias",
+  "variantes": [
+   "Sapinho"
+  ],
+  "status": "aprovado",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Tabula Akasha",
+  "traducao": "Tabula Akasha",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Tábua Akasha"
+  ],
+  "status": "aprovado",
+  "traduzir": false,
+  "maiusculas": true
  }
 ]
