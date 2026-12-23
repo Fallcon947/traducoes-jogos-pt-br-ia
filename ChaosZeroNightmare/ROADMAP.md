@@ -18,16 +18,16 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-18 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-23 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**71,5% traduzido**: 125.574 de 175.742 textos (50.168 pendentes). Arquivos: 239 de 261 completos; faltam 22 (2 🔄 parciais e 20 ⬜ não iniciados).
+**73,0% traduzido**: 133.245 de 182.472 textos (49.227 pendentes). Arquivos: 250 de 272 completos; faltam 22 (22 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
-| cenas | 100,0% | 15.609 / 15.609 | 0 | 34 / 0 / 0 | 0 |
-| historia | 100,0% | 77.623 / 77.623 | 0 | 27 / 0 / 0 | 0 |
-| interface | 100,0% | 12.677 / 12.677 | 0 | 94 / 0 / 0 | 0 |
-| tabelas | 28,2% | 19.665 / 69.833 | 50.168 | 84 / 2 / 20 | 22 |
+| cenas | 100,0% | 16.792 / 16.792 | 0 | 36 / 0 / 0 | 0 |
+| historia | 100,0% | 79.865 / 79.865 | 0 | 29 / 0 / 0 | 0 |
+| interface | 100,0% | 13.040 / 13.040 | 0 | 96 / 0 / 0 | 0 |
+| tabelas | 32,4% | 23.548 / 72.775 | 49.227 | 89 / 22 / 0 | 22 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -140,7 +140,7 @@ Têm fim; as concluídas vêm primeiro.
 
 ## 5. Interface principal (`interface/ui_*`) — ✅ concluída
 
-<!-- etapa: interface/ui_ -->**Progresso:** ✅ 100% (3.770 textos em 47 arquivo(s)).<!-- /etapa -->
+<!-- etapa: interface/ui_ -->**Progresso:** ✅ 100% (3.970 textos em 48 arquivo(s)).<!-- /etapa -->
 
 3.770 textos curtos, ~22 mil palavras. Menus, botões, títulos de tela. É o que aparece o tempo todo e serve de
 base para a memória (os mesmos rótulos se repetem em tabelas e cenas).
@@ -150,14 +150,14 @@ base para a memória (os mesmos rótulos se repetem em tabelas e cenas).
 
 ## 6. Demais textos de interface (`interface/` fora de `ui_*`) — ✅ concluída
 
-<!-- etapa: interface/ !interface/ui_ -->**Progresso:** ✅ 100% (8.907 textos em 47 arquivo(s)).<!-- /etapa -->
+<!-- etapa: interface/ !interface/ui_ -->**Progresso:** ✅ 100% (9.070 textos em 48 arquivo(s)).<!-- /etapa -->
 
 8.906 textos, ~104 mil palavras: popups, toasts, erros, tutoriais rápidos, títulos, SNS, Unigram (mensagens),
 aconselhamento, cidade.
 
 ## 7. História principal (`historia/story_main_*`) — ✅ concluída
 
-<!-- etapa: historia/story_main -->**Progresso:** ✅ 100% (24.570 textos em 7 arquivo(s)).<!-- /etapa -->
+<!-- etapa: historia/story_main -->**Progresso:** ✅ 100% (25.893 textos em 8 arquivo(s)).<!-- /etapa -->
 
 24.570 falas, ~224 mil palavras. Traduzir parte por parte, na ordem, com o contexto contínuo (quem fala, fala
 anterior). Um agente ou sessão por bloco de ~1.000 falas.
@@ -179,7 +179,7 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 
 ## 8. Cartas, combatentes e combate (`tabelas/card`, `combatant`, `keyword`, `ego`, `relic`, `savedata`, `stat`, `class`) — ⬜ [muito alto]
 
-<!-- etapa: tabelas/card.json tabelas/combatant.json tabelas/keyword.json tabelas/ego.json tabelas/relic.json tabelas/savedata.json tabelas/stat.json tabelas/class.json -->**Progresso:** 10,0% (1.092 de 10.876 textos); 9.784 pendentes em 3 de 8 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/card.json tabelas/combatant.json tabelas/keyword.json tabelas/ego.json tabelas/relic.json tabelas/savedata.json tabelas/stat.json tabelas/class.json -->**Progresso:** 16,2% (1.826 de 11.243 textos); 9.417 pendentes em 3 de 8 arquivo(s).<!-- /etapa -->
 
 ~12 mil textos, ~95 mil palavras. Descrições com muitas marcações (`$Shield$`, `<color_orange>`, `{0}`):
 o QA de marcas é essencial. Seguir o glossário à risca (palavras-chave de carta). Vem cedo porque aparece em
@@ -187,14 +187,14 @@ toda partida.
 
 ## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — 🔄 cenas prontas, faltam os encontros [muito alto]
 
-<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** 61,4% (15.609 de 25.440 textos); 9.831 pendentes em 1 de 35 arquivo(s).<!-- /etapa -->
+<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** 63,4% (17.043 de 26.862 textos); 9.819 pendentes em 1 de 37 arquivo(s).<!-- /etapa -->
 
 15.609 falas de cenas (~159 mil palavras) e 9.831 textos de encontros (~39 mil palavras). As cenas têm quem
 fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 10. Histórias secundárias (`historia/` fora de `story_main`) — ✅ concluída
 
-<!-- etapa: historia/ !historia/story_main -->**Progresso:** ✅ 100% (53.053 textos em 20 arquivo(s)).<!-- /etapa -->
+<!-- etapa: historia/ !historia/story_main -->**Progresso:** ✅ 100% (53.972 textos em 21 arquivo(s)).<!-- /etapa -->
 
 | Arquivo | Falas | Estado |
 |---|---:|---|
@@ -209,7 +209,7 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 
 ## 11. Demais tabelas (`tabelas/` restantes) — ⬜ [muito alto]
 
-<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 32,7% (14.826 de 45.379 textos); 30.553 pendentes em 18 de 96 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 37,0% (17.651 de 47.642 textos); 29.991 pendentes em 18 de 101 arquivo(s).<!-- /etapa -->
 
 ~45 mil textos, ~400 mil palavras: itens, conquistas, missões, cidade, tutoriais, tooltips, codex, arquivo,
 eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Priorizar o que aparece em menus
@@ -238,7 +238,7 @@ capítulo e corrigindo gênero, falas trocadas, vozes e glossário. Passo a pass
 mapa, condições das etapas e registros de aconselhamento. Traduzir antes de revisar o capítulo correspondente.
 **[alto]** (1.601 textos diferentes, ~42 mil palavras).
 
-<!-- etapa: tabelas/story.json -->**Progresso:** ✅ 100% (3.747 textos em 1 arquivo(s)).<!-- /etapa -->
+<!-- etapa: tabelas/story.json -->**Progresso:** ✅ 100% (3.820 textos em 1 arquivo(s)).<!-- /etapa -->
 
 **13.2 Revisão, capítulo por capítulo**, na ordem (`python extrator/revisar.py capitulos` mostra o que já foi feito):
 
@@ -262,36 +262,36 @@ arquivo.
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-18; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-23; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
 ## tabelas
 
-28,2% traduzido · 50.168 pendentes · 22 arquivo(s) faltando (2 🔄, 20 ⬜) e 84 ✅ completo(s).
+32,4% traduzido · 49.227 pendentes · 22 arquivo(s) faltando (22 🔄, 0 ⬜) e 89 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
-| ⬜ | `tabelas/encounter.json` | 0,0% | 9.831 | 9.831 |
-| ⬜ | `tabelas/card.json` | 0,0% | 5.329 | 5.329 |
-| ⬜ | `tabelas/tooltip.json` | 0,0% | 4.261 | 4.261 |
-| ⬜ | `tabelas/town.json` | 0,0% | 3.708 | 3.708 |
-| ⬜ | `tabelas/char.json` | 0,0% | 3.333 | 3.333 |
-| ⬜ | `tabelas/combatant.json` | 0,0% | 3.291 | 3.291 |
-| ⬜ | `tabelas/item.json` | 0,0% | 2.580 | 2.580 |
-| ⬜ | `tabelas/zero.json` | 0,0% | 2.528 | 2.528 |
-| ⬜ | `tabelas/disaster.json` | 0,0% | 1.850 | 1.850 |
-| ⬜ | `tabelas/event.json` | 0,0% | 1.774 | 1.774 |
-| ⬜ | `tabelas/supporter.json` | 0,0% | 1.400 | 1.400 |
-| ⬜ | `tabelas/quest.json` | 0,0% | 1.345 | 1.345 |
-| ⬜ | `tabelas/achievement.json` | 0,0% | 1.207 | 1.207 |
-| ⬜ | `tabelas/fate.json` | 0,0% | 1.015 | 1.015 |
-| ⬜ | `tabelas/tutorial.json` | 0,0% | 1.006 | 1.006 |
-| ⬜ | `tabelas/monster.json` | 0,0% | 979 | 979 |
-| ⬜ | `tabelas/actor.json` | 0,0% | 954 | 954 |
-| ⬜ | `tabelas/speech.json` | 0,0% | 858 | 858 |
-| ⬜ | `tabelas/i.json` | 0,0% | 810 | 810 |
-| ⬜ | `tabelas/partner.json` | 0,0% | 594 | 594 |
-| 🔄 | `tabelas/relic.json` | 0,4% | 1.164 | 1.169 |
-| 🔄 | `tabelas/chaos.json` | 40,5% | 351 | 590 |
+| 🔄 | `tabelas/encounter.json` | 2,5% | 9.819 | 10.070 |
+| 🔄 | `tabelas/card.json` | 8,3% | 5.112 | 5.573 |
+| 🔄 | `tabelas/tooltip.json` | 10,2% | 4.001 | 4.453 |
+| 🔄 | `tabelas/town.json` | 0,4% | 3.701 | 3.715 |
+| 🔄 | `tabelas/char.json` | 0,2% | 3.332 | 3.338 |
+| 🔄 | `tabelas/combatant.json` | 2,3% | 3.243 | 3.320 |
+| 🔄 | `tabelas/item.json` | 6,3% | 2.559 | 2.730 |
+| 🔄 | `tabelas/zero.json` | 4,2% | 2.500 | 2.610 |
+| 🔄 | `tabelas/disaster.json` | 19,3% | 1.848 | 2.290 |
+| 🔄 | `tabelas/event.json` | 2,3% | 1.761 | 1.803 |
+| 🔄 | `tabelas/supporter.json` | 1,8% | 1.399 | 1.424 |
+| 🔄 | `tabelas/quest.json` | 0,1% | 1.344 | 1.346 |
+| 🔄 | `tabelas/achievement.json` | 0,7% | 1.205 | 1.214 |
+| 🔄 | `tabelas/relic.json` | 14,9% | 1.062 | 1.248 |
+| 🔄 | `tabelas/tutorial.json` | 4,5% | 1.000 | 1.047 |
+| 🔄 | `tabelas/fate.json` | 26,6% | 983 | 1.340 |
+| 🔄 | `tabelas/actor.json` | 2,0% | 952 | 971 |
+| 🔄 | `tabelas/speech.json` | 2,7% | 858 | 882 |
+| 🔄 | `tabelas/monster.json` | 6,5% | 833 | 891 |
+| 🔄 | `tabelas/i.json` | 15,0% | 810 | 953 |
+| 🔄 | `tabelas/partner.json` | 6,8% | 564 | 605 |
+| 🔄 | `tabelas/chaos.json` | 48,7% | 341 | 665 |
 <!-- mapa:fim -->

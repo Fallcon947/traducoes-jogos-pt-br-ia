@@ -152,7 +152,7 @@
   "ego_tree@desc@ref@benefit_cri12": ["Increase Critical Chance by 12% can appear in Perks", "O Benefício \"Aumenta a Chance de Crítico em 12%\" pode aparecer"],
   "ego_tree@desc@ref@benefit_hp15": ["Increase Health by 15% can appear in Perks", "O Benefício \"Aumenta a Vida em 15%\" pode aparecer"],
   "ego_tree@desc@ref@benefit_cri_dmg30": ["Increase Critical Damage by 30% can appear in Perks", "O Benefício \"Aumenta o Dano Crítico em 30%\" pode aparecer"],
-  "ego_tree@desc@ref@benefit_card_remove_up": ["Increase the probability of the Remove Card Perk by <color_orange>15</>", "Aumenta em <color_orange>15</> a probabilidade do Benefício Remover Carta"],
+  "ego_tree@desc@ref@benefit_card_remove_up": ["Increase the probability of the Remove Card Perk by <color_orange>15%</>", "Aumenta em <color_orange>15%</> a probabilidade do Benefício Remover Carta"],
   "ego_tree@desc@ref@benefit_card_copy_up": ["Increase the probability of the Copy Card Perk by <color_orange>15</>%", "Aumenta em <color_orange>15</>% a probabilidade do Benefício Copiar Carta"],
   "ego_tree@desc@200011801": ["Upon Fate manifestation, increase the chance of the rare Fate “Hope” appearing by <color_orange>3</>%", "Na manifestação do Destino, aumenta em <color_orange>3</>% a chance de surgir o Destino raro “Esperança”"],
   "ego_tree@desc@200011802": ["Upon Fate manifestation, increase the chance of the rare Fate “Hope” appearing by <color_orange>6</>%", "Na manifestação do Destino, aumenta em <color_orange>6</>% a chance de surgir o Destino raro “Esperança”"],

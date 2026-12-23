@@ -353,7 +353,7 @@
   "achievement@name@outgame_029": ["Elite Combatant (3)", null],
   "achievement@name@outgame_030": ["Elite Combatant (4)", null],
   "achievement@name@outgame_031": ["Tactical Partner (2)", null],
-  "achievement@desc@outgame_025": ["Pet the cat {0} times at the garden café", null],
+  "achievement@desc@outgame_025": ["Pet the cat {0} times at the Garden Cafe", "Faça carinho no gato {0} vezes no Café do Jardim"],
   "achievement@desc@outgame_027": ["Order food {0} times at Starshine Diner", null],
   "achievement@desc@outgame_028": ["Raise {0} combatants to level 30", null],
   "achievement@desc@outgame_029": ["Raise {0} combatants to level 40", null],
@@ -424,7 +424,7 @@
   "achievement@desc@collection_021": ["Reach Captain Level {0}", null],
   "achievement@desc@collection_022": ["Reach Captain Level {0}", null],
   "achievement@desc@collection_023": ["Reach Captain Level {0}", null],
-  "achievement@desc@outgame_026": ["Order coffee {0} time(s) at the garden Cafe", null],
+  "achievement@desc@outgame_026": ["Order coffee {0} time(s) at the Garden Cafe", "Peça café {0} vez(es) no Café do Jardim"],
   "achievement@desc@ingame_008": ["Choose to Attack in an Unidentified Area {0} time(s)", null],
   "achievement@desc@ingame_009": ["Choose to Attack in an Unidentified Area {0} time(s)", null],
   "achievement@desc@ingame_010": ["Succeed in a dice roll {0} time(s)", null],
@@ -1205,5 +1205,12 @@
   "achievement@desc@weekly_achieve_006": ["Total login days: {0}", null],
   "achievement@desc@weekly_achieve_007": ["Clear Chaos {0} time(s)", null],
   "achievement@desc@weekly_achieve_008": ["Clear Sortie {0} time(s)", null],
-  "achievement@desc@weekly_achieve_009": ["Clear Challenges {0} time(s)", null]
+  "achievement@desc@weekly_achieve_009": ["Clear Challenges {0} time(s)", null],
+  "achievement@name@zero_orb_achievement_070": ["Celestial Bulwark Terminator 0", "Exterminador do Bastião Celestial 0"],
+  "achievement@name@zero_orb_achievement_071": ["Celestial Bulwark Terminator 1", "Exterminador do Bastião Celestial 1"],
+  "achievement@name@zero_orb_achievement_072": ["Celestial Bulwark Terminator 2", "Exterminador do Bastião Celestial 2"],
+  "achievement@name@zero_orb_achievement_073": ["Celestial Bulwark Terminator 3", "Exterminador do Bastião Celestial 3"],
+  "achievement@name@zero_orb_achievement_074": ["Celestial Bulwark Terminator 4", "Exterminador do Bastião Celestial 4"],
+  "achievement@name@zero_orb_achievement_075": ["Celestial Bulwark Terminator 5", "Exterminador do Bastião Celestial 5"],
+  "achievement@name@zero_orb_achievement_076": ["Celestial Bulwark Terminator 6", "Exterminador do Bastião Celestial 6"]
 }

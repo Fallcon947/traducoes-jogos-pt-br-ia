@@ -30,5 +30,6 @@
   "faction_delta": ["Delta", "Delta"],
   "faction_verne": ["Verne factions", "Facções de Verne"],
   "faction_akcalion_invader": ["Akhalion/Invader", "Akhalion/Invasores"],
-  "faction_zera": ["Xera Empire", "Império Xera"]
+  "faction_zera": ["Xera Empire", "Império Xera"],
+  "faction_tetractys": ["Tetractys", "Tetractys"]
 }

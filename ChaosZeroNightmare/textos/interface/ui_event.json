@@ -215,7 +215,7 @@
   "ui_event_bartender_recall_title": ["Encore Mode Available", "Modo Encore Disponível"],
   "ui_event_bartender_basic_mode": ["Default Mode", "Modo Padrão"],
   "ui_event_bartender_recall_mode": ["Encore Mode", "Modo Encore"],
-  "ui_event_bartender_recall_info": ["In Encore Mode, skipping leads to a special choice.", "No Modo Encore, pular leva a uma escolha especial."],
+  "ui_event_bartender_recall_info": ["In Encore Mode, skipping takes you to the order of the guest who leaves a Guestbook entry.", "No Modo Encore, pular leva ao pedido do cliente que deixa uma mensagem no Livro de Visitas."],
   "ui_event_bartender_story_end": ["End the Day", "Encerrar o Dia"],
   "ui_event_bartender_no_summary": ["The Story summary is not provided in Encore Mode.", "O resumo da História não está disponível no Modo Encore."],
   "ui_event_bartender_reset": ["Retry", "Repetir"],
@@ -248,5 +248,8 @@
   "ui_event_30138_btn_reward": ["Event Special Rewards have arrived!", "As Recompensas Especiais do Evento chegaram!"],
   "ui_event_30138_btn_reward_desc": ["Participate in the event to earn special rewards.", "Participe do evento para ganhar recompensas especiais."],
   "ui_event_30138_btn_prologue": ["Prologue", "Prólogo"],
-  "ui_event_30138_spoiler_popup": ["This event takes place after <color_orange>[Galactic Disaster Season 5: A Promise Upon the Snow]</> – Chapter <color_orange>3</>. <color_orange> #14 [Empire]</>.<br>Would you like to view it now?", "Este evento ocorre após <color_orange>[Desastre Galáctico — Temporada 5: Uma Promessa sob a Neve]</> — Capítulo <color_orange>3</>. <color_orange> #14 [Império]</>.<br>Quer assistir agora?"]
+  "ui_event_30138_spoiler_popup": ["This event takes place after <color_orange>[Galactic Disaster Season 5: A Promise Upon the Snow]</> – Chapter <color_orange>3</>. <color_orange> #14 [Empire]</>.<br>Would you like to view it now?", "Este evento ocorre após <color_orange>[Desastre Galáctico — Temporada 5: Uma Promessa sob a Neve]</> — Capítulo <color_orange>3</>. <color_orange> #14 [Império]</>.<br>Quer assistir agora?"],
+  "ui_event_provisioner_progress": ["Cooking Class Progress", "Progresso da Aula de Culinária"],
+  "ui_event_provisioner_btn_mission_page": ["Check Cooking Class", "Ver Aula de Culinária"],
+  "ui_event_provisioner_play_lock": ["Clear All [Day {0}] Ethea's Cooking Class Missions", "Conclua todas as missões da Aula de Culinária da Ethea [Dia {0}]"]
 }

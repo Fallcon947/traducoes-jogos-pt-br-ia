@@ -101,7 +101,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-400 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+423 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -149,6 +149,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Eloise* | (manter) | fem. | chefe da equipe técnica da Terrascion na SS Nightmare; fria por fora, admira o Comandante | — | — |
 | Emilie* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
 | Eternal Queen | Rainha Eterna | fem. | soberana da Legião dos Invasores | — | — |
+| Ethea* | (manter) | fem. | Combatente da parte 7 da história principal; pesquisadora do icor, animada e curiosa | — | — |
 | Euphina* | (manter) | fem. | arma biológica da Klein Bio (Peltion), com medo de ficar sem função | — | — |
 | Evil Spirit Alraune | Espírito Maligno Alraune | masc. | monstro de Vida em Chamas | — | — |
 | Evil Spirit Argos | Espírito Maligno Argos | masc. | monstro de Vida em Chamas | — | — |
@@ -157,6 +158,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Fairy Gremlin | Fada Gremlin | fem. | monstro de Vida em Chamas | — | — |
 | Fairy Lava | Fada Lava | fem. | monstro de Vida em Chamas; padrão "Fairy X" = "Fada X" | — | — |
 | Fei* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
+| Felicity* | (manter) | fem. | trabalha com Latiora; brincalhona | — | — |
 | Florence* | (manter) | fem. | agente da SS Nightmare que manipula plantas; quer devolver a vida vegetal à Terra | — | — |
 | Forest Guardian | Guardião da Floresta | masc. | julga forasteiros com a Roda da Ordem | — | — |
 | Formica | (manter) | fem. | Chevalier comandante da Legião, a lança da Legião | — | — |
@@ -164,6 +166,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Gloomy Beast | Fera Sombria | fem. | monstro | — | — |
 | Gloomy Godmother | Madrinha Sombria | fem. | chefe do Vazio (Dádiva da Natureza) | — | — |
 | Golden Mane | Juba Dourada | fem. | chefe leonina caçada por Tiana; título do episódio 9 | — | — |
+| Goto* | (manter) | masc. | cozinheiro; trabalha com Maya | — | — |
 | Haru* | (manter) | fem. | cadete naval de Clear Harbor; gentil, raramente se irrita; come muito, adora doces | — | — |
 | Heidemarie* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
 | Herald of Judgment | Arauto do Julgamento | masc. | avatar de Diallos; título do episódio 11 | — | — |
@@ -176,7 +179,10 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Kentris | (manter) |  | chefe de Distorção da Nebulosa | — | — |
 | Khalipe* | (manter) | fem. | líder da White Altair; carisma gentil, sobrecarregada pela Familia | — | — |
 | Kyrken* | (manter) |  | divindade de quem Rossweisse é Apóstola | — | — |
+| Laine* | (manter) |  | o inglês usa "they": formas neutras | — | — |
+| Latiora* | (manter) | fem. | dona do laboratório no Planeta Altera; "Ms. Latiora" = "Sra. Latiora" | — | — |
 | Lepidola | (manter) | fem. | Chevalier dos Invasores que rejeita a Legião (asas violeta); feminina: "tola Lepidola", não "tolo" | — | — |
+| Leshy* | (manter) | masc. | espírito maligno que ocupa Torres e Fortalezas | — | — |
 | Looty | (manter) | masc. | criatura de luz que acompanha o grupo em Vida em Chamas (Burning Life); nome próprio | — | — |
 | Lucas* | (manter) | masc. | aventureiro animado e atrevido; gêmeo mais velho de Luke; pinta o cabelo de vermelho | — | — |
 | Luche* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
@@ -186,6 +192,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Mad Artist | Artista Louco | masc. | cultista que transforma pessoas em arte | — | — |
 | Magna* | (manter) | fem. | aventureira da White Altair; busca emoção e tesouros, com alegria infantil | — | — |
 | Maribell* | (manter) | fem. | "Escudo que Abraça": ar distraído, cuida dos outros e abraça quem está sofrendo | — | — |
+| Maya* | (manter) | fem. | garçonete, trabalha com Goto; às vezes fala de si na 3ª pessoa | — | — |
 | Mei Lin* | (manter) | fem. | última discípula da tribo Xiang, da Terra; segue o ensinamento de "amar a todos" | — | — |
 | Mika* | (manter) | fem. | estudante e combatente; detesta violência, mas luta no lugar de alguém que admirava; responsável | — | — |
 | Milia* | (manter) | fem. | manipula o tempo (White Altair); fala de si na 3ª pessoa por causa da Fissura Temporal | — | — |
@@ -197,13 +204,17 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Orlea* | (manter) | fem. | sacerdotisa que manipula a luz e vê o futuro; emoções contidas, aura enigmática; trabalha com Quinto | — | — |
 | Owen* | (manter) | masc. | garoto que treina com a lança herdada do pai para cumprir uma promessa | — | — |
 | Parthena* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
+| Pathea* | (manter) | fem. | pesquisadora citada na parte 7, destinatária do icor | — | — |
+| Pio* | (manter) | fem. | bióloga das receitas do Caos | — | — |
 | Plague Lord | Senhor da Peste | masc. | chefe de Distorção da Nebulosa | — | — |
 | Punisher of Resentment | Punidor do Ressentimento | masc. | chefe do Interior do Caos e da Grande Fenda | — | — |
+| Quadrille* | (manter) | fem. | robô companheira de Ethea; apelido "Quadri" ("a Quadri") | — | — |
 | Quinto* | (manter) |  | parceiro de trabalho de Orlea; gênero não confirmado | — | — |
 | Rei* | (manter) | fem. | agente jovem e animada da Terrascion, estudante da SS Edenity; excêntrica, fã da marca "Coco" | — | — |
 | Renoa* | (manter) | fem. | "Poetisa da Rosa Negra": agente de elite da SS Justitia, fria e de sensibilidade delicada; escreve poesia; quem mais fala na história | — | — |
 | Rin* | (manter) | fem. | espadachim genial que sonha com o amor destinado e quer ser uma noiva comum | — | — |
 | Rita* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
+| Roger Scar* | (manter) | masc. | mestre da Estrela Sombria; arrogante | — | — |
 | Rossweisse* | (manter) | fem. | Apóstola de Kyrken ("a Apóstola") | — | — |
 | Sara* | (manter) | fem. | arqueira de força descomunal e muito medrosa (White Altair) | — | — |
 | Scout Identifier | Identificador Batedor | masc. | monstro | — | — |
@@ -224,6 +235,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | T350-RS* | (manter) |  | robô de combate da Ironrain, apelidado "Lata" (Tin Can); pronome "it" no inglês | — | — |
 | Tenebria* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
 | Tiphera* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
+| Tonya* | (manter) | fem. | Parceira da parte 7; companheira de Ethea, desconfiada | — | — |
 | Tressa* | (manter) | fem. | agente da SS Nightmare perseguida pelo azar; sente culpa por envolver os outros | — | — |
 | Veronica* | (manter) | fem. | coelha criada por um pai rato, em crise de identidade; quer ser vilã da Black Spica, mas faz o bem | — | — |
 | Viadeus | (manter) |  | chefe de Distorção da Nebulosa | — | — |
@@ -249,9 +261,14 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Azure Merchant Guild* | Guilda Mercante Azure | fem. | guilda só da espécie Azure, sediada na Caravan Ark | — | — |
 | Black Spica | (manter) |  | Familia que aceita qualquer serviço que pague bem | — | — |
 | Chaos Expeditionary Alliance of Neutral Nations | Aliança Expedicionária do Caos das Nações Neutras | fem. |  | — | — |
+| Chaos Provisioner* | Fornecedor do Caos | masc. | quem caça e cozinha no Caos; feminino "Fornecedora do Caos" | — | — |
 | Chevalier | (manter) | masc. | título dos guerreiros de elite da Legião; comum de dois gêneros ("a Chevalier Formica") | — | — |
 | Empire | Império | masc. |  | — | — |
+| Evil Spirit* | Espírito Maligno | masc. | espíritos corrompidos da floresta; minúsculo se o inglês também for | — | — |
 | Familia* | (manter) | fem. | cada grupo da Stella Familia ("a Familia") | — | — |
+| Forest Guide* | Guia da Floresta | masc. | jovem que indica o caminho nos encontros | — | — |
+| Forest Keeper* | Guardião da Floresta | masc. | jovem que protege o Broto nos encontros de Evolução Semeada | — | — |
+| forest's proxy* | representante da floresta | fem. | "a representante da floresta"; nas cenas antigas (905s02) ficou "o emissário da floresta" | — | — |
 | Herald* | Arauto | masc. | ser além do véu que age em nome dos deuses | — | — |
 | Holy Crusaders | Cruzados Sagrados | masc. |  | — | — |
 | Invaders | Invasores | masc. |  | — | — |
@@ -340,6 +357,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Chaos Zero Project* | Projeto Caos Zero | masc. |  | — | — |
 | Chimeranite | (manter) | masc. | mineral dos experimentos da Kaguya Pharmaceutical; nome próprio, como na maior parte do PT | — | Quimeranita |
 | Combatant | Combatente |  | confirmado no teste C | — | — |
+| Contamination Zone* | Zona de Contaminação | fem. | área tomada pela contaminação | — | — |
 | Counseling | Aconselhamento | masc. | sessões com os Combatentes | — | — |
 | Credits | Créditos | masc. | moeda | — | — |
 | Dark Star | Estrela Sombria | fem. |  | — | — |
@@ -354,7 +372,9 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Galactic Disaster | Desastre Galáctico | masc. |  | — | — |
 | Harmonization | Harmonização | fem. |  | — | — |
 | Hyperspace | Hiperespaço | masc. |  | — | — |
+| ichor* | icor | masc. | substância da parte 7; minúsculo no meio da frase, como no inglês | — | — |
 | Life Core* | Núcleo Vital | masc. | dispositivo que traz o agente de volta à nave-mãe | — | — |
+| Life Force* | Força Vital | fem. | energia da floresta | — | — |
 | Lumen | (manter) |  |  | — | — |
 | Memory Fragment | Fragmento de Memória | masc. |  | — | — |
 | Morale | Moral | fem. |  | — | — |
@@ -372,7 +392,9 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Remnants | Remanescentes |  |  | — | — |
 | Routine Report* | Relatório de Rotina | masc. |  | — | — |
 | Save Data | Dados Salvos | masc. | mecânica que guarda o deck | — | — |
+| Shackle* | Grilhão | masc. | o objeto da ordem da floresta, com lado luminoso e lado sombrio | — | — |
 | Singularity* | Singularidade | fem. |  | — | — |
+| Sprout* | Broto | masc. | planta impregnada de Força Vital | — | — |
 | Stress | Estresse | masc. |  | — | — |
 | Teachings of the Void | Ensinamentos do Vazio | masc. | doutrina do Vazio | — | — |
 | Transmitter* | Transmissor | masc. |  | — | — |
@@ -399,6 +421,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Rearguard | Retaguarda | fem. | segunda equipe contra o chefe do Desastre, par da Vanguarda; aprovado na v0.9 | — | — |
 | Rescue | Resgate | masc. | gacha; confirmado no teste C | — | — |
 | Season* | Temporada | fem. |  | — | — |
+| Seeded Evolution* | Evolução Semeada | fem. | temporada do Caos do build 229 | — | — |
 | Simulation | Simulação | fem. | confirmado no teste C | — | — |
 | Sortie | Incursão | fem. |  | — | — |
 | Story | História | fem. | confirmado no teste C | — | — |
@@ -617,6 +640,13 @@ vêm das biografias do jogo; complete conforme a tradução avançar.
 | Orlea | sonolenta; enigmática nas profecias, brincalhona com quem conhece |
 | Parthena | direta e pragmática; exige resultados e reconhecimento |
 | Wilhelmina | formal e disciplinada no trabalho; cordial com pessoas conhecidas |
+| Ethea | animada e curiosa; muitas exclamações e risadinhas ("Hehe!") |
+| Tonya | desconfiada, coloquial |
+| Quadrille | robótica e ácida |
+| Roger Scar | arrogante |
+| Latiora | impaciente, ríspida |
+| Maya | animada; às vezes fala de si na 3ª pessoa |
+| Espíritos malignos | frases entrecortadas e resmungonas; chamam o grupo de "intruso" |
 
 
 ---

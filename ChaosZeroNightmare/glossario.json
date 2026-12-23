@@ -952,7 +952,9 @@
   "categoria": "faccao",
   "genero": "m",
   "notas": "mercenários da Ironrain liderados por Beryl (\"a Comandante\" nas falas do pelotão)",
-  "variantes": ["Pelotão Wolf"],
+  "variantes": [
+   "Pelotão Wolf"
+  ],
   "status": "proposta"
  },
  {
@@ -3875,5 +3877,219 @@
   "notas": "carta",
   "variantes": [],
   "status": "aprovado"
+ },
+ {
+  "termo": "Ethea",
+  "traducao": "Ethea",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Combatente da parte 7 da história principal; pesquisadora do icor, animada e curiosa",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Tonya",
+  "traducao": "Tonya",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Parceira da parte 7; companheira de Ethea, desconfiada",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Quadrille",
+  "traducao": "Quadrille",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "robô companheira de Ethea; apelido \"Quadri\" (\"a Quadri\")",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Pathea",
+  "traducao": "Pathea",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "pesquisadora citada na parte 7, destinatária do icor",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Latiora",
+  "traducao": "Latiora",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "dona do laboratório no Planeta Altera; \"Ms. Latiora\" = \"Sra. Latiora\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Felicity",
+  "traducao": "Felicity",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "trabalha com Latiora; brincalhona",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Roger Scar",
+  "traducao": "Roger Scar",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "mestre da Estrela Sombria; arrogante",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Laine",
+  "traducao": "Laine",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "o inglês usa \"they\": formas neutras",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Goto",
+  "traducao": "Goto",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "cozinheiro; trabalha com Maya",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Maya",
+  "traducao": "Maya",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "garçonete, trabalha com Goto; às vezes fala de si na 3ª pessoa",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Pio",
+  "traducao": "Pio",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "bióloga das receitas do Caos",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Leshy",
+  "traducao": "Leshy",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "espírito maligno que ocupa Torres e Fortalezas",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Seeded Evolution",
+  "traducao": "Evolução Semeada",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "temporada do Caos do build 229",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "ichor",
+  "traducao": "icor",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "substância da parte 7; minúsculo no meio da frase, como no inglês",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chaos Provisioner",
+  "traducao": "Fornecedor do Caos",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "quem caça e cozinha no Caos; feminino \"Fornecedora do Caos\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Evil Spirit",
+  "traducao": "Espírito Maligno",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "espíritos corrompidos da floresta; minúsculo se o inglês também for",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Forest Keeper",
+  "traducao": "Guardião da Floresta",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "jovem que protege o Broto nos encontros de Evolução Semeada",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Forest Guide",
+  "traducao": "Guia da Floresta",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "jovem que indica o caminho nos encontros",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "forest's proxy",
+  "traducao": "representante da floresta",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "\"a representante da floresta\"; nas cenas antigas (905s02) ficou \"o emissário da floresta\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shackle",
+  "traducao": "Grilhão",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "o objeto da ordem da floresta, com lado luminoso e lado sombrio",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Sprout",
+  "traducao": "Broto",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "planta impregnada de Força Vital",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Life Force",
+  "traducao": "Força Vital",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "energia da floresta",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Contamination Zone",
+  "traducao": "Zona de Contaminação",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "área tomada pela contaminação",
+  "variantes": [],
+  "status": "proposta"
  }
 ]

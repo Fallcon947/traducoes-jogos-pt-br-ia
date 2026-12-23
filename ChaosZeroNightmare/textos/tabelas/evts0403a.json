@@ -32,5 +32,8 @@
   "evts0403a@s2o_100_2": ["It has not ended.", "Ela não terminou."],
   "evts0403a@s2o_300_2": ["What kind of melody will you hear then,", "Que melodia vocês vão ouvir então,"],
   "evts0403a@s1o_100_3": ["and perhaps the lightness<br>is what makes it strange.", "e talvez a leveza<br>seja o que a torna estranha."],
-  "evts0403a@s1o_200_3": ["Without a doubt.", "Sem dúvida."]
+  "evts0403a@s1o_200_3": ["Without a doubt.", "Sem dúvida."],
+  "evts0403a@ent_40_4": ["You've made it this far. Well then.", "Você chegou até aqui. Pois bem."],
+  "evts0403a@s1o_100_5": ["...You look burdened.<br>Then again, perhaps it would be stranger if you did not.", "...Parece carregar um peso.<br>Se bem que talvez fosse mais estranho se não carregasse."],
+  "evts0403a@s1o_200_5": ["Neither believing nor doubting.<br>Perhaps it may be the most honest thing.", "Nem crer, nem duvidar.<br>Talvez isso seja o mais honesto."]
 }

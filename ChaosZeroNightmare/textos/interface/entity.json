@@ -240,7 +240,7 @@
   "entity_1069_4_desc": ["Save Data specialized in utilizing Tenebria's Damage as the primary source of damage through <#111111>[Rhythm: Arpeggio]</>.", "Dados Salvos especializados em usar o dano de Tenebria como principal fonte de dano por meio de <#111111>[Rhythm: Arpeggio]</>."],
   "entity_1069_4_title": ["[Rhythm: Arpeggio]-specialized Save Data", "Dados Salvos especializados em [Rhythm: Arpeggio]"],
   "entity_30048_5_desc": ["Save Data specialized in increasing the X of <#111111>[Soulfire Dance]</> through the X Increase effect of <#111111>[Night Rain]</>.", "Dados Salvos especializados em aumentar o X de <#111111>[Soulfire Dance]</> por meio do efeito Aumento de X de <#111111>[Night Rain]</>."],
-  "entity_30048_5_title": ["[Blaze Arts: Chaos]-specialized Save Data", "Dados Salvos especializados em [Blaze Arts: Caos]"],
+  "entity_30048_5_title": ["[Soulfire Dance]-specialized Save Data", "Dados Salvos especializados em [Soulfire Dance]"],
   "entity_30048_6_desc": ["Save Data specialized in activating Flame Arts' Extra Attack multiple times.", "Dados Salvos especializados em ativar várias vezes o Ataque Extra de Flame Arts."],
   "entity_30048_6_title": ["Flame Arts Activation-specialized Save Data", "Dados Salvos especializados em ativar Flame Arts"],
   "entity_30075_1_title": ["Complete Chaos 1 time", "Concluir Caos 1 vez"],
@@ -255,7 +255,7 @@
   "entity_30113_5_title": ["[Homing Arrow (Fracture)]-specialized Save Data", "Dados Salvos especializados em [Homing Arrow (Fracture)]"],
   "entity_30113_6_title": ["[Big Game Ranger]-specialized Save Data", "Dados Salvos especializados em [Big Game Ranger]"],
   "entity_30115_4_desc": ["Save Data specialized in activating Fracture on multiple enemies and dealing damage with <#111111>[Hollow Verdict]</>.", "Dados Salvos especializados em aplicar Fratura a vários inimigos e causar dano com <#111111>[Hollow Verdict]</>."],
-  "entity_30115_4_title": ["[Void Verdict]-specialized Save Data", "Dados Salvos especializados em [Veredito do Vazio]"],
+  "entity_30115_4_title": ["[Hollow Verdict]-specialized Save Data", "Dados Salvos especializados em [Hollow Verdict]"],
   "entity_30115_5_title": ["[Sadistic Restraint]-specialized Save Data", "Dados Salvos especializados em [Sadistic Restraint]"],
   "entity_30115_6_title": ["Card Acquisition-specialized Save Data", "Dados Salvos especializados em obter cartas"],
   "entity_30117_4_title": ["[Break Apart & Renew]-specialized Save Data", "Dados Salvos especializados em [Quebra: Desmontar e Renovar]"],
@@ -279,5 +279,10 @@
   "entity_30138_2_title": ["Reach Level 55", "Alcançar o nível 55"],
   "entity_30138_3_title": ["Clear Sortie 1 time with the Starting Combatants", "Concluir uma Incursão com os Combatentes iniciais"],
   "entity_30138_4_title": ["[Promise LUV]-specialized Save Data", "Dados Salvos especializados em [Promise LUV]"],
-  "entity_30138_4_desc": ["Save Data specialized in obtaining <#111111>Promise LUV</> and increasing the Damage Amount of <#111111>Promise VOW</>.", "Dados Salvos especializados em obter <#111111>Promise LUV</> e aumentar a Quantidade de Dano de <#111111>Promise VOW</>."]
+  "entity_30138_4_desc": ["Save Data specialized in obtaining <#111111>Promise LUV</> and increasing the Damage Amount of <#111111>Promise VOW</>.", "Dados Salvos especializados em obter <#111111>Promise LUV</> e aumentar a Quantidade de Dano de <#111111>Promise VOW</>."],
+  "entity_30142_1_title": ["Complete Chaos 1 time", "Concluir Caos 1 vez"],
+  "entity_30142_2_title": ["Reach Level 55", "Alcançar o nível 55"],
+  "entity_30142_3_title": ["Clear Sortie 1 time with the Starting Combatants", "Concluir uma Incursão com os Combatentes iniciais"],
+  "entity_30142_4_title": ["[Extraction Cartridge]-specialized Save Data", "Dados Salvos especializados em [Cartucho de Extração]"],
+  "entity_30142_4_desc": ["Save data specialized in enhancing Void-Attribute allies' Damage Amounts by creating <#111111>Rascal Mode</> and changing them into <#111111>Extraction Cartridge</>.", "Dados Salvos especializados em aumentar a Quantidade de Dano dos aliados do Atributo Vazio criando <#111111>Modo Travesso</> e transformando-o em <#111111>Cartucho de Extração</>."]
 }

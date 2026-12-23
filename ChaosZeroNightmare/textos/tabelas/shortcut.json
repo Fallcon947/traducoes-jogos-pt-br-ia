@@ -181,7 +181,7 @@
   "shortcut@name@town_tax": ["[Ark City] Tax", "[Cidade Ark] Impostos"],
   "shortcut@name@town_research": ["[Ark City] Research Facility", "[Cidade Ark] Centro de Pesquisa"],
   "shortcut@name@town_restaurant": ["[Ark City] Starshine Diner", "[Cidade Ark] Lanchonete Brilho Estelar"],
-  "shortcut@name@town_cafe": ["[Ark City] Garden Café", "[Cidade Ark] Café do Jardim"],
+  "shortcut@name@town_cafe": ["[Ark City] Garden Cafe", "[Cidade Ark] Café do Jardim"],
   "shortcut@name@savedata_disassemble": ["Dismantle [Save Data]", "Desmontar [Dados Salvos]"],
   "shortcut@name@hyperspace": ["[Basin of Hyperspace]", "[Bacia do Hiperespaço]"],
   "shortcut@name@event_1": ["Event", "Evento"],
@@ -296,6 +296,9 @@
   "shortcut@name@reward_gpg": ["Google Play Quest", "Missão do Google Play"],
   "shortcut@shortcut_none_toast_msg@gpg": ["Obtainable through Google Play Quest rewards.", "Pode ser obtido nas recompensas das Missões do Google Play."],
   "shortcut@name@reward_event_160": ["[Event] Flame That Illuminates Memories", "[Evento] Chama que Ilumina as Memórias"],
+  "shortcut@name@reward_disaster_season_06": ["[Galactic Disaster] Immortality: A Hypothesis", "[Desastre Galáctico] Imortalidade: Uma Hipótese"],
   "shortcut@name@reward_event_170": ["[Event] A Spring Day Beyond Longing", "[Evento] Um Dia de Primavera Além da Saudade"],
-  "shortcut@shortcut_none_toast_msg@corebreak": ["[Joint Operation] This can be obtained as an Operation Log reward from Core Break.", "[Operação Conjunta] Pode ser obtido como recompensa do Registro da Operação da Quebra de Núcleo."]
+  "shortcut@name@reward_event_180": ["[Event] Ethea's Cooking Class", "[Evento] Aula de Culinária da Ethea"],
+  "shortcut@shortcut_none_toast_msg@corebreak": ["[Joint Operation] This can be obtained as an Operation Log reward from Core Break.", "[Operação Conjunta] Pode ser obtido como recompensa do Registro da Operação da Quebra de Núcleo."],
+  "shortcut@name@shortcut_cooking_card_add": ["[Edit Data] Add Dish Card", "[Editar Dados] Adicionar Carta de Prato"]
 }

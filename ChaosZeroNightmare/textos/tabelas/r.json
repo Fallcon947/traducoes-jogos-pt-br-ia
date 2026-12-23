@@ -282,7 +282,7 @@
   "r_spark@r_spark_description@ref@assault_r_spark_vitor_9": ["Reduce Cost of this card by <cc>1</>", "Reduz em <cc>1</> o Custo desta carta"],
   "r_spark@r_spark_description@ref@assault_r_spark_vitor_10": ["^TRIGGER_EGO_ATTACK^ Decrease $Fortitude$ by #ev_0# for 1 turn", "^TRIGGER_EGO_ATTACK^ Diminui a $Fortitude$ em #ev_0# por 1 turno"],
   "r_spark@r_spark_description@ref@assault_r_spark_diallos_8": ["After creating a random Neutral Upgrade Card, $proc$ that card", "Cria uma Carta de Aprimoramento Neutra aleatória e depois faz o $proc$ dela"],
-  "r_spark@r_spark_description@ref@assault_r_spark_diallos_9": ["Increase Damage Amount by <cc>50</>% for each enemy present", "Aumenta em <cc>50</>% a Quantidade de Dano para cada inimigo presente"],
+  "r_spark@r_spark_description@ref@assault_r_spark_diallos_9": ["Increase Damage Amount by <cc>25</>% for each enemy present", "Aumenta em <cc>25</>% a Quantidade de Dano para cada inimigo presente"],
   "r_spark@r_spark_description@ref@assault_r_spark_diallos_10": ["When allies are attacked, $proc$ this card in hand", "Quando aliados são atacados, faz o $proc$ desta carta na mão"],
   "r_spark@r_spark_description@ref@assault_r_spark_secred_8": ["Apply $Weakness Attack$ to this card<br>Increase $Tenacity Damage$ of this card by <cc>100</>%", "Aplica $Weakness Attack$ a esta carta<br>Aumenta em <cc>100</>% o $Tenacity Damage$ desta carta"],
   "r_spark@r_spark_description@ref@assault_r_spark_secred_9": ["<cc>100</>% $Coordinated Attack$ by allies", "$Coordinated Attack$ de <cc>100</>% dos aliados"],
@@ -353,5 +353,6 @@
   "r_spark@r_spark_description@ref@multi_r_spark_vitor_6": ["+<cc>5</>% Critical Chance to allies (cannot stack)", "+<cc>5</>% de Chance de Crítico para os aliados (não acumula)"],
   "r_spark@r_spark_description@ref@multi_r_spark_vitor_7": ["At the start of the turn, increase Damage Amount of allies by <cc>5</>% (max <cc>10</> stacks)", "No início do turno, aumenta em <cc>5</>% a Quantidade de Dano dos aliados (máx. <cc>10</> acúmulos)"],
   "r_spark@r_spark_description@ref@multi_r_spark_vitor_8": ["#ev_0# $Morale$", "#ev_0# de $Morale$"],
-  "r_spark@r_spark_description@ref@multi_r_spark_vitor_9": ["At the start of the turn, #ev_0# $Fracture$ to all enemies", "No início do turno, #ev_0# de $Fracture$ em todos os inimigos"]
+  "r_spark@r_spark_description@ref@multi_r_spark_vitor_9": ["At the start of the turn, #ev_0# $Fracture$ to all enemies", "No início do turno, #ev_0# de $Fracture$ em todos os inimigos"],
+  "r_spark@r_spark_description@ref@p_rsp_30143": ["$Heal$ <cc>20</>% for each Status Ailment Card $proc$ced", "$Heal$ de <cc>20</>% para cada Carta de Efeito Negativo que sofre $proc$"]
 }
