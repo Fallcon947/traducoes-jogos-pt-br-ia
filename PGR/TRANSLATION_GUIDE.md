@@ -91,7 +91,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-129 termos (97 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+129 termos (98 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -209,7 +209,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Omega Weapon | Arma Ômega |  |  | — | — |
 | Omniframe | (manter) |  |  | — | — |
 | Phantom Tracer | (manter) |  |  | — | — |
-| Pinion* | Asa | fem. | nome poético, no Revestimento "Asa Estígia" (Stygian Pinion) | asa ou pena de ave; a peça mecânica (engrenagem) = pinhão | Pinhão Estígio |
+| Pinion | Asa | fem. | nome poético, no Revestimento "Asa Estígia" (Stygian Pinion) | asa ou pena de ave; a peça mecânica (engrenagem) = pinhão | Pinhão Estígio |
 | Polyphage | Polífago |  |  | — | — |
 | Punishing Virus | Vírus Punishing |  | singular | — | os Vírus Punishing, aos Vírus Punishing |
 | Red Tide | Maré Vermelha |  |  | — | Maré Corrupta ou Vermelha |
