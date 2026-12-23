@@ -141,7 +141,7 @@
   "ui_zero_skill_update_skill_yet": ["Activate previous node", "Ative o nó anterior"],
   "ui_zero_preview": ["<#6DFFFF>[Promise Upon the Snow]</> preview in progress", "Prévia de <#6DFFFF>[Promessa sob a Neve]</> em andamento"],
   "ui_zero_system_ban_card_title": ["Cards", "Cartas"],
-  "ui_zero_system_ban_guide": ["Does not appear in the \"{0}\" season and has been excluded from the formation.", null],
+  "ui_zero_system_ban_guide": ["Does not appear in the \"{0}\" season and has been excluded from the formation.", "Não aparece na temporada \"{0}\" e foi excluído da formação."],
   "ui_zero_system_ban_fate_title": ["Fates", "Destinos"],
   "ui_zero_system_ban_relic_title": ["Equipment", "Equipamento"],
   "ui_zero_system_ban_tag": ["Restricted for the [{0}] season", "Restrito na temporada [{0}]"],

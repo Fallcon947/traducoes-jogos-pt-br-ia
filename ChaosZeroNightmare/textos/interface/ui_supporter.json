@@ -27,7 +27,7 @@
   "ui_supporter_equip": ["Assign", "Atribuir"],
   "ui_supporter_change": ["Change", "Trocar"],
   "ui_supporter_detail": ["Details", "Detalhes"],
-  "ui_supporter_normal_gacha_select_popup_title": ["Select Rate-Up Target", null],
+  "ui_supporter_normal_gacha_select_popup_title": ["Select Rate-Up Target", "Selecionar Alvo com Chance Aumentada"],
   "ui_supporter_normal_gacha_select_popup_btn_info": ["Details", "Detalhes"],
   "ui_supporter_normal_gacha_select_popup_btn_select": ["Select", "Selecionar"],
   "ui_supporter_max_count_notice_desc": ["Your Partner storage has reached its limit.", "O armazenamento de Parceiros está cheio."],

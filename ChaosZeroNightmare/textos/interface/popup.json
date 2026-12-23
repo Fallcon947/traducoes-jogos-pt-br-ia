@@ -58,8 +58,8 @@
   "popup_gacha_ record_select _desc_2": ["Confirmed rescues cannot be changed. Do you want to continue??", "Resgates confirmados não podem ser alterados. Deseja continuar?"],
   "popup_info_child_fate": ["Available Fates", "Destinos disponíveis"],
   "popup_savedata_point_alert": ["Selecting the reward will cause Faint Memory to <#EA6578>exceed its limit</>.<br>Upon exceeding the limit, part of the Save Data will be altered.", "Ao selecionar a recompensa, a Memória Esmaecida <#EA6578>ultrapassará o limite</>.<br>Parte dos Dados Salvos será alterada ao ultrapassar o limite."],
-  "popup_gacha_text_card_complete_title": ["Observation Complete", null],
-  "popup_gacha_text_card_complete_confirm_tip": ["You have already <color_orange>obtained</> <color_orange>all Prism Modules</> for the observed Combatant.<br>Are you sure you want to observe?", null],
-  "popup_gacha_text_card_complete_tip": ["You have <color_orange>obtained</> <color_orange>all Prism Modules</> for the observed Combatant.<br>Would you like to change the observation target?", null],
-  "popup_gacha_text_card_select_tip": ["You have <color_orange>obtained</> <color_orange>all Prism Modules</> for this Combatant.<br>Would you like to change the observation target?", null]
+  "popup_gacha_text_card_complete_title": ["Observation Complete", "Observação Concluída"],
+  "popup_gacha_text_card_complete_confirm_tip": ["You have already <color_orange>obtained</> <color_orange>all Prism Modules</> for the observed Combatant.<br>Are you sure you want to observe?", "Você já <color_orange>obteve</> <color_orange>todos os Módulos Prisma</> do Combatente observado.<br>Tem certeza de que deseja observar?"],
+  "popup_gacha_text_card_complete_tip": ["You have <color_orange>obtained</> <color_orange>all Prism Modules</> for the observed Combatant.<br>Would you like to change the observation target?", "Você <color_orange>obteve</> <color_orange>todos os Módulos Prisma</> do Combatente observado.<br>Deseja mudar o alvo da observação?"],
+  "popup_gacha_text_card_select_tip": ["You have <color_orange>obtained</> <color_orange>all Prism Modules</> for this Combatant.<br>Would you like to change the observation target?", "Você <color_orange>obteve</> <color_orange>todos os Módulos Prisma</> deste Combatente.<br>Deseja mudar o alvo da observação?"]
 }

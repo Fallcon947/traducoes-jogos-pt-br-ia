@@ -5,7 +5,7 @@
   "ui_boss_penalty_unknown": ["???", "???"],
   "ui_boss_penalty_txt_penalty": ["Distortion stack", "Acúmulo de Distorção"],
   "ui_boss_penalty_txt_erode_score": ["Distortion stack", "Acúmulo de Distorção"],
-  "ui_boss_penalty_title": ["Nebula Distortion: Singularity", null],
+  "ui_boss_penalty_title": ["Nebula Distortion: Singularity", "Distorção da Nebulosa: Singularidade"],
   "ui_boss_penalty_hp": ["Remaining Boss HP", "Vida Restante do Chefe"],
   "ui_boss_stage_result_success": ["Challenge success", "Desafio bem-sucedido"],
   "ui_boss_stage_result_txt_penalty": ["Challenge Score", "Pontuação do Desafio"],

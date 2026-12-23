@@ -71,6 +71,6 @@
   "interrupt_msg_skill_eff_cs_set_add_card": ["Select <color_white>{0}</> card(s) to apply to.", "Selecione <color_white>{0}</> carta(s) para aplicar."],
   "interrupt_btn_select_all": ["Select All", "Selecionar tudo"],
   "interrupt_btn_deselect_all": ["Deselect All", "Desmarcar tudo"],
-  "interrupt_msg_skill_eff_cs_set_add_card_ignore_cond": ["Select <color_white>{0}</> card(s).", null],
-  "interrupt_msg_skill_eff_cs_set_add_card_ignore_cond_max": ["Select up to <color_white>{0}</> card(s).", null]
+  "interrupt_msg_skill_eff_cs_set_add_card_ignore_cond": ["Select <color_white>{0}</> card(s).", "Selecione <color_white>{0}</> carta(s)."],
+  "interrupt_msg_skill_eff_cs_set_add_card_ignore_cond_max": ["Select up to <color_white>{0}</> card(s).", "Selecione até <color_white>{0}</> carta(s)."]
 }

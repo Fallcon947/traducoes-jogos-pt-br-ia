@@ -50,7 +50,7 @@
   "shop_skin_tag_desc_voice_special": ["When the attire is equipped, exclusive battle voice lines and daily voice lines are provided.", "Ao equipar a aparência, você recebe falas exclusivas de batalha e falas diárias."],
   "shop_skin_tag_desc_visit_rare": ["When the attire is owned, 3 new Excursion Stories can be discovered.", "Ao obter a aparência, você poderá descobrir 3 novas Histórias de Incursão."],
   "shop_skin_tag_desc_visit_unique": ["When the attire is owned, 4 new Excursion Stories can be discovered.", "Ao obter a aparência, você poderá descobrir 4 novas Histórias de Incursão."],
-  "shop_skin_tag_desc_battle_special": ["This Attire is applied in combat environments:<br>· SD combat motions<br>· Combatant card selection motions <br>· Special Card and Ego Skill motions", null],
+  "shop_skin_tag_desc_battle_special": ["This Attire is applied in combat environments:<br>· SD combat motions<br>· Combatant card selection motions <br>· Special Card and Ego Skill motions", "Este Traje é aplicado em ambientes de combate:<br>· Animações de combate SD<br>· Animações de seleção de cartas do Combatente <br>· Animações de Cartas Especiais e Habilidades de Ego"],
   "shop_skin_tag_battle": ["Battle Support", "Suporte de Batalha"],
   "shop_skin_no_owner_popup_desc": ["This costume is exclusive to <color_orange>{0}</>.<br>You cannot use it if you do not own the Combatant.<br><br>Would you like to proceed with the purchase?", "Esta roupa é exclusiva de <color_orange>{0}</>.<br>Você não poderá usá-la se não possuir o Combatente.<br><br>Deseja prosseguir com a compra?"],
   "shop_skin_keyword_outgame_03": ["Features Combat SD", "Inclui modelo SD de combate"],

@@ -28,5 +28,5 @@
   "talent_unique_olga": ["Rapacity (#olga_count#/#olga_max_count#)", "Rapacidade (#olga_count#/#olga_max_count#)"],
   "talent_bind_a_b": ["Bind (#bind_count#/#bind_max_count#)", "Amarrar (#bind_count#/#bind_max_count#)"],
   "talent_shield_destruct": ["Pulverize", "Pulverizar"],
-  "talent_coop": ["Combo", null]
+  "talent_coop": ["Combo", "Combo"]
 }

@@ -19,7 +19,7 @@
   "ui_season_pass_season_mission": ["Season Mission", "Missão da temporada"],
   "ui_season_pass_desc_paid_product": ["Claimable upon leveling up", "Resgatável ao subir de nível"],
   "ui_season_pass_premium_product": ["Zero Data", "Dados Zero"],
-  "ui_season_pass_desc_premium_product": ["[<color_orange>Dawning Light</>] Background Sticker included<br>Includes <color_orange>all rewards</> from Special Data<br>Instantly boosts Arkhianon Supply by <color_orange>10 levels</><br>Instantly unlocks <color_orange>exclusive rewards</>", null],
+  "ui_season_pass_desc_premium_product": ["[<color_orange>Dawning Light</>] Background Sticker included<br>Includes <color_orange>all rewards</> from Special Data<br>Instantly boosts Arkhianon Supply by <color_orange>10 levels</><br>Instantly unlocks <color_orange>exclusive rewards</>", "Inclui o Adesivo de Plano de Fundo [<color_orange>Luz do Amanhecer</>]<br>Inclui <color_orange>todas as recompensas</> dos Dados Especiais<br>Aumenta na hora os Suprimentos Arkhianon em <color_orange>10 níveis</><br>Desbloqueia na hora <color_orange>recompensas exclusivas</>"],
   "ui_season_pass_out_of_service": ["Arkhianon Supply period has ended.", "O período dos Suprimentos Arkhianon terminou."],
   "ui_season_pass_duration": ["Time Remaining", "Tempo Restante"],
   "ui_season_pass_possess_number": ["Owned", "Possuído"],

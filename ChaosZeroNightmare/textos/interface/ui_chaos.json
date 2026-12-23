@@ -23,7 +23,7 @@
   "ui_chaos_exploration_level": ["Lv. {0}", "Nv. {0}"],
   "ui_chaos_exploration_discovery_reward": ["Exploration Record", "Registro de Exploração"],
   "ui_chaos_collection": ["Exploration", "Exploração"],
-  "ui_chaos_exploration_dificulty_level": ["Difficulty Level {0}", null],
+  "ui_chaos_exploration_dificulty_level": ["Difficulty Level {0}", "Nível de Dificuldade {0}"],
   "ui_chaos_mission_explore_lv": ["Exploration Archive Lv.{0}", "Arquivo de Exploração Nv.{0}"],
   "ui_chaos_enter_difficulty_warning_btn1": ["Cancel", "Cancelar"],
   "ui_chaos_enter_difficulty_warning_btn2": ["Enter", "Entrar"],

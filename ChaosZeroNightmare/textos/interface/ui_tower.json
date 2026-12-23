@@ -26,7 +26,7 @@
   "ui_tower_reward_popup_title": ["Reward Info", "Info. da recompensa"],
   "ui_tower_reward_popup_content": ["Upon clearing each area of the Spiral Tower of Screams for the first time, you can receive the following rewards.", "Ao concluir cada área da Torre Espiral dos Gritos pela primeira vez, você recebe estas recompensas."],
   "ui_tower_msg_weekly_limit": ["You’ve used up all challenge entries.", "Você usou todas as tentativas."],
-  "ui_tower_weekly_limit": ["{0} / {1} challenge attempt(s)", null],
+  "ui_tower_weekly_limit": ["{0} / {1} challenge attempt(s)", "{0} / {1} tentativa(s) de desafio"],
   "ui_tower_weekly_limit_title": ["Remaining Challenge Attempts", "Tentativas restantes"],
   "ui_tower_weekly_limit_count": ["{0}/{1}", "{0}/{1}"],
   "ui_tower_retry": ["Can be attempted after clearing Floor 50.", "Disponível após concluir o Andar 50."],

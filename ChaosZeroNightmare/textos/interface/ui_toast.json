@@ -51,7 +51,7 @@
   "ui_toast_s5_hidden_area_open": ["This time, it seems we can reach {0}.", "Parece que desta vez podemos chegar a {0}."],
   "ui_toast_event_bartender_no_skip": ["You cannot skip the Story while making drinks.", "Não é possível pular a História enquanto prepara bebidas."],
   "ui_toast_event_bartender_0day_no_exit": ["You cannot escape on Business Day 0.", "Não é possível escapar no Dia de Negócios 0."],
-  "ui_toast_s6_workshop_material_deactive": ["Assign a leader and select a dispatch region.", null],
-  "ui_toast_cooking_bookmark_max": ["Bookmarks are full. Please remove an existing bookmark.", null],
-  "ui_toast_cooking_upgrade_impossible": ["There are no dishes available to upgrade.", null]
+  "ui_toast_s6_workshop_material_deactive": ["Assign a leader and select a dispatch region.", "Escale um líder e selecione uma região de envio."],
+  "ui_toast_cooking_bookmark_max": ["Bookmarks are full. Please remove an existing bookmark.", "Os favoritos estão cheios. Remova um dos favoritos atuais."],
+  "ui_toast_cooking_upgrade_impossible": ["There are no dishes available to upgrade.", "Não há pratos disponíveis para aprimorar."]
 }

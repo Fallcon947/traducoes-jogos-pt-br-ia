@@ -256,9 +256,9 @@
   "cv_ko_0099": ["Kim Do-yeong", "Kim Do-yeong"],
   "cv_ja_0104": ["Moe Konoma", "Moe Konoma"],
   "cv_ja_0105": ["Masumi Tazawa", "Masumi Tazawa"],
-  "cv_ko_0100": ["Eunsoo Oh", null],
-  "cv_ko_0101": ["Sooyoung Kim", null],
-  "cv_ja_0106": ["Chiemi Tanaka", null],
-  "cv_ja_108": ["Minami Tanaka", null],
-  "cv_ja_0108": ["Minami Tanaka", null]
+  "cv_ko_0100": ["Eunsoo Oh", "Eunsoo Oh"],
+  "cv_ko_0101": ["Sooyoung Kim", "Sooyoung Kim"],
+  "cv_ja_0106": ["Chiemi Tanaka", "Chiemi Tanaka"],
+  "cv_ja_108": ["Minami Tanaka", "Minami Tanaka"],
+  "cv_ja_0108": ["Minami Tanaka", "Minami Tanaka"]
 }

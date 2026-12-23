@@ -94,7 +94,7 @@
   "card_leechhp_2": ["$Fixed Recovery$ equal to #dmg_attr_leech_hp_2#% of Damage Amount dealt<br>Cannot exceed <cc>20</>% of max Health", "$Fixed Recovery$ igual a #dmg_attr_leech_hp_2#% da Quantidade de Dano causada<br>Não pode exceder <cc>20</>% da Vida máxima"],
   "card_leechhp_3": ["$Fixed Recovery$ equal to #dmg_attr_leech_hp_3#% of Damage Amount dealt<br>Cannot exceed <cc>20</>% of max Health", "$Fixed Recovery$ igual a #dmg_attr_leech_hp_3#% da Quantidade de Dano causada<br>Não pode exceder <cc>20</>% da Vida máxima"],
   "card_place_deck_discard_used_using": ["Draw Pile or Graveyard", "Pilha de Compra ou Cemitério"],
-  "card_cook1": ["Seeded", null],
-  "card_cook2": ["Spiritbeast", null],
-  "card_cook3": ["Swarm", null]
+  "card_cook1": ["Seeded", "Semeado"],
+  "card_cook2": ["Spiritbeast", "Fera Espiritual"],
+  "card_cook3": ["Swarm", "Enxame"]
 }
