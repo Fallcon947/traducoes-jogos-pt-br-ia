@@ -18,9 +18,9 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-23 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**97,7% traduzido**: 884.901 de 905.508 textos (20.607 pendentes). Arquivos: 1309 de 1310 completos; faltam 1 (1 🔄 parciais e 0 ⬜ não iniciados).
+**100,0% traduzido**: 905.508 de 905.508 textos (0 pendentes). Arquivos: 1310 de 1310 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -49,7 +49,7 @@ Atualizado em 2026-12-22 por `python extrator/lotes.py estado`. O que falta, arq
 | interface | 100,0% | 14.680 / 14.680 | 0 | 7 / 0 / 0 | 0 |
 | interface/telas | 100,0% | 46.584 / 46.584 | 0 | 803 / 0 / 0 | 0 |
 | itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
-| missoes | 80,0% | 82.513 / 103.120 | 20.607 | 7 / 1 / 0 | 1 |
+| missoes | 100,0% | 103.120 / 103.120 | 0 | 8 / 0 / 0 | 0 |
 | modos | 100,0% | 88.894 / 88.894 | 0 | 76 / 0 / 0 | 0 |
 | personagens | 100,0% | 95.552 / 95.552 | 0 | 10 / 0 / 0 | 0 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
@@ -232,26 +232,26 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
   - rode `varredura.py` de novo;
   - confira se os padrões repetidos pedem uma correção em massa. **[pouco]**
 
-## 9. Textos ainda em inglês — 🔄 em andamento, [muito alto]
+## 9. Textos ainda em inglês — ✅ concluída (dezembro de 2026)
 
-<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** 95,0% (388.321 de 408.928 textos); 20.607 pendentes em 1 de 111 arquivo(s).<!-- /etapa -->
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** ✅ 100% (408.928 textos em 111 arquivo(s)).<!-- /etapa -->
 
 Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
 
 Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas com texto exibido que não estavam em `traducao/alvos.json`: descrições, lore, eventos e mensagens de tabelas que só tinham o nome extraído, e tabelas inteiras de modos de jogo. Elas entraram em `alvos.json` (1.885 tabelas, 2.651 colunas; ficaram de fora as colunas internas, como anotações, parâmetros e chaves, e as tabelas de comportamento e mapas do combate) e o `atualizar.py` acrescentou **109.135 textos** a `textos/`, com PT `null`. Parte pode ser de eventos antigos que não aparecem mais; o teste no jogo confirma.
 
 1. ✅ Tutoriais, dicas de combate e itens (v1.1 e v1.2), menos os textos novos abaixo.
-2. 🔄 Modos de jogo (`modos/`): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
+2. ✅ Modos de jogo (`modos/`): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
    <!-- etapa: modos/ -->**Progresso:** ✅ 100% (88.894 textos em 76 arquivo(s)).<!-- /etapa -->
-3. 🔄 Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
-   <!-- etapa: missoes/ -->**Progresso:** 80,0% (82.513 de 103.120 textos); 20.607 pendentes em 1 de 8 arquivo(s).<!-- /etapa -->
-4. 🔄 Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
+3. ✅ Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
+   <!-- etapa: missoes/ -->**Progresso:** ✅ 100% (103.120 textos em 8 arquivo(s)).<!-- /etapa -->
+4. ✅ Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
    <!-- etapa: personagens/ -->**Progresso:** ✅ 100% (95.552 textos em 10 arquivo(s)).<!-- /etapa -->
-5. 🔄 Arquivo (`arquivo/archive.json`: lore de memórias, armas, CUBs, CGs e cartas). **[alto]**
+5. ✅ Arquivo (`arquivo/archive.json`: lore de memórias, armas, CUBs, CGs e cartas). **[alto]**
    <!-- etapa: arquivo/ -->**Progresso:** ✅ 100% (13.643 textos em 1 arquivo(s)).<!-- /etapa -->
-6. 🔄 Combate (`combate/fight.json`: frases exibidas em combate e diálogos de fase). **[alto]**
+6. ✅ Combate (`combate/fight.json`: frases exibidas em combate e diálogos de fase). **[alto]**
    <!-- etapa: combate/ -->**Progresso:** ✅ 100% (26.835 textos em 1 arquivo(s)).<!-- /etapa -->
-7. 🔄 Itens (`itens/`, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais e resumos da história. **[alto]**
+7. ✅ Itens (`itens/`, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais e resumos da história. **[alto]**
    - `itens/`: <!-- etapa: itens/ -->**Progresso:** ✅ 100% (30.278 textos em 11 arquivo(s)).<!-- /etapa -->
    - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** ✅ 100% (44.057 textos em 3 arquivo(s)).<!-- /etapa -->
    - `historia/resumos.json`: <!-- etapa: historia/resumos.json -->**Progresso:** ✅ 100% (6.549 textos em 1 arquivo(s)).<!-- /etapa -->
@@ -302,323 +302,9 @@ As legendas desenhadas na imagem (sem `@SBT`) ficam em `videos/desenhadas.json`,
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-22; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-23; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
-## missoes
-
-80,0% traduzido · 20.607 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 7 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `missoes/fuben.json` | 66,4% | 20.607 | 61.276 |
-
-<details><summary><code>missoes/fuben.json</code>: 301 tabela(s) com pendências</summary>
-
-| | Tabela | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| ⬜ | `riftplugin.tab.bytes` | 0,0% | 1.634 | 1.634 |
-| 🔄 | `bosssinglestage.tab.bytes` | 58,6% | 1.571 | 3.793 |
-| 🔄 | `reformaffixsource.tab.bytes` | 1,9% | 1.551 | 1.581 |
-| ⬜ | `babeltowerbuffgroupdetails.tab.bytes` | 0,0% | 768 | 768 |
-| ⬜ | `reformenemytarget.tab.bytes` | 0,0% | 550 | 550 |
-| 🔄 | `supertowerplugin.tab.bytes` | 1,5% | 536 | 544 |
-| 🔄 | `transfinitestage.tab.bytes` | 19,7% | 512 | 638 |
-| ⬜ | `twosidetowerfeature.tab.bytes` | 0,0% | 495 | 495 |
-| 🔄 | `supertowerenhancer.tab.bytes` | 1,6% | 492 | 500 |
-| ⬜ | `simulatedcombataddition.tab.bytes` | 0,0% | 430 | 430 |
-| ⬜ | `roguelikebuffdetails.tab.bytes` | 0,0% | 411 | 411 |
-| 🔄 | `battleexperiment.tab.bytes` | 45,6% | 406 | 747 |
-| ⬜ | `reformenemybuffdetail.tab.bytes` | 0,0% | 362 | 362 |
-| ⬜ | `couplecombatstage.tab.bytes` | 0,0% | 331 | 331 |
-| ⬜ | `reformaffixgroup.tab.bytes` | 0,0% | 327 | 327 |
-| ⬜ | `reformenv.tab.bytes` | 0,0% | 281 | 281 |
-| 🔄 | `strongholdbuff.tab.bytes` | 1,4% | 272 | 276 |
-| 🔄 | `transfinitestrengthen.tab.bytes` | 4,3% | 268 | 280 |
-| ⬜ | `exploreeventpool.tab.bytes` | 0,0% | 263 | 263 |
-| ⬜ | `reformbuff.tab.bytes` | 0,0% | 262 | 262 |
-| 🔄 | `areastage.tab.bytes` | 74,2% | 259 | 1.003 |
-| ⬜ | `expeditioncombo.tab.bytes` | 0,0% | 240 | 240 |
-| ⬜ | `couplecombatcharacter.tab.bytes` | 0,0% | 232 | 232 |
-| 🔄 | `teachingtreasure.tab.bytes` | 47,5% | 217 | 413 |
-| ⬜ | `reformbalanceaffix.tab.bytes` | 0,0% | 204 | 204 |
-| 🔄 | `experimentlevel.tab.bytes` | 4,8% | 199 | 209 |
-| ⬜ | `rpgtalent.tab.bytes` | 0,0% | 196 | 196 |
-| ⬜ | `explorenode.tab.bytes` | 0,0% | 194 | 194 |
-| 🔄 | `bosssinglechallengefeature.tab.bytes` | 1,1% | 174 | 176 |
-| ⬜ | `hackstage.tab.bytes` | 0,0% | 174 | 174 |
-| ⬜ | `exploreeventpoolres.tab.bytes` | 0,0% | 172 | 172 |
-| 🔄 | `roguelikespecialeventgroupitem.tab.bytes` | 68,6% | 172 | 548 |
-| ⬜ | `twosidetowerstage.tab.bytes` | 0,0% | 166 | 166 |
-| ⬜ | `unionkilleventdetails.tab.bytes` | 0,0% | 160 | 160 |
-| ⬜ | `rpgmonsters.tab.bytes` | 0,0% | 147 | 147 |
-| ⬜ | `coreleveleffect.tab.bytes` | 0,0% | 139 | 139 |
-| ⬜ | `doubletowerinformation.tab.bytes` | 0,0% | 132 | 132 |
-| ⬜ | `multidimtalent.tab.bytes` | 0,0% | 132 | 132 |
-| 🔄 | `bossonlinesection.tab.bytes` | 4,4% | 130 | 136 |
-| ⬜ | `worldbossbuff.tab.bytes` | 0,0% | 130 | 130 |
-| ⬜ | `supersmashbrosmonsterinfo.tab.bytes` | 0,0% | 122 | 122 |
-| ⬜ | `maverick2talentgroup.tab.bytes` | 0,0% | 110 | 110 |
-| ⬜ | `transfinitetowercharacter.tab.bytes` | 0,0% | 110 | 110 |
-| ⬜ | `arenaareabuffdetails.tab.bytes` | 0,0% | 108 | 108 |
-| ⬜ | `bosschallenge.tab.bytes` | 0,0% | 104 | 104 |
-| 🔄 | `multidimbuffdetails.tab.bytes` | 1,0% | 103 | 104 |
-| ⬜ | `supersmashbroscorelevel.tab.bytes` | 0,0% | 100 | 100 |
-| ⬜ | `escapestage.tab.bytes` | 0,0% | 94 | 94 |
-| 🔄 | `practicegroupdetail.tab.bytes` | 1,1% | 89 | 90 |
-| 🔄 | `maverick2stage.tab.bytes` | 1,1% | 88 | 89 |
-| ⬜ | `pivotcombatstagelib.tab.bytes` | 0,0% | 88 | 88 |
-| ⬜ | `escapetacticsnode.tab.bytes` | 0,0% | 87 | 87 |
-| ⬜ | `doubletowerpluginlevel.tab.bytes` | 0,0% | 84 | 84 |
-| ⬜ | `brilliantwalkbuildplugin.tab.bytes` | 0,0% | 82 | 82 |
-| ⬜ | `outpostdespool.tab.bytes` | 0,0% | 81 | 81 |
-| 🔄 | `bfrtchapter.tab.bytes` | 22,0% | 78 | 100 |
-| 🔄 | `babeltowerbuffdetails.tab.bytes` | 56,2% | 77 | 176 |
-| 🔄 | `rpgstage.tab.bytes` | 20,2% | 75 | 94 |
-| ⬜ | `killzonebuff.tab.bytes` | 0,0% | 74 | 74 |
-| ⬜ | `charactertowerrelationdetail.tab.bytes` | 0,0% | 72 | 72 |
-| 🔄 | `doubletowerstage.tab.bytes` | 28,0% | 72 | 100 |
-| ⬜ | `supertowercharacterexclusive.tab.bytes` | 0,0% | 72 | 72 |
-| ⬜ | `escapetactics.tab.bytes` | 0,0% | 66 | 66 |
-| ⬜ | `riftlayer.tab.bytes` | 0,0% | 62 | 62 |
-| ⬜ | `coursereward.tab.bytes` | 0,0% | 60 | 60 |
-| 🔄 | `supersmashbrosmaplibrary.tab.bytes` | 35,9% | 59 | 92 |
-| ⬜ | `reformstage.tab.bytes` | 0,0% | 55 | 55 |
-| 🔄 | `bossinshotskill.tab.bytes` | 63,8% | 54 | 149 |
-| ⬜ | `extranextchapter.tab.bytes` | 0,0% | 50 | 50 |
-| ⬜ | `mechanismcharacter.tab.bytes` | 0,0% | 50 | 50 |
-| ⬜ | `bossactivity.tab.bytes` | 0,0% | 48 | 48 |
-| ⬜ | `core.tab.bytes` | 0,0% | 48 | 48 |
-| ⬜ | `escapechapter.tab.bytes` | 0,0% | 48 | 48 |
-| ⬜ | `explorebuffitem.tab.bytes` | 0,0% | 48 | 48 |
-| ⬜ | `killzonepluginlevel.tab.bytes` | 0,0% | 48 | 48 |
-| ⬜ | `trialchallenge.tab.bytes` | 0,0% | 48 | 48 |
-| ⬜ | `twosidetowerpoint.tab.bytes` | 0,0% | 46 | 46 |
-| 🔄 | `bossinshottalent.tab.bytes` | 2,2% | 45 | 46 |
-| ⬜ | `niereasteregginitmessage.tab.bytes` | 0,0% | 44 | 44 |
-| ⬜ | `hackbuff.tab.bytes` | 0,0% | 42 | 42 |
-| ⬜ | `simulatedcombatchallenge.tab.bytes` | 0,0% | 42 | 42 |
-| ⬜ | `strongholdgroup.tab.bytes` | 0,0% | 42 | 42 |
-| ⬜ | `fpsgameweapon.tab.bytes` | 0,0% | 40 | 40 |
-| ⬜ | `maverick2skilldesc.tab.bytes` | 0,0% | 40 | 40 |
-| 🔄 | `monstercombatmonsterdetail.tab.bytes` | 16,7% | 40 | 48 |
-| ⬜ | `expeditionchildcombo.tab.bytes` | 0,0% | 39 | 39 |
-| ⬜ | `niereastereggclient.tab.bytes` | 0,0% | 39 | 39 |
-| 🔄 | `partnerteachingchapter.tab.bytes` | 47,3% | 39 | 74 |
-| 🔄 | `maintaineractionevent.tab.bytes` | 37,7% | 38 | 61 |
-| ⬜ | `niersupportskillclient.tab.bytes` | 0,0% | 36 | 36 |
-| ⬜ | `soloreformstage.tab.bytes` | 0,0% | 36 | 36 |
-| ⬜ | `expeditionstage.tab.bytes` | 0,0% | 35 | 35 |
-| ⬜ | `riftstory.tab.bytes` | 0,0% | 34 | 34 |
-| ⬜ | `transfinitetowerstage.tab.bytes` | 0,0% | 34 | 34 |
-| 🔄 | `babeltowerstagedetails.tab.bytes` | 69,7% | 33 | 109 |
-| ⬜ | `maverickstage.tab.bytes` | 0,0% | 33 | 33 |
-| ⬜ | `explorestorytext.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `kotodamaword.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `mavericktalent.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `supersmashbrosenvlibrary.tab.bytes` | 0,0% | 32 | 32 |
-| ⬜ | `ranktier.tab.bytes` | 0,0% | 30 | 30 |
-| ⬜ | `multidimsinglefuben.tab.bytes` | 0,0% | 27 | 27 |
-| ⬜ | `niereastereggmessage.tab.bytes` | 0,0% | 27 | 27 |
-| ⬜ | `succeedbossfighteventshow.tab.bytes` | 0,0% | 27 | 27 |
-| 🔄 | `fpsgamescore.tab.bytes` | 45,8% | 26 | 48 |
-| 🔄 | `fpsgamestage.tab.bytes` | 23,5% | 26 | 34 |
-| ⬜ | `roguelikepurgatoryscoredesdetail.tab.bytes` | 0,0% | 26 | 26 |
-| ⬜ | `areadistributetype.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `assigngroup.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `babeltoweractivitydetails.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `fubenchallengebanner.tab.bytes` | 0,0% | 24 | 24 |
-| 🔄 | `mechanismstage.tab.bytes` | 41,5% | 24 | 41 |
-| ⬜ | `riftteamattributeeffecttype.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `simulatetrainskill.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `soloreformunlockfightevent.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `strongholdsubrune.tab.bytes` | 0,0% | 24 | 24 |
-| ⬜ | `eventtype.tab.bytes` | 0,0% | 23 | 23 |
-| ⬜ | `supersmashbrosassistance.tab.bytes` | 0,0% | 23 | 23 |
-| ⬜ | `babeltowerbuff.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `monstercombatstagedetail.tab.bytes` | 0,0% | 22 | 22 |
-| ⬜ | `coursechapter.tab.bytes` | 0,0% | 20 | 20 |
-| ⬜ | `reformmembergroup.tab.bytes` | 0,0% | 20 | 20 |
-| ⬜ | `supersmashbroscore.tab.bytes` | 0,0% | 20 | 20 |
-| ⬜ | `twosidetowerchapter.tab.bytes` | 0,0% | 20 | 20 |
-| ⬜ | `unionkillsectiondetails.tab.bytes` | 0,0% | 20 | 20 |
-| 🔄 | `couplecombatfeature.tab.bytes` | 17,4% | 19 | 23 |
-| ⬜ | `expeditioncharactertype.tab.bytes` | 0,0% | 19 | 19 |
-| 🔄 | `killzonestage.tab.bytes` | 77,9% | 19 | 86 |
-| ⬜ | `riftchapter.tab.bytes` | 0,0% | 19 | 19 |
-| ⬜ | `rpgtalenttype.tab.bytes` | 0,0% | 19 | 19 |
-| ⬜ | `experimentskillexplainid.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `nierabilitygroup.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `reformtimeenvsource.tab.bytes` | 0,0% | 18 | 18 |
-| ⬜ | `courseclientconfig.tab.bytes` | 0,0% | 17 | 17 |
-| ⬜ | `dailydungeondata.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `maverick3story.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `maverickskilldesc.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `monstercombatbuff.tab.bytes` | 0,0% | 16 | 16 |
-| ⬜ | `pivotcombatregion.tab.bytes` | 0,0% | 16 | 16 |
-| 🔄 | `specialtrainalbumconfig.tab.bytes` | 30,4% | 16 | 23 |
-| 🔄 | `cerberusgamechallenge.tab.bytes` | 40,0% | 15 | 25 |
-| ⬜ | `multidimdifficultydetail.tab.bytes` | 0,0% | 15 | 15 |
-| 🔄 | `nierrepeatablestageclient.tab.bytes` | 6,2% | 15 | 16 |
-| 🔄 | `chapter.tab.bytes` | 89,6% | 14 | 135 |
-| ⬜ | `explorechapter.tab.bytes` | 0,0% | 14 | 14 |
-| ⬜ | `fubensecondtag.tab.bytes` | 0,0% | 14 | 14 |
-| ⬜ | `shortstorynextchapter.tab.bytes` | 0,0% | 14 | 14 |
-| 🔄 | `stagegameplaydescsheet.tab.bytes` | 68,3% | 13 | 41 |
-| ⬜ | `activity.tab.bytes` | 0,0% | 12 | 12 |
-| 🔄 | `cerberusgamecharacterinfo.tab.bytes` | 50,0% | 12 | 24 |
-| 🔄 | `cerberusgamecharacterinfov2p9.tab.bytes` | 50,0% | 12 | 24 |
-| ⬜ | `charactertowerchapter.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `doubletowerplugin.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `extraexploreitem.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `killzoneplugin.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `riftactivity.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `succeedbossmonster.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `supersmashbrosmode.tab.bytes` | 0,0% | 12 | 12 |
-| ⬜ | `buffs.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `cerberusgameboss.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `expeditiondefaultteam.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `mainlineluosaitaconfig.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `maverick2chapter.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `rankscoregoods.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `specialtrainrhythmrankskill.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `supertowermap.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `unionkillweatherdetails.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `worldbossattributearea.tab.bytes` | 0,0% | 10 | 10 |
-| ⬜ | `doubletowerstagegroup.tab.bytes` | 0,0% | 9 | 9 |
-| 🔄 | `niercharacterinformation.tab.bytes` | 50,0% | 9 | 18 |
-| ⬜ | `niereasteregglabel.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `pivotcombateffectlib.tab.bytes` | 0,0% | 9 | 9 |
-| ⬜ | `rungamestage.tab.bytes` | 0,0% | 9 | 9 |
-| 🔄 | `supersmasheggrobot.tab.bytes` | 18,2% | 9 | 11 |
-| ⬜ | `assignchapter.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `maverick2robot.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `monstercombatmonster.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `roguelikesupportstationdetails.tab.bytes` | 0,0% | 8 | 8 |
-| ⬜ | `simulatetraingroup.tab.bytes` | 0,0% | 8 | 8 |
-| 🔄 | `strongholdrune.tab.bytes` | 11,1% | 8 | 9 |
-| ⬜ | `bossinshotboss.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `damagetypetip.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `escapeclientconfig.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `fashionstorystage.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `rpgconfig.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `transfinitetowerconfig.tab.bytes` | 0,0% | 7 | 7 |
-| ⬜ | `awarenesschapter.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `charactivemsg.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `couplecombatcharactercareerskill.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `couplecombatcharactercareerskillgroup.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `coursestageshowtype.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `expeditioncharacterelements.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `experimentgroup.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `fubenfeatures.tab.bytes` | 0,0% | 6 | 6 |
-| 🔄 | `fubentabconfig.tab.bytes` | 50,0% | 6 | 12 |
-| ⬜ | `maverick2stagetype.tab.bytes` | 0,0% | 6 | 6 |
-| 🔄 | `maverick2talent.tab.bytes` | 92,7% | 6 | 82 |
-| ⬜ | `niertask.tab.bytes` | 0,0% | 6 | 6 |
-| 🔄 | `practicechapter.tab.bytes` | 25,0% | 6 | 8 |
-| ⬜ | `reformchapter.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `riftfiltertag.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `rungamegroup.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `shortstorychapter.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `shortstorydetails.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `strongholdchapter.tab.bytes` | 0,0% | 6 | 6 |
-| ⬜ | `brilliantwalkchapter.tab.bytes` | 0,0% | 5 | 5 |
-| 🔄 | `cerberusgamecommunication.tab.bytes` | 50,0% | 5 | 10 |
-| ⬜ | `couplecombatchapter.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `fubencollegebanner.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `pivotcombatsettledesc.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `practicechapterlocal.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `reformcfg.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `riftfuncunlock.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `rpgtag.tab.bytes` | 0,0% | 5 | 5 |
-| ⬜ | `arenaonlinesection.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `bountychallengeconfig.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `brilliantwalktrench.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `cerberusgamechapter.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `cerberusgamestoryline.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `couplecombatactivity.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `dailyspecialcondition.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `expeditioncombotypename.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `killzonechapter.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `killzoneplugingroup.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `maverick2attribute.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `mechanismchapter.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `mechanismclientconfig.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `monstercombatchapter.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `monstercombatchapterdetail.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `multidimactivitydetail.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `nierchapter.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `pivotcombatactivity.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `roguelikeactivitydetails.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `soloreformchapter.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `strongholdplugin.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `supersmashbrosbalancetips.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `supertowerindultcharacter.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `supplyreward.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `transfinitetowerchapter.tab.bytes` | 0,0% | 4 | 4 |
-| ⬜ | `bosssection.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `maverickmember.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `multidimcareer.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `multidimtheme.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `rifttask.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `rpgitemconfig.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `simulatetrainactivity.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `strongholdrewardgroup.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `supersmashbrosactivity.tab.bytes` | 0,0% | 3 | 3 |
-| 🔄 | `transfinitemedal.tab.bytes` | 66,7% | 3 | 9 |
-| ⬜ | `twosidetoweractivity.tab.bytes` | 0,0% | 3 | 3 |
-| ⬜ | `arenaonlineactivebuff.tab.bytes` | 0,0% | 2 | 2 |
-| 🔄 | `arenaonlinechapter.tab.bytes` | 50,0% | 2 | 4 |
-| ⬜ | `babeltowerstagelevelglobalunlock.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `bosssingletrialgrade.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `cerberusgameclientconfig.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `escapetask.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `fpsgamechapter.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `fubenbranchactivity.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `memorysaveactivity.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `pivotcombatdifficult.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `repeatchallengeactivity.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `riftclientconfig.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `riftsystemattributeeffecttype.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `riftteamattribute.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `stageteambuff.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `strongholdlevel.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `taikomasteractivity.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `transfiniteregion.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `worldbossbossarea.tab.bytes` | 0,0% | 2 | 2 |
-| ⬜ | `babeltowerclientconfig.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `bosssinglechallengegrade.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `brilliantwalkactivity.tab.bytes` | 0,0% | 1 | 1 |
-| 🔄 | `dailydungeonrules.tab.bytes` | 50,0% | 1 | 2 |
-| ⬜ | `doubletoweractivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `escapeactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `escapetacticseffect.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `expeditionconfig.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `fpsgameactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `fubenclientconfig.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `hackactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `killzoneactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `kotodamaactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `kotodamaclientconfig.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `maintaineractionconfig.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `maverick2activity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `maverick3talent.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `maverickactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `mazeactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `mechanismactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `monstercombatactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `multidimactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `nieractivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `niereastereggcommunication.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `niersupportclient.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `repeatchallengechapter.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `rungameactivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `simulatedcombatactivity.tab.bytes` | 0,0% | 1 | 1 |
-| 🔄 | `specialtrainrandomstage.tab.bytes` | 66,7% | 1 | 3 |
-| ⬜ | `supertoweractivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `transfinitetoweractivity.tab.bytes` | 0,0% | 1 | 1 |
-| ⬜ | `worldbossactivity.tab.bytes` | 0,0% | 1 | 1 |
-
-</details>
+✅ Todos os 1310 arquivos completos.
 <!-- mapa:fim -->
