@@ -4,13 +4,14 @@ Pegam defeitos que o tradutor (pessoa ou agente) não vê no próprio texto:
   acento    – '?' no lugar de letra acentuada (texto que passou por um terminal sem UTF-8: "N?o", "ap?s", " ? ")
   mojibake  – UTF-8 lido como Latin-1 ("Ã©", "â€") ou caractere de substituição U+FFFD
   controle  – caractere de controle que o EN não tem
+  neutra    – linguagem neutra ("juntes", "todes", "elu", "sozinhx", "amig@s"): não existe no português oficial
   misto     – palavras do inglês no meio do PT (tradução por substituição palavra a palavra: "moving cartas para the top")
   marcas    – dupla: mesma marca de abertura repetida em sequência ("<#111><#111>"), que o EN não tem;
               enchimento: marca de cor vazia ou solta depois do ponto final, posta só para igualar a contagem do EN
               (reestruture a frase para as marcas envolverem os termos que o EN destaca)
   acento?   – suspeita mais fraca: '?' colado na palavra e seguido de minúscula ("est? ali")
 
-`corrompido` devolve só os defeitos certos (acento, mojibake, controle): os importadores recusam o lote com eles.
+`corrompido` devolve só os defeitos certos (acento, mojibake, controle, neutra): os importadores recusam o lote com eles.
 `verificar` devolve todos, para o QA.
 """
 import os
@@ -46,6 +47,15 @@ _NOME = re.compile(r"[A-Z][\w'’-]*(?:[ :]+(?:(?:of|the|and|in|on|upon|to|a|an|
 _PLURAL = re.compile(r'\(\w{1,3}\)')   # adicional(is), carta(s)
 _SEM_TEXTO = re.compile(r'<[^>]*>|\[[^\]]*\]|\{[^}]*\}|\$[^$\s]+\$|【[^】]*】|%[0-9.]*[sdf]')
 
+# Linguagem neutra: palavras em "-e" (lista fechada: "cidade" e "grandes" também terminam assim) e em "-x"/"-@"
+_NEUTRA = re.compile(
+    r'(?<!\w)(?i:elus?|delus?|nelus?|aquelus?|todes|juntes|nosses|vosses|mesmes?|algumes|nenhumes?|outres|'
+    r'(?:bem-)?vindes|(?:amigu|inimigu|companheir|pioneir|cavalheir|guerreir|prisioneir|menin|garot|filh|alun|sozinh|'
+    r'querid|obrigad|cansad|ocupad|preparad|errad|perdid|ferid|feriad|animad|preocupad|enganad|namorad|convidad|'
+    r'solda?d|empregad|unid|adult|irman|pront|sincer)es?)(?!\w)'
+    r'|(?<!\w)(?=[a-zà-ÿ]*[aeiouà-ÿ][a-zà-ÿ]*x)[a-zà-ÿ]{2,}(?:nh|[tdgrnl])xs?(?!\w)'
+    r'|(?<!\w)[a-zà-ÿ]{3,}@s?(?![\w#@!$%&*.])')
+
 
 def _sem_nomes(en, pt):
     """PT sem marcas e sem trechos copiados do EN que começam com maiúscula (nomes: "Shadow of the Moon")."""
@@ -70,7 +80,7 @@ def ingles_no_pt(en, pt):
 
 
 def corrompido(en, pt):
-    """Defeitos certos de codificação: ['acento'|'mojibake'|'controle', ...]."""
+    """Defeitos certos, que impedem gravar: ['acento'|'mojibake'|'controle'|'neutra', ...]."""
     en = en or ''
     p = []
     if any(r.search(pt) and not r.search(en) for r in _ACENTO):
@@ -79,6 +89,8 @@ def corrompido(en, pt):
         p.append('mojibake')
     if _CONTROLE.search(pt) and not _CONTROLE.search(en):
         p.append('controle')
+    if _NEUTRA.search(pt) and not _NEUTRA.search(en):
+        p.append('neutra')
     return p
 
 
@@ -232,7 +244,7 @@ def recusar_corrompidos(nome, itens):
     if not ruins:
         return
     print(f'{nome}: nada importado. {len(ruins)} texto(s) com caracteres corrompidos (o texto passou por um terminal '
-          'sem UTF-8?). Corrija no _pt.json e importe de novo:')
+          'sem UTF-8?) ou linguagem neutra ("juntes": use o masculino no plural misto). Corrija no _pt.json e importe de novo:')
     for x, p in ruins[:30]:
         print(f"  {x['id']}|{x['chave']}|{','.join(p)}|{x['pt'][:120]!r}")
     sys.exit(1)

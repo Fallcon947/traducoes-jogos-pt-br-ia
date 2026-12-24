@@ -711,7 +711,7 @@
     "7": {"_quem": "Celica", "_tipo": "301", "Params[1]": ["Celica", "Celica"], "Params[2]": ["How about we let the next attack decide everything?", "Que tal deixarmos o próximo ataque decidir tudo?"]},
     "8": {"_tipo": "302", "Params[1]": ["Are you really going to only launch one attack?", "Você vai mesmo lançar apenas um ataque?"]},
     "9": {"_quem": "Celica", "_tipo": "301", "Params[1]": ["Celica", "Celica"], "Params[2]": ["Of course not. I take great pride in this job.", "Claro que não. Eu tenho muito orgulho neste trabalho."]},
-    "12": {"_quem": "", "_tipo": "301", "Params[2]": ["Celica snaps for the 14th time. Endless waves are flooding toward the players like unstoppable cavalries.", "Celica estalos para o tempo 14th. Ondas infinitas estão inundando os jogadores como cavalheires imparáveis."]},
+    "12": {"_quem": "", "_tipo": "301", "Params[2]": ["Celica snaps for the 14th time. Endless waves are flooding toward the players like unstoppable cavalries.", "Celica estala os dedos pela 14ª vez. Ondas sem fim avançam sobre os jogadores como uma cavalaria imparável."]},
     "14": {"_tipo": "302", "Params[1]": ["Chrome!", "Chrome!"], "Params[3]": ["Kamui!", "Kamui!"]},
     "16": {"_quem": "Dungeon Master Ayla", "_tipo": "301", "Params[2]": ["Chrome rolls a... success.", "Chrome rolos a... Sucesso."]},
     "21": {"_quem": "", "_tipo": "301", "Params[2]": ["Chrome raises his output to maximum, unleashing coldness that pierces through the waves and turns everything ahead into an icy river.", "Chrome eleva sua saída ao máximo, libertando a frieza que atravessa as ondas e transforma tudo em um rio gelado."]},
