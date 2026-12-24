@@ -103,7 +103,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-550 termos (550 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+551 termos (551 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -522,7 +522,8 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Critical Damage | Dano Crítico | masc. |  | — | — |
 | Curse | Maldição | fem. |  | — | — |
 | Damage | Dano | masc. |  | — | — |
-| Damage Amount | Quantidade de Dano | fem. | em frases, "aumenta o dano" pode ficar mais natural | — | — |
+| Damage Amount | Aumento de Dano | masc. | "+40% de Aumento de Dano para as cartas"; também em nomes de atributo | bônus no formato "+N%" | Quantidade de Dano |
+| Damage Amount | Dano | masc. | "aumenta em 20% o Dano", "-15% de Dano sofrido", "+10% de Dano base", "25% do Dano causado" | com verbo, redução, ou Dano base, de Fraqueza, sofrido ou causado | Quantidade de Dano |
 | Damage Reduction | Redução de Dano | fem. |  | — | — |
 | Defense | Defesa | fem. |  | — | — |
 | Defense-Based Damage | Dano Baseado em Defesa | masc. |  | — | — |
@@ -1065,3 +1066,7 @@ uma vez com `lotes.py revisar --busca`).
 7. **Palavras-chave entre `$` (24/12/2026)**. O usuário viu no jogo que `$Bind$` aparece em inglês no corpo da carta, embora a
    etiqueta estivesse traduzida. O conteúdo de `$...$` passou a ser traduzido em todo o jogo (seção 5), "Bind" é sempre
    **Amarra**, também na etiqueta (antes "Amarrar"), e AP é **PA**.
+8. **Damage Amount (24/12/2026)**. "Quantidade de Dano" soava estranho nas cartas e saiu do jogo. No bônus "+N%", use
+   **Aumento de Dano** ("+40% de Aumento de Dano para as cartas aliadas"), que não se confunde com o dano da própria
+   carta. Nas outras frases, só **Dano**: "Aumenta em 20% o Dano das Cartas de Ataque" (nunca "aumenta o Aumento de
+   Dano"), "-15% de Dano sofrido", "+10% de Dano base". Em listas: "aumenta em 10% o Dano, o Escudo obtido e a Cura".
