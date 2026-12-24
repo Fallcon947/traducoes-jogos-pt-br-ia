@@ -132,6 +132,21 @@ class QAJogos(unittest.TestCase):
         self.assertIn('comandante:cansado',
                       Q.verificar('The Commandant looks tired', 'O Comandante parece cansado'))
 
+    def test_czn_quebra_de_linha(self):
+        B = _modulo('ChaosZeroNightmare', 'quebra')
+
+        def medir(t):
+            return len(B._TAG.sub('', t))
+        self.assertEqual(B.quebrar('<o>Dia 24.</> A área caiu.<br><br>Fim', medir, 12), '<o>Dia 24.</> A<br>área caiu.<br><br>Fim')
+        self.assertEqual(B.quebrar('cabe aqui', medir, 9), 'cabe aqui')
+        self.assertEqual(B.quebrar('<font a=1>palavracomprida</> x', medir, 5), '<font a=1>palavracomprida</><br>x')
+        lista = [dict(grupo='a@desc@', quebra='letra', largura=10, fonte=1), dict(grupo='b@desc@', quebra='palavra')]
+        mapa = {'b@desc@1': ('x', 'um texto bem comprido')}
+        self.assertEqual(B.aplicar(mapa, None, lista), (mapa, 0))      # grupo "palavra" não lê a fonte nem muda
+        for t in B.telas():
+            self.assertIn(t['quebra'], ('letra', 'palavra'))
+            self.assertTrue(t['quebra'] == 'palavra' or t['largura'] / t['fonte'] > 5)
+
     def test_czn_marcas_cifrao_longo(self):
         Q = _modulo('ChaosZeroNightmare', 'qa')
         Q._G = []
