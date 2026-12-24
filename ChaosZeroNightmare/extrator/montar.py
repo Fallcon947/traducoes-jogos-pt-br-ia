@@ -12,6 +12,8 @@ O que entra:
   e diz quantos bytes faltam;
 - db/*@story.db: as falas de historia/ com PT diferente do EN vão para text_en. Cada registro mantém o
   tamanho: os outros idiomas (ja/zht/zhs) das falas traduzidas são esvaziados (pacote.reescrever_story).
+- quebras de linha (<br>) nos grupos de telas.json que o jogo cortaria no meio da palavra (quebra.py). Entram só no
+  pacote: textos/ continua sem elas.
 
 Conferências antes de gravar:
 - o EN de cada texto traduzido tem de ser o EN atual do jogo (senão, reextraia com extrair_textos.py);
@@ -22,6 +24,7 @@ import sys
 
 import pacote
 import config_jogo
+import quebra
 import ssra
 import textos as T
 from qa import marcas   # mesmas marcações que o QA confere
@@ -131,6 +134,8 @@ def main():
     resumo, transf = {}, {}
     mapa_text = traduzidos(todos.get('text', {}))
     if mapa_text:
+        mapa_text, quebrados = quebra.aplicar(mapa_text, lambda: ssra.extrair(jogo, quebra.FONTE, M, decifrar=False))
+        print(f'{quebrados} textos com quebras de linha para telas que cortam palavras (telas.json)', flush=True)
         transf[T.TEXT_DB] = transformar_text(mapa_text, resumo)
     bancos = set(pacote.story_dbs(M))
     for ns, dados in todos.items():

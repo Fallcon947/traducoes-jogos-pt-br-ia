@@ -785,7 +785,7 @@ vêm das biografias do jogo; complete conforme a tradução avançar.
 | Marcação | Exemplo | Regra |
 |---|---|---|
 | Cor e estilo | `<color_orange>30</>`, `<#AFF04F>…</>`, `<u>…</u>`, `<i>`, `<cc>` | manter a abertura, o conteúdo marcado e o fechamento `</>`; traduza o texto de dentro |
-| Quebra de linha | `<br>` | manter a quantidade; pode mudar de posição para a frase fluir |
+| Quebra de linha | `<br>` | manter a quantidade; pode mudar de posição para a frase fluir. Não acrescente `<br>` porque uma tela corta palavras: o montador cuida disso (`telas.json`) |
 | Efeitos | `<$shake>…</$shake>`, `<$wave>…</$wave>` | manter |
 | Variáveis | `{0}`, `{1}`, `{id}`, `{cal}…{/}`, `{닉네임}` | manter exatamente, inclusive o `{닉네임}` em coreano (nome do jogador) |
 | Aspas codificadas | `#sq#`, `#dq#`, `#tv#` | manter (são aspas e símbolos que o jogo troca) |
