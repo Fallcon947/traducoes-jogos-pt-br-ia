@@ -101,7 +101,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-423 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+447 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -126,6 +126,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Arabella* | (manter) | fem. | personagem central da história (sem biografia no jogo) | — | — |
 | Asteria* | (manter) |  | faroleira que guia a Ark pelo espaço; o inglês usa "they": use formas neutras | — | — |
 | Azelante* | (manter) | fem. | a jovem Monarca Sagrada de Haven, filha de Sir Christian e Dama Daphne; "Lady Azelante" (criança) = "senhorita Azelante" | — | — |
+| Battlefield Trickster* | Trapaceira do Campo de Batalha | fem. | apelido de Hilde | — | — |
 | Bercula | (manter) | fem. | chefe Invasor (carapaça) | — | — |
 | Beryl* | (manter) | fem. | comandante prodígio que quer parecer adulta; neta de uma soldado lendária; adora barras de chocolate | — | — |
 | Blanche* | (manter) | fem. | vampira enfermeira ("Rainha do Sangue") que evita sugar sangue | — | — |
@@ -266,6 +267,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Empire | Império | masc. |  | — | — |
 | Evil Spirit* | Espírito Maligno | masc. | espíritos corrompidos da floresta; minúsculo se o inglês também for | — | — |
 | Familia* | (manter) | fem. | cada grupo da Stella Familia ("a Familia") | — | — |
+| Fireteam Fox* | Esquadrão Raposa | masc. | esquadrão de Hilde, da Ironrain; Fox Platoon = Pelotão Raposa | — | — |
 | Forest Guide* | Guia da Floresta | masc. | jovem que indica o caminho nos encontros | — | — |
 | Forest Keeper* | Guardião da Floresta | masc. | jovem que protege o Broto nos encontros de Evolução Semeada | — | — |
 | forest's proxy* | representante da floresta | fem. | "a representante da floresta"; nas cenas antigas (905s02) ficou "o emissário da floresta" | — | — |
@@ -304,6 +306,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Earth* | Terra | fem. | berço da humanidade, abandonada em 36 horas por causa do Caos | — | — |
 | Edenity | (manter) |  | a nave escola SS Edenity | — | — |
 | Elvera* | (manter) |  | planeta gêmeo de Speitz | — | — |
+| End of Memories* | Fim das Memórias | masc. | área final do Bastião Celestial | — | — |
 | Epione Center* | Centro Epione | masc. | centro médico de saúde mental dos agentes | — | — |
 | Eternal Flame | Chama Eterna | fem. | área não identificada de Vida em Chamas; também equipamentos (Chama Eterna Pálida, Brilhante) | — | — |
 | Haven | (manter) |  | Ark central dos Holy Crusaders | — | — |
@@ -316,6 +319,8 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Memory Thief | Ladrão de Memórias | masc. | área não identificada de Vida em Chamas | — | — |
 | Multiplying Form | Forma que se Multiplica | fem. | área não identificada de Vida em Chamas | — | — |
 | Nightmare | (manter) | fem. | a nave (SS Nightmare): "a Nightmare" | — | — |
+| Nightmare Dream Park* | Parque dos Sonhos Nightmare | masc. | evento do Carnaval Nightmare | — | — |
+| Refracted Desire* | Desejo Refratado | masc. | área não identificada da Incubadora Caleidoscópio | — | — |
 | Sacred Tree | Árvore Sagrada | fem. | árvore que ligava as florestas | — | — |
 | Silence Street* | Rua do Silêncio | fem. | Caos de pequeno porte na Terra | — | — |
 | Siren* | (manter) |  | planeta enevoado do sistema Poseidon | — | — |
@@ -323,6 +328,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Spirit Embracing Light | Espírito que Abraça a Luz | masc. | área não identificada de Vida em Chamas | — | — |
 | SS Justitia* | (manter) | fem. | nave de Renoa e Wilhelmina: "a SS Justitia" | — | — |
 | Stalk of Life | Haste da Vida | fem. | área não identificada de Vida em Chamas | — | — |
+| Stella Market* | Mercado Stella | masc. | evento da bolsa de valores | — | — |
 | Swamp of Judgment* | Pântano do Julgamento | masc. | Caos no subterrâneo de Laino | — | — |
 | The Blue Pot* | o Pote Azul | masc. | Caos de pequeno porte na Terra | — | — |
 | The Foretold Ruin* | a Ruína Profetizada | fem. | Caos de porte ultragrande na Terra | — | — |
@@ -363,13 +369,18 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Dark Star | Estrela Sombria | fem. |  | — | — |
 | Deep Trauma* | Trauma Profundo | masc. |  | — | — |
 | Distortion | Distorção | fem. |  | — | — |
+| Ebony Lumen* | Lumen de Ébano | masc. | diferente de Black Lumen (Lumen Negro) | — | — |
 | Embers of Life | Brasas da Vida | fem. | origem da floresta; item do evento | — | — |
+| Enrapturing Crystal* | Cristal Arrebatador | masc. | recurso da temporada 4 | — | — |
 | Epiphany | Epifania | fem. |  | — | — |
 | Essence of Evolution | Essência da Evolução | fem. | essência que sincroniza os Invasores com a Legião | — | — |
 | Faint Memory | Memória Esmaecida | fem. | pontos dos Dados Salvos (lost_data); plural Memórias Esmaecidas. Não é o Desmaio do combate | — | Memória de Desmaio |
+| Fan Cheers* | Aplausos dos Fãs | masc. | moeda do evento Melodia no Pico Mais Alto | — | — |
 | Fate | Destino | masc. |  | — | — |
+| Flawless Melody* | Melodia Impecável | fem. | recurso da temporada 3 | — | — |
 | Flower of Life | Flor da Vida | fem. | flor que expande a floresta | — | — |
 | Galactic Disaster | Desastre Galáctico | masc. |  | — | — |
+| Galactic Medal* | Medalha Galáctica | fem. |  | — | — |
 | Harmonization | Harmonização | fem. |  | — | — |
 | Hyperspace | Hiperespaço | masc. |  | — | — |
 | ichor* | icor | masc. | substância da parte 7; minúsculo no meio da frase, como no inglês | — | — |
@@ -382,12 +393,15 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Mutation | Mutação | fem. |  | — | — |
 | Nebula | Nebulosa | fem. |  | — | — |
 | Nebula Distortion | Distorção da Nebulosa | fem. |  | — | — |
+| Nightmare Token* | Ficha Nightmare | fem. | item do evento de compras do 1º aniversário | — | — |
 | Oblivion* | Esquecimento | masc. | sintoma da exposição ao Caos: perda de memória | — | Oblivion |
 | Partner | Parceiro | masc. |  | — | — |
 | Policy | Política | fem. | políticas da Cidade Ark | — | — |
 | Primordial Discord | Discórdia Primordial | fem. | origem da Discórdia, na Bíblia da Ordem do Caos | — | — |
 | Prism Module | Módulo Prisma | masc. |  | — | — |
 | Protos | (manter) |  | arma contra o Caos criada pelo Império; o protagonista é um Protos; invariável ("um Protos", "uma Protos") | — | — |
+| Pure White Fragment* | Fragmento Branco Puro | masc. | recurso da temporada 1 | — | — |
+| Radiant Life* | Vida Radiante | fem. | recurso da temporada 2 | — | — |
 | Rare Species | Espécie Rara | fem. |  | — | — |
 | Remnants | Remanescentes |  |  | — | — |
 | Routine Report* | Relatório de Rotina | masc. |  | — | — |
@@ -412,6 +426,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Captain Level | Nível de Comandante | masc. |  | — | — |
 | Chapter | Capítulo | masc. |  | — | — |
 | Codex | Códice | masc. |  | — | — |
+| Core Break* | Quebra de Núcleo | fem. | Operação Conjunta | — | — |
 | Elite Battle | Batalha de Elite | fem. |  | — | — |
 | Episode | Episódio | masc. |  | — | — |
 | Equipment | Equipamento | masc. |  | — | — |
@@ -484,6 +499,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Impair* | Debilitação | fem. |  | — | — |
 | Inspiration* | Inspiração | fem. |  | — | — |
 | Linked* | Vinculado | masc. |  | — | — |
+| Lux Engraving* | Gravação Lux | fem. | fora das marcas $...$, que ficam em inglês | — | — |
 | Mark* | Marca | fem. |  | — | — |
 | Metallization* | Metalização | fem. |  | — | Metallization |
 | Monster* | Monstro | masc. |  | — | — |
@@ -506,6 +522,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Taunt | Provocação | fem. |  | — | — |
 | Tenacity* | Tenacidade | fem. |  | — | — |
 | Tenacity Damage* | Dano de Tenacidade | masc. |  | — | — |
+| Umbra Engraving* | Gravação Umbra | fem. | fora das marcas $...$, que ficam em inglês | — | — |
 | Unique | Única |  | palavra-chave de carta | — | — |
 | Voracity* | Voracidade | fem. |  | — | — |
 | Vulnerable | Vulnerável |  |  | — | — |
@@ -516,6 +533,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
+| Arena Card* | Carta de Arena | fem. |  | — | — |
 | Attack Card | Carta de Ataque | fem. |  | — | — |
 | Basic Card | Carta Básica | fem. |  | — | — |
 | Blessing of Waves | Bênção das Ondas | fem. | carta | — | — |
@@ -524,10 +542,12 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Controller* | Controlador | masc. | classe | — | — |
 | Dark Blade | Lâmina Sombria | fem. | carta | — | — |
 | Dark Mist Sword | Espada da Névoa Sombria | fem. | carta e técnica | — | — |
+| Desire Card* | Carta do Desejo | fem. | temporada Luz Estilhaçada e Garra; sinergias Pesquisa, Controle, Posse e Sobrevivência | — | — |
 | Dice Trick | Truque dos Dados | masc. | carta | — | — |
 | Ego | (manter) | masc. |  | — | — |
 | Ego Skill | Habilidade de Ego | fem. |  | — | — |
 | Energy Charge | Carga de Energia | fem. | carta | — | — |
+| Etched Memory* | Memória Gravada | fem. | carta de Memória Estilhaçada convertida no Interior | — | — |
 | Flashbang | Granada de Atordoamento | fem. | carta | — | — |
 | Friends from Fairy Tales | Amigos dos Contos de Fadas | masc. | carta | — | — |
 | Frost Charge | Investida Gélida | fem. | carta; aparece em Dados Salvos e Epifanias | — | Carga Gélida |
@@ -537,12 +557,15 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Knife Toss | Arremesso de Faca | masc. | carta | — | — |
 | Machine Gun | Metralhadora | fem. | carta | — | — |
 | Mana Field | Campo de Mana | masc. | carta | — | — |
+| Memory Card* | Carta de Memória | fem. | temporada Uma Promessa sobre a Neve | — | — |
 | Monster Card* | Carta de Monstro | fem. |  | — | — |
 | Mutant* | Mutante |  |  | — | — |
 | Neutral Card* | Carta Neutra | fem. |  | — | — |
 | Oath of Vanity | Juramento da Vaidade | masc. | carta | — | — |
+| Persona Card* | Carta Persona | fem. | temporada Uma Canção que Percorre as Estrelas | — | — |
 | Psionic* | Psíquico | masc. | classe | — | — |
 | Ranger* | Patrulheiro | masc. | classe | — | — |
+| Shattered Memory* | Memória Estilhaçada | fem. | temporada Uma Promessa sobre a Neve | — | — |
 | Shelter Strike | Golpe de Baluarte | masc. | carta de Maribell; "Shelter" nas cartas dela vira Baluarte (Shelter Defense = Defesa de Baluarte, Shelter Kick = Chute de Baluarte, Shelter Hold = Resistência de Baluarte, Shelter Lock = Trava de Baluarte, Maribell Shelter MK.II = Baluarte Maribell MK.II); nas falas é só "escudo" | — | Golpe Abrigo, Golpe de Abrigo |
 | Signature Card | Carta Exclusiva | fem. |  | — | — |
 | Skill Card | Carta de Habilidade | fem. |  | — | — |
@@ -575,6 +598,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
 | Unigram | (manter) |  | app de mensagens | — | — |
+| Weekly Progress* | Progresso Semanal | masc. |  | — | — |
 <!-- glossario:fim -->
 
 

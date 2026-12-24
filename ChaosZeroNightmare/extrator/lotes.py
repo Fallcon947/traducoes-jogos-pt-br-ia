@@ -19,6 +19,9 @@ from common.memoria import Memoria  # noqa: E402
 # Nada a traduzir: só marcações, números, pontuação ou placeholders.
 RE_VAZIO = re.compile(r'^(?:<[^>]*>|\{[^}]*\}|#[a-z_]+#|\[/?[a-z]{0,3}\]|\$[^$\s]+\$|[\W\d_])*$')
 
+# Números inteiros ou decimais fora de códigos (c_1021, #4C9F83): as variáveis dos modelos da memória.
+RE_NUMERO = re.compile(r'(?<![\w.,])\d+(?:[.,]\d+)*(?!\w)')
+
 
 class CZN(L.Jogo):
     NOME = 'Chaos Zero Nightmare'
@@ -43,7 +46,7 @@ class CZN(L.Jogo):
         return dados.get(x['chave'])
 
     def memoria(self):
-        return Memoria(self.pares(), manter=RE_VAZIO.match)
+        return Memoria(self.pares(), manter=RE_VAZIO.match, variaveis=RE_NUMERO, mesma_ordem=True)
 
 
 JOGO = CZN()
