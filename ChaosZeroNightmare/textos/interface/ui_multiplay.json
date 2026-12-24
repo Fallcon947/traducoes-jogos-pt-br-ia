@@ -64,7 +64,7 @@
   "ui_multiplay_result_detail_subtitle_attack_final": ["Final Blow", "Golpe final"],
   "ui_multiplay_result_detail_subtitle_attack_synchro": ["Simultaneous Defeat", "Derrota simultânea"],
   "ui_multiplay_result_detail_subtitle_assist": ["Assist", "Assistência"],
-  "ui_multiplay_result_detail_subtitle_damage": ["Damage Amount", "Quantidade de dano"],
+  "ui_multiplay_result_detail_subtitle_damage": ["Damage Amount", "Dano"],
   "ui_multiplay_result_detail_subtitle_shield": ["Shield", "Escudo"],
   "ui_multiplay_result_detail_subtitle_treatment": ["Healing", "Cura"],
   "ui_multiplay_result_detail_subtitle_gain": ["Gain Amount", "Quantidade obtida"],

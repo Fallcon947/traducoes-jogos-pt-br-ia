@@ -27,9 +27,9 @@
   "stagecs@name@restaurant_food_2": ["Warm steamed meat bun", "Pãozinho de carne quentinho no vapor"],
   "stagecs@name@restaurant_food_3": ["Juicy Charcoal-Grilled Skewers", "Espetinhos suculentos na brasa"],
   "stagecs@name@restaurant_food_4": ["Sweet and Savory Teriyaki Skewers", "Espetinhos teriyaki doces e salgados"],
-  "stagecs@desc@restaurant_food_1": ["+<cc>5</>% HP, increase <color_ego_love_light>Passion</> Attribute Damage Amount of allies by <cc>5</>%", "+<cc>5</>% de Vida e aumenta em <cc>5</>% a Quantidade de Dano de atributo <color_ego_love_light>Paixão</> dos aliados"],
+  "stagecs@desc@restaurant_food_1": ["+<cc>5</>% HP, increase <color_ego_love_light>Passion</> Attribute Damage Amount of allies by <cc>5</>%", "+<cc>5</>% de Vida e aumenta em <cc>5</>% o Dano de atributo <color_ego_love_light>Paixão</> dos aliados"],
   "stagecs@desc@restaurant_food_2": ["All Combatants' Health +<cc>10</>%", "Vida de todos os Combatentes +<cc>10</>%"],
-  "stagecs@desc@restaurant_food_3": ["+<cc>5</>% HP, increase <color_ego_instinct_light>Instinct</> Attribute Damage Amount of allies by <cc>5</>%", "+<cc>5</>% de Vida e aumenta em <cc>5</>% a Quantidade de Dano de atributo <color_ego_instinct_light>Instinto</> dos aliados"],
+  "stagecs@desc@restaurant_food_3": ["+<cc>5</>% HP, increase <color_ego_instinct_light>Instinct</> Attribute Damage Amount of allies by <cc>5</>%", "+<cc>5</>% de Vida e aumenta em <cc>5</>% o Dano de atributo <color_ego_instinct_light>Instinto</> dos aliados"],
   "stagecs@desc@restaurant_food_4": ["+<cc>5</>% Defense and +<cc>5</>% HP to allies", "+<cc>5</>% de Defesa e +<cc>5</>% de Vida para os aliados"],
   "stagecs@name@stagecs_mystery_01": ["Dominion of Kyrken", "Domínio de Kyrken"],
   "stagecs@desc@stagecs_mystery_01": ["For <cc>3</> Normal Battles, changes HP of all monsters to <cc>1</>.", "Por <cc>3</> Batalhas Normais, muda a Vida de todos os monstros para <cc>1</>."],
@@ -68,7 +68,7 @@
   "stagecs@name@ds05_oracle": ["Revealed Covenant", "Pacto Revelado"],
   "stagecs@desc@ds05_oracle": ["+<color_orange>25</>% Epiphany Chance<br>Increase chance for a Rare Unidentified Area to appear by <color_orange>100</>%", "+<color_orange>25</>% de Chance de Epifania<br>Aumenta em <color_orange>100</>% a chance de surgir uma Área Não Identificada Rara"],
   "stagecs@name@scs_00075": ["Crystallized Memory", "Memória Cristalizada"],
-  "stagecs@desc@scs_00075": ["For every <color_orange>1</> [Shattered Memory] obtained during the current Chaos run, increase Damage Amount, Heal Amount, and Shield Strength of allies by <color_orange>5</>%", "Para cada <color_orange>1</> [Memória Estilhaçada] obtida durante a incursão atual no Caos, aumenta em <color_orange>5</>% a Quantidade de Dano, a Quantidade de Cura e a Força do Escudo dos aliados"],
+  "stagecs@desc@scs_00075": ["For every <color_orange>1</> [Shattered Memory] obtained during the current Chaos run, increase Damage Amount, Heal Amount, and Shield Strength of allies by <color_orange>5</>%", "Para cada <color_orange>1</> [Memória Estilhaçada] obtida durante a incursão atual no Caos, aumenta em <color_orange>5</>% o Dano, a Quantidade de Cura e a Força do Escudo dos aliados"],
   "stagecs@name@scs_00076": ["Feast on Monsters, Feast on Chaos.", "Devore Monstros, Devore o Caos."],
   "stagecs@desc@scs_00076": ["When a Dish Card is activated during battle, Recover <cc>8</>% of Max HP and Draw <cc>1</>", "Quando uma Carta de Prato é ativada em batalha, recupera <cc>8</>% da Vida máxima e compra <cc>1</>"]
 }
