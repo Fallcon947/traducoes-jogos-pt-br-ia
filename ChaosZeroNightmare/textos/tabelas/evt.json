@@ -73,7 +73,7 @@
   "evt_operation_s2_p02_buff_002@skill_desc": ["Increase Epiphany and Divine Epiphany chance by <#AFFF25>{1}</>%", "Aumenta em <#AFFF25>{1}</>% a chance de Epifania e de Epifania Divina"],
   "evt_operation_s2_p02_buff_003@skill_desc": ["At the start of battle, Draw <#AFFF25>1</> for each enemy", "No início da batalha, compra <#AFFF25>1</> para cada inimigo"],
   "evt_operation_s2_p02_buff_004@skill_desc": ["When an enemy is defeated, decrease Stress by <#AFFF25>4</>", "Quando um inimigo é derrotado, diminui o Estresse em <#AFFF25>4</>"],
-  "evt_operation_s2_p03_buff_001@skill_desc": ["When an Attack Card is $activate$d, +<#AFFF25>10</>% Critical Chance for <#AFFF25>1</> turn", "Quando uma Carta de Ataque é $activate$, +<#AFFF25>10</>% de Chance de Crítico por <#AFFF25>1</> turno"],
+  "evt_operation_s2_p03_buff_001@skill_desc": ["When an Attack Card is $activate$d, +<#AFFF25>10</>% Critical Chance for <#AFFF25>1</> turn", "Quando uma Carta de Ataque é $ativada$, +<#AFFF25>10</>% de Chance de Crítico por <#AFFF25>1</> turno"],
   "evt_operation_s2_p03_buff_002@skill_desc": ["Increase Epiphany and Divine Epiphany chance by <#AFFF25>{1}</>%", "Aumenta em <#AFFF25>{1}</>% a chance de Epifania e de Epifania Divina"],
   "evt_operation_s2_p03_buff_003@skill_desc": ["Each time an Attack Card inflicts <#AFFF25>3</> Hits, decrease Cost of a random card in hand by <#AFFF25>1</> for <#AFFF25>1</> turn", "Sempre que uma Carta de Ataque causa <#AFFF25>3</> acertos, diminui em <#AFFF25>1</> o Custo de uma carta aleatória da mão por <#AFFF25>1</> turno"],
   "evt_operation_s2_p03_buff_004@skill_desc": ["On Critical Hit, decrease Stress by <#AFFF25>1</>", "Num Acerto Crítico, diminui o Estresse em <#AFFF25>1</>"],

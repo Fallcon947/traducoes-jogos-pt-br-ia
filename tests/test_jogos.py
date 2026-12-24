@@ -136,7 +136,10 @@ class QAJogos(unittest.TestCase):
         Q = _modulo('ChaosZeroNightmare', 'qa')
         Q._G = []
         self.assertIn('marcas', Q.verificar('Deal #dmg# damage', 'Causa dano'))
-        self.assertIn('cifrao', Q.verificar('$use$ a card', 'usar $use$ uma carta'))
+        self.assertIn('cifrao', Q.verificar('$use$ a card', '$use$ uma carta'))
+        self.assertIn('cifrao', Q.verificar('1 $Morale#1$', '1 de $Morale#1$'))
+        self.assertEqual(Q.verificar('$Draw Pile$: $use$ a card', '$Pilha de Compra$: $usa$ uma carta'), [])
+        self.assertIn('marcas', Q.verificar('Gain 1 $Morale$', 'Ganha 1 de Moral'))
         self.assertIn('longo', Q.verificar('OK', 'Confirmar agora mesmo', dict(arq='interface/ui.json')))
         self.assertNotIn('longo', Q.verificar('OK', 'Confirmar agora mesmo', dict(arq='historia/x.json')))
         self.assertIn('genero', Q.verificar('Thanks', 'Obrigado(a)'))
