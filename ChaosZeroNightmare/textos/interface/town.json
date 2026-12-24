@@ -617,7 +617,7 @@
   "town_policy_choice_title_194": ["Viewing the Defense Industry Exhibition", "Visitar a Exposição da Indústria de Defesa"],
   "town_policy_choice_title_195": ["Restricting Working Hours After 6 PM", "Restringir o Trabalho após as 18h"],
   "town_policy_choice_title_196": ["Illegal Farm Investigation", "Investigar a Fazenda Ilegal"],
-  "town_indicator_tourist_desc": ["This is the environmental index of the tourist city.<br><br>The higher the index, the more Tour Passes will be issued.", "Este é o índice ambiental da cidade turística.<br><br>Quanto maior o índice, mais Passes Turísticos serão emitidos."],
+  "town_indicator_tourist_desc": ["This is the environmental index of the tourist city.<br><br>The higher the index, the more Tour Passes will be issued.", "Este é o índice ambiental da cidade turística.<br><br>Quanto maior o índice, mais Tíquetes de excursão serão emitidos."],
   "town_indicator_tourist": ["Public Order Index", "Índice de Ordem Pública"],
   "town_indicator_happiness_penalty": ["If Happiness is <#FF5878>{0} or lower </>, the Affinity gained when giving gifts to Agents decreases by <#FF5878>{1}%</>.", "Se a Felicidade for <#FF5878>{0} ou menos </>, a Afinidade recebida ao dar presentes a Agentes diminui <#FF5878>{1}%</>."],
   "town_indicator_politics_penalty": ["If the Admin. Index is <#FF5878>{0} or lower</>, there will be a <#FF5878>{1}%</> increase to the interval between Policy Recruitments.", "Se o Índice Administrativo for <#FF5878>{0} ou menos</>, o intervalo entre recrutamentos de Políticas aumenta <#FF5878>{1}%</>."],

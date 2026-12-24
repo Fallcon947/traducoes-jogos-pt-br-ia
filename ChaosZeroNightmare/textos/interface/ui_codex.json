@@ -28,7 +28,7 @@
   "ui_codex_free_synthesis": ["Free Merge", "Fusão Grátis"],
   "ui_codex_synthesis_free": ["Free Merge", "Fusão Grátis"],
   "ui_codex_synthesis_disaster": ["Galactic Disaster", "Desastre Galáctico"],
-  "ui_codex_synthesis_disaster_season_option": ["When Merging, reveals the unique option for Season 3<br><#6DDBFF>A Song Rippling Through the Stars</>", "Ao fundir, revela a opção única da Temporada 3<br><#6DDBFF>Uma Canção que Ecoa pelas Estrelas</>"],
+  "ui_codex_synthesis_disaster_season_option": ["When Merging, reveals the unique option for Season 3<br><#6DDBFF>A Song Rippling Through the Stars</>", "Ao fundir, revela a opção única da Temporada 3<br><#6DDBFF>Uma Canção que Percorre as Estrelas</>"],
   "ui_codex_synthesis_disaster_deactive": ["Activated when Galactic Disaster is in progress.", "Ativado durante o Desastre Galáctico."],
   "ui_codex_synthesis_probability": ["Merge Chance", "Chance de Fusão"],
   "ui_codex_synthesis_free_desc": ["Zero System Support <#6DDBFF>[Free Merge]</><br>Increased Codex <#6DDBFF>Rarity</> <br><#6DDBFF>Unique Options</> appear in Mythic-grade Codex", "Suporte do Sistema Zero <#6DDBFF>[Fusão Grátis]</><br><#6DDBFF>Raridade</> de Códice aumentada<br><#6DDBFF>Opções Únicas</> surgem em Códices míticos"],

@@ -40,7 +40,7 @@
   "card_desc_card_psychic": ["<color_skyblue>Psychic</>", "<color_skyblue>Psíquico</>"],
   "card_desc_card_b8_skill": ["<color_skyblue>Tech</>", "<color_skyblue>Tecnologia</>"],
   "card_desc_card_curse": ["<color_skyblue>Curse</>", "<color_skyblue>Maldição</>"],
-  "card_desc_card_abnorm": ["<color_skyblue>Status Ailment</>", "<color_skyblue>Problema de Status</>"],
+  "card_desc_card_abnorm": ["<color_skyblue>Status Ailment</>", "<color_skyblue>Efeito Negativo</>"],
   "card_desc_card_ego_creed": ["<color_ego_creed_light>Void</>", "<color_ego_creed_light>Vazio</>"],
   "card_desc_card_power": ["<color_skyblue>Upgrade</>", "<color_skyblue>Aprimoramento</>"],
   "card_desc_card_ego_love": ["<color_ego_love_light>Passion</>", "<color_ego_love_light>Paixão</>"],
