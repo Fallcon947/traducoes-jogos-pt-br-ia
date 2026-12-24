@@ -4091,5 +4091,221 @@
   "notas": "área tomada pela contaminação",
   "variantes": [],
   "status": "proposta"
+ },
+ {
+  "termo": "Refracted Desire",
+  "traducao": "Desejo Refratado",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área não identificada da Incubadora Caleidoscópio",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "End of Memories",
+  "traducao": "Fim das Memórias",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área final do Bastião Celestial",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Memory Card",
+  "traducao": "Carta de Memória",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "temporada Uma Promessa sobre a Neve",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Etched Memory",
+  "traducao": "Memória Gravada",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta de Memória Estilhaçada convertida no Interior",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shattered Memory",
+  "traducao": "Memória Estilhaçada",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "temporada Uma Promessa sobre a Neve",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Desire Card",
+  "traducao": "Carta do Desejo",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "temporada Luz Estilhaçada e Garra; sinergias Pesquisa, Controle, Posse e Sobrevivência",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Persona Card",
+  "traducao": "Carta Persona",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "temporada Uma Canção que Percorre as Estrelas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Arena Card",
+  "traducao": "Carta de Arena",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Lux Engraving",
+  "traducao": "Gravação Lux",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "fora das marcas $...$, que ficam em inglês",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Umbra Engraving",
+  "traducao": "Gravação Umbra",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "fora das marcas $...$, que ficam em inglês",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Enrapturing Crystal",
+  "traducao": "Cristal Arrebatador",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "recurso da temporada 4",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Flawless Melody",
+  "traducao": "Melodia Impecável",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "recurso da temporada 3",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Radiant Life",
+  "traducao": "Vida Radiante",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "recurso da temporada 2",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Pure White Fragment",
+  "traducao": "Fragmento Branco Puro",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "recurso da temporada 1",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Galactic Medal",
+  "traducao": "Medalha Galáctica",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Weekly Progress",
+  "traducao": "Progresso Semanal",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fan Cheers",
+  "traducao": "Aplausos dos Fãs",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "moeda do evento Melodia no Pico Mais Alto",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Nightmare Token",
+  "traducao": "Ficha Nightmare",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "item do evento de compras do 1º aniversário",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Nightmare Dream Park",
+  "traducao": "Parque dos Sonhos Nightmare",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "evento do Carnaval Nightmare",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Stella Market",
+  "traducao": "Mercado Stella",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "evento da bolsa de valores",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Core Break",
+  "traducao": "Quebra de Núcleo",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "Operação Conjunta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Ebony Lumen",
+  "traducao": "Lumen de Ébano",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "diferente de Black Lumen (Lumen Negro)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fireteam Fox",
+  "traducao": "Esquadrão Raposa",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "esquadrão de Hilde, da Ironrain; Fox Platoon = Pelotão Raposa",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Battlefield Trickster",
+  "traducao": "Trapaceira do Campo de Batalha",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "apelido de Hilde",
+  "variantes": [],
+  "status": "proposta"
  }
 ]
