@@ -8,7 +8,7 @@ O motor e as checagens comuns ficam em ../common/qa.py (as mesmas no PGR). Verif
   longo       – na interface, PT com mais de 1,6x os bytes do EN (botões e menus podem não caber)
   repeticao   – trecho repetido em loop
   ingles      – PT igual ao EN, com frase em inglês
-  cifrao      – verbo antes de $use$/$activate$...: o jogo já troca a marca pela palavra-chave; não a repita
+  cifrao      – palavra-chave em inglês dentro de $...$ no PT ($Bind$): o jogo mostra o texto como está; traduza-a
   acento      – '?' no lugar de letra acentuada ("N?o", "ap?s", " ? "): o texto passou por um terminal sem UTF-8
   acento?     – suspeita mais fraca do mesmo defeito ("est? ali")
   mojibake    – UTF-8 lido como Latin-1 ("Ã©") ou U+FFFD; controle: caractere de controle que o EN não tem
@@ -39,16 +39,30 @@ import textos as T  # noqa: E402
 from lotes import JOGO  # noqa: E402
 from common import qa as Q  # noqa: E402
 
-MARCAS = re.compile(r'<[^>]*>|\{[^}]*\}|#[a-z_]+#|\[/?[a-z]{0,3}\]|\$[^$\s]+\$|%[0-9.]*[sdf]')
-# verbo traduzido colado numa marca de palavra-chave ("usar $using$"): o jogo já troca a marca pela palavra
-RE_CIFRAO = re.compile(r'\b(?:usar|usando|uso|use|usa|ativar|ativando|ativa|ative|ativação|acionar|aplicar)\s+'
-                       r'\$(?:use|using|activate|activating|activation|activatable|proc)\$', re.I)
+MARCAS = re.compile(r'<[^>]*>|\{[^}]*\}|#[a-z_]+#|\[/?[a-z]{0,3}\]|\$[^$<>\n]+\$|%[0-9.]*[sdf]')
+# palavra-chave de carta: "$Bind$", "$Morale#1$" (o número escolhe a variação do efeito); efeitos de texto
+# (<$shake>) e ruído ($%!@#$) não casam
+RE_CHAVE = re.compile(r"(?<!<)(?<!</)\$([A-Za-z][\w'’ :+!().-]*?)(#\d+)?\$")
 FOLGA_LEGADO = 917222   # bytes liberados ao esvaziar os textos enact@ (build 196, teste D)
 _G = None
+_MANTIDAS = None
 
 
 def marcas(s):
-    return collections.Counter(MARCAS.findall(s or ''))
+    """Marcações do texto. O conteúdo de $...$ se traduz: dessas marcas conta só a quantidade."""
+    return collections.Counter('$...$' if m[0] == '$' else m for m in MARCAS.findall(s or ''))
+
+
+def chaves_em_ingles(en, pt):
+    """Palavras-chave que ficaram em inglês dentro de $...$, menos as que têm o mesmo nome em PT ("Combo", "X")."""
+    global _MANTIDAS
+    if '$' not in en:
+        return []
+    if _MANTIDAS is None:
+        _MANTIDAS = {x['en'].lower() for x in JOGO.celulas('tabelas/tooltip.json')
+                     if x['chave'].startswith('tooltip@title@') and x['pt'] == x['en']}
+    no_en = {m[1] for m in RE_CHAVE.finditer(en)}
+    return [m[1] for m in RE_CHAVE.finditer(pt) if m[1] in no_en and m[1].lower() not in _MANTIDAS]
 
 
 def _pular(t, en):
@@ -78,7 +92,7 @@ def verificar(en, pt, x=None):
     # os valores de interface/cv.json são nomes de dubladores e ficam romanizados
     if arq != 'interface/cv.json' and pt == en and Q.RE_FRASE_EN.search(MARCAS.sub('', en)):
         p.append('ingles')
-    if RE_CIFRAO.search(pt):
+    if chaves_em_ingles(en, pt):
         p.append('cifrao')
     return p
 

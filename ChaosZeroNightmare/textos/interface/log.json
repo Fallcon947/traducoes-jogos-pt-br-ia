@@ -101,7 +101,7 @@
   "log_skill_eff_block_debuff": ["{0} {1} Immunity", "{0} {1} Imunidade"],
   "log_nihilum_meta": ["Intangible Piece Absorption", "Absorção de Peça Intangível"],
   "log_dmg_attr_additional": ["Add", "Soma"],
-  "log_dmg_coop": ["Coordinated Attack", "Ataque coordenado"],
+  "log_dmg_coop": ["Coordinated Attack", "Ataque Coordenado"],
   "log_not_selected": ["to all remaining enemies", "a todos os inimigos restantes"],
   "log_title_collapse_penalty": ["{0}", "{0}"],
   "log_talent_orlea_creation": ["Evolves into {0}", "Evolui para {0}"],
