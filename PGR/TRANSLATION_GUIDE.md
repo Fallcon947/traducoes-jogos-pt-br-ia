@@ -557,7 +557,7 @@ Revisa falas já traduzidas, um capítulo por vez, na ordem da história. Antes,
 
 **Revisar um capítulo é revisar tudo o que o jogo mostra nele**: as cenas e também as falas de batalha, os balões com retrato que aparecem durante as fases do capítulo (tabelas `fightmovietalknew` em `textos/combate/fight.json`). O `revisar.py capitulo` mostra as duas coisas; as falas de batalha vêm no fim, todas, agrupadas por fase.
 
-Um capítulo principal que tem história oculta (`historia/02 Historia oculta/`, mesmo nome do capítulo) é revisado junto com ela: primeiro o principal, depois a oculta, que continua a mesma trama. As histórias extras ocultas (`06 Extra oculta`) seguem a extra de mesmo código. A correspondência está na tabela 8.1 do `ROADMAP.md`.
+Um capítulo principal que tem história oculta (`historia/02 Historia oculta/`, mesmo nome do capítulo) é revisado junto com ela: primeiro o principal, depois a oculta, que continua a mesma trama. As histórias extras ocultas (`06 Extra oculta`) seguem a extra de mesmo código. A correspondência está na tabela 4.1 do `ROADMAP.md`.
 
 **Passos**
 
