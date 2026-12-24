@@ -41,3 +41,4 @@ Arquivo: `textos/historia/01 Historia principal/011 10 Eternal Engine.json` · c
 - Sophia agradece com "Obrigada"; Jamilah e Bianca também ("obrigada"); Changyu e Aston com "Obrigado".
 - Hassen chama o Comandante de "commandant from Babylonia" e Aston, de "commandant": manter neutro.
 - Lucia diz que Lee "deve estar bem" (ele).
+- Falas de batalha: "carriage" = vagão; "terminal" = estação final; "Heterozygote" = Heterozigoto; "Lord Jamilah" = "Lady Jamilah".
