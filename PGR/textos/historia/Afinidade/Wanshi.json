@@ -553,7 +553,7 @@
     "72": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["Commandant...? Do you have a report to submit, too?", "Comandante...? Você tem um relatório para apresentar, também?"]},
     "73": {"_quem": "Camu", "_tipo": "301", "Params[2]": ["Looks like this guy's been having it rough lately, too.", "Parece que esse cara tem sido duro ultimamente, também."]},
     "74": {"_tipo": "302", "Params[1]": ["It's all right. A break is coming up soon anyway.", "Está tudo bem. Uma pausa está chegando."]},
-    "76": {"_quem": "", "_tipo": "301", "Params[2]": ["You scan the three Constructs but don't see the usual, listless white Construct among them.", "Você escaneia os três.  Constructos  Mas não veja o de sempre, branco apático.  Constructo  entre eles."]},
+    "76": {"_quem": "", "_tipo": "301", "Params[2]": ["You scan the three Constructs but don't see the usual, listless white Construct among them.", "Você observa os três Constructos, mas não vê entre eles o Constructo branco e apático de sempre."]},
     "77": {"_tipo": "302", "Params[1]": ["Where's Wanshi? Didn't he come with you?", "Onde está o Wanshi? Ele não veio com você?"], "Params[3]": ["Is Wanshi still sleeping?", "Wanshi ainda está dormindo?"]},
     "79": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Looking for Wanshi? He's out on a mission and hasn't come back yet.", "Procurando por Wanshi? Ele está em uma missão e ainda não voltou."]},
     "82": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["Yeah... It's been so long, yet we've only received a few video feeds lately. I wonder what's keeping him so busy.", "Sim... Faz tanto tempo, mas só recebemos alguns vídeos ultimamente. O que o mantém tão ocupado?"]},

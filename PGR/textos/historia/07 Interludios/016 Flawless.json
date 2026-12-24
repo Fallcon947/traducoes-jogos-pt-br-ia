@@ -153,7 +153,7 @@
     "42": {"_quem": "", "_tipo": "301", "Params[2]": ["His skull is trembling, ears ringing, teeth chattering.", "Seu crânio está tremendo, ouvidos tocando, dentes batendo."]},
     "43": {"_quem": "", "_tipo": "301", "Params[2]": ["Consciousness Deviance Rate is 3.17%.", "A taxa de desvio de consciência é de 3.17%."]},
     "46": {"_quem": "Connection System", "_tipo": "301", "Params[1]": ["Connection System", "Sistema de Conexão"], "Params[2]": ["W A R N I N G", "A T E N Ç Ã O"]},
-    "47": {"_quem": "Connection System", "_tipo": "301", "Params[1]": ["Connection System", "Sistema de Conexão"], "Params[2]": ["S E C O N D W A R N I N G", "S E G U N D O  A V I S O"]},
+    "47": {"_quem": "Connection System", "_tipo": "301", "Params[1]": ["Connection System", "Sistema de Conexão"], "Params[2]": ["S E C O N D W A R N I N G", "S E G U N D O   A V I S O"]},
     "48": {"_quem": "Connection System", "_tipo": "301", "Params[1]": ["Connection System", "Sistema de Conexão"], "Params[2]": ["Memory overload.", "Sobrecarga de memória."]},
     "49": {"_quem": "", "_tipo": "301", "Params[2]": ["Please break the memory connection immediately. If you exceed your connection threshold, memory loss may occur!", "Por favor, quebre a conexão de memória imediatamente. Se você exceder seu limite de conexão, a perda de memória pode ocorrer!"]},
     "52": {"_quem": "", "_tipo": "301", "Params[2]": ["Pain.", "Dor."]},

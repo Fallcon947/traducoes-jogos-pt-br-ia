@@ -636,7 +636,7 @@
     "11": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["An interesting place.", "Um lugar interessante."]},
     "12": {"_quem": "Lamia", "_tipo": "301", "Params[2]": ["Eek?", "Eca?"]},
     "13": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["We may be able to find all the answers here, but it can also be just a trap.", "Podemos encontrar todas as respostas aqui, mas também pode ser apenas uma armadilha."]},
-    "15": {"_quem": "", "_tipo": "301", "Params[2]": ["Roland walks forward without telling Lamia all the truth.", "Roland caminha para a frente sem dizer  Lamia  toda a verdade."]},
+    "15": {"_quem": "", "_tipo": "301", "Params[2]": ["Roland walks forward without telling Lamia all the truth.", "Roland segue em frente sem contar toda a verdade a Lamia."]},
     "16": {"_quem": "", "_tipo": "301", "Params[2]": ["There are no signs of other Ascendants... Which is understandable. Without solid evidence, this place is just a residue of the past.", "Não há sinais de outros Ascendentes... O que é compreensível. Sem provas sólidas, este lugar é apenas um resíduo do passado."]},
     "17": {"_quem": "", "_tipo": "301", "Params[2]": ["Roland snaps his fingers, spinning his gun with the other hand.", "Roland estala os dedos, girando a arma com a outra mão."]},
     "18": {"_quem": "", "_tipo": "301", "Params[2]": ["He abruptly stops it, then loads up the bullets.", "Ele pára abruptamente, e carrega as balas."]},

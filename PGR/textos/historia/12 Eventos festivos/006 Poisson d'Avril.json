@@ -220,7 +220,7 @@
     "_nome": "Daughter of the Ocean",
     "5": {"_quem": "System", "_tipo": "301", "Params[1]": ["System", "Sistema"], "Params[2]": ["Connected.", "Conectado."]},
     "11": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["■■■■■, is this the right place?", "■■■■■, este é o lugar certo?"]},
-    "13": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["According to my calculations run on Commandant's connection status, this mansion is the center of all signals.", "De acordo com meus cálculos,  Comandante Esta mansão é o centro de todos os sinais."]},
+    "13": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["According to my calculations run on Commandant's connection status, this mansion is the center of all signals.", "Segundo meus cálculos sobre o estado da conexão do Comandante, esta mansão é o centro de todos os sinais."]},
     "14": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["This is also the only place surrounded by the possible areas that have yet to be thoroughly searched.", "Este também é o único lugar cercado pelas possíveis áreas que ainda não foram completamente revistadas."]},
     "16": {"_quem": "Sophia", "_tipo": "301", "Params[1]": ["Sophia", "Sophia"], "Params[2]": ["Sorry, we had to deal with the enemy's traps...", "Desculpe, tivemos que lidar com as armadilhas do inimigo..."]},
     "18": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["But at least we got here alright.", "Mas pelo menos chegamos bem aqui."]},

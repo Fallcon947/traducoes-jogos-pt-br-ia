@@ -154,7 +154,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviezx04402ba.tab.bytes": {
     "_nome": " Nightmare",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["April 5th—One year after the disappearance of the Gray Raven Commandant, and eight months before Gestalt data wall would be torn down.", "Abril  5th - Um ano após o desaparecimento da  Gray Raven   Comandante E oito meses antes da parede de dados da Gestalt ser demolida."]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["April 5th—One year after the disappearance of the Gray Raven Commandant, and eight months before Gestalt data wall would be torn down.", "5 de abril: um ano após o desaparecimento do Comandante da Gray Raven e oito meses antes de a barreira de dados da Gestalt ser derrubada."]},
     "4": {"_quem": "", "_tipo": "301", "Params[2]": ["Lamia returns to Luna with a bag of nuts after escaping from the underwater incident.", "Lamia retornam a Luna com um saco de nozes depois de escaparem do incidente subaquático."]},
     "6": {"_quem": "Lamia", "_tipo": "301", "Params[2]": ["...Miss Luna, I am sorry for being late. I took a detour to get some gifts.", "...Senhorita Luna, desculpem o atraso. Fiz um desvio para conseguir alguns presentes."]},
     "7": {"_quem": "", "_tipo": "301", "Params[2]": ["Luna looks at the bag of nuts in Lamia's hands and lets out a soft sigh.", "Luna olha para o saco de nozes nas mãos de Lamia e deixa sair um suspiro suave."]},
@@ -1240,7 +1240,7 @@
     "98": {"_quem": "", "_tipo": "301", "Params[2]": ["Why Why Why Why Why Why Why Why", "Por quê Por quê Por quê Por quê Por quê Por quê Por quê Por quê"]},
     "100": {"_tipo": "307", "Params[0]": ["Why Why Why Why Why Why Why Why", "Por quê Por quê Por quê Por quê Por quê Por quê Por quê Por quê"]},
     "101": {"_quem": "", "_tipo": "301", "Params[2]": ["Why Why Why Why Why Why Why Why", "Por quê Por quê Por quê Por quê Por quê Por quê Por quê Por quê"]},
-    "105": {"_tipo": "307", "Params[0]": ["<b>W H Y</b>", "<b>P O R  Q U Ê</b>"]},
+    "105": {"_tipo": "307", "Params[0]": ["<b>W H Y</b>", "<b>P O R   Q U Ê</b>"]},
     "106": {"_quem": "", "_tipo": "301", "Params[2]": ["<b>W  H  Y</b>", "<b>P  O  R    Q  U  Ê</b>"]},
     "113": {"_quem": "", "_tipo": "301", "Params[2]": ["Luna struggles, but the mire of Punishing Virus is already beyond the control of the \"agent,\" who is on the verge of going haywire.", "Luna lutas, mas o lamaçal de Vírus Punishing já está além do controle do \"agente\", que está prestes a enlouquecer."]},
     "115": {"_quem": "", "_tipo": "301", "Params[2]": ["She can only cling to that sole Mind Beacon, struggling to regain control of her body.", "Ela só pode se agarrar ao único Farol Mental, lutando para recuperar o controle do corpo dela."]},

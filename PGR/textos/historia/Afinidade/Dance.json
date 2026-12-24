@@ -1,7 +1,7 @@
 {
   "assets/temp/bytes/client/movie/movies/moviehg15503ba.tab.bytes": {
     "_nome": "Dance",
-    "4": {"_tipo": "109", "Params[1]": ["<size=50>After making that call, Selena feels restless.</size>", "<size=50>Depois de fazer aquela ligação,  Selena  Sinto-me inquieto.</size>"]},
+    "4": {"_tipo": "109", "Params[1]": ["<size=50>After making that call, Selena feels restless.</size>", "<size=50>Depois de fazer aquela ligação, Selena fica inquieta.</size>"]},
     "5": {"_tipo": "109", "Params[1]": ["<size=50>The sky remains azure blue, the sunlight still radiant,</size>", "<size=50>O céu permanece azul azul, a luz do sol ainda radiante,</size>"]},
     "6": {"_tipo": "109", "Params[1]": ["<size=50>Yet her heart burns with the torment of a soul awaiting the judgment of fate.</size>", "<size=50>No entanto, seu coração arde com o tormento de uma alma aguardando o julgamento do destino.</size>"]},
     "12": {"_quem": "Lia", "_tipo": "301", "Params[2]": ["Hey, what are you doing here? I've been looking all over for you!", "Ei, o que está fazendo aqui? Procurei você por toda parte!"]},

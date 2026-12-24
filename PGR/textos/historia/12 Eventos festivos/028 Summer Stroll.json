@@ -444,7 +444,7 @@
     "63": {"_tipo": "302", "Params[1]": ["Say it together?", "-Dizer juntos?"]},
     "64": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Sure.", "Claro."]},
     "65": {"_quem": "", "_tipo": "301", "Params[2]": ["You gaze into each others' eyes and speak your wishes simultaneously.", "Vocês olham nos olhos um do outro e falam seus desejos simultaneamente."]},
-    "66": {"_quem": "Lucia & 【kuroname】", "_tipo": "301", "Params[2]": ["I wish Commandant and I will spend a happy summer together!\\nI wish Lucia and I will spend a happy summer together!", "Quem me dera  Comandante  E passarei um feliz verão juntos! \\n Quem me dera  Lucia  E passarei um feliz verão juntos!"]},
+    "66": {"_quem": "Lucia & 【kuroname】", "_tipo": "301", "Params[2]": ["I wish Commandant and I will spend a happy summer together!\\nI wish Lucia and I will spend a happy summer together!", "Desejo que o Comandante e eu passemos um verão feliz juntos!\\nDesejo que Lucia e eu passemos um verão feliz juntos!"]},
     "68": {"_quem": "", "_tipo": "301", "Params[2]": ["The thunder rolls in the distance.", "O trovão rola à distância."]},
     "72": {"_quem": "", "_tipo": "301", "Params[2]": ["The rain falls quietly at night.", "A chuva cai silenciosamente à noite."]},
     "79": {"_quem": "", "_tipo": "301", "Params[2]": ["The night grows dark, and the rain falls in thick sheets.", "A noite escurece, e a chuva cai em lençóis grossos."]},

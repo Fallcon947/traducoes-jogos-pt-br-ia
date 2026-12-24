@@ -345,7 +345,7 @@
     "175": {"_tipo": "302", "Params[1]": ["The Red Sorcerer might have left guards in the ballroom. We should be ready for combat.", "O Feiticeiro Vermelho pode ter deixado guardas no salão de baile. Devemos estar prontos para o combate."]},
     "176": {"_quem": "", "_tipo": "301", "Params[2]": ["Liv nods solemnly and extends both hands toward you, palms facing upward.", "Liv acenando solenemente e estendendo as duas mãos para você, palmas voltadas para cima."]},
     "178": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Let's go, Commandant.", "Vamos lá, Comandante."]},
-    "179": {"_tipo": "302", "Params[1]": ["(Place your hands on Liv's palms and nod)", "Coloque suas mãos em  Liv 's palmas e aceno)"]},
+    "179": {"_tipo": "302", "Params[1]": ["(Place your hands on Liv's palms and nod)", "(Pôr as mãos sobre as palmas de Liv e assentir)"]},
     "183": {"_quem": "", "_tipo": "301", "Params[2]": ["Ethereal wings unfold from Liv's back, enveloping you both in a soft glow as gravity seems to dissolve away. The two of you slowly rise, hovering above the chimney opening.", "As asas etéreas se desdobram a partir de Liv de volta, envolvendo-os em um brilho suave como a gravidade parece dissolver-se. Vocês dois se levantam lentamente, pairando sobre a abertura da chaminé."]},
     "185": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Ready? I'll count to three, and we'll do it together.", "Pronto? Vou contar até três, e faremos isso juntos."]},
     "186": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["One, two, three, jump!", "Um, dois, três, pule!"]}

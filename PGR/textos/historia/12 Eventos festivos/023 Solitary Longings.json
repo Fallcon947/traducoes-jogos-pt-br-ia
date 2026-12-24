@@ -731,7 +731,7 @@
     "28": {"_quem": "", "_tipo": "301", "Params[2]": ["Little Lamia looks up, her eyes fixed on the commandant.", "A pequena Lamia olha para cima, seus olhos fixaram no comandante."]},
     "29": {"_quem": "Little Lamia", "_tipo": "301", "Params[1]": ["Little Lamia", "Pequena Lamia"], "Params[2]": ["Lamia's never going to get better because she only wants to run away when things get too challenging. It's not the most honorable thing to do... but it works.", "Lamia nunca vai melhorar porque ela só quer fugir quando as coisas ficam muito desafiadoras. Não é a coisa mais honrosa a se fazer... Mas funciona."]},
     "30": {"_tipo": "302", "Params[1]": ["Is that so?", "É mesmo?"]},
-    "35": {"_quem": "", "_tipo": "301", "Params[2]": ["The commandant smiles gently and reaches out to pat Little Lamia on the head.", "O comandante sorri gentilmente e se estende para dar palmadinhas em Little.  Lamia  Na cabeça."]},
+    "35": {"_quem": "", "_tipo": "301", "Params[2]": ["The commandant smiles gently and reaches out to pat Little Lamia on the head.", "O Comandante sorri com gentileza e estende a mão para fazer um cafuné na Pequena Lamia."]},
     "36": {"_tipo": "302", "Params[1]": ["Guess it's gonna take some time, then.", "Acho que vai levar algum tempo, então."]},
     "37": {"_tipo": "302", "Params[1]": ["Growing up means facing challenges head-on even when you want to run away.", "Crescer significa enfrentar desafios de frente, mesmo quando quer fugir."]},
     "38": {"_tipo": "302", "Params[1]": ["When you're a grown-up, Lamia, I'm sure that's what you're gonna be.", "Quando você for adulto, Lamia, tenho certeza que é isso que você vai ser."]},

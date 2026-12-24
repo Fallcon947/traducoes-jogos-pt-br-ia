@@ -120,7 +120,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviejz10606ba.tab.bytes": {
     "_nome": "Sparks of Farewell",
-    "5": {"_quem": "Koya", "_tipo": "301", "Params[2]": ["Up to 90 percent of the action module is damaged...", "Até lá.  90  Por cento do módulo de ação está danificado..."]},
+    "5": {"_quem": "Koya", "_tipo": "301", "Params[2]": ["Up to 90 percent of the action module is damaged...", "Até 90% do módulo de ação está danificado..."]},
     "6": {"_quem": "Koya", "_tipo": "301", "Params[2]": ["I can't hold on anymore...", "Não aguento mais..."]},
     "7": {"_quem": "Koya", "_tipo": "301", "Params[2]": ["Just leave me here... Go and meet up with your team!", "Deixe-me aqui... Vá e encontre-se com sua equipe!"]},
     "8": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["No! I won't leave you here!", "Não! Não vou deixá-lo aqui!"]},

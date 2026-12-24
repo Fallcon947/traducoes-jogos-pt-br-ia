@@ -42,7 +42,7 @@
     "66": {"_quem": "", "_tipo": "301", "Params[2]": ["You hear the pilot's notice on your comms.", "Você ouve o piloto avisando em seus comunicadores."]},
     "67": {"_quem": "", "_tipo": "301", "Params[2]": ["You look out the window, and the windmill you have not seen for a while seems to be waving at you.", "Você olha pela janela, e o moinho que não vê há um tempo parece estar acenando para você."]},
     "71": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"]},
-    "72": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"], "Params[2]": ["Are these the \"local specialty\" the humans from Kowloong offer in social situations?", "São essas as \"especialidades locais\" dos humanos de  Kowloong  Oferecer em situações sociais?"]},
+    "72": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"], "Params[2]": ["Are these the \"local specialty\" the humans from Kowloong offer in social situations?", "Essas são as \"especialidades locais\" que os humanos de Kowloong oferecem em ocasiões sociais?"]},
     "73": {"_quem": "", "_tipo": "301", "Params[2]": ["Karenina and you start moving the boxes out of the cabin once the transport craft has landed, right until the white-haired girl who has been waiting for you appears by the door.", "Karenina e você começa a tirar as caixas da cabine assim que o transporte pousar, até que a garota de cabelos brancos que estava esperando por você apareça na porta."]},
     "74": {"_tipo": "302", "Params[1]": ["Kind of...", "Mais ou menos..."]},
     "75": {"_tipo": "302", "Params[1]": ["These are gifts we prepared to solve your problem.", "São presentes que preparamos para resolver seu problema."]}
