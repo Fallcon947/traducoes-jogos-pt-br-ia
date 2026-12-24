@@ -40,8 +40,8 @@ Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arq
 | **[alto]** | Vários arquivos ou milhares de textos curtos | ~200 a 500 itens com contexto, ou alguns milhares de textos |
 | **[muito alto]** | Grupos inteiros ou dezenas de milhares de textos; dividir em vários agentes e sessões | mais de ~500 itens com contexto, ou mais de ~5 mil textos |
 
-Volume total (build 198, sem o legado): **175.742 textos, ~1,8 milhão de palavras em inglês**; 131.404 textos
-têm EN único (a memória dos lotes repete o PT dos repetidos).
+Volume total (build 230, sem o legado): **182.473 textos**, cerca de 1,8 milhão de palavras em inglês. A tradução está
+completa; o consumo daqui para a frente é de revisão e do que cada atualização do jogo trouxer.
 
 ---
 
@@ -62,11 +62,9 @@ O jogo atualiza pelo launcher da STOVE e troca o `manifest.ssra`. Quando o launc
    pendente com os lotes. Costuma ser **[pouco]**; um evento ou capítulo novo chega a **[médio]** ou **[alto]**.
 4. Conferir se o formato mudou: o montador relê tudo e para se o `text.db`, os `story.db` ou o volume não
    baterem. Se parar, investigar antes de forçar (ver `AGENTS.md`). **[pouco]**
-5. Publicar (etapa 4).
+5. Publicar (etapa 3).
 
-Última vez: ✅ build 210 (dezembro de 2026, v0.5). Nenhum texto mudou; o pacote foi só remontado sobre os arquivos novos.
-Antes: build 198, com um texto novo (`err:stove_iap_initialize_failed`); a STOVE trocou os arquivos traduzidos pelos
-originais novos, e o launcher v1.2 passou a refazer o backup sozinho ao aplicar.
+Última vez: build 230 (24/12/2026), já traduzido em `textos/`.
 
 ## 2. QA contínuo — [mínimo] por lote
 
@@ -76,186 +74,51 @@ originais novos, e o launcher v1.2 passou a refazer o backup sozinho ao aplicar.
 - Registrar na seção 4 do guia a voz de cada personagem na primeira cena importante dele.
 - O QA dos PT novos ou alterados também roda na verificação automática de cada pull request (`../common/verificar_pr.py`).
 
-## 3. Testar no jogo (usuário) — [mínimo]
-
-A cada pacote novo, aplicar pelo launcher e conferir:
-
-- abertura do jogo e lobby, sem chaves no lugar de textos nem novo download;
-- as telas do que foi traduzido (menus, cartas, uma cena da história);
-- textos longos que podem não caber (botões, títulos de carta, nomes de status);
-- acentos e símbolos (já confirmados nos testes C e D, mas vale olhar fontes de outras telas).
-
-- ✅ Testes C e D (lobby e história em PT, acentos, gravação por trechos).
-- 🔄 Interface conferida em parte: textos cortados, texto sob botão, "Concluído", "Pegar tudo" e "Éter" corrigidos
-  na v0.5.1 e na v0.6 (seção 8 do guia).
-- ⬜ Histórias da v0.7 (aconselhamento e eventos) no jogo, ainda não relatadas.
-- ⬜ v0.8: títulos dos episódios, mapa da história e condições de desbloqueio em PT (e "Ponto de Retorno" na Torre).
-- ⬜ v0.9: tabelas menores no jogo (efeitos de status, loja, gacha, correio, configurações): textos longos que não cabem.
-
-Depois, restaurar se for só teste. Não testar sem o usuário: o jogo tem proteção própria (`ssr-stove-shield`).
-
-## 4. Publicar cada versão — [mínimo]
+## 3. Publicar cada versão — [mínimo]
 
 - `python extrator/montar.py "<jogo>"` e `python ../launcher/release.py preparar czn --versao <nova>` (o launcher aceita o
   pacote pelo catálogo assinado, sem recompilar).
-- `--jogo czn --verify` no jogo real (só leitura) e teste no jogo pelo usuário (etapa 3).
+- `--jogo czn --verify` no jogo real (só leitura).
 - Manter o `ChaosZeroNightmare/README.md` em dia (o release leva `manifest.json`, `payload/`,
   `traducao.json`, o README como LEIA-ME.md e, se houver, `icone.png`). Opcional: ícone em `icone.png` (senão, vem do exe do jogo).
 - `python ../launcher/release.py pacote czn` e `publicar czn`; commitar `catalogo.json` e `catalogo.sig`.
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v0.9 (dezembro de 2026, build 210, primeiras tabelas: as iniciadas e as menores que 200 textos). Com o launcher v1.5, a versão nova se
-aplica por cima da anterior, sem restaurar antes.
+Última vez: v0.10 (18/12/2026, build 210). A próxima será a primeira com 100% dos textos, para o build 230.
 
 ---
 
 # Tarefas completáveis
 
-Têm fim; as concluídas vêm primeiro.
+Têm fim. Todos os textos estão traduzidos; falta a revisão por contexto.
 
-## Já concluídas
-
-- ✅ Formato decifrado: `manifest.ssra`, volumes `.ssrc`, cifra XOR dos `.db`, XXH64 e etag (`ssra.py`).
-- ✅ Testes no jogo: A (sem efeito visível), B (tamanho alterado → chaves na tela), C (lobby em PT) e D (história
-  em PT, legado não usado).
-- ✅ Extrator com ida e volta exata (`extrair_textos.py`), textos em `textos/` e quem fala em cada fala da
-  história e das cenas.
-- ✅ Montador do pacote (`montar.py` + `pacote.py`), com gravação só dos trechos alterados dos volumes no
-  launcher (`ranges`).
-- ✅ Entrada "Chaos Zero Nightmare" no launcher (aparece quando existir o pacote).
-- ✅ Preparação da tradução: guia, glossário (135 termos aprovados), lotes, QA; glossário comum em `common/`.
-- ✅ Decisões de estilo: Comandante neutro, Dados Salvos, Incursão, Aconselhamento, Epifania, palavras-chave de
-  carta, tom misto (seção 12 do guia).
-- ✅ Etapas 5 e 6: toda a interface traduzida (12.677 textos).
-- ✅ Primeiro pacote real publicado (v0.1, build 196) e adaptado ao build 198 (v0.2).
-- ✅ História principal no pacote (v0.3, build 198) e histórias secundárias (v0.4).
-- ✅ Launcher que reaplica e restaura mesmo depois de a STOVE trocar os arquivos (v1.2).
-- ✅ QA de integridade comum (`../common/integridade.py`) e progresso por arquivo neste roadmap (`lotes.py estado`).
-- ✅ Data da última atualização da tradução no launcher (v1.3).
-- ✅ Motor comum dos lotes e do QA (`../common/lotes.py`, `../common/qa.py`), verificação automática dos pull requests e testes (`../tests/`).
-- ✅ Cenas, visitas e seis Trauma Codes (v0.5, build 210); amizade, mensagens, eventos ao vivo e a versão antiga
-  da parte 1 (v0.6); aconselhamento, os demais Trauma Codes e as histórias dos eventos (v0.7). Toda a história
-  traduzida, a maior parte por colaboradores, com revisão do gênero do Comandante em cada PR.
-- ✅ Launcher que aplica uma versão nova por cima da anterior (v1.5).
-
-## 5. Interface principal (`interface/ui_*`) — ✅ concluída
-
-<!-- etapa: interface/ui_ -->**Progresso:** ✅ 100% (3.970 textos em 48 arquivo(s)).<!-- /etapa -->
-
-3.770 textos curtos, ~22 mil palavras. Menus, botões, títulos de tela. É o que aparece o tempo todo e serve de
-base para a memória (os mesmos rótulos se repetem em tabelas e cenas).
-
-- Atenção ao tamanho: o QA sinaliza PT com mais de 1,6x os bytes do EN.
-- ⬜ Teste no jogo (etapa 3), para ver se os textos cabem.
-
-## 6. Demais textos de interface (`interface/` fora de `ui_*`) — ✅ concluída
-
-<!-- etapa: interface/ !interface/ui_ -->**Progresso:** ✅ 100% (9.071 textos em 48 arquivo(s)).<!-- /etapa -->
-
-8.906 textos, ~104 mil palavras: popups, toasts, erros, tutoriais rápidos, títulos, SNS, Unigram (mensagens),
-aconselhamento, cidade.
-
-## 7. História principal (`historia/story_main_*`) — ✅ concluída
-
-<!-- etapa: historia/story_main -->**Progresso:** ✅ 100% (25.893 textos em 8 arquivo(s)).<!-- /etapa -->
-
-24.570 falas, ~224 mil palavras. Traduzir parte por parte, na ordem, com o contexto contínuo (quem fala, fala
-anterior). Um agente ou sessão por bloco de ~1.000 falas.
-
-| Parte | Falas | Estado |
-|---|---:|---|
-| `story_main_part1` | 2.644 | ✅ (v0.6) |
-| `story_main_part1new` | 3.416 | ✅ |
-| `story_main_part2` | 2.102 | ✅ |
-| `story_main_part3` | 3.179 | ✅ |
-| `story_main_part4` | 3.774 | ✅ |
-| `story_main_part5` | 4.098 | ✅ |
-| `story_main_part6` | 5.357 | ✅ |
-
-- As duas versões da parte 1 foram traduzidas (`part1new` é o prólogo refeito; só 191 falas em comum), então não
-  é mais preciso descobrir qual delas o jogo usa.
-- Resumos por parte em `contexto/resumos/<parte>.md` (enredo, personagens com gênero e voz, notas de
-  tradução), como no PGR; leia os anteriores antes de cada bloco.
-
-## 8. Cartas, combatentes e combate (`tabelas/card`, `combatant`, `keyword`, `ego`, `relic`, `savedata`, `stat`, `class`) — ✅ concluída [muito alto]
-
-<!-- etapa: tabelas/card.json tabelas/combatant.json tabelas/keyword.json tabelas/ego.json tabelas/relic.json tabelas/savedata.json tabelas/stat.json tabelas/class.json -->**Progresso:** ✅ 100% (11.243 textos em 8 arquivo(s)).<!-- /etapa -->
-
-~12 mil textos, ~95 mil palavras. Descrições com muitas marcações (`$Shield$`, `<color_orange>`, `{0}`):
-o QA de marcas é essencial. Seguir o glossário à risca (palavras-chave de carta). Vem cedo porque aparece em
-toda partida.
-
-## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — ✅ concluída
-
-<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** ✅ 100% (26.862 textos em 37 arquivo(s)).<!-- /etapa -->
-
-15.609 falas de cenas (~159 mil palavras) e 9.831 textos de encontros (~39 mil palavras). As cenas têm quem
-fala; os encontros são escolhas e resultados de eventos durante a Incursão.
-
-## 10. Histórias secundárias (`historia/` fora de `story_main`) — ✅ concluída
-
-<!-- etapa: historia/ !historia/story_main -->**Progresso:** ✅ 100% (53.972 textos em 21 arquivo(s)).<!-- /etapa -->
-
-| Arquivo | Falas | Estado |
-|---|---:|---|
-| `story_sub_part*` (7) | 7.946 | ✅ (v0.4) |
-| `story_trauma_code_*` (6) | 8.018 | ✅ Trauma Codes (v0.5 e v0.7) |
-| `story_counseling*` (2) | 13.816 | ✅ Aconselhamento (v0.7) |
-| `story_friendship` | 5.369 | ✅ afinidade (v0.6) |
-| `story_char_messenger_chat` | 4.716 | ✅ Unigram, mensagens (v0.6) |
-| `story_visit` | 3.747 | ✅ visitas (v0.5) |
-| `story_etc` | 9.005 | ✅ eventos e diversos (v0.7) |
-| `story_live_event` | 436 | ✅ eventos ao vivo (v0.6) |
-
-## 11. Demais tabelas (`tabelas/` restantes) — ✅ [muito alto]
-
-<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** ✅ 100% (47.642 textos em 101 arquivo(s)).<!-- /etapa -->
-
-~45 mil textos, ~400 mil palavras: itens, conquistas, missões, cidade, tutoriais, tooltips, codex, arquivo,
-eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Priorizar o que aparece em menus
-(item, tooltip, tutorial, quest, achievement) antes de lore (archive, codex, event).
-
-## 12. Pendências técnicas — 🔄 [pouco] cada
-
-- ⬜ Confirmar em mais telas que o legado (`enact@`) nunca aparece, antes de depender dos ~917 KB (o teste D não
-  mostrou "[L]" no que foi visto).
-- ⬜ Nomes de quem fala que ficaram em coreano entre aspas: resolver os que importarem (só afeta o contexto,
-  não o jogo).
-- ⬜ TAP TO START já identificado como imagem (`czn_touch_to_start`). Textos fora do `text.db` e dos `story.db` (ver `AGENTS.md`): legendas `subtitle/en/*.srt`, `voice_text/en/`,
-  `local/collapse_text/en/` e imagens com texto (`banner/lobby/en/`, `event/en/`, `disaster/en/`,
-  `effect/en/`, TAP TO START). Avaliar formato e montar como os demais. **[médio]** para investigar.
-- ⬜ Se o espaço do `text.db` apertar: medir com o QA e escolher entre encurtar textos e usar outro idioma como
-  hospedeiro (ver a seção "Tamanho" do `AGENTS.md`).
-
-## 13. Revisão por contexto da história principal — 🔄 parte 1 revisada, faltam as partes 2 a 6 [muito alto], um capítulo por sessão
+## 4. Revisão por contexto da história principal — 🔄 faltam as partes 2 a 7 [muito alto], um capítulo por sessão
 
 Reler cada capítulo com a main, as subs que saem dela e os textos de apoio do mapa juntos, gravando um resumo por
 capítulo e corrigindo gênero, falas trocadas, vozes e glossário. Passo a passo na seção 11 do guia; ferramenta
 `extrator/revisar.py`. Prioridades: o gênero do Comandante (seção 8 do guia, item 7), falas trocadas ou incompletas
 (vistas na revisão do PR 31) e a voz de cada personagem.
 
-**13.1 Textos de apoio** (`tabelas/story.json`): nomes das partes e dos capítulos, título e sinopse de cada etapa do
-mapa, condições das etapas e registros de aconselhamento. Traduzir antes de revisar o capítulo correspondente.
-**[alto]** (1.601 textos diferentes, ~42 mil palavras).
-
-<!-- etapa: tabelas/story.json -->**Progresso:** ✅ 100% (3.820 textos em 1 arquivo(s)).<!-- /etapa -->
-
-**13.2 Revisão, capítulo por capítulo**, na ordem (`python extrator/revisar.py capitulos` mostra o que já foi feito):
+Capítulo por capítulo, na ordem (`python extrator/revisar.py capitulos` mostra o que já foi feito):
 
 | Parte | Capítulos | Falas (main + subs) | Estado |
 |---|---|---:|---|
-| `part1new` | 01 a 05 | 5.017 | ✅ revisada (v0.8) |
 | `part2` | 06 a 08 | 2.561 | ⬜ |
 | `part3` | 01 a 03 | 3.627 | ⬜ |
 | `part4` | 01 a 03 | 4.545 | ⬜ |
 | `part5` | 01 a 03 | 5.167 | ⬜ |
 | `part6` | 00 a 03 | 6.993 | ⬜ |
+| `part7` | 01 | 1.476 | ⬜ antes, incluir em `PARTES` de `extrator/revisar.py` |
 
-Atualize a coluna "Estado" a cada capítulo revisado (🔄 com os capítulos feitos, ✅ quando a parte terminar).
+Atualize a coluna "Estado" a cada capítulo revisado (🔄 com os capítulos feitos) e tire a linha quando a parte terminar.
 
-A `story_main_part1` (versão antiga da parte 1) fica de fora: o jogo usa a `part1new`. Depois da história
-principal, as demais histórias (Trauma Codes, aconselhamento, eventos, amizade) podem seguir o mesmo modelo, por
-arquivo.
+Leia os resumos dos capítulos anteriores (`contexto/resumos/<parte>/`) antes de cada bloco. A `story_main_part1` (versão
+antiga da parte 1) fica de fora.
+
+## 5. Revisão por contexto das demais histórias — ⬜ não iniciada [muito alto]
+
+Depois da história principal, no mesmo modelo, por arquivo de `historia/`: Trauma Codes, aconselhamento, eventos, amizade,
+visitas e mensagens. As secundárias (`story_sub_*`) entram junto com a história principal, na etapa 4.
 
 ---
 

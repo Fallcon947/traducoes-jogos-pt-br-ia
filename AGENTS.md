@@ -63,8 +63,8 @@ Todo jogo segue o mesmo esqueleto. Os nomes de documentos são em inglês e igua
 | Cabeçalho | Título, "Como usar" (escolher uma etapa e os arquivos dela no mapa; pedir a um agente pelo `CONTRIBUTING.md`, seção 5), as partes geradas e as etiquetas |
 | `## Progresso` | Gerado, entre `<!-- estado:inicio ... -->` e `<!-- estado:fim -->`: % total e a tabela por área |
 | `## Consumo de tokens` | Escala [mínimo] a [muito alto], igual nos dois jogos |
-| `# Tarefas contínuas` | Sempre estas, com estes números: 1. Acompanhar o jogo, 2. QA contínuo, 3. Testar no jogo (usuário), 4. Publicar cada versão |
-| `# Tarefas completáveis` | `## Já concluídas` e as etapas do jogo a partir da 5, cada uma com "título (caminhos) — estado [consumo]" |
+| `# Tarefas contínuas` | Sempre estas, com estes números: 1. Acompanhar o jogo, 2. QA contínuo, 3. Testar no jogo (usuário), 4. Publicar cada versão. No CZN, por decisão do usuário, sem a de testes: 3. Publicar cada versão |
+| `# Tarefas completáveis` | `## Já concluídas` e as etapas do jogo a partir da 5, cada uma com "título (caminhos) — estado [consumo]". No CZN, por decisão do usuário, só as etapas que faltam, a partir da 4, sem `## Já concluídas` |
 | `# Mapa por arquivo` | Gerado, entre `<!-- mapa:inicio ... -->` e `<!-- mapa:fim -->`, no fim: cada área com pendências e seus arquivos (no PGR, também as tabelas), os maiores primeiro |
 
 Cada etapa de tradução tem, logo abaixo do título, uma linha de progresso: `<!-- etapa: <prefixos> --><!-- /etapa -->`, com os caminhos de `textos/` que ela cobre, separados por espaço (`!caminho` exclui). O `estado` preenche entre os dois marcadores a % e os pendentes desses arquivos. Uma etapa nova de tradução já entra com essa linha.
