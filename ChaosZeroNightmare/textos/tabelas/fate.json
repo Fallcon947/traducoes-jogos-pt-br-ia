@@ -454,7 +454,7 @@
   "fate_skill@name@f_ds01_006": ["Regret", "Arrependimento"],
   "fate_skill@name@f_ds01_007": ["Altruism", "Altruísmo"],
   "fate_skill@desc@f_ds01_006": ["Each time a card is $Draw$n through an ally ability, gain <cc>1</> $Morale$ for <cc>1</> turn.", "Sempre que um aliado usa uma habilidade para $comprar$ uma carta, ganha <cc>1</> de $Moral$ por <cc>1</> turno."],
-  "fate_skill@desc@f_ds01_007": ["For every <cc>3</> cards $Draw$n through an ally ability, gain <cc>1</> $AP$.", "Para cada <cc>3</> cartas do $Compra$ por habilidade de um aliado, ganha <cc>1</> $PA$."],
+  "fate_skill@desc@f_ds01_007": ["For every <cc>3</> cards $Draw$n through an ally ability, gain <cc>1</> $AP$.", "Para cada <cc>3</> cartas $compradas$ por habilidade de um aliado, ganha <cc>1</> $PA$."],
   "fate_skill@name@f_ds01_008": ["Self-Control", "Autocontrole"],
   "fate_skill@desc@f_ds01_008": ["On $Ravage$ by allies, $Draw$ <cc>1</> card.", "Quando os aliados causam $Ruína$, $compra$ <cc>1</> carta."],
   "fate_skill@name@f_b_029": ["Diligence", "Diligência"],
