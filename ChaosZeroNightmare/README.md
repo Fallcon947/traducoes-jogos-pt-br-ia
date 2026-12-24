@@ -1,7 +1,7 @@
 # CZN PT-BR v0.10 — tradução de Chaos Zero Nightmare (em desenvolvimento)
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 73,0% dos textos do jogo traduzidos** (133.246 de 182.473). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 100,0% dos textos do jogo traduzidos** (182.473 de 182.473). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
 Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a interface, as cenas e todas as histórias do jogo: principal, secundárias, visitas, Trauma Codes, amizade, aconselhamento, mensagens e eventos. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
@@ -14,9 +14,8 @@ Feita para o build 210 do jogo (cliente global da STOVE). Estão traduzidas a in
 - **Cenas** (cerca de 15.600 textos), **visitas** (cerca de 3.700 falas) e os **Trauma Codes** 1004, 1041, 1052, 1062, 30048 e 30134 (cerca de 7.500 falas).
 - **Histórias de amizade** (cerca de 5.400 falas), **mensagens** dos personagens (cerca de 4.700), os momentos dos **eventos ao vivo** (cerca de 440) e a versão antiga da parte 1 da história principal (cerca de 2.600).
 - **Aconselhamento** (cerca de 13.800 falas) e as histórias dos **eventos** (cerca de 9 mil).
-- **Tabelas** (cerca de 19.700 textos): condições e efeitos de status, descrições, loja, gacha, correio, configurações, missões, ajuda, classes, ranques, potencial, modos, eventos de sistema, medalhas, palavras-chave, arquivo, peças, nomes, capítulos, atalhos, códice, temporadas, Ego, batalha e parte dos equipamentos do Caos.
-- **Ainda em inglês:** os nomes e descrições de cartas, tooltips, itens, relíquias, personagens e encontros. Por isso, algumas telas misturam os dois idiomas: as palavras-chave de carta (como "Exhaust" e "Retain") vêm dessas tabelas e continuam em inglês mesmo dentro de textos já traduzidos.
-- Ficam no original os nomes de personagens e os títulos de temporada. Os nomes de cartas passam a ser traduzidos, aos poucos, junto com as tabelas.
+- **Tabelas** (cerca de 72.800 textos): condições e efeitos de status, descrições, loja, gacha, correio, configurações, missões, ajuda, classes, ranques, potencial, modos, eventos de sistema, medalhas, palavras-chave, arquivo, peças, nomes, capítulos, atalhos, códice, temporadas, Ego, batalha, equipamentos, itens, combatentes, personagens, a Cidade Ark, os tooltips, as cartas e os encontros.
+- Ficam no original os nomes de personagens e os títulos de temporada. Os nomes de cartas são traduzidos, conferidos com a arte de cada carta.
 
 ## Como instalar
 

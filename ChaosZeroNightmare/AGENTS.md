@@ -163,7 +163,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 
 | Arquivo | Função |
 |---|---|
-| `lotes.py` | Adaptador do CZN para o motor comum (`../common/lotes.py`): formato plano de `textos/`, ordem de prioridade (`ORDEM`) e o legado fora (`IGNORAR`). Comandos: `resumo`, `estado` (progresso e mapa no `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L0001` (recusa PT corrompido e a branch `main`), `importar-revisao <arquivo>` (correções da revisão por contexto), `formatar`; a memória repete o PT de EN idêntico e resolve textos sem nada a traduzir |
+| `lotes.py` | Adaptador do CZN para o motor comum (`../common/lotes.py`): formato plano de `textos/`, ordem de prioridade (`ORDEM`) e o legado fora (`IGNORAR`). Comandos: `resumo`, `estado` (progresso e mapa no `ROADMAP.md`), `glossario`, `novo <qtd> [prefixo]`, `revisar <qtd> [prefixo] --qa TIPO\|--busca REGEX\|--chaves [--sugerir]`, `ver <prefixo ou chave>`, `importar L0001` (recusa PT corrompido e a branch `main`), `importar-revisao <arquivo>` (correções da revisão por contexto), `formatar`; a memória repete o PT de EN idêntico, resolve textos sem nada a traduzir e, quando um texto só difere de outro já traduzido nos números, reaproveita a tradução (só se o PT mantém os números na ordem do EN; os dígitos de cores e marcas não contam) |
 | `revisar.py` | Revisão por contexto da história: `capitulos [parte]` (unidades de revisão, sinais e o que já foi revisado), `capitulo <parte>/<capítulo> [--episodio EE]` (main, subs e textos de apoio de `tabelas/story.json` na ordem do jogo, com os sinais da varredura: gênero do Comandante, de quem fala, "tu", fala desalinhada) e `sinais [parte] [--tipo]` |
 | `qa.py` | Checagens próprias do CZN (marcações, gênero do protagonista, `longo` na interface, `$palavra-chave$` com verbo repetido) sobre o motor de `../common/qa.py` (glossário, tamanho, inglês, repetição, integridade); `--lote L0001`; mostra o espaço usado no `text.db`, arquivos de `textos/` fora do formato e arquivos soltos |
 
@@ -208,7 +208,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 
 ## Estado atual (v0.9, build 210)
 
-- Interface (12.677 textos), cenas (15.609) e todas as histórias (77.623 falas) traduzidas, e 13.591 textos das tabelas (19,5%): 119.500 textos, 68,0% do jogo. O build 210 não mudou nenhum texto em relação ao 198. A parte 1 da história principal foi revisada por contexto na v0.8 (guia, seção 11). Na v0.9 entraram as tabelas iniciadas e todas as menores que 200 textos; faltam as grandes (encontros, cartas, tooltips, cidade, personagens, combatentes, itens) e as de 200 a 400 textos. As etapas e o mapa por arquivo estão no `ROADMAP.md`.
+- Interface (12.677 textos), cenas (15.609) e todas as histórias (77.623 falas) traduzidas, e os 72.775 textos das tabelas: todos os 182.472 textos do jogo. O build 210 não mudou nenhum texto em relação ao 198. A parte 1 da história principal foi revisada por contexto na v0.8 (guia, seção 11). Na v0.9 entraram as tabelas iniciadas e todas as menores que 200 textos; depois entraram as demais, a última delas `encounter` (encontros). As etapas e o mapa por arquivo estão no `ROADMAP.md`.
 - Glossário e tom aprovados pelo usuário (seção 12 do guia).
 - Pendências técnicas: TAP TO START (imagem), fonte dos tutoriais sem acentos, legado ainda não confirmado em todas as telas, textos fora do `text.db` e dos `story.db`.
 

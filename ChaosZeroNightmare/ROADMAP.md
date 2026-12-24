@@ -20,14 +20,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**73,0% traduzido**: 133.246 de 182.473 textos (49.227 pendentes). Arquivos: 250 de 272 completos; faltam 22 (22 🔄 parciais e 0 ⬜ não iniciados).
+**100,0% traduzido**: 182.473 de 182.473 textos (0 pendentes). Arquivos: 272 de 272 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 16.792 / 16.792 | 0 | 36 / 0 / 0 | 0 |
 | historia | 100,0% | 79.865 / 79.865 | 0 | 29 / 0 / 0 | 0 |
 | interface | 100,0% | 13.041 / 13.041 | 0 | 96 / 0 / 0 | 0 |
-| tabelas | 32,4% | 23.548 / 72.775 | 49.227 | 89 / 22 / 0 | 22 |
+| tabelas | 100,0% | 72.775 / 72.775 | 0 | 111 / 0 / 0 | 0 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -177,17 +177,17 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 - Resumos por parte em `contexto/resumos/<parte>.md` (enredo, personagens com gênero e voz, notas de
   tradução), como no PGR; leia os anteriores antes de cada bloco.
 
-## 8. Cartas, combatentes e combate (`tabelas/card`, `combatant`, `keyword`, `ego`, `relic`, `savedata`, `stat`, `class`) — ⬜ [muito alto]
+## 8. Cartas, combatentes e combate (`tabelas/card`, `combatant`, `keyword`, `ego`, `relic`, `savedata`, `stat`, `class`) — ✅ concluída [muito alto]
 
-<!-- etapa: tabelas/card.json tabelas/combatant.json tabelas/keyword.json tabelas/ego.json tabelas/relic.json tabelas/savedata.json tabelas/stat.json tabelas/class.json -->**Progresso:** 16,2% (1.826 de 11.243 textos); 9.417 pendentes em 3 de 8 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/card.json tabelas/combatant.json tabelas/keyword.json tabelas/ego.json tabelas/relic.json tabelas/savedata.json tabelas/stat.json tabelas/class.json -->**Progresso:** ✅ 100% (11.243 textos em 8 arquivo(s)).<!-- /etapa -->
 
 ~12 mil textos, ~95 mil palavras. Descrições com muitas marcações (`$Shield$`, `<color_orange>`, `{0}`):
 o QA de marcas é essencial. Seguir o glossário à risca (palavras-chave de carta). Vem cedo porque aparece em
 toda partida.
 
-## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — 🔄 cenas prontas, faltam os encontros [muito alto]
+## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — ✅ concluída
 
-<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** 63,4% (17.043 de 26.862 textos); 9.819 pendentes em 1 de 37 arquivo(s).<!-- /etapa -->
+<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** ✅ 100% (26.862 textos em 37 arquivo(s)).<!-- /etapa -->
 
 15.609 falas de cenas (~159 mil palavras) e 9.831 textos de encontros (~39 mil palavras). As cenas têm quem
 fala; os encontros são escolhas e resultados de eventos durante a Incursão.
@@ -207,9 +207,9 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 | `story_etc` | 9.005 | ✅ eventos e diversos (v0.7) |
 | `story_live_event` | 436 | ✅ eventos ao vivo (v0.6) |
 
-## 11. Demais tabelas (`tabelas/` restantes) — ⬜ [muito alto]
+## 11. Demais tabelas (`tabelas/` restantes) — ✅ [muito alto]
 
-<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 37,0% (17.651 de 47.642 textos); 29.991 pendentes em 18 de 101 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** ✅ 100% (47.642 textos em 101 arquivo(s)).<!-- /etapa -->
 
 ~45 mil textos, ~400 mil palavras: itens, conquistas, missões, cidade, tutoriais, tooltips, codex, arquivo,
 eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Priorizar o que aparece em menus
@@ -266,32 +266,5 @@ Gerado por `python extrator/lotes.py estado` em 2026-12-24; não edite à mão. 
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
-## tabelas
-
-32,4% traduzido · 49.227 pendentes · 22 arquivo(s) faltando (22 🔄, 0 ⬜) e 89 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `tabelas/encounter.json` | 2,5% | 9.819 | 10.070 |
-| 🔄 | `tabelas/card.json` | 8,3% | 5.112 | 5.573 |
-| 🔄 | `tabelas/tooltip.json` | 10,2% | 4.001 | 4.453 |
-| 🔄 | `tabelas/town.json` | 0,4% | 3.701 | 3.715 |
-| 🔄 | `tabelas/char.json` | 0,2% | 3.332 | 3.338 |
-| 🔄 | `tabelas/combatant.json` | 2,3% | 3.243 | 3.320 |
-| 🔄 | `tabelas/item.json` | 6,3% | 2.559 | 2.730 |
-| 🔄 | `tabelas/zero.json` | 4,2% | 2.500 | 2.610 |
-| 🔄 | `tabelas/disaster.json` | 19,3% | 1.848 | 2.290 |
-| 🔄 | `tabelas/event.json` | 2,3% | 1.761 | 1.803 |
-| 🔄 | `tabelas/supporter.json` | 1,8% | 1.399 | 1.424 |
-| 🔄 | `tabelas/quest.json` | 0,1% | 1.344 | 1.346 |
-| 🔄 | `tabelas/achievement.json` | 0,7% | 1.205 | 1.214 |
-| 🔄 | `tabelas/relic.json` | 14,9% | 1.062 | 1.248 |
-| 🔄 | `tabelas/tutorial.json` | 4,5% | 1.000 | 1.047 |
-| 🔄 | `tabelas/fate.json` | 26,6% | 983 | 1.340 |
-| 🔄 | `tabelas/actor.json` | 2,0% | 952 | 971 |
-| 🔄 | `tabelas/speech.json` | 2,7% | 858 | 882 |
-| 🔄 | `tabelas/monster.json` | 6,5% | 833 | 891 |
-| 🔄 | `tabelas/i.json` | 15,0% | 810 | 953 |
-| 🔄 | `tabelas/partner.json` | 6,8% | 564 | 605 |
-| 🔄 | `tabelas/chaos.json` | 48,7% | 341 | 665 |
+✅ Todos os 272 arquivos completos.
 <!-- mapa:fim -->

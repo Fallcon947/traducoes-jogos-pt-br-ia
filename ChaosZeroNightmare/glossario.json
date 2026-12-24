@@ -4091,5 +4091,833 @@
   "notas": "área tomada pela contaminação",
   "variantes": [],
   "status": "proposta"
+ },
+ {
+  "termo": "Refracted Desire",
+  "traducao": "Desejo Refratado",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área não identificada da Incubadora Caleidoscópio",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "End of Memories",
+  "traducao": "Fim das Memórias",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área final do Bastião Celestial",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Memory Card",
+  "traducao": "Carta de Memória",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "temporada Uma Promessa sobre a Neve",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Etched Memory",
+  "traducao": "Memória Gravada",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta de Memória Estilhaçada convertida no Interior",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shattered Memory",
+  "traducao": "Memória Estilhaçada",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "temporada Uma Promessa sobre a Neve",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Desire Card",
+  "traducao": "Carta do Desejo",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "temporada Luz Estilhaçada e Garra; sinergias Pesquisa, Controle, Posse e Sobrevivência",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Persona Card",
+  "traducao": "Carta Persona",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "temporada Uma Canção que Percorre as Estrelas",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Arena Card",
+  "traducao": "Carta de Arena",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Lux Engraving",
+  "traducao": "Gravação Lux",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "fora das marcas $...$, que ficam em inglês",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Umbra Engraving",
+  "traducao": "Gravação Umbra",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "fora das marcas $...$, que ficam em inglês",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Enrapturing Crystal",
+  "traducao": "Cristal Arrebatador",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "recurso da temporada 4",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Flawless Melody",
+  "traducao": "Melodia Impecável",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "recurso da temporada 3",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Radiant Life",
+  "traducao": "Vida Radiante",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "recurso da temporada 2",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Pure White Fragment",
+  "traducao": "Fragmento Branco Puro",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "recurso da temporada 1",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Galactic Medal",
+  "traducao": "Medalha Galáctica",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Weekly Progress",
+  "traducao": "Progresso Semanal",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fan Cheers",
+  "traducao": "Aplausos dos Fãs",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "moeda do evento Melodia no Pico Mais Alto",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Nightmare Token",
+  "traducao": "Ficha Nightmare",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "item do evento de compras do 1º aniversário",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Nightmare Dream Park",
+  "traducao": "Parque dos Sonhos Nightmare",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "evento do Carnaval Nightmare",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Stella Market",
+  "traducao": "Mercado Stella",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "evento da bolsa de valores",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Core Break",
+  "traducao": "Quebra de Núcleo",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "Operação Conjunta",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Ebony Lumen",
+  "traducao": "Lumen de Ébano",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "diferente de Black Lumen (Lumen Negro)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fireteam Fox",
+  "traducao": "Esquadrão Raposa",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "esquadrão de Hilde, da Ironrain; Fox Platoon = Pelotão Raposa",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Battlefield Trickster",
+  "traducao": "Trapaceira do Campo de Batalha",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "apelido de Hilde",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Clockwork of Time",
+  "traducao": "Mecanismo do Tempo",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "recurso gasto ao usar a Oração (Prayer) na Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Tour Pass",
+  "traducao": "Tíquete de excursão",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "gasto para sair em excursão com um agente",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Communication Pass",
+  "traducao": "Passe de Comunicação",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "nome atual do passe das excursões",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Administrative Index",
+  "traducao": "Índice Administrativo",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "índice da Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Public Order Index",
+  "traducao": "Índice de Ordem Pública",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "índice da Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Tourism Index",
+  "traducao": "Índice de Turismo",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "índice da Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Psychotherapy",
+  "traducao": "Psicoterapia",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "tratamento do trauma no Centro Epione",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Central City",
+  "traducao": "Cidade Central",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, na Avenida Principal",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Ark Service Network",
+  "traducao": "Rede de Serviços da Ark",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, na Avenida Principal",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Mecha Tower",
+  "traducao": "Torre Mecha",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "prédio da Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Financial Plaza",
+  "traducao": "Praça Financeira",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, no Distrito Administrativo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Mega Stadium",
+  "traducao": "Mega Estádio",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, no Distrito Administrativo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Heritage Museum",
+  "traducao": "Museu do Patrimônio",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, no Distrito Administrativo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chaos Lab",
+  "traducao": "Laboratório do Caos",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, na Academia",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Level Up Hub",
+  "traducao": "Centro Level Up",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, na Academia",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Academy House",
+  "traducao": "Moradias da Academia",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, na Academia; plural em português",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Ecology Architect",
+  "traducao": "Arquitetura Ecológica",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, no Resort",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Paradise Resort",
+  "traducao": "Resort Paraíso",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, no Resort",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Adventure Starport",
+  "traducao": "Porto Estelar da Aventura",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, no Resort",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Omatsuri Town",
+  "traducao": "Vila Omatsuri",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, no Resort",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Event Horizon",
+  "traducao": "Horizonte de Eventos",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito de combatente",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shape Enhancement",
+  "traducao": "Aprimoramento de Forma",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito de combatente",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Iniquity",
+  "traducao": "Iniquidade",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "efeito do chefe Shavrakhar/Waltraute; par com Guilt",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Guilt",
+  "traducao": "Culpa",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "efeito de encontro",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Honed Edge",
+  "traducao": "Fio Aguçado",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito de combatente",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Zero In",
+  "traducao": "Mira Travada",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "efeito de Hilde",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Swarm Enhancement",
+  "traducao": "Fortalecimento do Enxame",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito do chefe Aavarck",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Primonium Shard",
+  "traducao": "Fragmento de Primonium",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito do chefe Pharanes",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Hypermelting",
+  "traducao": "Hiperderretimento",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito das cartas de Justiça; Melting = Derretimento",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fluttering Embers",
+  "traducao": "Brasas Esvoaçantes",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta de Blazebell",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fate Imprint",
+  "traducao": "Marca do Destino",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta da Arconte do Tempo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Time Axis Collapse",
+  "traducao": "Colapso do Eixo Temporal",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Anchor Pointer",
+  "traducao": "Mira da Âncora",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Strike of Darkness",
+  "traducao": "Golpe das Trevas",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta de Rei",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Heart Breaker",
+  "traducao": "Parte-Corações",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta de Diana; par com Heart Shaker = Abala-Corações",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Heart Shaker",
+  "traducao": "Abala-Corações",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta de Diana",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Bottomless Hunger",
+  "traducao": "Fome Insaciável",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Archetype",
+  "traducao": "Arquétipo",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "cartas de Tiphera: \"carta Arquétipo\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Homing Arrow",
+  "traducao": "Flecha Teleguiada",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta da Hilde; variações Grande e Fratura",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Hollow Verdict",
+  "traducao": "Veredito Vazio",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Arabella",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Flicker Blade",
+  "traducao": "Lâmina Cintilante",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta da Rossweisse; variações Amplificada, Ciclo, Égide, Lampejo e Livre",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shard:Light",
+  "traducao": "Fragmento:Luz",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Rossweisse; variações Amplificado e Ciclo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shard:Dark",
+  "traducao": "Fragmento:Trevas",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Rossweisse; variações Amplificado e Ciclo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Rhythm: Arpeggio",
+  "traducao": "Ritmo: Arpejo",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Tenebria; a série \"Ritmo:\" tem também Staccato e Fortissimo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Blooming Energy",
+  "traducao": "Energia em Flor",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "série de cartas da Dahlia (Ímpeto, Perseguição, Plena Floração)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "G Chord",
+  "traducao": "Acorde de Sol",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Nia; é o acorde musical (a arte mostra a guitarra)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Adagio",
+  "traducao": "Adagio",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Nia; fica o termo musical italiano",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Quick Fix",
+  "traducao": "Solução Rápida",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta do Hugo; a arte não mostra um conserto",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Guilty Pleasure",
+  "traducao": "Prazer Culposo",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Beryl",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Source of Water",
+  "traducao": "Fonte de Água",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta da Mika",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Reorganize",
+  "traducao": "Recomposição",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta neutra",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Poacher",
+  "traducao": "Caçador Furtivo",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "quem caça espíritos na floresta; não usar \"Caçador Ilegal\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Grave Robber",
+  "traducao": "Ladrão de Túmulos",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Slave Trader",
+  "traducao": "Mercador de Escravos",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Believer",
+  "traducao": "Fiel",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "fiéis do Bastião Celestial",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Gray Market",
+  "traducao": "Mercado Paralelo",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dimensional Tunnel",
+  "traducao": "Túnel Dimensional",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Hull Factory",
+  "traducao": "Fábrica de Cascos",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Golden Being",
+  "traducao": "Ser Dourado",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Intangible Piece",
+  "traducao": "Peça Intangível",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Battle Encounter",
+  "traducao": "Encontro de Batalha",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "efeito de uma escolha num encontro; \"Event Encounter\" = \"Encontro de Evento\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Rune Circuit",
+  "traducao": "Circuito Rúnico",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Black Monolith",
+  "traducao": "Monólito Negro",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Ore Vein",
+  "traducao": "Veio de Minério",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Legionization",
+  "traducao": "Legionização",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Cannibal Spirit",
+  "traducao": "Espírito Canibal",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Golden Trail",
+  "traducao": "Trilha Dourada",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Planned Revelation",
+  "traducao": "Revelação Planejada",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
  }
 ]
