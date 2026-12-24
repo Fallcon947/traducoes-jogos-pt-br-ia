@@ -54,5 +54,5 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Pontos para revisão
 
-- Revisão por contexto em andamento (história principal e ocultas revisadas até o capítulo 12; etapa 4 do [roadmap](ROADMAP.md)): cerca de 3 mil falas com erro que depende de contexto (por exemplo, "Obrigado" dito por personagem feminina e adjetivos com gênero dirigidos ao Comandante).
+- Revisão por contexto em andamento (história principal e ocultas revisadas até o capítulo 21; etapa 4 do [roadmap](ROADMAP.md)): cerca de 3 mil falas com erro que depende de contexto (por exemplo, "Obrigado" dito por personagem feminina e adjetivos com gênero dirigidos ao Comandante).
 - A conferência no jogo, tela por tela, ainda não foi relatada.

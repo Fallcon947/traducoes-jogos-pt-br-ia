@@ -28,14 +28,14 @@ FIXOS = {  # personagens principais (gênero conhecido)
          'Flora Bella Mara Rebecca Cecily Suma Lumi Victoria Petra Yelena Elene Ellen Jada Chiko Kirishima Canary '
          'Natalie Gwynneth Eve Lulu Nia Mina Ann Raheleh Amberia Bonnie Amy Atiel Mother Mom Girl Little Girl '
          'Woman Wife Granny Wang Madam Raphael Female Researcher Female Voice Witch Haida Witch of the Sea '
-         'Cinderella Dulcinea Mio Kurono Vie-chan Yoyo Morigan Shiva Chessia Snow Yui',
+         'Cinderella Dulcinea Mio Kurono Vie-chan Yoyo Morigan Shiva Chessia Snow Yui Hippocrates Vesalius',
     'M': 'Lee Kamui Asimov Watanabe Roland Hassen Chrome Noan Nikola Vonnegut Changyu Camu Arius Lithos Azael '
-         'Murray Gabriel Collins Trojan Dominik Ballard Cervantes Tavis Wells Haniff Hippocrates Eric Lloyd Villier '
+         'Murray Gabriel Collins Trojan Dominik Ballard Cervantes Tavis Wells Haniff Eric Lloyd Villier '
          'Hans Simon Schulz Huaxu Larsen Old Man Allen Zack Chaofeng Landau Duheng Spooner Trillard Moineau Beardy '
          'Staessen Horst Zavier John Liszt Moore Zheng Aleksei Leonardo Haynes Kalon Dante Arnold Captain Gunnar '
          'Jonathan Crassus Chiron Zong Major Li Max Kouhei Wanxu Korolev Bruce Chris Stanley Cyril Issarius Shin '
          'Huainan Pickman Yan Zhen Commander Li Dimitri Clausen Martin Victor Kordes Kephart Boy Man Young Man A '
-         'Vesalius Nigel Nithart Norman Evan Thompson Kiske Leif Weixian Carl Hiro Charles Jerome Aston Michele '
+         'Nigel Nithart Norman Evan Thompson Kiske Leif Weixian Carl Hiro Charles Jerome Aston Michele '
          'Trout Kilgore Trout Thomas Hell Jorge Godwin Pieter Yoshihiro Osako Vergil Kai Assad Bancroft Father '
          'Male Researcher Old Tailor Psychologist John Wen Fann Ephialtes Discord Shorthalt Kurono-San',
 }

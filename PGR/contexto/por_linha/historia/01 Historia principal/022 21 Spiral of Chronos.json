@@ -1,0 +1,919 @@
+{
+ "moviezx03201ba": {
+  "9": {
+   "Params[2]": "A Central de Logística Operacional não atribui missões especiais de combate. Quando não há missão, o jovem comandante trabalha em relatórios ou analisa solicitações de testes."
+  },
+  "10": {
+   "Params[2]": "Mais frequentemente, atua como estrategista militar, distribuindo informações e recursos. Como seus colegas, usa a enorme rede de inteligência de Babylonia, mas tem acesso a mais partes dela que os outros."
+  },
+  "46": {
+   "Params[2]": "Imagino que não tenha sido fácil para você, mas conseguiu o que queria, certo? Só fiz o pouco que pude como comandante da Cerberus."
+  },
+  "51": {
+   "Params[2]": "Como comandante oficial da Cerberus, Murray não planeja a estratégia apenas em torno das ordens do comando, diferente dos demais."
+  },
+  "54": {
+   "Params[2]": "Ninguém liga para um comandante fraco que nem pode ir à superfície, disse Murray no primeiro encontro."
+  },
+  "56": {
+   "Params[2]": "Foi então que Vera percebeu: apesar do sorriso gentil, aquele homem era alguém que os veteranos do Parlamento chamariam de \"perigoso\", com uma \"loucura\" diferente da que a Cerberus tem."
+  },
+  "100": {
+   "Params[2]": "Da última vez, precisei praticamente dar a volta em Babylonia para chegar ao destino..."
+  },
+  "104": {
+   "Params[2]": "Disse que o vírus era uma conspiração do Governo Mundial para controlar todos. Que a Terra já não existia e Babylonia viajava para outro sistema planetário."
+  },
+  "112": {
+   "Params[2]": "Disseram que é um comandante aposentado... Teve sintomas de dano à M.I.N.D. e recusou todas as gravações. Tomou a arma de um agente, correu ao hangar e tentou pilotar uma aeronave para a Terra."
+  },
+  "189": {
+   "Params[2]": "Lee assente e mostra um código na tela."
+  },
+  "273": {
+   "Params[2]": "Só ao encontrar um antigo dossiê de Constructo nos arquivos de Babylonia, Murray descobriu o que o irmão enfrentara."
+  }
+ },
+ "moviezx03202ba": {
+  "43": {
+   "Params[2]": "Sem dizer mais, Asimov se volta à tela e lê com expressão carregada. Logo depois, assente."
+  },
+  "72": {
+   "Params[2]": "Um jogo que costumava jogar com Murray."
+  },
+  "184": {
+   "Params[2]": "Lee ensinou tudo aquilo a Murray, mesmo depois que foi a Babylonia e passou a frequentar aulas públicas. Às vezes, o irmão ligava com dúvidas."
+  },
+  "245": {
+   "Params[2]": "Sou um Constructo da Força-Tarefa de Babylonia! Aguente. Vou tirar você daí!"
+  }
+ },
+ "moviezx03203ba": {
+  "12": {
+   "Params[2]": "Falando em \"desastres naturais\", algo chamou minha atenção."
+  },
+  "15": {
+   "Params[2]": "Foi o que Bianca também viu no \"futuro\" da Maré Vermelha no Aquário Copperfield."
+  },
+  "18": {
+   "Params[2]": "Asimov assente."
+  },
+  "19": {
+   "Params[2]": "Muitas coisas causam uma era glacial: mudanças solares, a queda de Babylonia... e intensa atividade geológica."
+  },
+  "54": {
+   "Params[2]": "Caso não saiba, precisamos nos esforçar para contrabandear o que pede nos transportes de Babylonia."
+  },
+  "74": {
+   "Params[2]": "É que um nome se repete na segunda metade dos documentos de Shome que Babylonia não recuperou."
+  },
+  "79": {
+   "Params[2]": "Até o Departamento de Informação de Babylonia teria dificuldade."
+  },
+  "135": {
+   "Params[2]": "Sim. Ela sincroniza a consciência do comandante e do Constructo, ao custo da estabilidade mental do comandante."
+  }
+ },
+ "moviezx03204ba": {
+  "22": {
+   "Params[2]": "A aeronave desce sob o rugido dos motores. A turbulência não é novidade para você, que baixa a cabeça para revisar os detalhes da missão."
+  },
+  "32": {
+   "Params[1]": "Bem perto das áreas de conservação, é...",
+   "Params[3]": "Mas não costumamos ver terremotos tão violentos perto das áreas de conservação."
+  },
+  "40": {
+   "Params[2]": "Celica ergue os olhos e assente, compreendendo."
+  },
+  "44": {
+   "Params[2]": "O que sabemos é que os terremotos recentes atrapalharam muito as obras nas áreas de conservação, já que muitos prédios e instalações de energia foram danificados."
+  },
+  "45": {
+   "Params[2]": "Muitos da Força de Engenharia foram ajudar, mas parte precisa ficar na Lua reconstruindo a base. Por isso atribuímos muitas missões à Força-Tarefa."
+  },
+  "80": {
+   "Params[2]": "Ao pisar no chão, sente tontura por um instante. Uma fissura inexistente se espalha do asfalto, e um tremor das profundezas abala você até o âmago."
+  },
+  "84": {
+   "Params[2]": "Ao ver você parar, Liv se aproxima preocupada. Você balança a cabeça, se endireita e diz estar bem."
+  },
+  "86": {
+   "Params[2]": "Foi um estímulo neurológico, talvez efeito da aceleração por impulso reverso. Pegou você de surpresa, mas não acontecerá de novo."
+  },
+  "103": {
+   "Params[2]": "Após a Batalha do Aquário Copperfield, a ameaça das Heterocriaturas diminuiu com o recuo da Maré Vermelha."
+  },
+  "106": {
+   "Params[2]": "O Parlamento se aliviou por evitar temporariamente um confronto com todas as Armas Ômega. A reconstrução lunar acelerou, e os frames especializados avançaram graças às novas informações."
+  },
+  "158": {
+   "Params[2]": "É do esquadrão da Força de Engenharia baseado perto da área de conservação."
+  },
+  "192": {
+   "Params[2]": "Recebido, obrigada."
+  },
+  "194": {
+   "Params[2]": "Será muito útil. Obrigada."
+  },
+  "196": {
+   "Params[2]": "Obrigada. Sempre podemos contar com a Gray Raven."
+  },
+  "199": {
+   "Params[2]": "Não tivemos vítimas nos terremotos porque evacuamos todo mundo a tempo, mas boa parte da infraestrutura básica da área de conservação desabou com os tremores. Agora estamos tentando religar a energia com o sistema reserva."
+  },
+  "205": {
+   "Params[2]": "Uma comandante desceu hoje de manhã com alguns Constructos. Acho que montaram o esquadrão às pressas, e agora estão numa missão perto da área de conservação. Lá a situação está bem pior, e eles até detectaram vestígios de Corrompidos."
+  },
+  "213": {
+   "Params[2]": "(Suspira)"
+  },
+  "248": {
+   "Params[2]": "Vai ficar aí de pé?"
+  },
+  "308": {
+   "Params[2]": "Eu me preocupo com você, Lee, não só como Comandante, mas também pela nossa amizade: você se lembra de ter dito isso."
+  },
+  "317": {
+   "Params[2]": "Ele parou e encarou você com seriedade."
+  },
+  "323": {
+   "Params[2]": "Mas você não sabia se só queria tranquilizar você."
+  },
+  "327": {
+   "Params[2]": "Os prédios danificados foram reforçados temporariamente. A Força de Engenharia trabalha sem parar. Alguns cumprimentam Bridget, que retribui."
+  }
+ },
+ "moviezx03205ba": {
+  "47": {
+   "Params[2]": "Asimov aponta para o novo frame, dentro da cápsula."
+  }
+ },
+ "moviezx03205ea": {
+  "70": {
+   "Params[2]": "Não sabemos a causa, mas só ocorre no frame novo. Deve haver algo nele que os dados simulados não têm."
+  },
+  "73": {
+   "Params[2]": "Outro Constructo teria a M.I.N.D. destruída e seria infectado na hora."
+  },
+  "101": {
+   "Params[2]": "E, se alguém acessou mesmo sua M.I.N.D., posso enviar ao Comandante da Gray Raven uma chave de acesso para uma conexão profunda com a sua M.I.N.D.."
+  },
+  "115": {
+   "Params[2]": "Nem eu conheço bem o frame. Não arriscarei meu Comandante antes de entendê-lo."
+  }
+ },
+ "moviezx03206ba": {
+  "81": {
+   "Params[2]": "Na City 075... Lamia podia copiar sua aparência, mas não obter seu identificador de comunicação sem conexão."
+  },
+  "100": {
+   "Params[2]": "Desde a chegada a Babylonia, deixou de ser o irmãozinho que fazia perguntas absurdas e o convidava a exposições."
+  },
+  "150": {
+   "Params[2]": "Ufa, passou rápido. Estou bem. Sou um comandante qualificado, aprovado no teste remoto."
+  },
+  "186": {
+   "Params[2]": "...Babylonia quase atingiu a capacidade com os refugiados desde a Batalha do Parque Florestal de Pulia."
+  },
+  "195": {
+   "Params[2]": "Precisamos acelerar a reconstrução das áreas de conservação na Terra e ajudá-las aos poucos a recuperar o nível de produção de antes."
+  },
+  "196": {
+   "Params[2]": "Por falar em áreas de conservação, os relatórios mostram que houve vários terremotos ultimamente. Por que não houve alerta? E até agora não vimos nenhum relatório detalhando os danos..."
+  },
+  "201": {
+   "Params[2]": "Mesmo que tivéssemos conseguido emitir alertas, a maioria das áreas de conservação atingidas não teria reagido a tempo, porque quase todos os terremotos aconteceram à noite por lá."
+  },
+  "202": {
+   "Params[2]": "Já conseguimos contato com a maioria das áreas de conservação, e a recuperação já está em andamento, sob o comando da Força de Engenharia."
+  },
+  "208": {
+   "Params[2]": "...Alguém quer dar sua opinião sobre esta proposta?"
+  },
+  "223": {
+   "Params[2]": "Esperará que ataquem Babylonia e levem nossos segredos aos Ascendentes?!"
+  },
+  "244": {
+   "Params[2]": "Desculpem! [ZZZT...] É uma emergência! Por favor, [ZZZT...] encerrem a reunião e se escondam [ZZZT...]!"
+  },
+  "251": {
+   "Params[2]": "Comandante! Graças a Deus ainda estão [ZZZT...]..."
+  },
+  "259": {
+   "Params[2]": "Há [ZZZT...], detectamos uma forte reação do vírus na Terra. Uma onda eletromagnética atingiu Babylonia e fez muitos [ZZZT...] enlouquecerem!"
+  },
+  "260": {
+   "Params[2]": "Agora [ZZZT...] não sabemos a causa... [ZZZT...] É um caos. Afastem-se das multidões!"
+  },
+  "261": {
+   "Params[2]": "Pessoas [ZZZT...] fora de si estão agressivas! Fiquem longe de [ZZZT...] armados."
+  }
+ },
+ "moviezx03207ba": {
+  "50": {
+   "Params[1]": "Precisamos contatá-los e a Babylonia depressa."
+  },
+  "63": {
+   "Params[2]": "O vento e o caos que agora tomam conta da área de conservação enchem seus ouvidos durante toda a corrida até o centro de comando."
+  },
+  "64": {
+   "Params[2]": "Com os tremores mais violentos para trás, a área de conservação agora está tomada por gritos e choro, e por pessoas ajudando quem pede socorro."
+  },
+  "85": {
+   "Params[2]": "Nada bem. Sem comunicação nem resposta de Babylonia."
+  },
+  "99": {
+   "Params[1]": "Valeu!"
+  },
+  "118": {
+   "Params[2]": "Aqui é o Comandante [ZZZT...]. Pedido de socorro a todos os esquadrões de Babylonia."
+  },
+  "119": {
+   "Params[2]": "Repito: Comandante [ZZZT...], pedido de socorro a todos os [ZZZT...] de Babylonia."
+  },
+  "120": {
+   "Params[2]": "Heterocriaturas [ZZZT...] atacaram [ZZZT...], radiação desconhecida [ZZZT...] anormal..."
+  },
+  "178": {
+   "Params[2]": "Comandante!"
+  },
+  "194": {
+   "Params[2]": "Ao se virar, vê uma garota de uniforme de comandante cair, com o lança-foguetes ainda soltando fumaça."
+  },
+  "230": {
+   "Params[2]": "Sou Sica LeBron, recém-formada na F.O.S. e comandante da Apodidae. É um prazer!"
+  },
+  "241": {
+   "Params[2]": "Mas, Comandante, você nem é... Hã, esquece..."
+  },
+  "243": {
+   "Params[2]": "Agora você já parece fazer parte da velha guarda, Comandante."
+  },
+  "249": {
+   "Params[1]": "Nós dois estamos no comando de esquadrões, pode usar só meu nome."
+  },
+  "282": {
+   "Params[2]": "Estamos cuidando. Uma equipe especializada e seu comandante foram ao local após o pedido."
+  },
+  "295": {
+   "Params[2]": "Se você não soubesse que o vídeo foi gravado no local, a descrença tomaria conta de você ao ver a imagem projetada."
+  },
+  "305": {
+   "Params[2]": "Você lembra o Filtro Central de Purificação no Parque Florestal de Pulia, envolto em Heteroplantas."
+  },
+  "307": {
+   "Params[2]": "De \"Eden\" e da \"Árvore da Vida\", observaram e imitaram cada traço humano. Que caminho e evolução virão agora?"
+  },
+  "317": {
+   "Params[1]": "Como está a situação na área de conservação?"
+  },
+  "350": {
+   "Params[2]": "Você assente para Lucia, que entende."
+  },
+  "353": {
+   "Params[1]": "Gray Raven e comandante da Apodidae prontos."
+  }
+ },
+ "moviezx03208ba": {
+  "57": {
+   "Params[2]": "Então não restará lugar seguro em Babylonia."
+  },
+  "112": {
+   "Params[2]": "Ele assente para Nikola, reconhecendo a necessidade de poupar inocentes."
+  },
+  "139": {
+   "Params[2]": "Todos controlam muito poder em Babylonia. Um só enlouquecido causaria danos terríveis."
+  },
+  "212": {
+   "Params[2]": "Quer usar o frame destinado à Gray Raven...? Mas a compatibilidade não está ajustada."
+  },
+  "221": {
+   "Params[2]": "Nada de \"possível\". Quero uma resposta afirmativa."
+  },
+  "222": {
+   "Params[2]": "Ele assente, sorrindo de leve."
+  },
+  "256": {
+   "Params[2]": "Lee se lembra da época em que Luna era agente e usou a Huaxu para invadir o sistema de rede de Babylonia. Depois daquele incidente, as medidas de segurança contra invasões foram reforçadas. Lee acha difícil acreditar que outra tentativa tenha dado certo."
+  },
+  "281": {
+   "Params[2]": "Aqui é Lee. O que acontece em Babylonia? Sabe...?"
+  },
+  "287": {
+   "Params[2]": "Se for verdade, enfrentará os civis que deve proteger e Babylonia sob controle deles."
+  }
+ },
+ "moviezx03209ba": {
+  "22": {
+   "Params[2]": "Liv desliga a projeção holográfica. Quando você e Lucia trocam olhares, uma expressão sombria e séria toma conta do rosto de vocês."
+  },
+  "24": {
+   "Params[3]": "Não, \"nem tudo que reluz é ouro\"."
+  },
+  "36": {
+   "Params[1]": "Valeu, Sica."
+  },
+  "46": {
+   "Params[2]": "Em meio ao torpor, você ouve atrás de si a voz hesitante de Liv."
+  },
+  "80": {
+   "Params[1]": "Si—!"
+  },
+  "104": {
+   "Params[2]": "Nesse estado sem peso, você sente a presença de dois fios que puxam você para baixo, ancorando você ao chão. Eles impedem que você se perca no vazio imenso e que a luz carmesim que emana do topo da torre devore você."
+  },
+  "105": {
+   "Params[2]": "Sua caminhada termina na base. Blocos negros se transformam numa porta, convidando você a abrir."
+  },
+  "114": {
+   "Params[2]": "Uma cena que você já viu antes. Mais uma vez, o cheiro familiar de óleo de arma impregna o ar ao seu redor. Esta imagem, o cheiro do óleo e o frio que as pontas dos dedos sentem ao tocar a maçaneta puxam você de repente para a \"verdade da memória\"..."
+  },
+  "138": {
+   "Params[2]": "Ha, claro! Só uma coisa imunda e traiçoeira combina com gente desertora como você, não?"
+  },
+  "146": {
+   "Params[2]": "A loucura o consumiu. Você espera que seja reversível. A luz também atingiu você, mas algo diz que os efeitos começaram ao entrar no domínio da torre."
+  },
+  "151": {
+   "Params[1]": "Argh..."
+  },
+  "154": {
+   "Params[2]": "A Força Purificadora vem aí... Antes disso, vou acabar com você, cabeça dos desertores, para vingar meus companheiros que caíram em batalha!"
+  },
+  "180": {
+   "Params[2]": "Comandante!"
+  },
+  "184": {
+   "Params[2]": "Escória... Imundície... Você traiu a humanidade... Cão dos Ascendentes...!"
+  },
+  "226": {
+   "Params[2]": "Você percebe que já chegaram ao pé da torre. Com a mente turva pela contaminação do Farol Mental, só agora você consegue ver com clareza essa torre que emite um brilho vermelho perturbador..."
+  },
+  "245": {
+   "Params[2]": "...Já alcança Babylonia. Perto da torre, vírus e contaminação crescem exponencialmente."
+  },
+  "246": {
+   "Params[2]": "Até agora não descobrimos uma forma eficaz de defesa. Equipamentos comuns antirradiação não adiantam. Só os comandantes capazes de resistir à contaminação do Farol Mental podem [ZZZT...]... Droga..."
+  },
+  "249": {
+   "Params[2]": "[ZZZT...] só você... pode [ZZZT...]..."
+  },
+  "252": {
+   "Params[2]": "Salvem os não afetados! Avisem os outros [ZZZT...]... impeçam a propagação [ZZZT...]..."
+  },
+  "254": {
+   "Params[2]": "Lee [ZZZT...] a chave... O frame novo é imune ao vírus. Ele—"
+  },
+  "276": {
+   "Params[2]": "Calor anormal se aproxima por trás. Devem ser comandantes e equipes! Não respondem, provavelmente afetados. Três esquadrões... Agora quatro!"
+  },
+  "279": {
+   "Params[2]": "—Deve ser a \"Força Purificadora\" que ele chamou."
+  },
+  "292": {
+   "Params[2]": "Mantenham conexão com a equipe, rejeitem comandantes desconhecidos e venham às coordenadas."
+  },
+  "298": {
+   "Params[2]": "Estou pronta."
+  }
+ },
+ "moviezx03210ba": {
+  "8": {
+   "Params[2]": "Babylonia nunca viu tamanho horror."
+  },
+  "50": {
+   "Params[2]": "...Babylonia sofre um ataque de radiação desconhecida vinda da Terra."
+  },
+  "51": {
+   "Params[2]": "Todos em Babylonia devem ir imediatamente ao abrigo de emergência mais próximo."
+  },
+  "60": {
+   "Params[2]": "Mesmo controlando a velocidade de Babylonia, a próxima onda chega em quatro horas... Não, três... Não, talvez só restem trinta minutos...!"
+  },
+  "74": {
+   "Params[2]": "Heterocriaturas! Como entraram em Babylonia?!"
+  },
+  "78": {
+   "Params[2]": "Argh..."
+  },
+  "158": {
+   "Params[2]": "Lee observa aquelas unidades de armazenamento marcadas com números e se lembra das coordenadas e das informações obtidas dos Fragmentos de Heterômeros. Num momento de inspiração, uma ideia passa pela sua mente."
+  },
+  "160": {
+   "Params[2]": "...A \"mensagem\" dos Fragmentos de Heterômeros."
+  },
+  "164": {
+   "Params[2]": "\"É arriscado demais.\""
+  },
+  "170": {
+   "Params[2]": "Se não resolver antes de a \"torre\" atingir Babylonia novamente..."
+  },
+  "222": {
+   "Params[2]": "Argh..."
+  },
+  "227": {
+   "Params[2]": "Quando o Fragmento de Heterômero toca a pele artificial, uma dor aguda irrompe junto com a vibração descontrolada da estrutura mecânica responsável por bombear o fluido vital."
+  },
+  "281": {
+   "Params[2]": "Argh!"
+  },
+  "305": {
+   "Params[2]": "...Um presente do \"futuro\"?"
+  }
+ },
+ "moviezx03211ba": {
+  "120": {
+   "Params[2]": "Argh..."
+  },
+  "126": {
+   "Params[2]": "Embora tenha forçado a troca para o novo frame especializado, ele não consegue dominá-lo completamente. É, sem dúvida, uma arma formidável, mas as capacidades de combate continuam severamente limitadas até que ele se adapte às suas particularidades."
+  },
+  "216": {
+   "Params[2]": "Por meios pouco convencionais, obtive algumas informações e troquei para o novo frame antes do previsto. Mas, como Asimov está em coma, preciso da sua autorização para ter acesso total a ele."
+  },
+  "217": {
+   "Params[2]": "Apesar de Lee tentar apresentar a situação como algo simples, seu rosto pálido não consegue esconder o perigo inerente aos tais \"meios pouco convencionais\"."
+  },
+  "234": {
+   "Params[2]": "\"Isto é... o presente do futuro.\""
+  },
+  "265": {
+   "Params[1]": "Não importa o perigo adiante, vamos enfrentar tudo lado a lado."
+  }
+ },
+ "moviezx03211ea": {
+  "19": {
+   "Params[2]": "Uma dor aguda surge em sua M.I.N.D. Profunda, como se algo se estilhaçasse ali. Estranhamente, ele sente que esta não é a primeira vez que esteve aqui, observando aquela torre de heterômeros deste ângulo."
+  },
+  "24": {
+   "Params[2]": "Sentindo a conexão estável em sua M.I.N.D. Profunda, Lee reúne os pensamentos rapidamente e define o ponto de pouso."
+  }
+ },
+ "moviezx03212ba": {
+  "3": {
+   "Params[2]": "Enquanto a luz carmesim da torre espiral corta o céu, o céu artificial defeituoso do Eden brilha em vermelho, como uma miragem se desfazendo."
+  },
+  "54": {
+   "Params[2]": "Claro!"
+  },
+  "64": {
+   "Params[2]": "Será que Lee foi infectado por seu Comandante? Murray logo descarta essa hipótese ao reconhecer seu olhar familiar. É o olhar que viu incontáveis vezes, a mesma expressão de Lee antes de se lançar no campo de batalha. Isso só pode significar..."
+  },
+  "137": {
+   "Params[2]": "Comandante!"
+  },
+  "188": {
+   "Params[2]": "No meio da passagem, uma luz vermelha ofuscante aparece na projeção da Terra em tempo real transmitida pela Gestalt."
+  },
+  "190": {
+   "Params[2]": "A \"escadaria\" que leva a um novo patamar se manifestou... A luz da destruição é apenas um subproduto dela."
+  },
+  "194": {
+   "Params[2]": "A voz fria da Gestalt ecoa junto aos ouvidos de Ishmael."
+  },
+  "199": {
+   "Params[2]": "A Nanami do \"presente\" realmente não pode mudar isso."
+  },
+  "202": {
+   "Params[2]": "Aquele que recebeu o presente dela já partiu. O \"equilíbrio\" antes estabelecido foi rompido. A humanidade agora tem uma chance contra o Vírus Punishing."
+  },
+  "222": {
+   "Params[2]": "Para atender aos requisitos, precisamos adiantar nossos preparativos. Traga aquela \"recruta\". Preciso que ela confirme algumas coisas."
+  },
+  "242": {
+   "Params[2]": "...Ah, pensei que a \"distração\" fosse usar desertores para encobrir o ocorrido com a Maré Vermelha."
+  },
+  "248": {
+   "Params[2]": "Então... já sabe que sou uma impostora entre eles?"
+  },
+  "249": {
+   "Params[2]": "Difícil dizer. Talvez nem ligue. Você ficou desaparecida por eras e não descobriu nada que merecesse atenção."
+  },
+  "250": {
+   "Params[2]": "...Não foi sua ideia eu me infiltrar como desertora?"
+  },
+  "254": {
+   "Params[2]": "Enquanto eu cuidava de Luna, você entretinha Lithos e seu \"convidado especial\"?"
+  },
+  "255": {
+   "Params[2]": "Na maior parte, só recrutava desertores. Depois nem ele sabia o que fazer com o \"convidado\"."
+  },
+  "261": {
+   "Params[2]": "Aquele agente tem essa tecnologia. Se o Lithos atual morrer, usa uma cópia para trazê-lo de volta..."
+  },
+  "271": {
+   "Params[2]": "O \"eu\" anterior deve ter morrido protegendo vocês."
+  },
+  "301": {
+   "Params[2]": "\"Não desperdice mais tempo aqui.\""
+  },
+  "302": {
+   "Params[2]": "\"Você revelou a possibilidade além da Ascensão e da Transcendência. Sua missão foi cumprida. Não se demore com as cobaias.\""
+  },
+  "306": {
+   "Params[2]": "O senhor disse: \"Lithos pode ficar com ele, se quiser. Temos assuntos mais urgentes no momento.\""
+  }
+ },
+ "moviezx03213ba": {
+  "4": {
+   "Params[2]": "Na aeronave, Lee deixa Babylonia ainda tumultuada à velocidade máxima."
+  },
+  "67": {
+   "Params[2]": "Mas não há tempo para pensar nos \"e se\". Mais leve, a aeronave acelera, começa a sacudir e cai em direção ao chão."
+  },
+  "113": {
+   "Params[2]": "Argh..."
+  },
+  "114": {
+   "Params[2]": "Com a aeronave ainda sacudindo pela explosão, surge uma nova visão, trazendo outra onda de dor excruciante."
+  },
+  "115": {
+   "Params[2]": "É o preço da \"visão\": atormentar a mente, levar a M.I.N.D. à ruptura e remendá-lo pela dor, repetidas vezes."
+  },
+  "122": {
+   "Params[2]": "\"Que idiota imprudente\", pensou na época."
+  },
+  "145": {
+   "Params[2]": "Lee pega o paraquedas preparado após a \"visão\". Chuta a porta e se lança no ar. Logo atrás, uma explosão ensurdecedora desabrocha em chamas."
+  }
+ },
+ "moviezx03213ea": {
+  "144": {
+   "Params[2]": "Por que está aqui? A torre é perigosa demais para você!"
+  },
+  "147": {
+   "Params[1]": "Não importa o perigo adiante, vamos enfrentar tudo lado a lado."
+  },
+  "149": {
+   "Params[2]": "Você..."
+  },
+  "235": {
+   "Params[2]": "O rosto do Comandante revela inexperiência, como alguém recém-formado na F.O.S. Perplexo, Lee observa os arredores."
+  },
+  "247": {
+   "Params[1]": "Então ouvir \"meu Comandante\" de repente..."
+  },
+  "253": {
+   "Params[2]": "Enquanto aquela pessoa tenta se explicar, Lee se vira para o reflexo no vidro."
+  },
+  "255": {
+   "Params[2]": "Comparado ao presente, aquilo era quase \"paz\"."
+  },
+  "257": {
+   "Params[2]": "Avançava sozinho, fechava o coração a Murray e via cada comandante como uma máquina de distribuir missões com título bonito."
+  },
+  "293": {
+   "Params[2]": "Na época, \"sorrir\" era um gesto banal, indigno de ser desejo."
+  },
+  "296": {
+   "Params[2]": "O Comandante não se afastou com sua frieza. Firme, limpou o sangue de suas mãos e apagou os fardos impostos pela Kurono."
+  },
+  "333": {
+   "Params[2]": "A dona daqui me contou uma história sobre \"nove mortes por uma chance\"."
+  },
+  "376": {
+   "Params[2]": "Precisa chegar ao \"ponto de partida\" para ter uma pequena chance de mudança. Mas, neste estado, talvez seja o fim..."
+  },
+  "378": {
+   "Params[2]": "—Mesmo com tantos sacrifícios, está longe do \"ponto de partida\". Sem Farol Mental e vencido pelo cansaço, como seguir?"
+  },
+  "396": {
+   "Params[2]": "Só avançar já exige tudo. Nesse estado, o que fará no \"ponto de partida\"?"
+  },
+  "412": {
+   "Params[2]": "Deve estar se perguntando algo como \"por que está me agradecendo?\""
+  },
+  "416": {
+   "Params[2]": "\"Está tudo bem\", \"são só arranhões\", \"nada demais\"..."
+  },
+  "417": {
+   "Params[2]": "\"Não se preocupe comigo\", \"só quero que você fique em segurança\"... Nunca conta suas dificuldades."
+  },
+  "420": {
+   "Params[2]": "...\"Não seja idiota\". É o que quer dizer, certo?"
+  },
+  "423": {
+   "Params[2]": "Quando eu era pequeno, uma vez perguntei se ele nos deixou para ter uma chance de sobreviver. Se foi por causa da minha doença... se eu era um peso para ele..."
+  },
+  "452": {
+   "Params[2]": "Não importa. Se não desistir, continuarei observando como \"Guardiã do Portal\"."
+  },
+  "459": {
+   "Params[0]": "—À pessoa com Fragmentos de Heterômeros capaz de ler isto,"
+  },
+  "460": {
+   "Params[0]": "Aqui há dados da linguagem do Punishing e de suas propriedades de dimensões superiores."
+  },
+  "461": {
+   "Params[0]": "Se falar essa linguagem, poderá enviar mensagens ao passado e talvez impedir o desastre..."
+  },
+  "463": {
+   "Params[0]": "É meu presente a todos... O presente do \"futuro\"."
+  },
+  "472": {
+   "Params[2]": "A linguagem do Punishing... Mensagem..."
+  }
+ },
+ "moviezx03213bb": {
+  "17": {
+   "Params[2]": "A torre manifesta o contínuo do espaço-tempo. Aqui você encontra \"possibilidades\" além dos limites do seu mundo."
+  },
+  "18": {
+   "Params[2]": "Antes isoladas, essas possibilidades sofrem a influência do vírus e se entrelaçam na \"torre\". Passado e futuro ganham forma conforme sua percepção."
+  },
+  "19": {
+   "Params[2]": "Simplificando, interferir no \"passado\" da torre tem grande chance de afetar sua estrutura."
+  },
+  "73": {
+   "Params[2]": "Argh...!"
+  }
+ },
+ "moviezx03213bc": {
+  "19": {
+   "Params[2]": "Lee pega o paraquedas preparado após a \"visão\". Chuta a porta e se lança no ar. Logo atrás, uma explosão ensurdecedora desabrocha em chamas."
+  },
+  "46": {
+   "Params[2]": "—\"Como fez antes\"... O que significa isso?"
+  },
+  "51": {
+   "Params[2]": "—Quando foi instalado no frame Hyperreal?"
+  }
+ },
+ "moviezx03213ec": {
+  "3": {
+   "Params[2]": "Com o aparelho, as mudanças gravitacionais e espaços anormais ficam visíveis. Até passagens escondidas pela \"torre\" aparecem claramente."
+  },
+  "19": {
+   "Params[2]": "A torre manifesta o contínuo do espaço-tempo. Aqui você encontra \"possibilidades\" além dos limites do seu mundo."
+  }
+ },
+ "moviezx03214bb": {
+  "59": {
+   "Params[2]": "M****, aquilo não era humano!"
+  },
+  "88": {
+   "Params[2]": "Você é esperto. Por isso \"confiei\" que invadiria aquele sistema mesmo nessas condições."
+  },
+  "90": {
+   "Params[2]": "Deixo o resto com você, \"companheiro\"."
+  },
+  "127": {
+   "Params[2]": "\"Não se preocupem, vou ficar bem\", ele quer dizer, mas nem tem fôlego para isso."
+  },
+  "128": {
+   "Params[2]": "(A ligação entre minha M.I.N.D. e o controle do frame está bloqueada?)"
+  },
+  "129": {
+   "Params[2]": "(A infecção caiu. Deveria controlar o frame... Só resta uma possibilidade.)"
+  },
+  "133": {
+   "Params[2]": "Na crise, o mais eficiente é abandonar quem perdeu mobilidade. Se necessário, usá-lo como \"isca\". Uma das \"regras\" não ditas da Kurono."
+  },
+  "140": {
+   "Params[2]": "\"Cada um é uma pena indispensável para a Gray Raven voar contra qualquer força.\""
+  }
+ },
+ "moviezx03214eb": {
+  "26": {
+   "Params[2]": "Você..."
+  },
+  "44": {
+   "Params[2]": "Já chega."
+  },
+  "56": {
+   "Params[2]": "Embora não tenha removido o efeito assim que surgiu, agora destruiu o fragmento de M.I.N.D. de Tifa. Ao menos não será controlado por outra \"Tifa\"."
+  }
+ },
+ "moviezx03214ec": {
+  "8": {
+   "Params[2]": "O interior da \"torre\" muda conforme as ações de Lee. Uma escada em espiral surge, e ele sobe sem hesitar."
+  }
+ },
+ "moviezx03215bb": {
+  "3": {
+   "Params[2]": "Lee não se surpreende ao descobrir que Watanabe também mentiu ao dizer que \"a base ficava perto\"."
+  },
+  "57": {
+   "Params[2]": "Num instante, Lee chuta a arma dele e recolhe a pistola do chão. Observa calmamente o \"companheiro\" se debatendo, com o alarme ao fundo."
+  },
+  "68": {
+   "Params[2]": "Os perseguidores chegaram antes do esperado. Não estão só de enfeite. Bom, \"deixo o resto com você\"."
+  }
+ },
+ "moviezx03215eb": {
+  "13": {
+   "Params[2]": "\"Posso ajudar em algo?\" Murray não consegue fazer a última pergunta."
+  },
+  "42": {
+   "Params[2]": "\"Família é... insubstituível.\""
+  },
+  "44": {
+   "Params[2]": "\"Ligue para seu irmão mesmo quando não precisar de nada.\""
+  },
+  "74": {
+   "Params[2]": "\"Família é... insubstituível.\""
+  },
+  "114": {
+   "Params[2]": "Parece que essas \"mentiras piedosas\" nunca aliviaram Murray. Pelo contrário, parecem tê-los afastado..."
+  },
+  "116": {
+   "Params[2]": "E o que teria sido \"certo\"?"
+  },
+  "122": {
+   "Params[2]": "Pode haver preocupações ao escolher. Mesmo com a intenção de fazer o \"certo\", fatores externos podem distorcê-la..."
+  },
+  "125": {
+   "Params[2]": "Mas todas as minhas escolhas são \"corretas\"?"
+  },
+  "161": {
+   "Params[2]": "Mas exige preparo... Procure \"Um Resumo do Reconhecimento de Inteligência Tática\" e \"O Estudo da Distribuição de Informações\" na biblioteca. Leia quando puder."
+  }
+ },
+ "moviezx03215ec": {
+  "47": {
+   "Params[2]": "Era só mais um \"dia normal\" em Babylonia."
+  },
+  "52": {
+   "Params[2]": "Ah! Seu \"incrível irmão soldado Constructo\"!"
+  },
+  "60": {
+   "Params[2]": "Esse era o \"plano ridículo\" que fez quando jovem e ingênuo."
+  },
+  "72": {
+   "Params[2]": "Examina o mapa das áreas funcionais do Eden e os abrigos, planejando. Qual será o próximo passo?"
+  },
+  "93": {
+   "Params[2]": "\"Fazer o irmão feliz\" não é seu único apoio. A chamada naquela noite e a pequena promessa continuam no coração, iluminando seu caminho."
+  },
+  "119": {
+   "Params[2]": "Murray suspira de alívio e circula o local no mapa do Eden."
+  }
+ },
+ "moviezx03216bb": {
+  "3": {
+   "Params[2]": "Lee já se acostumou à sensação estranha de \"viajar\" pelo contínuo espaço-tempo."
+  }
+ },
+ "moviezx03216eb": {
+  "5": {
+   "Params[2]": "Percebe que é sua M.I.N.D. Um registro de todas as falhas e mortes, a M.I.N.D. de todos os \"Lees\" do passado e futuro que enfrentam possibilidades."
+  },
+  "8": {
+   "Params[2]": "Este lugar existe para bloquear todas as \"suas\" memórias futuras."
+  },
+  "10": {
+   "Params[2]": "Restaram apenas pistas \"casuais\" para guiá-lo."
+  },
+  "13": {
+   "Params[2]": "Sua M.I.N.D. não suportaria tanta informação, mas, com os outros eus, pode usar o poder de processamento de \"si mesmo\" em todos os universos."
+  },
+  "66": {
+   "Params[2]": "Sequências de dados surgem ao redor, formando figuras inteiras ou fragmentadas. Inúmeros \"Lees\" de universos diferentes aparecem e o observam com expressões diversas."
+  },
+  "71": {
+   "Params[2]": "Não se prenda ao passado imutável. Não tente mudar o que aconteceu antes de entrar na \"torre\"."
+  },
+  "80": {
+   "Params[2]": "No fluxo de memórias, capta a mensagem central da \"torre\", vinda do último registro dos \"Lees\" mortos."
+  },
+  "84": {
+   "Params[2]": "Lee observa cada versão de si nessa M.I.N.D. única. Todas cobertas de cicatrizes de lutas contra o tempo."
+  },
+  "98": {
+   "Params[2]": "Então... \"seu propósito é algo que só o Lee da Gray Raven pode cumprir\"."
+  },
+  "120": {
+   "Params[2]": "Outra versão de Lee se aproxima. Ele reconhece o \"Lee\" que o ajudou na torre, a versão mais parecida consigo."
+  },
+  "121": {
+   "Params[2]": "Somos só \"fantasmas\" projetados nesta M.I.N.D. Embora a torre atravesse tempo e espaço, todos seremos apagados pelas \"regras\" no fim."
+  },
+  "122": {
+   "Params[2]": "Porque, no fim, \"eu\" não passei pela filtragem da provação."
+  },
+  "123": {
+   "Params[2]": "Filtragem... Regras? Quem tem o direito de definir essas \"regras\"?"
+  },
+  "133": {
+   "Params[2]": "Antes, suba. Impeça o raio de destruição e inverta as regras da \"torre\". Só assim salvará o que ama."
+  }
+ },
+ "moviezx03217ba": {
+  "6": {
+   "Params[2]": "No ponto mais alto da Torre Hetero, encara o núcleo gigante de brilho perigoso."
+  }
+ },
+ "moviezx03217ea": {
+  "39": {
+   "Params[2]": "Abandonar as armas no meio de inimigos é como suicídio. A diferença é que agora talvez nem pudesse fazê-lo, mesmo querendo."
+  },
+  "52": {
+   "Params[2]": "Comandante! Encontrei o comandante da Mountain Owl... Parece consciente."
+  },
+  "57": {
+   "Params[2]": "Se rompermos os pontos fracos do cerco e retomarmos a base perto da Torre Hetero, teremos a vantagem do terreno conhecido."
+  },
+  "68": {
+   "Params[2]": "Claro... Olá, comandante da Mountain Owl, nosso Comandante..."
+  },
+  "72": {
+   "Params[2]": "Enquanto Lucia prepara a conexão, você vê o suposto comandante da Mountain Owl na tela."
+  },
+  "74": {
+   "Params[1]": "Lucia! Afaste-se! Ele não é o comandante da Mountain Owl!"
+  },
+  "85": {
+   "Params[2]": "Não é o comandante da Mountain Owl, mas outro com o Farol Mental corrompido. Ele forçou uma conexão com os membros da equipe."
+  },
+  "99": {
+   "Params[2]": "O Constructo que lançou o gelo com precisão não é outro senão o capitão da Strike Hawk, Chrome."
+  },
+  "109": {
+   "Params[2]": "O comandante pega a arma de um de seus Constructos e atira às cegas em Lucia. O recuo enorme o derruba após um único disparo."
+  },
+  "121": {
+   "Params[2]": "Quando o falso comandante tenta se levantar e continuar atirando, um dardo tranquilizante de um rifle de precisão perfura silenciosamente sua nuca."
+  }
+ },
+ "moviezx03218ba": {
+  "72": {
+   "Params[2]": "O esforço de todos, os arrependimentos sem solução e a determinação humana o trouxeram ao topo da torre neste frame. Precisa sair e cumprir seu dever original."
+  }
+ },
+ "moviezx03218ea": {
+  "8": {
+   "Params[2]": "Enquanto este frame puder ser reativado, um novo eu subirá as escadas, abrirá a porta e continuará a batalha desconhecida."
+  }
+ },
+ "moviezx03219ba": {
+  "47": {
+   "Params[2]": "Comandante!"
+  },
+  "54": {
+   "Params[2]": "Com a mente mais desperta graças ao remédio, sorri suavemente para Liv e toca a mão dela."
+  },
+  "214": {
+   "Params[2]": "Os membros restantes da Força-Tarefa devem priorizar os feridos e depois recolher os comandantes e Constructos caídos. Não baixem a guarda."
+  },
+  "242": {
+   "Params[2]": "Comandante!"
+  },
+  "244": {
+   "Params[2]": "Comandante!"
+  },
+  "245": {
+   "Params[1]": "Ainda... não morri..."
+  },
+  "250": {
+   "Params[2]": "Quanto tempo passou? Desde quando está no chão? E a Torre Hetero? E a radiação eletromagnética?"
+  },
+  "251": {
+   "Params[2]": "Comandante, a Torre Hetero..."
+  },
+  "255": {
+   "Params[2]": "A Torre Hetero está absorvendo o Vírus Punishing?!"
+  },
+  "267": {
+   "Params[2]": "Mais precisamente, está purificando. A Torre Hetero virou uma enorme combinação de Arma Ômega e Dispositivo Inver e absorve o vírus num certo raio."
+  },
+  "276": {
+   "Params[2]": "Liv e Lucia só relaxam quando você assente. Elas erguem você devagar."
+  },
+  "292": {
+   "Params[1]": "Valeu, Liv."
+  },
+  "303": {
+   "Params[2]": "É sua primeira batalha com o novo frame, e ele já está muito danificado."
+  },
+  "318": {
+   "Params[2]": "Movimentos dos membros e temperatura do frame normais."
+  },
+  "335": {
+   "Params[1]": "Sua M.I.N.D. também não está sobrecarregada."
+  },
+  "370": {
+   "Params[2]": "Se alguém perguntasse o período mais movimentado do Estado-Maior desde a criação de Eden, seria, sem dúvida, o mês após o incidente da Torre Hetero."
+  },
+  "387": {
+   "Params[2]": "Se uma excelente comandante da Força-Tarefa está ajudando aqui, a guerra deve estar a nosso favor."
+  },
+  "419": {
+   "Params[2]": "O incidente da Torre Hetero ajudou a decidir o plano. Estamos no estágio E-14."
+  },
+  "422": {
+   "Params[2]": "Uma Torre Hetero capaz de reduzir a concentração do vírus a zero... O Parlamento não deixará os militares correrem esse risco antes que o Conselho Científico compreenda seu funcionamento."
+  },
+  "433": {
+   "Params[2]": "Humpf. Seu discurso generoso me fez pensar que estava do meu lado, Comandante Nikola."
+  },
+  "448": {
+   "Params[2]": "General."
+  },
+  "450": {
+   "Params[2]": "Na semana passada, a Força-Tarefa começou a formar uma nova equipe. Os membros ainda estão sendo avaliados, mas gostaríamos de uma recomendação para o posto de comandante, senhor."
+  },
+  "451": {
+   "Params[2]": "Querem que eu indique o comandante?"
+  }
+ }
+}
