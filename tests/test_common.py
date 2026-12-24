@@ -182,6 +182,12 @@ class MemoriaTraducao(unittest.TestCase):
         self.assertEqual(m.sugerir('Gain 8% for 2 turn'), ('modelo', 'Ganha 8% por 2 turno'))
         self.assertEqual(m.sugerir('Take 4 of 9'), (None, None))   # a tradução inverte os números
 
+    def test_modelo_nao_troca_digito_de_cor(self):
+        pares = [('Clear <#6AA5E2>[X]</> with <#6AA5E2>5</> stacks', 'Conclua <#6AA5E2>[X]</> com <#6AA5E2>5</> acúmulos')]
+        m = Memoria(pares, variaveis=re.compile(r'(?<![#\w])\d+(?!\w)'), mesma_ordem=True)
+        self.assertEqual(m.sugerir('Clear <#6AA5E2>[X]</> with <#6AA5E2>2</> stacks'),
+                         ('modelo', 'Conclua <#6AA5E2>[X]</> com <#6AA5E2>2</> acúmulos'))
+
     def test_sem_variaveis_nao_usa_modelo(self):
         m = Memoria([('Get 10 coins', 'Ganhe 10 moedas')])
         self.assertEqual(m.sugerir('Get 25 coins'), (None, None))

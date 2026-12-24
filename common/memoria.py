@@ -34,14 +34,14 @@ class Memoria:
             if mesma_ordem and variaveis.findall(pt) != vs:
                 recusados.add(mod)
                 continue
-            pos, ptm, ok = 0, pt, True
-            for k, v in enumerate(vs):
-                p = ptm.find(v, pos)
-                if p < 0:
-                    ok = False
-                    break
-                ptm = ptm[:p] + f'\x01{k}\x01' + ptm[p + len(v):]
-                pos = p + len(f'\x01{k}\x01')
+            # as variáveis do PT são achadas pela mesma regex: uma busca de texto simples acharia o "5" de
+            # "5 vezes" dentro de uma cor ("#6AA5E2"), que a regex do jogo não trata como variável
+            pos, partes, k = 0, [], 0
+            for m in variaveis.finditer(pt):
+                if k < len(vs) and m.group(0) == vs[k]:
+                    partes += [pt[pos:m.start()], f'\x01{k}\x01']
+                    pos, k = m.end(), k + 1
+            ok, ptm = k == len(vs), ''.join(partes) + pt[pos:]
             if ok:
                 votos[mod][ptm] += 1
         self.modelos = {m: c.most_common(1)[0][0] for m, c in votos.items() if m not in recusados}
