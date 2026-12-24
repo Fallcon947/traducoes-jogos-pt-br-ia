@@ -289,15 +289,6 @@
 "nota": "pronto (falante F)"
 },
 {
-"cena": "moviezx02308ba",
-"id": 308,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "Thank you...",
-"pt": "Obrigado...",
-"nota": "Obrigado (falante F)"
-},
-{
 "cena": "moviezx02312ba",
 "id": 228,
 "col": "Params[2]",
@@ -307,40 +298,13 @@
 "nota": "preocupado (falante F)"
 },
 {
-"cena": "moviezx02312ba",
-"id": 264,
-"col": "Params[2]",
-"quem": "Liv",
-"en": "Thank you...",
-"pt": "Obrigado...",
-"nota": "Obrigado (falante F)"
-},
-{
-"cena": "moviezx02313ba",
-"id": 74,
-"col": "Params[2]",
-"quem": "Hippocrates",
-"en": "You got me curious. Tell me more.",
-"pt": "Fiquei curiosa. Conte mais.",
-"nota": "Fiquei curiosa (falante M)"
-},
-{
 "cena": "moviezx02318ba",
-"id": 93,
+"id": 139,
 "col": "Params[2]",
 "quem": "Hippocrates",
-"en": "There's no need to be upset. She was old. It happens. But she mentioned you to me before she left.",
-"pt": "Não fique triste. Ela era idosa. Acontece. Mas falou de você antes de partir.",
-"nota": "era idosa (falante M)"
-},
-{
-"cena": "moviezx02318ba",
-"id": 116,
-"col": "Params[2]",
-"quem": "Hippocrates",
-"en": "I was relieved when I heard you were doing alright in Gray Raven.",
-"pt": "Fiquei aliviada ao saber que estava bem na Gray Raven.",
-"nota": "Fiquei aliviada (falante M)"
+"en": "Let's go. Asimov is almost ready.",
+"pt": "Vamos. Asimov está quase pronto.",
+"nota": "pronto (falante F)"
 },
 {
 "cena": "moviezx02318ba",
@@ -350,33 +314,6 @@
 "en": "You just have to be ready to respond. With the M.I.N.D. needle probe, we can see everything you see.",
 "pt": "Só estar pronta para reagir. Com a sonda da M.I.N.D., veremos tudo que você vir.",
 "nota": "pronta (falante M)"
-},
-{
-"cena": "moviezx02324ea",
-"id": 593,
-"col": "Params[2]",
-"quem": "Hippocrates",
-"en": "Come back in one piece, or I'll cut you up myself.",
-"pt": "Volte inteiro ou eu mesma corto você em pedaços.",
-"nota": "eu mesma (falante M)"
-},
-{
-"cena": "moviezx02327ba",
-"id": 101,
-"col": "Params[2]",
-"quem": "Asimov",
-"en": "Preparing force entry. Ready to enter.",
-"pt": "Preparando entrada forçada. Pronta para entrar.",
-"nota": "Pronta (falante M)"
-},
-{
-"cena": "moviezx02327ba",
-"id": 103,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "Ready.",
-"pt": "Pronto.",
-"nota": "Pronto (falante F)"
 },
 {
 "cena": "moviezx02602ba",
@@ -402,7 +339,7 @@
 "col": "Params[2]",
 "quem": "Murray",
 "en": "I still remember... when Vera stood on the shore with her spear in hand, trying to stop the machines by herself. She turned around, looked at me, and said, \"live.\"",
-"pt": "Ainda lembro... Vera estava na praia, de lança na mão, tentando deter sozinha as máquinas. Virou-se, me olhou e disse: viva.",
+"pt": "Ainda lembro... Vera estava na praia, de lança na mão, tentando deter sozinha as máquinas. Virou-se, me olhou e disse: \"Viva.\"",
 "nota": "sozinha (falante M)"
 },
 {
@@ -431,6 +368,15 @@
 "en": "A disclaimer that says I was forced to help you calibrate your frame, and I am in no way responsible if your frame explodes. The Cosmos Technicians Union cannot hold me accountable if you are killed in the line of duty.",
 "pt": "Um termo dizendo que fui obrigada a ajudar você a calibrar seu frame e não me responsabilizo se ele explodir. A União de Técnicos Cosmos não pode me responsabilizar se você morrer em serviço.",
 "nota": "fui obrigada (falante M)"
+},
+{
+"cena": "moviezx02807ba",
+"id": 73,
+"col": "Params[2]",
+"quem": "Karenina",
+"en": "They have indeed—sorry to disappoint you. The new specialized frame we built with the information we got from you made it in time. Liv tore through the battlefield with a ray of light, saving everyone on the surface...",
+"pt": "Sobreviveram, sim. Desculpe decepcioná-la. O novo frame especializado que fizemos com suas informações ficou pronto a tempo. Liv atravessou o campo de batalha com um raio de luz e salvou todos na superfície...",
+"nota": "pronto (falante F)"
 },
 {
 "cena": "moviezx02811ba",
@@ -469,15 +415,6 @@
 "nota": "Era formado (falante F)"
 },
 {
-"cena": "moviezx03002ba",
-"id": 101,
-"col": "Params[2]",
-"quem": "Vesalius",
-"en": "I look forward to the data these unanticipated phenomena provide.",
-"pt": "Estou ansiosa pelos dados desses fenômenos imprevistos.",
-"nota": "Estou ansiosa (falante M)"
-},
-{
 "cena": "moviezx03008ba",
 "id": 175,
 "col": "Params[2]",
@@ -492,7 +429,7 @@
 "col": "Params[2]",
 "quem": "Nikola",
 "en": "Are you saying that Babylonia alone cannot stop this disaster...?",
-"pt": "Está dizendo que a Babylonia não pode impedir o desastre sozinha...?",
+"pt": "Está dizendo que Babylonia não pode impedir o desastre sozinha...?",
 "nota": "sozinha (falante M)"
 },
 {
@@ -523,24 +460,6 @@
 "nota": "sozinho (falante F)"
 },
 {
-"cena": "moviezx03204ba",
-"id": 196,
-"col": "Params[2]",
-"quem": "Bridget",
-"en": "Thanks. We knew we could always count on Gray Raven.",
-"pt": "Obrigado. Sempre podemos contar com a Gray Raven.",
-"nota": "Obrigado (falante F)"
-},
-{
-"cena": "moviezx03209ba",
-"id": 298,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "I'm ready.",
-"pt": "Estou pronto.",
-"nota": "pronto (falante F)"
-},
-{
 "cena": "moviezx03210ba",
 "id": 153,
 "col": "Params[2]",
@@ -557,15 +476,6 @@
 "en": "One human connecting to this many Constructs alone?",
 "pt": "Uma pessoa sozinha se conectando a tantos Constructos?",
 "nota": "sozinha (falante M)"
-},
-{
-"cena": "moviezx03213ea",
-"id": 423,
-"col": "Params[2]",
-"quem": "Murray",
-"en": "When I was little, I once asked you if he had no choice but to leave us for a chance of surviving. Was it because of my illness... because I was a burden to him...",
-"pt": "Pequeno, perguntei se ele nos abandonou para sobreviver. Se era minha doença... Se eu era um peso...",
-"nota": "era minha (falante M)"
 },
 {
 "cena": "moviezx03214bb",
@@ -1055,15 +965,6 @@
 },
 {
 "cena": "moviezx03601ba",
-"id": 83,
-"col": "Params[2]",
-"quem": "Vesalius",
-"en": "First things first, if I were you, I'd get her used to fighting on her own—and I'd start by getting rid of that \"placenta.\"",
-"pt": "Primeiramente, se eu fosse você, eu a acostumaria a lutar sozinha - e começaria me livrando daquela \"placenta\".",
-"nota": "sozinha (falante M)"
-},
-{
-"cena": "moviezx03601ba",
 "id": 272,
 "col": "Params[2]",
 "quem": "Vera",
@@ -1457,6 +1358,15 @@
 "en": "The clone had no memories whatsoever and died in the emergency room soon after waking up... and that's when we lost yet another source of information.",
 "pt": "O clone não tinha nenhuma lembrança e morreu no pronto-socorro logo após acordar... e foi aí que perdemos mais uma fonte de informação.",
 "nota": "pronto (falante F)"
+},
+{
+"cena": "moviezx03927ba",
+"id": 161,
+"col": "Params[2]",
+"quem": "Hippocrates",
+"en": "Or are you so on edge that you suspect there's a traitor even among the Star of Life?",
+"pt": "Ou você está tão nervoso que suspeita que há um traidor mesmo entre a Estrela da Vida?",
+"nota": "nervoso (falante F)"
 },
 {
 "cena": "moviezx04101ba",
@@ -3269,12 +3179,12 @@
 },
 {
 "cena": "moviezx06112ea",
-"id": 281,
+"id": 304,
 "col": "Params[2]",
 "quem": "Hippocrates",
-"en": "...Forget it. I'm not really blaming you. It was her decision, and once her mind was set, no one could change it anyway.",
-"pt": "Esqueça. Não estou te culpando. Foi decisão dela, e uma vez que ela estava decidida, ninguém poderia mudar de qualquer maneira.",
-"nota": "estava decidida (falante M)"
+"en": "Of course you wouldn't. I'm just worried you'll be the one leading the charge and jump into the Red Tide right beside her. Don't think for a second my earlier lecture was only for her benefit.",
+"pt": "Claro que não. Só estou preocupado que você seja o único a liderar a carga e pular na Maré Vermelha ao lado dela. Não pense que minha palestra anterior foi só para benefício dela.",
+"nota": "estou preocupado (falante F)"
 },
 {
 "cena": "moviezx06114ba",
@@ -13457,6 +13367,15 @@
 },
 {
 "cena": "moviehd01601ba",
+"id": 279,
+"col": "Params[2]",
+"quem": "Hippocrates",
+"en": "Liv is bound to be affected one way or another when she's there in her M.I.N.D. shard.",
+"pt": "Liv é obrigado a ser afetado de uma forma ou de outra quando ela está lá em sua M.I.N.D. pedaço.",
+"nota": "obrigado (falante F)"
+},
+{
+"cena": "moviehd01601ba",
 "id": 361,
 "col": "Params[2]",
 "quem": "Liv",
@@ -15137,6 +15056,15 @@
 "en": "Professor Hippocrates said we would dive into the Snow Globe within my M.I.N.D. together, but I awoke in a palace alone, only able to vaguely sense you somewhere nearby.",
 "pt": "O professor Hippocrates disse que mergulharíamos no Globo de Neve em minha M.I.N.D. juntos, mas acordei sozinho em um palácio, só que vagamente capaz de sentir você em algum lugar próximo.",
 "nota": "sozinho (falante F)"
+},
+{
+"cena": "moviehd05201ba",
+"id": 267,
+"col": "Params[2]",
+"quem": "Hippocrates",
+"en": "Relax, you two. You're always so nervous when you see me. First off, I don't have any bad news. Second, I'm not going to tease you.",
+"pt": "Relaxem, vocês dois. Você fica sempre tão nervoso quando me vê. Primeiro, não tenho más notícias. Segundo, não vou te provocar.",
+"nota": "nervoso (falante F)"
 },
 {
 "cena": "moviehd05203ba",
@@ -18254,6 +18182,15 @@
 },
 {
 "cena": "moviehg12407ba",
+"id": 174,
+"col": "Params[2]",
+"quem": "Hippocrates",
+"en": "Alright. We'll head there and get prepared. Bring Liv and meet us there when you are ready.",
+"pt": "Certo. Vamos lá e nos prepararemos. Traga Liv e nos encontre lá quando estiver pronto.",
+"nota": "pronto (falante F)"
+},
+{
+"cena": "moviehg12407ba",
 "id": 184,
 "col": "Params[2]",
 "quem": "Liv",
@@ -20089,24 +20026,6 @@
 "en": "At the same time, No. 21's beast-like growl can be heard dozens of feet away from them on the other end of the quarantine zone.",
 "pt": "Ao mesmo tempo, o rosnado animalesco da No. 21 é ouvido a dezenas de metros, na outra extremidade da quarentena.",
 "nota": "No. 21 é ouvido (No. 21 F)"
-},
-{
-"cena": "moviezx02324ea",
-"id": 544,
-"col": "Params[2]",
-"quem": "Asimov",
-"en": "Liv's M.I.N.D. has been through the wringer. It's impossible to connect to her right now, let alone treat it through the connection.",
-"pt": "A M.I.N.D. de Liv está devastado. É impossível se conectar a ela agora, quanto mais tratá-la pela conexão.",
-"nota": "Liv está devastado (Liv F)"
-},
-{
-"cena": "moviezx02327ba",
-"id": 70,
-"col": "Params[2]",
-"quem": "Asimov",
-"en": "But Liv's M.I.N.D. is highly infected right now. The Punishing Virus and the data within her are taking shape.",
-"pt": "Mas a M.I.N.D. de Liv está muito infectado. O vírus e os dados dentro dela estão ganhando forma.",
-"nota": "Liv está muito infectado (Liv F)"
 },
 {
 "cena": "moviezx03405ba",
@@ -22730,15 +22649,6 @@
 "nota": "está bloqueado"
 },
 {
-"cena": "moviezx03009ba",
-"id": 239,
-"col": "Params[2]",
-"quem": "Liv",
-"en": "Are you hurt, Commandant?",
-"pt": "Está ferido, Comandante?",
-"nota": "Está ferido"
-},
-{
 "cena": "moviezx03407ea",
 "id": 77,
 "col": "Params[2]",
@@ -23596,30 +23506,30 @@
 "nota": ""
 },
 {
+"cena": "moviezx02323ba",
+"id": 3,
+"col": "Params[2]",
+"quem": "",
+"en": "The time it has taken to change her frame is longer than usual because she is filled with anticipation and uncertainty.",
+"pt": "A troca de frame parece mais demorada que de costume, pois ela está cheia de expectativa e incerteza.",
+"nota": ""
+},
+{
+"cena": "moviezx02324ea",
+"id": 149,
+"col": "Params[2]",
+"quem": "",
+"en": "Is it because the frame possesses the power of an agent, but she cannot control it?",
+"pt": "Será porque o frame possui o poder de uma agente, mas ela não consegue controlá-lo?",
+"nota": ""
+},
+{
 "cena": "moviezx02803ba",
 "id": 68,
 "col": "Params[2]",
 "quem": "Liszt",
 "en": "Is that frame the \"second request\" from the girl? But why would you provide her with the frame we developed as the base model? We spent so much effort to reverse-engineer it from \"her\"...",
-"pt": "Aquele frame é o \"segundo pedido\" da garota? Mas por que lhe dar como modelo básico o frame que desenvolvemos? Tivemos tanto trabalho para recriá-la por engenharia reversa a partir \"dela\"...",
-"nota": ""
-},
-{
-"cena": "moviezx03205ea",
-"id": 70,
-"col": "Params[2]",
-"quem": "Lee",
-"en": "We don't know why my M.I.N.D. overloads, but it only does when I change into that new frame. I'm sure it has to do with the fact that it's a specialized frame and that it has something that the stimulated data doesn't.",
-"pt": "Não sabemos a causa, mas só ocorre no frame novo. Deve haver algo nela que os dados simulados não têm.",
-"nota": ""
-},
-{
-"cena": "moviezx03211ba",
-"id": 216,
-"col": "Params[2]",
-"quem": "Lee",
-"en": "Through unconventional means, I have managed to obtain certain information and switched to this new frame ahead of schedule. However, as Asimov is currently in a coma, I need your authorization to attain full access to it.",
-"pt": "Por meios pouco convencionais, obtive algumas informações e troquei para o novo frame antes do previsto. Mas, como Asimov está em coma, preciso da sua autorização para ter acesso total a ela.",
+"pt": "Aquele frame é o \"segundo pedido\" da garota? Mas por que lhe dar como modelo básico o frame que desenvolvemos? Tivemos tanto trabalho para recriá-lo por engenharia reversa a partir \"dela\"...",
 "nota": ""
 },
 {
@@ -24091,15 +24001,6 @@
 "en": "I knew something was wrong.",
 "pt": "Eu sabia que algo estava errado.",
 "nota": "estava errado"
-},
-{
-"cena": "moviezx03009ba",
-"id": 243,
-"col": "Params[1]",
-"quem": "",
-"en": "I'm not, the Purifying Force...",
-"pt": "Não estou ferido. A Força Purificadora...",
-"nota": "estou ferido"
 },
 {
 "cena": "moviezx03301ba",
@@ -29399,7 +29300,7 @@
 "quem": "",
 "en": "A hazily written \"of course\" can be seen below the slogan. There seems to be something else after these two words, but they have been roughly scrubbed off.",
 "pts": [
-"Abaixo da frase, vê-se um claro escrito de forma apagada. Há algo depois, mas foi raspado grosseiramente.",
+"Abaixo da frase, vê-se um \"claro\" escrito de forma apagada. Há algo depois, mas foi raspado grosseiramente.",
 "Um \"é claro\" mal escrito aparece embaixo do lema. Parece haver mais alguma coisa depois dessas duas palavras, mas foi apagada de forma grosseira."
 ]
 },
@@ -29487,15 +29388,15 @@
 "quem": "",
 "en": "The airship and transport escorting Liv are disappearing into the sky...",
 "pts": [
-"O dirigível e o transporte que escoltam Liv desaparecem no céu...",
-"O dirigível e transporte que escolta Liv estão desaparecendo no céu..."
+"O dirigível e a aeronave que escoltam Liv desaparecem no céu...",
+"O dirigível e o transporte que escoltam Liv desaparecem no céu..."
 ]
 },
 {
 "quem": "Gestalt",
 "en": "What you do will not change this catastrophe.",
 "pts": [
-"O que você faz não mudará essa catástrofe.",
+"O que você vai fazer não mudará esta catástrofe.",
 "Suas ações não mudarão esta catástrofe."
 ]
 },
@@ -29865,14 +29766,6 @@
 "pts": [
 "A estrela cadente que carrega a informação viajará de volta no tempo, indo para o seu destino.",
 "A estrela cadente que carrega as informações viajará de volta no tempo, rumo ao destino."
-]
-},
-{
-"quem": "Lucia",
-"en": "What's the matter?",
-"pts": [
-"O que foi?",
-"O que houve?"
 ]
 },
 {
