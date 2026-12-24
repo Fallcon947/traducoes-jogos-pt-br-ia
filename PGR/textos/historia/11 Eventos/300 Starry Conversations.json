@@ -167,7 +167,7 @@
     "16": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I-I-I—why are you giving me a gift out of nowhere?! What's your agenda?", "Por que está me dando um presente do nada? Qual é o seu plano?"]},
     "17": {"_quem": "", "_tipo": "301", "Params[2]": ["Karenina does not wait for you to answer before she tears the wrapper off loudly as if trying to shift the focus.", "Karenina não espera que você responda antes que ela arranque o invólucro alto como se estivesse tentando mudar o foco."]},
     "19": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["One... two... tickets to the Space Museum?", "Uma... Dois... Bilhetes para o Museu Espacial?"]},
-    "21": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I'm not petty! Since you gave me these, I-I'll go with you... But I'm only going because I'm interested in the Big Bang!", "Não sou mesquinho! Já que me deu isso, vou com você... Mas só vou porque estou interessado no Big Bang!"]}
+    "21": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I'm not petty! Since you gave me these, I-I'll go with you... But I'm only going because I'm interested in the Big Bang!", "Não sou mesquinho! Já que me deu isso, vou com você... Mas só vou porque estou interessada no Big Bang!"]}
   },
   "assets/temp/bytes/client/movie/movies/movieqx00220ba.tab.bytes": {
     "_nome": "Starry Conversations",
@@ -334,7 +334,7 @@
     "15": {"_tipo": "302", "Params[1]": ["Does this standing pole form a rest sign with the jumbled wires above?!", "Este poste de pé forma um sinal de descanso com os fios misturados acima?"]},
     "17": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["\"The night is long that never finds the day.\"", "A noite é longa e nunca encontra o dia."]},
     "18": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Indeed, what we see to be true might not be the truth.", "Na verdade, o que vemos ser verdade pode não ser a verdade."]},
-    "19": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Thank you, Commandant. I'll remember to look at the world from more perspectives.", "Obrigado, Comandante. Vou me lembrar de olhar o mundo de mais perspectivas."]}
+    "19": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Thank you, Commandant. I'll remember to look at the world from more perspectives.", "Obrigada, Comandante. Vou me lembrar de olhar o mundo de mais perspectivas."]}
   },
   "assets/temp/bytes/client/movie/movies/movieqx00219ba.tab.bytes": {
     "_nome": "Starry Conversations",

@@ -378,7 +378,7 @@
     "8": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["(Picks up the fallen parts) The Queen cannot...", "(Recolhe as peças caídas) A Rainha não pode..."]},
     "10": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["(Connects to the royal guard's golden circle) I'm ordering you... to stand up and fight... destroy those who oppose your Queen...", "Estou ordenando... Para se levantar e lutar... Destrua aqueles que se opõem à sua Rainha..."]},
     "12": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["(Her mask cracks) The Queen", "(A máscara dela racha) A Rainha"]},
-    "13": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["Cannot fall...", "(A parte de cima do corpo cai na fenda) Não posso cair..."]},
+    "13": {"_quem": "Nat", "_tipo": "301", "Params[2]": ["Cannot fall...", "Não posso cair..."]},
     "15": {"_quem": "", "_tipo": "301", "Params[2]": ["She tries to stand straight, but multiple parts of her frame begin to fracture...", "Ela tenta ficar reta, mas várias partes do frame começam a fraturar..."]},
     "16": {"_quem": "", "_tipo": "301", "Params[2]": ["Streams of tiny gold dust spill out from those cracks and soon disappear.", "Fluxos de pó de ouro diminuto saem dessas rachaduras e logo desaparecem."]},
     "18": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Nat, stand down. I'll take you to Babylonia for a trial.", "Nat, fique parado. Vou levá-lo para Babylonia para um julgamento."]},

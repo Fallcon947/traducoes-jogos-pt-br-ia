@@ -45,7 +45,7 @@
     "23": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Incoming! Duck!", "Chegando! Abaixe-se!"]},
     "25": {"_quem": "", "_tipo": "301", "Params[2]": ["A massive crane zooms past you and the others. Luckily, you all duck just in time.", "Um guindaste enorme passa por você e os outros. Felizmente, todos se abaixam bem na hora."]},
     "26": {"_quem": "", "_tipo": "301", "Params[2]": ["The Corrupted, however, were not so lucky. The crane knocks them all over.", "Os Corrompidos, no entanto, não tiveram tanta sorte. O guindaste os derruba em todos os lugares."]},
-    "28": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Now!", "(Percebe que Nat está distraída) Agora!"]},
+    "28": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Now!", "Agora!"]},
     "30": {"_quem": "", "_tipo": "301", "Params[2]": ["With the Corrupted all immobilized from the impact, you quickly withdraw from the area. Some of their broken limbs splinter from your hurried sprint.", "Com os Corrompidos todos imobilizados do impacto, você rapidamente se retira da área. Alguns membros quebrados se separaram do seu sprint."]},
     "31": {"_quem": "???", "_tipo": "301", "Params[2]": ["——Foreign objects stabilized: Commencing annihilative purge program——", "Iniciando o programa de expurgação aniquilativa..."]},
     "32": {"_quem": "", "_tipo": "301", "Params[2]": ["The high acidity reagent and pressurized freezing reagent take turns mowing down the already crushed Corrupted, until all that was left was corroded, flash-frozen slag.", "O reagente de alta acidez e o reagente de congelamento pressurizado revezam-se cortando o já esmagado Corrompido, até que tudo o que restava foi corroído, escória congelada."]},

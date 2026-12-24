@@ -11,7 +11,7 @@
     "12": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Here.", "Aqui."]},
     "13": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee hands over a steaming tin cup. The faint smell of pine needles fills your nose.", "Lee mãos sobre uma xícara de lata. O cheiro fraco de agulhas de pinheiro enche seu nariz."]},
     "14": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["It's pine needle tea just brewed by Diana and Sylvia.", "É chá de pinho feito por Diana e Sylvia."]},
-    "15": {"_tipo": "302", "Params[1]": ["Thank you.", "Obrigado."]},
+    "15": {"_tipo": "302", "Params[1]": ["Thank you.", "Agradeço."]},
     "16": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Sylvia... Apparently, she's a technical assistance consultant sent by the Science Council.", "Sylvia... Aparentemente, ela é uma consultora de assistência técnica enviada pelo Conselho Científico."]},
     "17": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["She used to be a negotiator for the Northern Counter-terrorism Department as well.", "Ela era negociadora do Departamento de Contraterrorismo do Norte também."]},
     "18": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Don't know why the council would send a negotiator to work part-time as a technical adviser, but Asimov attests to her technical prowess.", "Não sei por que o conselho mandaria um negociador para trabalhar meio período como consultor técnico, mas Asimov atesta suas proezas técnicas."]},
@@ -409,7 +409,7 @@
   "assets/temp/bytes/client/movie/movies/movierg00418ba.tab.bytes": {
     "_nome": "Wendigo - 18",
     "4": {"_quem": "Diana", "_tipo": "301", "Params[2]": ["Fifty Forest Guards and I have come to provide support.", "Cinquenta guardas florestais e eu viemos para fornecer apoio."]},
-    "6": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Thank you for your efforts, everyone. The mission is simple. Protect the civilians and supplies en route to the ARU's port settlement.", "Obrigado por seus esforços, pessoal. A missão é simples. Proteja os civis e suprimentos a caminho do porto da ARU."]},
+    "6": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Thank you for your efforts, everyone. The mission is simple. Protect the civilians and supplies en route to the ARU's port settlement.", "Obrigada por seus esforços, pessoal. A missão é simples. Proteja os civis e suprimentos a caminho do porto da ARU."]},
     "8": {"_quem": "Diana", "_tipo": "301", "Params[2]": ["Are these refugees joining the ARU...? They don't seem like it.", "Esses refugiados estão entrando na ARU...? Eles não parecem."]},
     "10": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["They are going with us to the new settlement... as comrades.", "Eles vão conosco para o novo acordo... Como camaradas."]},
     "13": {"_quem": "Diana", "_tipo": "301", "Params[2]": ["...I see.", "...Entendo."]},
@@ -429,7 +429,7 @@
     "8": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Well then, you can help scout and bring up the rear. We'll be counting on you.", "Bem, então, você pode ajudar o olheiro e trazer para trás. Contaremos com você."]},
     "10": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Sure.", "Claro."]},
     "12": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I'll keep watch over the health conditions of the civilians.", "Vou ficar de olho nas condições de saúde dos civis."]},
-    "14": {"_quem": "Diana", "_tipo": "301", "Params[2]": ["Thank you, everyone, for your support!", "Obrigado a todos pelo apoio!"]},
+    "14": {"_quem": "Diana", "_tipo": "301", "Params[2]": ["Thank you, everyone, for your support!", "Obrigada a todos pelo apoio!"]},
     "16": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Okay, let's move out.", "Certo, vamos embora."]}
   },
   "assets/temp/bytes/client/movie/movies/movierg00420ba.tab.bytes": {

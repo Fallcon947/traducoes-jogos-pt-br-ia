@@ -103,7 +103,7 @@
     "304": {"_quem": "", "_tipo": "301", "Params[2]": ["Lucia sets her book down and turns to the camera.", "Lucia coloca seu livro para baixo e vira para a câmera."]},
     "305": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Come have some fruit.", "Venha comer uma fruta."]},
     "307": {"_quem": "", "_tipo": "301", "Params[2]": ["The camera moves closer to young Lucia. Someone extends their hand from outside the screen, placing a fruit plate on the desk.", "A câmera se aproxima de Lucia jovens. Alguém estende a mão do lado de fora da tela, colocando uma placa de frutas na mesa."]},
-    "309": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Thanks, Mom.", "Obrigado, mãe."]},
+    "309": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Thanks, Mom.", "Obrigada, mãe."]},
     "310": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Lucia, what are you reading?", "Lucia, o que está lendo?"]},
     "312": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["A storybook. It tells the tale of a great queen from the past. In her kingdom, there lived a group of deities in the heavens.", "Um livro de histórias. Conta a história de uma grande rainha do passado. No seu reino, vivia um grupo de divindades nos céus."]},
     "313": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["When the deities were unhappy, they would bring down torrential rains or summon fierce storms.", "Quando as divindades eram infelizes, eles derrubavam chuvas torrenciais ou invocavam tempestades ferozes."]},

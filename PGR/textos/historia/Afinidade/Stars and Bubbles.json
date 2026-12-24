@@ -138,7 +138,7 @@
     "150": {"_tipo": "302", "Params[1]": ["Of course you can have them.", "Claro que pode ficar com eles."]},
     "153": {"_quem": "", "_tipo": "301", "Params[2]": ["She clips both dolls onto her bag, then holds it up and gives it a little shake in front of you.", "Ela coloca as duas bonecas na bolsa, segura e dá um aperto na sua frente."]},
     "155": {"_quem": "Leia", "_tipo": "301", "Params[2]": ["I love it.", "Eu adorei."]},
-    "156": {"_quem": "Leia", "_tipo": "301", "Params[2]": ["Thank you! Tonight's celebratory dinner is on me!", "Obrigado! O jantar de hoje é por minha conta!"]},
+    "156": {"_quem": "Leia", "_tipo": "301", "Params[2]": ["Thank you! Tonight's celebratory dinner is on me!", "Obrigada! O jantar de hoje é por minha conta!"]},
     "157": {"_tipo": "302", "Params[1]": ["So, what are we having?", "Então, o que vamos comer?"]},
     "159": {"_quem": "Leia", "_tipo": "301", "Params[2]": ["I haven't decided yet.", "Ainda não decidi."]},
     "160": {"_tipo": "302", "Params[1]": ["It's still early. Let's head home and cook.", "Ainda é cedo. Vamos para casa cozinhar."]},

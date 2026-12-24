@@ -140,7 +140,7 @@
     "8": {"_tipo": "302", "Params[1]": ["That's not necessary, Liv.", "Não é necessário, Liv."]},
     "9": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I suppose... the WGAA members must have cleared the hazardous material out of this place beforehand.", "Eu suponho... Os membros da WGAA devem ter tirado o material perigoso deste lugar antes."]},
     "11": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["But there's nothing wrong with being cautious. After all... we've been through a lot of dangerous situations while we were on vacations in the past.", "Mas não há nada de errado em ser cauteloso. Afinal... Passamos por muitas situações perigosas enquanto estávamos de férias no passado."]},
-    "13": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I'm ready, Commandant. Let's go.", "Estou pronto, Comandante. Vamos."]},
+    "13": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I'm ready, Commandant. Let's go.", "Estou pronta, Comandante. Vamos."]},
     "14": {"_tipo": "302", "Params[1]": ["Let's go.", "Vamos."]},
     "15": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Right!", "Certo!"]}
   },
@@ -168,7 +168,7 @@
     "30": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Will you look around with me?", "Pode olhar ao meu redor?"]},
     "31": {"_quem": "", "_tipo": "301", "Params[2]": ["Liv looks shy, having made a request for once.", "Liv parece tímido, tendo feito um pedido por uma vez."]},
     "32": {"_tipo": "302", "Params[1]": ["Let's go.", "Vamos."]},
-    "34": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Thanks, Commandant. I was hoping to check out the beach there first...", "Obrigado, Comandante. Esperava ver a praia primeiro..."]}
+    "34": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Thanks, Commandant. I was hoping to check out the beach there first...", "Obrigada, Comandante. Esperava ver a praia primeiro..."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd01907ba.tab.bytes": {
     "_nome": "Skylark Nightsong",
@@ -188,7 +188,7 @@
     "6": {"_tipo": "302", "Params[1]": ["It's said that these places were for people to hang out together in spring back in the Golden Age.", "Dizem que esses lugares eram para as pessoas ficarem juntas na primavera, na volta de Era de Ouro."]},
     "7": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Spring? I should have put on a more fitting coating, then.", "Primavera? Eu deveria ter colocado um revestimento mais adequado, então."]},
     "8": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Mine doesn't feel suitable for a place like this.", "O meu não é adequado para um lugar como este."]},
-    "10": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Regardless, thank you for choosing me to enter the maze with you, Commandant.", "De qualquer forma, obrigado por me escolher para entrar no labirinto com você, Comandante."]},
+    "10": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Regardless, thank you for choosing me to enter the maze with you, Commandant.", "De qualquer forma, obrigada por me escolher para entrar no labirinto com você, Comandante."]},
     "11": {"_tipo": "302", "Params[1]": ["You don't have to be so polite here.", "Não precisa ser tão educado aqui."]},
     "13": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Does this place call for... a little more intimacy?", "Esse lugar precisa de... Um pouco mais de intimidade?"]},
     "15": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["I don't know what to call you except for \"Commandant\", though.", "Não sei como chamá-lo, exceto por Comandante."]},
@@ -231,7 +231,7 @@
     "_nome": "Skylark Nightsong",
     "4": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Phew! Nanami won!", "Ufa! Nanami ganhou!"]},
     "5": {"_quem": "", "_tipo": "301", "Params[2]": ["Nanami dashes onto the stage ahead of you and turns to look at you smugly.", "Nanami de cordões no palco à sua frente e vira-se para olhar para você presunçosamente."]},
-    "7": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["I'm still quick on my feet even if Power couldn't enter the maze!", "Ainda sou rápido, mesmo que Power não pudesse entrar no labirinto!"]},
+    "7": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["I'm still quick on my feet even if Power couldn't enter the maze!", "Ainda sou rápida, mesmo que Power não pudesse entrar no labirinto!"]},
     "9": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["I'm so happy... What an unexpectedly fun experience humans created!", "Estou tão feliz... Que experiência inesperadamente divertida os humanos criaram!"]},
     "11": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Nanami loves humans so much! And you're my favorite human, obviously, Commandant!", "Nanami ama tanto os humanos! E você é meu humano favorito, obviamente, Comandante!"]},
     "12": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Nanami would love to go through this maze once more... no—many times more with you!", "Nanami adorariam passar por este labirinto mais uma vez... Não, muitas vezes mais com você!"]},
@@ -377,7 +377,7 @@
     "7": {"_tipo": "302", "Params[1]": ["You're not.", "Você não é."]},
     "9": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["You're the only one who thinks that.", "Você é o único que pensa isso."]},
     "10": {"_tipo": "302", "Params[1]": ["You don't like it here, Watanabe?", "Você não gosta daqui, Watanabe?"]},
-    "11": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["My preference has nothing to do with it. I'm just not used to being in a place like this.", "Minha preferência não tem nada a ver com isso. Só não estou acostumada a estar em um lugar como este."]},
+    "11": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["My preference has nothing to do with it. I'm just not used to being in a place like this.", "Minha preferência não tem nada a ver com isso. Só não estou acostumado a estar em um lugar como este."]},
     "12": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe moves his wrists, seemingly at ease finally.", "Watanabe movem seus pulsos, aparentemente à vontade finalmente."]},
     "13": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Now that I think about it, the Oasis hasn't celebrated a season like this in a long time.", "Agora que penso nisso, o Oasis não celebra uma temporada como esta há muito tempo."]},
     "14": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["It's time to take a break with the kids.", "É hora de dar um tempo com as crianças."]},
@@ -416,7 +416,7 @@
     "20": {"_tipo": "302", "Params[1]": ["It's rare to see you staying in a place like this, Alpha.", "É raro vê-lo hospedado em um lugar como este, Alpha."]},
     "21": {"_quem": "", "_tipo": "301", "Params[2]": ["Alpha seems to belong to the battlefield. She is always in a fight or on her way to one when you see her.", "Alpha parece pertencer ao campo de batalha. Ela está sempre em uma briga ou a caminho de uma quando você vê-la."]},
     "22": {"_quem": "", "_tipo": "301", "Params[2]": ["Thrusting her into such a gentle environment seems to soften her expression a little.", "Empurrá-la para um ambiente tão gentil parece suavizar um pouco sua expressão."]},
-    "23": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["I'm just not interested in places like this.", "Não estou interessado em lugares como este."]},
+    "23": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["I'm just not interested in places like this.", "Não estou interessada em lugares como este."]},
     "24": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["I told you I'd probably never come here if it weren't for your invitation.", "Eu disse que provavelmente nunca viria aqui se não fosse pelo seu convite."]},
     "25": {"_quem": "", "_tipo": "301", "Params[2]": ["Alpha looks quite disdained by this delicate maze.", "Alpha parece bastante desprezado por este labirinto delicado."]},
     "27": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["But that's enough for this \"experience.\"", "Mas isso é o suficiente para essa \"experiência\"."]},
@@ -425,7 +425,7 @@
     "30": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["I'll take you away from this boring place to see a broader horizon.", "Vou te levar para longe deste lugar chato para ver um horizonte mais amplo."]},
     "31": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["We'll break all the shackles, become stronger, and dictate the rules of this world.", "Quebraremos todas as algemas, nos tornaremos mais fortes, e ditaremos as regras deste mundo."]},
     "32": {"_tipo": "302", "Params[1]": ["That sounds quite far away.", "Isso parece muito longe."]},
-    "33": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["But I look forward to its arrival.", "Mas eu estou ansioso para sua chegada."]},
+    "33": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["But I look forward to its arrival.", "Mas eu estou ansiosa para sua chegada."]},
     "34": {"_tipo": "302", "Params[1]": ["Same.", "Idem."]},
     "35": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["Are you rejecting me?", "Está me rejeitando?"]},
     "36": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["Wise choice. You surely know which part of you I admire.", "Sábia escolha. Você certamente sabe qual parte de você eu admiro."]},
@@ -540,7 +540,7 @@
     "6": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Ah? Since when did the top commandant of Babylonia become interested in such a place?", "Ah? Desde quando o comandante de Babylonia se interessou por tal lugar?"]},
     "7": {"_tipo": "302", "Params[1]": ["It's just entertainment while we're on vacation.", "É só entretenimento enquanto estamos de férias."]},
     "9": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Entertainment while we're on vacation?", "Entretenimento enquanto estamos de férias?"]},
-    "10": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Fine. I'm a little bored anyway...", "Tudo bem. Estou um pouco entediado de qualquer maneira..."]},
+    "10": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Fine. I'm a little bored anyway...", "Tudo bem. Estou um pouco entediada de qualquer maneira..."]},
     "12": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Given how sincere your invitation is, I'll go take a look with you.", "Dado o quanto seu convite é sincero, vou dar uma olhada com você."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd01926ba.tab.bytes": {
@@ -773,10 +773,10 @@
     "4": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["You want to invite me to explore that maze together?", "Quer me convidar para explorar o labirinto juntos?"]},
     "5": {"_tipo": "302", "Params[1]": ["(Briefly explain the maze)", "(Briefly explica o labirinto)"]},
     "6": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["A spring maze... Looking Glass Vows, where the skylarks sing all night?", "Um labirinto de primavera... Olhando votos de vidro, onde os skylarks cantam a noite toda?"]},
-    "8": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["It sounds... romantic. I'm interested... Do we need to prepare anything else?", "Parece... Romântico. Estou interessado... Precisamos preparar mais alguma coisa?"]},
+    "8": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["It sounds... romantic. I'm interested... Do we need to prepare anything else?", "Parece... Romântico. Estou interessada... Precisamos preparar mais alguma coisa?"]},
     "9": {"_tipo": "302", "Params[1]": ["There's no need.", "Não há necessidade."]},
     "10": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Let's go, then.", "Vamos, então."]},
-    "11": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["I look forward to this \"journey\" with you.", "Estou ansioso para esta \"viagem\" com você."]}
+    "11": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["I look forward to this \"journey\" with you.", "Estou ansiosa para esta \"viagem\" com você."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd01940ba.tab.bytes": {
     "_nome": "Skylark Nightsong",

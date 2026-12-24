@@ -97,7 +97,7 @@
     "191": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["...Oh, you.", "...Ah, você."]},
     "193": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Don't push your luck!", "Não abuse da sorte!"]},
     "195": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["You really should be more careful in this heat, Commandant. Vennquis' summers are no joke.", "Você deveria ter mais cuidado com esse calor, Comandante. Os verões de Vennquis não são brincadeira."]},
-    "197": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Thank you... Commandant.", "Obrigado... Comandante."]},
+    "197": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Thank you... Commandant.", "Obrigada... Comandante."]},
     "198": {"_tipo": "302", "Params[1]": ["I've gotta say, Liv, I'm surprised you agreed to wear this coating.", "Tenho que dizer, Liv, estou surpreso que você concordou em usar este revestimento."]},
     "200": {"_quem": "", "_tipo": "301", "Params[2]": ["...Especially since that professor's requests can be quite demanding sometimes.", "Especialmente porque os pedidos do professor podem ser bastante exigentes às vezes."]},
     "202": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I was on the fence about it for a while because the professor left a note...", "Fiquei um tempo indeciso porque o professor deixou um bilhete..."]},

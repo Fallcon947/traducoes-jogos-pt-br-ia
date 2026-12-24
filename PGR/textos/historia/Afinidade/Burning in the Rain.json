@@ -57,7 +57,7 @@
     "157": {"_quem": "", "_tipo": "301", "Params[2]": ["Luke nods firmly and grabs Bernie's arm as he tries to rush outside.", "Luke acena com firmeza e agarra o braço de Bernie enquanto tenta correr para fora."]},
     "158": {"_quem": "Luke", "_tipo": "301", "Params[1]": ["Luke", "Luke"], "Params[2]": ["Don't be foolish... Trust 【kuroname】.", "Não seja tolo... Confie em 【kuroname】."]},
     "159": {"_quem": "Luke", "_tipo": "301", "Params[1]": ["Luke", "Luke"], "Params[2]": ["Everyone, calm down! Follow 【kuroname】's instructions... We'll get through this crisis!", "Todos, acalmem-se! Siga as instruções de 【kuroname】... Vamos superar essa crise!"]},
-    "160": {"_tipo": "302", "Params[1]": ["Luke, and Bernie too—thank you for keeping everyone in order.", "Luke e Bernie também. Obrigado por manter todos em ordem."]},
+    "160": {"_tipo": "302", "Params[1]": ["Luke, and Bernie too—thank you for keeping everyone in order.", "Luke e Bernie também. Agradeço por manter todos em ordem."]},
     "163": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["【kuroname】... We don't have much time. It's our turn now.", "【kuroname】... Não temos muito tempo. É a nossa vez agora."]},
     "164": {"_tipo": "302", "Params[1]": ["We need to restart the energy control center and take over the garden's systems.", "Precisamos reiniciar o centro de controle de energia e tomar os sistemas do jardim."]},
     "166": {"_quem": "Luke", "_tipo": "301", "Params[1]": ["Luke", "Luke"], "Params[2]": ["【kuroname】, Kamui, please be careful out there.", "【kuroname】, Kamui, por favor, tenha cuidado lá fora."]},

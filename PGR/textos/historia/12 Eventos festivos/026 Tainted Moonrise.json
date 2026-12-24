@@ -664,7 +664,7 @@
     "32": {"_tipo": "302", "Params[1]": ["I need some more time to get better, but don't worry.", "Preciso de mais tempo para melhorar, mas não se preocupe."]},
     "33": {"_tipo": "302", "Params[1]": ["And Luna? How are your wounds?", "E Luna? Como estão as suas feridas?"]},
     "39": {"_quem": "", "_tipo": "301", "Params[2]": ["At the end of the \"mortal world\", you were both burned by the karmic flames—you have been in the Republic for a while, but you are still the slowest to recover.", "No final do \"mundo mortal\", vocês foram queimados pelas chamas cármicas. Vocês estiveram na República por um tempo, mas ainda são os mais lentos para se recuperar."]},
-    "45": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["I'm completely healed.", "Estou completamente curado."]},
+    "45": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["I'm completely healed.", "Estou completamente curada."]},
     "46": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["Maybe it's because demons get their power from darkness.", "Talvez seja porque demônios obtêm seu poder da escuridão."]},
     "47": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["Don't push yourself before you're ready. I'll take the lead this time.", "Não se pressione antes de estar pronto. Eu assumo a liderança desta vez."]},
     "51": {"_tipo": "307", "Params[0]": ["This time, it's my turn to protect you.", "Desta vez, é a minha vez de te proteger."]},

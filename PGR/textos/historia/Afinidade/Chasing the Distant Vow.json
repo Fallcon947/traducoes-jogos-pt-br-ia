@@ -202,7 +202,7 @@
     "584": {"_quem": "", "_tipo": "301", "Params[2]": ["She rolls her eyes at you.", "Ela revira os olhos para você."]},
     "586": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["...That was way too reckless.", "Isso foi muito imprudente."]},
     "588": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["But you've heard enough from me. In any case...", "Mas já ouviu o suficiente de mim. De qualquer forma..."]},
-    "590": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Thank you, Commandant.", "Obrigado, Comandante."]},
+    "590": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Thank you, Commandant.", "Obrigada, Comandante."]},
     "592": {"_quem": "", "_tipo": "301", "Params[2]": ["She turns around and brings out a bouquet of white flowers, the source of the lingering fragrance in the air.", "Ela se vira e traz um buquê de flores brancas, a fonte da fragrância persistente no ar."]},
     "593": {"_quem": "", "_tipo": "301", "Params[2]": ["Pure, heartfelt wishes once buried deep in the frozen earth of her dreams now bloom into flowers in reality's gentle warmth.", "Desejos puros e sinceros, enterrados na terra congelada de seus sonhos, florescem agora em flores no calor suave da realidade."]},
     "595": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["I will always cherish this dream with all my heart...", "Sempre vou apreciar este sonho com todo o meu coração..."]},
