@@ -61,7 +61,7 @@
     "16": {"_quem": "Program Ghost", "_tipo": "301", "Params[2]": ["...Error discovered for Program Code 90943.", "...Erro detectado no Código de Programa 90943."]},
     "21": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Yes, you've been fixed.", "Sim, você foi consertado."]},
     "24": {"_quem": "Program Ghost", "_tipo": "301", "Params[2]": ["Information received... Verification completed. Program Code 90943 is now returning to work routine.", "Informação recebida... Verificação concluída. Código de Programa 90943 retornando à rotina de trabalho."]},
-    "29": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It didn't say \"thank you\"...", "Ele não disse \"obrigado\"..."]},
+    "29": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It didn't say \"thank you\"...", "Ele não disse \"obrigada\"..."]},
     "30": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["It's a Program Ghost after all. You can't expect it to behave in the same way as an AI.", "É um Fantasma de Programa, afinal. Não dá para esperar que se comporte como uma IA."]},
     "31": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["We did help it, and that's enough.", "Nós o ajudamos, e isso basta."]}
   },

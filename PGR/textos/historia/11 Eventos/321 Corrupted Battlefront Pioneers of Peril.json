@@ -30,7 +30,7 @@
     "70": {"_quem": "", "_tipo": "301", "Params[2]": ["Did Liv make it to this side...? What happened after you regrouped...? Where is everyone now...?", "Liv chegaram a este lado...? O que aconteceu depois que você se reagrupou...? Onde estão todos agora?"]},
     "71": {"_quem": "", "_tipo": "301", "Params[2]": ["Questions pile up in your mind, but your memories provide no answers.", "Perguntas se acumulam em sua mente, mas suas memórias não dão respostas."]},
     "72": {"_quem": "", "_tipo": "301", "Params[2]": ["Taking a deep breath, you clear your jumbled thoughts and assess your current situation. Your next move should be—", "Respirando fundo, você limpa seus pensamentos confusos e avalia sua situação atual. Seu próximo passo deve ser..."]},
-    "74": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Commandant!", "(Puxa você para dentro da aeronave) Comandante!"]},
+    "74": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Commandant!", "Comandante!"]},
     "76": {"_quem": "", "_tipo": "301", "Params[2]": ["A voice calls out from a distance, interrupting your train of thought—it is Lee!", "Uma voz grita de longe, interrompendo seu trem de pensamento, é Lee!"]},
     "83": {"_quem": "", "_tipo": "301", "Params[2]": ["Following the source of the sound, you spot a familiar figure rushing toward you through the billowing sand.", "Seguindo a fonte do som, você vê uma figura familiar correndo em sua direção através da areia."]},
     "84": {"_tipo": "302", "Params[1]": ["Lee!", "Lee!"], "Params[3]": ["I'm over here!", "Estou aqui!"], "Params[5]": ["(Move toward Lee)", "(Mova-se para Lee)"]},
@@ -181,7 +181,7 @@
     "71": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["However, I still need to verify some key details before I can confirm which type of interference is at work.", "No entanto, ainda preciso verificar alguns detalhes antes de confirmar qual tipo de interferência está funcionando."]},
     "72": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["If possible, I hope I can ask you and Gray Raven to lend me a hand, Commandant.", "Se possível, espero poder pedir-lhe e Gray Raven para me ajudar, Comandante."]},
     "73": {"_tipo": "302", "Params[1]": ["Sure you can.", "Claro que pode."]},
-    "75": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["Thank you.", "Obrigado."]},
+    "75": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["Thank you.", "Obrigada."]},
     "76": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["Now, we'll need to collect some crucial data in this area.", "Agora, vamos precisar coletar alguns dados cruciais nesta área."]},
     "77": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["We might come into contact with enemies within the illusion during so. I'll be counting on you all when that happens.", "Podemos entrar em contato com inimigos dentro da ilusão durante isso. Contarei com todos vocês quando isso acontecer."]}
   },

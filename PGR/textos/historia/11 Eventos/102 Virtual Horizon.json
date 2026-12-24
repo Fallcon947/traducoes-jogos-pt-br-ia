@@ -330,7 +330,7 @@
     "53": {"_quem": "Ann", "_tipo": "301", "Params[1]": ["Ann", "Ann"], "Params[2]": ["You all... chose me?", "Vocês todos... - Me escolheu?"]},
     "54": {"_tipo": "302", "Params[1]": ["This is \"the other way.\"", "Este é \"o outro caminho\"."]},
     "55": {"_quem": "", "_tipo": "301", "Params[2]": ["Although the Constructs remain robotic as ever, they closely guard Ann.", "Embora os Constructos permaneçam robóticos como sempre, eles vigiam Ann de perto."]},
-    "56": {"_quem": "Ann", "_tipo": "301", "Params[1]": ["Ann", "Ann"], "Params[2]": ["I see... Thank you, everyone... Now, just one last mission remains!", "Entendo... Obrigado a todos... Agora, só resta uma última missão!"]},
+    "56": {"_quem": "Ann", "_tipo": "301", "Params[1]": ["Ann", "Ann"], "Params[2]": ["I see... Thank you, everyone... Now, just one last mission remains!", "Entendo... Obrigada a todos... Agora, só resta uma última missão!"]},
     "57": {"_quem": "Ann", "_tipo": "301", "Params[1]": ["Ann", "Ann"], "Params[2]": ["And that is to get you safely out of here!", "E isso é para tirá-lo daqui em segurança!"]}
   },
   "assets/temp/bytes/client/movie/movies/moviezz00115ba.tab.bytes": {

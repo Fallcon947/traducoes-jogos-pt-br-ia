@@ -93,7 +93,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-129 termos (129 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+130 termos (129 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -181,6 +181,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Clean Zone | Zona Limpa |  |  | — | zona limpa |
 | Conservation Area | Área de Conservação |  |  | — | — |
 | Dead Zone | Zona Morta |  |  | — | zona limpa |
+| Hetero Zone* | Zona Hetero | fem. | floresta globular do capítulo 24 | — | Heterozona |
 | Hetero-Tower | Torre Hetero |  |  | — | — |
 | Hetero-Zone | Zona Hetero |  |  | — | — |
 | Inver-Hetero Tower | Torre Inver-Hetero |  |  | — | — |

@@ -25,7 +25,7 @@
   },
   "prefab:resource/matrix/2777fdfd5ee8feb8.uab": {
     "_nome": "assets/product/ui/componentprefab/sign/signcard.prefab",
-    "-9118782581333809920": {"_antes": {"m_Text": ["Claim <color=#ed691a>100</color> BC", "Resgatar <color=#ed691a>100</color> BC"]}, "m_Text": ["领 取 <color=#ed691a>100</color> 黑 卡", "R E S G A T A R   <color=#ed691a>100</color>   C A R T Õ E S   P R E T O S"]},
+    "-9118782581333809920": {"_antes": {"m_Text": ["Claim <color=#ed691a>100</color> BC", "Resgatar <color=#ed691a>100</color> BC"]}, "m_Text": ["领 取 <color=#ed691a>100</color> 黑 卡", "R E S G A T A R   <color=#ed691a>100</color>   C A R T Õ E S   N E G R O S"]},
     "-8995551804294886601": {"_antes": {"m_Text": ["Purchase <color=#ed691a>30</color> RC", "Comprar <color=#ed691a>30</color> RC"]}, "m_Text": ["<color=#ed691a>30</color>虹卡    前往购买", "<color=#ed691a>30</color> Cartões Arco-Íris    Ir comprar"]},
     "-8898699088760071941": {"_antes": {"m_Text": ["Missed sign-ins this month:", "Logins perdidos neste mês:"]}, "m_Text": ["本月漏卡次数：", "Dias perdidos neste mês:"]},
     "-8778503932295559690": {"_antes": {"m_Text": ["Monthly Pass Details", "Detalhes do Passe Mensal"]}, "m_Text": ["月卡说明", "Sobre o Cartão Mensal"]},
@@ -40,7 +40,7 @@
     "4045450665047492034": {"_antes": {"m_Text": ["Expires in 30 days", "Expira em 30 dias"]}, "m_Text": ["30天后过期", "Expira em 30 dias"]},
     "4562738383494513281": {"_antes": {"m_Text": ["Makeup Card", "Cartão de Reposição"]}, "m_Text": ["补卡", "Recuperar"]},
     "7002854648476098530": {"_antes": {"m_Text": ["Purchase <color=#ed691a>30</color> RC", "Comprar <color=#ed691a>30</color> RC"]}, "m_Text": ["<color=#ed691a>30</color>虹卡    前往购买", "<color=#ed691a>30</color> Cartões Arco-Íris    Ir comprar"]},
-    "7863666833604691702": {"_antes": {"m_Text": ["Claim <color=#ed691a>100</color> BC", "Resgatar <color=#ed691a>100</color> BC"]}, "m_Text": ["领 取 <color=#ed691a>100</color> 黑 卡", "R E S G A T A R   <color=#ed691a>100</color>   C A R T Õ E S   P R E T O S"]},
+    "7863666833604691702": {"_antes": {"m_Text": ["Claim <color=#ed691a>100</color> BC", "Resgatar <color=#ed691a>100</color> BC"]}, "m_Text": ["领 取 <color=#ed691a>100</color> 黑 卡", "R E S G A T A R   <color=#ed691a>100</color>   C A R T Õ E S   N E G R O S"]},
     "7989035701781452404": {"_antes": {"m_Text": ["Makeup Card", "Cartão de Reposição"]}, "m_Text": ["补卡", "Recuperar"]},
     "8752722390231987332": {"_antes": {"m_Text": ["Monthly Pass Days Left: ", "Dias restantes do Passe Mensal: "]}, "m_Text": ["月卡剩余天数：", "Dias restantes do Cartão Mensal:"]}
   },

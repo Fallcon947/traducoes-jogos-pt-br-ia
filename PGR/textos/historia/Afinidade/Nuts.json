@@ -104,7 +104,7 @@
     "283": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["Too many of them. Give me heavier firepower.", "Muitos deles. Dê-me mais poder de fogo."]},
     "293": {"_quem": "", "_tipo": "301", "Params[2]": ["You load grenades into the launcher.", "Você carrega granadas no lançador."]},
     "294": {"_tipo": "302", "Params[1]": ["You got it.", "Você acertou."]},
-    "298": {"_quem": "", "_tipo": "301", "Params[2]": ["THOOM—THOOM—THOOM—", "TOOM-TOOM-TOOM-TOOM-"]},
+    "298": {"_quem": "", "_tipo": "301", "Params[2]": ["THOOM—THOOM—THOOM—", "TOOM-TOOM-TOOM-TOOM—"]},
     "302": {"_quem": "", "_tipo": "301", "Params[2]": ["The grenades fly in a low arc and drop into the center of the mechanoid mass.", "As granadas voam em um arco baixo e caem no centro da massa mecanoide."]},
     "312": {"_quem": "", "_tipo": "301", "Params[2]": ["BOOM—", "LANÇA—"]},
     "315": {"_quem": "", "_tipo": "301", "Params[2]": ["Orange-red fireballs erupt among them.", "Bolas de fogo vermelhas laranjas irromperam entre eles."]},

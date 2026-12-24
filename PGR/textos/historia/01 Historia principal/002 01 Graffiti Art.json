@@ -33,7 +33,7 @@
     "56": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Let's hurry to the nearest meeting point.", "Vamos logo para o ponto de encontro mais próximo."]},
     "60": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["WAIT!", "ESPERE!"]},
     "61": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["30 seconds, Miss Wounded Lucia. There are still 30 seconds before your nano-reinforcement glue stabilizes. Wait.", "Trinta segundos, senhorita Lucia Ferida. Ainda faltam trinta segundos para o adesivo de nanorreforço estabilizar. Espere."]},
-    "63": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Understood...", "(Vê sua expressão) Entendido..."]},
+    "63": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Understood...", "Entendido..."]},
     "68": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["This is the designated meeting point.", "Este é o ponto de encontro designado."]},
     "71": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["But there's a ton of... Construct.. remains... and Corrupted roaming around here...?", "Mas há tantos... restos de Constructos... e Corrompidos vagando por aqui...?"]},
     "75": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["We're too late, the battle here's already over.", "Chegamos tarde demais. A batalha aqui já acabou."]},

@@ -259,7 +259,7 @@
     "24": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["That must be why the Iron Maiden was so difficult to trace. She must have hidden herself underground.", "Deve ser por isso que foi tão difícil rastrear a Donzela de Ferro. Ela deve ter se escondido no subsolo."]},
     "26": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["It's not safe around here. If we don't find an exit before it collapses...", "Este lugar não é seguro. Se não encontrarmos uma saída antes que desabe..."]},
     "28": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Lucia, there's a unique Corrupted signal moving toward us at high speed!", "Lucia, há um sinal incomum de Corrompido vindo em nossa direção em alta velocidade!"]},
-    "30": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Got it...", "(Vê sua expressão) Entendido..."]},
+    "30": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Got it...", "Entendi..."]},
     "31": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Clean this area up and prepare for engagement!", "Limpem a área e preparem-se para o combate!"]}
   },
   "assets/temp/bytes/client/movie/movies/moviezx00211ba.tab.bytes": {
@@ -289,7 +289,7 @@
     "4": {"_quem": "Tifa", "_tipo": "301", "Params[2]": ["AAAAGGHHH!", "AAAARGH!"]},
     "6": {"_quem": "", "_tipo": "301", "Params[2]": ["Tifa concentrated every ounce of the viral power inside her to shoot at her surroundings blindly.", "Tifa concentra toda a energia viral em seu interior e dispara indiscriminadamente ao redor."]},
     "7": {"_quem": "", "_tipo": "301", "Params[2]": ["Lucia, being in a frontal position—", "Lucia está bem à frente..."]},
-    "9": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant!", "(Puxa você para dentro da aeronave) Comandante!"]},
+    "9": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant!", "Comandante!"]},
     "10": {"_tipo": "302", "Params[1]": ["(Find cover)", "(Buscar abrigo)"], "Params[3]": ["(Push Lucia away)", "(Empurrar Lucia para longe)"]},
     "12": {"_quem": "", "_tipo": "301", "Params[2]": ["Crackle—", "Crac..."]},
     "13": {"_quem": "", "_tipo": "301", "Params[2]": ["A dark spike pierced through the ground where Lucia stood.", "Um espinho negro atravessa o chão onde Lucia estava."]},

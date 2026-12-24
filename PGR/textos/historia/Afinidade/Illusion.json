@@ -181,7 +181,7 @@
     "411": {"_tipo": "302", "Params[1]": ["...Mind if I lean on you?", "Importa-se que eu me apoie em você?"]},
     "413": {"_quem": "", "_tipo": "301", "Params[2]": ["You lean against her to rest. Alpha doesn't stop you.", "Você se inclina contra ela para descansar. Alpha não te impede."]},
     "414": {"_tipo": "302", "Params[1]": ["...Welcome back.", "Bem-vindo de volta."], "Params[3]": ["I thought... it'd happen sooner.", "Eu pensei... Aconteceria mais cedo."]},
-    "416": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["…Thank you.", "… Obrigado."]},
+    "416": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["…Thank you.", "… Obrigada."]},
     "418": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["She had some skill. I'll give her that.", "Ela tinha alguma habilidade. Eu admito isso."]},
     "419": {"_quem": "", "_tipo": "301", "Params[2]": ["She falls quiet for a beat, then speaks again, softer than usual.", "Ela se cala por um tempo, então fala de novo, mais suave que o normal."]},
     "421": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["...That was a lot.", "Isso foi muito."]},
@@ -241,7 +241,7 @@
     "711": {"_quem": "", "_tipo": "301", "Params[2]": ["Alpha suddenly realizes the way you're standing matches the illusion she saw before.", "Alpha de repente percebe que a forma como você está de pé combina com a ilusão que ela viu antes."]},
     "716": {"_quem": "", "_tipo": "301", "Params[2]": ["She lets out a soft laugh. An illusion is just an illusion. You may walk different paths, but you still hold the same sword.", "Ela deixa uma risada suave. Uma ilusão é apenas uma ilusão. Você pode andar caminhos diferentes, mas ainda tem a mesma espada."]},
     "723": {"_quem": "", "_tipo": "301", "Params[2]": ["Her voice rides the wind, clear at first, then fading with distance.", "Sua voz cavalga o vento, claro no início, e depois desaparece com distância."]},
-    "724": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["I look forward to what intrigue you'll bring me next...", "Estou ansioso para que me tragam a seguir..."]},
+    "724": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["I look forward to what intrigue you'll bring me next...", "Estou ansiosa para que me tragam a seguir..."]},
     "725": {"_quem": "Alpha", "_tipo": "301", "Params[2]": ["My... prey.", "Minha... presa."]}
   }
 }

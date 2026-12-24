@@ -538,7 +538,7 @@
     "87": {"_quem": "", "_tipo": "301", "Params[2]": ["Worried that she may make another mistake, Bambinata glances at you tentatively.", "Preocupada que ela possa cometer outro erro, Bambinata olhares para você tentativamente."]},
     "88": {"_tipo": "302", "Params[1]": ["It's up to you.", "Depende de você."]},
     "89": {"_quem": "", "_tipo": "301", "Params[2]": ["It was not really an answer, but Bambinata hesitated a little and rejected Nia's invite.", "Não foi uma resposta, mas Bambinata hesitaram um pouco e rejeitaram o convite de Nia."]},
-    "91": {"_quem": "Bambinata", "_tipo": "301", "Params[2]": ["Thank you for your invitation, but Bambinata can't play with you...", "Obrigado pelo convite, mas Bambinata não podem jogar com você..."]},
+    "91": {"_quem": "Bambinata", "_tipo": "301", "Params[2]": ["Thank you for your invitation, but Bambinata can't play with you...", "Obrigada pelo convite, mas Bambinata não podem jogar com você..."]},
     "92": {"_quem": "Nia", "_tipo": "301", "Params[2]": ["I see... Okay.", "Entendo... Certo."]},
     "93": {"_quem": "Nia", "_tipo": "301", "Params[2]": ["But I still want to tell you that you are adorable! We all think you are.", "Mas ainda quero dizer que você é adorável! Todos achamos que você é."]},
     "94": {"_quem": "Bambinata", "_tipo": "301", "Params[2]": ["Adorable?", "Adorável?"]},
@@ -585,7 +585,7 @@
     "148": {"_quem": "Bambinata", "_tipo": "301", "Params[2]": ["Bambinata wonders how it feels to hold them in hand... Bambinata wants to have them.", "Bambinata se pergunta como é mantê-los na mão... Bambinata querem tê-los."]},
     "149": {"_quem": "", "_tipo": "301", "Params[2]": ["A kid, holding a balloon.", "Uma criança, segurando um balão."]},
     "150": {"_quem": "", "_tipo": "301", "Params[2]": ["The aqua-blue balloon is reflected in her eyes, like a dreamy, fragile illusion.", "O balão azul-aqua é refletido em seus olhos, como uma ilusão de sonho, frágil."]},
-    "151": {"_quem": "Bambinata", "_tipo": "301", "Params[2]": ["Thank you... Master...", "Obrigado... Mestre..."]},
+    "151": {"_quem": "Bambinata", "_tipo": "301", "Params[2]": ["Thank you... Master...", "Obrigada... Mestre..."]},
     "152": {"_quem": "", "_tipo": "301", "Params[2]": ["The girl whispers in the softest voice possible, but nobody hears her.", "A garota sussurra com a voz mais suave possível, mas ninguém a ouve."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehg13206ba.tab.bytes": {

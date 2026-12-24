@@ -1,0 +1,826 @@
+{
+ "moviezx02801ba": {
+  "4": {
+   "Params[2]": "Há muito, muito tempo..."
+  },
+  "5": {
+   "Params[2]": "Havia um bando de coelhos felizes. Todos os dias, eles se deliciavam com as cenouras que cresciam na terra. Levavam uma vida alegre e sem preocupações."
+  },
+  "6": {
+   "Params[2]": "Um dia, descobriram que as cenouras banhadas pelo luar ficavam ainda mais doces e saborosas. As engrenagens começaram a girar em suas cabecinhas..."
+  },
+  "7": {
+   "Params[2]": "\"Não seria ótimo comer essas cenouras superdoces o tempo todo?\" \"Então por que não ficamos com a Lua só para nós?\""
+  },
+  "8": {
+   "Params[2]": "\"Mas como?\" \"Segurem ela! Segurem ela!\" \"Peguem uma corda! Vamos puxar a Lua para cá!\""
+  },
+  "9": {
+   "Params[2]": "Loucos para provar as cenouras mais doces do mundo, os coelhos trabalharam juntos, torcendo e trançando as folhas de cenoura até fazer uma corda muito, muito comprida."
+  },
+  "10": {
+   "Params[2]": "\"Força! Força!\" Enfim laçaram a Lua. Unindo todas as suas forças, os coelhos fizeram de tudo para prendê-la no céu."
+  },
+  "11": {
+   "Params[2]": "\"Logo, logo, de barriga cheia!\" \"Logo, logo, de barriga cheia!\" Os coelhos comemoravam e cantavam..."
+  },
+  "12": {
+   "Params[2]": "E eles... conseguiram mesmo o que queriam no final?"
+  },
+  "14": {
+   "Params[2]": "Hmpf... bem..."
+  },
+  "21": {
+   "Params[2]": "Já faz algum tempo que a Gray Raven voltou para Babylonia com os sobreviventes. A médica da Estrela da Vida disse que você dorme desde que Liv voltou ao frame Eclipse, então não faz ideia de quanto tempo passou."
+  },
+  "22": {
+   "Params[2]": "Parece que você sofreu uma infecção grave ao recuperar os fragmentos da M.I.N.D. de Liv. Conseguiu trazê-la de volta, mas perdeu a consciência enquanto ela trocava de frame."
+  },
+  "24": {
+   "Params[2]": "Você sofreu uma concussão gravíssima... Sei que acordou por milagre, mas a verdade é que eu não esperava que acordasse."
+  },
+  "25": {
+   "Params[2]": "A médica da Estrela da Vida faz anotações detalhadas no seu relatório e franze a testa enquanto examina os registros."
+  },
+  "26": {
+   "Params[2]": "Seu Farol Mental ainda está um pouco corrompido, e seu corpo continua coberto de ferimentos antigos. Então você não sai daqui até eu mandar... Se possível, fique na sala de reabilitação em vez de partir em missões."
+  },
+  "27": {
+   "Params[1]": "Está bem.",
+   "Params[3]": "Se for possível..."
+  },
+  "29": {
+   "Params[2]": "E mais... não saia andando por aí por conta própria só porque está se sentindo um pouco melhor. Ouviu bem?"
+  },
+  "32": {
+   "Params[2]": "Você sente uma onda de constrangimento quando a médica sai, lançando um olhar desconfiado. Uma voz familiar fala ao seu lado."
+  },
+  "34": {
+   "Params[2]": "Você ouviu a doutora... Descanse um pouco, Chefe. Se precisar de alguma coisa, é só me pedir."
+  },
+  "35": {
+   "Params[2]": "Simon fecha o livro que estava lendo e se vira para você com um olhar gentil. Ele também está coberto de ferimentos, mas parece bem."
+  },
+  "36": {
+   "Params[1]": "Você parece bem animado hoje, Simon."
+  },
+  "37": {
+   "Params[2]": "É. Devem me dar alta amanhã, depois do exame de hoje... O QG disse que vai designar novos membros para a Dark Aries quando eu estiver pronto."
+  },
+  "38": {
+   "Params[1]": "...Você vai continuar no exército?"
+  },
+  "40": {
+   "Params[2]": "Simon não é tão obstinado quanto outros soldados, e não parece haver motivo para que continue no exército. Depois daquela batalha terrível, ninguém estranharia se ele pedisse para se aposentar mais cedo."
+  },
+  "42": {
+   "Params[2]": "Haha... Acho que alguém como eu, que sempre ficava em último lugar, não é o comandante mais confiável, não é...?"
+  },
+  "43": {
+   "Params[1]": "Não foi isso que eu quis dizer..."
+  },
+  "44": {
+   "Params[2]": "Com um sorriso meio envergonhado, Simon mexe no livro antes de revelar um olhar decidido que você nunca tinha visto."
+  },
+  "46": {
+   "Params[2]": "Este é um livro didático da Academia F.O.S. Nunca cheguei a ler direito na época da escola, o que explica as minhas notas..."
+  },
+  "47": {
+   "Params[2]": "Mas, se eu puder começar a aprender novas táticas e considerar novas perspectivas... talvez salve muito mais vidas no futuro, assim como vocês fizeram, Chefe."
+  },
+  "48": {
+   "Params[1]": "Vai salvar, Simon."
+  },
+  "50": {
+   "Params[2]": "...É. Obrigado."
+  },
+  "51": {
+   "Params[1]": "Ah, você não disse que eu podia pedir se precisasse de algo?"
+  },
+  "52": {
+   "Params[2]": "Claro! Do que você precisa?"
+  },
+  "56": {
+   "Params[2]": "...T-tem certeza de que não tem problema? A doutora mandou você não andar por aí..."
+  },
+  "57": {
+   "Params[2]": "Com o braço em volta do ombro de Simon, você anda por um corredor do centro médico Estrela da Vida, com o corpo inteiro doendo."
+  },
+  "58": {
+   "Params[1]": "Ela disse para eu não andar por aí \"por conta própria\"."
+  },
+  "59": {
+   "Params[2]": "É-é por isso que você é quem manda, Chefe... É óbvio que distorceu as palavras dela, mas mesmo assim me convenceu."
+  },
+  "60": {
+   "Params[2]": "Os frames de Lucia e Lee sofreram danos graves na batalha, e a M.I.N.D. dos dois mostrava sinais de infecção. Mas, depois de reparos e exames, eles já se recuperaram e começaram a partir em missões com outros esquadrões."
+  },
+  "61": {
+   "Params[2]": "Quem mais preocupa você é Liv... Ela mudou para o frame especializado sem um comandante para estabilizar sua M.I.N.D., e agora os danos a deixaram em coma. As propriedades desconhecidas do novo frame dificultam o tratamento."
+  },
+  "68": {
+   "Params[2]": "Parando diante de uma UTI, você olha pela janela de vidro grosso e vê Liv cercada de aparelhos médicos."
+  },
+  "70": {
+   "Params[2]": "Liv... salvou todo mundo naquela hora. Tenho certeza de que ela vai ficar bem."
+  },
+  "72": {
+   "Params[2]": "Se ela não tivesse arriscado a vida, ninguém teria sobrevivido àquele confronto: nem Lucia, nem Lee, nem mesmo a humanidade inteira. Sem falar neste momento de trégua que ela deu a todos vocês."
+  },
+  "73": {
+   "Params[2]": "Mas a garota que salvou o mundo agora dorme aqui, e tudo o que se pode fazer é rezar."
+  },
+  "78": {
+   "Params[2]": "Acho que sentimos a mesma coisa quando você estava em coma, Chefe."
+  },
+  "79": {
+   "Params[2]": "O estado dela não vai melhorar se você ficar ao lado dela sem fazer nada. Quem ainda pode contribuir deve agir."
+  },
+  "81": {
+   "Params[2]": "Certo. Você ainda tem fisioterapia hoje à tarde. Os médicos vão ficar bravos se faltar de novo..."
+  },
+  "82": {
+   "Params[2]": "Simon para de repente, lembrando-se de algo."
+  },
+  "84": {
+   "Params[2]": "A propósito, Chefe, você conhece uma Constructo da Força de Engenharia... chamada \"Karenina\"?"
+  },
+  "98": {
+   "Params[2]": "Desculpe, senhor representante da Corporação de Mineração Norman..."
+  },
+  "99": {
+   "Params[2]": "Leonardo Norman, mas pode me chamar de Norman. Afinal, é o nome que todos conhecem."
+  },
+  "100": {
+   "Params[2]": "Na Era de Ouro, a Corporação de Mineração Norman controlava quase toda a mineração na superfície. Depois que Babylonia se retirou para o espaço, abandonou suas operações na Terra e voltou os olhos para a Lua."
+  },
+  "101": {
+   "Params[2]": "A rica reserva de hélio-3 da Lua é o que abastece Babylonia todos os dias. Serve até de moeda de troca por produtos essenciais com organizações da Terra, como a ACA."
+  },
+  "102": {
+   "Params[2]": "Por outro lado, o amplo conhecimento que a Corporação de Mineração Norman tem da superfície também faz dela uma parceira importante da WGAA."
+  },
+  "104": {
+   "Params[2]": "Conselheiro Norman, esta é uma reunião muito importante... Não precisamos que nos conte uma historinha para dormir."
+  },
+  "105": {
+   "Params[2]": "Ora, está todo mundo tão sério. Só quis descontrair um pouco, não acha?"
+  },
+  "106": {
+   "Params[2]": "Os outros conselheiros suspiram e zombam, sem se importar se Norman consegue ouvi-los. Mas ele não reage. Parece acostumado a esse tipo de resposta."
+  },
+  "107": {
+   "Params[2]": "A Corporação de Mineração Norman nunca se interessou por política. Mesmo assim, por algum motivo, mandou para esta reunião do conselho o filho mais velho da família, famoso por sua excentricidade."
+  },
+  "109": {
+   "Params[2]": "Nikola suspira, enquanto Hassen acena com a cabeça e cruza os braços, intrigado."
+  },
+  "112": {
+   "Params[2]": "E então... no fim, os coelhos conseguiram puxar a Lua?"
+  },
+  "113": {
+   "Params[2]": "Ah. Bem, eles eram coelhos, não eram...? É claro que não conseguiriam uma proeza dessas. Seria ridículo."
+  },
+  "116": {
+   "Params[2]": "Ao contrário da parte em que laçaram a Lua com uma corda..."
+  },
+  "117": {
+   "Params[2]": "Norman ignora a interrupção de Nikola e continua, rindo baixo."
+  },
+  "118": {
+   "Params[2]": "Mas os coelhos só conseguiam pensar naquelas cenouras tão, tão doces, então não largavam a corda. No fim, a Lua os puxou, e eles foram parar na superfície dela, para nunca mais voltar."
+  },
+  "119": {
+   "Params[2]": "E daí? É óbvio que os coelhos não se preocuparam com isso. Achavam mesmo que a Lua era deles! Comemoraram a vitória. Afinal... eram só um bando de coelhos felizes."
+  },
+  "122": {
+   "Params[2]": "Está insinuando que os humanos são esses coelhos burros...?"
+  },
+  "125": {
+   "Params[2]": "Não, não, não. É só um conto de fadas popular na minha terra. E eu também não acho que os coelhos fossem burros."
+  },
+  "126": {
+   "Params[2]": "Norman faz uma reverência elegante, uma etiqueta que destoa de sua roupa extravagante."
+  },
+  "129": {
+   "Params[2]": "Bela história, conselheiro Norman."
+  },
+  "130": {
+   "Params[2]": "Pois é, minhas irmãs sempre dizem que sou um bom contador de histórias."
+  },
+  "133": {
+   "Params[2]": "Hassen sorri com educação, volta-se para o amplo salão do Parlamento e acena com a cabeça. Aos poucos, os conselheiros irritados se calam."
+  },
+  "135": {
+   "Params[2]": "Esta tem sido uma reunião muito intensa, então agradeço, conselheiro Norman, pela breve distração. Mas receio que precisemos voltar ao assunto em pauta... como salvar a humanidade da maior ameaça que já enfrentamos."
+  },
+  "137": {
+   "Params[2]": "A tela holográfica do salão mostra a destruição causada pela mutação global das Heterocriaturas."
+  },
+  "140": {
+   "Params[2]": "Com o novo frame especializado em ação, finalmente temos uma arma capaz de enfrentar os gêmeos e as infecções em larga escala do Vírus Punishing, o que nos rendeu uma vitória difícil..."
+  },
+  "141": {
+   "Params[2]": "Mas o desenvolvimento dos frames especializados continua cheio de problemas. Em especial, a pesquisa sobre como estabilizá-los será a chave para retomarmos a Terra no futuro."
+  },
+  "142": {
+   "Params[2]": "Nikola e Hassen trocam um olhar, e Hassen continua."
+  },
+  "145": {
+   "Params[2]": "Esta catástrofe causou grandes baixas na Força-Tarefa enviada à superfície... Algumas equipes nunca voltaram."
+  },
+  "146": {
+   "Params[2]": "Diante de uma calamidade inesperada, eles escolheram resistir e lutar na linha de frente pela humanidade... Foi isso que nos deu tempo para planejar nossa estratégia agora."
+  },
+  "147": {
+   "Params[2]": "Todos os conselheiros ficam em silêncio. Alguns parecem abalados, provavelmente de luto. Outros parecem apavorados, temendo que a guerra que se aproxima lhes custe tudo o que têm..."
+  },
+  "148": {
+   "Params[2]": "No meio deles, um homem ergue a mão e se levanta."
+  },
+  "151": {
+   "Params[2]": "(Ele é... membro do Tribunal Diplomático. Da Kurono. Um dos homens de Collins.)"
+  },
+  "152": {
+   "Params[2]": "Hassen e Nikola trocam um olhar. Franzindo um pouco a testa, Hassen faz um gesto para o homem."
+  },
+  "155": {
+   "Params[2]": "Conselheiro Liszt, do Tribunal Diplomático. A palavra é sua."
+  },
+  "158": {
+   "Params[2]": "Liszt acena com a cabeça, insere alguns dados no terminal ao lado e os projeta na tela holográfica."
+  },
+  "159": {
+   "Params[2]": "Segundo as informações divulgadas pelos militares, nossa Força-Tarefa, em comparação com os dados de batalhas anteriores, está desgastada muito além do aceitável."
+  },
+  "160": {
+   "Params[2]": "Com a força que tem agora, ouso dizer que ela não consegue nem proteger Babylonia das Heterocriaturas em evolução. Destruí-las em escala significativa e retomar as áreas de conservação não passa de um sonho."
+  },
+  "161": {
+   "Params[2]": "Liszt faz uma pausa. Seu olhar percorre o salão, e ele deixa que um silêncio ensurdecedor tome conta do lugar."
+  },
+  "162": {
+   "Params[2]": "Não pretendo culpar o comando militar nem nossa Força-Tarefa... Mas, mesmo com seu desempenho excepcional, a luta contra o Vírus Punishing continua causando perdas pesadas."
+  },
+  "164": {
+   "Params[2]": "É verdade. As batalhas são muito mais cruéis que esses números. Constructos e comandantes cumpriam seu dever de retomar a Terra quando encontraram um fim trágico, combatendo inimigos além da nossa compreensão."
+  },
+  "165": {
+   "Params[2]": "São guerreiros gloriosos, não são? Filhos da Terra, assim como nós, não são? Têm todo o direito de participar do futuro da humanidade..."
+  },
+  "169": {
+   "Params[2]": "Está sugerindo que desistamos de retomar a Terra? Vai deixar que o sacrifício deles seja em vão?"
+  },
+  "170": {
+   "Params[2]": "Encarando Liszt fixamente, Nikola tem a sensação de que aquele homem deve ter uma carta na manga. Caso contrário, não teria inflamado os conselheiros."
+  },
+  "171": {
+   "Params[2]": "Não me oponho a retomar a Terra. Ela é nosso passado e até nosso futuro! Mas precisamos nos perguntar: não é hora de considerar outro caminho?"
+  },
+  "174": {
+   "Params[2]": "Se pararmos de lutar e deixarmos o Vírus Punishing se espalhar, as pessoas sofrerão, e Babylonia não sairá ilesa. Não há garantia de que Heterocriaturas e Corrompidos totalmente evoluídos não destruam esta arca."
+  },
+  "177": {
+   "Params[2]": "Não se esqueça de que Babylonia foi criada como uma nave de colonização superluminal. É uma nave feita para navegar rumo às estrelas, não uma arca para sobreviver a um dilúvio."
+  },
+  "180": {
+   "Params[2]": "Nikola ri baixo. Se essa é a carta de Liszt, talvez ele seja um pouco ingênuo demais."
+  },
+  "181": {
+   "Params[2]": "Já que não se esqueceu disso, com certeza também se lembra de que, no momento, Babylonia só funciona com combustível comum. O motor de ponto zero projetado para impulsioná-la foi justamente o que deu início a este apocalipse."
+  },
+  "186": {
+   "Params[2]": "A voz sinistra de Liszt vem logo após as palavras de Nikola, como uma naja agarrando a presa."
+  },
+  "189": {
+   "Params[2]": "E se eu disser que o uso da energia de ponto zero já não é um sonho?"
+  },
+  "190": {
+   "Params[2]": "Depois de um breve silêncio, o salão explode em perguntas. Atônitos com as palavras de Liszt, todos os conselheiros querem saber mais sobre o que ele mencionou: a energia de ponto zero."
+  },
+  "193": {
+   "Params[2]": "Liszt troca o conteúdo da tela holográfica pelo Arquivo Ômega, os dados pelos quais os pesquisadores de Atlantis deram a vida."
+  },
+  "194": {
+   "Params[2]": "Este é um arquivo de valor incalculável. Ele nos mostra que, sob condições específicas, um reator de ponto zero em funcionamento pode criar um campo que \"absorve\" o Vírus Punishing."
+  },
+  "197": {
+   "Params[2]": "Foi assim que conseguimos criar o frame especializado com a Arma Ômega que derrotou os gêmeos."
+  },
+  "198": {
+   "Params[2]": "Foi o novo frame especializado que levou os militares a trabalhar com a Kurono."
+  },
+  "201": {
+   "Params[2]": "Exatamente. No entanto... aqueles nobres pesquisadores talvez tenham nos deixado uma descoberta ainda mais importante."
+  },
+  "202": {
+   "Params[2]": "Acenando com a cabeça, Liszt passa para a próxima página da apresentação."
+  },
+  "203": {
+   "Params[2]": "Durante a pesquisa, eles tentaram recriar o processo pelo qual o reator de ponto zero gerou o Vírus Punishing. Documentaram os experimentos na esperança de deixar dados valiosos."
+  },
+  "204": {
+   "Params[2]": "Embora nunca tenham visto o vírus se manifestar, aqueles pesquisadores preservaram o Arquivo Ômega junto com todos os dados do funcionamento do reator de ponto zero."
+  },
+  "205": {
+   "Params[2]": "Hilda também percebe aonde Liszt quer chegar."
+  },
+  "208": {
+   "Params[2]": "O que significa que, de certa forma, eles descobriram como gerar energia de ponto zero sem provocar um surto do Vírus Punishing..."
+  },
+  "209": {
+   "Params[2]": "Isso mesmo. Essa será nossa base para reativar o reator de ponto zero... A última tocha do futuro da humanidade arde neste momento a 363.300 quilômetros da Terra. Bem ali, na Lua."
+  },
+  "211": {
+   "Params[2]": "Os conselheiros prendem a respiração, e quase todos se voltam para a Lua, que parece estar quase ao alcance das mãos."
+  },
+  "212": {
+   "Params[2]": "Durante a construção de Babylonia, seu reator de ponto zero e a fabricação do motor foram transferidos para o laboratório de propulsão na Lua, para testar o desempenho da energia de ponto zero na baixa gravidade do espaço."
+  },
+  "213": {
+   "Params[2]": "Quando se descobriu a ligação entre os reatores de ponto zero e o Vírus Punishing, o reator e a base lunar que o abrigava foram abandonados. Hoje, quem os administra é a mineradora lunar Corporação de Mineração Norman."
+  },
+  "215": {
+   "Params[2]": "(Hmpf... É por isso que o primogênito dos Norman foi convidado para esta reunião?)"
+  },
+  "218": {
+   "Params[2]": "Notando o olhar penetrante de Nikola, Norman, que brincava com o botão do monitor à sua frente, acena e sorri para ele."
+  },
+  "221": {
+   "Params[2]": "Com a generosa ajuda da Corporação de Mineração Norman, pudemos testar nossa teoria, e os testes mostraram resultados extremamente promissores."
+  },
+  "222": {
+   "Params[2]": "A projeção muda mais uma vez e exibe uma lista de dados e a foto de uma luz azul deslumbrante, o efeito óptico característico da geração de energia de ponto zero."
+  },
+  "223": {
+   "Params[2]": "Em nosso teste, ao replicar os dados do reator de Atlantis, o reator lunar funcionou a apenas 45,37% da capacidade teórica."
+  },
+  "224": {
+   "Params[2]": "Mas isso basta para sustentar o funcionamento atual e a futura viagem de Babylonia. O mais importante é que não houve nenhum sinal do Vírus Punishing no local do teste, o que significa..."
+  },
+  "225": {
+   "Params[2]": "Podemos instalar o motor de ponto zero em Babylonia e usar sua energia quase ilimitada para transformá-la de novo em uma nave de colonização, zarpando rumo às estrelas, para longe da Terra."
+  },
+  "226": {
+   "Params[2]": "Isso significa que Babylonia não precisaria mais se preocupar com o planeta infectado pelo Vírus Punishing e seus inúmeros perigos. A humanidade recomeçaria do zero, sem dúvida uma proposta muito tentadora na situação atual."
+  },
+  "229": {
+   "Params[2]": "Hmpf... Só se os seus dados forem confiáveis. Nem mesmo a Corporação de Mineração Norman tem pesquisadores experientes em reatores de ponto zero e naves de colonização. Tenho todo o direito de duvidar da legitimidade deste relatório."
+  },
+  "230": {
+   "Params[2]": "Nikola pode ter falado em pesquisadores da Corporação de Mineração Norman, mas sabe muito bem que quem está na superfície lunar agora devem ser os cientistas da Kurono."
+  },
+  "231": {
+   "Params[2]": "Nossos pesquisadores não estão sozinhos... Só conseguimos retomar este projeto porque recebemos a ajuda de alguém que entende a fundo de Babylonia e da energia de ponto zero. O Comandante Nikola deve conhecer muito bem essa pessoa."
+  },
+  "233": {
+   "Params[2]": "Só agora Nikola se dá conta. Sempre achou que era ele quem usava a Kurono, mas nunca percebeu que a Kurono também o usava."
+  },
+  "235": {
+   "Params[2]": "Isso mesmo. Karenina, da Força de Engenharia, talvez seja quem mais entende do projeto de Babylonia. E, embora o estudo da energia de ponto zero esteja parado há anos, ela continua sendo uma das principais pesquisadoras da área."
+  },
+  "236": {
+   "Params[2]": "Mais importante ainda, Karenina faz parte de Babylonia. Sua posição está acima de qualquer suspeita..."
+  },
+  "237": {
+   "Params[2]": "Bem, acredito que a ideia de retomar a viagem de Babylonia seja convincente o bastante para uma proposta. Não é, Presidente Hassen?"
+  },
+  "240": {
+   "Params[2]": "Hassen acena com a cabeça enquanto olha ao redor do Parlamento."
+  },
+  "241": {
+   "Params[2]": "Vamos dar início à votação da proposta do conselheiro Liszt."
+  },
+  "242": {
+   "Params[2]": "Sem muita discussão, uma maioria esmagadora vota por reativar o reator de ponto zero e deixar para trás as ameaças crescentes da superfície, voltando o olhar da humanidade para as estrelas desconhecidas."
+  },
+  "245": {
+   "Params[2]": "Também votarei a favor... Mas, como chefe do Tribunal de Controle, devo lembrar que, ao tramar esse seu plano secreto, extrapolou suas funções como membro do Tribunal Diplomático. Haverá consequências."
+  },
+  "248": {
+   "Params[2]": "Liszt acena com a cabeça. Seu olhar passa de Hilda para Hassen, sem nenhum sinal de medo."
+  },
+  "249": {
+   "Params[2]": "É claro. Aceito qualquer punição."
+  },
+  "251": {
+   "Params[2]": "98,5% votaram a favor da proposta do conselheiro Liszt, 0% votou contra e 1,5% se absteve. A taxa de aprovação supera o mínimo exigido. A proposta foi aprovada."
+  },
+  "254": {
+   "Params[2]": "Nesse caso, declaro que..."
+  },
+  "256": {
+   "Params[2]": "Nesse momento, o Parlamento recebe de repente um pedido de comunicação de emergência de Celica. Hassen hesita por alguns segundos antes de decidir atender."
+  },
+  "261": {
+   "Params[2]": "Presidente Hassen! Acabamos de receber uma mensagem urgente da base lunar. Pela nossa avaliação inicial, ela exige uma resposta imediata!"
+  },
+  "262": {
+   "Params[2]": "Quem a enviou?"
+  },
+  "264": {
+   "Params[2]": "Franzindo a testa, Hassen olha para Liszt, mas não consegue deduzir nada de seu rosto inexpressivo."
+  },
+  "265": {
+   "Params[2]": "Reproduza."
+  },
+  "274": {
+   "Params[2]": "...infecção... precisa... ameaçar a superfície... então..."
+  },
+  "279": {
+   "Params[2]": "...Preciso destruir... o motor de ponto zero... agora mesmo!"
+  }
+ },
+ "moviezx02802ba": {
+  "7": {
+   "Params[2]": "Vista de Babylonia, a ameaça das Heterocriaturas voadoras é constante."
+  },
+  "11": {
+   "Params[2]": "Babylonia pagou um preço alto para tentar restabelecer a rota de pesadelo até a superfície... Mas nem os melhores pilotos esperavam atravessar inimigos que sacrificavam a própria vida sem hesitar."
+  },
+  "13": {
+   "Params[2]": "Isso já não é uma questão de habilidade dos pilotos. Os engenheiros de Babylonia precisam encontrar uma nova solução o mais rápido possível."
+  },
+  "44": {
+   "Params[2]": "Se seguirmos seu projeto e mantivermos o motor na capacidade máxima o tempo todo, o menor erro de montagem abrirá um buraco em Babylonia, do tamanho da sua cabeça."
+  },
+  "51": {
+   "Params[2]": "Argh..."
+  },
+  "59": {
+   "Params[2]": "Essas aeronaves não precisam voltar depois de pousar na superfície? Sem falar que Babylonia não pode fornecer mais energia para viagens extras à Terra além das habituais."
+  },
+  "130": {
+   "Params[2]": "Karenina tem certeza de que ninguém em Babylonia, nem mesmo no Conselho Científico, tem mais experiência que ela nessa área. Sente confiança e orgulho disso."
+  },
+  "132": {
+   "Params[2]": "Por uma vez na vida, Karenina fica em silêncio antes de se voltar para Hassen."
+  },
+  "140": {
+   "Params[2]": "Quando o Vírus Punishing devastou a superfície, Babylonia foi a esperança de abrigo da humanidade. Quando os Corrompidos destruíram as defesas da Terra, os Constructos foram a esperança de uma chance de lutar."
+  }
+ },
+ "moviezx02803ba": {
+  "28": {
+   "Params[2]": "Eles o modificaram conforme suas exigências, não foi? Por que a surpresa...?"
+  },
+  "68": {
+   "Params[2]": "Aquele frame é o \"segundo pedido\" da garota? Mas por que lhe dar como modelo básico o frame que desenvolvemos? Tivemos tanto trabalho para recriá-lo por engenharia reversa a partir \"dela\"..."
+  },
+  "70": {
+   "Params[2]": "Dando um tapinha nas costas de Liszt, Collins começa a caminhar até a área de testes, mas se detém para deixar uma última observação."
+  }
+ },
+ "moviezx02803ea": {
+  "17": {
+   "Params[2]": "Não sei como conseguiu, mas ele certamente supera os modelos comuns..."
+  },
+  "52": {
+   "Params[2]": "Suspeitos pra caramba. Mas... Acho que sabem mesmo coisas sobre meu avô que nem Babylonia sabe."
+  },
+  "78": {
+   "Params[2]": "Ela é a primeira Ascendente conhecida pelos humanos, a responsável pela quase queda de Babylonia e a primeira a procurar os humanos diretamente."
+  },
+  "98": {
+   "Params[2]": "Eu estava lá quando \"Luna\" nasceu. Sei o que houve na City 075. O que ela fez foi praticamente um sacrifício. Isso não prova que humanos e Ascendentes não são tão diferentes?"
+  },
+  "108": {
+   "Params[2]": "Hahahaha! Somos os loucos mais antigos da história humana. Talvez já tenham ouvido o nome pelo qual nos chamamos: a Kurono."
+  }
+ },
+ "moviezx02804ba": {
+  "44": {
+   "Params[2]": "O reator desta base foi criado para fornecer energia a Babylonia, acionando o motor de ondas gravitacionais usado nas viagens espaciais."
+  },
+  "124": {
+   "Params[2]": "Como esperava, Luna tenta se conectar à Rede de Ascensão sem sucesso. Provavelmente a rede passou a considerá-la uma ameaça após suas ações na City 075..."
+  },
+  "142": {
+   "Params[2]": "Na City 075, Luna escolheu se opor à Rede de Ascensão e apoiar a irmã e o humano em quem ela confiava, apesar de ser inimiga da humanidade... Agora, rejeitada, não tem para onde voltar."
+  }
+ },
+ "moviezx02805ba": {
+  "42": {
+   "Params[2]": "Estão tentando trazer Liv e seu Comandante de volta a Babylonia para fazer a adaptação dela durante o tratamento do Comandante. Liv precisará se conectar ao Comandante ao trocar de frame."
+  },
+  "45": {
+   "Params[2]": "Karenina se lembra dos arquivos: sem um comandante de alta adaptabilidade para estabilizar a M.I.N.D. do novo frame..."
+  }
+ },
+ "moviezx02806ba": {
+  "46": {
+   "Params[2]": "Não foi nada. É o que faço melhor... Mas não consigo deixar de pensar naqueles dois... monstros criados pela Mãe da Heterocolmeia. Deu tanto trabalho, e a nova arma de Babylonia parece tê-los contido."
+  },
+  "61": {
+   "Params[2]": "Ela está presa na base lunar de Babylonia. Já foi um centro de pesquisa do motor principal de Babylonia."
+  },
+  "71": {
+   "Params[2]": "Assim que ele fala, uma grande sombra cobre os três. A figura que pousa é a Transcendente \"Voodoo\"."
+  },
+  "73": {
+   "Params[2]": "\"Loki\" encontrou uma cidade abandonada vinte quilômetros a leste, onde vários soldados de Babylonia se reuniam. Depois de capturar um soldado para investigar..."
+  },
+  "88": {
+   "Params[2]": "Há um ônibus espacial intacto sob as ruínas da cidade. Aquelas pessoas tentam embarcar nele para voltar a Babylonia. Acredito que esse modelo consiga chegar à Lua."
+  }
+ },
+ "moviezx02807ba": {
+  "68": {
+   "Params[2]": "A luta na superfície terminou por enquanto, e meu trabalho aqui acabou. Amanhã volto a Babylonia."
+  },
+  "73": {
+   "Params[2]": "Sobreviveram, sim. Desculpe decepcioná-la. O novo frame especializado que fizemos com suas informações ficou pronto a tempo. Liv atravessou o campo de batalha com um raio de luz e salvou todos na superfície..."
+  },
+  "75": {
+   "Params[2]": "Mesmo assim, foi uma vitória de Pirro... Mais pessoas morreram pelas Heterocriaturas, e mais lares foram inundados pela Maré Vermelha."
+  },
+  "80": {
+   "Params[2]": "É a equipe de Lucia, sua outra irmã em Babylonia, e do Comandante que a arrancou do Polífago."
+  },
+  "94": {
+   "Params[2]": "Informações sobre agentes são altamente sigilosas, tanto na Kurono quanto em Babylonia... Acho que sua existência nunca será revelada. Ninguém saberá o que aconteceu aqui. Nem Lucia."
+  }
+ },
+ "moviezx02809ba": {
+  "32": {
+   "Params[2]": "Não foi escolha minha... Collins e os outros voltaram a Babylonia depois que o frame especializado ficou pronto. Só restou eu, então preciso fazer o papel de vilão."
+  }
+ },
+ "moviezx02810ba": {
+  "3": {
+   "Params[2]": "Um enorme objeto metálico atravessa as nuvens escuras, subindo a uma velocidade incrível. No casco, um símbolo o identifica como nave de Babylonia."
+  }
+ },
+ "moviezx02810ea": {
+  "3": {
+   "Params[2]": "Logo, todos os restos das Heterocriaturas são devorados pelo monstro do recipiente, sem deixar nenhum vestígio do Vírus Punishing."
+  },
+  "5": {
+   "Params[2]": "Que trabalho bem-feito..."
+  },
+  "6": {
+   "Params[2]": "Roland joga o recipiente de uma mão para a outra. A carne lá dentro não parece diferente, mesmo depois de devorar todas as Heterocriaturas."
+  },
+  "8": {
+   "Params[2]": "Haha... Isso não bastou para você?"
+  },
+  "9": {
+   "Params[2]": "As Heterocriaturas restantes desistiram da perseguição. Parece que sua capacidade de voo chegou ao limite... Mas seu comportamento sugere que, na verdade, têm medo do \"monstro\" mais poderoso na mão de Roland."
+  },
+  "10": {
+   "Params[2]": "Não só parecem seres vivos como até priorizam a própria sobrevivência, não é?"
+  },
+  "11": {
+   "Params[2]": "É instinto de toda criatura temer a morte e tentar sobreviver. Mas, quanto mais a racionalidade humana se desenvolve, mais os humanos conseguem controlar seus instintos primitivos."
+  },
+  "13": {
+   "Params[2]": "É por isso que todos procuram um motivo para viver..."
+  },
+  "14": {
+   "Params[2]": "Ele já acreditou que a vida e a morte eram só isso. Se não existem respostas definitivas, simplesmente morrer já seria um belo encerramento para ele."
+  },
+  "15": {
+   "Params[2]": "Livre das Heterocriaturas, a nave começa a acelerar. Roland olha para a Lua ao longe."
+  },
+  "16": {
+   "Params[2]": "—Será que minha resposta está lá?"
+  },
+  "17": {
+   "Params[2]": "Ficar com a garota de cabelos brancos é seu motivo para viver, ou assim ele decidiu, por conta própria... Enquanto ela escolher seguir em frente, ele fará de tudo para ajudá-la, sem pensar duas vezes."
+  },
+  "18": {
+   "Params[2]": "Mas se até ela, uma agente, perdeu os motivos para viver..."
+  },
+  "19": {
+   "Params[2]": "\"Vale a pena salvar Luna?\" Foi essa a pergunta que Vonnegut lhe deixou."
+  },
+  "20": {
+   "Params[2]": "Roland pega o que Alpha lhe deu: um dispositivo de armazenamento fino e leve como um chip. Bastaria apertá-lo de leve para virar pó."
+  },
+  "21": {
+   "Params[2]": "Ele também teve um irmão, mas aquele afeto era fabricado. Nem toda a sua astúcia conseguia dizer se seus sentimentos eram genuínos... Até o último momento, não conseguiu esquecer aquele \"personagem\" que só existia no roteiro."
+  },
+  "22": {
+   "Params[2]": "Roland desfaz o sorriso autodepreciativo e se senta ali mesmo, na proa. Na mão esquerda, o dispositivo de Alpha. Na direita, o recipiente com a célula-tronco de Vonnegut..."
+  },
+  "23": {
+   "Params[2]": "Mas, façamos o que fizermos, somos só coadjuvantes... Luna, só você pode salvar a si mesma. Será a morte... ou será a vida?"
+  }
+ },
+ "moviezx02811ea": {
+  "5": {
+   "Params[2]": "A concentração do Vírus Punishing aumenta enquanto Karenina avança. O alerta de ebulição da M.I.N.D. lembra constantemente que, sem conexão com um comandante, até o Dispositivo Inver especial chegou ao limite."
+  },
+  "90": {
+   "Params[2]": "Podemos obter o vírus facilmente na superfície, mas é arriscado demais e não há instalações utilizáveis. Aqui em Babylonia, jamais permitiriam experimentos com o Vírus Punishing. Então também não temos acesso a ele..."
+  },
+  "100": {
+   "Params[1]": "Babylonia jamais concordará..."
+  },
+  "101": {
+   "Params[2]": "Exato. Por isso trabalharemos com uma organização externa, sem vínculo com o Parlamento de Babylonia. Só eles podem apoiar a pesquisa..."
+  },
+  "103": {
+   "Params[2]": "Somos meros mortais... Mas, se não houver um jeito inteligente, usaremos o mais burro: calcular e testar repetidamente, por tentativa e erro, até encontrar a resposta!"
+  }
+ },
+ "moviezx02812ba": {
+  "29": {
+   "Params[2]": "Vou propor que instalemos o reator e o motor de ponto zero reativados em Babylonia, para que ela cumpra sua função de nave de colonização interestelar e leve os humanos para longe da Terra..."
+  },
+  "42": {
+   "Params[2]": "Aconteça o que acontecer... Preciso proteger Babylonia e escolher o melhor caminho para a humanidade."
+  },
+  "82": {
+   "Params[2]": "O próprio reator foi reforçado e enterrado no subsolo. Tudo ao redor provavelmente será aniquilado... Afinal, esse motor milagroso consegue impulsionar Babylonia inteira pelo espaço."
+  },
+  "116": {
+   "Params[2]": "O sistema não tinha programa de controle. Eu precisava ir ao núcleo para desligá-lo... Como disse o Dr. Kalon, só consegui pensar no método mais burro."
+  }
+ },
+ "moviezx02813ba": {
+  "4": {
+   "Params[2]": "Não! ****... Não consigo chegar nem perto!"
+  },
+  "5": {
+   "Params[2]": "Karenina tenta desligar manualmente a energia do reator de ponto zero, mas as ondas gravitacionais anômalas afetam uma área maior do que ela pensava. É impossível alcançar o motor."
+  },
+  "6": {
+   "Params[2]": "Preciso voltar ao laboratório de propulsão... Talvez consiga desligar o reator remotamente."
+  },
+  "7": {
+   "Params[2]": "Mas o caminho de volta desmoronou. Ela precisa encontrar outra rota—"
+  },
+  "8": {
+   "Params[2]": "Um raio de luz atravessa o teto. Karenina olha para cima e percebe que as ondas gravitacionais tinham lançado um Corrompido para o alto, abrindo um buraco no teto da sala dos reatores."
+  },
+  "9": {
+   "Params[2]": "A base lunar foi construída para resistir a meteoritos e detritos espaciais. A parede externa é bem protegida, mas a estrutura não é tão resistente a impactos vindos de dentro."
+  },
+  "10": {
+   "Params[2]": "É isso, o Corrompido rachou a parede!"
+  },
+  "13": {
+   "Params[2]": "Erguendo o Martelo Explosivo, Karenina avança contra a rachadura..."
+  }
+ },
+ "moviezx02813ea": {
+  "64": {
+   "Params[2]": "Yarha, podemos contatar Babylonia daqui?"
+  },
+  "71": {
+   "Params[2]": "Karenina toma sua decisão. Acena para Yarha e Teddy e envia uma solicitação de comunicação a Babylonia."
+  }
+ },
+ "moviezx02814ba": {
+  "48": {
+   "Params[2]": "As palavras de Liszt continuam imparciais, mas têm um objetivo claro: acalmar todos primeiro. Confia que serão racionais o bastante para entender a melhor opção para Babylonia."
+  },
+  "69": {
+   "Params[2]": "Tinha certeza de não ter deixado provas para Babylonia. Mesmo que o estivessem perseguindo, não precisariam esperar até agora. A única explicação era que Liszt havia planejado tudo para incriminá-lo."
+  },
+  "72": {
+   "Params[2]": "Liszt finalmente olha para os dois atrás de Collins. Um é Simon, comandante da Dark Aries. O outro é... o Comandante da Gray Raven?!"
+  },
+  "120": {
+   "Params[2]": "Por isso Simon perguntou se você conhecia uma Constructo chamada \"Karenina\". Ele já sabia do ocorrido."
+  },
+  "169": {
+   "Params[2]": "Alguns conselheiros já perdem a paciência. Para eles, deixar um comandante inexperiente falar é perda de tempo."
+  },
+  "172": {
+   "Params[1]": "Agradeço, conselheiro Liszt... Mas não é o senhor quem está se esforçando demais?"
+  },
+  "175": {
+   "Params[1]": "(A segurança de Babylonia)"
+  },
+  "194": {
+   "Params[3]": "(O último Eden, Babylonia)"
+  },
+  "211": {
+   "Params[2]": "Incontáveis pontos luminosos, representando os habitantes de Babylonia, iluminam o salão. Então a voz sintética da Gestalt soa."
+  }
+ },
+ "moviezx02815ba": {
+  "4": {
+   "Params[2]": "E agora? Enviei a mensagem, mas não houve resposta... Esperamos a decisão de Babylonia?"
+  },
+  "11": {
+   "Params[2]": "Quero que você e a Força de Engenharia vistam trajes de proteção e levem os feridos para o mais longe possível das ondas gravitacionais. Encontrem um lugar seguro, esperem o sinal voltar, avisem Babylonia e aguardem o resgate."
+  }
+ },
+ "moviezx02816ba": {
+  "4": {
+   "Params[2]": "A agente Luna se encolhe num sonho escuro. Ou talvez não seja sonho, mas a fronteira de sua M.I.N.D. indistinta."
+  },
+  "24": {
+   "Params[2]": "\"Lu... Luna...\""
+  },
+  "43": {
+   "Params[2]": "Ugh...!"
+  },
+  "66": {
+   "Params[2]": "Você..."
+  },
+  "78": {
+   "Params[2]": "Já avisei Babylonia. Vão mandar um transporte em breve, mas preciso destruir o motor antes que chegue para minimizar os danos das ondas gravitacionais."
+  },
+  "95": {
+   "Params[2]": "Além disso, não deveria depositar esperança no resgate de Babylonia. Provavelmente já abandonaram todos aqui..."
+  },
+  "97": {
+   "Params[2]": "Luna ouviu daquele humano, Yarha, que a Kurono queria instalar o motor e o reator em Babylonia para retomar o projeto de viagem espacial."
+  }
+ },
+ "moviezx02817ba": {
+  "3": {
+   "Params[2]": "Perto da base lunar, sem que ninguém perceba, uma nave de Babylonia desce lentamente à superfície da Lua."
+  },
+  "80": {
+   "Params[2]": "Você..."
+  }
+ },
+ "moviezx02818ba": {
+  "105": {
+   "Params[2]": "As luzes de navegação de Babylonia já foram usadas para comunicar com outras naves orbitais, mas ficaram obsoletas e deixaram de ser usadas."
+  },
+  "106": {
+   "Params[2]": "Babylonia não precisa falar com outras naves orbitais. Não restam outras: ela é a única a observar a Terra do espaço."
+  }
+ },
+ "moviezx02819ba": {
+  "6": {
+   "Params[2]": "A garota olha para o próprio corpo branco. Parece diferente do que ela entende por \"humano\". É feito de máquinas, como os \"robôs\" das histórias que já leu."
+  },
+  "8": {
+   "Params[2]": "Sou um robô? Não sou humana..."
+  },
+  "9": {
+   "Params[2]": "De algum modo, isso a decepciona, embora nem saiba por que se importa tanto em ser ou não \"humana\". Talvez essa palavra apenas lhe soe familiar."
+  },
+  "10": {
+   "Params[2]": "Ela olha ao redor e só encontra um mundo escuro."
+  },
+  "11": {
+   "Params[2]": "De repente, um ponto de luz surge ao longe, como um farol a guiá-la."
+  },
+  "12": {
+   "Params[2]": "Ela também leu em histórias que, quando os humanos estão prestes a morrer, podem surgir luzes assim para guiá-los ao além. Mas ela não é um robô? Que estranho."
+  },
+  "13": {
+   "Params[2]": "É porque... estou morrendo?"
+  },
+  "14": {
+   "Params[2]": "Além disso... quem lhe contou essas histórias? Ela tem a sensação de que alguém sussurrava em seu ouvido, contando em detalhes milhares de histórias curiosas, até que ela mergulhasse em doces sonhos."
+  },
+  "15": {
+   "Params[2]": "Quem...? Quem é essa pessoa...?"
+  },
+  "16": {
+   "Params[2]": "Hã? O que é isto...?"
+  },
+  "17": {
+   "Params[2]": "Ela passa a mão pelo rosto e encontra gotinhas de água escorrendo dos cantos dos olhos. São lágrimas."
+  },
+  "18": {
+   "Params[2]": "Eu estou... chorando?"
+  },
+  "19": {
+   "Params[2]": "Ela não faz ideia do motivo das lágrimas... Nada lhe vem à mente. Só consegue caminhar, sem pensar, em direção ao ponto de luz, onde talvez encontre a resposta para tudo."
+  }
+ },
+ "moviezx02819ea": {
+  "70": {
+   "Params[2]": "Enquanto registrávamos os dados, aproveitamos para montar \"por acaso\" uma estação de rádio temporária, antiquada, mas eficaz. Assim que nos conectamos à central de Babylonia, enviaram uma mensagem."
+  }
+ },
+ "moviezx02821ba": {
+  "5": {
+   "Params[2]": "O maior problema é que a comunicação com a base ainda não voltou. Babylonia não pode confirmar se Karenina e sua equipe destruíram o motor nem se conseguirão retornar em segurança."
+  },
+  "24": {
+   "Params[2]": "Embora o novo motor da Força de Engenharia torne os transportes mais seguros, a viagem de Babylonia à superfície ainda é perigosa."
+  },
+  "29": {
+   "Params[2]": "Os locais também foram redistribuídos conforme o risco. Chiko, Bianca assumirá a City 006. Há um novo local, a City 015, que ficará sob sua responsabilidade."
+  },
+  "32": {
+   "Params[2]": "As instruções indicam que a City 006 é mais perigosa. Faz sentido atribuí-la à capitã Bianca. Sem encontrar justificativa para contestar, Chiko se cala."
+  },
+  "50": {
+   "Params[2]": "Mesmo gravemente ferida, a Gray Raven pediu várias vezes para voltar ao combate. Precisei contê-los com a Estrela da Vida. Mas talvez possa enviá-los à City 015, menos perigosa, para investigar..."
+  },
+  "77": {
+   "Params[2]": "Não sei. É uma nave bem antiga. Provavelmente serviu na Era Pós-Pandemia... Foi fabricada pela Kurono, mas atualmente está registrada em Babylonia."
+  },
+  "120": {
+   "Params[2]": "Capitão Rolmo... Quanto falta para chegarmos a Babylonia?"
+  },
+  "127": {
+   "Params[2]": "Ops, haha. Não se preocupem. Só estamos sendo atacados pelos caças de Babylonia."
+  },
+  "130": {
+   "Params[2]": "O quê?! Por que Babylonia está nos atacando?"
+  }
+ }
+}

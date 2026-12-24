@@ -34,7 +34,7 @@
     "33": {"_quem": "Command Central", "_tipo": "301", "Params[1]": ["Command Central", "Comando Central"], "Params[2]": ["Кто с мечом к нам придет，от меча и погибнет. (Those who come bearing swords, shall perish under them.)", "Кто с мечом к нам придет，от меча и погибнет. (Quem vier com a espada, pela espada perecerá.)"]},
     "34": {"_quem": "Bexonidas", "_tipo": "301", "Params[1]": ["Bexonidas", "Bexonidas"], "Params[2]": ["ДА (Roger)，Кто с мечом к нам придет，от меча и погибнет (Those who come bearing swords, shall perish under them.)", "(Roger), жто с мемом к нам жридет,от меа и жогибнет (Aqueles que vêm carregando espadas, perecerão sob eles.)"]},
     "36": {"_quem": "", "_tipo": "301", "Params[2]": ["...Commandant...", "Comandante..."]},
-    "37": {"_quem": "", "_tipo": "301", "Params[2]": ["...Commandant!", "(Puxa você para dentro da aeronave) Comandante!"]},
+    "37": {"_quem": "", "_tipo": "301", "Params[2]": ["...Commandant!", "...Comandante!"]},
     "39": {"_tipo": "302", "Params[1]": ["What is it...", "O que é isso?"]},
     "41": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Incoming shortwave on your terminal.", "Está chegando uma onda curta no seu terminal."]},
     "42": {"_quem": "", "_tipo": "301", "Params[2]": ["Following Lee's finger, I see the flashing red signal on my personal terminal.", "Depois do dedo de Lee, vejo o sinal vermelho piscando no meu terminal pessoal."]},

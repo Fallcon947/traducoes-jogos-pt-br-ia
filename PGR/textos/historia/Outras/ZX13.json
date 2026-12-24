@@ -290,7 +290,7 @@
     "202": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["Huaxu will oversee the primary objective. Both of you proceed with your duties.", "Huaxu irão supervisionar o objetivo principal. Ambos continuem com seus deveres."]},
     "206": {"_quem": "Gabriel & Roland", "_tipo": "301", "Params[2]": ["Understood.", "Entendido."]},
     "209": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["Very well.", "Muito bem."]},
-    "210": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["You...", "(Desperta os Corrompidos sob a areia) Você..."]},
+    "210": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["You...", "Você..."]},
     "211": {"_quem": "", "_tipo": "301", "Params[2]": ["Just for a moment, Luna shows a hint of hesitation. She furrows her eyebrows, then asks—", "Por um momento, Luna mostra uma sugestão de hesitação. Ela enruga as sobrancelhas, e pergunta..."]},
     "212": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["What kind of world do you want to see?", "Que tipo de mundo você quer ver?"]},
     "214": {"_quem": "", "_tipo": "301", "Params[2]": ["Luna's question comes out of the blue, but she does not explain further and awaits an answer.", "A pergunta de Luna surge do nada, mas ela não explica mais e espera uma resposta."]},
@@ -506,7 +506,7 @@
     "23": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["We still don't have enough clues. Let's continue searching, Commandant.", "Ainda não temos pistas suficientes. Vamos continuar procurando, Comandante."]}
   },
   "assets/temp/bytes/client/movie/movies/moviezx01658ba.tab.bytes": {
-    "4": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Ugh...!", "Ufa...!"]},
+    "4": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Ugh...!", "Argh...!"]},
     "8": {"_quem": "", "_tipo": "301", "Params[2]": ["The ashen creature's blade slits across Lucia's flank, forcing her to dash back with her jetpack, putting some distance between them.", "A lâmina da criatura cinzenta corta o flanco de Lucia, forçando-a a recuar com a mochila a jato e abrir distância."]},
     "9": {"_quem": "", "_tipo": "301", "Params[2]": ["The Punishing Virus it carries instantly infests her wound, causing her severe pain—but her fight has yet to end.", "O Vírus Punishing que ela carrega infesta a ferida na hora, causando uma dor intensa — mas a luta dela ainda não acabou."]},
     "11": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["This... is nothing.", "Isto... não é nada."]},
@@ -654,7 +654,7 @@
     "17": {"_quem": "", "_tipo": "301", "Params[2]": ["Lucia gets up, standing her ground, confronting her hopelessly overpowered opponent.", "Lucia se levanta, firme, encarando o oponente desesperadoramente mais forte."]},
     "19": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I've lost my sister, my home... a partner whom I trusted, and a place where I belonged... I've lost my conviction as Lucia...", "Perdi minha irmã, meu lar... uma parceira em quem confiava e um lugar a que eu pertencia... Perdi minha convicção como Lucia..."]},
     "20": {"_quem": "", "_tipo": "301", "Params[2]": ["Her system keeps recommending turning off her pain receptors and entering her idle state in case she goes into a shock. But Lucia refuses, ignoring the system's warnings.", "O sistema dela continua recomendando desligar os receptores de dor e entrar em estado de repouso, para o caso de ela entrar em choque. Mas Lucia se recusa, ignorando os alertas."]},
-    "22": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Ugh...!", "Ufa...!"]},
+    "22": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Ugh...!", "Argh...!"]},
     "23": {"_quem": "", "_tipo": "301", "Params[2]": ["If she loses consciousness, Luna and you will be in an unsurmountable amount of danger. That is why she has to use the pain to keep herself awake.", "Se ela perder a consciência, Luna e você vão correr um perigo insuperável. É por isso que ela precisa usar a dor para se manter acordada."]},
     "24": {"_quem": "", "_tipo": "301", "Params[2]": ["Her jetpack shield has disintegrated, her power dwindling, the katana in her hand is as damaged as her frame, but...", "O escudo da mochila a jato se desintegrou, a energia dela está acabando, a katana na mão está tão danificada quanto o frame, mas..."]},
     "25": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["But I'll still stand with Commandant and Gray Raven—I will find the answer I am looking for, and this time, I will remember!", "Mas ainda vou ficar ao lado do Comandante e da Gray Raven — vou encontrar a resposta que procuro e, desta vez, vou me lembrar!"]},

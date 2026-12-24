@@ -262,7 +262,7 @@
     "13": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'd ask Lee to organize relevant information of this stage into a copy of readable data.", "Vou pedir ao Lee que organize as informações relevantes desta etapa numa cópia de dados legíveis."]},
     "14": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["While Lee activates the tactical terminal, I'll upload our data to the terminal to save time for explanation.", "Enquanto o Lee ativa o terminal tático, vou enviar nossos dados ao terminal para economizar tempo de explicação."]},
     "15": {"_tipo": "302", "Params[1]": ["It's a routine.", "É a rotina."], "Params[3]": ["Well done!", "Muito bem!"]},
-    "17": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Thank you, Commandant.", "Obrigado, Comandante."]},
+    "17": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Thank you, Commandant.", "Obrigada, Comandante."]},
     "19": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["The memory prototype of this mission is Athmail, once the captain of the vanguard squad of Moe Army, and one of the generals of Marshal Cottie.", "O protótipo de memória desta missão é Athmail, que foi capitão do esquadrão de vanguarda do Exército Moe e um dos generais da Marechal Cottie."]},
     "22": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Vanguard... such a familiar combat type. I've got a hunch that he'll be a trouble.", "Vanguarda... um tipo de combate tão familiar. Tenho o pressentimento de que ele vai dar trabalho."]},
     "27": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Hi, we're the Gray Raven.", "Olá, somos a Gray Raven."]},

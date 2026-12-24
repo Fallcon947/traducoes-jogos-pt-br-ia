@@ -29,7 +29,7 @@
     "54": {"_quem": "", "_tipo": "301", "Params[2]": ["——The Maiden of Eden II——", "- A Donzela do Éden II..."]},
     "58": {"_tipo": "307", "Params[0]": ["Commandant... Commandant?", "Comandante... Comandante?"]},
     "59": {"_quem": "", "_tipo": "301", "Params[2]": ["Commandant... Commandant?", "Comandante... Comandante?"]},
-    "64": {"_quem": "??", "_tipo": "301", "Params[2]": ["Commandant!", "(Puxa você para dentro da aeronave) Comandante!"]},
+    "64": {"_quem": "??", "_tipo": "301", "Params[2]": ["Commandant!", "Comandante!"]},
     "68": {"_quem": "", "_tipo": "301", "Params[2]": ["You instinctively stare at your hands, turning them over, searching for a trace of gray feathers, but finding only familiar skin.", "Você olha instintivamente para suas mãos, virando-as, procurando por um vestígio de penas cinzentas, mas encontrando apenas pele familiar."]},
     "70": {"_quem": "", "_tipo": "301", "Params[2]": ["What was that? Why would you even look for feathers on your body?", "O que foi isso? Por que procuraria penas no seu corpo?"]},
     "72": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Are you okay, Commandant? Is the heat getting to you again?", "Você está bem, Comandante? O calor está te afetando de novo?"]},

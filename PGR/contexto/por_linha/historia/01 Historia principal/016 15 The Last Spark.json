@@ -1,0 +1,1362 @@
+{
+ "moviezx02101ba": {
+  "22": {
+   "Params[2]": "Nikola franze ainda mais a testa com aquela saudação \"íntima\"."
+  },
+  "44": {
+   "Params[2]": "Fiz vista grossa, dentro da minha autoridade, tanto quanto pude para a detenção de um comandante da Força-Tarefa."
+  },
+  "56": {
+   "Params[2]": "Sua autorização para reter nosso Comandante acabou. Mesmo que eu aceitasse ignorar isso, nem o público nem os soldados da linha de frente tolerariam por muito mais tempo."
+  },
+  "57": {
+   "Params[2]": "Você mantém presa a pessoa que derrotou o Polífago. O Comandante da Gray Raven se tornou um símbolo de \"esperança\". As pessoas tendem a acreditar em alguém que podem ver, não nas suas acusações inventadas."
+  },
+  "58": {
+   "Params[2]": "Por isso falei dos \"limites do Parlamento\". Nem todos os membros se importam com o Comandante da Gray Raven, mas todos se importam com a autoridade do Parlamento e com sua imagem diante do povo."
+  },
+  "59": {
+   "Params[2]": "Você mantém 【kuroname】 em \"tratamento em confinamento\" há tempo demais."
+  },
+  "64": {
+   "Params[2]": "Não o bastante. Ainda não achei o que procurava. \"Tratamento em confinamento\" nem chega perto de ser suficiente."
+  },
+  "70": {
+   "Params[2]": "Detectamos atividade da M.I.N.D. de Luna na superfície. Precisamos que o Comandante a rastreie."
+  },
+  "73": {
+   "Params[2]": "O sinal da M.I.N.D. dela é especial. Ainda mais do que o daquele Ascendente que nós \"pegamos\"."
+  },
+  "74": {
+   "Params[2]": "É como... dezenas de milhares de M.I.N.D.s reunidas no mesmo lugar. Ela costuma esconder isso muito bem, mas captamos um vislumbre quando o Polífago a serviu no jantar."
+  },
+  "76": {
+   "Params[2]": "Você não tem autorização. 【kuroname】 pertence à Força-Tarefa militar. As missões do Comandante devem ser designadas pelo sistema do Centro de Logística de Operações."
+  },
+  "85": {
+   "Params[2]": "Você está começando a falar como seu presidente hipócrita."
+  },
+  "97": {
+   "Params[2]": "Carimbada em vermelho, está a expressão \"ULTRASSECRETO\"."
+  },
+  "110": {
+   "Params[2]": "Então faremos tudo de forma \"oficial\", do jeito que você gosta."
+  },
+  "122": {
+   "Params[2]": "Quando terminar, tudo voltará ao seu lugar, inclusive o Comandante."
+  },
+  "157": {
+   "Params[2]": "Também me surpreendi. Achei que você recusaria quando propus isso. Afinal, parece valorizar muito o Comandante."
+  },
+  "166": {
+   "Params[2]": "Nikola não precisa dizer o que \"eles procuram\". Os olhos de Hassen já lhe deram a resposta."
+  },
+  "170": {
+   "Params[2]": "De qualquer forma, não podemos provar que eles estão com \"ela\". Muito menos sabemos para que precisam \"dela\"."
+  },
+  "172": {
+   "Params[2]": "Você era nossa melhor opção. Se eu \"cedesse\" em relação ao Comandante da Gray Raven, Collins poderia perceber que algo estava acontecendo."
+  },
+  "177": {
+   "Params[2]": "Exatamente. Seu passado o deixa menos cauteloso, e nossas \"divergências\" habituais deram a melhor cobertura ao plano."
+  },
+  "185": {
+   "Params[2]": "Para não levantar suspeitas, fizemos Murray recuperar uma informação da Gestalt quando a Huaxu a invadiu."
+  },
+  "192": {
+   "Params[2]": "Mas descobrimos que os dados de um deles eram um pouco diferentes. Segundo os cálculos da Gestalt, foram criptografados para esconder um conjunto de números."
+  }
+ },
+ "moviezx02102ba": {
+  "12": {
+   "Params[2]": "Chamava a si mesmo de \"Voodoo\" e não parava de falar num sujeito chamado Vonnegut. Atacou primeiro o Ascendente Roland e depois veio atrás de nós."
+  },
+  "21": {
+   "Params[2]": "Se já houvesse uma rota planejada, por que diabos precisaríamos \"localizá-la\"?"
+  },
+  "27": {
+   "Params[2]": "Entendam: estamos ouvindo essa conversa de machão porque estamos de \"bom humor\", não por medo. Conheço seu tipo. Não pensem que suas ameaças vão funcionar conosco."
+  },
+  "36": {
+   "Params[2]": "Ha! Não ouvia esse nome há muito tempo. Que \"nostalgia\"..."
+  },
+  "46": {
+   "Params[2]": "Já compreendemos a situação, mais ou menos. Uma aeronave de transporte virá buscá-los em breve. Precisarão apresentar um relatório detalhado em Babylonia."
+  },
+  "72": {
+   "Params[2]": "Não... se aproximem."
+  },
+  "81": {
+   "Params[2]": "Ela acaba sendo a mais \"calma\" dos três. A ideia a faz rir."
+  },
+  "117": {
+   "Params[2]": "As aeronaves de transporte com No. 21 e Noctis partem."
+  },
+  "119": {
+   "Params[2]": "O soldado atrás dela a cutuca com o cano da arma, mandando-a entrar na aeronave."
+  },
+  "132": {
+   "Params[2]": "Sem entender, você vê de repente os Constructos além do vidro resistente a explosões erguerem as armas."
+  },
+  "137": {
+   "Params[2]": "Depois, um corte estridente. É como se rasgassem a carne e os ossos da caixa metálica que prende você."
+  },
+  "180": {
+   "Params[2]": "Você fecha os olhos por instinto, esperando a dor, mas ela não vem. Em vez disso, ouve um forte \"CLANG!\", o choque de metal contra metal."
+  },
+  "201": {
+   "Params[2]": "Depois de \"esvaziar\" a sala, Vera faz uma pausa."
+  },
+  "218": {
+   "Params[2]": "Você estava em Babylonia antes da conexão remota. Como foi parar de repente numa aeronave de transporte na Terra?"
+  },
+  "243": {
+   "Params[2]": "Trouxeram você para a Terra desde a primeira conexão remota."
+  },
+  "244": {
+   "Params[2]": "Recriaram dentro desta aeronave a sala escura em que prendiam você, para dar a impressão de que nada tinha mudado de lugar."
+  },
+  "271": {
+   "Params[2]": "A única boa notícia é que detivemos os outros dois da Cerberus. Uma delas ficou conectada ao Comandante por muito tempo, e sua M.I.N.D. apresentou atividade incomum na missão."
+  },
+  "278": {
+   "Params[2]": "Mas as coisas não são o que parecem. Collins prometeu devolver o Comandante da Gray Raven ao Parlamento, mas tentou movê-lo às escondidas. Queria manter esse recurso sob seu controle."
+  },
+  "280": {
+   "Params[2]": "Ele se interessa pelo Comandante da Gray Raven simplesmente porque talvez ele seja capaz de se conectar a um Agente sem ter a consciência corrompida."
+  },
+  "283": {
+   "Params[2]": "Estávamos tentando rastrear a Agente \"Luna\"."
+  },
+  "285": {
+   "Params[2]": "Ela sabe muito bem que Collins só se importa com aquela Agente. Tudo o que o moveu até agora está ligado a ela."
+  },
+  "286": {
+   "Params[2]": "Ele se interessa pelo Comandante da Gray Raven porque talvez ele seja capaz de se conectar a um Agente sem corromper a consciência."
+  },
+  "289": {
+   "Params[2]": "Por mais importante que seja o Comandante, Collins ainda se importa mais com a Agente. Mas agora está disposto a mover céus e terra para mantê-lo nas mãos..."
+  },
+  "290": {
+   "Params[2]": "Claro, quanto mais cartas tiverem, melhor. Mas, se precisassem escolher, escolheriam a Agente."
+  },
+  "292": {
+   "Params[2]": "Como se não se importasse em encontrar a Agente, mas sim com a capacidade do Comandante de \"farejar\" os rastros dela."
+  },
+  "293": {
+   "Params[2]": "Isso não pode estar certo. O paradeiro da Agente deveria ser o mais importante, a menos que... A menos que..."
+  },
+  "310": {
+   "Params[2]": "Rastrear a aeronave. Interceptar se conseguirmos. Se não, deixá-los partir."
+  },
+  "324": {
+   "Params[2]": "Mas não temos uma base avançada ali. Lançar suprimentos em coordenadas novas pode chamar a atenção de \"certas\" pessoas. Tentei disfarçar com outras operações o máximo possível."
+  }
+ },
+ "moviezx02103ba": {
+  "5": {
+   "Params[2]": "A aeronave de transporte decola como um foguete. O altímetro sobe. Ao atravessar as nuvens, o luar invade o para-brisa, como se recebesse você num mundo novo."
+  },
+  "9": {
+   "Params[2]": "Vera pode ser uma lutadora excepcional, mas não é uma grande pilota."
+  },
+  "14": {
+   "Params[2]": "\"Aonde vamos?\""
+  },
+  "15": {
+   "Params[2]": "Era o que você queria perguntar a Vera, mas mal tem forças para abrir a boca."
+  },
+  "20": {
+   "Params[2]": "Diferente de todos que você conhece, ela nunca tratou você com gentileza. Pelo contrário, já entrou em conflito direto ou indireto com sua equipe."
+  },
+  "21": {
+   "Params[2]": "Mesmo assim, sem ajuda nem defesa, sua única opção agora é confiar nela."
+  },
+  "24": {
+   "Params[2]": "O cansaço e a dor tomam conta de você, e sua mente cede à escuridão."
+  },
+  "31": {
+   "Params[2]": "Pois, quando abre os olhos de novo, você está no chão da cabine."
+  },
+  "33": {
+   "Params[2]": "Você sente uma brisa no peito. Ao olhar para baixo, vê a outra mão dela apoiada ali. Parece que ela examinava seu estado enquanto você estava inconsciente."
+  },
+  "35": {
+   "Params[2]": "A dor aguda faz você se encolher sem querer. Seu corpo se ergue de imediato, e você se senta no chão, afastando a mão dela."
+  },
+  "37": {
+   "Params[2]": "Hmpf. Você me parece perfeitamente bem. Segure isso."
+  },
+  "42": {
+   "Params[2]": "A aeronave está no piloto automático. O zumbido baixo do motor embala você de maneira reconfortante."
+  },
+  "45": {
+   "Params[3]": "Você me prestou primeiros socorros?"
+  },
+  "48": {
+   "Params[2]": "O comandante-chefe mandou tirar você de lá e levar até o local indicado."
+  },
+  "54": {
+   "Params[1]": "Agradeço."
+  },
+  "57": {
+   "Params[2]": "Acha que um simples \"agradeço\" basta?"
+  },
+  "66": {
+   "Params[2]": "Você, por exemplo."
+  },
+  "69": {
+   "Params[2]": "O dorso da lâmina \"raspa\" de leve seu queixo."
+  },
+  "92": {
+   "Params[2]": "A aeronave se torna a única \"coisa viva\" naquele mundo monótono, rasgando o céu rumo ao horizonte."
+  },
+  "94": {
+   "Params[2]": "Quando sua visão começa a se cansar da paisagem imutável, uma pequena sombra pontiaguda surge do oceano ao longe. A aparição é tão abrupta que o susto desperta você por completo."
+  },
+  "98": {
+   "Params[2]": "A sombra cresce cada vez mais. Sem perceber, você já perde o fôlego de espanto."
+  },
+  "103": {
+   "Params[2]": "É difícil expressar sua reverência. Você imagina que os colonizadores ocidentais sentiram isso ao encontrar as pirâmides maias na selva americana."
+  },
+  "127": {
+   "Params[2]": "Sim. \"Um\" paraquedas."
+  },
+  "128": {
+   "Params[2]": "Vera prende você a si com um arnês, como se fosse sua primeira vez, e vocês descem ao mesmo tempo."
+  },
+  "129": {
+   "Params[2]": "Como só temos a plataforma para pousar, não queria que você caísse no mar. Não preciso do trabalho extra de salvar você de um afogamento."
+  },
+  "136": {
+   "Params[2]": "Como a cidade perdida das histórias, é uma \"ruína\" sem sinal de vida. Nada pode ser detectado: som, luz, ondas eletromagnéticas, radiação, calor... Nada."
+  },
+  "149": {
+   "Params[2]": "A diferença é que esta tem alguns caracteres gravados a laser sob o logotipo do Governo Mundial."
+  },
+  "154": {
+   "Params[3]": "(Ficar onde está)"
+  },
+  "156": {
+   "Params[2]": "Pelo visto, você não é completamente idiota."
+  },
+  "164": {
+   "Params[2]": "Um frame idêntico ao de Vera aparece diante de você."
+  },
+  "167": {
+   "Params[2]": "\"Ele\" repousa na caixa como uma lâmina na bainha ou uma rosa congelada no tempo, mas com cada pétala manchada de sangue."
+  },
+  "168": {
+   "Params[2]": "Afinal, um frame sem ocupante é algo sem vida. Mas é a ausência de humanidade que o torna ainda mais belo e mortal."
+  },
+  "170": {
+   "Params[2]": "...Vamos usar este frame, então? Que \"generoso\", comandante-chefe."
+  },
+  "178": {
+   "Params[2]": "Vai continuar olhando enquanto eu me \"troco\"?"
+  },
+  "179": {
+   "Params[2]": "Ela olha para você de canto, com um tom e uma expressão brincalhões."
+  },
+  "182": {
+   "Params[2]": "Ah, ficou com vergonha? Que gracinha."
+  },
+  "191": {
+   "Params[2]": "Você vê Vera no novo frame, segurando o original na horizontal."
+  },
+  "195": {
+   "Params[2]": "O frame está bem ajustado. Devo conseguir continuar a missão agora mesmo."
+  },
+  "198": {
+   "Params[2]": "É claro que não. Acha que eu me adaptaria tão rápido se fosse novo?"
+  },
+  "209": {
+   "Params[2]": "Ela o liga sem hesitar. A projeção de Nikola aparece diante de vocês."
+  },
+  "212": {
+   "Params[2]": "Bom trabalho, Vera. Eu sabia que você não me decepcionaria."
+  },
+  "220": {
+   "Params[2]": "Desta vez, ele não \"conversa\" com Vera. Fala com você."
+  },
+  "221": {
+   "Params[2]": "Se você está vendo isto, a capitã da Cerberus conseguiu tirar você das mãos da Kurono. Então permita-me dizer..."
+  },
+  "222": {
+   "Params[2]": "Que bom ver você em segurança, 【kuroname】."
+  },
+  "223": {
+   "Params[2]": "Se eu tivesse tempo, adoraria explicar tudo. A verdade por trás de tudo o que você passou até agora."
+  },
+  "224": {
+   "Params[2]": "Mas meu tempo está acabando, assim como o seu. Você já deve ter percebido até onde a Kurono vai para manter você nas mãos dela."
+  },
+  "225": {
+   "Params[2]": "Nem hesitaram em tentar levar você às escondidas, bem debaixo do nosso nariz, depois de fazer um acordo conosco."
+  },
+  "226": {
+   "Params[2]": "Nunca planejaram libertar você, quer a busca pela Agente desse certo ou não. Claro que previmos isso. Peço desculpas por não avisar antes. Só seria um peso para você quando chegasse a hora."
+  }
+ },
+ "moviezx02104ba": {
+  "7": {
+   "Params[2]": "Isso mesmo. O \"primeiro\" reator de ponto zero."
+  },
+  "13": {
+   "Params[2]": "Hassen faz uma pausa ao dizer \"meios\"."
+  },
+  "14": {
+   "Params[2]": "Este reator marítimo tem o codinome \"Atlantis\"."
+  },
+  "23": {
+   "Params[2]": "Mas a ação da Kurono não foi uma operação normal. A tentativa de tirar você de Babylonia provocou revolta. Com tudo tão confuso e entrelaçado, já não existe legitimidade."
+  },
+  "29": {
+   "Params[2]": "Por enquanto, você está em fuga e em missão ao mesmo tempo."
+  },
+  "32": {
+   "Params[2]": "Essa \"fama\" será mais que suficiente para colocarmos você em destaque diante do público."
+  },
+  "33": {
+   "Params[2]": "Assim, você não será mais uma peça de xadrez entre Babylonia e a Kurono, um sacrifício sem sentido em nossa disputa sem fim. Os olhares do povo protegerão você, que será o farol de esperança deles."
+  },
+  "41": {
+   "Params[2]": "Sei que o Garnet não é seu frame favorito, mas é uma emergência."
+  },
+  "43": {
+   "Params[2]": "Use-o para proteger o Comandante da Gray Raven. Conclua a missão e me traga uma vitória."
+  },
+  "53": {
+   "Params[2]": "Então, além de trazer você de volta sem faltar nenhum pedaço, tenho que ajudar você a descobrir algo sobre esse reator de ponto zero."
+  },
+  "62": {
+   "Params[2]": "Estamos fugindo. A Kurono precisa de você e não vai lhe fazer mal. Ou seja, o que está acontecendo agora é \"a capitã traidora da Cerberus sequestra o Comandante da Gray Raven\"."
+  },
+  "63": {
+   "Params[2]": "Só podemos justificar isso como uma \"operação especial sigilosa\" do comandante-chefe se cumprirmos a missão e eu levar você de volta."
+  },
+  "80": {
+   "Params[2]": "Vera não responde. Agarra seu braço e puxa você para trás de si. O corpo dela fica tenso, como um cão de guarda que sente perigo."
+  },
+  "81": {
+   "Params[2]": "Logo você entende o que a deixou tensa e na defensiva."
+  }
+ },
+ "moviezx02104ea": {
+  "3": {
+   "Params[2]": "Depois de derrotar o último Corrompido na plataforma de pouso, Vera relaxa por um segundo."
+  },
+  "4": {
+   "Params[2]": "Mas a cidade não para de afundar com a derrota do último Corrompido."
+  },
+  "5": {
+   "Params[2]": "Só há uma possibilidade: o afundamento da cidade não tem relação com o ataque dos Corrompidos."
+  },
+  "6": {
+   "Params[2]": "Vera observa o projeto da plataforma de pouso e a estrutura da cidade ao redor."
+  },
+  "8": {
+   "Params[2]": "Entendi. Estava me perguntando como uma estrutura tão grande no oceano conseguia se esconder tão bem."
+  },
+  "9": {
+   "Params[2]": "Camuflagem óptica, blindagem contra radiação, material absorvedor de radiação... e um mecanismo de submersão? Que bando de cientistas loucos."
+  },
+  "10": {
+   "Params[1]": "Mecanismo de submersão... como um submarino?"
+  },
+  "13": {
+   "Params[2]": "Mas o que o acionou? Será que... há mais alguém aqui além de nós?"
+  },
+  "15": {
+   "Params[2]": "Seu cérebro virou mingau depois que prenderam você?"
+  },
+  "16": {
+   "Params[2]": "O presidente disse que a cidade perdeu todo o contato com o mundo exterior depois do surto. Ou seja, ninguém daqui falou com ninguém de fora. E não haveria suprimentos para sobreviver tanto tempo."
+  },
+  "17": {
+   "Params[2]": "Aqueles Corrompidos em forma de caranguejo... devem ser mecanoides industriais subaquáticos."
+  },
+  "18": {
+   "Params[2]": "Mas não acho que sejam espertos o bastante para acionar o mecanismo."
+  },
+  "19": {
+   "Params[2]": "Isso significa que alguém mais esteve neste lugar além de nós."
+  },
+  "20": {
+   "Params[2]": "A sensação de que alguém observa você às escondidas lhe dá um calafrio na espinha."
+  },
+  "22": {
+   "Params[2]": "Vera olha para você de relance antes de seguir pela passagem à frente, com o rabo de cavalo ruivo traçando no ar uma curva graciosa."
+  },
+  "24": {
+   "Params[2]": "Fique por perto. Seja quem for, vamos nos afogar e morrer aqui se não acharmos a entrada da cidade antes que ela submerja por completo."
+  },
+  "26": {
+   "Params[2]": "Ah, é mesmo. Eu não vou morrer, óbvio. Já não posso prometer o mesmo para um ser humano frágil como você, 【kuroname】."
+  },
+  "27": {
+   "Params[3]": "Vou encontrar nosso objetivo antes que isso aconteça."
+  },
+  "29": {
+   "Params[2]": "Não conte comigo para salvar sua vida como um dos seus passarinhos quando isso acontecer."
+  },
+  "31": {
+   "Params[2]": "Espero que não seja só conversa."
+  },
+  "33": {
+   "Params[2]": "Sem reagir mais às provocações de Vera, você se volta para a cidade marítima ao longe."
+  },
+  "34": {
+   "Params[2]": "No fundo, você suspeita que esta não será uma investigação simples e tranquila."
+  }
+ },
+ "moviezx02105ba": {
+  "4": {
+   "Params[2]": "Como todos que visitam a cidade marítima pela primeira vez, Lustrous tenta abarcá-la inteira com o olhar."
+  },
+  "5": {
+   "Params[2]": "Se a Era de Ouro é uma coroa, esta é uma de suas joias mais brilhantes."
+  },
+  "6": {
+   "Params[2]": "A ilha principal cintila sob o sol, branca como pérola, assombrosa. Parece sagrada, como se fosse de outro tempo."
+  },
+  "7": {
+   "Params[2]": "Quando os mercadores fenícios cruzaram o mar Egeu em seus navios de velas roxas e viram a chama sagrada arder na Acrópole de Atenas, devem ter sentido o mesmo."
+  },
+  "8": {
+   "Params[2]": "Que beleza \"ela\" é, não?"
+  },
+  "11": {
+   "Params[2]": "Está completamente concentrada na cidade."
+  },
+  "12": {
+   "Params[2]": "Ondas espumantes quebram e rugem ao redor da ilha. A cada segundo, bilhões de litros de água correm sob ela, como previsto no projeto, e movem os enormes geradores de corrente de maré."
+  },
+  "13": {
+   "Params[2]": "Os geradores alimentam os prédios altos espalhados pela ilha. As janelas se acendem em fileiras densas, como estrelas caindo na água."
+  },
+  "14": {
+   "Params[2]": "O trânsito entre o centro e os limites da cidade é constante. Um feixe de luz parte para o céu da cidade-satélite submersa, em forma de anel, e some antes de chegar às nuvens, graças à camuflagem óptica."
+  },
+  "15": {
+   "Params[2]": "Naves de suprimentos vindas da órbita pousam direto nas plataformas de lançamento por toda parte. Com a blindagem contra radiação, o infravermelho é indetectável a dois quilômetros da cidade."
+  },
+  "16": {
+   "Params[2]": "Cargueiros e navios passam pela cidade sem fazer ideia da maravilha ao seu lado."
+  },
+  "17": {
+   "Params[2]": "Ela se esconde no oceano, mas também o ilumina."
+  },
+  "18": {
+   "Params[2]": "Um farol que chama o futuro da humanidade está bem aqui, sem que ninguém saiba."
+  },
+  "19": {
+   "Params[2]": "Lustrous se considera alguém que não se comove com \"maravilhas\". Sempre foi racional, tanto que já a chamaram de fria."
+  },
+  "21": {
+   "Params[2]": "Mas, no momento em que pisa na plataforma de pouso, diante da cidade marítima, ela se vê reconsiderando essa ideia."
+  },
+  "22": {
+   "Params[2]": "Seu coração bate descontrolado."
+  },
+  "23": {
+   "Params[2]": "Ela reconhece que está emocionada. A adrenalina se espalha pelo corpo, faz o coração bater mais forte e acelera a circulação do sangue."
+  },
+  "24": {
+   "Params[2]": "O sangue corre para o coração como a água corre para os geradores de corrente de maré. As engrenagens giram a uma velocidade notável, tanto na cidade quanto no cérebro dela."
+  },
+  "25": {
+   "Params[2]": "O que ela sente agora não é assombro. É outra coisa, algo mais específico."
+  },
+  "26": {
+   "Params[2]": "Seu guia interpreta mal o breve silêncio."
+  },
+  "27": {
+   "Params[2]": "Ele pensa que Atlantis a deixou sem palavras, como faz com todo recém-chegado."
+  },
+  "30": {
+   "Params[2]": "Pare de ficar olhando de boca aberta. Venha logo."
+  },
+  "32": {
+   "Params[2]": "Que azar chegar justo no \"Dia da Submersão\". É temporada de pesca, então há mais barcos rondando esta parte do mar. A camuflagem óptica não vai bastar, e a cidade vai ficar submersa por um mês."
+  },
+  "33": {
+   "Params[2]": "Vou levar você à cidade principal. A maioria de nós trabalha nas câmaras de lá durante a submersão."
+  },
+  "34": {
+   "Params[2]": "Não se preocupe. O espaço é muito maior do que você imagina, e há suprimentos de sobra, como sempre. Você nem vai notar a diferença."
+  },
+  "35": {
+   "Params[2]": "Recomendo olhar para o sol uma última vez. Talvez seja a única coisa de que você vai sentir falta lá embaixo."
+  },
+  "37": {
+   "Params[2]": "Lustrous faz o que ele diz e se vira para olhar o sol uma última vez."
+  },
+  "38": {
+   "Params[2]": "A gigantesca bola de fogo paira na beira do céu."
+  },
+  "39": {
+   "Params[2]": "Lustrous não sente nada ao olhar para ela."
+  },
+  "40": {
+   "Params[2]": "Ela sabe como as pessoas costumam se referir ao sol: bênção da Terra, fonte da vida... mais ou menos isso. Nada de novo."
+  },
+  "41": {
+   "Params[2]": "Mas, para ela, aquilo sempre foi uma bola de energia."
+  },
+  "42": {
+   "Params[2]": "Lá dentro, a fusão nuclear acontece sem parar. A energia que o sol gera a cada segundo basta para sustentar toda a civilização da Terra por quase cem mil anos."
+  },
+  "43": {
+   "Params[2]": "É uma pena que os humanos não possam conquistar o sol como conquistaram a lua."
+  },
+  "44": {
+   "Params[2]": "A \"distância\" entre os humanos e o sol é grande demais."
+  },
+  "45": {
+   "Params[2]": "Mas agora eles têm uma opção mais ousada."
+  },
+  "46": {
+   "Params[2]": "Mais ambiciosa do que conquistar o sol."
+  },
+  "47": {
+   "Params[2]": "—A energia de ponto zero."
+  },
+  "48": {
+   "Params[2]": "Afinal, a fonte do sol é só a fusão nuclear. Isso significa que, no fim das contas, ele precisa de combustível."
+  },
+  "49": {
+   "Params[2]": "Mas a energia de ponto zero, não. Se conseguirem extraí-la, ela vai revolucionar o que a humanidade entende por \"energia\". Toda matéria poderá virar energia."
+  },
+  "50": {
+   "Params[2]": "Ela está prestes a se juntar àqueles que buscam esse caminho. É por isso que seu coração bate tão forte."
+  },
+  "51": {
+   "Params[2]": "A humanidade não precisa mais conquistar o sol. Está prestes a superá-lo."
+  },
+  "52": {
+   "Params[2]": "Lustrous desvia o olhar para o funcionário que a espera junto à balsa."
+  },
+  "53": {
+   "Params[2]": "Ela caminha até ele e não olha mais para trás."
+  },
+  "55": {
+   "Params[2]": "Ao lado da plataforma de pouso, há um canal que liga a cidade-satélite à cidade principal. Um barco usado para transportar mercadorias está atracado bem ali."
+  },
+  "56": {
+   "Params[2]": "Vera examina o barco e se surpreende ao ver que ele ainda funciona."
+  },
+  "57": {
+   "Params[2]": "O equipamento daqui está surpreendentemente bem conservado, ao contrário das ruínas que o Vírus Punishing deixou em outras cidades."
+  },
+  "58": {
+   "Params[2]": "Vera salta para o barco, e você faz o mesmo."
+  },
+  "59": {
+   "Params[2]": "Pouco depois de vocês ligarem o barco, ruídos altos surgem ao redor."
+  },
+  "60": {
+   "Params[2]": "São Corrompidos, vindos do mar."
+  }
+ },
+ "moviezx02105ea": {
+  "3": {
+   "Params[2]": "Um Corrompido tenta pegar você de surpresa pelas costas, mas, antes que ele consiga encostar em você, Vera o prega na parede de metal do barco com sua lança-estandarte."
+  },
+  "4": {
+   "Params[2]": "Depois de se certificar de que ele não se mexe mais, ela o chuta para fora do barco."
+  },
+  "7": {
+   "Params[2]": "Alguns deles não são mecanoides da própria cidade."
+  },
+  "8": {
+   "Params[2]": "Que estranho. Se for assim, de onde diabos vieram os Corrompidos que encontramos?"
+  },
+  "10": {
+   "Params[2]": "Enxames de Corrompidos se aproximam da cidade e a cercam de forma ordenada."
+  },
+  "11": {
+   "Params[2]": "Só de ver aquilo já dá calafrios."
+  }
+ },
+ "moviezx02106ba": {
+  "4": {
+   "Params[2]": "Outra convidada inesperada também chega à cidade."
+  },
+  "11": {
+   "Params[2]": "Quando seus \"pés\" tocam a superfície, uma mistura de nostalgia e estranheza a atinge."
+  },
+  "12": {
+   "Params[2]": "\"Aquele sujeito\" não mentiu."
+  },
+  "38": {
+   "Params[2]": "Eu... tenho tentado encontrar um lugar... mas esqueci tanta coisa... Não lembro mais onde fica."
+  },
+  "42": {
+   "Params[2]": "Diga o que quer e depois me entregue \"isso\"."
+  },
+  "46": {
+   "Params[2]": "Lamia leva a mão à cabeça."
+  },
+  "56": {
+   "Params[2]": "Os \"olhos\" do pequeno robô brilham."
+  }
+ },
+ "moviezx02107ba": {
+  "3": {
+   "Params[2]": "A ilha principal, em forma de pirâmide, se ergue sobre um grande abismo circular. A água transborda pelas bordas e forma uma majestosa cachoeira em anel, que despenca num fosso aparentemente sem fundo."
+  },
+  "4": {
+   "Params[2]": "Estradas largas ligam a cidade principal às seis imponentes torres cinzentas ao redor, ainda firmes apesar de tanto tempo de abandono."
+  },
+  "5": {
+   "Params[2]": "Depois de derrotar os Corrompidos, o barco de vocês entra intacto na cidade principal."
+  },
+  "6": {
+   "Params[2]": "Os anos passaram, mas a tinta da Era de Ouro ainda não desbotou. Os arranha-céus amontoados quase cobrem o céu, mas suas janelas apagadas já não parecem estrelas."
+  },
+  "7": {
+   "Params[2]": "Quanto mais vocês se aproximam da cidade, mais intensa é a sensação de pavor."
+  },
+  "8": {
+   "Params[2]": "As seis torres ao redor da cidade são como seis lápides imponentes, só que sem epitáfio."
+  },
+  "9": {
+   "Params[2]": "Para onde quer que você olhe, há marcas deixadas por humanos, mas a cidade parece sem vida."
+  },
+  "10": {
+   "Params[2]": "O tempo congelou neste lugar. A história parou dentro destes muros."
+  },
+  "11": {
+   "Params[2]": "Atlantis esqueceu o mundo, e o mundo a esqueceu."
+  },
+  "14": {
+   "Params[2]": "Você salta do barco."
+  },
+  "15": {
+   "Params[2]": "Vera caminha à sua frente."
+  },
+  "16": {
+   "Params[1]": "Você está... bem?"
+  },
+  "17": {
+   "Params[2]": "Vera está com uma cara péssima desde que recebeu a mensagem de Hassen."
+  },
+  "18": {
+   "Params[2]": "Ao ouvir sua pergunta, ela se vira."
+  },
+  "20": {
+   "Params[2]": "Hã? Está mesmo tentando cuidar dos sentimentos dos outros quando nem consegue cuidar de si?"
+  },
+  "21": {
+   "Params[2]": "Que tal parar de perder tempo falando comigo e tentar achar logo as informações que eles querem?"
+  },
+  "22": {
+   "Params[2]": "Que inferno... Como vamos achar exatamente o que eles querem numa cidade tão grande antes que ela afunde?"
+  },
+  "23": {
+   "Params[1]": "A 21 e o Noctis."
+  },
+  "24": {
+   "Params[2]": "O que têm eles?"
+  },
+  "25": {
+   "Params[1]": "Você está preocupada com eles."
+  },
+  "27": {
+   "Params[2]": "Vera faz uma pausa."
+  },
+  "28": {
+   "Params[2]": "Ela se vira de novo, com o olhar penetrante, sem a zombaria de sempre."
+  },
+  "29": {
+   "Params[1]": "O comandante-chefe disse que os protegeria."
+  },
+  "31": {
+   "Params[2]": "Precisa mesmo que alguém explique tudo com todas as letras? Não entende o que está nas entrelinhas?"
+  },
+  "32": {
+   "Params[2]": "Nikola não estava me fazendo uma promessa. Estava me dando um aviso."
+  },
+  "34": {
+   "Params[2]": "Com isso, você de repente entende do que ela está falando."
+  },
+  "35": {
+   "Params[1]": "O comandante-chefe é diferente da Kurono."
+  },
+  "37": {
+   "Params[2]": "Acredita mesmo nisso?"
+  },
+  "40": {
+   "Params[2]": "Lee está na sua equipe. Você deve tê-lo ouvido falar da Kurono e de mim."
+  },
+  "41": {
+   "Params[2]": "Eu era da Kurono. Fui transferida para a Força-Tarefa depois."
+  },
+  "42": {
+   "Params[2]": "Sabe como acabei sob o comando direto de Nikola?"
+  },
+  "43": {
+   "Params[2]": "Porque ele também era da Kurono."
+  },
+  "44": {
+   "Params[2]": "Não é segredo. O pessoal da geração dele sabe muito bem, mas quase ninguém fala nada. Afinal, não é algo que se comemore."
+  },
+  "45": {
+   "Params[2]": "Então entenda isto: no fundo, o Parlamento é igual à Kurono. Talvez aja e pense diferente, mas, depois de tudo o que você passou, acha que o Parlamento pode ser tão virtuoso assim?"
+  },
+  "46": {
+   "Params[2]": "O Parlamento e a Kurono estão numa partida mortal de xadrez, e nós somos os peões e as apostas."
+  },
+  "47": {
+   "Params[2]": "Sugiro que você pense primeiro em como se salvar no meio dessa dancinha deles, em vez de confiar cegamente em quem está no poder."
+  },
+  "48": {
+   "Params[2]": "O frame que estou usando agora se chama Garnet. Foi projetado para combater Constructos, para eliminar traidores. Ao contrário da Força Purificadora, ele nem está registrado em nenhum sistema."
+  },
+  "49": {
+   "Params[2]": "Se o mandaram para mim, só pode significar uma coisa."
+  },
+  "51": {
+   "Params[2]": "—O comandante-chefe acredita que, desta vez, nossos inimigos são os Constructos da Kurono."
+  },
+  "52": {
+   "Params[2]": "Você consegue se convencer de que os Constructos da Kurono não fazem parte de Babylonia? Qual é a diferença entre o que estamos fazendo agora e aquelas guerras civis que os humanos travavam?"
+  },
+  "53": {
+   "Params[2]": "No fim das contas, eles me escolheram para esta missão só porque não queriam que a Gray Raven sujasse as mãos."
+  },
+  "56": {
+   "Params[2]": "Antes que ela possa terminar, vocês sentem outro tremor intenso sob os pés."
+  },
+  "59": {
+   "Params[2]": "Fique atrás de mim."
+  }
+ },
+ "moviezx02107ea": {
+  "4": {
+   "Params[2]": "Isso não vai acabar tão cedo."
+  },
+  "12": {
+   "Params[2]": "Como você imaginava, quase todos os prédios são cobertos de material absorvedor de radiação e construídos com substâncias que isolam os sinais comuns. São quase invisíveis aos \"olhos\" das máquinas."
+  },
+  "15": {
+   "Params[2]": "Ela insiste que não se importa com sua segurança. Mas você não sofreu um arranhão, só sente o cansaço da jornada difícil. Foi ela quem protegeu você."
+  },
+  "21": {
+   "Params[2]": "Parece que estou \"bem\"?"
+  },
+  "22": {
+   "Params[2]": "Agora faça silêncio e me deixe esfriar."
+  },
+  "25": {
+   "Params[1]": "Você..."
+  },
+  "27": {
+   "Params[2]": "Antes que você diga algo, Vera lhe lança um olhar."
+  },
+  "28": {
+   "Params[2]": "Se perguntar de novo se estou bem, prometo que jogo você no oceano."
+  },
+  "30": {
+   "Params[2]": "Você fica em silêncio por bastante tempo."
+  },
+  "33": {
+   "Params[3]": "Você parece especialista nisso."
+  },
+  "37": {
+   "Params[2]": "Ha, você não faz ideia do que eu fazia antes."
+  },
+  "41": {
+   "Params[2]": "Vera estanca rapidamente o \"sangramento\". Para sua surpresa, a técnica dela é tão delicada e habilidosa quanto a de Liv."
+  },
+  "56": {
+   "Params[2]": "A Kurono quer prender você por conspirar com o inimigo. O Parlamento quer que você sacrifique tudo pelo destino da humanidade."
+  },
+  "57": {
+   "Params[2]": "Os dois querem arrancar tudo de você e sugar até a última gota."
+  },
+  "61": {
+   "Params[2]": "A Gray Raven passou por tão pouco assim ou você é que é pura ingenuidade?"
+  },
+  "66": {
+   "Params[2]": "Soldados chorando à beira da morte, companheiros caindo diante dela... As lembranças do passado e a dor deles inundam sua mente."
+  },
+  "71": {
+   "Params[2]": "Eu não \"acho\". Eu \"sei\"."
+  },
+  "75": {
+   "Params[2]": "Há muito tempo os humanos morreram no caminho de suas ambições. Esta cidade é só um cemitério da arrogância deles."
+  }
+ },
+ "moviezx02108ba": {
+  "10": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "31": {
+   "Params[2]": "Os escritórios vazios estão organizados, como se esperassem os pesquisadores voltarem ao trabalho. A poeira espessa nas mesas e no chão mostra que ninguém vem aqui há muito tempo."
+  },
+  "41": {
+   "Params[3]": "Está \"limpo\"."
+  },
+  "50": {
+   "Params[2]": "Vocês deixaram duas trilhas nítidas de pegadas, como se tivessem caminhado por neve marrom-escura."
+  },
+  "53": {
+   "Params[2]": "Com isso, você deduz que nada perturbou a cidade desde seu abandono."
+  },
+  "62": {
+   "Params[1]": "Este lugar está \"limpo\" demais."
+  },
+  "63": {
+   "Params[2]": "\"Limpo\" não por estar arrumado e sem sujeira, mas porque não há indício de infecção pelo Vírus Punishing."
+  },
+  "69": {
+   "Params[2]": "Será que evacuaram antes de tudo dar merda?"
+  },
+  "87": {
+   "Params[2]": "Deve haver muitos mecanoides e drones aqui para manter uma cidade deste tamanho."
+  },
+  "97": {
+   "Params[2]": "Diga a verdade: qual foi a sensação mais forte desde que você pisou aqui?"
+  },
+  "100": {
+   "Params[2]": "Ótimo. Honestidade é uma virtude de guerreiro. Já o medo é o que mantém um guerreiro vivo."
+  },
+  "101": {
+   "Params[2]": "Você está com medo. Mas já pensou do quê?"
+  },
+  "109": {
+   "Params[2]": "Já faz algum tempo desde que Vera causou a confusão. Vocês até conversaram, mas o lugar continua estranhamente silencioso. A porta destruída do escritório parece uma crosta de ferida sob a luz vermelha de emergência."
+  },
+  "125": {
+   "Params[2]": "Levaram toda a comida para seus esconderijos? Se foi isso... qual foi o último lugar onde ficaram?"
+  },
+  "127": {
+   "Params[2]": "Vera faz as duas perguntas que incomodam você desde a chegada."
+  },
+  "129": {
+   "Params[2]": "A placa sobre ela revela o nome de sua dona."
+  },
+  "130": {
+   "Params[2]": "—Diretora de pesquisa: Lustrous."
+  },
+  "158": {
+   "Params[2]": "Pelo que sabemos, acreditamos que o Vírus Punishing pode infectar diretamente o corpo humano e é capaz de tomar a mente de um mecanoide."
+  },
+  "173": {
+   "Params[2]": "Ajustei os rumos da pesquisa para reproduzir o ambiente do primeiro reator e descobrir de onde veio o vírus. É o mais perto que podemos chegar de \"salvar o mundo\"."
+  },
+  "181": {
+   "Params[2]": "Mesmo assim, não posso negar: foi a primeira vez que \"joguei a moeda\" duas vezes."
+  },
+  "192": {
+   "Params[2]": "Como eram loucos, a ponto de tentar reproduzir o primeiro reator?"
+  },
+  "197": {
+   "Params[2]": "Ah, é? Justo. Afinal, você é um dos capachos do presidente. Em outras palavras, também não acha que o que está passando seja uma lição a aprender, não é?"
+  },
+  "199": {
+   "Params[2]": "Nós dois sabemos que você e a Gray Raven derrotaram o Polífago, e que a Maré Vermelha foi destruída com sua ajuda. Mesmo assim, ninguém recebeu você como herói! Você foi para a forca: só medo, suspeita, tormento, exploração..."
+  },
+  "200": {
+   "Params[2]": "É isso que não entendo em você. Já viu a verdadeira face do Parlamento! Por que ainda arrisca a vida por eles?"
+  },
+  "211": {
+   "Params[1]": "Eu não escolhi o Parlamento."
+  },
+  "223": {
+   "Params[2]": "\"Escolhi a humanidade\"... Meu Deus, é fascinante como você diz uma coisa dessas tão a sério!"
+  },
+  "228": {
+   "Params[2]": "Parece que preciso explicar de novo para você entender por que chamei isso de \"idiotice\"."
+  },
+  "229": {
+   "Params[2]": "Imagine que você acenda uma tocha e encontre sob seus pés um cordão detonante que segue pela escuridão. Sua primeira reação não deveria ser apagar o fogo?"
+  }
+ },
+ "moviezx02109ba": {
+  "3": {
+   "Params[2]": "Além dos diários dos pesquisadores, não há mais nada de útil no escritório."
+  },
+  "5": {
+   "Params[2]": "Vocês deixam o prédio e voltam para o lado de fora."
+  },
+  "6": {
+   "Params[2]": "Dá para ver relâmpagos no céu distante."
+  },
+  "7": {
+   "Params[2]": "A nuvem de tempestade a leste avançou mesmo para a cidade. A chuva ainda não chegou, mas o som dos trovões, sim."
+  },
+  "8": {
+   "Params[2]": "Uma tempestade logo vai envolver a cidade. O som das ondas se aproxima."
+  },
+  "9": {
+   "Params[2]": "A cidade já submergiu bastante."
+  },
+  "10": {
+   "Params[2]": "De uma rua da cidade principal, você já não vê a plataforma de pouso. Só o topo de algumas cidades-satélites continua acima da água."
+  },
+  "12": {
+   "Params[2]": "A cidade continua afundando. Não sei se a proteção do limite de submersão ainda funciona. Se não parar de descer, a pressão da água vai destruir tudo."
+  },
+  "13": {
+   "Params[2]": "Temos duas opções: ou achamos um jeito de impedir a submersão da cidade, ou vamos direto para o reator, torcendo para encontrar alguma informação importante antes que tudo vá pelos ares."
+  },
+  "14": {
+   "Params[2]": "Seja qual for a escolha, não vamos conseguir descobrir... onde eles estão. Não temos tempo de revistar todos esses prédios um por um."
+  },
+  "15": {
+   "Params[1]": "Esses Corrompidos são meio estranhos."
+  },
+  "17": {
+   "Params[2]": "Vera assente."
+  },
+  "18": {
+   "Params[2]": "Há claramente dois tipos de Corrompidos aqui."
+  },
+  "19": {
+   "Params[2]": "Um deles são os Robôs de Limpeza que serviam a esta base. Os emblemas nesses mecanoides são evidentes."
+  },
+  "20": {
+   "Params[2]": "Os outros... Não dá para saber de onde vieram."
+  },
+  "22": {
+   "Params[2]": "Devem ser Corrompidos que infestaram o oceano próximo há pouco tempo. Foram eles que trouxeram o Vírus Punishing para cá."
+  },
+  "23": {
+   "Params[3]": "O nível de desgaste deles é diferente."
+  },
+  "24": {
+   "Params[2]": "Vera examina os restos de Corrompidos espalhados pelo chão."
+  },
+  "25": {
+   "Params[2]": "As máquinas da base têm só uma leve infecção. O desgaste causado pela água do mar mal se nota."
+  },
+  "26": {
+   "Params[2]": "Como não estão infectadas há muito tempo, seu desejo de atacar humanos é mais contido."
+  },
+  "28": {
+   "Params[2]": "Hah, que fim infeliz para um paraíso. Depois de tantos anos isolado do mundo infectado pelo Vírus Punishing, vai cair do mesmo jeito."
+  },
+  "31": {
+   "Params[2]": "Achou que eu estava com pena?"
+  },
+  "32": {
+   "Params[2]": "Não se engane. Não dou a mínima para este lugar, tanto faz se for destruído ou não. Só quero saber onde diabos fica esse reator de ponto zero. Será que precisamos vasculhar cada sala daqui?"
+  },
+  "33": {
+   "Params[2]": "Que droga. Se os humanos sumiram, por que essas barreiras eletromagnéticas ainda funcionam?"
+  },
+  "34": {
+   "Params[1]": "Podemos perguntar àqueles mecanoides."
+  },
+  "35": {
+   "Params[2]": "Vera olha de relance para o Robô de Limpeza caído no chão."
+  },
+  "36": {
+   "Params[2]": "Quer perguntar a esses pedaços de sucata?"
+  },
+  "37": {
+   "Params[1]": "Eles só têm uma leve infecção."
+  },
+  "38": {
+   "Params[2]": "Isso significa que talvez ainda dê para se comunicar com os circuitos lógicos deles."
+  },
+  "40": {
+   "Params[2]": "Depois de algum tempo."
+  },
+  "42": {
+   "Params[2]": "Você tem bastante prática com esse tipo de coisa. Imagino que Lee tenha lhe dado umas aulas?"
+  },
+  "43": {
+   "Params[2]": "E então? Nossa sucata aqui abriu o coração com você, Comandante?"
+  },
+  "44": {
+   "Params[1]": "(Transferir a Vera os dados decifrados)"
+  },
+  "45": {
+   "Params[2]": "Todos os Robôs de Limpeza da base estão na mesma rede local. Você identificou as rotas de patrulha deles."
+  },
+  "46": {
+   "Params[2]": "Vera responde logo depois de ler os dados."
+  },
+  "47": {
+   "Params[2]": "As rotas de patrulha formam um \"ninho\" tridimensional, em que cada \"galho\" é um corredor ou uma tubulação."
+  },
+  "48": {
+   "Params[2]": "Entendi... O que é aquilo no centro do ninho? Por que todos os Robôs de Limpeza contornam o lugar? Nem carregaram a planta dele no sistema dos robôs."
+  },
+  "49": {
+   "Params[1]": "Deve exigir uma autorização mais alta."
+  },
+  "50": {
+   "Params[2]": "Tão alta que os humanos não deixavam entrar mecanoides desse nível."
+  },
+  "52": {
+   "Params[1]": "(Assentir)"
+  },
+  "53": {
+   "Params[2]": "Ótimo. Então agora vamos subir ou descer?"
+  },
+  "54": {
+   "Params[1]": "Descer."
+  },
+  "56": {
+   "Params[1]": "Nosso tempo está acabando."
+  },
+  "57": {
+   "Params[2]": "Não precisa me lembrar. Mas agora... precisamos romper essas barreiras."
+  }
+ },
+ "moviezx02109ea": {
+  "4": {
+   "Params[2]": "Essas barreiras eletromagnéticas só servem para deter intrusos. Parecem um sistema básico de defesa da base."
+  },
+  "5": {
+   "Params[2]": "Identidades que não estão nos registros da cidade são barradas."
+  },
+  "6": {
+   "Params[1]": "Que estranho."
+  },
+  "7": {
+   "Params[2]": "Pois é. Você também notou?"
+  },
+  "9": {
+   "Params[2]": "Isso significa que as barreiras não detiveram o \"inimigo\" que entrou em Atlantis antes de vocês e acionou o mecanismo de submersão."
+  },
+  "10": {
+   "Params[2]": "Quem diabos... estamos enfrentando?"
+  },
+  "11": {
+   "Params[2]": "Não me diga que a cidade é mal-assombrada."
+  }
+ },
+ "moviezx02113ba": {
+  "27": {
+   "Params[2]": "De repente, Vera ergue a mão e faz você parar."
+  },
+  "76": {
+   "Params[2]": "O silêncio retorna. Vera franze a testa enquanto retira a lança-estandarte da parede."
+  },
+  "78": {
+   "Params[2]": "O que está acontecendo aqui...? Como uma Ascendente descobriu este lugar?"
+  },
+  "79": {
+   "Params[2]": "O presidente não disse que as coordenadas daqui eram secretas? Como até uma peixinha dessas conseguiu descobrir?"
+  },
+  "84": {
+   "Params[2]": "Você e Vera correm até o painel de controle no centro."
+  },
+  "90": {
+   "Params[2]": "O sistema de controle central não é tão complexo quanto você imaginava. Sistemas assim seguem um padrão parecido. O que você aprendeu com Lee no tempo livre finalmente é útil."
+  },
+  "91": {
+   "Params[2]": "Mas—"
+  },
+  "96": {
+   "Params[2]": "O indicador de quanto a cidade afundou continua subindo, enquanto todas as opções estão bloqueadas pelo comando de continuar a submersão."
+  },
+  "114": {
+   "Params[1]": "Diretor de Comunicações"
+  },
+  "116": {
+   "Params[1]": "Diretor de Comunicações"
+  },
+  "118": {
+   "Params[1]": "Diretor de Comunicações"
+  },
+  "120": {
+   "Params[1]": "Diretor de Comunicações"
+  },
+  "124": {
+   "Params[1]": "Diretor de Comunicações"
+  },
+  "127": {
+   "Params[2]": "Ela conclui de forma concisa e olha para a diretora administrativa."
+  },
+  "131": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "138": {
+   "Params[1]": "Diretor de Dados"
+  },
+  "139": {
+   "Params[1]": "Diretor de Robótica"
+  },
+  "147": {
+   "Params[1]": "Diretor de Logística"
+  },
+  "149": {
+   "Params[1]": "Diretor de Logística"
+  },
+  "150": {
+   "Params[1]": "Diretor de Logística"
+  },
+  "156": {
+   "Params[1]": "Diretor de Logística"
+  },
+  "158": {
+   "Params[1]": "Diretor Médico"
+  },
+  "160": {
+   "Params[1]": "Diretor Médico"
+  },
+  "162": {
+   "Params[1]": "Diretor Médico"
+  },
+  "163": {
+   "Params[1]": "Diretor Médico"
+  },
+  "164": {
+   "Params[1]": "Diretor Médico"
+  },
+  "174": {
+   "Params[2]": "A diretora administrativa começa a recolher as pastas da mesa."
+  },
+  "176": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "185": {
+   "Params[2]": "Coloquei nossa primeira e última reunião \"coletiva\" no início deste vídeo. Suponho que qualquer humano sensato entenda o que aconteceu com a base depois de assistir a ela."
+  },
+  "190": {
+   "Params[2]": "Não sou boa em registrar a história. Mas, se você chegou aqui e encontrou isto, deve ter curiosidade e estar em busca de respostas. Como eu. Sinto-me na obrigação de satisfazer sua curiosidade."
+  },
+  "200": {
+   "Params[2]": "Robótica. Sem os mecânicos e engenheiros, só me restou torcer para que nada importante quebrasse antes de termos resultados."
+  },
+  "201": {
+   "Params[2]": "Dados. Da mesma forma, sem os programadores, só me restou rezar para que os servidores e bancos de dados não falhassem."
+  },
+  "202": {
+   "Params[2]": "Pesquisa. Nosso último e mais essencial setor, sob minha liderança. Fizemos uma lista, e quem estivesse no topo morreria primeiro. Como eu era a peça-chave aqui, me colocaram no fim."
+  },
+  "211": {
+   "Params[2]": "Correção: não é que ele não tenha aparecido. Ele apareceu, mas não pôde ser observado."
+  },
+  "215": {
+   "Params[2]": "Em outras palavras, algum tipo de energia os \"absorveu\"."
+  },
+  "220": {
+   "Params[2]": "A \"água\" que absorveu o Vírus Punishing. Explicar os detalhes levaria tempo demais, mas chamo essa tecnologia de \"Arquivo Ômega\"."
+  },
+  "223": {
+   "Params[2]": "Por um segundo, a \"máquina\" fria mostra um pouco de calor, com uma tristeza escondida por baixo."
+  },
+  "224": {
+   "Params[2]": "De qualquer forma, a você, ou a vocês, que buscam respostas: vocês vieram de longe. Esta é sua recompensa."
+  }
+ },
+ "moviezx02114ba": {
+  "7": {
+   "Params[2]": "Todas as perguntas que surgiram no caminho até aqui foram respondidas."
+  },
+  "9": {
+   "Params[2]": "Mas todo o combustível foi consumido, e quase não restou brasa."
+  },
+  "23": {
+   "Params[2]": "De repente, ela se lembra de por que Nikola a recrutou."
+  },
+  "37": {
+   "Params[2]": "Não apagaria porque quero descobrir o que há no fim da escuridão."
+  },
+  "38": {
+   "Params[2]": "Quero encontrar quem colocou o cordão detonante e dar uma surra nessa pessoa."
+  },
+  "40": {
+   "Params[2]": "—Não perca a coragem de ir mais longe só porque estamos sendo saqueados."
+  },
+  "41": {
+   "Params[2]": "—Agarre, conquiste, caia e se levante de novo. Continue."
+  },
+  "48": {
+   "Params[2]": "Se tivessem parado, ainda acreditariam que a Terra é o centro do universo. Pensariam que o fogo e os relâmpagos são a ira dos deuses. Ainda se esconderiam dos predadores nas árvores."
+  },
+  "49": {
+   "Params[2]": "Newton disse que os humanos brincavam na praia, junto ao oceano da verdade. Ou talvez estejamos no escuro, temendo o desconhecido. Mas erguemos a tocha mais alto a cada vez. Porque somos curiosos."
+  },
+  "54": {
+   "Params[2]": "Você também perdeu o juízo, sabia?"
+  },
+  "55": {
+   "Params[1]": "É preciso ser igual para reconhecer."
+  },
+  "58": {
+   "Params[2]": "Um \"crac!\" súbito interrompe a conversa de vocês."
+  },
+  "63": {
+   "Params[3]": "Mas o sistema de controle central..."
+  },
+  "77": {
+   "Params[2]": "O chão continua tremendo. À medida que a água invade os níveis inferiores de Atlantis, a corrente de ar atrás de vocês se fortalece, como o último suspiro de alguém que se afoga."
+  },
+  "80": {
+   "Params[2]": "O alarme dispara. Não por causa da água que invade, mas por causa de vocês, os invasores."
+  },
+  "84": {
+   "Params[3]": "Nosso tempo está acabando."
+  }
+ },
+ "moviezx02114ea": {
+  "3": {
+   "Params[2]": "Depois de remover todos os obstáculos do caminho, vocês encontram os rastros de Lamia rumo ao observatório."
+  },
+  "4": {
+   "Params[2]": "Arranhões longos e profundos marcam as paredes de metal, marcas que só a lâmina dupla dela poderia deixar."
+  },
+  "6": {
+   "Params[2]": "Ela está mesmo atrás dos dados do reator de ponto zero."
+  },
+  "8": {
+   "Params[2]": "Será que está?"
+  },
+  "9": {
+   "Params[2]": "Você não consegue deixar de se perguntar."
+  },
+  "10": {
+   "Params[2]": "Só que ninguém pode responder agora."
+  }
+ },
+ "moviezx02115ba": {
+  "3": {
+   "Params[2]": "Depois daquela primeira e última reunião..."
+  },
+  "8": {
+   "Params[2]": "A diretora administrativa fecha o fecho metálico da maleta e sorri para a diretora de pesquisa."
+  },
+  "9": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "10": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "11": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "13": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "14": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "17": {
+   "Params[1]": "Diretora Administrativa",
+   "Params[2]": "Por isso os nutrientes vão para a sua parte do cérebro. Faça o que precisa fazer."
+  },
+  "19": {
+   "Params[2]": "A diretora administrativa assente para os outros à mesa."
+  },
+  "21": {
+   "Params[1]": "Diretor de Dados"
+  },
+  "28": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "32": {
+   "Params[1]": "Diretora Administrativa",
+   "Params[2]": "Eu \"vou\" primeiro. Tentem ficar longe o máximo que puderem."
+  },
+  "33": {
+   "Params[1]": "Diretora Administrativa",
+   "Params[2]": "Sentimos muito por ser você quem terá de carregar tudo no final."
+  },
+  "52": {
+   "Params[2]": "Receio não conseguir cumprir essa promessa."
+  },
+  "68": {
+   "Params[2]": "A mulher que você viu nos vídeos está sentada em silêncio numa cadeira próxima."
+  },
+  "71": {
+   "Params[2]": "Em silêncio, Vera caminha até a mulher e se apoia sobre um joelho."
+  },
+  "78": {
+   "Params[2]": "Diferentemente dos outros, Lustrous não morreu de fome. Ela escolheu pôr fim à própria vida."
+  },
+  "80": {
+   "Params[2]": "\"Só consegue ir até aqui\"... Então que diabos é isto?"
+  },
+  "83": {
+   "Params[2]": "Muito bem. Vou tomar isso de você—"
+  },
+  "87": {
+   "Params[2]": "Constructos não precisam comer. Tecnicamente, o que ela faz não tem propósito."
+  },
+  "88": {
+   "Params[2]": "Mas Vera continua enfiando um biscoito atrás do outro na boca, como num ritual em que recebe o bastão."
+  },
+  "93": {
+   "Params[2]": "Eu aguento."
+  },
+  "94": {
+   "Params[2]": "Vou carregar seus sonhos, seu futuro, sua vontade de viver, sua dor perdida... Vou carregar tudo."
+  },
+  "95": {
+   "Params[2]": "Ela se levanta, põe a mão dentro do casaco de Lustrous e retira o \"legado\" deles."
+  }
+ },
+ "moviezx02116ba": {
+  "5": {
+   "Params[2]": "Vera salta para o telhado e vê a Ascendente híbrida humanoide não muito longe. Lamia ergue um pouco a cabeça, olhando o céu e deixando a chuva tocar seu rosto."
+  },
+  "6": {
+   "Params[2]": "Mesmo sem esperar que ela obedeça, Vera ergue a lança-estandarte, aponta para Lamia e a ameaça em voz alta."
+  },
+  "19": {
+   "Params[2]": "Isto é meu... Parem de perturbar este lugar... Afunde—"
+  }
+ },
+ "moviezx02116ea": {
+  "11": {
+   "Params[2]": "A lâmina dupla e a lança-estandarte se chocam, produzindo um som agudo."
+  },
+  "33": {
+   "Params[2]": "Fique longe... Fique longe! Snif... Aargh—"
+  },
+  "36": {
+   "Params[2]": "Ela continua recuando. Outra onda atinge a plataforma. Como quem tenta fugir, Lamia dá as costas à lança e salta para dentro da onda."
+  }
+ },
+ "moviezx02117ba": {
+  "6": {
+   "Params[2]": "Com uma das mãos na lança-estandarte, Vera fica no chão, meio sentada, meio ajoelhada."
+  },
+  "10": {
+   "Params[2]": "É estranho ter se disposto a ir tão longe, pensa ela. Ao contrário do habitual, não encontra uma resposta imediata. Faz muito tempo que não se sente tão inquieta."
+  },
+  "15": {
+   "Params[2]": "Com esforço, Vera ergue os olhos e vê um pontinho preto se aproximando: uma aeronave de transporte, mas não da Kurono."
+  },
+  "16": {
+   "Params[2]": "É uma aeronave de transporte de Babylonia, com o emblema da Gray Raven nas asas."
+  },
+  "18": {
+   "Params[2]": "Que... atraso dos infernos."
+  },
+  "25": {
+   "Params[2]": "Antes que Vera reaja, antes mesmo de entender o que está acontecendo, a cidade começa a subir em alta velocidade. Coberta de água, ela se banha no reflexo do sol."
+  },
+  "39": {
+   "Params[2]": "Como o astronauta da Apollo 11 fincando a bandeira na Lua, Vera finca a lança-estandarte ao seu lado."
+  },
+  "45": {
+   "Params[2]": "...Eles \"conquistaram\" a Terra outra vez."
+  },
+  "50": {
+   "Params[0]": "Infelizmente, não tenho tempo para provar sua validade. Deixo isso com vocês, que buscarão respostas amanhã."
+  },
+  "52": {
+   "Params[0]": "Tenho pensado na \"lógica\" do surgimento do Vírus Punishing. Duvido que a energia de ponto zero, por si só, possa criá-lo."
+  },
+  "81": {
+   "Params[0]": "Esta será minha última entrada no diário. A quem buscar respostas amanhã—"
+  },
+  "83": {
+   "Params[0]": "Não entre mansamente naquela boa noite,"
+  },
+  "85": {
+   "Params[0]": "Enfureça-se, enfureça-se contra a luz que se apaga."
+  }
+ }
+}
