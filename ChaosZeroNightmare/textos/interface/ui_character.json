@@ -49,7 +49,7 @@
   "ui_character_profile_faction": ["Affiliated Faction", "Facção Afiliada"],
   "ui_character_level_up_btn_auto": ["Auto Register", "Registro Automático"],
   "ui_character_level_up_title": ["Level Up", "Subir Nível"],
-  "ui_character_manage_btn_psychosis": ["Proceed to Epione Center", "Ir para Epione Center"],
+  "ui_character_manage_btn_psychosis": ["Proceed to Epione Center", "Ir para o Centro Epione"],
   "ui_character_ascend_btn_require_account_level": ["Reach Captain Level {0}", "Alcance o Nível de Comandante {0}"],
   "ui_character_ascend_msg_require_account_level": ["Promotion becomes available upon reaching Captain Level {0}.", "Promoção disponível ao atingir o Nível de Comandante {0}."],
   "ui_character_level_up_btn_auto_require_money": ["Not enough Units.", "Units insuficientes."],

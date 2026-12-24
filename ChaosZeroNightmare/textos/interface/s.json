@@ -19,7 +19,7 @@
   "s_cri_dmg_rate": ["Critical Damage", "Dano Crítico"],
   "s_cri_inc_add": ["Critical Chance", "Chance de Crítico"],
   "s_cri_dmg_rate_inc_add": ["Critical Damage", "Dano Crítico"],
-  "s_egb_rate": ["Attribute Ravage Damage Amount", "Quantidade de Dano de Devastação de Atributo"],
+  "s_egb_rate": ["Attribute Ravage Damage Amount", "Quantidade de Dano de Ruína de Atributo"],
   "s_dph_res": ["Chaos Contamination Level Resistance", "Resistência ao Nível de Contaminação do Caos"],
   "s_weak_ego_dmg_rate": ["Weakness Damage", "Dano de Fraqueza"],
   "s_charging_power": ["Ego Recovery", "Recuperação de Ego"],

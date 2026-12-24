@@ -361,7 +361,7 @@ def novo(jogo, qtd, prefixo='', memoria=True, busca='', desde=''):
     termos = {}
     for x in resto.values():
         for t in G.termos_em(x['en'], g):
-            termos[t['termo']] = t
+            termos[t['termo'], t['traducao']] = t   # um termo pode ter uma entrada por sentido
     print(f'# lote {nome}: traduza para traducao/lotes/{nome}_pt.json = {{id: PT}} (regras em TRANSLATION_GUIDE.md)')
     if termos:
         print('#glossário: ' + '; '.join(G.formatar(termos.values())))

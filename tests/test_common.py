@@ -149,6 +149,21 @@ class QAComum(unittest.TestCase):
         self.assertIn('| Pinion | Asa | fem. |  | asa de ave; a peça = pinhão | — |', G.tabela([t]))
         self.assertTrue(G.validar([dict(t, contexto=1)]))
 
+    def test_glossario_varios_sentidos(self):
+        a = {'termo': 'Order', 'traducao': 'Ordem', 'categoria': 'atributo', 'genero': 'f', 'notas': '',
+             'contexto': 'organização', 'variantes': ['Pedido'], 'status': 'aprovado', 'maiusculas': True}
+        b = dict(a, traducao='Pedir', categoria='interface', genero=None, contexto='comida', variantes=['Ordenar'])
+        self.assertEqual(G.validar([a, b]), [])
+        self.assertTrue(G.validar([a, dict(b, contexto='')]))
+        self.assertTrue(G.validar([a, dict(b, traducao='Ordem')]))
+        g = G.compilar([a, b])
+        self.assertEqual(Q.glossario('Order coffee', 'Pedir café', g), [])
+        self.assertEqual(Q.glossario('Chaos Order', 'Ordem do Caos', g), [])
+        self.assertEqual(Q.glossario('Order coffee', 'Mandar café', g), ['glossario:Order'])
+        self.assertEqual(Q.variantes('Pedir um Pedido', g), [])
+        self.assertEqual([v for t, v in Q.variantes('Ordenar café', g)], ['Ordenar'])
+        self.assertEqual(len(G.termos_em('Order coffee', g)), 2)
+
     def test_glossario(self):
         self.assertEqual(Q.glossario('A Construct', 'Um Construto', self.g), [])
         self.assertEqual(Q.glossario('A Construct', 'Um robô', self.g), ['glossario:Construct'])

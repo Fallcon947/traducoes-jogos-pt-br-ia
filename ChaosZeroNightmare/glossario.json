@@ -6,7 +6,18 @@
   "genero": null,
   "notas": "o protagonista (pode ser homem ou mulher): \"Comandante\" serve aos dois; não use adjetivos com gênero referidos a ele",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "contexto": "o protagonista"
+ },
+ {
+  "termo": "Captain",
+  "traducao": "Capitão",
+  "categoria": "tratamento",
+  "genero": "m",
+  "notas": "feminino \"capitã\"; Khalipe é \"a líder\" ou \"a capitã\"",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "quem comanda outra nave, tropa ou guarda (a Estrela Sombria, a guarda)"
  },
  {
   "termo": "Holy Monarch",
@@ -78,7 +89,7 @@
   "genero": "f",
   "notas": "garota que materializa contos de fadas; resgatada de piratas por Amir; fala com metáforas de contos",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -88,7 +99,7 @@
   "genero": "m",
   "notas": "androide doméstico que sonha em fazer parte de uma família",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -98,7 +109,7 @@
   "genero": "f",
   "notas": "fabricante de poções atrapalhada (Ironrain); alonga o fim das frases",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -108,7 +119,7 @@
   "genero": "f",
   "notas": "investigadora do SID; preza regras e princípios; perfeccionista",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -118,7 +129,7 @@
   "genero": "f",
   "notas": "líder tranquila e lógica, com um lado inquietante; fica brincalhona com quem gosta",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -128,7 +139,7 @@
   "genero": "f",
   "notas": "personagem central da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -138,7 +149,7 @@
   "genero": null,
   "notas": "faroleira que guia a Ark pelo espaço; o inglês usa \"they\": use formas neutras",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -148,7 +159,7 @@
   "genero": "f",
   "notas": "a jovem Monarca Sagrada de Haven, filha de Sir Christian e Dama Daphne; \"Lady Azelante\" (criança) = \"senhorita Azelante\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -158,7 +169,7 @@
   "genero": "f",
   "notas": "comandante prodígio que quer parecer adulta; neta de uma soldado lendária; adora barras de chocolate",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -168,7 +179,7 @@
   "genero": "f",
   "notas": "vampira enfermeira (\"Rainha do Sangue\") que evita sugar sangue",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -178,7 +189,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -188,7 +199,7 @@
   "genero": "f",
   "notas": "secretária de Kayron, que salvou a vida dela",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -198,7 +209,7 @@
   "genero": "m",
   "notas": "mágico que quer enganar o mundo; busca a imortalidade (\"o mundo é uma ilusão\")",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -208,7 +219,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -221,7 +232,7 @@
    "Sr. Christian",
    "senhor Christian"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -231,8 +242,19 @@
   "genero": "f",
   "notas": "personagem central da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
-  "traduzir": false
+  "status": "aprovado",
+  "traduzir": false,
+  "contexto": "a personagem"
+ },
+ {
+  "termo": "Dahlia",
+  "traducao": "dália",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "minúscula no meio da frase",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "a flor; Dahlia comenta que tem o mesmo nome"
  },
  {
   "termo": "Daphne",
@@ -241,7 +263,7 @@
   "genero": "f",
   "notas": "mãe de Azelante, da Geração Dourada de Haven; \"Lady Daphne\" = \"Dama Daphne\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -261,7 +283,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -271,7 +293,7 @@
   "genero": "f",
   "notas": "trabalha com o Comandante no Sistema Zero",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -281,7 +303,7 @@
   "genero": "f",
   "notas": "chefe da equipe técnica da Terrascion na SS Nightmare; fria por fora, admira o Comandante",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -291,7 +313,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -301,7 +323,7 @@
   "genero": "f",
   "notas": "arma biológica da Klein Bio (Peltion), com medo de ficar sem função",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -311,7 +333,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -322,7 +344,7 @@
   "genero": "f",
   "notas": "agente da SS Nightmare que manipula plantas; quer devolver a vida vegetal à Terra",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -332,7 +354,7 @@
   "genero": "f",
   "notas": "ex-cobaia GA01; resgatada pelo Comandante, vive na SS Nightmare; procura Narja",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -342,7 +364,7 @@
   "genero": "f",
   "notas": "cadete naval de Clear Harbor; gentil, raramente se irrita; come muito, adora doces",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -353,7 +375,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -363,7 +385,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -373,7 +395,7 @@
   "genero": "m",
   "notas": "faz-tudo da Azure Merchant Guild (Hugo's Solutions, na Caravan Ark); preguiçoso fora do trabalho",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -383,7 +405,7 @@
   "genero": "f",
   "notas": "controla sombras; perdeu a família num acidente e ficou muda por anos; fala pouco e curto",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -397,7 +419,7 @@
    "Sr. Judas",
    "senhor Judas"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -407,7 +429,7 @@
   "genero": "m",
   "notas": "\"lobo leal\" da White Altair; calado, fiel a Khalipe a ponto de exagerar",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -417,7 +439,7 @@
   "genero": "m",
   "notas": "Desperto sem memória do passado; quer paz; salvou a vida de Bria",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -427,7 +449,7 @@
   "genero": "f",
   "notas": "líder da White Altair; carisma gentil, sobrecarregada pela Familia",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -437,7 +459,7 @@
   "genero": null,
   "notas": "divindade de quem Rossweisse é Apóstola",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -447,7 +469,7 @@
   "genero": "m",
   "notas": "aventureiro animado e atrevido; gêmeo mais velho de Luke; pinta o cabelo de vermelho",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -457,7 +479,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -467,7 +489,7 @@
   "genero": "m",
   "notas": "tático frio e direto, gentil por dentro; gêmeo mais novo de Lucas",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -487,7 +509,7 @@
   "genero": "f",
   "notas": "aventureira da White Altair; busca emoção e tesouros, com alegria infantil",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -497,7 +519,7 @@
   "genero": "f",
   "notas": "\"Escudo que Abraça\": ar distraído, cuida dos outros e abraça quem está sofrendo",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -507,7 +529,7 @@
   "genero": "f",
   "notas": "última discípula da tribo Xiang, da Terra; segue o ensinamento de \"amar a todos\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -517,7 +539,7 @@
   "genero": "f",
   "notas": "estudante e combatente; detesta violência, mas luta no lugar de alguém que admirava; responsável",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -527,7 +549,7 @@
   "genero": "f",
   "notas": "manipula o tempo (White Altair); fala de si na 3ª pessoa por causa da Fissura Temporal",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -537,7 +559,7 @@
   "genero": "f",
   "notas": "ex-cobaia NA02 de Peltion; exausta e desiludida; procura Gaya",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -547,7 +569,7 @@
   "genero": "f",
   "notas": "autoproclamada maior estrela do rock do universo; confiante, alegre e muito curiosa",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -557,7 +579,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -568,7 +590,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -578,7 +600,7 @@
   "genero": "f",
   "notas": "sacerdotisa que manipula a luz e vê o futuro; emoções contidas, aura enigmática; trabalha com Quinto",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -588,7 +610,7 @@
   "genero": "m",
   "notas": "garoto que treina com a lança herdada do pai para cumprir uma promessa",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -598,7 +620,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -608,7 +630,7 @@
   "genero": null,
   "notas": "parceiro de trabalho de Orlea; gênero não confirmado",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -618,7 +640,7 @@
   "genero": "f",
   "notas": "agente jovem e animada da Terrascion, estudante da SS Edenity; excêntrica, fã da marca \"Coco\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -629,7 +651,7 @@
   "genero": "f",
   "notas": "\"Poetisa da Rosa Negra\": agente de elite da SS Justitia, fria e de sensibilidade delicada; escreve poesia; quem mais fala na história",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -639,7 +661,7 @@
   "genero": "f",
   "notas": "espadachim genial que sonha com o amor destinado e quer ser uma noiva comum",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -650,7 +672,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -660,7 +682,7 @@
   "genero": "f",
   "notas": "Apóstola de Kyrken (\"a Apóstola\")",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -670,7 +692,7 @@
   "genero": "f",
   "notas": "arqueira de força descomunal e muito medrosa (White Altair)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -680,7 +702,7 @@
   "genero": "f",
   "notas": "atiradora de elite da White Altair, tão discreta que todos esquecem dela",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -700,7 +722,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -710,7 +732,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -720,7 +742,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -731,7 +753,7 @@
   "genero": "f",
   "notas": "pioneira da família Leos (Sileyma); excêntrica, gentil do seu jeito",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -741,7 +763,7 @@
   "genero": null,
   "notas": "robô de combate da Ironrain, apelidado \"Lata\" (Tin Can); pronome \"it\" no inglês",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -751,7 +773,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -761,7 +783,7 @@
   "genero": "f",
   "notas": "personagem da história (sem biografia no jogo)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -771,7 +793,7 @@
   "genero": "f",
   "notas": "agente da SS Nightmare perseguida pelo azar; sente culpa por envolver os outros",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -781,7 +803,7 @@
   "genero": "f",
   "notas": "coelha criada por um pai rato, em crise de identidade; quer ser vilã da Black Spica, mas faz o bem",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -801,7 +823,7 @@
   "genero": "f",
   "notas": "vice-diretora do SID; brincalhona e provocadora, séria quando precisa",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -811,7 +833,7 @@
   "genero": "f",
   "notas": "pirralha da Black Spica, engenheira talentosa que só faz pegadinhas",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -821,9 +843,10 @@
   "genero": null,
   "notas": "IA do Projeto Caos Zero que roda o Sistema Zero (no texto também aparece em \"Zero In\", mecânica)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "a IA; em \"Zero In\" (Mira Travada), não é o nome"
  },
  {
   "termo": "Apostle",
@@ -832,7 +855,7 @@
   "genero": "m",
   "notas": "ser além do véu escolhido pelos deuses; no feminino, \"Apóstola\" (Rossweisse)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -856,9 +879,21 @@
   "genero": null,
   "notas": "espécie da Stella Familia de sangue mais puro",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "a espécie da Stella Familia"
+ },
+ {
+  "termo": "Azure",
+  "traducao": "Celeste",
+  "categoria": "carta",
+  "genero": null,
+  "notas": "\"Azure Fury\" = \"Fúria Azul-Celeste\"",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "a cor, em nomes de cartas e efeitos (Chama Celeste, Lumen Celeste)"
  },
  {
   "termo": "Azure Merchant Guild",
@@ -867,7 +902,7 @@
   "genero": "f",
   "notas": "guilda só da espécie Azure, sediada na Caravan Ark",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Black Spica",
@@ -904,7 +939,7 @@
   "genero": "f",
   "notas": "cada grupo da Stella Familia (\"a Familia\")",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -915,7 +950,7 @@
   "genero": "m",
   "notas": "ser além do véu que age em nome dos deuses",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -955,7 +990,7 @@
   "variantes": [
    "Pelotão Wolf"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Nihilum",
@@ -974,7 +1009,7 @@
   "genero": null,
   "notas": "Ark livre comandada por corporações; ex-membro da Terrascion",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -985,7 +1020,7 @@
   "genero": "m",
   "notas": "ancestrais abençoados pelas estrelas, origem da Stella Familia",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -995,7 +1030,7 @@
   "genero": null,
   "notas": "espécie dos \"Descendentes dos Deuses\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -1004,9 +1039,9 @@
   "traducao": "Departamento de Investigações Especiais",
   "categoria": "faccao",
   "genero": "m",
-  "notas": "da Terrascion; a sigla SID fica como está",
+  "notas": "da Terrascion; a sigla SID fica como está, no masculino: \"o SID\", \"do SID\"",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Stella Familia",
@@ -1018,7 +1053,7 @@
    "Família Stella",
    "Facção Stella Familia"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1038,7 +1073,7 @@
   "genero": "m",
   "notas": "quem vaga pelo espaço sem afiliação",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1050,7 +1085,7 @@
   "variantes": [
    "Altair Branco"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1060,7 +1095,7 @@
   "genero": "m",
   "notas": "facção mais poderosa da Galáxia do Caos, governada pelos Xeran",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Xeran",
@@ -1069,7 +1104,7 @@
   "genero": null,
   "notas": "espécie que governa o Império Xera",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -1089,7 +1124,7 @@
   "genero": null,
   "notas": "Ark com a administração do Império; nos nomes próprios, \"Ark\" fica em inglês",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1099,7 +1134,7 @@
   "genero": null,
   "notas": "Ark da Azure Merchant Guild",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1109,7 +1144,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "City of Mist",
@@ -1118,7 +1153,7 @@
   "genero": "f",
   "notas": "Caos no planeta Siren",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Dellang Shop",
@@ -1136,7 +1171,7 @@
   "genero": "f",
   "notas": "berço da humanidade, abandonada em 36 horas por causa do Caos",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1156,7 +1191,7 @@
   "genero": null,
   "notas": "planeta gêmeo de Speitz",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -1167,7 +1202,7 @@
   "genero": "m",
   "notas": "centro médico de saúde mental dos agentes",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Haven",
@@ -1204,7 +1239,7 @@
   "genero": null,
   "notas": "planeta do sistema Poseidon, lar dos elementais",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -1217,7 +1252,19 @@
   "variantes": [],
   "status": "aprovado",
   "traduzir": false,
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "a nave: \"a SS Nightmare\", \"a Nightmare\""
+ },
+ {
+  "termo": "Nightmare",
+  "traducao": "Pesadelo",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "sonho ruim, inclusive em títulos de episódio, conquistas e equipamentos"
  },
  {
   "termo": "Silence Street",
@@ -1226,7 +1273,7 @@
   "genero": "f",
   "notas": "Caos de pequeno porte na Terra",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Siren",
@@ -1235,7 +1282,7 @@
   "genero": null,
   "notas": "planeta enevoado do sistema Poseidon",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -1256,7 +1303,7 @@
   "genero": "f",
   "notas": "nave de Renoa e Wilhelmina: \"a SS Justitia\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1266,7 +1313,7 @@
   "genero": "m",
   "notas": "Caos no subterrâneo de Laino",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "The Blue Pot",
@@ -1275,7 +1322,7 @@
   "genero": "m",
   "notas": "Caos de pequeno porte na Terra",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "The Foretold Ruin",
@@ -1284,7 +1331,7 @@
   "genero": "f",
   "notas": "Caos de porte ultragrande na Terra",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Theater of Illusions",
@@ -1302,7 +1349,7 @@
   "genero": "f",
   "notas": "Caos de médio porte entre Speitz e Elvera",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Unidentified Area",
@@ -1345,10 +1392,22 @@
   "traducao": "Arca",
   "categoria": "conceito",
   "genero": "f",
-  "notas": "as naves-cidade das facções: \"a Arca\", plural \"Arcas\" (forma que a interface já usa); nos nomes próprios fica \"Ark\" (Cidade Ark, Ark Trion)",
+  "notas": "as naves-cidade das facções; plural \"Arcas\"",
   "variantes": [],
-  "status": "proposta",
-  "maiusculas": true
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "a nave-cidade, como palavra comum: \"a Arca\", \"as Arcas\""
+ },
+ {
+  "termo": "Ark",
+  "traducao": "Ark",
+  "categoria": "conceito",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "dentro de nome próprio: Cidade Ark, Ark Trion, Caravan Ark"
  },
  {
   "termo": "Awakened One",
@@ -1357,7 +1416,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Breakdown",
@@ -1384,7 +1443,7 @@
   "genero": "f",
   "notas": "o avanço do Caos a partir do núcleo",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Chaos Contamination",
@@ -1393,7 +1452,7 @@
   "genero": "f",
   "notas": "\"Chaos Contamination Level\" = Nível de Contaminação do Caos",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Chaos Core",
@@ -1411,7 +1470,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Chaos Outskirts",
@@ -1420,7 +1479,7 @@
   "genero": "f",
   "notas": "zona de baixa contaminação",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Chaos Purge",
@@ -1429,7 +1488,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Chaos Storm",
@@ -1438,7 +1497,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Chaos Zero Project",
@@ -1447,7 +1506,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Combatant",
@@ -1492,7 +1551,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Distortion",
@@ -1568,7 +1627,7 @@
   "genero": "m",
   "notas": "dispositivo que traz o agente de volta à nave-mãe",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Lumen",
@@ -1605,7 +1664,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1644,8 +1703,20 @@
   "variantes": [
    "Oblivion"
   ],
-  "status": "proposta",
-  "maiusculas": true
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "perda de memória causada pelo Caos, e a habilidade com esse nome"
+ },
+ {
+  "termo": "Oblivion",
+  "traducao": "Oblívio",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "o \"Monstro do Oblívio\" da história"
  },
  {
   "termo": "Partner",
@@ -1654,7 +1725,18 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "contexto": "unidade de apoio no jogo (Partner, Parceiro)"
+ },
+ {
+  "termo": "Partner",
+  "traducao": "Par",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "par romântico, de dança ou de encontro: \"fated partner\" = par predestinado"
  },
  {
   "termo": "Policy",
@@ -1663,7 +1745,18 @@
   "genero": "f",
   "notas": "políticas da Cidade Ark",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "contexto": "as políticas que o Comandante aprova na Cidade Ark"
+ },
+ {
+  "termo": "Policy",
+  "traducao": "Medida",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "regra ou prática adotada por empresa ou órgão"
  },
  {
   "termo": "Prism Module",
@@ -1700,7 +1793,28 @@
   "genero": null,
   "notas": "",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "contexto": "grupo de sobreviventes ou inimigos que restaram"
+ },
+ {
+  "termo": "Remnants",
+  "traducao": "Vestígios",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "também \"Resquícios\" em nomes já fixados (Resquícios de Ouro)",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "marcas ou sinais do que passou: memória, sonho, sucessão, fracasso"
+ },
+ {
+  "termo": "Remnants",
+  "traducao": "Restos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "sobras de coisas: destroços, cinzas, itens"
  },
  {
   "termo": "Routine Report",
@@ -1709,7 +1823,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Save Data",
@@ -1727,7 +1841,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1746,7 +1860,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1868,7 +1982,18 @@
    "Aumento de Taxa",
    "Aumento de Chance"
   ],
-  "status": "aprovado"
+  "status": "aprovado",
+  "contexto": "nome do evento ou do Resgate: \"Combatente com Chance Aumentada\""
+ },
+ {
+  "termo": "Rate Up",
+  "traducao": "Em destaque",
+  "categoria": "modo",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "a unidade anunciada: \"Rate-Up Combatant\" nas regras = Combatente em destaque"
  },
  {
   "termo": "Amplified Distress Signal",
@@ -1906,7 +2031,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1973,7 +2098,7 @@
   "variantes": [
    "AP"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Agony",
@@ -1993,7 +2118,19 @@
   "notas": "",
   "variantes": [],
   "status": "aprovado",
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "substantivo: a carta, a ação e o atributo"
+ },
+ {
+  "termo": "Attack",
+  "traducao": "Atacar",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "imperativo \"Ataque\"",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "verbo: opção de escolha numa Área Não Identificada e ordens"
  },
  {
   "termo": "Barrier",
@@ -2032,7 +2169,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2043,7 +2180,41 @@
   "notas": "",
   "variantes": [],
   "status": "aprovado",
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "efeito de combate, inclusive em \"Core Break\" (Quebra de Núcleo)"
+ },
+ {
+  "termo": "Break",
+  "traducao": "Colapso",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "o mesmo que Breakdown",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "estado do Combatente com Estresse no máximo (\"Break state\")"
+ },
+ {
+  "termo": "Break",
+  "traducao": "Romper",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "\"Break down the door\" = Arrombar a porta",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "verbo, fora do combate: romper o silêncio, as correntes"
+ },
+ {
+  "termo": "Break",
+  "traducao": "Pausa",
+  "categoria": "interface",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "descanso; \"Break Room\" = sala de descanso"
  },
  {
   "termo": "Bullet",
@@ -2054,7 +2225,7 @@
   "variantes": [
    "Munição"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2065,7 +2236,19 @@
   "notas": "",
   "variantes": [],
   "status": "aprovado",
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "efeito de combate"
+ },
+ {
+  "termo": "Burn",
+  "traducao": "Queimar",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "verbo: pôr fogo em algo"
  },
  {
   "termo": "Burning Life",
@@ -2083,7 +2266,7 @@
   "genero": "f",
   "notas": "também a carta de efeito negativo",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2093,7 +2276,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Cost",
@@ -2121,7 +2304,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2131,7 +2314,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2187,7 +2370,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Defense",
@@ -2235,7 +2418,30 @@
   "notas": "comprar cartas",
   "variantes": [],
   "status": "aprovado",
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "comprar cartas do baralho"
+ },
+ {
+  "termo": "Draw",
+  "traducao": "Atrair",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "\"draw attention\" = chamar a atenção",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "puxar para si: atrair a fumaça"
+ },
+ {
+  "termo": "Draw",
+  "traducao": "Desenhar",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "substantivo \"Desenho\"",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "fazer um desenho"
  },
  {
   "termo": "Draw Pile",
@@ -2253,7 +2459,7 @@
   "genero": "m",
   "notas": "sigla EP = PE",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Elite",
@@ -2262,7 +2468,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2272,8 +2478,20 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
-  "maiusculas": true
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "efeito de combate e atributo"
+ },
+ {
+  "termo": "Evasion",
+  "traducao": "Evasão",
+  "categoria": "interface",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "manobra de naves e projetos da Cidade Ark"
  },
  {
   "termo": "Exhaust",
@@ -2311,7 +2529,19 @@
   "notas": "",
   "variantes": [],
   "status": "aprovado",
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "estado do Combatente que cai em batalha"
+ },
+ {
+  "termo": "Faint",
+  "traducao": "Fraco",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "feminino \"Fraca\"",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "adjetivo: luz, cheiro ou sinal quase imperceptível"
  },
  {
   "termo": "Fixed Damage",
@@ -2329,7 +2559,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Fixed Shield",
@@ -2348,7 +2578,19 @@
   "notas": "",
   "variantes": [],
   "status": "aprovado",
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "efeito de combate"
+ },
+ {
+  "termo": "Focus",
+  "traducao": "Concentrar-se",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "imperativo \"Concentre-se\"",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "verbo: pôr a atenção em algo"
  },
  {
   "termo": "Fracture",
@@ -2357,7 +2599,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2367,7 +2609,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2377,7 +2619,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2397,7 +2639,7 @@
   "genero": "m",
   "notas": "palavra-chave ($Heal$); o substantivo é \"Cura\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2408,7 +2650,19 @@
   "notas": "",
   "variantes": [],
   "status": "aprovado",
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "atributo e barra de vida"
+ },
+ {
+  "termo": "Health",
+  "traducao": "Saúde",
+  "categoria": "interface",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "bem-estar, plano de saúde"
  },
  {
   "termo": "Hunger",
@@ -2417,7 +2671,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2427,7 +2681,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2437,7 +2691,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2447,7 +2701,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2457,7 +2711,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2467,7 +2721,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2479,7 +2733,7 @@
   "variantes": [
    "Metallization"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2489,7 +2743,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2519,7 +2773,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2529,7 +2783,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Ravage",
@@ -2538,8 +2792,20 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
-  "maiusculas": true
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "efeito que o inimigo sofre ao perder a Tenacidade, e \"Attribute Ravage\" (Ruína de Atributo)"
+ },
+ {
+  "termo": "Ravage",
+  "traducao": "Devastação",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "missão \"Chaos Core Ravage\" = Devastação do Núcleo do Caos"
  },
  {
   "termo": "Recover",
@@ -2548,7 +2814,7 @@
   "genero": null,
   "notas": "palavra-chave ($Recover$)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2558,7 +2824,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2570,7 +2836,7 @@
   "variantes": [
    "Reload"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2580,8 +2846,20 @@
   "genero": "f",
   "notas": "par de Morale (Moral)",
   "variantes": [],
-  "status": "proposta",
-  "maiusculas": true
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "efeito de combate, par de Morale (Moral)"
+ },
+ {
+  "termo": "Resolve",
+  "traducao": "Resolver",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "verbo: dar solução a um problema"
  },
  {
   "termo": "Retain",
@@ -2591,7 +2869,19 @@
   "notas": "palavra-chave de carta",
   "variantes": [],
   "status": "aprovado",
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "palavra-chave: a carta fica na mão no fim do turno"
+ },
+ {
+  "termo": "Retain",
+  "traducao": "Manter",
+  "categoria": "combate",
+  "genero": null,
+  "notas": "\"Mantém\"",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "Escudo, PA, postura ou efeito que continua ativo"
  },
  {
   "termo": "Scorched",
@@ -2600,7 +2890,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2659,7 +2949,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2669,7 +2959,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Unique",
@@ -2688,7 +2978,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2755,7 +3045,7 @@
   "genero": "m",
   "notas": "classe",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2785,7 +3075,7 @@
   "genero": "m",
   "notas": "classe",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2795,7 +3085,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Mutant",
@@ -2804,7 +3094,7 @@
   "genero": null,
   "notas": "",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2814,7 +3104,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Psionic",
@@ -2823,7 +3113,7 @@
   "genero": "m",
   "notas": "classe",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2833,8 +3123,20 @@
   "genero": "m",
   "notas": "classe",
   "variantes": [],
-  "status": "proposta",
-  "maiusculas": true
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "a classe"
+ },
+ {
+  "termo": "Ranger",
+  "traducao": "Caçador",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "só na carta \"Big Game Ranger\" = Caçador de Grandes Presas"
  },
  {
   "termo": "Signature Card",
@@ -2864,7 +3166,7 @@
    "Ailmento de status",
    "Problema de Status"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Striker",
@@ -2873,7 +3175,7 @@
   "genero": null,
   "notas": "classe",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2892,7 +3194,7 @@
   "genero": "f",
   "notas": "classe",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2973,7 +3275,19 @@
   "notas": "",
   "variantes": [],
   "status": "aprovado",
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "ordem, regra ou organização (Ordem do Caos, Roda da Ordem) e o atributo"
+ },
+ {
+  "termo": "Order",
+  "traducao": "Pedir",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "imperativo \"Peça\"; substantivo \"Pedido\"",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true,
+  "contexto": "pedir comida ou café, e os pedidos de compra"
  },
  {
   "termo": "Passion",
@@ -3168,9 +3482,20 @@
   "traducao": "Dominação",
   "categoria": "personagem",
   "genero": "f",
-  "notas": "chefe anjo de Diallos com auréola; não confundir com \"Dominion of Kyrken\" (Domínio de Kyrken)",
+  "notas": "chefe anjo de Diallos com auréola",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "contexto": "o chefe anjo de Diallos"
+ },
+ {
+  "termo": "Dominion",
+  "traducao": "Domínio",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "território ou poder: \"Dominion of Kyrken\" = Domínio de Kyrken; \"Dominion Shard\" = Fragmento de Domínio"
  },
  {
   "termo": "Sweet Dream",
@@ -3274,9 +3599,9 @@
  },
  {
   "termo": "Forest Guardian",
-  "traducao": "Guardião da Floresta",
+  "traducao": "Guardiã da Floresta",
   "categoria": "personagem",
-  "genero": "m",
+  "genero": "f",
   "notas": "julga forasteiros com a Roda da Ordem",
   "variantes": [],
   "status": "aprovado"
@@ -3802,9 +4127,30 @@
   "traducao": "Espadão",
   "categoria": "carta",
   "genero": "m",
-  "notas": "tipo de carta (\"cartas Espadão\"); a arma de Khalipe, Greatsword Aquila, é \"o Montante Aquila\"",
+  "notas": "\"cartas Espadão\"",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "contexto": "tipo de carta"
+ },
+ {
+  "termo": "Greatsword",
+  "traducao": "Espada larga",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "a arma, na narração (a de Nine)"
+ },
+ {
+  "termo": "Greatsword",
+  "traducao": "Montante",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "\"o Montante Aquila\"",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "o nome da arma de Khalipe, Greatsword Aquila"
  },
  {
   "termo": "Dark Blade",
@@ -3885,7 +4231,7 @@
   "genero": "f",
   "notas": "Combatente da parte 7 da história principal; pesquisadora do icor, animada e curiosa",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Tonya",
@@ -3894,7 +4240,7 @@
   "genero": "f",
   "notas": "Parceira da parte 7; companheira de Ethea, desconfiada",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Quadrille",
@@ -3903,7 +4249,7 @@
   "genero": "f",
   "notas": "robô companheira de Ethea; apelido \"Quadri\" (\"a Quadri\")",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Pathea",
@@ -3912,7 +4258,7 @@
   "genero": "f",
   "notas": "pesquisadora citada na parte 7, destinatária do icor",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Latiora",
@@ -3921,7 +4267,7 @@
   "genero": "f",
   "notas": "dona do laboratório no Planeta Altera; \"Ms. Latiora\" = \"Sra. Latiora\"",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Felicity",
@@ -3930,7 +4276,7 @@
   "genero": "f",
   "notas": "trabalha com Latiora; brincalhona",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Roger Scar",
@@ -3939,7 +4285,7 @@
   "genero": "m",
   "notas": "mestre da Estrela Sombria; arrogante",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Laine",
@@ -3948,7 +4294,7 @@
   "genero": null,
   "notas": "o inglês usa \"they\": formas neutras",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Goto",
@@ -3957,7 +4303,7 @@
   "genero": "m",
   "notas": "cozinheiro; trabalha com Maya",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -3967,7 +4313,7 @@
   "genero": "f",
   "notas": "garçonete, trabalha com Goto; às vezes fala de si na 3ª pessoa",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -3977,7 +4323,7 @@
   "genero": "f",
   "notas": "bióloga das receitas do Caos",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -3987,7 +4333,7 @@
   "genero": "m",
   "notas": "espírito maligno que ocupa Torres e Fortalezas",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -3997,7 +4343,7 @@
   "genero": "f",
   "notas": "temporada do Caos do build 229",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "ichor",
@@ -4006,7 +4352,7 @@
   "genero": "m",
   "notas": "substância da parte 7; minúsculo no meio da frase, como no inglês",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Chaos Provisioner",
@@ -4015,7 +4361,7 @@
   "genero": "m",
   "notas": "quem caça e cozinha no Caos; feminino \"Fornecedora do Caos\"",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Evil Spirit",
@@ -4024,16 +4370,27 @@
   "genero": "m",
   "notas": "espíritos corrompidos da floresta; minúsculo se o inglês também for",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Forest Keeper",
   "traducao": "Guardião da Floresta",
   "categoria": "faccao",
   "genero": "m",
-  "notas": "jovem que protege o Broto nos encontros de Evolução Semeada",
+  "notas": "protege o Broto nos encontros de Evolução Semeada; traços infantis",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado",
+  "contexto": "o jovem que protege o Broto (cena 405): o inglês usa \"it\""
+ },
+ {
+  "termo": "Forest Keeper",
+  "traducao": "Guardiã da Floresta",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "a mesma de \"Forest Guardian\"",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "a personagem adulta das cenas 804 e 905 e o monstro: o inglês usa \"her\""
  },
  {
   "termo": "Forest Guide",
@@ -4042,16 +4399,18 @@
   "genero": "m",
   "notas": "jovem que indica o caminho nos encontros",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "forest's proxy",
   "traducao": "representante da floresta",
   "categoria": "faccao",
   "genero": "f",
-  "notas": "\"a representante da floresta\"; nas cenas antigas (905s02) ficou \"o emissário da floresta\"",
-  "variantes": [],
-  "status": "proposta"
+  "notas": "\"a representante da floresta\", a mesma pessoa que a Guardiã da Floresta",
+  "variantes": [
+   "emissário da floresta"
+  ],
+  "status": "aprovado"
  },
  {
   "termo": "Shackle",
@@ -4060,7 +4419,7 @@
   "genero": "m",
   "notas": "o objeto da ordem da floresta, com lado luminoso e lado sombrio",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -4070,7 +4429,7 @@
   "genero": "m",
   "notas": "planta impregnada de Força Vital",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -4080,7 +4439,7 @@
   "genero": "f",
   "notas": "energia da floresta",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -4090,7 +4449,7 @@
   "genero": "f",
   "notas": "área tomada pela contaminação",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Refracted Desire",
@@ -4099,7 +4458,7 @@
   "genero": "m",
   "notas": "área não identificada da Incubadora Caleidoscópio",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "End of Memories",
@@ -4108,7 +4467,7 @@
   "genero": "m",
   "notas": "área final do Bastião Celestial",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Memory Card",
@@ -4117,7 +4476,7 @@
   "genero": "f",
   "notas": "temporada Uma Promessa sobre a Neve",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Etched Memory",
@@ -4126,7 +4485,7 @@
   "genero": "f",
   "notas": "carta de Memória Estilhaçada convertida no Interior",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Shattered Memory",
@@ -4135,7 +4494,7 @@
   "genero": "f",
   "notas": "temporada Uma Promessa sobre a Neve",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Desire Card",
@@ -4144,7 +4503,7 @@
   "genero": "f",
   "notas": "temporada Luz Estilhaçada e Garra; sinergias Pesquisa, Controle, Posse e Sobrevivência",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Persona Card",
@@ -4153,7 +4512,7 @@
   "genero": "f",
   "notas": "temporada Uma Canção que Percorre as Estrelas",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Arena Card",
@@ -4162,7 +4521,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Lux Engraving",
@@ -4171,7 +4530,7 @@
   "genero": "f",
   "notas": "fora das marcas $...$, que ficam em inglês",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Umbra Engraving",
@@ -4180,7 +4539,7 @@
   "genero": "f",
   "notas": "fora das marcas $...$, que ficam em inglês",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Enrapturing Crystal",
@@ -4189,7 +4548,7 @@
   "genero": "m",
   "notas": "recurso da temporada 4",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Flawless Melody",
@@ -4198,7 +4557,7 @@
   "genero": "f",
   "notas": "recurso da temporada 3",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Radiant Life",
@@ -4207,7 +4566,7 @@
   "genero": "f",
   "notas": "recurso da temporada 2",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Pure White Fragment",
@@ -4216,7 +4575,7 @@
   "genero": "m",
   "notas": "recurso da temporada 1",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Galactic Medal",
@@ -4225,7 +4584,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Weekly Progress",
@@ -4234,7 +4593,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Fan Cheers",
@@ -4243,7 +4602,7 @@
   "genero": "m",
   "notas": "moeda do evento Melodia no Pico Mais Alto",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Nightmare Token",
@@ -4252,7 +4611,7 @@
   "genero": "f",
   "notas": "item do evento de compras do 1º aniversário",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Nightmare Dream Park",
@@ -4261,7 +4620,7 @@
   "genero": "m",
   "notas": "evento do Carnaval Nightmare",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Stella Market",
@@ -4270,7 +4629,7 @@
   "genero": "m",
   "notas": "evento da bolsa de valores",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Core Break",
@@ -4279,16 +4638,19 @@
   "genero": "f",
   "notas": "Operação Conjunta",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Ebony Lumen",
-  "traducao": "Lumen de Ébano",
+  "traducao": "Lumen Ébano",
   "categoria": "conceito",
   "genero": "m",
-  "notas": "diferente de Black Lumen (Lumen Negro)",
-  "variantes": [],
-  "status": "proposta"
+  "notas": "plural \"Lumens Ébano\"; diferente de Black Lumen (Lumen Negro)",
+  "variantes": [
+   "Lumen de Ébano",
+   "Lumens de Ébano"
+  ],
+  "status": "aprovado"
  },
  {
   "termo": "Fireteam Fox",
@@ -4296,8 +4658,12 @@
   "categoria": "faccao",
   "genero": "m",
   "notas": "esquadrão de Hilde, da Ironrain; Fox Platoon = Pelotão Raposa",
-  "variantes": [],
-  "status": "proposta"
+  "variantes": [
+   "Equipe Fox",
+   "Equipe Raposa",
+   "Esquadrão Fox"
+  ],
+  "status": "aprovado"
  },
  {
   "termo": "Battlefield Trickster",
@@ -4306,7 +4672,7 @@
   "genero": "f",
   "notas": "apelido de Hilde",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Clockwork of Time",
@@ -4315,7 +4681,7 @@
   "genero": "m",
   "notas": "recurso gasto ao usar a Oração (Prayer) na Cidade Ark",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Tour Pass",
@@ -4324,7 +4690,7 @@
   "genero": "m",
   "notas": "gasto para sair em excursão com um agente",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Communication Pass",
@@ -4333,7 +4699,7 @@
   "genero": "m",
   "notas": "nome atual do passe das excursões",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Administrative Index",
@@ -4342,7 +4708,7 @@
   "genero": "m",
   "notas": "índice da Cidade Ark",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Public Order Index",
@@ -4351,7 +4717,7 @@
   "genero": "m",
   "notas": "índice da Cidade Ark",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Tourism Index",
@@ -4360,7 +4726,7 @@
   "genero": "m",
   "notas": "índice da Cidade Ark",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Psychotherapy",
@@ -4369,7 +4735,7 @@
   "genero": "f",
   "notas": "tratamento do trauma no Centro Epione",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Central City",
@@ -4378,7 +4744,7 @@
   "genero": "f",
   "notas": "área de excursão, na Avenida Principal",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Ark Service Network",
@@ -4387,7 +4753,7 @@
   "genero": "f",
   "notas": "área de excursão, na Avenida Principal",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Mecha Tower",
@@ -4396,7 +4762,7 @@
   "genero": "f",
   "notas": "prédio da Cidade Ark",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Financial Plaza",
@@ -4405,7 +4771,7 @@
   "genero": "f",
   "notas": "área de excursão, no Distrito Administrativo",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Mega Stadium",
@@ -4414,7 +4780,7 @@
   "genero": "m",
   "notas": "área de excursão, no Distrito Administrativo",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Heritage Museum",
@@ -4423,7 +4789,7 @@
   "genero": "m",
   "notas": "área de excursão, no Distrito Administrativo",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Chaos Lab",
@@ -4432,7 +4798,7 @@
   "genero": "m",
   "notas": "área de excursão, na Academia",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Level Up Hub",
@@ -4441,7 +4807,7 @@
   "genero": "m",
   "notas": "área de excursão, na Academia",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Academy House",
@@ -4450,7 +4816,7 @@
   "genero": "f",
   "notas": "área de excursão, na Academia; plural em português",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Ecology Architect",
@@ -4459,7 +4825,7 @@
   "genero": "f",
   "notas": "área de excursão, no Resort",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Paradise Resort",
@@ -4468,7 +4834,7 @@
   "genero": "m",
   "notas": "área de excursão, no Resort",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Adventure Starport",
@@ -4477,7 +4843,7 @@
   "genero": "m",
   "notas": "área de excursão, no Resort",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Omatsuri Town",
@@ -4486,7 +4852,7 @@
   "genero": "f",
   "notas": "área de excursão, no Resort",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Event Horizon",
@@ -4495,7 +4861,7 @@
   "genero": "m",
   "notas": "efeito de combatente",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Shape Enhancement",
@@ -4504,7 +4870,7 @@
   "genero": "m",
   "notas": "efeito de combatente",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Iniquity",
@@ -4513,7 +4879,7 @@
   "genero": "f",
   "notas": "efeito do chefe Shavrakhar/Waltraute; par com Guilt",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Guilt",
@@ -4522,7 +4888,7 @@
   "genero": "f",
   "notas": "efeito de encontro",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Honed Edge",
@@ -4531,7 +4897,7 @@
   "genero": "m",
   "notas": "efeito de combatente",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Zero In",
@@ -4540,7 +4906,7 @@
   "genero": "f",
   "notas": "efeito de Hilde",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Swarm Enhancement",
@@ -4549,7 +4915,7 @@
   "genero": "m",
   "notas": "efeito do chefe Aavarck",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Primonium Shard",
@@ -4558,7 +4924,7 @@
   "genero": "m",
   "notas": "efeito do chefe Pharanes",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Hypermelting",
@@ -4567,7 +4933,7 @@
   "genero": "m",
   "notas": "efeito das cartas de Justiça; Melting = Derretimento",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Fluttering Embers",
@@ -4576,7 +4942,7 @@
   "genero": "f",
   "notas": "carta de Blazebell",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Fate Imprint",
@@ -4585,7 +4951,7 @@
   "genero": "f",
   "notas": "carta da Arconte do Tempo",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Time Axis Collapse",
@@ -4594,7 +4960,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Anchor Pointer",
@@ -4603,7 +4969,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Strike of Darkness",
@@ -4612,7 +4978,7 @@
   "genero": "m",
   "notas": "carta de Rei",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Heart Breaker",
@@ -4621,7 +4987,7 @@
   "genero": "f",
   "notas": "carta de Diana; par com Heart Shaker = Abala-Corações",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Heart Shaker",
@@ -4630,7 +4996,7 @@
   "genero": "f",
   "notas": "carta de Diana",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Bottomless Hunger",
@@ -4639,7 +5005,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Archetype",
@@ -4648,7 +5014,7 @@
   "genero": "m",
   "notas": "cartas de Tiphera: \"carta Arquétipo\"",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Homing Arrow",
@@ -4657,7 +5023,7 @@
   "genero": "f",
   "notas": "carta da Hilde; variações Grande e Fratura",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Hollow Verdict",
@@ -4666,7 +5032,7 @@
   "genero": "m",
   "notas": "carta da Arabella",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Flicker Blade",
@@ -4675,7 +5041,7 @@
   "genero": "f",
   "notas": "carta da Rossweisse; variações Amplificada, Ciclo, Égide, Lampejo e Livre",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Shard:Light",
@@ -4684,7 +5050,7 @@
   "genero": "m",
   "notas": "carta da Rossweisse; variações Amplificado e Ciclo",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Shard:Dark",
@@ -4693,7 +5059,7 @@
   "genero": "m",
   "notas": "carta da Rossweisse; variações Amplificado e Ciclo",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Rhythm: Arpeggio",
@@ -4702,7 +5068,7 @@
   "genero": "m",
   "notas": "carta da Tenebria; a série \"Ritmo:\" tem também Staccato e Fortissimo",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Blooming Energy",
@@ -4711,7 +5077,7 @@
   "genero": "f",
   "notas": "série de cartas da Dahlia (Ímpeto, Perseguição, Plena Floração)",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "G Chord",
@@ -4720,7 +5086,7 @@
   "genero": "m",
   "notas": "carta da Nia; é o acorde musical (a arte mostra a guitarra)",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Adagio",
@@ -4729,7 +5095,7 @@
   "genero": "m",
   "notas": "carta da Nia; fica o termo musical italiano",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Quick Fix",
@@ -4738,7 +5104,7 @@
   "genero": "f",
   "notas": "carta do Hugo; a arte não mostra um conserto",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Guilty Pleasure",
@@ -4747,7 +5113,7 @@
   "genero": "m",
   "notas": "carta da Beryl",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Source of Water",
@@ -4756,7 +5122,7 @@
   "genero": "f",
   "notas": "carta da Mika",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Reorganize",
@@ -4765,7 +5131,18 @@
   "genero": "f",
   "notas": "carta neutra",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado",
+  "contexto": "nome da carta neutra"
+ },
+ {
+  "termo": "Reorganize",
+  "traducao": "Reorganizar",
+  "categoria": "interface",
+  "genero": null,
+  "notas": "",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "verbo: reorganizar a tropa, os planos"
  },
  {
   "termo": "Poacher",
@@ -4774,7 +5151,7 @@
   "genero": "m",
   "notas": "quem caça espíritos na floresta; não usar \"Caçador Ilegal\"",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Grave Robber",
@@ -4783,7 +5160,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Slave Trader",
@@ -4792,7 +5169,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Believer",
@@ -4801,7 +5178,7 @@
   "genero": null,
   "notas": "fiéis do Bastião Celestial",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Gray Market",
@@ -4810,7 +5187,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Dimensional Tunnel",
@@ -4819,7 +5196,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Hull Factory",
@@ -4828,7 +5205,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Golden Being",
@@ -4837,7 +5214,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Intangible Piece",
@@ -4846,7 +5223,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Battle Encounter",
@@ -4855,7 +5232,7 @@
   "genero": "m",
   "notas": "efeito de uma escolha num encontro; \"Event Encounter\" = \"Encontro de Evento\"",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Rune Circuit",
@@ -4864,7 +5241,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Black Monolith",
@@ -4873,7 +5250,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Ore Vein",
@@ -4882,7 +5259,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Legionization",
@@ -4891,7 +5268,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Cannibal Spirit",
@@ -4900,7 +5277,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Golden Trail",
@@ -4909,7 +5286,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Planned Revelation",
@@ -4918,6 +5295,37 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
+ },
+ {
+  "termo": "Iona",
+  "traducao": "Iona",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "\"a Profeta Iona\"; prega a Diallos entre os soldados do Império (cenas 404)",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Operation: Firebreak",
+  "traducao": "Operação: Corta-Fogo",
+  "categoria": "modo",
+  "genero": "f",
+  "notas": "evento da temporada 2",
+  "variantes": [
+   "Aceiro"
+  ],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Dimensional Twilight",
+  "traducao": "Crepúsculo Dimensional",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "fase da Bacia do Hiperespaço, par de Alvorada Dimensional",
+  "variantes": [
+   "Ocaso Dimensional"
+  ],
+  "status": "aprovado"
  }
 ]

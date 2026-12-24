@@ -45,7 +45,7 @@
   "ui_char_messenger_trauma_state": ["Epione Center", "Centro Epione"],
   "ui_char_messenger_new_desc": ["A new message has arrived.", "Uma nova mensagem chegou."],
   "ui_char_messenger_mental_clinic_title": ["Captain! An Agent has been admitted for their recent trauma.", "Comandante! Um Agente foi internado por trauma recente."],
-  "ui_char_messenger_mental_clinic_desc": ["Please come by the Epione Center to check on them!", "Venha ao Epione Center conferir como está!"],
+  "ui_char_messenger_mental_clinic_desc": ["Please come by the Epione Center to check on them!", "Venha ao Centro Epione conferir como está!"],
   "ui_char_messenger_return": ["Respond", "Responder"],
   "ui_char_quiz_encounter_info": ["Mission Info", "Info da Missão"],
   "ui_char_messenger_new_notice_anv_01": ["A message from Renoa!", "Uma mensagem de Renoa!"]

@@ -99,7 +99,7 @@
   "log_skill_eff_ego_field_change": ["{0} Tenacity {1} {2}", "Tenacidade de {0} {1} {2}"],
   "log_skill_eff_card_use_additional": ["Additionally proc {0}", "Ativar adicionalmente {0}"],
   "log_skill_eff_block_debuff": ["{0} {1} Immunity", "{0} {1} Imunidade"],
-  "log_nihilum_meta": ["Intangible Piece Absorption", "Absorção de Fragmento Intangível"],
+  "log_nihilum_meta": ["Intangible Piece Absorption", "Absorção de Peça Intangível"],
   "log_dmg_attr_additional": ["Add", "Soma"],
   "log_dmg_coop": ["Coordinated Attack", "Ataque coordenado"],
   "log_not_selected": ["to all remaining enemies", "a todos os inimigos restantes"],

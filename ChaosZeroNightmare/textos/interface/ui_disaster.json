@@ -131,7 +131,7 @@
   "ui_disaster_season_detail_persona_card": ["Persona Cards", "Cartas de Persona"],
   "ui_disaster_season_detail_equipment_reinforce": ["Equipment Engravings", "Gravuras de Equipamento"],
   "ui_disaster_season_detail_eldolon": ["Card Engravings", "Gravuras de Carta"],
-  "ui_disaster_season_ban_txt": ["[A Song Rippling Through the Stars] Season Ban", "[Uma Canção que Ecoa pelas Estrelas] Banimento Sazonal"],
+  "ui_disaster_season_ban_txt": ["[A Song Rippling Through the Stars] Season Ban", "[Uma Canção que Percorre as Estrelas] Banimento Sazonal"],
   "ui_disaster_season_ban_popup_title": ["Season Ban", "Banimento Sazonal"],
   "ui_disaster_season_ban_popup_desc": ["{0}'s Save Data contains <color_orange>Galactic Disaster Season Ban targets</>.<br>Elements subject to the season ban will be<br><color_orange>removed from Save Data when entering combat</>.", "Os Dados Salvos de {0} contêm <color_orange>alvos do Banimento Sazonal do Desastre Galáctico</>.<br>Os elementos sujeitos ao banimento sazonal serão<br><color_orange>removidos dos Dados Salvos ao entrar em combate</>."],
   "ui_disaster_medal_get": ["Medal Acquired", "Medalha Obtida"],

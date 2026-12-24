@@ -40,9 +40,10 @@ No PGR, os nomes de personagens e de frames ficam em inglês; as regras própria
 <!-- glossario:inicio (gerado de glossario.json por lotes.py glossario; não edite à mão) -->
 ### 2.1. Como usar
 
-- Cada termo tem uma só tradução. Use a coluna "PT-BR (usar)"; "(manter)" quer dizer que fica em inglês.
-- A coluna "Contexto" diz quando a tradução vale e o que usar nos outros sentidos da palavra. Leia a frase antes de
-  aplicar o termo: se o sentido for outro, siga o contexto, mesmo que o QA sinalize.
+- Use a coluna "PT-BR (usar)"; "(manter)" quer dizer que fica em inglês. Cada sentido de um termo tem uma só tradução.
+- Uma palavra com mais de um sentido tem uma linha por sentido, e a coluna "Contexto" diz em que caso cada uma vale.
+  Leia a frase antes de escolher a linha. O QA aceita a tradução de qualquer uma delas: o sentido certo é com você.
+  Se o sentido não estiver em nenhuma linha, traduza pelo contexto, mesmo que o QA sinalize.
 - O lote mostra, na linha `#glossário`, os termos que aparecem nos textos dele.
 - O QA sinaliza o texto em que o termo do EN não aparece com a tradução padronizada (tipo `glossario`) e o texto
   que usa uma das formas da coluna "Variantes (corrigir)" (`glossario` no CZN, `variante` no PGR). Para corrigir:
@@ -78,13 +79,14 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | `notas` | sim | quem é ou o que é, plural, artigo, contexto; `""` se não houver |
 | `variantes` | sim | formas erradas já vistas no PT, que o QA aponta; `[]` se não houver |
 | `status` | sim | `"aprovado"` (decidido pelo usuário) ou `"proposta"` |
-| `contexto` | não | quando a tradução muda com o sentido da palavra: em que caso vale e o que usar nos outros |
+| `contexto` | não | em que caso a tradução vale; obrigatório quando o termo tem mais de uma entrada (uma por sentido) |
 | `traduzir` | não | `false`: fica em inglês |
 | `maiusculas` | não | `true`: casa só com a grafia exata ("Order", "Heal") e não com a palavra comum |
 
 ### 2.4. Como mudar
 
-1. Edite o `glossario.json` (nunca a tabela abaixo). Termo novo entra com `"status": "proposta"`.
+1. Edite o `glossario.json` (nunca a tabela abaixo). Termo novo entra com `"status": "proposta"`. Se a palavra tiver
+   outro sentido, crie outra entrada com o mesmo `termo` e preencha o `contexto` de todas.
 2. Rode `python extrator/lotes.py glossario`: ele valida os campos e regrava esta seção.
 3. Só o usuário aprova: troque para `"aprovado"` quando ele decidir e registre a decisão no guia.
 4. Ao trocar a tradução de um termo, ponha a forma antiga em `variantes` e corrija os textos pelo QA.

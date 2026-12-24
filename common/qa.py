@@ -44,29 +44,33 @@ def glossario(en, pt, g, pular=None, exigir_mantidos=True):
     """Termos do glossário no EN sem a tradução no PT: ['glossario:<termo>', ...].
 
     pular(termo, en) -> True ignora o termo naquele texto. Termos que ficam em inglês (traduzir: false ou
-    tradução igual ao termo) exigem o termo no PT se `exigir_mantidos`; senão, são ignorados."""
+    tradução igual ao termo) exigem o termo no PT se `exigir_mantidos`; senão, são ignorados. Um termo com mais de
+    uma entrada (uma por sentido) passa se o PT tiver a tradução de qualquer uma."""
     ptl = pt.lower()
-    r = []
+    r, certos = [], set()
     for t in G.termos_em(en, g):
         if pular and pular(t, en):
             continue
         if t.get('traduzir') is False or t['traducao'] == t['termo']:
-            if exigir_mantidos and t['termo'].lower() not in ptl:
-                r.append(f"glossario:{t['termo']}")
-            continue
-        if raiz_traducao(t['traducao']) not in ptl:
-            r.append(f"glossario:{t['termo']}")
-    return r
+            ok = not exigir_mantidos or t['termo'].lower() in ptl
+        else:
+            ok = raiz_traducao(t['traducao']) in ptl
+        if ok:
+            certos.add(t['termo'])
+        elif t['termo'] not in r:
+            r.append(t['termo'])
+    return [f'glossario:{t}' for t in r if t not in certos]
 
 
 def variantes(pt, g, minimo=4, pular=()):
     """Formas erradas do glossário no PT, sem a forma certa: [(termo, variante), ...]."""
     r = []
+    certas = G.traducoes(g)
     for t in g:
         if t['termo'] in pular:
             continue
         for v in t.get('variantes', ()):
-            if len(v) >= minimo and v != t['traducao'] and t['traducao'] not in pt \
+            if len(v) >= minimo and v not in certas[t['termo']] and not any(c in pt for c in certas[t['termo']]) \
                     and re.search(r'(?<!\w)' + re.escape(v) + r'(?!\w)', pt):
                 r.append((t, v))
                 break
