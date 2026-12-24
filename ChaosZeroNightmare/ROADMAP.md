@@ -20,13 +20,13 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**100,0% traduzido**: 182.472 de 182.472 textos (0 pendentes). Arquivos: 272 de 272 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
+**100,0% traduzido**: 182.473 de 182.473 textos (0 pendentes). Arquivos: 272 de 272 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 16.792 / 16.792 | 0 | 36 / 0 / 0 | 0 |
 | historia | 100,0% | 79.865 / 79.865 | 0 | 29 / 0 / 0 | 0 |
-| interface | 100,0% | 13.040 / 13.040 | 0 | 96 / 0 / 0 | 0 |
+| interface | 100,0% | 13.041 / 13.041 | 0 | 96 / 0 / 0 | 0 |
 | tabelas | 100,0% | 72.775 / 72.775 | 0 | 111 / 0 / 0 | 0 |
 <!-- estado:fim -->
 
@@ -150,7 +150,7 @@ base para a memória (os mesmos rótulos se repetem em tabelas e cenas).
 
 ## 6. Demais textos de interface (`interface/` fora de `ui_*`) — ✅ concluída
 
-<!-- etapa: interface/ !interface/ui_ -->**Progresso:** ✅ 100% (9.070 textos em 48 arquivo(s)).<!-- /etapa -->
+<!-- etapa: interface/ !interface/ui_ -->**Progresso:** ✅ 100% (9.071 textos em 48 arquivo(s)).<!-- /etapa -->
 
 8.906 textos, ~104 mil palavras: popups, toasts, erros, tutoriais rápidos, títulos, SNS, Unigram (mensagens),
 aconselhamento, cidade.
