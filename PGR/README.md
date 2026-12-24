@@ -4,7 +4,7 @@
 **Progresso: 100,0% dos textos do jogo traduzidos** (905.508 de 905.508). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
-Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**. O botão **Atualizações**, na tela inicial, consulta versões novas no GitHub.
+Feita para a versão 7.0.0 do jogo (Steam global). A versão publicada, v1.9.2, cobre 88,6% dos textos; a porcentagem acima é a do projeto, e o que falta sai na próxima versão. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**. O botão **Atualizações**, na tela inicial, consulta versões novas no GitHub.
 
 ## O que está traduzido
 
@@ -15,7 +15,7 @@ Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mo
 - **Arquivo:** toda a lore do Arquivo: armas, memórias, CUBs, inimigos, e-mails e histórias.
 - **Combate e itens:** dicas, objetivos e mensagens das fases de combate; nomes, descrições e lore de todos os itens.
 - **Fases e modos:** nomes e descrições das fases, habilidades dos chefes e efeitos e regras dos modos de jogo.
-- **Ainda em inglês:** as falas dos vídeos que ainda não têm legenda em português (veja a etapa 10 do [roadmap](ROADMAP.md)).
+- **Ainda em inglês:** as falas dos vídeos que ainda não têm legenda em português (veja a etapa 6 do [roadmap](ROADMAP.md)).
 
 ## Como instalar
 
@@ -25,6 +25,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Próxima versão (ainda não publicada):** 100% dos textos do jogo. Entram cerca de 103 mil textos dos modos de jogo, das missões e fases, dos personagens (habilidades, arquivos e CUBs) e das batalhas, feitos por colaboradores.
 - **Dezembro de 2026 (v1.9.2):** compatível com o patch de recursos do jogo de 20/12/2026 (a versão continua 7.0.0). Com a v1.9.1 aplicada, esse patch fazia o jogo parar na tela inicial: ele troca a lista que confere os arquivos de combate, e a tradução deles era recusada. Se o jogo travou, use **Restaurar original**, abra o jogo uma vez para concluir a atualização e depois aplique a v1.9.2. Também entram os 2 textos novos do patch.
 - **Dezembro de 2026 (v1.9.1):** cerca de 2.500 textos a mais traduzidos (contribuição da comunidade): telas e regras de vários modos e eventos menores (corrida, xadrez, Pokémon, tocador de músicas, sinal de rádio, lojas e recompensas, login e calendário de eventos), mais missões e trajes. O nome Phylotree volta a ficar em inglês em todo o jogo (algumas telas e resumos mostravam "Filoárvore"). Basta aplicar por cima.
 - **Dezembro de 2026 (v1.9):** toda a história traduzida. Entram as 45 cenas no formato novo da 7.0.0 (cerca de 11 mil falas): o capítulo 45 da história principal, "Let There Be Tomorrow", o evento The Sword Within e as cenas da história da Chaos e da Marcy com a Lucia. A personagem Chaos, que aparecia como "Caos" nos capítulos 24 a 44, no Arquivo e nas fases, agora tem o nome original. Basta aplicar por cima.
@@ -54,5 +55,5 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Pontos para revisão
 
-- Revisão por contexto em andamento (história principal revisada até o capítulo 12): cerca de 3 mil falas com erro que depende de contexto (por exemplo, "Obrigado" dito por personagem feminina e adjetivos com gênero dirigidos ao Comandante).
-- Ainda não foi testado no jogo.
+- Revisão por contexto em andamento (história principal e ocultas revisadas até o capítulo 12; etapa 5 do [roadmap](ROADMAP.md)): cerca de 3 mil falas com erro que depende de contexto (por exemplo, "Obrigado" dito por personagem feminina e adjetivos com gênero dirigidos ao Comandante).
+- A conferência no jogo, tela por tela, ainda não foi relatada (etapa 3 do [roadmap](ROADMAP.md)).
