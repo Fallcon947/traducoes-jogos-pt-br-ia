@@ -13,7 +13,7 @@ Cada jogo tem uma pasta própria, com suas instruções; o que serve a mais de u
 | `TraducoesPTBR.exe` | Launcher compilado. Lista os jogos, detecta a pasta e a versão de cada um, baixa o pacote da tradução pelo catálogo, aplica com backup e restaura |
 | `launcher/src/` | Código do launcher (C#, WinForms, .NET 4), um arquivo por assunto: `Modelo.cs` (manifest, diário, `Jogo`), `Jogos.cs` (jogos e leitura da versão instalada), `Situacao.cs` (estado de cada jogo e textos da tela), `Catalogo.cs` (catálogo assinado e chave pública), `Pacotes.cs`, `Installer.cs` (aplicar, backup, restaurar), `Atualizacoes.cs` (`VersaoAtual`), `Deteccao.cs`, `Visual.cs` (cores, botões, cartões) e `TraducoesPTBR.cs` (janela e linha de comando) |
 | `launcher/assets/` | Ícone do launcher (controle de videogame com balão "PT"): `launcher.ico`, embutido no exe, e `launcher-icon.png`, gerados por `gerar_icone.py` (Pillow: `python gerar_icone.py launcher-icon.png launcher.ico`) |
-| `PGR/` | Punishing: Gray Raven — todos os textos do jogo 7.0.0 traduzidos; história principal revisada por contexto até o capítulo 12 |
+| `PGR/` | Punishing: Gray Raven — tradução v1.8.2 (88,2%, jogo 7.0.0); faltam cerca de 105 mil textos encontrados depois da v1.2, a maior parte em modos, missões e personagens |
 | `ChaosZeroNightmare/` | Chaos Zero Nightmare — todos os textos traduzidos (interface, cenas, histórias e tabelas), com a parte 1 da história principal revisada por contexto |
 | `CONTRIBUTING.md` | Como colaboradores traduzem com agentes de IA (lotes, QA, branch e pull request, sem fork) |
 | `common/` | Código compartilhado: o motor dos lotes e do QA, memória de tradução, glossário, integridade, estado e a verificação dos PRs (`common/README.md`) |
@@ -63,11 +63,11 @@ Todo jogo segue o mesmo esqueleto. Os nomes de documentos são em inglês e igua
 | Cabeçalho | Título, "Como usar" (escolher uma etapa e os arquivos dela no mapa; pedir a um agente pelo `CONTRIBUTING.md`, seção 5), as partes geradas e as etiquetas |
 | `## Progresso` | Gerado, entre `<!-- estado:inicio ... -->` e `<!-- estado:fim -->`: % total e a tabela por área |
 | `## Consumo de tokens` | Escala [mínimo] a [muito alto], igual nos dois jogos |
-| `# Tarefas contínuas` | Sempre estas, com estes números: 1. Acompanhar o jogo, 2. QA contínuo, 3. Testar no jogo (usuário), 4. Publicar cada versão |
-| `# Tarefas completáveis` | `## Já concluídas` (resumo por assunto, sem número) e as etapas que faltam, a partir da 5, cada uma com "título (caminhos) — estado [consumo]" |
+| `# Tarefas contínuas` | Sempre estas, com estes números: 1. Acompanhar o jogo, 2. QA contínuo, 3. Testar no jogo (usuário), 4. Publicar cada versão. No CZN, por decisão do usuário, sem a de testes: 3. Publicar cada versão |
+| `# Tarefas completáveis` | `## Já concluídas` e as etapas do jogo a partir da 5, cada uma com "título (caminhos) — estado [consumo]". No CZN, por decisão do usuário, só as etapas que faltam, a partir da 4, sem `## Já concluídas` |
 | `# Mapa por arquivo` | Gerado, entre `<!-- mapa:inicio ... -->` e `<!-- mapa:fim -->`, no fim: cada área com pendências e seus arquivos (no PGR, também as tabelas), os maiores primeiro |
 
-Cada etapa de tradução tem, logo abaixo do título, uma linha de progresso: `<!-- etapa: <prefixos> --><!-- /etapa -->`, com os caminhos de `textos/` que ela cobre, separados por espaço (`!caminho` exclui). O `estado` preenche entre os dois marcadores a % e os pendentes desses arquivos. Uma etapa nova de tradução já entra com essa linha. Quando uma etapa termina, resuma-a em "Já concluídas", tire a seção dela, renumere as seguintes e acerte as referências ao número (`README.md`, `AGENTS.md`, `TRANSLATION_GUIDE.md` do jogo e `CONTRIBUTING.md`).
+Cada etapa de tradução tem, logo abaixo do título, uma linha de progresso: `<!-- etapa: <prefixos> --><!-- /etapa -->`, com os caminhos de `textos/` que ela cobre, separados por espaço (`!caminho` exclui). O `estado` preenche entre os dois marcadores a % e os pendentes desses arquivos. Uma etapa nova de tradução já entra com essa linha.
 
 Não crie outros `.md` de instruções (notas, instruções por tarefa, glossários em markdown): acrescente uma seção ao documento certo acima. Arquivos `.md` que são dados (ex.: `PGR/contexto/resumos/`, resumos de capítulos) são permitidos.
 

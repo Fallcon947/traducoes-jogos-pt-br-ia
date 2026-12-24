@@ -13,10 +13,10 @@ Acompanhe o progresso de cada jogo e baixe o launcher na página do projeto: **[
 
 | Jogo | Versão da tradução | Traduzido | Detalhes |
 |---|---|---|---|
-| Punishing: Gray Raven (Steam global) | v1.9.2, para o jogo 7.0.0 (88,6% dos textos) | 100,0% <!-- progresso:PGR --> | [Leia-me](PGR/README.md) · [Roadmap](PGR/ROADMAP.md) · [Mapa do progresso](PGR/ROADMAP.md#mapa-por-arquivo) |
-| Chaos Zero Nightmare (STOVE) | v0.10, para o build 210 (71,5% dos textos) | 100,0% <!-- progresso:ChaosZeroNightmare --> | [Leia-me](ChaosZeroNightmare/README.md) · [Roadmap](ChaosZeroNightmare/ROADMAP.md) · [Mapa do progresso](ChaosZeroNightmare/ROADMAP.md#mapa-por-arquivo) |
+| Punishing: Gray Raven (Steam global) | v1.9.2, para o jogo 7.0.0 | 100,0% <!-- progresso:PGR --> | [Leia-me](PGR/README.md) · [Roadmap](PGR/ROADMAP.md) · [Mapa do progresso](PGR/ROADMAP.md#mapa-por-arquivo) |
+| Chaos Zero Nightmare (STOVE) | v0.10, para o build 210 (71,5% dos textos; o restante sai na próxima versão) | 100,0% <!-- progresso:ChaosZeroNightmare --> | [Leia-me](ChaosZeroNightmare/README.md) · [Roadmap](ChaosZeroNightmare/ROADMAP.md) · [Mapa do progresso](ChaosZeroNightmare/ROADMAP.md#mapa-por-arquivo) |
 
-"Versão da tradução" é a que o launcher instala hoje. "Traduzido" é a parte dos textos já em português no projeto; o que ainda não está na versão publicada sai na próxima. O leia-me de cada jogo diz o que está traduzido e o que mudou em cada versão; o roadmap traz as próximas etapas; o mapa do progresso, o que falta em cada arquivo.
+"Traduzido" é a parte dos textos do jogo já em português. O leia-me de cada jogo diz o que está traduzido e o que mudou em cada versão; o roadmap traz as próximas etapas; o mapa do progresso, o que falta em cada arquivo.
 
 ## Como usar
 

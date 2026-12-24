@@ -18,7 +18,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-23 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
 **100,0% traduzido**: 905.508 de 905.508 textos (0 pendentes). Arquivos: 1310 de 1310 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
 
@@ -83,15 +83,15 @@ O PGR recebe atualizações de recursos sem mudar a versão e, às vezes, versõ
 3. Traduzir o que ficou pendente (`lotes.py resumo`). Costuma ser **[pouco]**; um evento grande novo pode chegar a **[médio]**.
 4. Publicar (etapa 4).
 
-Última vez: ✅ patch de recursos de 20/12/2026 (v1.9.2): 2 textos novos e o `matrixmanifest` novo, com o CRC dos bundles de combate zerado de novo. Antes: dezembro de 2026 (jogo 7.0.0). Cerca de 8 mil textos novos e 1.486 com EN alterado, todos traduzidos (`lotes.py novo --desde <commit anterior ao extrator>`); 53 prefabs religados aos bundles novos e 218 bundles de telas antigas removidos pelo jogo.
+Última vez: ✅ patch de recursos de 20/12/2026 (v1.9.2): 2 textos novos e o `matrixmanifest` novo, com o CRC dos bundles de combate zerado de novo. Antes: dezembro de 2026 (jogo 7.0.0). Cerca de 8 mil textos novos e 1.486 com EN alterado, todos traduzidos (`lotes.py novo --desde <commit anterior ao extrator>`); 53 prefabs religados aos bundles novos e 218 bundles de telas antigas removidos pelo jogo. As 45 cenas do formato novo (`client/movie/drama/`) ainda não são extraídas.
 
 ## 2. QA contínuo — [mínimo] por etapa
 
 O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 
-- **Tradução por lotes (etapa 1):** `qa.py --lote L####` antes de `lotes.py importar`. Isso já faz parte do fluxo da seção 10 do `TRANSLATION_GUIDE.md`.
-- **Revisão por contexto (etapa 5):** depois de importar cada bloco, rode `qa.py "historia/<grupo>/"` (prefixo em `textos/`) e corrija o que o QA apontar nas falas alteradas. A revisão também corrige o glossário, as variantes e o Comandante com gênero nas falas que lê.
-- **Correções em massa (um termo ou nome em muitos textos):** `qa.py` nos arquivos alterados.
+- **Tradução por lotes (etapas 1 e 9):** `qa.py --lote L####` antes de `lotes.py importar`. Isso já faz parte do fluxo da seção 10 do `TRANSLATION_GUIDE.md`.
+- **Revisão por contexto (etapa 8):** depois de importar cada bloco, rode `qa.py "historia/<grupo>/"` (prefixo em `textos/`) e corrija o que o QA apontar nas falas alteradas. A revisão também corrige o glossário, as variantes e o Comandante com gênero nas falas que lê.
+- **Correções em massa (como as da etapa 5):** `qa.py` nos arquivos alterados.
 - **Antes de cada teste no jogo (etapa 3):** `qa.py` em todo `textos/`, corrigindo pelo menos **tags e placeholders**, que podem quebrar a exibição ou travar uma tela. **[pouco]**
 - Falso positivo conhecido: falas narradas entre `< >` (ex.: cap. 28 Polaris Bond) aparecem como "tags", mas são texto.
 
@@ -104,10 +104,7 @@ O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
   - ⬜ uma cena da história principal e uma de afinidade;
   - ⬜ menus e telas (equipamento, missões);
   - ⬜ descrição de item;
-  - ⬜ um vídeo com legenda e um com a legenda gravada na imagem;
-  - ⬜ uma cena no formato novo da 7.0.0 (capítulo 45, "Let There Be Tomorrow");
-  - ⬜ os painéis de vídeo do mundo aberto;
-  - ⬜ textos das colunas achadas depois da v1.2 (missões, modos e personagens), que podem ser de eventos antigos.
+  - ⬜ um vídeo com legenda.
 - Se travar, ver o log em `%USERPROFILE%\AppData\LocalLow\kurogame\PGR\log\`.
 
 Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A conferência dentro do jogo ainda não foi relatada.
@@ -118,38 +115,57 @@ Já testado: ✅ aplicar e restaurar pelo launcher (dezembro de 2026). A confer�
 - `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - Teste no jogo pelo usuário antes de publicar. `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: ✅ v1.9.2 (20/12/2026, jogo 7.0.0, compatível com o patch de recursos de 20/12). Próxima: ⬜ a primeira com 100% dos
-textos, com o que entrou em `modos/`, `missoes/`, `personagens/` e `combate/` depois da v1.9.2.
+Última vez: ✅ v1.8.2 (dezembro de 2026: corrige o travamento das v1.8 e v1.8.1, causado pelos bundles que a 7.0.0 confere por CRC; a v1.8 trouxe todos os textos novos da 7.0.0).
 
 ---
 
 # Tarefas completáveis
 
-Têm fim. As concluídas ficam resumidas abaixo e saem da numeração; as etapas numeradas são só as que faltam.
+Têm fim; as concluídas vêm primeiro.
 
 ## Já concluídas
 
-**Tradução** (100% dos textos do jogo 7.0.0):
+- ✅ Etapa 5 (correções em massa).
+- ✅ Etapa 6 (decisões de estilo), menos as pendências anotadas nela.
+- ✅ Etapa 7 (pendências pequenas): história, interface e telas sem pendências.
+- ✅ Etapa 8, bloco 1 da história principal (capítulos 00 a 12), com resumos.
+- ✅ Etapa 9.1 (tutoriais) e parte das habilidades e guias de personagem (v1.1).
+- ✅ Etapas 9.2 e 9.3: combate e itens (v1.2).
+- ✅ Adaptação do pacote à atualização de dezembro de 2026 (etapa 1) e `mover_cenas` em `atualizar.py`.
+- ✅ Launcher multijogo com detecção automática da pasta do jogo (Steam e `libraryfolders.vdf`, registro de desinstalação, MuiCache e firewall, pastas comuns).
+- ✅ Pacote baixado pelo launcher a partir de um catálogo assinado no GitHub (launcher v1.0).
+- ✅ Restauração que não trava quando o jogo atualiza um arquivo (launcher v1.1) e reaplicação por cima de arquivos atualizados (launcher v1.2).
+- ✅ QA de integridade em `../common/integridade.py` (acento corrompido, inglês misturado, marcas duplicadas e de enchimento) e sugestão automática de acentos (`lotes.py revisar --sugerir`).
+- ✅ Progresso por arquivo e por tabela neste roadmap (`lotes.py estado`).
+- ✅ Data da última atualização da tradução na tela inicial e na do jogo (launcher v1.3).
+- ✅ Etapa 11: as 45 cenas no formato novo da 7.0.0 e as legendas gravadas nos vídeos (v1.8.4 e v1.9); nome da Chaos corrigido na história.
+- ✅ Motor comum dos lotes e do QA (`../common/lotes.py`, `../common/qa.py`), verificação automática dos pull requests e testes (`../tests/`).
 
-- ✅ História, interface e telas; tutoriais (v1.1), combate e itens (v1.2), Arquivo (v1.6) e resumos das cenas (v1.7).
-- ✅ Os cerca de 109 mil textos das colunas achadas depois da v1.2 (`alvos.json`): modos, missões e personagens.
-- ✅ As 45 cenas no formato novo da 7.0.0 (v1.9) e as legendas que o jogo já traz nos vídeos (v1.8.4).
-- ✅ Correções em massa: nomes próprios e rótulos traduzidos por engano, verbo com "o Vírus Punishing", Yui (F), acentos
-  corrompidos e marcas de enchimento.
-- ✅ Decisões de estilo: "o Escolhido" fica como está; "The Merciful One" é sempre "o Misericordioso".
-- ✅ Revisão por contexto do bloco 1 da história principal (capítulos 00 a 12) e das ocultas 01 a 12, menos as falas de
-  batalha dos capítulos 09 a 11 (etapa 5).
+## 5. Correções em massa já conhecidas — ✅ concluída
 
-**Ferramentas e pacote:**
+Feitas por script, com a IA conferindo só uma amostra:
 
-- ✅ `atualizar.py` com a mudança de capítulo das cenas (`mover_cenas`), gravação das cenas novas e extração das legendas dos
-  vídeos (`legendas_video.py`, `legendas_desenhadas.py`).
-- ✅ Lotes, QA e glossário comuns em `../common/`, progresso por arquivo e por tabela neste roadmap e verificação automática dos
-  pull requests.
-- ✅ Launcher: detecção da pasta do jogo, pacote pelo catálogo assinado (v1.0), restauração que não trava (v1.1), reaplicação
-  (v1.2) e data da última atualização (v1.3).
+- ✅ Rótulos de quem fala traduzidos por engano ("Célica", "Ana", "Rolando" etc.) voltaram ao nome original. Rótulos genéricos ("Criança C", "Soldado", "Guarda") continuam traduzidos. A lista revisada também corrigiu traduções quebradas ("Constructo UMA", "Leste Geral", "Porta Deus").
+- ✅ Nomes próprios traduzidos na narração (Troiano, Berço, Discórdia, Ofélia e outros) voltaram ao original; "Sapo" (Froggie) e "José" (Jos) corrigidos em `modos/statussyncfight.json`.
+- ✅ Verbo no singular com "o Vírus Punishing" (exceto quando há outro sujeito coordenado com "e").
+- ✅ Yui (F) na tabela `FIXOS` de `varredura.py`; varredura refeita.
+- ✅ Acentos corrompidos ("??", "?-lo", " ? " no lugar de "à"/"—") e marcas de cor de enchimento nos textos novos (dezembro de 2026).
 
-## 5. Revisão por contexto da história, por capítulo — 🔄 em andamento, [muito alto] no total
+## 6. Decisões de estilo (usuário) — ✅ concluída
+
+- ✅ "o Escolhido" (título do Comandante no evento Begin Anew) fica como está.
+- ✅ "The Merciful One" é sempre "o Misericordioso" (título no masculino; o pronome de Ishmael continua "ela"). Aplicado em todas as ocorrências.
+- Pendentes (anotados nos resumos):
+  - ⬜ "Iron Maiden" está traduzido como "Donzela de Ferro" nas falas e no rótulo; falta decidir se fica em inglês, como os outros nomes próprios. **[mínimo]**
+  - ⬜ Títulos compostos com nome ("Capitão Gunnar") foram mantidos traduzidos; falta confirmar.
+
+## 7. Pendências pequenas — ✅ concluída
+
+<!-- etapa: historia/ interface/ !historia/resumos.json -->**Progresso:** ✅ 100% (496.229 textos em 1197 arquivo(s)).<!-- /etapa -->
+
+História, interface e telas sem pendências (dezembro de 2026). Novas pendências dessas áreas, depois de uma atualização do jogo, entram pela etapa 1. As cenas no formato novo da 7.0.0 entraram depois e são a etapa 11 (por isso a história aparece abaixo de 100% aqui).
+
+## 8. Revisão por contexto da história, por capítulo — 🔄 em andamento, [muito alto] no total
 
 Revisar capítulo por capítulo, na ordem da história, para ter o contexto contínuo: quem fala, quem é o Comandante na cena, a quem se refere cada frase. **Revisar um capítulo é revisar tudo o que ele mostra**: as cenas e as falas de batalha das fases dele (balões durante o combate, `textos/combate/fight.json`), que o `revisar.py capitulo` lista no fim.
 
@@ -177,11 +193,11 @@ Revisar capítulo por capítulo, na ordem da história, para ter o contexto cont
 | 17 Multiversal Chronicles | 83 | 40 | médio | ⬜ |
 | Demais grupos (extras e extras ocultas, colaborações, outros) | 221 | 251 | muito alto | ⬜ |
 
-As histórias ocultas acompanham a história a que pertencem: as da `02 Historia oculta` entram na tabela 5.1, logo depois do capítulo principal de mesmo nome, e as da `06 Extra oculta` (EX01 a EX05) se revisam logo depois da história extra de mesmo código, na `05 Historia extra`.
+As histórias ocultas acompanham a história a que pertencem: as da `02 Historia oculta` entram na tabela 8.1, logo depois do capítulo principal de mesmo nome, e as da `06 Extra oculta` (EX01 a EX05) se revisam logo depois da história extra de mesmo código, na `05 Historia extra`.
 
 Os grupos **muito alto** devem ser divididos em blocos de capítulos, como a história principal abaixo.
 
-### 5.1 História principal e histórias ocultas, por capítulo
+### 8.1 História principal e histórias ocultas, por capítulo
 
 Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Historia oculta/`. Os blocos seguem a ordem da história; um agente por bloco, um capítulo por vez. Cada capítulo principal que tem história oculta é seguido dela: revise o capítulo principal, depois a oculta de mesmo nome (ex.: `01 Graffiti Art` e, em seguida, a oculta `01 Graffiti Art`), com o resumo do capítulo principal já escrito. As ocultas 17 e 18 pertencem aos capítulos principais 42 e 43; o capítulo 13 não tem oculta.
 
@@ -208,7 +224,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 - Importe ao fim de cada bloco, para que a varredura do bloco seguinte já parta do texto corrigido.
 - Bloco 5: a narração em 2ª pessoa do cap. 28 (Polaris Bond, cenas `moviezx04230*`) trata o Comandante no masculino ("o deixa", "encostado", "muito bom"). Reescreva na forma neutra.
 
-### 5.2 Instruções
+### 8.2 Instruções
 
 - Instruções para os agentes: seção 11 do `TRANSLATION_GUIDE.md`.
 - Ao fim de cada bloco:
@@ -216,32 +232,77 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
   - rode `varredura.py` de novo;
   - confira se os padrões repetidos pedem uma correção em massa. **[pouco]**
 
-## 6. Legendas dos vídeos (`textos/legendas/`) — 🔄 em andamento, [alto]
+## 9. Textos ainda em inglês — ✅ concluída (dezembro de 2026)
 
-97 dos 485 vídeos da `VideoConfig` têm legenda transcrita em PT (83 desde a v1.0; 14 vindas do PGR Localizer, do colaborador DridTy, na issue #18). As legendas que o jogo já traz em inglês, gravadas no vídeo ou desenhadas na imagem, também estão traduzidas (351 falas em `textos/videos/`, v1.8.4). As legendas ficam fora dos lotes e da % do progresso; o formato e o `Id` certo estão em "Vídeos e legendas" no `AGENTS.md`.
+<!-- etapa: arquivo/ combate/ historia/resumos.json itens/ missoes/ modos/ personagens/ tutoriais/ -->**Progresso:** ✅ 100% (408.928 textos em 111 arquivo(s)).<!-- /etapa -->
+
+Traduzir por lotes, com QA a cada lote (seção 10 do `TRANSLATION_GUIDE.md`), do mais visível ao menos visível. Divida em muitos lotes e sessões e use um modelo menor para os textos curtos e repetitivos. O que falta, por arquivo e por tabela, está no [Mapa por arquivo](#mapa-por-arquivo), no fim deste documento (`lotes.py estado` atualiza; rode depois de cada importação).
+
+Em dezembro de 2026, depois da v1.2, uma varredura da extração achou colunas com texto exibido que não estavam em `traducao/alvos.json`: descrições, lore, eventos e mensagens de tabelas que só tinham o nome extraído, e tabelas inteiras de modos de jogo. Elas entraram em `alvos.json` (1.885 tabelas, 2.651 colunas; ficaram de fora as colunas internas, como anotações, parâmetros e chaves, e as tabelas de comportamento e mapas do combate) e o `atualizar.py` acrescentou **109.135 textos** a `textos/`, com PT `null`. Parte pode ser de eventos antigos que não aparecem mais; o teste no jogo confirma.
+
+1. ✅ Tutoriais, dicas de combate e itens (v1.1 e v1.2), menos os textos novos abaixo.
+2. ✅ Modos de jogo (`modos/`): roguelikes (`theatre3` a `theatre6`, `roguesim`, `biancatheatre`), minieventos (`miniactivity`), mundo aberto (`statussyncfight`, `bigworld`, `dlcworld`), dormitório e outros. **[muito alto]**
+   <!-- etapa: modos/ -->**Progresso:** ✅ 100% (88.894 textos em 76 arquivo(s)).<!-- /etapa -->
+3. ✅ Missões e fases (`missoes/`, quase todas em `fuben.json`: habilidades de chefes, descrições de fases e modos). **[muito alto]**
+   <!-- etapa: missoes/ -->**Progresso:** ✅ 100% (103.120 textos em 8 arquivo(s)).<!-- /etapa -->
+4. ✅ Personagens (`personagens/`): habilidades (`characterskillupgradedetail`, `enhanceskillupgradedes`, `characterskillteach`), arquivos (`characterstrangenews`, `characterinformation`) e habilidades dos CUBs (`partnerskillinfo`). **[muito alto]**: textos longos e cheios de tags.
+   <!-- etapa: personagens/ -->**Progresso:** ✅ 100% (95.552 textos em 10 arquivo(s)).<!-- /etapa -->
+5. ✅ Arquivo (`arquivo/archive.json`: lore de memórias, armas, CUBs, CGs e cartas). **[alto]**
+   <!-- etapa: arquivo/ -->**Progresso:** ✅ 100% (13.643 textos em 1 arquivo(s)).<!-- /etapa -->
+6. ✅ Combate (`combate/fight.json`: frases exibidas em combate e diálogos de fase). **[alto]**
+   <!-- etapa: combate/ -->**Progresso:** ✅ 100% (26.835 textos em 1 arquivo(s)).<!-- /etapa -->
+7. ✅ Itens (`itens/`, como o conteúdo das cartas favoritas em `mailcollectionbox`), tutoriais e resumos da história. **[alto]**
+   - `itens/`: <!-- etapa: itens/ -->**Progresso:** ✅ 100% (30.278 textos em 11 arquivo(s)).<!-- /etapa -->
+   - `tutoriais/`: <!-- etapa: tutoriais/ -->**Progresso:** ✅ 100% (44.057 textos em 3 arquivo(s)).<!-- /etapa -->
+   - `historia/resumos.json`: <!-- etapa: historia/resumos.json -->**Progresso:** ✅ 100% (6.549 textos em 1 arquivo(s)).<!-- /etapa -->
+
+## 10. Legendas dos vídeos (`textos/legendas/`) — 🔄 em andamento, [alto]
+
+97 dos 485 vídeos da `VideoConfig` têm legenda em PT (83 desde a v1.0; 14 vindas do PGR Localizer, do colaborador DridTy, na issue #18). As legendas ficam fora dos lotes e da % do progresso; o formato e o `Id` certo estão em "Vídeos e legendas" no `AGENTS.md`.
 
 O jogo não tem o texto das falas dos vídeos: uma legenda nova exige **transcrever o áudio** (ou o inglês gravado na imagem) com os tempos, traduzir e conferir no jogo. Por isso é trabalho de quem joga, não dos lotes. A auditoria de dezembro de 2026 (títulos da `VideoConfig`, sem assistir aos vídeos) separou os 388 vídeos sem legenda: a maioria é de habilidades, finalizações, telas de login e abertura de fases, em geral sem fala. Os candidatos com mais chance de ter fala, para conferir primeiro:
 
-- História e CGs de versão: `10071` (Lee: Hyperreal), `10072` (3º aniversário, Ayla), `10076` (Alpha: Crimson Weave, batalha entre as Lucias), `10082` (No. 21: Feral), `10104` (BLACK★ROCK SHOOTER), `10135` e `10136` (Hanying, fases 4 e 5), `10191` (Bianca: Light and Shadow), `10195` e `10196` (Liv divina, transições do chefe), `1017301` (Lilith, entrada do chefe).
-- PVs e telas: `10153` e `1015301` (CG do banner da Alpha), `31000` (Relink), `10020` (fase da Vera no evento de verão).
-- Mundo aberto (`bigworldvideoconfig`, 14 vídeos, 9 já com legenda) e concerto (`concertvideoconfig`, 1).
+- História e CGs de versão: `10065` e `10066` (Bambinata), `10071` (Lee: Hyperreal), `10072` (3º aniversário, Ayla), `10076` (Alpha: Crimson Weave, batalha entre as Lucias), `10082` (No. 21: Feral), `10104` (BLACK★ROCK SHOOTER), `10117` (Qu), `10128` (Luna), `10135` e `10136` (Hanying, fases 4 e 5), `10191` (Bianca: Light and Shadow), `10195` e `10196` (Liv divina, transições do chefe), `1017301` (Lilith, entrada do chefe).
+- PVs e telas: `20004` (PV do roguelike 5), `20009` (PV da Árvore da Vida, v4.5), `20011` (PV do roguelike 6), `10153` e `1015301` (CG do banner da Alpha), `31000` (Relink), `10020` (fase da Vera no evento de verão).
+- Mundo aberto (`bigworldvideoconfig`, 14 vídeos) e concerto (`concertvideoconfig`, 1).
 
 Para cada vídeo com fala: gravar `textos/legendas/<Id>.tsv`, pôr no `traducao/indice.json`, rodar `qa.py legendas`, testar no jogo e, com o vídeo conferido, tirar o `Id` da lista acima.
 
-Antes de transcrever um vídeo, veja se ele já está em `textos/videos/` (`legendas.json` ou `desenhadas.json`): ali o jogo já traz a fala em inglês com os tempos.
+Antes de transcrever um vídeo, veja se ele já está em `textos/videos/legendas.json` (etapa 11.2): ali o jogo já traz a fala em inglês com os tempos.
 
-## 7. Decisões de estilo pendentes (usuário) — ⬜ [mínimo]
+## 11. Cenas no formato novo e legendas gravadas nos vídeos (7.0.0) — ✅ concluída (v1.9)
 
-- ⬜ "Iron Maiden" está traduzido como "Donzela de Ferro" nas falas e no rótulo; falta decidir se fica em inglês, como os
-  outros nomes próprios.
-- ⬜ Títulos compostos com nome ("Capitão Gunnar") foram mantidos traduzidos; falta confirmar.
+A 7.0.0 trouxe as cenas novas num formato diferente (`client/movie/drama/`), e parte dos vídeos traz a legenda gravada no próprio `.usm`. As duas já estão em `textos/` com PT `null` e o `aplicar.py` grava as duas (dezembro de 2026): agora é só traduzir e testar no jogo. Formatos em "Como o jogo guarda os textos" no `AGENTS.md`.
+
+### 11.1 Cenas no formato novo (`client/movie/drama/datas/`)
+
+<!-- etapa: historia/ !historia/resumos.json -->**Progresso:** ✅ 100% (434.965 textos em 387 arquivo(s)).<!-- /etapa -->
+
+45 cenas, 10.989 textos: o capítulo 45 da história principal (`historia/01 Historia principal/046 45. Let There Be Tomorrow.json`, 31 cenas), o evento `historia/12 Eventos festivos/036 The Sword Within.json` (7 cenas) e 7 cenas sem capítulo no jogo (`historia/Sem capitulo/hg.json` e `zx.json`). As pendências de `historia/` são todas destas cenas.
+
+1. ✅ Gravação no jogo: o `aplicar.py` reescreve a lista de textos da cena (`textos.gravar_drama`); a parte binária aponta para os textos pela posição na lista e fica intacta. Falta só o teste no jogo com o primeiro lote traduzido. **[pouco]**
+2. ✅ Quem fala: decifrado na parte binária (`textos.quem_drama`, formato no `AGENTS.md`). O `atualizar.py` grava `_quem` e `_tipo` nas cenas: 9.661 falas com quem fala (vazio = narração), 837 falas e escolhas do Comandante (`302`), 357 nomes e 134 letreiros sem informação. **[médio]**
+3. ✅ Traduzir por lotes (`lotes.py novo <qtd> "historia/01 Historia principal/046"` etc.). A lista tem a mesma fala mais de uma vez (texto simples e com rich text): traduza as duas igual. **[alto]**
+
+### 11.2 Legendas gravadas nos vídeos (`textos/videos/`)
+
+<!-- etapa: videos/ -->**Progresso:** ✅ 100% (351 textos em 2 arquivo(s)).<!-- /etapa -->
+
+Extraídas por `legendas_video.py` (blocos `@SBT` dos `.usm`, trilha em inglês), uma linha por fala, com os tempos: 212 falas de 24 vídeos, 9 deles do mundo aberto (71 falas). Ficaram de fora os 76 vídeos que já têm legenda transcrita em `textos/legendas/` e os que só têm falas vazias no `@SBT`.
+
+As legendas desenhadas na imagem (sem `@SBT`) ficam em `videos/desenhadas.json`, lidas por OCR por `legendas_desenhadas.py`: 537 vídeos analisados, falas em inglês em 10, quase todos PVs e cenas de personagem (20004, 20009, 20011, 80001, 80008, 80010...). O EN já foi conferido nos recortes e corrigido à mão onde o OCR errou.
+
+1. ✅ Mostrar no jogo: o `aplicar.py` gera um `PGR-PTBR/Legendas/<Id>.tsv` por vídeo com alguma fala traduzida, e o nosso script do player esconde a legenda do vídeo enquanto mostra a nossa (isso também tira o inglês que aparecia junto nos 76 vídeos transcritos). Falta o teste no jogo. **[pouco]**
+2. ⬜ Traduzir por lotes (`lotes.py novo <qtd> videos/`). **[pouco]**
+3. 🔄 Vídeos do mundo aberto: os painéis de prévia (`xuibigworldpreviewvideo` e `xuibigworldpreviewfullscreenvideo`, versões nossas em `recursos/`) leem o mesmo `PGR-PTBR/Legendas/<Id>.tsv`; os Ids vêm da `bigworldvideoconfig`. Falta o teste no jogo, que depende de alguma fala traduzida (sem nenhuma, o TSV não é gerado). **[pouco]**
+4. ✅ Achar os vídeos com legenda desenhada e extrair o texto (`legendas_desenhadas.py`, OCR do Windows). Falta traduzir e testar no jogo; na história, o vigia do `xluavideomanager` mostra a legenda pelo `VideoId` do player. **[pouco]**
 
 ---
 
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-24; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-23; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
 

@@ -955,7 +955,7 @@ problemas que não conseguiu resolver.
 
 ## 11. Revisão por contexto
 
-Revisa a história já traduzida, um capítulo por vez, na ordem do jogo (`ROADMAP.md`, etapa 5). A unidade é o
+Revisa a história já traduzida, um capítulo por vez, na ordem do jogo (`ROADMAP.md`, etapa 4). A unidade é o
 capítulo de uma parte (`part1new/05` = capítulo 5 da parte 1), com tudo o que o jogador vê nele:
 
 - os **episódios da main**, em linha (`story_main_<parte>`, chaves `_chCCEE`);

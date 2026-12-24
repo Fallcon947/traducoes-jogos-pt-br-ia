@@ -208,7 +208,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 
 ## Estado atual (build 230; publicada a v0.10, do build 210)
 
-- Todos os 182.473 textos do build 230 estão traduzidos: interface, cenas, histórias (partes 1 a 7) e tabelas. A versão publicada, v0.10, é do build 210 e tem 71,5% dos textos. A parte 1 da história principal foi revisada por contexto na v0.8 (guia, seção 11); a revisão das demais é a etapa 5 do `ROADMAP.md`.
+- Todos os 182.473 textos do build 230 estão traduzidos: interface, cenas, histórias (partes 1 a 7) e tabelas. A versão publicada, v0.10, é do build 210 e tem 71,5% dos textos. A parte 1 da história principal foi revisada por contexto na v0.8 (guia, seção 11); a revisão das demais são as etapas 4 e 5 do `ROADMAP.md`.
 - Glossário inteiro (com uma entrada por sentido) e tom aprovados pelo usuário (seção 12 do guia).
 - Pendências técnicas: TAP TO START (imagem), fonte dos tutoriais sem acentos, legado ainda não confirmado em todas as telas, textos fora do `text.db` e dos `story.db`.
 

@@ -53,7 +53,7 @@ O `ROADMAP.md` de cada jogo diz o que falta e em que ordem. As partes são as me
 
 Escolha uma etapa com ⬜ ou 🔄 e, no mapa, os arquivos dela. O caminho de cada arquivo (ex.: `modos/theatre5.json`) é o prefixo que vai no pedido ao agente e no `lotes.py novo`. Prefira as etapas de cima e, numa etapa **[muito alto]**, peça um arquivo ou um grupo pequeno de arquivos por vez. Na tela, `python extrator/lotes.py resumo --arquivos` (dentro da pasta do jogo) mostra o mesmo.
 
-Para dois colaboradores não traduzirem o mesmo trecho, **abra uma issue antes** dizendo o jogo, a etapa e os arquivos (por exemplo: "PGR, etapa 5: revisão do bloco 2" ou "CZN, etapa 5: revisão de `part2/06`").
+Para dois colaboradores não traduzirem o mesmo trecho, **abra uma issue antes** dizendo o jogo, a etapa e os arquivos (por exemplo: "PGR, etapa 9: `itens/`" ou "CZN, etapa 4: revisão de `part2/06`").
 
 Cada jogo tem o seu guia, e o agente deve lê-lo antes de traduzir:
 

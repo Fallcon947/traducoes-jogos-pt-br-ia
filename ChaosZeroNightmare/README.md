@@ -47,5 +47,5 @@ O launcher guarda um backup dos arquivos originais; preserve-o para poder usar *
 
 ## Pontos para revisão
 
-- Tradução feita por agentes de IA, com glossário e QA automático. A revisão por contexto já cobre a parte 1 da história principal; as partes 2 a 7 e as demais histórias ainda não foram (etapas 5 e 6 do [roadmap](ROADMAP.md)).
+- Tradução feita por agentes de IA, com glossário e QA automático. A revisão por contexto já cobre a parte 1 da história principal; as partes 2 a 7 e as demais histórias ainda não foram (etapas 4 e 5 do [roadmap](ROADMAP.md)).
 - Teste no jogo: confirme se algum texto ficou cortado em botões e menus.
