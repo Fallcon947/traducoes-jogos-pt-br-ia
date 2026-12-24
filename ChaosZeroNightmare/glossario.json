@@ -4505,5 +4505,149 @@
   "notas": "efeito de combatente",
   "variantes": [],
   "status": "proposta"
+ },
+ {
+  "termo": "Iniquity",
+  "traducao": "Iniquidade",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "efeito do chefe Shavrakhar/Waltraute; par com Guilt",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Guilt",
+  "traducao": "Culpa",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "efeito de encontro",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Honed Edge",
+  "traducao": "Fio Aguçado",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito de combatente",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Zero In",
+  "traducao": "Mira Travada",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "efeito de Hilde",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Swarm Enhancement",
+  "traducao": "Fortalecimento do Enxame",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito do chefe Aavarck",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Primonium Shard",
+  "traducao": "Fragmento de Primonium",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito do chefe Pharanes",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Hypermelting",
+  "traducao": "Hiperderretimento",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito das cartas de Justiça; Melting = Derretimento",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fluttering Embers",
+  "traducao": "Brasas Esvoaçantes",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta de Blazebell",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fate Imprint",
+  "traducao": "Marca do Destino",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta da Arconte do Tempo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Time Axis Collapse",
+  "traducao": "Colapso do Eixo Temporal",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Anchor Pointer",
+  "traducao": "Mira da Âncora",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Strike of Darkness",
+  "traducao": "Golpe das Trevas",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta de Rei",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Heart Breaker",
+  "traducao": "Parte-Corações",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta de Diana; par com Heart Shaker = Abala-Corações",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Heart Shaker",
+  "traducao": "Abala-Corações",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta de Diana",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Bottomless Hunger",
+  "traducao": "Fome Insaciável",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Archetype",
+  "traducao": "Arquétipo",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "cartas de Tiphera: \"carta Arquétipo\"",
+  "variantes": [],
+  "status": "proposta"
  }
 ]

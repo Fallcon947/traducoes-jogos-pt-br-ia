@@ -101,7 +101,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-469 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+485 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -359,6 +359,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Aether | Éter | masc. |  | — | — |
 | Affinity | Afinidade | fem. |  | — | — |
 | Agent | Agente |  |  | — | — |
+| Archetype* | Arquétipo | masc. | cartas de Tiphera: "carta Arquétipo" | — | — |
 | Ark* | Arca | fem. | as naves-cidade das facções: "a Arca", plural "Arcas" (forma que a interface já usa); nos nomes próprios fica "Ark" (Cidade Ark, Ark Trion) | — | — |
 | Awakened One* | Desperto | masc. |  | — | — |
 | Azureflame | Chama Azul | fem. | prefixo de monstros: "Azureflame Bullet" = "Bala de Chama Azul" | — | — |
@@ -507,12 +508,16 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Fracture* | Fratura | fem. |  | — | — |
 | Freeze* | Congelamento | masc. |  | — | — |
 | Graveyard* | Cemitério | masc. |  | — | — |
+| Guilt* | Culpa | fem. | efeito de encontro | — | — |
 | Haste | Pressa | fem. |  | — | — |
 | Heal* | Curar | masc. | palavra-chave ($Heal$); o substantivo é "Cura" | — | — |
 | Health | Vida | fem. |  | — | — |
+| Honed Edge* | Fio Aguçado | masc. | efeito de combatente | — | — |
 | Hunger* | Fome | fem. |  | — | — |
+| Hypermelting* | Hiperderretimento | masc. | efeito das cartas de Justiça; Melting = Derretimento | — | — |
 | Immunity* | Imunidade | fem. |  | — | — |
 | Impair* | Debilitação | fem. |  | — | — |
+| Iniquity* | Iniquidade | fem. | efeito do chefe Shavrakhar/Waltraute; par com Guilt | — | — |
 | Inspiration* | Inspiração | fem. |  | — | — |
 | Linked* | Vinculado | masc. |  | — | — |
 | Lux Engraving* | Gravação Lux | fem. | fora das marcas $...$, que ficam em inglês | — | — |
@@ -520,6 +525,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Metallization* | Metalização | fem. |  | — | Metallization |
 | Monster* | Monstro | masc. |  | — | — |
 | Poison | Veneno | masc. |  | — | — |
+| Primonium Shard* | Fragmento de Primonium | masc. | efeito do chefe Pharanes | — | — |
 | Protection | Proteção | fem. |  | — | — |
 | Quietus* | Quietude | fem. |  | — | — |
 | Rapid Speed* | Celeridade | fem. |  | — | — |
@@ -536,6 +542,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Shock | Choque | masc. |  | — | — |
 | Stealth | Furtividade | fem. |  | — | — |
 | Stun | Atordoamento | masc. |  | — | — |
+| Swarm Enhancement* | Fortalecimento do Enxame | masc. | efeito do chefe Aavarck | — | — |
 | Taunt | Provocação | fem. |  | — | — |
 | Tenacity* | Tenacidade | fem. |  | — | — |
 | Tenacity Damage* | Dano de Tenacidade | masc. |  | — | — |
@@ -545,15 +552,18 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Vulnerable | Vulnerável |  |  | — | — |
 | Weaken | Enfraquecer |  |  | — | — |
 | Weakness | Fraqueza | fem. |  | — | — |
+| Zero In* | Mira Travada | fem. | efeito de Hilde | — | — |
 
 **Cartas e classes**
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
+| Anchor Pointer* | Mira da Âncora | fem. |  | — | — |
 | Arena Card* | Carta de Arena | fem. |  | — | — |
 | Attack Card | Carta de Ataque | fem. |  | — | — |
 | Basic Card | Carta Básica | fem. |  | — | — |
 | Blessing of Waves | Bênção das Ondas | fem. | carta | — | — |
+| Bottomless Hunger* | Fome Insaciável | fem. |  | — | — |
 | Common Card | Carta Comum | fem. |  | — | — |
 | Contaminated Spore | Esporo Contaminado | masc. | carta de Vida em Chamas | — | — |
 | Controller* | Controlador | masc. | classe | — | — |
@@ -565,11 +575,15 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Ego Skill | Habilidade de Ego | fem. |  | — | — |
 | Energy Charge | Carga de Energia | fem. | carta | — | — |
 | Etched Memory* | Memória Gravada | fem. | carta de Memória Estilhaçada convertida no Interior | — | — |
+| Fate Imprint* | Marca do Destino | fem. | carta da Arconte do Tempo | — | — |
 | Flashbang | Granada de Atordoamento | fem. | carta | — | — |
+| Fluttering Embers* | Brasas Esvoaçantes | fem. | carta de Blazebell | — | — |
 | Friends from Fairy Tales | Amigos dos Contos de Fadas | masc. | carta | — | — |
 | Frost Charge | Investida Gélida | fem. | carta; aparece em Dados Salvos e Epifanias | — | Carga Gélida |
 | Full Metal Hurricane | Furacão de Metal | masc. | carta; aparece em Dados Salvos e Epifanias | — | — |
 | Greatsword | Espadão | masc. | tipo de carta ("cartas Espadão"); a arma de Khalipe, Greatsword Aquila, é "o Montante Aquila" | — | — |
+| Heart Breaker* | Parte-Corações | fem. | carta de Diana; par com Heart Shaker = Abala-Corações | — | — |
+| Heart Shaker* | Abala-Corações | fem. | carta de Diana | — | — |
 | Hunter* | Caçador | masc. | classe | — | — |
 | Knife Toss | Arremesso de Faca | masc. | carta | — | — |
 | Machine Gun | Metralhadora | fem. | carta | — | — |
@@ -588,7 +602,9 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Skill Card | Carta de Habilidade | fem. |  | — | — |
 | Soul Riff | Riff da Alma | masc. | carta | — | — |
 | Status Ailment* | Efeito Negativo | masc. | cartas de efeito negativo | — | Ailmento de status, Problema de Status |
+| Strike of Darkness* | Golpe das Trevas | masc. | carta de Rei | — | — |
 | Striker* | Atacante |  | classe | — | — |
+| Time Axis Collapse* | Colapso do Eixo Temporal | masc. |  | — | — |
 | Upgrade Card | Carta de Aprimoramento | fem. |  | — | — |
 | Vanguard* | Vanguarda | fem. | classe | — | — |
 | Water Barrier | Barreira de Água | fem. | carta | — | — |

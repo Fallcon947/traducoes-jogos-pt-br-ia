@@ -18,16 +18,16 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-23 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**89,6% traduzido**: 163.540 de 182.472 textos (18.932 pendentes). Arquivos: 269 de 272 completos; faltam 3 (3 🔄 parciais e 0 ⬜ não iniciados).
+**91,8% traduzido**: 167.541 de 182.472 textos (14.931 pendentes). Arquivos: 270 de 272 completos; faltam 2 (2 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 16.792 / 16.792 | 0 | 36 / 0 / 0 | 0 |
 | historia | 100,0% | 79.865 / 79.865 | 0 | 29 / 0 / 0 | 0 |
 | interface | 100,0% | 13.040 / 13.040 | 0 | 96 / 0 / 0 | 0 |
-| tabelas | 74,0% | 53.843 / 72.775 | 18.932 | 108 / 3 / 0 | 3 |
+| tabelas | 79,5% | 57.844 / 72.775 | 14.931 | 109 / 2 / 0 | 2 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -207,9 +207,9 @@ fala; os encontros são escolhas e resultados de eventos durante a Incursão.
 | `story_etc` | 9.005 | ✅ eventos e diversos (v0.7) |
 | `story_live_event` | 436 | ✅ eventos ao vivo (v0.6) |
 
-## 11. Demais tabelas (`tabelas/` restantes) — 🔄 falta `tooltip` [muito alto]
+## 11. Demais tabelas (`tabelas/` restantes) — ✅ [muito alto]
 
-<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** 91,6% (43.641 de 47.642 textos); 4.001 pendentes em 1 de 101 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/ !tabelas/card.json !tabelas/combatant.json !tabelas/keyword.json !tabelas/ego.json !tabelas/relic.json !tabelas/savedata.json !tabelas/stat.json !tabelas/class.json !tabelas/encounter.json !tabelas/story.json -->**Progresso:** ✅ 100% (47.642 textos em 101 arquivo(s)).<!-- /etapa -->
 
 ~45 mil textos, ~400 mil palavras: itens, conquistas, missões, cidade, tutoriais, tooltips, codex, arquivo,
 eventos, monstros, parceiros e as 86 tabelas menores de `_outros`/eventos. Priorizar o que aparece em menus
@@ -262,17 +262,16 @@ arquivo.
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-23; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-24; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
 ## tabelas
 
-74,0% traduzido · 18.932 pendentes · 3 arquivo(s) faltando (3 🔄, 0 ⬜) e 108 ✅ completo(s).
+79,5% traduzido · 14.931 pendentes · 2 arquivo(s) faltando (2 🔄, 0 ⬜) e 109 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | 🔄 | `tabelas/encounter.json` | 2,5% | 9.819 | 10.070 |
 | 🔄 | `tabelas/card.json` | 8,3% | 5.112 | 5.573 |
-| 🔄 | `tabelas/tooltip.json` | 10,2% | 4.001 | 4.453 |
 <!-- mapa:fim -->
