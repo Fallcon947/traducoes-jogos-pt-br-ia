@@ -547,7 +547,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Graveyard | Cemitério | masc. |  | — | — |
 | Guilt | Culpa | fem. | efeito de encontro | — | — |
 | Haste | Pressa | fem. |  | — | — |
-| Heal | Curar | masc. | palavra-chave ($Heal$); o substantivo é "Cura" | — | — |
+| Heal | Curar | masc. | palavra-chave; nas cartas (Cura 84%) e como substantivo é "Cura" | — | — |
 | Health | Vida | fem. |  | atributo e barra de vida | — |
 | Honed Edge | Fio Aguçado | masc. | efeito de combatente | — | — |
 | Hunger | Fome | fem. |  | — | — |
@@ -557,7 +557,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Iniquity | Iniquidade | fem. | efeito do chefe Shavrakhar/Waltraute; par com Guilt | — | — |
 | Inspiration | Inspiração | fem. |  | — | — |
 | Linked | Vinculado | masc. |  | — | — |
-| Lux Engraving | Gravação Lux | fem. | fora das marcas $...$, que ficam em inglês | — | — |
+| Lux Engraving | Gravação Lux | fem. |  | — | — |
 | Mark | Marca | fem. |  | — | — |
 | Metallization | Metalização | fem. |  | — | Metallization |
 | Monster | Monstro | masc. |  | — | — |
@@ -567,7 +567,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Quietus | Quietude | fem. |  | — | — |
 | Rapid Speed | Celeridade | fem. |  | — | — |
 | Ravage | Ruína | fem. |  | efeito que o inimigo sofre ao perder a Tenacidade, e "Attribute Ravage" (Ruína de Atributo) | — |
-| Recover | Recuperar |  | palavra-chave ($Recover$) | — | — |
+| Recover | Recuperar |  | palavra-chave de carta | — | — |
 | Regeneration | Regeneração | fem. |  | — | — |
 | Reload | Recarregar |  | o substantivo é "Recarga" | — | Reload |
 | Resolve | Determinação | fem. | par de Morale (Moral) | efeito de combate, par de Morale (Moral) | — |
@@ -584,7 +584,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Taunt | Provocação | fem. |  | — | — |
 | Tenacity | Tenacidade | fem. |  | — | — |
 | Tenacity Damage | Dano de Tenacidade | masc. |  | — | — |
-| Umbra Engraving | Gravação Umbra | fem. | fora das marcas $...$, que ficam em inglês | — | — |
+| Umbra Engraving | Gravação Umbra | fem. |  | — | — |
 | Unique | Única |  | palavra-chave de carta | — | — |
 | Voracity | Voracidade | fem. |  | — | — |
 | Vulnerable | Vulnerável |  |  | — | — |
@@ -790,7 +790,7 @@ vêm das biografias do jogo; complete conforme a tradução avançar.
 | Variáveis | `{0}`, `{1}`, `{id}`, `{cal}…{/}`, `{닉네임}` | manter exatamente, inclusive o `{닉네임}` em coreano (nome do jogador) |
 | Aspas codificadas | `#sq#`, `#dq#`, `#tv#` | manter (são aspas e símbolos que o jogo troca) |
 | Contadores | `#bind_count#`, `#bind_max_count#` | manter |
-| Palavras-chave de carta | `$Shield$`, `$Draw$`, `$Exhaust$`, `$activate$`, `$X$` (415 tipos) | **não traduzir o que está entre `$`**: o jogo troca pela palavra-chave da tabela; traduza só o texto em volta |
+| Palavras-chave de carta | `$Shield$` → `$Escudo$`, `$Morale#1$` → `$Moral#1$`, `$Rhythm card$s` → `$Cartas de Ritmo$` | manter os `$` (mesma quantidade) e o `#1`; **traduzir o texto de dentro**: o jogo o mostra como está. Substantivos iguais ao título do tooltip (`tooltip@title@...`); verbos flexionados conforme a frase (`é $ativada$`, `$Compra$ 1`, `Ao $comprar$`) |
 | Códigos curtos | `[c]`, `[fc]`, `[/]` | manter |
 | Termos entre colchetes | `[Basic Card Upgrade]`, `[Goal]` | traduzir o texto (não é marcação) e seguir o glossário |
 
@@ -836,8 +836,8 @@ glossario`.
    "Metallization" (Metalização / em inglês), "Status Ailment" ("Ailmento de status" / Problema de Status).
 2. **Nome de carta deixado em inglês no meio do PT** ("Dados Salvos especializados em [Big Game Ranger]"): quando o
    nome estiver no glossário, siga o glossário; nomes de cartas devem ter a mesma tradução em todo o jogo.
-3. **Palavra-chave entre `$` traduzida**: o jogo troca `$Shield$` pela palavra da tabela; não traduza o que está
-   entre `$` (seção 5).
+3. **Palavra-chave entre `$` deixada em inglês** (visto no jogo: "efeito de Bind", "Heal 84%"): o jogo não troca `$Bind$`
+   pela palavra da tabela; traduza o que está entre `$` (seção 5). O QA sinaliza como `cifrao`.
 4. **Texto que não cabe no espaço da tela** (visto no jogo): rótulos de interruptor e itens do menu lateral
    cortados ("Prévia do crescimento máximo", "Suprimentos Arkhianon"), botões curtos ("Claim All" é "Pegar
    tudo", não "Resgatar Tudo") e avisos que passam por baixo de um botão
@@ -1062,3 +1062,6 @@ uma vez com `lotes.py revisar --busca`).
    - **a Profeta Iona** no feminino, também quando a cena diz só "a Profeta".
    - **Operação: Corta-Fogo** (Firebreak), **Crepúsculo Dimensional** (Dimensional Twilight) e **o SID**, no masculino.
    - **Esquadrão Raposa** (Fireteam Fox) em todo o jogo, inclusive nas histórias.
+7. **Palavras-chave entre `$` (24/12/2026)**. O usuário viu no jogo que `$Bind$` aparece em inglês no corpo da carta, embora a
+   etiqueta estivesse traduzida. O conteúdo de `$...$` passou a ser traduzido em todo o jogo (seção 5), "Bind" é sempre
+   **Amarra**, também na etiqueta (antes "Amarrar"), e AP é **PA**.

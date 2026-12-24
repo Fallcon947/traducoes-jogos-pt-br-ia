@@ -17,7 +17,7 @@ from common import lotes as L  # noqa: E402
 from common.memoria import Memoria  # noqa: E402
 
 # Nada a traduzir: só marcações, números, pontuação ou placeholders.
-RE_VAZIO = re.compile(r'^(?:<[^>]*>|\{[^}]*\}|#[a-z_]+#|\[/?[a-z]{0,3}\]|\$[^$\s]+\$|[\W\d_])*$')
+RE_VAZIO = re.compile(r'^(?:<[^>]*>|\{[^}]*\}|#[a-z_]+#|\[/?[a-z]{0,3}\]|[\W\d_])*$')
 
 # Números inteiros ou decimais fora de códigos (c_1021, #4C9F83): as variáveis dos modelos da memória.
 RE_NUMERO = re.compile(r'(?<![\w.,])\d+(?:[.,]\d+)*(?!\w)')

@@ -2637,7 +2637,7 @@
   "traducao": "Curar",
   "categoria": "combate",
   "genero": "m",
-  "notas": "palavra-chave ($Heal$); o substantivo é \"Cura\"",
+  "notas": "palavra-chave; nas cartas (Cura 84%) e como substantivo é \"Cura\"",
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
@@ -2812,7 +2812,7 @@
   "traducao": "Recuperar",
   "categoria": "combate",
   "genero": null,
-  "notas": "palavra-chave ($Recover$)",
+  "notas": "palavra-chave de carta",
   "variantes": [],
   "status": "aprovado",
   "maiusculas": true
@@ -4528,7 +4528,7 @@
   "traducao": "Gravação Lux",
   "categoria": "combate",
   "genero": "f",
-  "notas": "fora das marcas $...$, que ficam em inglês",
+  "notas": "",
   "variantes": [],
   "status": "aprovado"
  },
@@ -4537,7 +4537,7 @@
   "traducao": "Gravação Umbra",
   "categoria": "combate",
   "genero": "f",
-  "notas": "fora das marcas $...$, que ficam em inglês",
+  "notas": "",
   "variantes": [],
   "status": "aprovado"
  },

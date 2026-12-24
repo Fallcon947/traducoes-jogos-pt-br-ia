@@ -9,7 +9,7 @@
   "ui_archive_card_filter_sr": ["SR", "SR"],
   "ui_archive_card_filter_reset": ["Reset", "Redefinir"],
   "ui_archive_card_filter_confirm": ["Apply", "Aplicar"],
-  "ui_archive_card_filter_cost": ["AP", "AP"],
+  "ui_archive_card_filter_cost": ["AP", "PA"],
   "ui_archive_card_filter_category": ["Category", "Categoria"],
   "ui_archive_card_filter_type": ["Type", "Tipo"],
   "ui_archive_card_list_empty": ["There are no cards that match the requirements.", "Nenhuma carta atende aos requisitos."],
