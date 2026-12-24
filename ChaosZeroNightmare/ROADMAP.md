@@ -20,14 +20,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**94,6% traduzido**: 172.653 de 182.472 textos (9.819 pendentes). Arquivos: 271 de 272 completos; faltam 1 (1 🔄 parciais e 0 ⬜ não iniciados).
+**100,0% traduzido**: 182.472 de 182.472 textos (0 pendentes). Arquivos: 272 de 272 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 16.792 / 16.792 | 0 | 36 / 0 / 0 | 0 |
 | historia | 100,0% | 79.865 / 79.865 | 0 | 29 / 0 / 0 | 0 |
 | interface | 100,0% | 13.040 / 13.040 | 0 | 96 / 0 / 0 | 0 |
-| tabelas | 86,5% | 62.956 / 72.775 | 9.819 | 110 / 1 / 0 | 1 |
+| tabelas | 100,0% | 72.775 / 72.775 | 0 | 111 / 0 / 0 | 0 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -185,9 +185,9 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 o QA de marcas é essencial. Seguir o glossário à risca (palavras-chave de carta). Vem cedo porque aparece em
 toda partida.
 
-## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — 🔄 cenas prontas, faltam os encontros [muito alto]
+## 9. Cenas e encontros (`cenas/`, `tabelas/encounter`) — ✅ concluída
 
-<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** 63,4% (17.043 de 26.862 textos); 9.819 pendentes em 1 de 37 arquivo(s).<!-- /etapa -->
+<!-- etapa: cenas/ tabelas/encounter.json -->**Progresso:** ✅ 100% (26.862 textos em 37 arquivo(s)).<!-- /etapa -->
 
 15.609 falas de cenas (~159 mil palavras) e 9.831 textos de encontros (~39 mil palavras). As cenas têm quem
 fala; os encontros são escolhas e resultados de eventos durante a Incursão.
@@ -266,11 +266,5 @@ Gerado por `python extrator/lotes.py estado` em 2026-12-24; não edite à mão. 
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
-## tabelas
-
-86,5% traduzido · 9.819 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 110 ✅ completo(s).
-
-| | Arquivo | % | Pendentes | Total |
-|---|---|---:|---:|---:|
-| 🔄 | `tabelas/encounter.json` | 2,5% | 9.819 | 10.070 |
+✅ Todos os 272 arquivos completos.
 <!-- mapa:fim -->

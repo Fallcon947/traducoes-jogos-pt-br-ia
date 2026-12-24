@@ -101,7 +101,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-498 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+515 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -127,11 +127,13 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Asteria* | (manter) |  | faroleira que guia a Ark pelo espaço; o inglês usa "they": use formas neutras | — | — |
 | Azelante* | (manter) | fem. | a jovem Monarca Sagrada de Haven, filha de Sir Christian e Dama Daphne; "Lady Azelante" (criança) = "senhorita Azelante" | — | — |
 | Battlefield Trickster* | Trapaceira do Campo de Batalha | fem. | apelido de Hilde | — | — |
+| Believer* | Fiel |  | fiéis do Bastião Celestial | — | — |
 | Bercula | (manter) | fem. | chefe Invasor (carapaça) | — | — |
 | Beryl* | (manter) | fem. | comandante prodígio que quer parecer adulta; neta de uma soldado lendária; adora barras de chocolate | — | — |
 | Blanche* | (manter) | fem. | vampira enfermeira ("Rainha do Sangue") que evita sugar sangue | — | — |
 | Blazebell* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
 | Bria* | (manter) | fem. | secretária de Kayron, que salvou a vida dela | — | — |
+| Cannibal Spirit* | Espírito Canibal | masc. |  | — | — |
 | Cassius* | (manter) | masc. | mágico que quer enganar o mundo; busca a imortalidade ("o mundo é uma ilusão") | — | — |
 | Chizuru* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
 | Christian* | (manter) | masc. | pai de Azelante, herói da Geração Dourada de Haven, morto na Ruína Profetizada; "Sir Christian", nunca "Sr." ou "senhor Christian" | — | Sr. Christian, senhor Christian |
@@ -166,8 +168,10 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Gaya* | (manter) | fem. | ex-cobaia GA01; resgatada pelo Comandante, vive na SS Nightmare; procura Narja | — | — |
 | Gloomy Beast | Fera Sombria | fem. | monstro | — | — |
 | Gloomy Godmother | Madrinha Sombria | fem. | chefe do Vazio (Dádiva da Natureza) | — | — |
+| Golden Being* | Ser Dourado | masc. |  | — | — |
 | Golden Mane | Juba Dourada | fem. | chefe leonina caçada por Tiana; título do episódio 9 | — | — |
 | Goto* | (manter) | masc. | cozinheiro; trabalha com Maya | — | — |
+| Grave Robber* | Ladrão de Túmulos | masc. |  | — | — |
 | Haru* | (manter) | fem. | cadete naval de Clear Harbor; gentil, raramente se irrita; come muito, adora doces | — | — |
 | Heidemarie* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
 | Herald of Judgment | Arauto do Julgamento | masc. | avatar de Diallos; título do episódio 11 | — | — |
@@ -208,6 +212,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Pathea* | (manter) | fem. | pesquisadora citada na parte 7, destinatária do icor | — | — |
 | Pio* | (manter) | fem. | bióloga das receitas do Caos | — | — |
 | Plague Lord | Senhor da Peste | masc. | chefe de Distorção da Nebulosa | — | — |
+| Poacher* | Caçador Furtivo | masc. | quem caça espíritos na floresta; não usar "Caçador Ilegal" | — | — |
 | Punisher of Resentment | Punidor do Ressentimento | masc. | chefe do Interior do Caos e da Grande Fenda | — | — |
 | Quadrille* | (manter) | fem. | robô companheira de Ethea; apelido "Quadri" ("a Quadri") | — | — |
 | Quinto* | (manter) |  | parceiro de trabalho de Orlea; gênero não confirmado | — | — |
@@ -228,6 +233,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Sig* | (manter) | fem. | personagem da história (sem biografia no jogo) | — | — |
 | Sir Kowalski | (manter) | masc. | "o Sir Kowalski"; nome próprio | — | — |
 | Slaughter | Massacre | masc. | chefe anjo de Diallos (lança elétrica); "o Massacre" | — | — |
+| Slave Trader* | Mercador de Escravos | masc. |  | — | — |
 | Solia* | (manter) | fem. | pioneira da família Leos (Sileyma); excêntrica, gentil do seu jeito | — | — |
 | Sorrowful Godfather | Padrinho Pesaroso | masc. | chefe do Vazio que devora olhos | — | — |
 | Spirit Kefox | Espírito Kefox | masc. | monstro de Vida em Chamas | — | — |
@@ -307,6 +313,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Chaos Lab* | Laboratório do Caos | masc. | área de excursão, na Academia | — | — |
 | City of Mist* | Cidade da Névoa | fem. | Caos no planeta Siren | — | — |
 | Dellang Shop | Loja Dellang | fem. |  | — | — |
+| Dimensional Tunnel* | Túnel Dimensional | masc. |  | — | — |
 | Distorted Life | Vida Distorcida | fem. | área não identificada de Vida em Chamas | — | — |
 | Earth* | Terra | fem. | berço da humanidade, abandonada em 36 horas por causa do Caos | — | — |
 | Ecology Architect* | Arquitetura Ecológica | fem. | área de excursão, no Resort | — | — |
@@ -316,8 +323,11 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Epione Center* | Centro Epione | masc. | centro médico de saúde mental dos agentes | — | — |
 | Eternal Flame | Chama Eterna | fem. | área não identificada de Vida em Chamas; também equipamentos (Chama Eterna Pálida, Brilhante) | — | — |
 | Financial Plaza* | Praça Financeira | fem. | área de excursão, no Distrito Administrativo | — | — |
+| Golden Trail* | Trilha Dourada | fem. |  | — | — |
+| Gray Market* | Mercado Paralelo | masc. |  | — | — |
 | Haven | (manter) |  | Ark central dos Holy Crusaders | — | — |
 | Heritage Museum* | Museu do Patrimônio | masc. | área de excursão, no Distrito Administrativo | — | — |
+| Hull Factory* | Fábrica de Cascos | fem. |  | — | — |
 | Kaleidoscope Hatchery | Incubadora Caleidoscópio | fem. |  | — | — |
 | Laboratory 0 | Laboratório 0 | masc. |  | — | — |
 | Laino* | (manter) |  | planeta do sistema Poseidon, lar dos elementais | — | — |
@@ -363,6 +373,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Ark* | Arca | fem. | as naves-cidade das facções: "a Arca", plural "Arcas" (forma que a interface já usa); nos nomes próprios fica "Ark" (Cidade Ark, Ark Trion) | — | — |
 | Awakened One* | Desperto | masc. |  | — | — |
 | Azureflame | Chama Azul | fem. | prefixo de monstros: "Azureflame Bullet" = "Bala de Chama Azul" | — | — |
+| Black Monolith* | Monólito Negro | masc. |  | — | — |
 | Bloodstone | Pedra de Sangue | fem. | pedra da Ordem do Caos; Crimson Bloodstone = Pedra de Sangue Carmesim | — | — |
 | Breakdown | Colapso | masc. | colapso mental | — | — |
 | Chaos | Caos | masc. | confirmado no teste C | — | — |
@@ -399,6 +410,8 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Harmonization | Harmonização | fem. |  | — | — |
 | Hyperspace | Hiperespaço | masc. |  | — | — |
 | ichor* | icor | masc. | substância da parte 7; minúsculo no meio da frase, como no inglês | — | — |
+| Intangible Piece* | Peça Intangível | fem. |  | — | — |
+| Legionization* | Legionização | fem. |  | — | — |
 | Life Core* | Núcleo Vital | masc. | dispositivo que traz o agente de volta à nave-mãe | — | — |
 | Life Force* | Força Vital | fem. | energia da floresta | — | — |
 | Lumen | (manter) |  |  | — | — |
@@ -410,7 +423,9 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Nebula Distortion | Distorção da Nebulosa | fem. |  | — | — |
 | Nightmare Token* | Ficha Nightmare | fem. | item do evento de compras do 1º aniversário | — | — |
 | Oblivion* | Esquecimento | masc. | sintoma da exposição ao Caos: perda de memória | — | Oblivion |
+| Ore Vein* | Veio de Minério | masc. |  | — | — |
 | Partner | Parceiro | masc. |  | — | — |
+| Planned Revelation* | Revelação Planejada | fem. |  | — | — |
 | Policy | Política | fem. | políticas da Cidade Ark | — | — |
 | Primordial Discord | Discórdia Primordial | fem. | origem da Discórdia, na Bíblia da Ordem do Caos | — | — |
 | Prism Module | Módulo Prisma | masc. |  | — | — |
@@ -421,6 +436,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Rare Species | Espécie Rara | fem. |  | — | — |
 | Remnants | Remanescentes |  |  | — | — |
 | Routine Report* | Relatório de Rotina | masc. |  | — | — |
+| Rune Circuit* | Circuito Rúnico | masc. |  | — | — |
 | Save Data | Dados Salvos | masc. | mecânica que guarda o deck | — | — |
 | Shackle* | Grilhão | masc. | o objeto da ordem da floresta, com lado luminoso e lado sombrio | — | — |
 | Singularity* | Singularidade | fem. |  | — | — |
@@ -644,6 +660,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
 | Administrative Index* | Índice Administrativo | masc. | índice da Cidade Ark | — | — |
+| Battle Encounter* | Encontro de Batalha | masc. | efeito de uma escolha num encontro; "Event Encounter" = "Encontro de Evento" | — | — |
 | Communication Pass* | Passe de Comunicação | masc. | nome atual do passe das excursões | — | — |
 | Public Order Index* | Índice de Ordem Pública | masc. | índice da Cidade Ark | — | — |
 | Tour Pass* | Tíquete de excursão | masc. | gasto para sair em excursão com um agente | — | — |

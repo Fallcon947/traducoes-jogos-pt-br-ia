@@ -208,7 +208,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 
 ## Estado atual (v0.9, build 210)
 
-- Interface (12.677 textos), cenas (15.609) e todas as histórias (77.623 falas) traduzidas, e 62.956 textos das tabelas (86,5%): 172.653 textos do jogo. O build 210 não mudou nenhum texto em relação ao 198. A parte 1 da história principal foi revisada por contexto na v0.8 (guia, seção 11). Na v0.9 entraram as tabelas iniciadas e todas as menores que 200 textos; depois entraram as demais, e falta só uma: encontros (`encounter`). As etapas e o mapa por arquivo estão no `ROADMAP.md`.
+- Interface (12.677 textos), cenas (15.609) e todas as histórias (77.623 falas) traduzidas, e os 72.775 textos das tabelas: todos os 182.472 textos do jogo. O build 210 não mudou nenhum texto em relação ao 198. A parte 1 da história principal foi revisada por contexto na v0.8 (guia, seção 11). Na v0.9 entraram as tabelas iniciadas e todas as menores que 200 textos; depois entraram as demais, a última delas `encounter` (encontros). As etapas e o mapa por arquivo estão no `ROADMAP.md`.
 - Glossário e tom aprovados pelo usuário (seção 12 do guia).
 - Pendências técnicas: TAP TO START (imagem), fonte dos tutoriais sem acentos, legado ainda não confirmado em todas as telas, textos fora do `text.db` e dos `story.db`.
 
