@@ -495,7 +495,7 @@
     "13": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Miss Luna... You truly expect her to listen to me?", "Senhorita Luna... Você realmente espera que ela me ouça?"]},
     "14": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["You must know that she is not one that easily sways.", "Deve saber que ela não é uma que facilmente balança."]},
     "15": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["As long as it serves to warn her.", "Contanto que sirva para avisá-la."]},
-    "16": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["But with me, Miss Luna? I'm afraid a person of your stature might be required for her to listen.", "Mas comigo, Srta. Luna? Receio que uma pessoa da sua estatura possa ser obrigada a ouvir."]},
+    "16": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["But with me, Miss Luna? I'm afraid a person of your stature might be required for her to listen.", "Mas comigo, Srta. Luna? Receio que uma pessoa da sua estatura possa ser obrigado a ouvir."]},
     "18": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Or, pardon my forthrightness, Miss Luna... Are you apprehensive of being beguiled by her?", "Ou, perdoe minha franqueza, Srta. Luna... Está apreensivo de ser enganado por ela?"]},
     "19": {"_quem": "Roland", "_tipo": "301", "Params[1]": ["Roland", "Roland"], "Params[2]": ["Surely, you know what that entails.", "Certamente, você sabe o que isso implica."]},
     "20": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["Silence.", "Silêncio."]},
@@ -534,7 +534,7 @@
     "67": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["Something the scale of Kowloong though... That's out of the equation for now.", "Algo da escala de Kowloong, embora... Isso está fora da equação por enquanto."]},
     "68": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["But, if it's to make an example... I'll still gladly do it.", "Mas, se é para dar um exemplo... Ainda vou fazer isso com prazer."]},
     "69": {"_quem": "α", "_tipo": "301", "Params[2]": ["Got it. I'll get moving.", "Entendi. Vou andando."]},
-    "70": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["...Thanks.", "...Obrigado."]}
+    "70": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["...Thanks.", "...Obrigada."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd00307ba.tab.bytes": {
     "_nome": "07 Luna",
@@ -619,10 +619,10 @@
     "51": {"_quem": "Shome", "_tipo": "301", "Params[1]": ["Shome", "Shome"], "Params[2]": ["Good.", "Ótimo."]},
     "52": {"_quem": "Shome", "_tipo": "301", "Params[1]": ["Shome", "Shome"], "Params[2]": ["With this done, you are all dismissed.", "Com isso feito, estão todos dispensados."]},
     "53": {"_quem": "Shome", "_tipo": "301", "Params[1]": ["Shome", "Shome"], "Params[2]": ["In the Godfather's stead, I announce that—your duty has been fulfilled.", "Em vez do Padrinho, anuncio que seu dever foi cumprido."]},
-    "55": {"_quem": "Researcher", "_tipo": "301", "Params[1]": ["Researcher", "Pesquisador"], "Params[2]": ["T-thank you!", "O-obrigado!"]},
+    "55": {"_quem": "Researcher", "_tipo": "301", "Params[1]": ["Researcher", "Pesquisador"], "Params[2]": ["T-thank you!", "O-obrigada!"]},
     "57": {"_quem": "Shome", "_tipo": "301", "Params[1]": ["Shome", "Shome"], "Params[2]": ["No. It should be the Godfather and I thanking you.", "Não, deveria ser o padrinho e eu agradecendo."]},
     "58": {"_quem": "Shome", "_tipo": "301", "Params[1]": ["Shome", "Shome"], "Params[2]": ["L'unione fa la forza.", "L'unione fa la forza."]},
-    "60": {"_quem": "Researcher", "_tipo": "301", "Params[1]": ["Researcher", "Pesquisador"], "Params[2]": ["Grazie! L'unione fa la forza!", "Obrigado! L'unione fa la forza!"]},
+    "60": {"_quem": "Researcher", "_tipo": "301", "Params[1]": ["Researcher", "Pesquisador"], "Params[2]": ["Grazie! L'unione fa la forza!", "Obrigada! L'unione fa la forza!"]},
     "62": {"_quem": "", "_tipo": "301", "Params[2]": ["The researchers begin packing up their personal belongings...", "Os pesquisadores começam a empacotar seus pertences pessoais..."]},
     "64": {"_quem": "", "_tipo": "301", "Params[2]": ["While Shome saunters into his office, locking himself within.", "Enquanto os Shomes entram no escritório, se trancam lá dentro."]},
     "66": {"_quem": "", "_tipo": "301", "Params[2]": ["You are no longer needed. We have everything under control.", "Você não é mais necessária. Temos tudo sob controle."]},

@@ -102,7 +102,7 @@
     "34": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["What? No! That's not what I meant!", "O quê? Não! Não foi isso que eu quis dizer!"]},
     "36": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Aaaargh! Hold on! Gently! The gears are stuck!", "Aaaargh! Segurem-se! Devagar! As engrenagens estão presas!"]},
     "37": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["I'm always gentle.", "Eu sou sempre gentil."]},
-    "38": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Commandant!", "(Puxa você para dentro da aeronave) Comandante!"]},
+    "38": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Commandant!", "Comandante!"]},
     "39": {"_tipo": "302", "Params[1]": ["(Nothing you can do)", "(Nada que você possa fazer)"], "Params[3]": ["Lee, easy with the bullying.", "Lee, fácil com o bullying."]},
     "40": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Even Chrome won't save you now.", "Nem Chrome vão salvá-lo agora."]},
     "41": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["You're always on his side, Commandant.", "Você está sempre do lado dele, Comandante."]},

@@ -130,7 +130,7 @@
     "238": {"_tipo": "302", "Params[1]": ["Probably.", "Provavelmente."], "Params[3]": ["I don't know.", "Eu não sei."]},
     "240": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["Right, I forgot you lost your memory.", "Certo, esqueci que perdeu a memória."]},
     "241": {"_quem": "", "_tipo": "301", "Params[2]": ["After tying the bandage, you complete the dressing.", "Depois de amarrar o curativo, você completa o curativo."]},
-    "242": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["Thank you.", "Obrigado."]},
+    "242": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["Thank you.", "Obrigada."]},
     "243": {"_tipo": "302", "Params[1]": ["What are you going to do now?", "O que vai fazer agora?"]},
     "245": {"_quem": "", "_tipo": "301", "Params[2]": ["Ishmael stares at the grassland, speaking after a brief pause.", "Ishmael olha para a pradaria, falando após uma breve pausa."]},
     "246": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["I don't know...", "Eu não sei..."]},

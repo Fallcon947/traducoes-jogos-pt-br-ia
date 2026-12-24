@@ -1,0 +1,1361 @@
+{
+ "moviezx02300ba": {
+  "89": {
+   "Params[2]": "As pessoas da área de conservação ainda esperam boas notícias dos reforços de Babylonia. Além disso, salvar vidas não é algo que exija hesitação."
+  },
+  "98": {
+   "Params[2]": "O \"prólogo\" de nosso pesadelo finalmente termina quando o grito da Mãe da Heterocolmeia ecoa pelas ruínas do Parque Florestal de Pulia."
+  },
+  "182": {
+   "Params[2]": "Diante dessa avalanche de mortes, o estrago causado pelos \"Gêmeos Desconhecidos\" é quase insignificante."
+  },
+  "189": {
+   "Params[2]": "Mas, em geral, os gêmeos e a avalanche de Heterocriaturas \"exploram\" cada cidade por um a três dias antes de seguir para a próxima."
+  },
+  "194": {
+   "Params[2]": "Sob tamanha catástrofe, só uma área de conservação no caminho dos \"gêmeos\" sobreviveu. Ao recuar para o subterrâneo, não chamou a atenção deles."
+  },
+  "200": {
+   "Params[2]": "Embora essas pessoas morram de infecção grave após o contato com o Vírus Punishing, algumas testemunharam a aparência \"inofensiva\" dos gêmeos."
+  },
+  "201": {
+   "Params[2]": "Como quem aprecia flores, os gêmeos também \"inserem\" Constructos danificados na Maré Vermelha densa e mandam, com vozes arrepiantes, que voltem a ficar inteiros."
+  },
+  "206": {
+   "Params[2]": "A maioria dos humanos vive no porão fechado da área de conservação, deixando a coleta de recursos e os resgates para os Constructos."
+  }
+ },
+ "moviezx02301ba": {
+  "81": {
+   "Params[2]": "Em vez de pesquisar novas táticas de resgate, a Kurono tenderá a defender uma evacuação completa."
+  },
+  "82": {
+   "Params[2]": "Receberam menos apoio do que esperavam. É uma boa notícia. Significa que seu desejo de \"uma segunda tentativa de resgate\" foi ouvido."
+  },
+  "96": {
+   "Params[2]": "Pelas informações recebidas, os arredores estão iguais, exceto na direção da ARU."
+  },
+  "97": {
+   "Params[2]": "Mas não conseguimos escoltar tantos refugiados a pé, e a ARU não tem suprimentos para receber tanta gente."
+  },
+  "98": {
+   "Params[2]": "Após confirmar que os gêmeos foram para a costa oeste, levamos o Comandante e 67 humanos ao porão da área de conservação da City 043."
+  },
+  "114": {
+   "Params[2]": "Depois que chegamos à área de conservação da City 043, usamos as instalações médicas daqui para fazer uma craniotomia no Comandante e remover o hematoma."
+  },
+  "115": {
+   "Params[2]": "Enquanto procurávamos uma área de conservação onde operar, atrasamos por causa de uma onda de ataques de Heterocriaturas. Agora a situação não é boa. O Comandante está em coma, lutando contra uma infecção."
+  },
+  "146": {
+   "Params[2]": "E se eu disser que quero usar isso para negociar com a Kurono?"
+  },
+  "148": {
+   "Params[2]": "Sim. Segundo o relatório do Conselho Científico, o \"Protótipo Ômega\" está pronto."
+  },
+  "152": {
+   "Params[2]": "Mas, se direcionarmos grandes quantidades do vírus ao \"Protótipo Ômega\", o resultado pode ser muito diferente."
+  },
+  "155": {
+   "Params[2]": "O programa de contraespionagem do Conselho Científico obteve parte das pesquisas da Kurono. Estão usando dados de Ascendentes para desenvolver um frame especializado."
+  },
+  "172": {
+   "Params[2]": "Na época, atribuíram o fenômeno ao \"Heteronúcleo\" e à \"Maré Vermelha\". Achavam que eram manifestações do acúmulo e da evolução do vírus, não os responsáveis."
+  },
+  "175": {
+   "Params[2]": "Era como evaporar um riacho: a água voltava ao ar. O vírus suspenso foi absorvido pela \"Mãe\". A concentração, que deveria transbordar, aparentemente caiu. Nesse intervalo, ela gerou outro desastre."
+  },
+  "179": {
+   "Params[2]": "Hoje, o viveiro chamado \"Maré Vermelha\" continua espalhando \"sementes\" pela terra. Avança sobre manchas de sangue antigas e novas, ao alegre tamborilar da chuva."
+  },
+  "188": {
+   "Params[2]": "Não têm escolha a não ser permanecer na área de conservação, sob a proteção dos Constructos."
+  },
+  "198": {
+   "Params[2]": "O que mais posso fazer? (Suspira) Cada um lida com a tensão de um jeito... \"Quer que eu... uou-ou... desconte em você? Ah, sim...\""
+  },
+  "205": {
+   "Params[2]": "...Eu disse para irmos antes, mas não! Você estava se c****** de medo de cair no caminho para Babylonia!"
+  }
+ },
+ "moviezx02302ba": {
+  "3": {
+   "Params[2]": "Passou-se uma noite inteira desde que Lucia e Lee trouxeram de volta ao porão fechado da área de conservação o Constructo ferido na tentativa de resgate."
+  },
+  "7": {
+   "Params[2]": "As pessoas continuam amontoadas no porão frio e úmido da área de conservação, esticando o pescoço à espera de algum som vindo de fora."
+  },
+  "11": {
+   "Params[2]": "Além delas, há dez Constructos e dois comandantes."
+  },
+  "21": {
+   "Params[2]": "Do lado de fora da porta selada, sacode a chuva do frame e entrega duas caixinhas ao Constructo à frente."
+  },
+  "22": {
+   "Params[2]": "São todos os suprimentos que encontramos. Guarde por enquanto."
+  },
+  "26": {
+   "Params[2]": "Lucia ainda não terminou a missão na City 044. Vou ajudá-la."
+  },
+  "32": {
+   "Params[2]": "Saíram de Pulia até a costa, seguiram para o norte e passaram alguns dias perto da ARU."
+  },
+  "34": {
+   "Params[2]": "Agora estão perto da City 041. Se voltarem a Pulia, será bom para nós, já que a City 043 não fica perto da 040."
+  },
+  "35": {
+   "Params[2]": "Se decidirem entrar na City 042, o próximo alvo pode ser aqui."
+  },
+  "55": {
+   "Params[2]": "Matches?"
+  },
+  "64": {
+   "Params[2]": "...Matches..."
+  },
+  "81": {
+   "Params[2]": "Matches, \"aqui vira à esquerda, aqui à direita\". Legal, né? Agora só falta achar um carro! Hahaha!"
+  },
+  "91": {
+   "Params[2]": "Por causa daquelas duas \"coisas\"?"
+  },
+  "93": {
+   "Params[2]": "Se a costa oeste está praticamente destruída, quem sabe aonde aquelas duas \"coisas\" irão agora?"
+  },
+  "204": {
+   "Params[2]": "Hmpf... Família? Acha que pode roubar comida para alimentar sua \"família\"?"
+  },
+  "225": {
+   "Params[2]": "Os companheiros dela saíram. É a única Constructo aqui, mal consegue andar com a perna quebrada. O que alguém assim pode fazer?"
+  },
+  "256": {
+   "Params[2]": "Os olhares voltam ao garoto e sua \"família\"."
+  },
+  "288": {
+   "Params[2]": "Obrigado por ser tão bondosa comigo, senhorita Constructo."
+  }
+ },
+ "moviezx02303ba": {
+  "17": {
+   "Params[2]": "O \"Protótipo Ômega\" do Conselho Científico comprovou sua capacidade de absorver o Vírus Punishing."
+  },
+  "26": {
+   "Params[2]": "A crise não é só a alta concentração do vírus na superfície. Ascendentes se infiltraram na Gestalt, e as Heterocriaturas conquistaram a superioridade aérea."
+  },
+  "32": {
+   "Params[2]": "Mas, para alcançar o máximo efeito, precisamos da ajuda do \"Projeto Inverno\"."
+  },
+  "38": {
+   "Params[2]": "Pelo que sei, o Conselho Científico também fez incursões no \"Projeto Inverno\"."
+  },
+  "48": {
+   "Params[2]": "Certamente sabe que, no estágio atual do \"Projeto Inverno\", os frames especializados criados com os dados \"mais recentes\" apresentam defeitos graves."
+  },
+  "51": {
+   "Params[2]": "Quem adotou o \"novo\" frame especializado não resistiu ao combate real. Não passou nem vinte minutos na superfície antes de sucumbir à corrupção."
+  },
+  "53": {
+   "Params[2]": "Comandantes sacrificaram a vida tentando estabilizar a M.I.N.D. deles, devido à contaminação do Farol Mental."
+  },
+  "57": {
+   "Params[2]": "Mesmo sem controlar o vírus por enquanto, podemos resolver a corrupção com o \"Protótipo Ômega\"."
+  },
+  "63": {
+   "Params[2]": "Durante a batalha contra Alpha e a Huaxu..."
+  },
+  "64": {
+   "Params[2]": "A Huaxu assumiu o controle direto do Comandante 【kuroname】 da Gray Raven, forçando a conexão com Corrompidos próximos."
+  },
+  "71": {
+   "Params[2]": "Mas 【kuroname】 se recusou a participar do \"Projeto Inverno\"."
+  },
+  "75": {
+   "Params[2]": "Hilda enfatiza a palavra \"heróis\" para lembrar aos que se escondem nas sombras que, mesmo com a Terra em desastre, não podem continuar agindo em segredo."
+  },
+  "82": {
+   "Params[2]": "A Kurono tem uma base subterrânea na City 047, com muitos recursos, aeronaves de transporte e uma espaçonave."
+  },
+  "86": {
+   "Params[2]": "Já testaram o \"Protótipo Ômega\"?"
+  },
+  "113": {
+   "Params[2]": "Incrível resistirem três horas sem um comandante para manter a estabilidade..."
+  },
+  "115": {
+   "Params[2]": "Como assim, \"só isso\"? Da última vez que usamos Lu... Ahem, o frame especializado desenvolvido com os novos dados nem passou no teste de corrupção."
+  },
+  "116": {
+   "Params[2]": "Mesmo depois que \"eles\" \"obtiveram\" os dados do Glory e implantaram inúmeras barreiras e restrições..."
+  },
+  "117": {
+   "Params[2]": "Sem um comandante resistente à contaminação do Farol Mental, ou alguém que mantenha a estabilidade como Chrome, era só uma carcaça inútil."
+  },
+  "121": {
+   "Params[2]": "A base subterrânea da City 047 é um patrimônio importante. Mas os superiores não devem recusar um convite tão raro do Parlamento."
+  },
+  "124": {
+   "Params[2]": "Incrível você saber o que significa \"desumano\"... Já terminou de limpar as consequências de todas aquelas mortes? Ou é sarcasmo?"
+  },
+  "129": {
+   "Params[2]": "Há um plano específico para integrar o \"Protótipo Ômega\" aos frames especializados?"
+  }
+ },
+ "moviezx02304ba": {
+  "51": {
+   "Params[2]": "Muito obrigado."
+  },
+  "125": {
+   "Params[2]": "Quando eu tinha dois anos... Meu pai me \"deu\" a outra família por uma tigela de mingau."
+  },
+  "126": {
+   "Params[2]": "Meu pai adotivo também acabou sendo igual a ele. Vivia da pena dos outros e me usava para conseguir suprimentos da área de conservação."
+  },
+  "127": {
+   "Params[2]": "Mas, com quaisquer \"pais\", só me davam as sobras."
+  },
+  "128": {
+   "Params[2]": "Quando cresci um pouco e perdi o \"privilégio\", me jogaram na estrada, como as latas vazias depois de comer."
+  },
+  "216": {
+   "Params[2]": "Ele dá um tapinha no rosto, pedindo desculpas. Stanley e a mulher riem de seu \"instinto maternal\"."
+  },
+  "220": {
+   "Params[2]": "Todo refugiado ouve \"de onde você veio?\" e \"como está lá fora?\". Essas perguntas viraram um cumprimento habitual. Mesmo quem não responde de início é perguntado em particular depois."
+  },
+  "223": {
+   "Params[2]": "Sou Fantine. Vim da City 045, ao sul. Ia para a área de conservação da City 044, mas houve um problema com o CPF."
+  },
+  "226": {
+   "Params[2]": "O que aconteceu na City 045 e na 044?"
+  },
+  "227": {
+   "Params[2]": "A área da City 045 está lotada, e há um problema no CPF da 044. Um Constructo me impediu de seguir até lá."
+  },
+  "228": {
+   "Params[2]": "Ele disse que uma horda de Heterocriaturas atacou a área de conservação e o CPF, então estão evacuando os moradores."
+  },
+  "231": {
+   "Params[2]": "...City 044. É onde Lucia e Lee estão."
+  },
+  "256": {
+   "Params[2]": "Sei que não está vivo, mas o Hetero-Sapiens tinha a mesma voz dele..."
+  },
+  "272": {
+   "Params[2]": "A Gray Raven recebera uma missão para investigar as coordenadas deixadas pela Huaxu nas \"Ruínas Desertas\". Ao procurar pistas, ela encontrara um livro por acaso."
+  },
+  "274": {
+   "Params[2]": "\"Cardman Rider Genesis\"...?"
+  },
+  "288": {
+   "Params[2]": "Abaixo da frase, vê-se um \"claro\" escrito de forma apagada. Há algo depois, mas foi raspado grosseiramente."
+  },
+  "291": {
+   "Params[2]": "Mais tarde, finalmente viram a mensagem que seguia a palavra \"claro\"."
+  },
+  "294": {
+   "Params[2]": "\"Nunca houve um inverno sem fim neste planeta. Mas, quando a primavera chegar e o gelo derreter, você não estará aqui para ver comigo.\""
+  }
+ },
+ "moviezx02305ba": {
+  "3": {
+   "Params[2]": "A noite cai outra vez sobre a Terra. Liv sai do quarto onde descansam os dois comandantes e observa a paisagem além do porão."
+  },
+  "8": {
+   "Params[2]": "Se o tempo não medisse quanto resta aos exploradores, não teria importância para quem se esconde no porão fechado da área de conservação."
+  },
+  "11": {
+   "Params[2]": "Na hora em que a maioria vai dormir, seguindo o relógio biológico, os Constructos que protegem a área de conservação da City 043 ainda nem começaram a descansar."
+  },
+  "12": {
+   "Params[2]": "Ou estão vigiando a área de conservação do lado de fora, ou continuam nos resgates, e Liv não é exceção."
+  },
+  "23": {
+   "Params[2]": "Mas vi em seus olhos a vontade de viver e a luta. Sempre que recuperava um pouco a consciência, procurava sua companheira."
+  },
+  "80": {
+   "Params[2]": "Na noite anterior ao disparo do Arsenal Longinus, os funcionários e moradores da área de conservação da City 043 planejavam evacuar para a City 044, ao sul."
+  },
+  "82": {
+   "Params[2]": "Todos na área da City 043 devem agradecer aos moradores. Sem eles, não haveria abrigo seguro, e Liv não teria removido o hematoma do Comandante."
+  },
+  "85": {
+   "Params[2]": "\"Quanto mais fundo a tristeza escava seu ser, mais alegria você pode conter.\""
+  },
+  "86": {
+   "Params[2]": "\"Elas chegam juntas. Quando uma se sentar sozinha à sua mesa, lembre-se de que a outra dorme em sua cama.\""
+  },
+  "87": {
+   "Params[2]": "\"Você está suspenso como uma balança entre a tristeza e a alegria. Só quando está vazio permanece imóvel e equilibrado.\""
+  },
+  "91": {
+   "Params[2]": "Se realmente \"chegam juntas\", isso a motivaria a inclinar a balança e alcançar a felicidade."
+  },
+  "101": {
+   "Params[2]": "\"Não importa quanto contribua em vida. Depois de morto, você não vale nada.\""
+  },
+  "116": {
+   "Params[2]": "\"Cogumelos venenosos dão alucinações. Você vê cada coisa maluca! Experimente se tiver chance!\""
+  },
+  "117": {
+   "Params[2]": "Liv avisou para não fazerem isso só para ter \"alucinações malucas\". O único resultado seria falência hepática."
+  },
+  "119": {
+   "Params[2]": "\"Ha! Que diferença faz morrer de fome ou de veneno? Melhor partir se divertindo!\""
+  },
+  "167": {
+   "Params[2]": "Lembro que um compositor da Era Pós-Pandemia a escreveu em homenagem aos amigos. Virou um sucesso porque muita gente perdera família e amigos."
+  },
+  "241": {
+   "Params[2]": "Inspeção da City 045 e da 044 concluída. Não recuperei suprimentos, mas encontrei trigo maduro nas ruínas."
+  },
+  "253": {
+   "Params[2]": "Verifiquei, mas as outras áreas de conservação estão piores que a nossa."
+  },
+  "272": {
+   "Params[2]": "Uma horda de Heterocriaturas emboscou a área de conservação da City 044."
+  },
+  "279": {
+   "Params[2]": "Os gêmeos continuam na City 041, o que nos põe em perigo."
+  },
+  "296": {
+   "Params[2]": "Ao dizer \"confiar\", ela abaixa a cabeça com expressão sombria, como se lembrasse de algo doloroso, e se cala."
+  },
+  "402": {
+   "Params[2]": "\"Otimismo, calma, indiferença à vida e à morte... Isso ajuda a convencer a nós mesmos. Mas não podemos obrigar os outros a ser positivos.\""
+  },
+  "403": {
+   "Params[2]": "\"Não tire dos outros o direito de ficar tristes nem os desencoraje a sofrer o luto. Convencer é sempre mais útil que forçar.\""
+  },
+  "404": {
+   "Params[2]": "\"Principalmente você, Liv. Sei que não consegue ser indiferente diante de vidas que não pode salvar. É por isso que digo isso.\""
+  },
+  "405": {
+   "Params[2]": "\"Espero que se permita ficar triste e transforme esse arrependimento em motivação para salvar quem puder.\""
+  },
+  "406": {
+   "Params[2]": "\"Também é uma forma de 'consolar quem não pode ser consolado'.\""
+  },
+  "412": {
+   "Params[2]": "\"Convencer é sempre mais útil que forçar.\""
+  },
+  "415": {
+   "Params[2]": "...Vamos \"cantar em vez de chorar\"?"
+  },
+  "427": {
+   "Params[2]": "É bonita. Se ao menos o Comandante acordasse para ouvir..."
+  },
+  "462": {
+   "Params[2]": "Foi quando conhecemos o \"Queijo\", heh... Não sabíamos o nome, mas ele comia queijo quando o vimos. Era tão raro que decidimos chamá-lo assim."
+  },
+  "466": {
+   "Params[2]": "Esse velho entrou escondido na plantação para roubar comida para nós, mas não deixou sementes. O Queijo e a esposa mal sobreviveram ao inverno. O bebê na barriga dela não conseguiu."
+  }
+ },
+ "moviezx02306ba": {
+  "40": {
+   "Params[2]": "A ruim: pelos dados, os Gêmeos Desconhecidos entraram na City 042."
+  },
+  "60": {
+   "Params[2]": "Às zonas seguras próximas: City 046, 044 e 045."
+  },
+  "61": {
+   "Params[2]": "Acabamos de vir da City 045. A área está lotada após receber os refugiados da 044."
+  },
+  "65": {
+   "Params[2]": "A City 044 está vazia, mas o CPF continua quebrado. Heterocriaturas cercam o local e podem formar uma Maré Vermelha a qualquer momento."
+  },
+  "73": {
+   "Params[2]": "Esperem os gêmeos deixarem a City 043 e voltem para reparar os edifícios."
+  },
+  "82": {
+   "Params[2]": "Quem anda livremente usará proteção e seguirá a rota segura que traçarmos, evitando áreas onde a Maré Vermelha possa se formar, até a City 044."
+  },
+  "85": {
+   "Params[2]": "Entendido. Levaremos parte dos feridos e suprimentos à City 045. Encontrei um depósito com um filtro pequeno. É precário, mas permite sobreviver com proteção básica."
+  },
+  "86": {
+   "Params[2]": "No terceiro grupo, levaremos o Comandante, Vanessa, Bambinata e os outros feridos à City 046. Por mais hostis que sejam, não podem fazer muito contra Constructos."
+  },
+  "96": {
+   "Params[2]": "Humanos precisam de proteção, mas não há para todos. O grupo da City 046 ficará sem ela."
+  },
+  "120": {
+   "Params[2]": "Se não, serei a comandante em exercício aqui. É a única forma de salvar o máximo de vidas."
+  },
+  "123": {
+   "Params[2]": "Esqueçam. Uma marionete de 【kuroname】 só gritaria \"Vou proteger todos!\" e correria para a morte."
+  },
+  "128": {
+   "Params[2]": "Ainda acho necessário evacuar primeiro os feridos críticos para a City 045 e a 046."
+  },
+  "137": {
+   "Params[2]": "Os gêmeos ainda não chegaram à City 043, mas..."
+  },
+  "151": {
+   "Params[2]": "Vi algo parecido na City 044. Deve haver outros além do alcance da detecção."
+  },
+  "180": {
+   "Params[2]": "Por isso vou pegar \"emprestados\" seus veículos de resgate."
+  },
+  "192": {
+   "Params[2]": "As áreas vizinhas sofreram vários incidentes. Babylonia nos abandonou, e os gêmeos voltaram a vagar pela City 041. Não vamos ficar esperando a morte."
+  },
+  "216": {
+   "Params[2]": "Por favor, escutem. Acabei de detectar uma horda de Heterocriaturas vindo do norte. Vão chegar em oito horas. Além disso, os gêmeos já saíram da City 041 e chegaram à City 042. Precisamos evacuar os feridos imediatamente."
+  },
+  "229": {
+   "Params[2]": "O líder permanece calado diante dos protestos, até que alguns abrem caminho à força até ele."
+  },
+  "251": {
+   "Params[2]": "Para onde pretendiam levar a gente e os feridos?"
+  },
+  "254": {
+   "Params[2]": "Na situação atual, o melhor para os saudáveis é a City 044."
+  },
+  "256": {
+   "Params[2]": "Quando a City 043 estiver segura, poderão voltar."
+  },
+  "261": {
+   "Params[2]": "Há também um depósito na City 045 com um filtro pequeno. Não sei se garante segurança, mas quem tiver proteção comum deve ficar bem."
+  },
+  "264": {
+   "Params[2]": "Os demais irão à área da City 046. Ainda deve haver espaço."
+  },
+  "265": {
+   "Params[2]": "City 046... Aqueles malucos são tão perigosos quanto Corrompidos. Mas tem razão: não podem fazer muito contra Constructos."
+  },
+  "274": {
+   "Params[2]": "Levará tempo a pé. Mesmo perto, talvez não cruzemos a fronteira da City 043 em oito horas."
+  },
+  "276": {
+   "Params[2]": "Você é a comandante temporária, certo? Não conheço o Comandante deles, mas tenho uma ideia pela Gray Raven. Já você..."
+  },
+  "284": {
+   "Params[2]": "Como esperado de uma \"oficial\" de Babylonia... Vocês põem preço em nossas cabeças, como na Grande Evacuação."
+  },
+  "286": {
+   "Params[2]": "Calma, Lawson. Desta vez, a \"Grande Evacuação\" está em nossas mãos."
+  },
+  "297": {
+   "Params[2]": "Não confio em você. Chamará todos de volta na primeira chance. Com os feridos, seremos alvos antes de sair da City 043."
+  },
+  "302": {
+   "Params[2]": "Não quer abrir mão daquela \"joia rachada\", quer?"
+  },
+  "313": {
+   "Params[2]": "Ela aponta para a Constructo ao lado e a chama."
+  },
+  "381": {
+   "Params[2]": "Disse que vai evacuar para um depósito na City 045. Tem médico lá? Ou vai ficar com eles?"
+  }
+ },
+ "moviezx02306ea": {
+  "3": {
+   "Params[2]": "Depósito oeste da City 045, 3h41"
+  },
+  "4": {
+   "Params[2]": "Ao deixar a área de conservação da City 043, eles atravessam várias estradas e prédios desabados pelos ataques dos Corrompidos e das Heterocriaturas, até finalmente chegar ao destino, na City 045, cinco horas e meia depois."
+  },
+  "28": {
+   "Params[2]": "Ela devolve \"Conforto para a Alma\", agora cheio de anotações médicas."
+  },
+  "37": {
+   "Params[2]": "Só tive tempo de fazer um pequeno para você no caminho. Quando eu voltar à área de conservação da City 043, faço outro. Está bem?"
+  }
+ },
+ "moviezx02307ba": {
+  "3": {
+   "Params[2]": "Porão da Área de Conservação da City 043, 3h"
+  },
+  "5": {
+   "Params[2]": "Eles andaram por cinco horas, mas, pela lentidão da multidão, ainda não conseguiram sair da área de conservação da City 043."
+  },
+  "6": {
+   "Params[2]": "Pela estimativa, a horda de Heterocriaturas que vem nesta direção vai entrar na área de conservação em três horas, como \"previsto\"."
+  },
+  "7": {
+   "Params[2]": "Só restam algumas dezenas de pessoas no porão fechado. Todos os Constructos da área de conservação estão na superfície, e os refugiados esperam ansiosos por notícias da Gray Raven."
+  },
+  "9": {
+   "Params[2]": "Em seguida, ela recalcula a distribuição tática dos Constructos na área de conservação e a melhor rota de evacuação para a Gray Raven, de acordo com a nova trajetória do inimigo."
+  },
+  "16": {
+   "Params[2]": "Deixe eu adivinhar. Você diria: \"Sacrifico tudo para proteger meus companheiros\", não é?"
+  },
+  "20": {
+   "Params[2]": "Com tão pouca força que nem consegue afastar minha mão."
+  },
+  "24": {
+   "Params[2]": "Certamente retiraria os elogios, 【kuroname】. Com tanta tolice, nem consegue se proteger."
+  },
+  "27": {
+   "Params[2]": "Repugnante... Mesmo que você acordasse, as pessoas que só viram seu rosto nas telas após Atlantis não reconheceriam você."
+  },
+  "31": {
+   "Params[2]": "Antes do desastre, via você como alguém que eu precisava derrotar... Uma ilusão inútil."
+  },
+  "43": {
+   "Params[2]": "Ou perdi meu tempo focando tanto em você? Não merece ser Chefe, muito menos servir de exemplo e objetivo para os outros."
+  },
+  "48": {
+   "Params[2]": "Sei que não é exatamente o dever de uma comandante."
+  },
+  "62": {
+   "Params[2]": "Uma hora e meia antes de as Heterocriaturas entrarem na área de conservação, a Comandante Vanessa e os quatro Constructos da área já foram todos para a superfície se preparar para o combate."
+  },
+  "89": {
+   "Params[2]": "Disseram que \"estávamos todos no mesmo barco\". Aí pegaram minhas latas e deixaram alguém como você entrar!"
+  },
+  "108": {
+   "Params[2]": "...\"Desculpe\"..."
+  },
+  "110": {
+   "Params[2]": "...\"Desculpe por trazer você a este mundo\"."
+  }
+ },
+ "moviezx02308ba": {
+  "4": {
+   "Params[2]": "Nos dois veículos de resgate, a Gray Raven corre de volta à área de conservação antes que a horda de Heterocriaturas chegue."
+  },
+  "28": {
+   "Params[2]": "Alguém já perguntou a Liv: \"Tem mesmo sentido tratar um paciente condenado à morte?\""
+  },
+  "31": {
+   "Params[2]": "Por isso Liv escolheu essa \"crueldade\"."
+  },
+  "39": {
+   "Params[2]": "\"Fico feliz que esteja bem. Minha vida não foi em vão...\""
+  },
+  "40": {
+   "Params[2]": "\"Mas não venha me procurar ainda...\""
+  },
+  "42": {
+   "Params[2]": "Ela disse... \"Porque sou medrosa.\""
+  },
+  "49": {
+   "Params[2]": "Mesmo se dizendo \"medrosa\", ela aceitou encarar a morte sozinha para proteger outra pessoa."
+  },
+  "88": {
+   "Params[2]": "O silêncio toma o porão. Todos esperam tensos pela \"sentença\"."
+  },
+  "191": {
+   "Params[2]": "Vamos. Carregarei Nagayuki. Capitão, leve Kanata."
+  },
+  "238": {
+   "Params[2]": "É o que o \"Chefe\" quer? Essa criatura tola nos seus braços só salvou vocês porque se achou capaz de tudo."
+  },
+  "241": {
+   "Params[2]": "Sem essa \"criatura tola\", não estaríamos aqui, e você não teria sido salva."
+  },
+  "255": {
+   "Params[2]": "\"Uma marionete não deve ser punida por desobedecer ao mestre?\""
+  },
+  "267": {
+   "Params[2]": "\"Cada vida tem seu valor único. Por menor que seja, faz parte deste mundo.\""
+  },
+  "268": {
+   "Params[2]": "\"Para ser a melhor comandante, lembre-se disso. Se desprezar a vida e detestar o que é 'inútil', um dia perderá tudo.\""
+  },
+  "269": {
+   "Params[2]": "Ela achou que era só um idealista usando medo para promover a \"cooperação amigável\"."
+  },
+  "275": {
+   "Params[2]": "Mas agora a \"criatura tola\" que ela julgava indigna repousa em silêncio nos braços do Constructo. Mesmo sem dizer uma palavra, os Constructos continuam seguindo em silêncio os ideais do Comandante."
+  },
+  "286": {
+   "Params[2]": "Bambinata conhece bem as ideias de Vanessa. Inúmeras \"marionetes\" sumiram ou foram sacrificadas pela vitória."
+  },
+  "287": {
+   "Params[2]": "Mas agora é diferente. Vanessa quer provar que pode vencer e tornar essa \"marionete\" uma \"companheira\" que permaneça ao seu lado."
+  },
+  "291": {
+   "Params[2]": "Hmpf. Do que fala? Eu não avalio mal minha força, ao contrário da ingenuidade do seu Comandante."
+  },
+  "308": {
+   "Params[2]": "Obrigada..."
+  }
+ },
+ "moviezx02309ba": {
+  "49": {
+   "Params[2]": "As pessoas da City 044..."
+  },
+  "51": {
+   "Params[2]": "Mas acredita que a Gray Raven o consertará. E confia na \"rota segura\" que Liv planejou para evitar a Maré Vermelha."
+  },
+  "53": {
+   "Params[2]": "O vírus na City 044 é tão denso quanto aqui?"
+  },
+  "67": {
+   "Params[2]": "Mesmo sabendo que será em vão, ousa sonhar. No canto do papel que \"realiza desejos\", desenha duas asas simples."
+  },
+  "78": {
+   "Params[2]": "Depois de 15 horas de espera, ainda não chega nenhuma notícia de esperança do outro lado do portão desta área de conservação."
+  },
+  "160": {
+   "Params[2]": "Ele sai do porão e vasculha a área de conservação inteira. Mas, mesmo agora que chegou ao topo deste prédio, não há uma única alma à vista."
+  },
+  "175": {
+   "Params[2]": "Uma lata pela metade não devolve as forças nem cura feridas. O fato não muda: ele está preso no alto de um prédio da área de conservação, e não há como voltar a pé."
+  },
+  "181": {
+   "Params[2]": "\"Por que ainda estou sorrindo?\", pensa. A situação melhorou? Claro que não. O garoto sorri... porque vê Matches feliz."
+  },
+  "185": {
+   "Params[2]": "\"Preciso de Matches ao meu lado. Ele é a única coisa que me faz continuar.\""
+  },
+  "186": {
+   "Params[2]": "\"Se os suprimentos acabarem, vou abandonar a mim mesmo, não Matches.\""
+  },
+  "255": {
+   "Params[2]": "Muitos refugiados diziam a si mesmos: \"O pior que pode acontecer é a morte.\""
+  },
+  "257": {
+   "Params[2]": "Dizia que o pensamento parecia negativo, mas oferecia uma \"saída\" e um pouco de coragem para continuar."
+  },
+  "258": {
+   "Params[2]": "Mas não era uma \"saída\" real. Entrar nela só leva a uma espiral descendente."
+  },
+  "279": {
+   "Params[2]": "\"Quem não conheceu o amor passa a vida buscando substitutos.\""
+  }
+ },
+ "moviezx02310ba": {
+  "4": {
+   "Params[2]": "Já se passaram 32 horas desde que ela deixou a área de conservação da City 043. A garota enfim consegue voltar, com a perna fraturada."
+  },
+  "18": {
+   "Params[2]": "Atravessando incontáveis prédios desabados em escombros, cercadas por Corrompidos e Heterocriaturas, as duas ambulâncias lotadas rodaram 13 horas até chegar à área de conservação da City 046."
+  },
+  "21": {
+   "Params[2]": "Após algumas \"trocas\" de violência e tiros, a líder finalmente aceitou uma conversa \"amigável\" com os Constructos."
+  },
+  "34": {
+   "Params[2]": "No fim, o desastre das Heterocriaturas na City 043 os faz ceder."
+  },
+  "35": {
+   "Params[2]": "Em troca, todos os Constructos, exceto a Gray Raven, devem ficar lá de guarda para proteger a City 046 da possível ameaça de mais Heterocriaturas."
+  },
+  "36": {
+   "Params[2]": "Já que a ameaça é real, não insistirei. Espero que sobrevivamos juntos. Mas, se perdermos o controle, salvaremos nossa pele primeiro."
+  },
+  "39": {
+   "Params[2]": "Depois de ajudar os feridos e refugiados a se instalarem e passar suas tarefas na área de conservação da City 046 para os outros guardas, a Gray Raven volta mais uma vez à City 043."
+  },
+  "41": {
+   "Params[2]": "Com os problemas resolvidos, a Gray Raven retorna à City 043."
+  },
+  "45": {
+   "Params[2]": "A maré não é tão grande quanto a da City 075, mas basta para submergir os arredores."
+  },
+  "56": {
+   "Params[2]": "—Se nada desse errado, eles teriam atravessado a Maré Vermelha em segurança e voltado à área de conservação em 3 horas."
+  },
+  "57": {
+   "Params[2]": "Mas não existe \"teria\"."
+  },
+  "59": {
+   "Params[2]": "Quando entram no alcance dos sensores de Liv, a Gray Raven percebe que a encarnação do desespero já atravessou a City 042 e chegou ali."
+  },
+  "69": {
+   "Params[2]": "Cali, Lina, Stanley e Matches ainda estão lá na área de conservação!"
+  },
+  "90": {
+   "Params[2]": "Depois imitam a tática. O gêmeo persegue Lee, e a gêmea segue Liv e Lucia."
+  },
+  "113": {
+   "Params[2]": "Separados, buscam sobreviventes na City 043, mas não encontram Vanessa e Bambinata."
+  },
+  "118": {
+   "Params[2]": "...Mas não existe \"teria\"."
+  },
+  "121": {
+   "Params[2]": "Enquanto isso, pesquisadores e dirigentes de Babylonia esperam ansiosos para saber se a \"esperança\" deu frutos."
+  },
+  "131": {
+   "Params[2]": "Mas não existe \"teria\"."
+  },
+  "143": {
+   "Params[2]": "Ao tocar o cubo, sua \"pele\" começa a apodrecer, derreter e se soltar."
+  },
+  "165": {
+   "Params[2]": "—\"N-não se preocupe comigo...\""
+  },
+  "167": {
+   "Params[2]": "—\"Não vou abandonar você aqui...\""
+  },
+  "172": {
+   "Params[2]": "Logo o protótipo que Hassen chamou de \"esperança\" para de funcionar, sobrecarregado e destruído por pedras."
+  },
+  "200": {
+   "Params[2]": "Matches..."
+  }
+ },
+ "moviezx02311ba": {
+  "26": {
+   "Params[2]": "\"Tem sentido.\""
+  },
+  "27": {
+   "Params[2]": "\"Até a menor mudança e ajuda fazem diferença, mesmo que não pareça agora.\""
+  },
+  "30": {
+   "Params[2]": "\"Só perde o sentido se desistir.\""
+  },
+  "121": {
+   "Params[2]": "Ela olha para a voz rouca e vê um Hetero-Sapiens cambaleante."
+  },
+  "125": {
+   "Params[2]": "Por que há um Hetero-Sapiens aqui? Por que fala como humano? Mas não há tempo para pensar."
+  },
+  "139": {
+   "Params[2]": "O Hetero-Sapiens que derrotamos tinha a voz de Jonny. Chegamos tarde."
+  },
+  "163": {
+   "Params[2]": "Essa mulher que é o \"arco\" há muito entende seu papel, mas ainda assim está decidida a destruir sua \"flecha\"."
+  },
+  "230": {
+   "Params[2]": "\"Até a menor mudança e ajuda fazem diferença, mesmo que não pareça agora.\""
+  },
+  "235": {
+   "Params[2]": "Aceitar a própria \"morte\" e a dos outros é o verdadeiro sentido da vida, pensa Liv."
+  },
+  "247": {
+   "Params[2]": "É por isso que o Comandante disse: \"Até a menor mudança e ajuda fazem diferença, mesmo que não pareça agora.\""
+  }
+ },
+ "moviezx02312ba": {
+  "16": {
+   "Params[2]": "Sim, eu também estava pensando nisso. Lembro que ele conseguia absorver o Vírus Punishing, algo que nunca tinha acontecido antes."
+  },
+  "74": {
+   "Params[2]": "Embora Celica insista no \"se\", não parece estar falando de uma simples hipótese."
+  },
+  "125": {
+   "Params[2]": "Segundo os cálculos da Gestalt, ninguém sobreviverá a esta catástrofe sem medidas eficazes."
+  },
+  "127": {
+   "Params[2]": "Recuperamos e analisamos os dados de teste do Protótipo Ômega por meio do contato da Gray Raven com os Gêmeos Desconhecidos."
+  },
+  "167": {
+   "Params[2]": "Há uma base subterrânea intacta na City 047, com veículos de transporte, um dirigível e os últimos suprimentos. É tudo que temos agora."
+  },
+  "183": {
+   "Params[2]": "Os Constructos transferidos da City 043 conversam com os que sobreviveram à missão de entrega do Protótipo Ômega."
+  },
+  "184": {
+   "Params[2]": "Ao ver Lucia e Lee entrarem na sala de descanso, um Constructo salta da cadeira."
+  },
+  "190": {
+   "Params[2]": "Exatamente. Olá, sou Percy. Encontrei Lucia e o capitão Chrome na City 075."
+  },
+  "204": {
+   "Params[2]": "...Reyna."
+  },
+  "223": {
+   "Params[2]": "Mas um frame especializado assim deve pesar muito na M.I.N.D., como o Glory de Chrome."
+  },
+  "225": {
+   "Params[2]": "Liv, viu a mensagem? O presidente Hassen disse que querem que você use o novo frame especializado."
+  },
+  "264": {
+   "Params[2]": "Obrigada..."
+  },
+  "284": {
+   "Params[2]": "Sabia que a base subterrânea da City 047 foi deixada pela Kurono e ainda tem muitos suprimentos e veículos?"
+  },
+  "286": {
+   "Params[2]": "Agora o Parlamento quer usar os suprimentos no socorro às vítimas. Por isso tanta gente vai à City 047."
+  },
+  "290": {
+   "Params[2]": "Concordo. Como vocês também vão, nos encontramos na base da City 047, certo?"
+  },
+  "304": {
+   "Params[2]": "Ainda tenho o manual de cuidados com feridos que escreveu, então posso trabalhar como enfermeira. Mas, se algo perigoso atacar, não poderei ajudar."
+  },
+  "341": {
+   "Params[2]": "A Gray Raven chega ao meio-dia à entrada da base subterrânea da City 047."
+  },
+  "345": {
+   "Params[2]": "À noite, até os refugiados transferidos à City 044 chegam de carro. Após os cumprimentos, voltam com suprimentos."
+  },
+  "352": {
+   "Params[2]": "Para não esgotar os suprimentos de lá, Shrek decidiu buscar mais na base subterrânea da City 047."
+  },
+  "384": {
+   "Params[2]": "\"Ser fraco não significa ser inútil\"?"
+  },
+  "389": {
+   "Params[2]": "Lembro que a segunda parte era: \"Se não entende isso, vou tirar algumas peças suas\", certo?"
+  },
+  "394": {
+   "Params[2]": "Sim, lembro que o Comandante disse: \"Só porque uma engrenagem não enfrenta o inimigo sozinha, não significa que deva ser deixada para trás.\" Concordo totalmente."
+  },
+  "395": {
+   "Params[2]": "...Seja um humano, um animal, até um inseto ou uma bactéria, parecer \"fraco\" não significa que deva ser desprezado."
+  }
+ },
+ "moviezx02312ea": {
+  "3": {
+   "Params[2]": "O dirigível e a aeronave que escoltam Liv desaparecem no céu..."
+  },
+  "4": {
+   "Params[2]": "Sob as nuvens de um vermelho ardente, uma garota caminha sozinha pela imensidão, envolta por uma enorme sombra negra."
+  },
+  "5": {
+   "Params[2]": "A alta concentração do Vírus Punishing nesta área afasta até os Constructos mais bem equipados, mas não afeta a garota em nada."
+  },
+  "6": {
+   "Params[2]": "Deu muito trabalho virar o que eu sou agora. Eu queria tanto que todo mundo visse..."
+  },
+  "7": {
+   "Params[2]": "Mas agora tenho coisas mais importantes para fazer."
+  },
+  "8": {
+   "Params[2]": "Mecha babushka, me passa as coordenadas."
+  },
+  "11": {
+   "Params[2]": "O que você vai fazer não mudará esta catástrofe."
+  },
+  "12": {
+   "Params[2]": "Vou fazer mesmo que seja em vão. Não quero que a humanidade e todas aquelas criações lindas desapareçam."
+  },
+  "15": {
+   "Params[2]": "A garota não parece despreocupada como de costume. Está firme e séria."
+  },
+  "16": {
+   "Params[2]": "Vou ajudar cada um a realizar seu desejo e, em troca, eles também vão me ajudar."
+  },
+  "17": {
+   "Params[2]": "Ela sente uma pontada de saudade ao olhar para o céu e acenar em despedida para seu \"lar\", além das nuvens."
+  },
+  "18": {
+   "Params[2]": "Tchau..."
+  },
+  "19": {
+   "Params[2]": "Não se esqueçam da Nanami."
+  }
+ },
+ "moviezx02313ba": {
+  "11": {
+   "Params[2]": "Sabe que terminais com informações não essenciais serão reiniciados quando seu frame for destruído. Por isso escolheu papel e caneta."
+  },
+  "12": {
+   "Params[2]": "—Cosette, trazida da superfície para Babylonia, também está em observação na Estrela da Vida. Parece bem por enquanto."
+  },
+  "16": {
+   "Params[2]": "—Já se passaram mais de dois meses desde o ferimento de 【kuroname】 nas Ruínas do Parque Florestal de Pulia."
+  },
+  "21": {
+   "Params[2]": "Mesmo que um milagre aconteça depois desse prazo, a melhor opção para o Comandante será se tornar um Constructo."
+  },
+  "96": {
+   "Params[2]": "...Ainda não conseguimos explicar a maior parte. Por enquanto, só posso dizer que a Arma Ômega funciona como um \"túnel\" ou \"buraco de minhoca\" que suga o vírus."
+  },
+  "110": {
+   "Params[2]": "E uma coleira de descarga eletromagnética."
+  },
+  "119": {
+   "Params[2]": "Uma monitora a atividade da minha M.I.N.D.; a outra pode extingui-la diretamente."
+  },
+  "136": {
+   "Params[2]": "Depois dos dados de Chrome e da luta com a Mãe da Heterocolmeia, reforcei o inibidor do Glory."
+  },
+  "137": {
+   "Params[2]": "Agora, o frame especializado é tão estável quanto o Arclight. Sem imprevistos, ambos têm apenas 0,64% de chance de desvio."
+  },
+  "201": {
+   "Params[2]": "Não sou eu que faço as modificações, mas, quanto mais ele corresponder ao que deseja, melhor será nas batalhas."
+  },
+  "205": {
+   "Params[2]": "Ao ver o frame branco no desenho, Liv se lembra de um papel semelhante que já segurou."
+  },
+  "208": {
+   "Params[2]": "Se o frame Eclipse pudesse voar, Liv atravessaria montes, inundações e perigos para chegar aonde precisassem dela e ajudar quem poderia salvar."
+  }
+ },
+ "moviezx02314ba": {
+  "6": {
+   "Params[2]": "Com o sul em paz momentânea, muitos desabrigados se reúnem na base subterrânea da City 047."
+  },
+  "9": {
+   "Params[2]": "Sem saber o que fazer, a Gray Raven coordena com os outros esquadrões de elite. Strike Hawk e Cerberus se reúnem a eles na City 047, trocando de posto com outros Constructos que ficaram."
+  },
+  "37": {
+   "Params[2]": "Após conferir todos, os três capitães dividem as 687 pessoas da City 047 em oito pelotões, conforme suas especialidades."
+  },
+  "57": {
+   "Params[2]": "Esse cara... Quando terminarem essa arma não-sei-o-mega, ele poderá se livrar dessa \"condição especial\", não?"
+  },
+  "69": {
+   "Params[2]": "Lembro dele dizendo: \"As Zonas Mortas são perigosas demais para vocês, mas alguém precisa ir!\""
+  },
+  "136": {
+   "Params[2]": "A City 037 fica longe demais. Nem a toda velocidade chegaríamos a tempo."
+  },
+  "153": {
+   "Params[2]": "Quer que encontremos vocês na estação da City 043?"
+  },
+  "162": {
+   "Params[2]": "Não podemos ignorá-los, capitão!"
+  },
+  "168": {
+   "Params[2]": "Lee e eu levaremos os três Constructos do esquadrão à estação da City 043. Os refugiados do nosso pelotão contarão com vocês."
+  },
+  "175": {
+   "Params[2]": "Embora não saibamos exatamente a situação de Watanabe, ele disse que \"ainda estão sendo seguidos\"."
+  }
+ },
+ "moviezx02314ea": {
+  "13": {
+   "Params[2]": "Afinal, tudo é uma lição a aprender: um reflexo da \"humanidade\"."
+  },
+  "14": {
+   "Params[2]": "Então por que contou a Cinderelik a história do demônio que \"viu que os humanos eram fracos e gananciosos e decidiu refazer o mundo\"?"
+  },
+  "15": {
+   "Params[2]": "Também disse para ela \"testemunhar o potencial da humanidade\"."
+  },
+  "24": {
+   "Params[2]": "Ha. Imagino que a \"sorte\" faça parte da filtragem. Afinal, só os sortudos viram Constructos quando querem. Os outros só definham na própria desgraça."
+  },
+  "30": {
+   "Params[2]": "Os chamados \"gêmeos\" seguem o trem. Ajustam rapidamente o ritmo, prontos para desafiar o veículo colossal."
+  },
+  "39": {
+   "Params[2]": "O castelo robusto em movimento geme, obrigado a cortar a própria \"cauda\" para escapar do ataque conjunto."
+  },
+  "42": {
+   "Params[2]": "—Os sobreviventes seguirão para o fim. Com Asslam."
+  }
+ },
+ "moviezx02315ba": {
+  "42": {
+   "Params[2]": "—Salvar vidas e buscar novas possibilidades."
+  },
+  "83": {
+   "Params[2]": "Sim. Precisamos chegar à estação da City 210 até as quatro de amanhã. Lá receberemos o novo protótipo."
+  },
+  "85": {
+   "Params[2]": "Tem que ser na City 210 às quatro? O prazo é apertado."
+  },
+  "87": {
+   "Params[2]": "Além disso... é perigoso demais manter os civis no trem. Há outra base funcional na City 210. Podem desembarcar lá."
+  },
+  "89": {
+   "Params[2]": "Por isso faz sentido chegar à City 210 até as quatro de amanhã."
+  },
+  "104": {
+   "Params[2]": "—Mas ele só cai na multidão de Corrompidos atrás, ainda em perseguição."
+  }
+ },
+ "moviezx02315ea": {
+  "4": {
+   "Params[2]": "O tempo desacelera na visão dos gêmeos. Sem esforço, eles se aproximam de Asslam, saltam no ar e mais uma vez desferem um golpe mortal contra os vagões partidos."
+  },
+  "5": {
+   "Params[2]": "Corpos de carne e sangue caem do trem em meio a gritos desesperados, como papéis espalhados pelo vento."
+  },
+  "6": {
+   "Params[2]": "Antes que o desespero o despedace, Watanabe avança contra a multidão de Heterocriaturas com as duas lâminas em punho."
+  },
+  "7": {
+   "Params[2]": "Com a Maré Vermelha ameaçando devorar todos, os humanos e Constructos sobreviventes pegam em armas, incapazes de ficar de braços cruzados."
+  },
+  "11": {
+   "Params[2]": "Devolvam minha família!"
+  },
+  "22": {
+   "Params[2]": "Quantas vidas mais vocês vão tirar?!"
+  },
+  "24": {
+   "Params[2]": "AHHHHHHHHHH!!!"
+  },
+  "25": {
+   "Params[2]": "Meu Deus!!!"
+  },
+  "26": {
+   "Params[2]": "Lágrimas e preces, uivos e juramentos."
+  },
+  "27": {
+   "Params[2]": "O sangue e a Maré Vermelha se misturam ao longo dos trilhos, abrindo uma cicatriz carmesim na terra. Enquanto o trovão ruge no céu, a cacofonia de gritos da multidão compõe a sinfonia do inferno."
+  },
+  "28": {
+   "Params[2]": "Neste momento, ainda faltam doze horas para chegarem à City 210."
+  },
+  "29": {
+   "Params[2]": "Naquela hora, as pessoas ainda acreditam que a esperança as espera adiante."
+  }
+ },
+ "moviezx02316ba": {
+  "28": {
+   "Params[2]": "\"A maioria tem apenas ferimentos leves\" não significa que todos estejam assim. E não há garantia de que os \"feridos leves\" consigam sair da estação em meros nove minutos."
+  },
+  "48": {
+   "Params[2]": "Pode ir com eles? Conhece a City 210 melhor que nós. Será um guia melhor."
+  },
+  "61": {
+   "Params[2]": "Encontraremos a Força de Apoio na City 210 e receberemos o protótipo."
+  },
+  "76": {
+   "Params[2]": "Pode deixar."
+  }
+ },
+ "moviezx02316ea": {
+  "108": {
+   "Params[2]": "Garcia!"
+  }
+ },
+ "moviezx02317ba": {
+  "65": {
+   "Params[2]": "Eu tinha alguém. Eu a perdi, e foi \"sem sentido\", como você disse."
+  },
+  "106": {
+   "Params[2]": "—Do outro lado do desabamento, o trem já partiu em segurança."
+  },
+  "139": {
+   "Params[2]": "Não esperava que os gêmeos deixassem uma \"amostra\". Parece que começam a ter vontade própria."
+  },
+  "143": {
+   "Params[2]": "Está falando do \"medo\" que incutiram neles?"
+  },
+  "145": {
+   "Params[2]": "Parece que a Mãe ferida... também sentiu o \"medo\" dos filhos e correu de uma colmeia próxima para ajudá-los. Seria o laço materno?"
+  },
+  "150": {
+   "Params[2]": "Não. É só um recipiente de dados que faz o papel de \"mãe\". Não é minha mãe de verdade."
+  },
+  "152": {
+   "Params[2]": "Tudo que fazemos é para o dia em que minha mãe e \"Cinderelik\" voltarem de verdade."
+  },
+  "153": {
+   "Params[2]": "Ela fecha os olhos e acaricia as asas que eram de \"Cinderelik\", escondendo o desespero prestes a romper seu coração."
+  },
+  "164": {
+   "Params[2]": "Não importa se ele... se o senhor Kugawa Kurono se lembra de ter matado minha mãe... Nem se concorda com tudo que fiz..."
+  },
+  "178": {
+   "Params[2]": "Afinal, ela... é o próprio \"esquecimento\"."
+  }
+ },
+ "moviezx02318ba": {
+  "15": {
+   "Params[2]": "Quanto mais se adapta ao frame, mais intensa é a dor na M.I.N.D. Deve ser a \"enxaqueca\" mencionada por Asimov no início."
+  },
+  "38": {
+   "Params[2]": "Nos primeiros quinze dias, chegavam regularmente, em geral sobre a base da City 047."
+  },
+  "42": {
+   "Params[2]": "Desde então, \"sem novidades\" é a única resposta quando Liv pergunta pelos amigos e pela superfície."
+  },
+  "43": {
+   "Params[2]": "\"Os localizadores mostram que eles continuam se movendo. Nenhuma notícia é boa notícia.\" \"Você carrega um grande peso. Priorize a adaptação.\" São as respostas que ouve ao insistir, antes de ser dispensada."
+  },
+  "73": {
+   "Params[2]": "Ah? \"Finalmente\"?"
+  },
+  "105": {
+   "Params[2]": "A professora murmura enquanto ergue a coberta de 【kuroname】 e faz a palpação no Comandante."
+  },
+  "106": {
+   "Params[2]": "Foi a primeira vez que aquela professora viu uma tola como você. Coletas de sangue, suturas, injeções... Você fazia tudo em si mesma e deixou nela uma grande impressão..."
+  },
+  "108": {
+   "Params[2]": "...Ha. \"Para que as mortes que vimos não nos custassem a empatia.\""
+  },
+  "119": {
+   "Params[2]": "Diziam que \"a sorte favorece os tolos\". Tolos ficam para trás. Não são enviados à frente para morrer."
+  },
+  "153": {
+   "Params[2]": "Ainda assim, é só uma \"imitação\", e você nunca passou pela \"filtragem\" que conhecemos..."
+  },
+  "181": {
+   "Params[2]": "Porque o Comandante e os companheiros estariam sempre ao seu lado."
+  }
+ },
+ "moviezx02320ea": {
+  "32": {
+   "Params[2]": "Mas, seja como Constructo, frame especializado ou capitão da Strike Hawk, nenhum fogo arde para sempre. Sua chama um dia se apagará."
+  },
+  "81": {
+   "Params[2]": "Quer voltar ao frame Arclight?"
+  },
+  "82": {
+   "Params[2]": "Embora o Glory esteja tão estável quanto o Arclight depois da calibragem..."
+  },
+  "83": {
+   "Params[2]": "Nenhum outro comandante poderá ajudá-lo se sua M.I.N.D. sofrer um desvio agora."
+  },
+  "92": {
+   "Params[2]": "O motivo era simples: a situação difícil exigiria um frame especializado."
+  },
+  "137": {
+   "Params[2]": "A lâmina-pistola de Chrome há muito está coberta pelo líquido vermelho da \"colheita\", que corrói seu frame e acelera a infecção."
+  }
+ },
+ "moviezx02322ba": {
+  "34": {
+   "Params[2]": "Sua vontade ainda resiste, mas o frame já não suporta a luta que dura mais de dez dias."
+  },
+  "64": {
+   "Params[2]": "Seu frame está no limite, e o Dispositivo Inver chegou ao limiar. Lucia estima que tem dez minutos antes de parar de se mover."
+  }
+ },
+ "moviezx02323ba": {
+  "3": {
+   "Params[2]": "A troca de frame parece mais demorada que de costume, pois ela está cheia de expectativa e incerteza."
+  },
+  "7": {
+   "Params[2]": "Com uma enxaqueca intensa em sua M.I.N.D., Liv se esforça para abrir os olhos e enxergar em meio à névoa e à escuridão."
+  },
+  "29": {
+   "Params[2]": "Entre eles está uma mulher do Tribunal de Controle, que caminha até Liv e lhe entrega um broche dourado."
+  },
+  "37": {
+   "Params[2]": "Ela ouve comemorações e o nome de seu novo frame. Escondendo a enxaqueca, sorri para o título que ilumina a noite."
+  },
+  "44": {
+   "Params[2]": "Farei o possível para minimizar a enxaqueca nesta adaptação."
+  },
+  "88": {
+   "Params[2]": "\"Quem não conheceu o amor passa a vida buscando substitutos.\""
+  },
+  "102": {
+   "Params[2]": "Por fim, ergue a mão e a pousa delicadamente no peito do Comandante. Os dedos frios do novo frame sobem e descem com sua respiração."
+  },
+  "107": {
+   "Params[2]": "Liv também se lembra dali: uma cicatriz deixada por uma pedra solta que atingiu o Comandante na City 075. Queria acompanhá-lo naquele dia, mas foi impedida."
+  },
+  "109": {
+   "Params[2]": "Ela acaricia o pescoço delicado do Comandante, seu rosto e a cicatriz desbotada na testa."
+  },
+  "211": {
+   "Params[1]": "Obrigada... professora."
+  }
+ },
+ "moviezx02324ba": {
+  "3": {
+   "Params[2]": "A morte cobre a noite com suas cores, e o canto da jovem agora é um réquiem."
+  },
+  "4": {
+   "Params[2]": "Nuvens escuras forram a noite eterna, e os lamentos dos mortos perduram."
+  },
+  "9": {
+   "Params[2]": "Ondas carmesins se juntam perto da nave e tentam, mais uma vez, arrastá-la para o chão."
+  },
+  "11": {
+   "Params[2]": "A fumaça sobe dos destroços, mas as chamas não tiraram nenhuma vida."
+  },
+  "12": {
+   "Params[2]": "Os Constructos que escoltavam a nave escapam em segurança e descem de paraquedas. Ao olhar para cima, veem que a aurora chegou."
+  },
+  "16": {
+   "Params[2]": "O frame, branco, imaculado e divino, abre as asas, desafia a gravidade e paira junto ao topo da torre do relógio da igreja."
+  },
+  "17": {
+   "Params[2]": "Esta é sua última luta."
+  },
+  "18": {
+   "Params[2]": "Ela se tornará o receptáculo da ciência e da esperança, a mudança que apagará a sombra profunda gravada pelo Vírus Punishing."
+  },
+  "19": {
+   "Params[2]": "Pisando na escadaria de luz, ela declara guerra à noite sem fim."
+  }
+ },
+ "moviezx02324ea": {
+  "3": {
+   "Params[2]": "Enquanto o fogo de marfim arde, as Heterocriaturas viram névoa vermelha e são absorvidas pelo frame da jovem."
+  },
+  "15": {
+   "Params[2]": "Sob essa proteção, o frame Empyrea se torna um monstro que devora monstros. Lança chamas de marfim sobre os infectados e reconquista para a humanidade o território tomado pelo rio carmesim."
+  },
+  "21": {
+   "Params[2]": "Como planejaram os pesquisadores, o frame conduz o Vírus Punishing para a M.I.N.D. de Liv."
+  },
+  "24": {
+   "Params[2]": "Apesar do nome, Empyrea é efêmero. Dura só um instante, sem tempo a perder, como o desabrochar de uma dama-da-noite."
+  },
+  "70": {
+   "Params[2]": "Só poderemos confirmar depois de recuperar o frame para análise."
+  },
+  "92": {
+   "Params[2]": "Se fala da compatibilidade entre frames especializados e a Arma Ômega, já foi um sucesso."
+  },
+  "98": {
+   "Params[2]": "Devemos recuperar nossos recursos e aperfeiçoá-los. Só desenvolver frames mais estáveis evitará que repitamos nossos fracassos."
+  },
+  "113": {
+   "Params[2]": "Liv despertou os companheiros presos na igreja e os Constructos Corrompidos cujas M.I.N.D.s ainda estavam relativamente intactas."
+  },
+  "149": {
+   "Params[2]": "Será porque o frame possui o poder de uma agente, mas ela não consegue controlá-lo?"
+  },
+  "162": {
+   "Params[2]": "Ela<//A CONSTRUCT> ouve uma explosão ensurdecedora antes de ver o frame se despedaçar."
+  },
+  "224": {
+   "Params[2]": "\"Nº 3079... você [ZZZT...] deste lugar [ZZZT...] proteja-o...\""
+  },
+  "444": {
+   "Params[2]": "Parece um sonho sem fim, afogado em lágrimas. Numa cela de trepadeiras e espinhos, você não sabe há quanto tempo está ali."
+  },
+  "460": {
+   "Params[2]": "Sem uma direção, você se ajoelha dentro da jaula infinita, sem forças."
+  },
+  "521": {
+   "Params[2]": "Ótimo, energia não falta. Acordou mais tarde do que eu queria, mas, para alguém com uma lesão na cabeça e quase três meses de cama, está muito bem. Como dizer..."
+  },
+  "524": {
+   "Params[2]": "Sem os profissionais que cuidaram de você e a tecnologia médica usada no tratamento, você seria a pessoa morta mais sortuda do mundo! Tenha gratidão!"
+  },
+  "538": {
+   "Params[2]": "Liv corre um perigo enorme. Sua M.I.N.D. está sendo infectada repetidamente."
+  },
+  "541": {
+   "Params[2]": "Entende o quê? Você não faz a menor ideia."
+  },
+  "544": {
+   "Params[2]": "A M.I.N.D. de Liv está devastada. É impossível se conectar a ela agora, quanto mais tratá-la pela conexão."
+  },
+  "560": {
+   "Params[2]": "Por exemplo, a coleira de descarga eletromagnética de Liv está em contagem regressiva, enquanto a infecção aumenta."
+  },
+  "561": {
+   "Params[2]": "Mesmo que tudo corra bem... A M.I.N.D. dela já é um caos. Não vai consertá-la com uma conexão."
+  },
+  "574": {
+   "Params[2]": "Você tem um futuro brilhante como Comandante. Ainda não é hora de cair."
+  },
+  "577": {
+   "Params[1]": "Insisto."
+  },
+  "593": {
+   "Params[2]": "Volte de uma peça só, ou eu mesma corto você em pedaços."
+  },
+  "608": {
+   "Params[2]": "Caminhando sozinha, a garota não vê a contagem regressiva da própria vida. Só consegue usar sua M.I.N.D. confusa para absorver o vírus por instinto."
+  },
+  "616": {
+   "Params[2]": "Quem está aí...?"
+  },
+  "674": {
+   "Params[2]": "A Rede de Ascensão... é algo parecido com a Gestalt?"
+  },
+  "692": {
+   "Params[2]": "Ela reflete, incapaz de escolher entre \"possibilidades desconhecidas\"."
+  },
+  "700": {
+   "Params[2]": "Se é um algoritmo, você se parece muito com a Gestalt... Talvez a forma da Gestalt seja a única maneira de interpretar você."
+  }
+ },
+ "moviezx02325ba": {
+  "28": {
+   "Params[2]": "Agora você parece mais uma viajante do que uma soldado. Às vezes fica assim?"
+  }
+ },
+ "moviezx02326ba": {
+  "18": {
+   "Params[2]": "Mesmo com o frame tão danificado, Liv reconhece Lucia."
+  },
+  "27": {
+   "Params[2]": "...É um frame especializado, não é?"
+  },
+  "65": {
+   "Params[2]": "Sim, as dores na M.I.N.D. causadas pelo frame especializado nunca pararam. Doem como artrite ou fraturas, mas ficam concentradas na cabeça."
+  },
+  "80": {
+   "Params[2]": "E... Não desapareciam nem quando você trocava de frame."
+  },
+  "131": {
+   "Params[2]": "Mesmo depois de voltar ao frame Eclipse, as dores na M.I.N.D. e as visões continuaram. As imagens ainda a afetavam e dificultavam sua participação em combates comuns."
+  },
+  "146": {
+   "Params[2]": "A Gestalt previu uma chance de 0,031% de encontrarem um milagre. Não conseguiram, e a humanidade foi lançada numa nova calamidade."
+  }
+ },
+ "moviezx02327ba": {
+  "29": {
+   "Params[2]": "Mesmo com o frame danificado, Lucia persegue Liv no ar, aproveitando o tempo que Changyu, Sophia, Lee e Chrome lhe dão."
+  },
+  "44": {
+   "Params[2]": "LIV!!!"
+  },
+  "56": {
+   "Params[2]": "Liv rejeita todas as solicitações de conexão remota, e sua M.I.N.D. está extremamente confusa."
+  },
+  "70": {
+   "Params[2]": "Mas a M.I.N.D. de Liv está muito infectada. O vírus e os dados dentro dela estão ganhando forma."
+  },
+  "74": {
+   "Params[2]": "Suspeito que, quando uma M.I.N.D. intacta entrar ali, reagirão mudando de forma conforme seu conhecimento."
+  },
+  "82": {
+   "Params[1]": "Vai entrar numa M.I.N.D. altamente corrompida."
+  },
+  "96": {
+   "Params[2]": "Entendido! Vou tratar isso como uma ordem em que não posso falhar!"
+  },
+  "101": {
+   "Params[2]": "Preparando entrada forçada. Tudo pronto para entrar."
+  },
+  "103": {
+   "Params[2]": "Pronta."
+  }
+ },
+ "moviezx02328ba": {
+  "4": {
+   "Params[2]": "Depois de estabilizar a frágil M.I.N.D. e os sinais vitais de Liv, passa mais meia hora enfrentando Heterocriaturas durante o voo."
+  },
+  "16": {
+   "Params[2]": "Hoje, só os esquadrões de elite podem enfrentar os gêmeos. E o Empyrea foi criado justamente para isso."
+  },
+  "47": {
+   "Params[2]": "Se não encontrar todos os fragmentos de sua M.I.N.D. nas próximas três horas, não será possível repará-la."
+  },
+  "48": {
+   "Params[2]": "Mesmo que criemos um novo frame Ômega no futuro, só restará a ela o caminho de uma Corrompida."
+  },
+  "83": {
+   "Params[2]": "Quanto maior o desespero, mais lento fica seu corpo enfraquecido. Enquanto alguns Corrompidos cercam você, uma figura jovem surge atrás de um pilar."
+  },
+  "104": {
+   "Params[1]": "Valeu!"
+  },
+  "107": {
+   "Params[2]": "Mas, se quer mostrar gratidão, não esqueça o pedido de indenização da Akdilek!"
+  },
+  "305": {
+   "Params[2]": "Mas, antes de comemorar, seus frames são congelados pelo líquido refrigerante, ficando suspensos no lugar."
+  },
+  "335": {
+   "Params[2]": "Arrastando o frame destroçado, Liv se esforça para levantar, apoiada na parede da torre."
+  },
+  "394": {
+   "Params[1]": "Agradeço!"
+  },
+  "406": {
+   "Params[1]": "LIV!!!"
+  },
+  "409": {
+   "Params[2]": "A conexão reuniu sua M.I.N.D... E também desencadeou a enxaqueca."
+  },
+  "424": {
+   "Params[2]": "Ela sorri com tristeza e aponta para o pescoço. Sob a gola, a coleira de descarga eletromagnética entra na contagem regressiva final."
+  },
+  "458": {
+   "Params[1]": "Seguiria."
+  },
+  "501": {
+   "Params[2]": "Comandante!"
+  },
+  "514": {
+   "Params[2]": "É melhor deixá-la retornar ao frame Eclipse."
+  },
+  "526": {
+   "Params[2]": "E... A Arma Ômega e o frame especializado funcionaram. A humanidade finalmente pode contra-atacar."
+  },
+  "530": {
+   "Params[2]": "Sophia ajudou a reparar meu frame depois que despertou. Integridade em 63,1%. Todas as funções básicas intactas."
+  },
+  "532": {
+   "Params[2]": "Chrome e eu estamos livres da infecção, mas nossos frames ainda não foram totalmente reparados."
+  }
+ }
+}

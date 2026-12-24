@@ -46,7 +46,7 @@
     "94": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Your injuries have just started to heal, and it's still snowing heavily outside, so just rest today.", "Seus ferimentos começaram a sarar, e ainda está nevando muito lá fora, então descanse hoje."]},
     "97": {"_quem": "", "_tipo": "301", "Params[2]": ["Her tone is gentle, yet firm with determination. You can only smile helplessly and obediently lie back down.", "Seu tom é suave, mas firme com determinação. Você só pode sorrir sem ajuda e obedientemente deitar-se."]},
     "100": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Yes?", "Sim?"]},
-    "101": {"_tipo": "302", "Params[1]": ["Thank you for doing so much for me.", "Obrigado por fazer tanto por mim."]},
+    "101": {"_tipo": "302", "Params[1]": ["Thank you for doing so much for me.", "Agradeço por fazer tanto por mim."]},
     "102": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["I've told you before. You seem familiar...", "Eu já te disse antes. Você parece familiar..."]},
     "104": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["And also... I can't really explain it, but being by your side makes me feel safe.", "E também... Não posso explicar, mas estar ao seu lado me faz sentir segura."]},
     "106": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Lately...", "Ultimamente..."]},

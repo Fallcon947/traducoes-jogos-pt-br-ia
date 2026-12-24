@@ -78,7 +78,7 @@
     "253": {"_quem": "", "_tipo": "301", "Params[2]": ["Schween—", "Suíça—"]},
     "256": {"_quem": "", "_tipo": "301", "Params[2]": ["A familiar whistle cuts through the forest—an arrow, but poorly aimed. It misses the reindeer entirely, but shatters its fragile resolve.", "Um apito familiar corta através da floresta - uma flecha, mas mal apontada. Ela sente falta das renas, mas quebra sua frágil determinação."]},
     "262": {"_quem": "", "_tipo": "301", "Params[2]": ["The reindeer doesn't spare the bait another look. It stares straight at Rosetta's snow mound, their eyes meeting for a moment, then bolts into the forest without hesitation and disappears.", "A rena não poupa a isca de outro olhar. Olha diretamente para o monte de neve de Rosetta, seus olhos se encontram por um momento, então entra na floresta sem hesitar e desaparece."]},
-    "264": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Ugh!", "Ufa!"]},
+    "264": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Ugh!", "Argh!"]},
     "268": {"_quem": "Puff", "_tipo": "301", "Params[1]": ["Puff", "Puff"], "Params[2]": ["A shame. Come on, Rosetta, let's go back.", "Uma pena. Vamos, Rosetta, vamos voltar."]},
     "270": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["But Grandpa... we were so close.", "Mas vovô... Estávamos tão perto."]},
     "271": {"_quem": "Puff", "_tipo": "301", "Params[1]": ["Puff", "Puff"], "Params[2]": ["Doesn't matter, child. You've still got tomorrow.", "Não importa, criança. Você ainda tem amanhã."]},

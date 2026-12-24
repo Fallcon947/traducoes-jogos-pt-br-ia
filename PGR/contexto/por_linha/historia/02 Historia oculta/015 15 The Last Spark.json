@@ -1,0 +1,1460 @@
+{
+ "movieyc02101ba": {
+  "6": {
+   "Params[2]": "Uma enorme explosão faz o mar inteiro tremer."
+  },
+  "8": {
+   "Params[2]": "Com Atlantis no centro, ela lança um grande círculo de ondas que se expandem depressa."
+  },
+  "11": {
+   "Params[2]": "O sistema de monitoramento logo localiza a origem da explosão: um nível submarino, onde fica o reator de ponto zero."
+  },
+  "15": {
+   "Params[2]": "O setor de logística já está limpando o local do reator."
+  },
+  "16": {
+   "Params[2]": "Há destroços por toda parte, mas nenhum sinal de queima perto do reator."
+  },
+  "17": {
+   "Params[2]": "Não é de estranhar, já que um reator de ponto zero não depende da reação \"primitiva\" da combustão para liberar energia."
+  },
+  "18": {
+   "Params[2]": "Lustrous chega ao local imediatamente. Sem parecer nem um pouco abalada pelo desastre, começa a fazer perguntas."
+  },
+  "22": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "O sistema de prevenção de desastres foi ativado no primeiro instante para cortar a energia e isolar os feixes radioativos. Todas as instalações e pessoas acima do nível do reator estão ilesas."
+  },
+  "24": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "Dois mortos, um ferido grave e quinze feridos leves. O setor médico já assumiu os feridos."
+  },
+  "25": {
+   "Params[2]": "Chame o setor de robótica para investigar e depois melhorem os equipamentos de prevenção de desastres."
+  },
+  "26": {
+   "Params[2]": "Quem estava à frente do experimento?"
+  },
+  "27": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "Foi Lybia, do setor de pesquisa."
+  },
+  "28": {
+   "Params[2]": "Tire-a do cargo e mande-a de volta para terra firme no próximo navio de suprimentos."
+  },
+  "29": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "Hã..."
+  },
+  "31": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "O ferido grave é ela. Receio que não dure muito."
+  },
+  "33": {
+   "Params[1]": "Equipe de Logística"
+  },
+  "35": {
+   "Params[2]": "Lustrous fecha os olhos."
+  },
+  "36": {
+   "Params[2]": "Não tenho interesse em tolos, mas ela não merece morrer por estupidez. Garanta que o setor médico faça tudo o que puder."
+  },
+  "38": {
+   "Params[2]": "De repente, o terminal de comunicação se acende."
+  },
+  "40": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "Alô? Sim... Ela está aqui. Vou avisá-la."
+  },
+  "41": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "Senhora, é do setor médico. Lybia faleceu."
+  },
+  "42": {
+   "Params[2]": "Por que me incomodar com uma notícia dessas? O setor administrativo cuidará da indenização e do funeral."
+  },
+  "43": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "Lybia estava grávida. A equipe médica não conseguiu salvá-la, mas manteve o bebê vivo. Querem saber o que fazer com ele. Nunca tivemos um recém-nascido aqui..."
+  },
+  "44": {
+   "Params[2]": "Por que há uma funcionária grávida na ilha?"
+  },
+  "45": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "Lybia deveria ter voltado para terra firme no último navio de suprimentos, mas não conseguiu largar a pesquisa em andamento, e a data do parto já estava próxima... Se bem me lembro, a senhora aprovou a permanência dela."
+  },
+  "50": {
+   "Params[2]": "Diga onde está o bebê."
+  },
+  "55": {
+   "Params[2]": "A luz do corredor do setor médico é extremamente pálida e forte. Até as sombras parecem um pouco desbotadas."
+  },
+  "56": {
+   "Params[2]": "Uma cortina verde divide a enfermaria. No leito diante de Lustrous está um bebê pequeno e encolhido. Atrás da cortina, mal se vê outro leito, com uma figura sem vida deitada nele."
+  },
+  "57": {
+   "Params[2]": "Lustrous franze a testa."
+  },
+  "58": {
+   "Params[2]": "O que é isto, um macaco? Onde está o bebê de Lybia?"
+  },
+  "59": {
+   "Params[2]": "Senhora, este é o bebê dela. É uma menina."
+  },
+  "61": {
+   "Params[2]": "Não entendo de fisiologia. Um bebê normal é assim?"
+  },
+  "62": {
+   "Params[2]": "Não. A metade inferior do corpo dela foi esmagada no acidente, provavelmente pela explosão. Prestamos os primeiros socorros básicos, mas..."
+  },
+  "64": {
+   "Params[2]": "Receio que não seja possível, senhora. Fizemos tudo o que podíamos para salvar da morte uma recém-nascida prematura."
+  },
+  "65": {
+   "Params[2]": "Sinceramente, acho um milagre ela ainda estar viva."
+  },
+  "66": {
+   "Params[2]": "Lustrous ergue os olhos e olha de relance para o corpo de Lybia sob o pano verde. Franze a testa."
+  },
+  "67": {
+   "Params[2]": "É comum a mãe morrer e o bebê continuar vivo?"
+  },
+  "68": {
+   "Params[2]": "Acontecia muito antigamente. As mulheres podiam morrer de hemorragia num parto obstruído. Hoje em dia, a medicina moderna consegue salvar quase todas as mães."
+  },
+  "69": {
+   "Params[2]": "Então o que houve com esta criança?"
+  },
+  "70": {
+   "Params[2]": "Foi inacreditável. Lybia teve uma contração à beira da morte. Estava quase desmaiando, mas parecia decidida a fazer o bebê nascer... E, de certa forma, conseguiu. Bem, no fim fomos nós que tiramos o bebê do abdômen dilacerado dela."
+  },
+  "71": {
+   "Params[2]": "...Isso é resultado do tal \"vínculo materno\"?"
+  },
+  "72": {
+   "Params[2]": "Não sei. Mas me lembro de uma história que li certa vez. Uma grávida foi decapitada num acidente de carro, mas o corpo dela conseguiu dar à luz um bebê saudável ali mesmo."
+  },
+  "74": {
+   "Params[2]": "Quando chegam os navios de suprimentos? Mande-a para terra firme com a próxima remessa."
+  },
+  "75": {
+   "Params[2]": "Receio que isso não seja possível tão cedo. O \"Dia da Submersão\" está chegando..."
+  },
+  "76": {
+   "Params[2]": "Lustrous franze a testa outra vez."
+  },
+  "77": {
+   "Params[2]": "Fiquem com ela por enquanto, então."
+  },
+  "79": {
+   "Params[2]": "Tanto faz, dê um código qualquer. Não desperdice meu tempo com trivialidades. Um nome é só um identificador."
+  },
+  "82": {
+   "Params[2]": "Depois de um longo tempo, Lustrous solta um suspiro, como quem cede um pouco."
+  },
+  "83": {
+   "Params[2]": "O nome da mãe é Lybia. Vamos chamá-la de Lamia, então."
+  }
+ },
+ "movieyc02102ba": {
+  "3": {
+   "Params[2]": "Lamia uma vez ouviu alguém dizer..."
+  },
+  "4": {
+   "Params[2]": "Bebês nunca guardam lembranças."
+  },
+  "5": {
+   "Params[2]": "O hipocampo e a amígdala, essenciais para a memória de longo prazo, ainda não estão totalmente desenvolvidos nos bebês. As ligações da memória com várias áreas do cérebro mudam o tempo todo. Com o passar do tempo, elas se desfazem, e as lembranças se perdem."
+  },
+  "6": {
+   "Params[2]": "Mas as lembranças empoeiradas começam a voltar enquanto ela desliza os dedos pelas paredes frias de aço e avança cidade adentro."
+  },
+  "7": {
+   "Params[2]": "Tudo começou com uma luz branca ofuscante."
+  },
+  "9": {
+   "Params[2]": "Eu me lembro deste lugar..."
+  },
+  "10": {
+   "Params[2]": "Lamia olha para o quartinho à sua frente e se agacha. Há xícaras de café espalhadas por toda parte."
+  },
+  "13": {
+   "Params[2]": "Um canto da sala do setor médico foi separado com cercas simples de papelão. O chão está coberto de espuma e plástico-bolha, usados antes para embalar aparelhos caros."
+  },
+  "14": {
+   "Params[2]": "Uma figurinha mutilada engatinha dentro da cerca com as duas mãos. Não há brinquedos na base, então a equipe médica lhe deu alguns cabos, xícaras de café e pranchetas para brincar."
+  },
+  "18": {
+   "Params[2]": "Estávamos muito ocupados quando o último navio de suprimentos chegou. Além disso, nunca colocamos seres vivos no registro comum de bens..."
+  },
+  "19": {
+   "Params[2]": "Você ia mandá-la para terra firme pelo canal de carga?"
+  },
+  "21": {
+   "Params[2]": "Lustrous se agacha para olhar a bebê que engatinha."
+  },
+  "22": {
+   "Params[2]": "É tão feia, parece um macaco. Dá para fazê-la ficar de pé?"
+  },
+  "23": {
+   "Params[2]": "Sim, podemos dar a ela próteses para os membros inferiores, mas..."
+  },
+  "24": {
+   "Params[2]": "Lamia engatinha até uma pilha de cabos de rede emaranhados e os enrola no braço, contente, como um gatinho brincando com um novelo de lã."
+  },
+  "25": {
+   "Params[2]": "Mas o quê?"
+  },
+  "26": {
+   "Params[2]": "O corpo dela é jovem demais para recebê-las."
+  },
+  "27": {
+   "Params[2]": "Então espere até ela crescer."
+  },
+  "32": {
+   "Params[2]": "Há algum risco?"
+  },
+  "33": {
+   "Params[2]": "Toda cirurgia tem seus riscos. Ainda mais por ela ser só uma criança."
+  },
+  "34": {
+   "Params[2]": "Qual é o seu grau de certeza?"
+  },
+  "35": {
+   "Params[2]": "Farei o melhor que puder."
+  },
+  "36": {
+   "Params[2]": "Conte seu plano."
+  },
+  "37": {
+   "Params[2]": "Depois da anestesia, farei uma nova incisão para expor a seção transversal dos membros inferiores. Então fecharei os vasos sanguíneos, exporei as terminações nervosas e as ligarei uma a uma aos eletrodos das pernas protéticas. Por fim, vou suturar a ferida e limpar o excesso de tecido."
+  },
+  "38": {
+   "Params[2]": "Por que essa obsessão repentina com a medicina? Está preocupada com esta criança?"
+  },
+  "39": {
+   "Params[2]": "Talvez, mas principalmente porque é um campo que nunca explorei. É meu... interesse pessoal."
+  },
+  "40": {
+   "Params[2]": "A operação não é muito difícil. A senhora vai se surpreender com a tecnologia mais recente de modificação humana do Conselho Científico."
+  },
+  "41": {
+   "Params[2]": "É mesmo? Pode me contar da próxima vez."
+  },
+  "42": {
+   "Params[2]": "Comece a operação agora. Vou observar todo o processo do lado de fora."
+  }
+ },
+ "movieyc02102ea": {
+  "5": {
+   "Params[2]": "Como anda aquele macaco?"
+  },
+  "6": {
+   "Params[1]": "Diretora Administrativa"
+  },
+  "7": {
+   "Params[1]": "Diretor administrativo",
+   "Params[2]": "Ela está bem. Todos os funcionários da ilha gostam dela."
+  },
+  "8": {
+   "Params[2]": "Gostam dela? Está brincando comigo?"
+  },
+  "9": {
+   "Params[1]": "Diretor administrativo",
+   "Params[2]": "Não estou. Todos gostam dela. É uma criança \"interessante\". Vá dar uma olhada, só para matar o tempo."
+  },
+  "10": {
+   "Params[2]": "Não tenho tempo para \"matar\", e você também não deveria ter... Mas estou ficando um pouco curiosa, já que até você diz uma coisa dessas."
+  },
+  "13": {
+   "Params[2]": "Num canto do setor médico."
+  },
+  "15": {
+   "Params[2]": "Quando Lustrous encontra Lamia, a pequena humana montou uma torre cambaleante com as xícaras de café que os outros lhe deram."
+  },
+  "16": {
+   "Params[2]": "Apoiada na cerca de papelão, Lustrous tira algumas xícaras do topo. A torre balança um pouco e depois recupera o equilíbrio."
+  },
+  "18": {
+   "Params[2]": "Lamia ergue a cabeça e franze a testa para Lustrous."
+  },
+  "20": {
+   "Params[2]": "Lustrous devolve as xícaras. A pequena Lamia as pega de volta, contente, e sorri."
+  },
+  "22": {
+   "Params[2]": "Lustrous faz algumas anotações no caderno."
+  },
+  "23": {
+   "Params[2]": "Tirar a xícara de café: emoção negativa."
+  },
+  "24": {
+   "Params[2]": "Devolver a xícara de café: emoção positiva."
+  },
+  "25": {
+   "Params[2]": "Limiar emocional extremamente baixo. Estímulos minúsculos bastam para provocar mudanças emocionais."
+  },
+  "26": {
+   "Params[2]": "A lógica emocional dos bebês humanos é bem diferente da dos adultos. Interessante."
+  },
+  "32": {
+   "Params[2]": "Senhora, faz muito tempo que não vem aqui."
+  },
+  "34": {
+   "Params[2]": "Lamia não falava da última vez que a senhora veio. Agora já diz algumas palavras básicas."
+  },
+  "35": {
+   "Params[2]": "Lustrous olha para Lamia."
+  },
+  "36": {
+   "Params[2]": "Eu sou Lustrous."
+  },
+  "39": {
+   "Params[2]": "Lamia para de brincar com as xícaras de café e olha para ela sem entender."
+  },
+  "42": {
+   "Params[2]": "Eu, sou, Lustrous."
+  },
+  "43": {
+   "Params[2]": "Lamia parece ter entendido. Aponta para si mesma e balbucia."
+  },
+  "45": {
+   "Params[2]": "E ele?"
+  },
+  "47": {
+   "Params[2]": "O que é isto?"
+  },
+  "48": {
+   "Params[2]": "Xícara."
+  },
+  "50": {
+   "Params[2]": "Lamia balança a cabeça, perdida."
+  },
+  "51": {
+   "Params[2]": "Atlantis."
+  },
+  "52": {
+   "Params[2]": "At—lamas."
+  },
+  "58": {
+   "Params[2]": "Lustrous balança a cabeça e faz algumas anotações."
+  },
+  "59": {
+   "Params[2]": "Audição: normal. Cordas vocais: normais. Desenvolvimento da linguagem: lento."
+  },
+  "61": {
+   "Params[2]": "Lustrous solta um suspiro."
+  },
+  "62": {
+   "Params[2]": "Que filhote de humano mais tolo."
+  },
+  "65": {
+   "Params[2]": "Num quarto do setor médico."
+  },
+  "66": {
+   "Params[2]": "Antes era uma enfermaria, mas, com a aprovação especial do diretor médico, virou o quarto de Lamia."
+  },
+  "67": {
+   "Params[2]": "A escrivaninha é uma antiga mesa de farmácia, e a cadeira de infusão foi adaptada para o trabalho. As duas ainda são altas demais para Lamia: quando ela se senta, suas pernas mecânicas não alcançam o chão."
+  },
+  "68": {
+   "Params[2]": "No papel há algumas linhas de equações simples."
+  },
+  "69": {
+   "Params[2]": "Desta vez, foi o diretor de dados quem veio ver Lamia."
+  },
+  "72": {
+   "Params[2]": "Ela faz uma reverência, tentando imitar os outros funcionários."
+  },
+  "77": {
+   "Params[2]": "O diretor de dados responde sem entusiasmo e olha para Lustrous."
+  },
+  "78": {
+   "Params[2]": "Ela parece mesmo estúpida. Burra como um macaco."
+  },
+  "79": {
+   "Params[2]": "Ótimo. Chegamos à mesma conclusão."
+  },
+  "80": {
+   "Params[2]": "Soube que ela anda aprendendo matemática."
+  },
+  "81": {
+   "Params[2]": "Como ela está se saindo?"
+  },
+  "82": {
+   "Params[2]": "Não sei."
+  },
+  "83": {
+   "Params[2]": "Certo, eu mesmo vou testá-la."
+  },
+  "84": {
+   "Params[2]": "Considere a seguinte definição: a adição é uma operação que combina dois ou mais números em um único número. Defina a multiplicação da mesma maneira."
+  },
+  "87": {
+   "Params[2]": "Intimidada, Lamia olha para o homem à sua frente. Sem jeito, torce os dedos na barra do vestido."
+  },
+  "88": {
+   "Params[2]": "Eu... não entendi."
+  },
+  "91": {
+   "Params[2]": "Certo, próxima pergunta. Há galinhas e coelhos num celeiro. São 35 cabeças e 94 patas. Quantas galinhas e quantos coelhos há?"
+  },
+  "92": {
+   "Params[2]": "D-desculpe, a pergunta é muito difícil... Eu não sei..."
+  },
+  "93": {
+   "Params[2]": "O diretor de dados se vira para Lustrous."
+  },
+  "95": {
+   "Params[2]": "Ela baixa o QI de Atlantis inteira."
+  },
+  "96": {
+   "Params[2]": "Nunca vi uma criatura tão tola."
+  },
+  "97": {
+   "Params[2]": "Lustrous não percebe, mas seus lábios se curvaram por baixo da máscara."
+  },
+  "98": {
+   "Params[2]": "Fico feliz que tenhamos chegado à mesma conclusão de novo."
+  },
+  "102": {
+   "Params[2]": "Ela anota mais dois tópicos."
+  },
+  "103": {
+   "Params[2]": "Compreensão: ruim."
+  },
+  "104": {
+   "Params[2]": "Reflexos: lentos."
+  }
+ },
+ "movieyc02103ba": {
+  "3": {
+   "Params[2]": "Depois de um dia de trabalho, Lustrous sempre volta ao quarto na hora certa."
+  },
+  "4": {
+   "Params[2]": "Os quartos da base são projetados como uma colmeia."
+  },
+  "5": {
+   "Params[2]": "Do corredor, olhando para cima, Lustrous vê dois \"penhascos\" cheios de blocos brilhantes, como flores de gelo em vidros gigantes."
+  },
+  "6": {
+   "Params[2]": "Cada bloco é um laboratório ou uma sala de pesquisa. Muitas pessoas de jaleco branco andam pelos corredores, iguaizinhas a abelhas operárias sem asas."
+  },
+  "7": {
+   "Params[2]": "Dezenas de milhares de drones zumbem ao redor delas, cuidando de tudo na base sob a gestão do setor de logística."
+  },
+  "8": {
+   "Params[2]": "Eles percorrem corredores, dutos de ventilação e cabos elétricos fazendo limpeza e manutenção, para que os pesquisadores possam se concentrar no reator de ponto zero."
+  },
+  "9": {
+   "Params[2]": "Os sinais que piscam na sala de servidores formam um mar brilhante. Os altos gabinetes parecem monumentos solenes, e as pessoas que trabalham entre eles, meros grãos de poeira."
+  },
+  "11": {
+   "Params[2]": "Aonde quer que vá, Lustrous só ouve discussões sobre física e matemática. A base transborda de uma linguagem formada por parâmetros, variáveis e equações."
+  },
+  "12": {
+   "Params[2]": "Mas agora existe uma pequena variável."
+  },
+  "13": {
+   "Params[2]": "Isso mesmo: aquele filhote de humano tolo."
+  },
+  "14": {
+   "Params[2]": "Com o rosto impassível, Lustrous vai até a menina que perambula diante de sua porta."
+  },
+  "18": {
+   "Params[2]": "Opa... ah, senhora!"
+  },
+  "19": {
+   "Params[2]": "Quem deixou você vir aqui?"
+  },
+  "20": {
+   "Params[2]": "N-ninguém. Eu deixei a senhora brava?"
+  },
+  "22": {
+   "Params[2]": "S-sim..."
+  },
+  "24": {
+   "Params[2]": "Hã, quê? Fale... o quê?"
+  },
+  "25": {
+   "Params[2]": "Por que veio aqui e por que estava me procurando. Você tem 50 segundos."
+  },
+  "27": {
+   "Params[2]": "Os tios do setor médico disseram que a senhora é a pessoa mais poderosa e inteligente da base..."
+  },
+  "29": {
+   "Params[2]": "E-então eu quero fazer uma pergunta, porque eles não quiseram me responder..."
+  },
+  "32": {
+   "Params[2]": "...Mas eu tenho medo. Será que as pessoas vão ficar chateadas? Foi por isso que ninguém quis me contar..."
+  },
+  "33": {
+   "Params[2]": "Não cabe a você decidir como os outros vão reagir à sua pergunta. 28 segundos."
+  },
+  "42": {
+   "Params[2]": "Eu deixei a senhora brava?"
+  },
+  "44": {
+   "Params[2]": "Não, mas fiquei um pouco irritada com o pessoal do setor médico."
+  },
+  "46": {
+   "Params[2]": "Por quê?! Os tios de lá são todos muito legais. Por favor, não brigue com eles."
+  },
+  "47": {
+   "Params[2]": "Não cabe a você decidir. Fiquei irritada porque tentaram esconder uma trivialidade, e agora preciso explicar pessoalmente."
+  },
+  "51": {
+   "Params[2]": "A senhora tem tantos livros aqui. É diferente de todos os lugares que eu já vi."
+  },
+  "52": {
+   "Params[2]": "Isso não é da sua conta. Venha cá."
+  },
+  "54": {
+   "Params[2]": "Lustrous liga o computador e abre o arquivo de Lybia."
+  },
+  "55": {
+   "Params[2]": "Esta é sua mãe. Foi ela quem deu você à luz."
+  },
+  "57": {
+   "Params[2]": "Para os humanos, é um processo em que o espermatozoide e o óvulo se unem no útero da mãe e se desenvolvem num feto, que por fim ela dá à luz."
+  },
+  "58": {
+   "Params[2]": "Eu... não entendi, senhora."
+  },
+  "59": {
+   "Params[2]": "Em termos simples, ela fez você."
+  },
+  "60": {
+   "Params[2]": "Do jeito que os tios da robótica fazem as máquinas?"
+  },
+  "61": {
+   "Params[2]": "Mais ou menos isso."
+  },
+  "62": {
+   "Params[2]": "Olhe aqui. Está vendo? Situação: falecida. Ela está morta."
+  },
+  "66": {
+   "Params[2]": "No dia em que você nasceu."
+  },
+  "67": {
+   "Params[2]": "E-ela morreu por minha causa?"
+  },
+  "69": {
+   "Params[2]": "Não. Ela morreu por causa da própria estupidez."
+  },
+  "71": {
+   "Params[2]": "...Minha mãe era uma pessoa estúpida?"
+  },
+  "73": {
+   "Params[2]": "Na maior parte do tempo, não. Mas, em Atlantis, basta um erro estúpido para fracassar."
+  },
+  "74": {
+   "Params[2]": "...Estou muito triste."
+  },
+  "75": {
+   "Params[2]": "Lustrous não se comove."
+  },
+  "76": {
+   "Params[2]": "Não posso ajudar você."
+  },
+  "78": {
+   "Params[2]": "Estou me sentindo muito mal... Vou voltar para o setor médico. Os tios de lá vão me dar remédio..."
+  },
+  "79": {
+   "Params[2]": "Nenhum remédio pode ajudar você."
+  },
+  "80": {
+   "Params[2]": "Minha mãe... onde ela está agora?"
+  },
+  "81": {
+   "Params[2]": "Você quer dizer o corpo? Nós o sepultamos no mar."
+  },
+  "82": {
+   "Params[2]": "Isto é... a foto dela? Posso imprimir uma cópia?"
+  },
+  "87": {
+   "Params[2]": "Por favor, senhora. Eu só queria uma foto."
+  },
+  "90": {
+   "Params[2]": "Que olhar de ódio é esse?"
+  },
+  "91": {
+   "Params[2]": "Normalmente, só recuso cada pedido uma vez. Hoje recusei o seu duas vezes. Você deveria me agradecer."
+  },
+  "92": {
+   "Params[2]": "Eu odeio você, Lustrous!"
+  },
+  "96": {
+   "Params[2]": "A menina sai correndo pela porta, mas seus pés mecânicos escorregam no chão. Ela cai, levanta-se na mesma hora e desaparece do outro lado do corredor."
+  },
+  "97": {
+   "Params[2]": "Lustrous ouve o choro dela ao longo do extenso corredor."
+  },
+  "99": {
+   "Params[2]": "Ela solta um suspiro, fecha o arquivo de Lybia e cerra os olhos."
+  }
+ },
+ "movieyc02104ba": {
+  "5": {
+   "Params[2]": "De como nasceu e cresceu. De todo o tempo que passou nesta cidade no mar."
+  },
+  "7": {
+   "Params[2]": "Todos olhavam para ela e riam, como se fosse um macaco."
+  },
+  "8": {
+   "Params[2]": "Lamia sempre se achou tola demais para Atlantis. Uma presença desnecessária. Com isso, ela se torna retraída e introvertida, com medo de irritar alguém com o que faz."
+  },
+  "9": {
+   "Params[2]": "Em especial aquela mulher chamada Lustrous."
+  },
+  "10": {
+   "Params[2]": "Ela nunca lhe mostrou um rosto amável."
+  },
+  "12": {
+   "Params[2]": "Lamia se lembra vagamente de que a guerra fria entre ela e Lustrous durou muito tempo, até que algo inevitável aconteceu."
+  },
+  "13": {
+   "Params[2]": "Ainda se lembra do dia em que o alarme estridente abalou Atlantis inteira."
+  },
+  "14": {
+   "Params[2]": "Diziam que um vírus chamado \"Punishing\" havia varrido o mundo inteiro durante a submersão de Atlantis."
+  }
+ },
+ "movieyc02104ea": {
+  "3": {
+   "Params[2]": "Os pesquisadores fazem fila no corredor do refeitório. A fila é incrivelmente longa. Lamia não consegue ver o fim."
+  },
+  "4": {
+   "Params[2]": "Um pesquisador parece se lembrar de algo. Troca algumas palavras com os colegas ao lado e vai embora."
+  },
+  "6": {
+   "Params[2]": "Ele deixa um espaço vago, mas a fila em movimento já quase o engoliu."
+  },
+  "8": {
+   "Params[2]": "Lamia olha em volta. Ninguém parece ter notado sua minúscula existência."
+  },
+  "9": {
+   "Params[2]": "Ela se enfia ali na mesma hora, antes que o espaço desapareça."
+  },
+  "10": {
+   "Params[2]": "Um pesquisador alto atrás dela finalmente a nota. Ele tem um olhar exausto. Lamia não sabe se é por causa do trabalho ou dela."
+  },
+  "12": {
+   "Params[2]": "Você é... a menina criada pelo setor médico? Não lhe ensinaram as regras?"
+  },
+  "14": {
+   "Params[2]": "Lamia se encolhe."
+  },
+  "15": {
+   "Params[2]": "É claro que ela conhece as regras. Mais frias que a água do mar, porém mais duras que o gelo."
+  },
+  "16": {
+   "Params[2]": "Lamia encolhe os ombros, tentando parecer fraca. Arregala os olhos para fazer cara de inocente."
+  },
+  "17": {
+   "Params[2]": "Nem sempre funciona. Na verdade, nunca funcionou. Os livros da biblioteca dizem que os humanos têm uma emoção chamada \"compaixão\", mas ela é raríssima por aqui."
+  },
+  "18": {
+   "Params[2]": "Lamia fita os olhos do pesquisador, ansiosa. A luz branca refletida nos óculos dele faz um arrepio inorgânico subir por sua espinha."
+  },
+  "19": {
+   "Params[2]": "Por fim, ele volta a olhar para a frente sem dizer nada."
+  },
+  "20": {
+   "Params[2]": "Não é por compaixão. Ele simplesmente perdeu o interesse em continuar a interação."
+  },
+  "21": {
+   "Params[2]": "Ótimo. Lamia fica aliviada."
+  },
+  "22": {
+   "Params[2]": "A fila continua avançando devagar. Depois de muito tempo, ela finalmente chega à mesa branca."
+  },
+  "23": {
+   "Params[2]": "Antes, sempre havia muita comida aqui para todos pegarem. O refeitório era bem barulhento."
+  },
+  "24": {
+   "Params[2]": "Mas agora o clima é denso e pesado. Atrás da mesa há uma fileira de funcionários da logística sentados, cada um com uma prancheta nas mãos."
+  },
+  "25": {
+   "Params[2]": "Atrás deles, outra fileira, de seguranças armados do setor administrativo, mantém a ordem."
+  },
+  "26": {
+   "Params[2]": "O funcionário da logística nem olha para Lamia. Só encara a lista em sua mão."
+  },
+  "28": {
+   "Params[1]": "Equipe de Logística"
+  },
+  "32": {
+   "Params[2]": "Ele continua sem erguer os olhos."
+  },
+  "34": {
+   "Params[2]": "Os dedos dele percorrem a lista e finalmente param."
+  },
+  "35": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "A ingestão de calorias está limitada a 1.164 kcal por dia. Estas são suas rações de hoje."
+  },
+  "36": {
+   "Params[2]": "Ele põe duas barras de biscoito na mesa."
+  },
+  "37": {
+   "Params[1]": "Equipe de Logística"
+  },
+  "38": {
+   "Params[2]": "Lamia engole em seco, nervosa, e tenta reunir coragem."
+  },
+  "39": {
+   "Params[2]": "Não custa tentar. Um fracasso é tolerável."
+  },
+  "40": {
+   "Params[2]": "Hã... Com licença..."
+  },
+  "41": {
+   "Params[1]": "Equipe de Logística"
+  },
+  "42": {
+   "Params[2]": "Posso... pegar mais um biscoito? Estou com muita fome..."
+  },
+  "43": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "Não. As rações foram rigorosamente calculadas com base em idade, altura, peso e nível de atividade diária. Isto é tudo o que você tem."
+  },
+  "45": {
+   "Params[2]": "Para eles, as crianças são tratadas como adultos, sem nenhum privilégio."
+  },
+  "46": {
+   "Params[1]": "Equipe de Logística",
+   "Params[2]": "Só atendemos dúvidas sobre data de validade ou valores nutricionais. Para qualquer outra questão, reclame com o setor administrativo. Há muita gente esperando atrás. Saia."
+  },
+  "49": {
+   "Params[2]": "Lamia embrulha os biscoitos no lenço com cuidado e sai do refeitório."
+  },
+  "52": {
+   "Params[2]": "A base começou a limitar o fornecimento de comida assim que o Punishing surgiu."
+  },
+  "53": {
+   "Params[2]": "No início, a cesta de rações ficava em cima da mesa. As latas e os biscoitos se empilhavam como montanhas."
+  },
+  "54": {
+   "Params[2]": "Com o tempo, a cesta passou para o chão, junto aos pés dos funcionários da logística. Lamia precisava esticar o pescoço para vê-la."
+  },
+  "55": {
+   "Params[2]": "Agora ela já não a vê. As rações devem estar escondidas debaixo da mesa."
+  },
+  "57": {
+   "Params[2]": "O livro diz que as pessoas morrem de fome quando não têm o que comer."
+  },
+  "58": {
+   "Params[2]": "Quando muitas pessoas morrem de fome ao mesmo tempo, isso se chama fome coletiva."
+  },
+  "59": {
+   "Params[2]": "Será que vai haver uma fome coletiva na base?"
+  },
+  "61": {
+   "Params[2]": "\"Será que eu vou morrer de fome?\", pensa Lamia."
+  },
+  "62": {
+   "Params[2]": "Ela nunca viu o mundo lá fora."
+  },
+  "67": {
+   "Params[2]": "O mar tem um fim, que as pessoas chamam de terra firme."
+  },
+  "68": {
+   "Params[2]": "Perto da terra firme, Atlantis é só um grão de poeira."
+  },
+  "73": {
+   "Params[2]": "Na terra firme há muitas e muitas Atlantis, com muitas e muitas pessoas morando dentro."
+  },
+  "74": {
+   "Params[2]": "Lá, o horizonte é todo torto, porque existem umas coisas chamadas montanhas."
+  },
+  "79": {
+   "Params[2]": "As plantas que ela vê na estufa crescem juntas em terra firme, em áreas enormes. Isso se chama \"floresta\"."
+  },
+  "84": {
+   "Params[2]": "Ao contrário de Atlantis, em terra firme não há pilhas de regras."
+  },
+  "85": {
+   "Params[2]": "Lá, toda criança que chora recebe um abraço quentinho e consolo."
+  },
+  "88": {
+   "Params[2]": "Lamia se encolhe na cama e adormece."
+  }
+ },
+ "movieyc02105ba": {
+  "4": {
+   "Params[2]": "Lamia sabe que é diferente dos outros."
+  },
+  "5": {
+   "Params[2]": "Ela tem medo da morte, da dor e da fome. Na verdade, tem medo de tudo. Está sempre cheia de emoções. No meio deles, parece uma alienígena de outro mundo."
+  },
+  "6": {
+   "Params[2]": "Será que todas as pessoas são impiedosas como eles, ou ela é que é fraca demais?"
+  },
+  "8": {
+   "Params[2]": "Essa pergunta costuma atormentá-la e a faz questionar o propósito de sua existência."
+  },
+  "11": {
+   "Params[2]": "Ultimamente, o diretor médico parece estar sempre ocupado escrevendo. Os livros e as anotações em sua mesa se empilham como uma montanha."
+  },
+  "12": {
+   "Params[2]": "Ele marcou muito Lamia, porque cuida dela há bastante tempo."
+  },
+  "13": {
+   "Params[2]": "Talvez \"alimentar\" seja uma descrição mais adequada."
+  },
+  "14": {
+   "Params[2]": "Para ele, Lamia provavelmente é só um conjunto de parâmetros."
+  },
+  "15": {
+   "Params[2]": "Altura, peso, pressão arterial, frequência cardíaca, capacidade vital, metabolismo basal. Enquanto esses números estiverem normais, ele não gasta um minuto a mais com Lamia."
+  },
+  "16": {
+   "Params[2]": "Uma vez, Lamia tentou gritar e chorar na frente dele."
+  },
+  "17": {
+   "Params[2]": "Ele só teve uma reação: verificar se Lamia tinha algum transtorno mental. Ao confirmar que era só birra, voltou na mesma hora ao trabalho."
+  },
+  "19": {
+   "Params[2]": "Agora ele está ocupado em sua mesa, escrevendo frases que Lamia não consegue entender."
+  },
+  "22": {
+   "Params[2]": "O que o senhor está fazendo, tio?"
+  },
+  "24": {
+   "Params[2]": "Mas o seu trabalho é tratar os pacientes, não é?"
+  },
+  "26": {
+   "Params[2]": "Como assim, sua missão mudou?"
+  },
+  "27": {
+   "Params[2]": "Em breve não haverá mais um diretor médico. Preciso deixar instruções por escrito para que meus colegas saibam usar os medicamentos."
+  },
+  "28": {
+   "Params[2]": "Eu... não entendi."
+  },
+  "29": {
+   "Params[2]": "Para surpresa dela, ele não se irrita com sua ignorância."
+  },
+  "30": {
+   "Params[2]": "Você sabe que as rações estão acabando, não sabe?"
+  },
+  "32": {
+   "Params[2]": "Nossos suprimentos de comida não vão durar muito."
+  },
+  "34": {
+   "Params[2]": "Então o que a gente faz?"
+  },
+  "35": {
+   "Params[2]": "É simples. Basta reduzir o consumo."
+  },
+  "36": {
+   "Params[2]": "C-como vão fazer isso?"
+  },
+  "38": {
+   "Params[2]": "Lamia arregala os olhos."
+  },
+  "39": {
+   "Params[2]": "M-mas quem vai morrer?"
+  },
+  "40": {
+   "Params[2]": "A ordem é definida pela importância de cada função para a nossa pesquisa atual."
+  },
+  "42": {
+   "Params[2]": "Primeiro o setor administrativo, depois a logística e, em seguida, o setor médico."
+  },
+  "43": {
+   "Params[2]": "O senhor... também vai morrer?"
+  },
+  "44": {
+   "Params[2]": "A voz dele soa extremamente calma."
+  },
+  "45": {
+   "Params[2]": "Claro. Como membro do setor médico, não sou exceção."
+  },
+  "47": {
+   "Params[2]": "O diretor médico não se vira em nenhum momento. Lamia só vê suas costas frias e distantes. Ele nem sequer interrompeu o que está fazendo."
+  },
+  "48": {
+   "Params[2]": "Mas Lamia é tomada pelo medo."
+  },
+  "49": {
+   "Params[2]": "Sem conseguir se conter, ela ergue a voz."
+  },
+  "53": {
+   "Params[2]": "Eu... também vou morrer de fome?"
+  },
+  "54": {
+   "Params[2]": "Ah, você é um caso bem especial. Tecnicamente, não pertence a nenhum setor... A diretora de pesquisa deve ter outros planos, mas você não vai durar muito, porque não tem utilidade para nós."
+  },
+  "55": {
+   "Params[2]": "Já que perguntou, posso consultar o setor administrativo e ver em que grupo vão colocar você."
+  },
+  "58": {
+   "Params[2]": "As lágrimas transbordam de seus olhos."
+  },
+  "59": {
+   "Params[2]": "Ao ouvi-la chorar, o diretor médico finalmente se vira."
+  },
+  "60": {
+   "Params[2]": "Você está chorando?"
+  },
+  "61": {
+   "Params[2]": "Lamia já não consegue controlar a voz. Só soluça ainda mais forte."
+  },
+  "65": {
+   "Params[2]": "Assim não dá para conversar."
+  },
+  "66": {
+   "Params[2]": "Recomponha-se, e aí conversamos."
+  },
+  "67": {
+   "Params[2]": "Ele volta a se concentrar no trabalho."
+  },
+  "68": {
+   "Params[2]": "Depois de algum tempo, Lamia finalmente se acalma."
+  },
+  "69": {
+   "Params[2]": "Está rouca e com os olhos inchados."
+  },
+  "70": {
+   "Params[2]": "As mangas estão imundas de lágrimas e ranho."
+  },
+  "71": {
+   "Params[2]": "Ao notar que ela parou de chorar, o diretor médico se vira de novo."
+  },
+  "72": {
+   "Params[2]": "Consegue falar direito agora? Diga sim ou não."
+  },
+  "77": {
+   "Params[2]": "E por que alguém não ia querer?!"
+  },
+  "78": {
+   "Params[2]": "Vocês todos ficaram loucos?!"
+  },
+  "79": {
+   "Params[2]": "Não adianta descarregar suas emoções. Você não entendeu minha pergunta. Vou perguntar de outra forma."
+  },
+  "80": {
+   "Params[2]": "Há algo que você precise fazer?"
+  },
+  "85": {
+   "Params[2]": "Então não vejo nenhuma necessidade de você sobreviver, seja do ponto de vista ativo ou passivo."
+  },
+  "87": {
+   "Params[2]": "Eu não sei o que o senhor quer dizer com necessidade! Eu só não quero morrer!"
+  },
+  "88": {
+   "Params[2]": "Controle-se."
+  },
+  "89": {
+   "Params[2]": "Não tem nada que eu \"precise\" fazer! Mas tem um monte de coisas que eu quero fazer e ainda não fiz!"
+  },
+  "91": {
+   "Params[2]": "Eu quero ir para a terra firme."
+  },
+  "92": {
+   "Params[2]": "E depois? O que vai fazer?"
+  },
+  "93": {
+   "Params[2]": "Não sei."
+  },
+  "94": {
+   "Params[2]": "Você nem sabe o que quer fazer. Por que ainda quer ir para a terra firme?"
+  },
+  "95": {
+   "Params[2]": "Eu só quero ver se ela é como dizem os livros."
+  },
+  "96": {
+   "Params[2]": "Quero ver as montanhas e as florestas com meus próprios olhos. Quero pisar na areia e na terra. Quero sentir o cheiro da grama depois da chuva e descobrir se o som do vento lá é diferente do vento daqui, do mar."
+  },
+  "97": {
+   "Params[2]": "Há amostras de areia e cascalho na sala de amostras. Ah, e de terra também. Lá não é nada diferente."
+  },
+  "98": {
+   "Params[2]": "Não. É diferente."
+  },
+  "100": {
+   "Params[2]": "...Não sei dizer por quê, mas sei que não é a mesma coisa."
+  },
+  "104": {
+   "Params[2]": "O diretor médico a encara. Seus óculos refletem uma luz branca e fria."
+  },
+  "105": {
+   "Params[2]": "Depois de muito tempo, a luz parece ter se suavizado um pouco."
+  },
+  "106": {
+   "Params[2]": "Entendo. É \"curiosidade\"."
+  },
+  "107": {
+   "Params[2]": "Abri mão de muitas coisas para entrar em Atlantis e trabalhar aqui."
+  },
+  "108": {
+   "Params[2]": "Você é... incrível. Acaba de me lembrar de algumas das coisas de que abri mão."
+  },
+  "111": {
+   "Params[2]": "...Hã?"
+  },
+  "113": {
+   "Params[2]": "Lamia assente com força."
+  },
+  "114": {
+   "Params[2]": "Então precisa se tornar \"valiosa\" para nós. É a regra de Atlantis. Aqui não há lugar para nada inútil."
+  },
+  "115": {
+   "Params[2]": "Como eu posso me tornar \"valiosa\"?"
+  },
+  "116": {
+   "Params[2]": "Não tenha tanta pressa. Deixe-me pensar."
+  },
+  "117": {
+   "Params[2]": "...Certo, há um jeito. Mas é bem arriscado."
+  },
+  "118": {
+   "Params[2]": "Eu aceito."
+  },
+  "120": {
+   "Params[2]": "Antes do surto do Vírus Punishing, o Conselho Científico trabalhava numa tecnologia capaz de transformar humanos em máquinas modificadas."
+  },
+  "121": {
+   "Params[2]": "Ela ainda não está madura, mas podemos fazer modificações em você com base nela. Deixe-me ver... Você não tem os membros inferiores, então é melhor lhe dar membros biônicos que a ajudem a se adaptar ao mar. Assim, poderá sair e coletar informações para nós."
+  },
+  "122": {
+   "Params[2]": "Como fonte de informações, você se tornará valiosa."
+  },
+  "123": {
+   "Params[2]": "Mas devo avisar que, em teoria, só humanos com afinidade suficiente com o Tântalo-193 podem passar por essa modificação. Só temos acesso à tecnologia do protótipo. Talvez já tenha sido atualizada, mas não sei... Nosso trabalho nunca foi estudar nem modificar humanos."
+  },
+  "124": {
+   "Params[2]": "Não temos ideia do que aconteceu com a civilização lá fora. Também não sabemos se a modificação pode proteger você do Vírus Punishing. Ainda quer sair?"
+  },
+  "125": {
+   "Params[2]": "Eu aceito."
+  },
+  "126": {
+   "Params[2]": "Lamia assente com força antes que ele explique mais."
+  }
+ },
+ "movieyc02106ba": {
+  "4": {
+   "Params[2]": "Lamia não consegue se lembrar."
+  },
+  "5": {
+   "Params[2]": "Só sabe que o setor médico estava lotado de gente. Até Lustrous, que ela não via há muito tempo, estava lá."
+  },
+  "6": {
+   "Params[2]": "Ela olha de relance para Lamia na mesa de cirurgia, com o rosto apático."
+  },
+  "9": {
+   "Params[2]": "Foi ela quem pediu isso?"
+  },
+  "10": {
+   "Params[2]": "Foi ela quem solicitou."
+  },
+  "12": {
+   "Params[2]": "Lustrous assente e sai da sala sem olhar para trás."
+  },
+  "17": {
+   "Params[2]": "Estou prestes a operar você."
+  },
+  "18": {
+   "Params[2]": "Um aviso: a dor será insuportável. Depois que começar, não há como voltar atrás."
+  },
+  "23": {
+   "Params[2]": "Quando acorda, Lamia está num leito limpo de hospital."
+  },
+  "24": {
+   "Params[2]": "Seus braços viraram metal. A carcaça preta e as articulações vermelhas brilham sob a luz branca e pálida."
+  },
+  "25": {
+   "Params[2]": "Em sua cabeça há uma grande placa preta que lembra a cabeça de um tubarão-martelo, feita do mesmo metal dos braços."
+  },
+  "27": {
+   "Params[2]": "Ela não consegue ver a metade inferior do corpo, coberta por um cobertor. Mas, pelas peças de metal na cintura, essa parte também deve ter sido substituída por máquinas."
+  },
+  "28": {
+   "Params[2]": "Seu cérebro começa a se recuperar aos poucos da anestesia, como se finalmente aceitasse a realidade e percebesse que não é um sonho."
+  },
+  "30": {
+   "Params[2]": "O-onde eu estou?"
+  },
+  "31": {
+   "Params[2]": "Lamia se sente perdida. Esqueceu como veio parar aqui."
+  },
+  "33": {
+   "Params[2]": "Será uma complicação pós-cirúrgica?"
+  },
+  "34": {
+   "Params[2]": "O diretor médico resmunga consigo mesmo."
+  },
+  "35": {
+   "Params[2]": "Hum, há alguns pequenos problemas, mas, ainda assim, foi um sucesso. Não dá para exigir muito mais de uma primeira tentativa."
+  },
+  "39": {
+   "Params[2]": "Lamia mexe seus \"membros\"."
+  },
+  "42": {
+   "Params[2]": "Ela tem dificuldade para andar, pois ainda não se acostumou com as \"peças\" extras do corpo."
+  },
+  "44": {
+   "Params[2]": "Pare de enrolar. Venha cá, precisamos fazer você se adaptar ao corpo imediatamente."
+  }
+ },
+ "movieyc02106ea": {
+  "3": {
+   "Params[2]": "Há um tanque de água gigante no setor médico."
+  },
+  "4": {
+   "Params[2]": "Um dos lados do tanque é de vidro temperado transparente. Os pesquisadores estão do lado de fora, e Lamia, lá dentro, olha para eles com ansiedade."
+  },
+  "6": {
+   "Params[2]": "Iniciem a pressurização. Vamos começar com 100 vezes a pressão atmosférica, mais ou menos a pressão a 1 km de profundidade no oceano."
+  },
+  "9": {
+   "Params[2]": "De repente, a pressão da água aumenta."
+  },
+  "11": {
+   "Params[2]": "Lamia sente como se algo agarrasse e esmagasse seu coração. Uma força enorme comprime seu peito."
+  },
+  "12": {
+   "Params[2]": "Seus olhos saltam quando uma dor aguda atinge seus nervos, como se milhões de agulhas de aço perfurassem seu crânio. Ela abre a boca para gritar por socorro, mas só engole mais água gelada do mar."
+  },
+  "15": {
+   "Params[2]": "Seu corpo não precisa mais de oxigênio. Esqueça seus hábitos humanos. Adapte-se ao ambiente."
+  },
+  "16": {
+   "Params[2]": "Depois de muito tempo, o corpo de Lamia finalmente se adapta ao efeito de hipergravidade causado pela intensa pressão da água e se acalma."
+  },
+  "17": {
+   "Params[2]": "Como se sente agora?"
+  },
+  "20": {
+   "Params[2]": "M-melhor."
+  },
+  "23": {
+   "Params[2]": "Então vou aumentar a pressão."
+  },
+  "26": {
+   "Params[2]": "Iiih... p-por favor, espere um pouco!"
+  },
+  "33": {
+   "Params[2]": "Como vai a pressurização?"
+  },
+  "34": {
+   "Params[2]": "400 vezes a pressão atmosférica, o equivalente a uns 4 km de profundidade no oceano."
+  },
+  "35": {
+   "Params[2]": "E o estado dela?"
+  },
+  "36": {
+   "Params[2]": "Todas as leituras normais e estáveis. Levou algum tempo, mas ela já se acostumou ao novo corpo."
+  },
+  "37": {
+   "Params[2]": "Ótimo. Ela vai ser útil."
+  }
+ },
+ "movieyc02107ba": {
+  "5": {
+   "Params[2]": "Depois que os setores administrativo e de logística tiveram o fornecimento de comida cortado, chega a vez do setor médico."
+  },
+  "6": {
+   "Params[2]": "Terminada a última refeição, toda a equipe médica se reúne na borda da base. Ali há uma saída que dá direto para o mar aberto."
+  },
+  "7": {
+   "Params[2]": "Chove lá fora. O céu está escuro e sombrio, assim como o futuro que a humanidade está prestes a enfrentar."
+  },
+  "8": {
+   "Params[2]": "Os pesquisadores estão na chuva, segurando guarda-chuvas. À frente do grupo estão Lustrous e também Lamia, que já entrou na água."
+  },
+  "9": {
+   "Params[2]": "A única luz sobre a água vem dos prédios externos de Atlantis, ao longe. Parecem vaga-lumes vacilantes."
+  },
+  "12": {
+   "Params[2]": "Decidimos enviar você ao mar aberto."
+  },
+  "13": {
+   "Params[2]": "Seu dever é coletar dados e voltar para nos avisar se, por mais improvável que seja, o desastre do Punishing tiver acabado e a paz tiver voltado ao mundo."
+  },
+  "14": {
+   "Params[2]": "Está bem."
+  },
+  "15": {
+   "Params[2]": "Isso é tudo. Tem algo a dizer?"
+  },
+  "16": {
+   "Params[2]": "Dizer o quê? A quem?"
+  },
+  "17": {
+   "Params[2]": "Lamia fica confusa."
+  },
+  "18": {
+   "Params[2]": "Parece que não. E vocês?"
+  },
+  "19": {
+   "Params[2]": "Ela se vira e olha para o setor médico."
+  },
+  "21": {
+   "Params[2]": "Não há mais nada que possamos fazer por você. Pode ir, Lamia."
+  },
+  "22": {
+   "Params[2]": "Lamia olha bem para todos. Atrás deles está Atlantis, cinza-metálica, arranhando o céu. O topo quase se funde com as nuvens escuras."
+  },
+  "26": {
+   "Params[2]": "Ela salta no mar."
+  },
+  "27": {
+   "Params[2]": "O salto espirra muita água e cria ondulações na superfície."
+  },
+  "28": {
+   "Params[2]": "Lamia some de vista antes que a água se acalme. Partiu sem um instante de hesitação. Atlantis com certeza não é um lugar onde queira ficar."
+  },
+  "29": {
+   "Params[2]": "Instantes depois."
+  },
+  "32": {
+   "Params[2]": "Lustrous olha para ele de relance."
+  },
+  "36": {
+   "Params[2]": "Nada. Só me lembrei de uma história da Bíblia."
+  },
+  "37": {
+   "Params[2]": "Quando as águas do Grande Dilúvio finalmente baixaram, Noé enviou uma pomba, que voltou depois com um ramo de oliveira. Assim, ele soube que a terra já estava seca."
+  },
+  "38": {
+   "Params[2]": "Nós acabamos de enviar a nossa pomba."
+  },
+  "40": {
+   "Params[2]": "Receio que ela não encontre o ramo de oliveira, e que nós não sobrevivamos até o fim do dilúvio."
+  },
+  "43": {
+   "Params[2]": "Não acho que uma menina tão frágil e fraca vá se lembrar do seu \"propósito\"."
+  },
+  "44": {
+   "Params[2]": "Não necessariamente. Ter um propósito é melhor do que não ter nenhum."
+  },
+  "45": {
+   "Params[2]": "Você cuidou dessa criança esse tempo todo."
+  },
+  "46": {
+   "Params[2]": "Não foi bem cuidar. Só a mantive saudável."
+  },
+  "47": {
+   "Params[2]": "Por quê? Não dei essa tarefa a você nem a ninguém."
+  },
+  "48": {
+   "Params[2]": "Também não sei. Só não consegui ficar vendo-a morrer."
+  },
+  "49": {
+   "Params[2]": "Foi por isso que preparou a operação para ela?"
+  },
+  "50": {
+   "Params[2]": "Não só por isso. Posso perguntar por que a senhora decidiu salvá-la, no começo?"
+  },
+  "52": {
+   "Params[2]": "Meu motivo deve ser o mesmo."
+  },
+  "53": {
+   "Params[2]": "Aquela criança não é inteligente. Na verdade, é bem obtusa."
+  },
+  "54": {
+   "Params[2]": "É verdade. Reage devagar e é muito emotiva. Não vejo nela nenhum potencial notável."
+  },
+  "55": {
+   "Params[2]": "E é muito fraca. Não ajuda nem no trabalho braçal. Deve ser exaustivo cuidar de uma coisinha tão incapaz."
+  },
+  "56": {
+   "Params[2]": "Nem tanto. Para ser sincero, ela é tão incapaz que nem consegue causar problemas de verdade."
+  },
+  "57": {
+   "Params[2]": "Uma vez ela apareceu na minha sala e gritou comigo, porque não a deixei levar uma foto da mãe."
+  },
+  "58": {
+   "Params[2]": "É mesmo? Mas não é uma reação normal de uma criança com saudade da mãe?"
+  },
+  "59": {
+   "Params[2]": "Talvez. Estou longe de uma sociedade humana \"normal\" há tempo demais."
+  },
+  "60": {
+   "Params[2]": "Não resta mais nenhuma sociedade humana \"normal\"."
+  },
+  "61": {
+   "Params[2]": "Ela tem mesmo algo que nos falta."
+  },
+  "62": {
+   "Params[2]": "O quê?"
+  },
+  "65": {
+   "Params[2]": "Mas é o que define uma \"pessoa normal\". Atlantis é uma fortaleza, e estamos preparados para morrer aqui lutando. Já ela... só se envolveu nesta guerra por acidente. Não pôde escolher onde nascer e crescer."
+  },
+  "66": {
+   "Params[2]": "Cheguei a sentir que ela me lembrava alguma coisa. Algo de que abri mão há muito tempo, antes de entrar em Atlantis."
+  },
+  "67": {
+   "Params[2]": "É estranho, não é? Ela era tola, covarde, indecisa, até teimosa... Mas nunca conseguimos desistir dela por completo e simplesmente deixá-la morrer."
+  },
+  "69": {
+   "Params[2]": "E é por isso que o mundo fora de Atlantis foi destruído."
+  },
+  "70": {
+   "Params[2]": "Mas trabalhamos aqui para salvar o futuro dessas pessoas."
+  },
+  "71": {
+   "Params[2]": "A cirurgia e esse propósito de \"coletar informações\"... Eram só desculpas suas, não eram?"
+  },
+  "72": {
+   "Params[2]": "O diretor médico ri com amargura."
+  },
+  "73": {
+   "Params[2]": "Sei que não consigo esconder isso da senhora."
+  },
+  "74": {
+   "Params[2]": "O único objetivo daquela cirurgia era garantir que ela pudesse sobreviver num mundo devastado pelo Vírus Punishing. Não havia outro jeito de salvá-la. Ela precisa sair e sobreviver por conta própria. Até onde vai chegar, depende dela."
+  },
+  "75": {
+   "Params[2]": "Parece que a senhora nunca esperou que ela voltasse para nos contar que as águas baixaram."
+  },
+  "76": {
+   "Params[2]": "Claro que não. Mesmo que o desastre do Punishing acabe um dia, não viveremos para ver."
+  },
+  "77": {
+   "Params[2]": "Haha, talvez a senhora ainda possa. Nós é que não temos muito tempo."
+  },
+  "78": {
+   "Params[2]": "Lustrous se vira e olha para o colega."
+  },
+  "79": {
+   "Params[2]": "Ele retribui o olhar, calmo e preparado."
+  },
+  "80": {
+   "Params[2]": "Vou voltar ao trabalho. Quer dizer mais alguma coisa?"
+  },
+  "81": {
+   "Params[2]": "O diretor médico contempla o céu sombrio além do corredor. No horizonte distante, um pouco de luar parece atravessar as nuvens, dando ao céu um contorno prateado quase imperceptível."
+  },
+  "82": {
+   "Params[2]": "Senhora, sinto muito. Mas preciso dizer isto."
+  },
+  "83": {
+   "Params[2]": "Sinceramente, estou cansado desta vista. Mas ainda queria viver para vê-la mais uma vez."
+  },
+  "84": {
+   "Params[2]": "Quando vi aquela criança se debater na água, pensei comigo mesmo que estar vivo é uma coisa boa."
+  },
+  "85": {
+   "Params[2]": "Estar vivo significa que posso sentir tristeza, dor e raiva. Que posso dar o meu melhor pelo amanhã."
+  },
+  "86": {
+   "Params[2]": "Racionalmente, já estou preparado. Sei que é a melhor solução e que não há outra escolha."
+  },
+  "87": {
+   "Params[2]": "Mas... assim como aquela criança, eu não quero morrer."
+  },
+  "88": {
+   "Params[2]": "Não é que não tenhamos fraquezas. Só fomos obrigados a \"mandá-las\" embora."
+  },
+  "90": {
+   "Params[2]": "Lustrous não diz nada."
+  },
+  "95": {
+   "Params[2]": "De pé na margem, ela fica em silêncio por muito tempo. Por fim, solta um leve suspiro, que se dissolve no vento do Atlântico."
+  }
+ },
+ "movieyc02108ba": {
+  "3": {
+   "Params[2]": "Ela está no mar, mas seu corpo não para de afundar."
+  },
+  "5": {
+   "Params[2]": "Lamia acha que está chorando, mas não sabe se as lágrimas vêm da dor que a Constructo ruiva lhe deixou ou do fundo do coração."
+  },
+  "6": {
+   "Params[2]": "Por que eu esqueci tudo? Desde quando abandonei todo o meu passado? Por que acabei assim, vivendo no mundo como um zumbi sem consciência?"
+  },
+  "7": {
+   "Params[2]": "Lamia não consegue se lembrar."
+  },
+  "8": {
+   "Params[2]": "Lamia vagou por muito tempo depois de chegar à verdadeira terra firme. A tecnologia de Constructo híbrido humanoide deixava sua M.I.N.D. sempre instável. Sem um Dispositivo Inver, ela logo foi infectada pelo Vírus Punishing... e esqueceu como se tornou Lamia, a Ascendente."
+  },
+  "9": {
+   "Params[2]": "Só se lembrava de um vago \"desejo\" que não havia realizado."
+  },
+  "10": {
+   "Params[2]": "Mas tudo começou a voltar quando ela pisou nesta ilha."
+  },
+  "11": {
+   "Params[2]": "\"Seu dever é coletar dados e voltar para nos avisar se, por mais improvável que seja, o desastre do Punishing tiver acabado e a paz tiver voltado ao mundo.\""
+  },
+  "16": {
+   "Params[2]": "Quando ela finalmente chegou à parte mais profunda da cidade e se conectou ao sistema de controle central de Atlantis, ele reconheceu sua identidade biológica e reproduziu um vídeo automaticamente."
+  },
+  "23": {
+   "Params[2]": "Embora eu nunca tenha tido esperança, quis tentar, mesmo que houvesse uma chance em um milhão. Por isso decidi gravar esta mensagem."
+  },
+  "24": {
+   "Params[2]": "Só você pode ver este vídeo, Lamia. Se está vendo, deve ter terminado sua longa jornada."
+  },
+  "25": {
+   "Params[2]": "Você voltou. Muito bem. Cumpriu sua missão. É uma criança útil."
+  },
+  "27": {
+   "Params[2]": "Bem-vinda de volta ao lar."
+  },
+  "28": {
+   "Params[2]": "Agora você está livre."
+  },
+  "39": {
+   "Params[2]": "Mais uma vez, Lamia perde toda a esperança."
+  },
+  "40": {
+   "Params[2]": "Ela não deveria sentir nada por esta cidade. As pessoas eram impiedosas e distantes. Raramente recebeu algum calor de verdade."
+  },
+  "41": {
+   "Params[2]": "Mas, conforme as lembranças voltam, seu coração começa a se partir e desmorona por completo ao ouvir a última palavra de Lustrous."
+  },
+  "43": {
+   "Params[2]": "A partir deste momento, ela não tem mais para onde voltar."
+  },
+  "45": {
+   "Params[2]": "Que tudo afunde de uma vez."
+  },
+  "46": {
+   "Params[2]": "Enquanto Atlantis continuar desconhecida pelo mundo, será seu sonho eterno. Ela pode dizer a si mesma que todas aquelas pessoas ainda vivem na cidade, continuando a pesquisa inacabada."
+  },
+  "47": {
+   "Params[2]": "O mar é tão silencioso que enlouquece as pessoas. É tão mortal e tão cheio de tristeza."
+  },
+  "50": {
+   "Params[2]": "Mas, quando é derrubada na água e vê a cidade completamente submersa, ela é tomada por uma dor que não consegue descrever. Mais pesada que a pressão do fundo do mar, ela esmaga seu peito."
+  },
+  "51": {
+   "Params[2]": "Algo vai mesmo desaparecer. Ela sabe que precisa parar, para que as coisas realmente importantes não sumam."
+  },
+  "53": {
+   "Params[2]": "Atlantis é a prova de que eles um dia existiram e lutaram aqui. É o túmulo deles."
+  },
+  "54": {
+   "Params[2]": "Então ela nada de volta à cidade e interrompe a submersão."
+  },
+  "56": {
+   "Params[2]": "Atlantis sobreviveu, e eles também."
+  },
+  "59": {
+   "Params[2]": "As lágrimas escorrem de seus olhos para a água salgada do mar."
+  },
+  "61": {
+   "Params[2]": "Enquanto a cidade se ergue, Lamia dá meia-volta e vai embora nadando."
+  },
+  "62": {
+   "Params[2]": "No rio do tempo, toda a sua tristeza e todo o seu arrependimento um dia passarão."
+  },
+  "63": {
+   "Params[2]": "Junto com as lágrimas que nunca acabam."
+  },
+  "64": {
+   "Params[2]": "Correndo para o outro lado do mar..."
+  },
+  "65": {
+   "Params[2]": "No fim, tudo se transforma em tranquilidade."
+  }
+ }
+}

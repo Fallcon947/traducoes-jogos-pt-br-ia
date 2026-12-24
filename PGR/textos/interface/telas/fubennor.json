@@ -92,8 +92,8 @@
   },
   "prefab:resource/matrix/fbdcc098fe3d8c9d.uab": {
     "_nome": "assets/product/ui/componentprefab/fubennor/fubennor41.prefab",
-    "-8487788473513695551": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]},
-    "-328449577547871185": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]},
-    "567721093141438506": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]}
+    "-8487788473513695551": {"m_Text": ["Go to Babylonia", "Ir para Babylonia"]},
+    "-328449577547871185": {"m_Text": ["Go to Babylonia", "Ir para Babylonia"]},
+    "567721093141438506": {"m_Text": ["Go to Babylonia", "Ir para Babylonia"]}
   }
 }
