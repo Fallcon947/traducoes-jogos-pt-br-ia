@@ -247,7 +247,7 @@ Todo PR para a `main` passa pelo GitHub Actions (`.github/workflows/verificar-pr
 
 - não for JSON em UTF-8 ou estiver fora do formato do projeto;
 - ganhar ou perder textos, ou tiver o EN ou quem fala alterados (só o extrator do mantenedor muda isso);
-- tiver PT novo com acento trocado por `?`, mojibake ou caractere de controle.
+- tiver PT novo com acento trocado por `?`, mojibake, caractere de controle ou linguagem neutra ("juntes", "todes", "elu", "sozinhx"; no plural misto, use o masculino).
 
 Também fica vermelho com lotes ou `qa.json` no commit e com o progresso do `ROADMAP.md` desatualizado. O QA do jogo roda só nos PT novos ou alterados e aparece no resumo da verificação como aviso, sem bloquear: quem revisa decide. Rode o mesmo antes de enviar, da pasta do jogo: `python ../common/verificar_pr.py` (ele regrava o `ROADMAP.md`; commite o que mudar).
 
