@@ -4766,5 +4766,158 @@
   "notas": "carta neutra",
   "variantes": [],
   "status": "proposta"
+ },
+ {
+  "termo": "Poacher",
+  "traducao": "Caçador Furtivo",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "quem caça espíritos na floresta; não usar \"Caçador Ilegal\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Grave Robber",
+  "traducao": "Ladrão de Túmulos",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Slave Trader",
+  "traducao": "Mercador de Escravos",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Believer",
+  "traducao": "Fiel",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "fiéis do Bastião Celestial",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Gray Market",
+  "traducao": "Mercado Paralelo",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dimensional Tunnel",
+  "traducao": "Túnel Dimensional",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Hull Factory",
+  "traducao": "Fábrica de Cascos",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Golden Being",
+  "traducao": "Ser Dourado",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Intangible Piece",
+  "traducao": "Peça Intangível",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Battle Encounter",
+  "traducao": "Encontro de Batalha",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "efeito de uma escolha num encontro; \"Event Encounter\" = \"Encontro de Evento\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Rune Circuit",
+  "traducao": "Circuito Rúnico",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Black Monolith",
+  "traducao": "Monólito Negro",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Ore Vein",
+  "traducao": "Veio de Minério",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Legionization",
+  "traducao": "Legionização",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Cannibal Spirit",
+  "traducao": "Espírito Canibal",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Golden Trail",
+  "traducao": "Trilha Dourada",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Planned Revelation",
+  "traducao": "Revelação Planejada",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
  }
 ]
