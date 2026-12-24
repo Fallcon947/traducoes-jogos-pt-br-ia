@@ -101,7 +101,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-485 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+498 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -558,11 +558,13 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
+| Adagio* | (manter) | masc. | carta da Nia; fica o termo musical italiano | — | — |
 | Anchor Pointer* | Mira da Âncora | fem. |  | — | — |
 | Arena Card* | Carta de Arena | fem. |  | — | — |
 | Attack Card | Carta de Ataque | fem. |  | — | — |
 | Basic Card | Carta Básica | fem. |  | — | — |
 | Blessing of Waves | Bênção das Ondas | fem. | carta | — | — |
+| Blooming Energy* | Energia em Flor | fem. | série de cartas da Dahlia (Ímpeto, Perseguição, Plena Floração) | — | — |
 | Bottomless Hunger* | Fome Insaciável | fem. |  | — | — |
 | Common Card | Carta Comum | fem. |  | — | — |
 | Contaminated Spore | Esporo Contaminado | masc. | carta de Vida em Chamas | — | — |
@@ -577,13 +579,18 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Etched Memory* | Memória Gravada | fem. | carta de Memória Estilhaçada convertida no Interior | — | — |
 | Fate Imprint* | Marca do Destino | fem. | carta da Arconte do Tempo | — | — |
 | Flashbang | Granada de Atordoamento | fem. | carta | — | — |
+| Flicker Blade* | Lâmina Cintilante | fem. | carta da Rossweisse; variações Amplificada, Ciclo, Égide, Lampejo e Livre | — | — |
 | Fluttering Embers* | Brasas Esvoaçantes | fem. | carta de Blazebell | — | — |
 | Friends from Fairy Tales | Amigos dos Contos de Fadas | masc. | carta | — | — |
 | Frost Charge | Investida Gélida | fem. | carta; aparece em Dados Salvos e Epifanias | — | Carga Gélida |
 | Full Metal Hurricane | Furacão de Metal | masc. | carta; aparece em Dados Salvos e Epifanias | — | — |
+| G Chord* | Acorde de Sol | masc. | carta da Nia; é o acorde musical (a arte mostra a guitarra) | — | — |
 | Greatsword | Espadão | masc. | tipo de carta ("cartas Espadão"); a arma de Khalipe, Greatsword Aquila, é "o Montante Aquila" | — | — |
+| Guilty Pleasure* | Prazer Culposo | masc. | carta da Beryl | — | — |
 | Heart Breaker* | Parte-Corações | fem. | carta de Diana; par com Heart Shaker = Abala-Corações | — | — |
 | Heart Shaker* | Abala-Corações | fem. | carta de Diana | — | — |
+| Hollow Verdict* | Veredito Vazio | masc. | carta da Arabella | — | — |
+| Homing Arrow* | Flecha Teleguiada | fem. | carta da Hilde; variações Grande e Fratura | — | — |
 | Hunter* | Caçador | masc. | classe | — | — |
 | Knife Toss | Arremesso de Faca | masc. | carta | — | — |
 | Machine Gun | Metralhadora | fem. | carta | — | — |
@@ -595,12 +602,18 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Oath of Vanity | Juramento da Vaidade | masc. | carta | — | — |
 | Persona Card* | Carta Persona | fem. | temporada Uma Canção que Percorre as Estrelas | — | — |
 | Psionic* | Psíquico | masc. | classe | — | — |
+| Quick Fix* | Solução Rápida | fem. | carta do Hugo; a arte não mostra um conserto | — | — |
 | Ranger* | Patrulheiro | masc. | classe | — | — |
+| Reorganize* | Recomposição | fem. | carta neutra | — | — |
+| Rhythm: Arpeggio* | Ritmo: Arpejo | masc. | carta da Tenebria; a série "Ritmo:" tem também Staccato e Fortissimo | — | — |
+| Shard:Dark* | Fragmento:Trevas | masc. | carta da Rossweisse; variações Amplificado e Ciclo | — | — |
+| Shard:Light* | Fragmento:Luz | masc. | carta da Rossweisse; variações Amplificado e Ciclo | — | — |
 | Shattered Memory* | Memória Estilhaçada | fem. | temporada Uma Promessa sobre a Neve | — | — |
 | Shelter Strike | Golpe de Baluarte | masc. | carta de Maribell; "Shelter" nas cartas dela vira Baluarte (Shelter Defense = Defesa de Baluarte, Shelter Kick = Chute de Baluarte, Shelter Hold = Resistência de Baluarte, Shelter Lock = Trava de Baluarte, Maribell Shelter MK.II = Baluarte Maribell MK.II); nas falas é só "escudo" | — | Golpe Abrigo, Golpe de Abrigo |
 | Signature Card | Carta Exclusiva | fem. |  | — | — |
 | Skill Card | Carta de Habilidade | fem. |  | — | — |
 | Soul Riff | Riff da Alma | masc. | carta | — | — |
+| Source of Water* | Fonte de Água | fem. | carta da Mika | — | — |
 | Status Ailment* | Efeito Negativo | masc. | cartas de efeito negativo | — | Ailmento de status, Problema de Status |
 | Strike of Darkness* | Golpe das Trevas | masc. | carta de Rei | — | — |
 | Striker* | Atacante |  | classe | — | — |

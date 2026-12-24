@@ -20,14 +20,14 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**91,8% traduzido**: 167.541 de 182.472 textos (14.931 pendentes). Arquivos: 270 de 272 completos; faltam 2 (2 🔄 parciais e 0 ⬜ não iniciados).
+**94,6% traduzido**: 172.653 de 182.472 textos (9.819 pendentes). Arquivos: 271 de 272 completos; faltam 1 (1 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 16.792 / 16.792 | 0 | 36 / 0 / 0 | 0 |
 | historia | 100,0% | 79.865 / 79.865 | 0 | 29 / 0 / 0 | 0 |
 | interface | 100,0% | 13.040 / 13.040 | 0 | 96 / 0 / 0 | 0 |
-| tabelas | 79,5% | 57.844 / 72.775 | 14.931 | 109 / 2 / 0 | 2 |
+| tabelas | 86,5% | 62.956 / 72.775 | 9.819 | 110 / 1 / 0 | 1 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -177,9 +177,9 @@ anterior). Um agente ou sessão por bloco de ~1.000 falas.
 - Resumos por parte em `contexto/resumos/<parte>.md` (enredo, personagens com gênero e voz, notas de
   tradução), como no PGR; leia os anteriores antes de cada bloco.
 
-## 8. Cartas, combatentes e combate (`tabelas/card`, `combatant`, `keyword`, `ego`, `relic`, `savedata`, `stat`, `class`) — 🔄 falta `card` [muito alto]
+## 8. Cartas, combatentes e combate (`tabelas/card`, `combatant`, `keyword`, `ego`, `relic`, `savedata`, `stat`, `class`) — ✅ concluída [muito alto]
 
-<!-- etapa: tabelas/card.json tabelas/combatant.json tabelas/keyword.json tabelas/ego.json tabelas/relic.json tabelas/savedata.json tabelas/stat.json tabelas/class.json -->**Progresso:** 54,5% (6.131 de 11.243 textos); 5.112 pendentes em 1 de 8 arquivo(s).<!-- /etapa -->
+<!-- etapa: tabelas/card.json tabelas/combatant.json tabelas/keyword.json tabelas/ego.json tabelas/relic.json tabelas/savedata.json tabelas/stat.json tabelas/class.json -->**Progresso:** ✅ 100% (11.243 textos em 8 arquivo(s)).<!-- /etapa -->
 
 ~12 mil textos, ~95 mil palavras. Descrições com muitas marcações (`$Shield$`, `<color_orange>`, `{0}`):
 o QA de marcas é essencial. Seguir o glossário à risca (palavras-chave de carta). Vem cedo porque aparece em
@@ -268,10 +268,9 @@ O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para tra
 
 ## tabelas
 
-79,5% traduzido · 14.931 pendentes · 2 arquivo(s) faltando (2 🔄, 0 ⬜) e 109 ✅ completo(s).
+86,5% traduzido · 9.819 pendentes · 1 arquivo(s) faltando (1 🔄, 0 ⬜) e 110 ✅ completo(s).
 
 | | Arquivo | % | Pendentes | Total |
 |---|---|---:|---:|---:|
 | 🔄 | `tabelas/encounter.json` | 2,5% | 9.819 | 10.070 |
-| 🔄 | `tabelas/card.json` | 8,3% | 5.112 | 5.573 |
 <!-- mapa:fim -->

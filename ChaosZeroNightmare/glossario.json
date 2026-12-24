@@ -4649,5 +4649,122 @@
   "notas": "cartas de Tiphera: \"carta Arquétipo\"",
   "variantes": [],
   "status": "proposta"
+ },
+ {
+  "termo": "Homing Arrow",
+  "traducao": "Flecha Teleguiada",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta da Hilde; variações Grande e Fratura",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Hollow Verdict",
+  "traducao": "Veredito Vazio",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Arabella",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Flicker Blade",
+  "traducao": "Lâmina Cintilante",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta da Rossweisse; variações Amplificada, Ciclo, Égide, Lampejo e Livre",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shard:Light",
+  "traducao": "Fragmento:Luz",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Rossweisse; variações Amplificado e Ciclo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shard:Dark",
+  "traducao": "Fragmento:Trevas",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Rossweisse; variações Amplificado e Ciclo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Rhythm: Arpeggio",
+  "traducao": "Ritmo: Arpejo",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Tenebria; a série \"Ritmo:\" tem também Staccato e Fortissimo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Blooming Energy",
+  "traducao": "Energia em Flor",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "série de cartas da Dahlia (Ímpeto, Perseguição, Plena Floração)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "G Chord",
+  "traducao": "Acorde de Sol",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Nia; é o acorde musical (a arte mostra a guitarra)",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Adagio",
+  "traducao": "Adagio",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Nia; fica o termo musical italiano",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Quick Fix",
+  "traducao": "Solução Rápida",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta do Hugo; a arte não mostra um conserto",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Guilty Pleasure",
+  "traducao": "Prazer Culposo",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "carta da Beryl",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Source of Water",
+  "traducao": "Fonte de Água",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta da Mika",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Reorganize",
+  "traducao": "Recomposição",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "carta neutra",
+  "variantes": [],
+  "status": "proposta"
  }
 ]
