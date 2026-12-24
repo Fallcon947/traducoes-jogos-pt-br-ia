@@ -461,57 +461,30 @@
 },
 {
 "cena": "moviezx03300ba",
-"id": 260,
-"col": "Params[2]",
-"quem": "Ayla",
-"en": "I remember reading a few of these at Babylonia's Education Center when I was a kid... and boy, was I addicted. Those were good times.",
-"pt": "Lembro-me de ter lido alguns desses no Centro de Educação de Babylonia quando eu era criança... e cara, eu era viciado. Aqueles foram bons tempos.",
-"nota": "era viciado (falante F)"
-},
-{
-"cena": "moviezx03300ba",
 "id": 310,
 "col": "Params[2]",
 "quem": "Ayla",
 "en": "There is this famous author who once wrote in his diary that he \"decided that one must love and work, and that's it,\" but then the day after wrote he was \"tired\" and \"didn't love and didn't work.\"",
-"pt": "Há um autor famoso que certa vez escreveu em seu diário que “decidiu que é preciso amar e trabalhar, e pronto”, mas no dia seguinte escreveu que estava “cansado” e “não amava e não trabalhava”.",
+"pt": "Um autor famoso escreveu certa vez no diário que \"decidiu que é preciso amar e trabalhar, e só isso\", mas no dia seguinte escreveu que estava \"cansado\" e que \"não amou nem trabalhou\".",
+"nota": "cansado (falante F)"
+},
+{
+"cena": "moviezx03301ba",
+"id": 394,
+"col": "Params[2]",
+"quem": "Ayla",
+"en": "It's just that I might have been able to help you with the Hetero Tower if this frame had been finished earlier.",
+"pt": "Pena que, se este frame tivesse ficado pronto antes, talvez eu tivesse ajudado vocês com a Torre Hetero.",
 "nota": "pronto (falante F)"
 },
 {
 "cena": "moviezx03301ba",
-"id": 17,
+"id": 471,
 "col": "Params[2]",
-"quem": "Leonie",
-"en": "I have Kaleido's details here. With the Science Council's approval and M.I.N.D. compatibility taken care of, Kaleido is good to go, theoretically speaking.",
-"pt": "Tenho os detalhes de Kaleido aqui. Com a aprovação do Conselho Científico e da M.I.N.D. Com a compatibilidade resolvida, Kaleido está pronto para uso, teoricamente falando.",
-"nota": "pronto (falante F)"
-},
-{
-"cena": "moviezx03301ba",
-"id": 51,
-"col": "Params[2]",
-"quem": "Sica",
-"en": "And I myself... am currently on standby at Babylonia, waiting for CC to notify me of my new assignment.",
-"pt": "E eu mesmo... estou atualmente em espera em Babylonia, esperando que CC me notifique sobre minha nova tarefa.",
-"nota": "eu mesmo (falante F)"
-},
-{
-"cena": "moviezx03301ba",
-"id": 490,
-"col": "Params[2]",
-"quem": "Sica",
-"en": "Last time we met we were... I was quite nervous back then, I must've left a bad impression...",
-"pt": "Da última vez que nos encontramos estávamos... Eu estava bastante nervoso naquela época, devo ter deixado uma má impressão...",
-"nota": "nervoso (falante F)"
-},
-{
-"cena": "moviezx03302ba",
-"id": 282,
-"col": "Params[2]",
-"quem": "Vanessa",
-"en": "Right, do you remember when you first came over and were scolded by me for messing up the layout of the mission report? You were hiding in the lounge and secretly crying at night...",
-"pt": "Certo, você se lembra de quando veio pela primeira vez e foi repreendido por mim por bagunçar o layout do relatório da missão? Você estava escondido na sala e chorando secretamente à noite...",
-"nota": "estava escondido (falante F)"
+"quem": "Ayla",
+"en": "...All right, that should do it.",
+"pt": "...Pronto, já deve bastar.",
+"nota": "Pronto (falante F)"
 },
 {
 "cena": "moviezx03302ba",
@@ -519,125 +492,53 @@
 "col": "Params[2]",
 "quem": "Vanessa",
 "en": "All right, enough with the nostalgia. Ms. Top Student, I heard that your original squad was disbanded and you were sent to the WGAA.",
-"pt": "Pronto, chega de nostalgia. Sra. Melhor Aluno, ouvi dizer que seu time original foi dissolvido e você foi enviada para o WGAA.",
+"pt": "Pronto, chega de nostalgia. Srta. Melhor Aluna, ouvi dizer que desfizeram seu esquadrão e mandaram você para a WGAA.",
 "nota": "Pronto (falante F)"
 },
 {
-"cena": "moviezx03311ea",
-"id": 111,
+"cena": "moviezx03305ea",
+"id": 126,
 "col": "Params[2]",
-"quem": "Qu",
-"en": "However, now that I have some rare free time away from my responsibilities, it would feel rather lonely to spend it all by myself. I had planned to discuss with Michele on topics pertaining to art and culture. I presume you, as his assistant, have also been influenced by his expertise?",
-"pt": "No entanto, agora que tenho algum raro tempo livre longe de minhas responsabilidades, seria um tanto solitário passar tudo sozinho. Eu tinha planejado discutir com Michele temas relativos à arte e cultura. Presumo que você, como assistente dele, também tenha sido influenciado por sua experiência.",
-"nota": "sozinho (falante F)"
+"quem": "Lena",
+"en": "All right, and—disarm!",
+"pt": "Pronto, e... desativar!",
+"nota": "Pronto (falante F)"
 },
 {
-"cena": "moviezx03312ba",
-"id": 39,
-"col": "Params[2]",
-"quem": "Trojan",
-"en": "...So the idea of handling it by yourself is not even in your consideration?",
-"pt": "...Então a ideia de cuidar disso sozinho nem está em sua consideração?",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx03312ba",
-"id": 145,
-"col": "Params[2]",
-"quem": "Trojan",
-"en": "Lena had a good point there. We've only known each other for a few days, and I've also been taught not to leave my back exposed to others unless there's absolutely no other option.",
-"pt": "Lena tinha razão nisso. Nós nos conhecemos há apenas alguns dias e também fui ensinado a não deixar minhas costas expostas aos outros, a menos que não haja outra opção.",
-"nota": "fui ensinado (falante F)"
-},
-{
-"cena": "moviezx03312ba",
-"id": 150,
+"cena": "moviezx03308ba",
+"id": 132,
 "col": "Params[2]",
 "quem": "Ayla",
-"en": "Hmm... I indeed sort of sensed a tsundere side of Lena. She does have a certain independent nature, like a cat accustomed to living alone. She'll not easily show you her belly and ask for pats just because you gave her a few treats.",
-"pt": "Hmm... Eu realmente senti um lado tsundere de Lena. Ela tem uma certa natureza independente, como um gato acostumado a viver sozinho. Ela não mostrará facilmente a barriga e pedirá tapinhas só porque você lhe deu algumas guloseimas.",
-"nota": "sozinho (falante F)"
+"en": "Why is everyone so nervous?",
+"pt": "Por que está todo mundo tão nervoso?",
+"nota": "nervoso (falante F)"
 },
 {
-"cena": "moviezx03312ba",
-"id": 156,
+"cena": "moviezx03323ba",
+"id": 261,
 "col": "Params[2]",
-"quem": "Ayla",
-"en": "I don't think Sica's opinion is entirely off base. I've been staying tuned in to the Gray Raven Commandant's actions myself, and there are some valid points to consider.",
-"pt": "Não acho que a opinião de Sica esteja totalmente errada. Eu mesmo tenho ficado atento às ações do Comandante da Gray Raven e há alguns pontos válidos a serem considerados.",
-"nota": "Eu mesmo (falante F)"
+"quem": "Cervantes",
+"en": "The construction of the \"Gray Tower\" is complete, and Zavier alone can handle all the maintenance work from now on. There's no point for me to remain here any longer.",
+"pt": "A \"Torre Cinzenta\" está pronta, e Zavier dá conta sozinho da manutenção daqui em diante. Não faz mais sentido eu ficar.",
+"nota": "pronta (falante M)"
 },
 {
-"cena": "moviezx03312ba",
-"id": 195,
-"col": "Params[2]",
-"quem": "Ayla",
-"en": "Hehe, just like you, I have my own little secret. If you're eager to uncover it, give it your all to win my affection.",
-"pt": "Hehe, assim como você, eu tenho meu próprio segredinho. Se você está ansioso para descobri-lo, dê tudo de si para ganhar meu carinho.",
-"nota": "ansioso (falante F)"
-},
-{
-"cena": "moviezx03312ba",
-"id": 234,
-"col": "Params[2]",
-"quem": "Trojan",
-"en": "Gambled erverything they had to save a teammate—\"Empyrea\", who was destined to be sacrificed... I wouldn't be surprised if anyone deems that person the savior of Babylonia.",
-"pt": "Apostaram tudo o que tinham para salvar um companheiro de equipe - \"Empyrea\", que estava destinado a ser sacrificado... Eu não ficaria surpreso se alguém considerasse essa pessoa o salvador de Babylonia.",
-"nota": "estava destinado (falante F)"
-},
-{
-"cena": "moviezx03313ba",
-"id": 29,
-"col": "Params[2]",
-"quem": "Haicma",
-"en": "I was created as the administrative AI for this project, and it was during that same period that I had the fortuitous encounter with Nanami—our esteemed Sage.",
-"pt": "Fui criado como IA administrativa deste projeto, e foi durante esse mesmo período que tive o encontro fortuito com Nanami — nosso estimado Sábio.",
-"nota": "Fui criado (falante F)"
-},
-{
-"cena": "moviezx03319ba",
-"id": 15,
+"cena": "moviezx03328ba",
+"id": 170,
 "col": "Params[2]",
 "quem": "Sica",
-"en": "While you were connected to that device, you couldn't hear us, and we had no idea what was happening to you...",
-"pt": "Enquanto você estava conectado a esse dispositivo, você não conseguia nos ouvir e não tínhamos ideia do que estava acontecendo com você...",
-"nota": "estava conectado (falante F)"
+"en": "Alright... There goes the final mission report.",
+"pt": "Pronto... Lá se foi o último relatório da missão.",
+"nota": "Pronto (falante F)"
 },
 {
-"cena": "moviezx03321ba",
-"id": 259,
+"cena": "moviezx03328ba",
+"id": 207,
 "col": "Params[2]",
-"quem": "Ayla",
-"en": "Oh, never mind... I was kinda talking to myself there.",
-"pt": "Ah, deixa pra lá... eu estava meio que falando sozinho lá.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx03322ea",
-"id": 9,
-"col": "Params[2]",
-"quem": "Ayla",
-"en": "Well, guess I have to find the answer myself.",
-"pt": "Bem, acho que tenho que encontrar a resposta sozinho.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx03324ba",
-"id": 92,
-"col": "Params[2]",
-"quem": "Ayla",
-"en": "If you're curious about how humanity manages to turn the tide in tough situations, why not go and ask those who were right in the middle of it all? Though I have to admit, the WGAA didn't really have much of a role to play in those events.",
-"pt": "Se você está curioso para saber como a humanidade consegue virar a maré em situações difíceis, por que não perguntar a quem estava bem no meio de tudo isso? Embora eu deva admitir, o WGAA realmente não teve um papel importante a desempenhar nesses eventos.",
-"nota": "curioso (falante F)"
-},
-{
-"cena": "moviezx03327ba",
-"id": 52,
-"col": "Params[2]",
-"quem": "Ayla",
-"en": "I just wanted to make everyone happy. If doing this alone can make their life a little easier...",
-"pt": "Eu só queria deixar todo mundo feliz. Se fazer isso sozinho pode tornar a vida deles um pouco mais fácil...",
-"nota": "sozinho (falante F)"
+"quem": "Cervantes",
+"en": "This city is far from complete. Too bad it will never be finished in the way that Master envisioned.",
+"pt": "Esta cidade está longe de ficar pronta. Pena que nunca será concluída como o mestre imaginou.",
+"nota": "pronta (falante M)"
 },
 {
 "cena": "moviezx03328ba",
@@ -649,58 +550,13 @@
 "nota": "estava fadada (falante M)"
 },
 {
-"cena": "moviezx03328ba",
-"id": 273,
+"cena": "moviezx03401ba",
+"id": 287,
 "col": "Params[2]",
-"quem": "Allen",
-"en": "Iris Warbler is too early for humans now.",
-"pt": "A humanidade ainda não está pronta para a Iris Warbler.",
+"quem": "Changyu",
+"en": "The Cargo Crew's preparation is almost done. What about you guys?",
+"pt": "A Equipe de Carga está quase pronta. E vocês?",
 "nota": "pronta (falante M)"
-},
-{
-"cena": "moviezx03402ba",
-"id": 185,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "So stop looking so worried.",
-"pt": "Então pare de parecer tão preocupado.",
-"nota": "preocupado (falante F)"
-},
-{
-"cena": "moviezx03404ba",
-"id": 50,
-"col": "Params[2]",
-"quem": "Alpha",
-"en": "He must have collaborated with some of those people. In a way, he was culpable for their decisions.",
-"pt": "Ele deve ter colaborado com algumas dessas pessoas. De certa forma, ele era culpado pelas decisões deles.",
-"nota": "era culpado (falante F)"
-},
-{
-"cena": "moviezx03404ba",
-"id": 199,
-"col": "Params[2]",
-"quem": "Luna",
-"en": "So is the standard of the filtering. The Ascension-Network is looking forward to new possibilities.",
-"pt": "Assim como o padrão de filtragem. A Rede de Ascensão está ansioso por novas possibilidades.",
-"nota": "ansioso (falante F)"
-},
-{
-"cena": "moviezx03405ba",
-"id": 146,
-"col": "Params[2]",
-"quem": "Luna",
-"en": "We might not need to enter the tower, Lucia, but there's still something I want to witness myself.",
-"pt": "Talvez não precisemos entrar na torre, Lucia, mas ainda há algo que eu mesmo quero testemunhar.",
-"nota": "eu mesmo (falante F)"
-},
-{
-"cena": "moviezx03406ba",
-"id": 136,
-"col": "Params[2]",
-"quem": "Luna",
-"en": "You're on your own now.",
-"pt": "Você está sozinho agora.",
-"nota": "sozinho (falante F)"
 },
 {
 "cena": "moviezx03408ba",
@@ -708,8 +564,17 @@
 "col": "Params[2]",
 "quem": "Hassen",
 "en": "We still need this flag to maintain the Parliament's credibility. Otherwise, none of us can hold onto our posts before an anxious crowd.",
-"pt": "Ainda precisamos desta bandeira para manter a credibilidade do Parlamento. Caso contrário, nenhum de nós conseguirá manter-se diante de uma multidão ansiosa.",
+"pt": "Ainda precisamos desta bandeira para manter a credibilidade do Parlamento. Sem ela, nenhum de nós se segura no cargo diante de uma multidão ansiosa.",
 "nota": "ansiosa (falante M)"
+},
+{
+"cena": "moviezx03409ea",
+"id": 161,
+"col": "Params[2]",
+"quem": "Cinderelik",
+"en": "Lilith, it is ready.",
+"pt": "Lilith, está pronto.",
+"nota": "pronto (falante F)"
 },
 {
 "cena": "moviezx03410ba",
@@ -717,143 +582,35 @@
 "col": "Params[2]",
 "quem": "Discord",
 "en": "This is Discord from the Purifying Force. The \"Proto-Power Armor\" is ready to launch. Please stay away from the landing area.",
-"pt": "Esta é a discórdia da Força Purificadora. A \"Proto-Power Armor\" está pronta para ser lançada. Por favor, fique longe da área de pouso.",
+"pt": "Aqui é Discord, da Força Purificadora. A \"Armadura Motorizada Proto\" está pronta para o lançamento. Afastem-se da área de pouso.",
 "nota": "pronta (falante M)"
 },
 {
-"cena": "moviezx03411ea",
-"id": 31,
+"cena": "moviezx03604ba",
+"id": 198,
 "col": "Params[2]",
-"quem": "Alpha",
-"en": "It's the most secret lab Kurono was hiding from the world. You will also find the records about the Project Winter that you have been tracing.",
-"pt": "É o laboratório mais secreto que Kurono estava escondido do mundo. Você também encontrará os registros do Projeto Inverno que vem rastreando.",
-"nota": "estava escondido (falante F)"
-},
-{
-"cena": "moviezx03413ea",
-"id": 80,
-"col": "Params[2]",
-"quem": "Alpha",
-"en": "Ready.",
+"quem": "Canon",
+"en": "I'm done.",
 "pt": "Pronto.",
 "nota": "Pronto (falante F)"
 },
 {
-"cena": "moviezx03414ba",
-"id": 47,
+"cena": "moviezx03604ba",
+"id": 221,
 "col": "Params[2]",
-"quem": "Alpha",
-"en": "You came alone without your squad, because you didn't want to get them involved. Am I right?",
-"pt": "Você veio sozinho, sem seu esquadrão, porque não queria envolvê-los. Estou certa?",
+"quem": "Canon",
+"en": "And even if the baby wolf is lucky enough to fend for itself and even find food, it won't last long on its own. A wolf pack doesn't take in some wolf they don't know.",
+"pt": "E, mesmo que tenha a sorte de se virar e até de achar comida, não dura muito sozinho. Uma alcateia não aceita um lobo que não conhece.",
 "nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx03415ba",
-"id": 29,
-"col": "Params[2]",
-"quem": "Alpha",
-"en": "I made a lot of bad decisions. Before I could realize it, I had given up taking action on my own and begun to rely on you.",
-"pt": "Tomei muitas decisões erradas. Antes que eu pudesse perceber, desisti de agir sozinho e comecei a confiar em você.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx03417ba",
-"id": 104,
-"col": "Params[2]",
-"quem": "Alpha",
-"en": "But knowing the truth also means peering into the abyss. Are you truly ready?",
-"pt": "Mas conhecer a verdade também significa perscrutar o abismo. Você está realmente pronto?",
-"nota": "pronto (falante F)"
-},
-{
-"cena": "moviezx03601ba",
-"id": 272,
-"col": "Params[2]",
-"quem": "Vera",
-"en": "Done? Get lost already, then. Just sent you Gray Raven's identification code.",
-"pt": "Pronto? Desapareça já, então. Acabei de enviar o código de identificação de Gray Raven.",
-"nota": "Pronto (falante F)"
-},
-{
-"cena": "moviezx03602ba",
-"id": 30,
-"col": "Params[2]",
-"quem": "No. 21",
-"en": "All done!",
-"pt": "Pronto!",
-"nota": "Pronto (falante F)"
-},
-{
-"cena": "moviezx03602ba",
-"id": 54,
-"col": "Params[2]",
-"quem": "No. 21",
-"en": "Phew, all done.",
-"pt": "Ufa, tudo pronto.",
-"nota": "pronto (falante F)"
-},
-{
-"cena": "moviezx03606ba",
-"id": 27,
-"col": "Params[2]",
-"quem": "Lithos",
-"en": "Everything else... is as you've predicted. Your \"cargo\" is ready in the paper crane.",
-"pt": "Todo o resto... está como você previu. Sua “carga” está pronta no guindaste de papel.",
-"nota": "pronta (falante M)"
 },
 {
 "cena": "moviezx03610ba",
-"id": 147,
+"id": 5,
 "col": "Params[2]",
-"quem": "Vera",
-"en": "These \"trees\" are constantly growing. There were a few tremors coming from the ground while you were lying there, probably caused by their overly wild growth.",
-"pt": "Essas \"árvores\" estão em constante crescimento. Houve alguns tremores vindos do chão enquanto você estava deitado lá, provavelmente causados ​​pelo seu crescimento excessivamente selvagem.",
-"nota": "estava deitado (falante F)"
-},
-{
-"cena": "moviezx03614ba",
-"id": 134,
-"col": "Params[2]",
-"quem": "Vera",
-"en": "...I've had enough rest. I can walk by myself.",
-"pt": "...já descansei o suficiente. Posso andar sozinho.",
+"quem": "Canon",
+"en": "It was a lone little wolf seeking refuge in a tree hole. Exhaustion and hunger weighed heavily upon its weakened body, leaving it no strength to flee.",
+"pt": "Era um lobinho sozinho, refugiado no oco de uma árvore. A exaustão e a fome tinham enfraquecido tanto seu corpo que ele não tinha forças para fugir.",
 "nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx03614ba",
-"id": 163,
-"col": "Params[2]",
-"quem": "Vera",
-"en": "No. 21, don't play the big hero here. You were lying on the ground this whole time.",
-"pt": "No. 21, não banque o grande herói aqui. Você estava deitado no chão esse tempo todo.",
-"nota": "estava deitado (falante F)"
-},
-{
-"cena": "moviezx03614ba",
-"id": 181,
-"col": "Params[2]",
-"quem": "Vera",
-"en": "After all, I did the work of two while you were lying on the ground.",
-"pt": "Afinal, fiz o trabalho de dois enquanto você estava deitado no chão.",
-"nota": "estava deitado (falante F)"
-},
-{
-"cena": "moviezx03616ba",
-"id": 242,
-"col": "Params[2]",
-"quem": "Lesti",
-"en": "We're moving on to the section if we're all feeling okay with this part, then. Or would you rather conduct the inquiry yourself, Ishmael?",
-"pt": "Estamos passando para a seção se todos estivermos bem com esta parte, então. Ou você prefere conduzir a investigação sozinho, Ishmael?",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx03616ba",
-"id": 284,
-"col": "Params[2]",
-"quem": "Vera",
-"en": "Well, I appreciate the kindness... but I can't help but wonder why a higher-up like you would be concerned with such a petty matter?",
-"pt": "Bem, agradeço a gentileza... mas não posso deixar de me perguntar por que um superior como você estaria preocupado com um assunto tão mesquinho?",
-"nota": "preocupado (falante F)"
 },
 {
 "cena": "moviezx03806ea",
@@ -5572,6 +5329,15 @@
 "nota": "sozinha (falante M)"
 },
 {
+"cena": "movieyc02010ba",
+"id": 102,
+"col": "Params[2]",
+"quem": "Cinderelik",
+"en": "Ready for the next step?",
+"pt": "Pronto para o próximo passo?",
+"nota": "Pronto (falante F)"
+},
+{
 "cena": "moviejz10207bb",
 "id": 72,
 "col": "Params[2]",
@@ -5714,6 +5480,15 @@
 "en": "Chiko, were you involved in the mission recorded in the file \"Jett 713642\"?",
 "pt": "Chiko, você estava envolvido na missão gravada no arquivo \"Jett 713642\"?",
 "nota": "estava envolvido (falante F)"
+},
+{
+"cena": "moviejz12102ba",
+"id": 23,
+"col": "Params[2]",
+"quem": "Yarha",
+"en": "It's not complete yet. I still haven't thought of a way to reduce the severity of her M.I.N.D. fluctuations. She's going to need a lot of recalibrating before she's combat-ready.",
+"pt": "Ainda não está completo. Ainda não pensei em uma maneira de reduzir a gravidade de suas flutuações de M.I.N.D. Ela vai precisar de muita recalibração antes de estar pronta para combate.",
+"nota": "pronta (falante M)"
 },
 {
 "cena": "moviejz12103ba",
@@ -11343,123 +11118,6 @@
 "nota": "No. 21 é ouvido (No. 21 F)"
 },
 {
-"cena": "moviezx03310ba",
-"id": 29,
-"col": "Params[2]",
-"quem": "",
-"en": "On her left, Ayla is staring at the exhibition hall in front of her, eager to rush in, while Trojan is just standing there without expressing much interest.",
-"pt": "À sua esquerda, Ayla está olhando para o salão de exposições à sua frente, ansioso para entrar correndo, enquanto Trojan está parado ali sem expressar muito interesse.",
-"nota": "Trojan está parado (Trojan F)"
-},
-{
-"cena": "moviezx03328ba",
-"id": 183,
-"col": "Params[2]",
-"quem": "",
-"en": "But on the other hand, Lena had gone missing, and Trojan was also transferred away for the sake of \"protective surveillance.\"",
-"pt": "Mas, por outro lado, Lena havia desaparecido e Trojan também foi transferido para fins de \"vigilância protetora\".",
-"nota": "Trojan também foi transferido (Trojan F)"
-},
-{
-"cena": "moviezx03405ba",
-"id": 194,
-"col": "Params[2]",
-"quem": "",
-"en": "Alpha is now neck-deep in the dark red pond. Lost in the turmoil within her mind, she does not realize she is being pulled into another maelstrom.",
-"pt": "Alpha agora está mergulhado até o pescoço no lago vermelho escuro. Perdida no tumulto em sua mente, ela não percebe que está sendo puxada para outro turbilhão.",
-"nota": "Alpha agora está mergulhado (Alpha F)"
-},
-{
-"cena": "moviezx03405ba",
-"id": 199,
-"col": "Params[2]",
-"quem": "",
-"en": "There are only ripples on the surface of the pond. Alpha is lost in the depths of her M.I.N.D., nowhere to be found.",
-"pt": "Existem apenas ondulações na superfície da lagoa. Alpha está perdido nas profundezas de sua M.I.N.D., em lugar nenhum para ser encontrado.",
-"nota": "Alpha está perdido (Alpha F)"
-},
-{
-"cena": "moviezx03407ea",
-"id": 87,
-"col": "Params[2]",
-"quem": "",
-"en": "Lucia is not wrong. Small injuries like that are run-of-the-mill to her.",
-"pt": "Lucia não está errado. Pequenos ferimentos como esse são comuns para ela.",
-"nota": "Lucia não está errado (Lucia F)"
-},
-{
-"cena": "moviezx03409ea",
-"id": 51,
-"col": "Params[2]",
-"quem": "",
-"en": "After landing on a snow mountain near Fort Winter, Alpha has been haunted by an unshakable feeling of being watched.",
-"pt": "Depois de pousar em uma montanha de neve perto de Fort Winter, Alpha foi assombrado por uma sensação inabalável de estar sendo observado.",
-"nota": "Alpha foi assombrado (Alpha F)"
-},
-{
-"cena": "moviezx03411ba",
-"id": 19,
-"col": "Params[2]",
-"quem": "",
-"en": "The shuttle slightly trembles as it starts heading to the new coordinates. Lucia is pushed into the operation cabin.",
-"pt": "A nave treme levemente quando começa a se dirigir para as novas coordenadas. Lucia é empurrado para dentro da cabine de operação.",
-"nota": "Lucia é empurrado (Lucia F)"
-},
-{
-"cena": "moviezx03415ba",
-"id": 255,
-"col": "Params[2]",
-"quem": "",
-"en": "Alpha does not seem bothered by her words. She just silently swings her blade once again at the phantom's collapsing body.",
-"pt": "Alpha não parece incomodado com suas palavras. Ela apenas silenciosamente balança sua lâmina mais uma vez no corpo em colapso do fantasma.",
-"nota": "Alpha não parece incomodado (Alpha F)"
-},
-{
-"cena": "moviezx03417ba",
-"id": 24,
-"col": "Params[2]",
-"quem": "Nikola",
-"en": "The Science Council believes Lucia was affected by Alpha's M.I.N.D. activity signals. They are using this connection to search for this signal source.",
-"pt": "O Conselho Científico acredita que Lucia foi afetado pelos sinais de atividade de Alpha M.I.N.D.. Eles estão usando esta conexão para procurar esta fonte de sinal.",
-"nota": "Lucia foi afetado (Lucia F)"
-},
-{
-"cena": "moviezx03603ba",
-"id": 158,
-"col": "Params[2]",
-"quem": "",
-"en": "Before you can tell them about the weird noise, however, Liv is already busy surveying your surroundings again, while Lee trains his weapon straight at where the staircase has just snapped.",
-"pt": "Antes que você possa contar a eles sobre o barulho estranho, no entanto, Liv já está ocupado examinando os arredores novamente, enquanto Lee aponta sua arma diretamente para onde a escada acabou de quebrar.",
-"nota": "Liv já está ocupado (Liv F)"
-},
-{
-"cena": "moviezx03604ba",
-"id": 126,
-"col": "Params[2]",
-"quem": "",
-"en": "The inside of the big reinforced tent bustles with people, most of whom with a smile on their faces. Caught right in the middle of the festive vibes, No. 21 feels slightly out of place.",
-"pt": "O interior da grande tenda reforçada está repleto de pessoas, a maioria delas com um sorriso no rosto. Apanhado bem no meio das vibrações festivas, No. 21 parece um pouco deslocado.",
-"nota": "No. 21 parece um pouco deslocado (No. 21 F)"
-},
-{
-"cena": "moviezx03604ba",
-"id": 133,
-"col": "Params[2]",
-"quem": "",
-"en": "Canon has been talking with a woman in a hat since she entered the tent while No. 21 remains standing where she is.",
-"pt": "Canon está conversando com uma mulher de chapéu desde que ela entrou na tenda enquanto No. 21 permanece parado onde está.",
-"nota": "No. 21 permanece parado (No. 21 F)"
-},
-{
-"cena": "moviezx03615ea",
-"id": 111,
-"col": "Params[2]",
-"quem": "",
-"en": "Evidently, No. 21 is not inclined to discuss the details at this moment.",
-"pt": "Evidentemente, No. 21 não está inclinado a discutir os detalhes neste momento.",
-"nota": "No. 21 não está inclinado (No. 21 F)"
-},
-{
 "cena": "moviezx03807ba",
 "id": 194,
 "col": "Params[2]",
@@ -11503,6 +11161,15 @@
 "en": "Enveloped in emptiness, Lamia is plunged into a deep sea of solitude, accompanied by a familiar agony.",
 "pt": "Envolvido no vazio, Lamia é mergulhado em um profundo mar de solidão, acompanhado por uma agonia familiar.",
 "nota": "Lamia é mergulhado (Lamia F)"
+},
+{
+"cena": "moviezx03922ba",
+"id": 348,
+"col": "Params[2]",
+"quem": "",
+"en": "It is true that the \"egg\" helped her become \"Lamia\"—while Cinderelik was stripped of her name and freedom and turned into a tool.",
+"pt": "É verdade que o \"ovo\" a ajudou a se tornar \"Lamia\" - enquanto Cinderelik foi despojado de seu nome e liberdade e transformado em uma ferramenta.",
+"nota": "Cinderelik foi despojado (Cinderelik F)"
 },
 {
 "cena": "moviezx04102ba",
@@ -12720,6 +12387,15 @@
 "nota": "No. 21 já foi trazido (No. 21 F)"
 },
 {
+"cena": "moviejz12102ea",
+"id": 10,
+"col": "Params[2]",
+"quem": "",
+"en": "Yarha remains sitting on the ground, unable to respond.",
+"pt": "Yarha permanece sentada no chão, incapaz de responder.",
+"nota": "Yarha permanece sentada (Yarha M)"
+},
+{
 "cena": "moviejz12104ba",
 "id": 39,
 "col": "Params[2]",
@@ -12763,6 +12439,15 @@
 "en": "Liv is touched by the emotion hidden under the human's peaceful look. She cannot help but start asking.",
 "pt": "Liv é tocado pela emoção escondida sob o olhar pacífico do humano. Ela não pode deixar de perguntar.",
 "nota": "Liv é tocado (Liv F)"
+},
+{
+"cena": "moviejz12407ba",
+"id": 60,
+"col": "Params[2]",
+"quem": "",
+"en": "Yarha's vision blurs. Her pale smile disappears as Yarha's mind is pulled back to the cold reality. He stares at the screen.",
+"pt": "A visão de Yarha está borrada. Seu sorriso pálido desaparece quando a mente de Yarha é puxada de volta para a realidade fria. Ele olha para a tela.",
+"nota": "Yarha está borrada (Yarha M)"
 },
 {
 "cena": "moviejz12605ba",
@@ -13919,15 +13604,6 @@
 "nota": "está bloqueado"
 },
 {
-"cena": "moviezx03407ea",
-"id": 77,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "Commandant! Are you hurt?",
-"pt": "Comandante! Você está ferido?",
-"nota": "está ferido"
-},
-{
 "cena": "moviezx03906ba",
 "id": 4,
 "col": "Params[2]",
@@ -14799,7 +14475,7 @@
 "col": "Params[2]",
 "quem": "Allen",
 "en": "Well, essentially... it's because she came to me with a request for a new frame after the battle at Hetero Space Station.",
-"pt": "Bem, essencialmente... é porque ela veio até mim com um pedido de um novo frame após a batalha na Estação Espacial Hetero.",
+"pt": "Bem, no fundo... é porque ela me pediu um novo frame depois da batalha na Estação Espacial Hetero.",
 "nota": ""
 },
 {
@@ -14808,7 +14484,7 @@
 "col": "Params[2]",
 "quem": "",
 "en": "The world has returned to its original form in Alpha's vision. Before she could realize it, she had already broken free from the shackle. Her frame is also restored.",
-"pt": "O mundo retornou à sua forma original na visão de Alpha. Antes que ela pudesse perceber, ela já havia se libertado da algema. Seu frame também foi restaurado.",
+"pt": "Aos olhos de Alpha, o mundo volta à forma original. Sem que percebesse, ela já se libertou dos grilhões, e seu frame também foi restaurado.",
 "nota": ""
 },
 {
@@ -14817,7 +14493,25 @@
 "col": "Params[2]",
 "quem": "Yarha",
 "en": "...Because I wanted to make it easier for her to get used to the new frame.",
-"pt": "...Porque eu queria que fosse mais fácil para ela se acostumar com o novo frame.",
+"pt": "...Porque eu queria que fosse mais fácil para ela se acostumar com o frame novo.",
+"nota": ""
+},
+{
+"cena": "moviezx03601ba",
+"id": 108,
+"col": "Params[2]",
+"quem": "",
+"en": "While it is true from a structural perspective that No. 21's old frame might harbor factors that cause the instability observed in her M.I.N.D., her self-consciousness is perhaps one of the root causes to blame.",
+"pt": "Do ponto de vista estrutural, é verdade que o antigo frame de No. 21 podia ter fatores que desestabilizassem sua M.I.N.D. Mas talvez a autoconsciência dela seja uma das causas principais.",
+"nota": ""
+},
+{
+"cena": "moviezx03607ba",
+"id": 55,
+"col": "Params[2]",
+"quem": "",
+"en": "But live testing has shown that the frame cannot follow her wishes if it's to maintain stability.",
+"pt": "Mas os testes mostraram que, para manter a estabilidade, o frame não pode atender aos desejos dela.",
 "nota": ""
 },
 {
@@ -15262,15 +14956,6 @@
 "en": "I knew something was wrong.",
 "pt": "Eu sabia que algo estava errado.",
 "nota": "estava errado"
-},
-{
-"cena": "moviezx03301ba",
-"id": 362,
-"col": "Params[1]",
-"quem": "",
-"en": "I'm used to it.",
-"pt": "Estou acostumada.",
-"nota": "Estou acostumada"
 },
 {
 "cena": "moviezx03803ba",
@@ -17696,6 +17381,24 @@
 "nota": "Teu"
 },
 {
+"cena": "moviezx03602ba",
+"id": 143,
+"col": "Params[2]",
+"quem": "",
+"en": "～The wind brought with it your murmurs...～",
+"pt": "～O vento trouxe o teu sussurro...～",
+"nota": "teu"
+},
+{
+"cena": "moviezx03602ba",
+"id": 145,
+"col": "Params[2]",
+"quem": "",
+"en": "～May we have your compliment through all eternity...～",
+"pt": "～Que tenhamos o teu louvor por toda a eternidade...～",
+"nota": "teu"
+},
+{
 "cena": "moviezx05721ex",
 "id": 94,
 "col": "Params[2]",
@@ -18034,6 +17737,14 @@
 "pts": [
 "Lucia e Lee e Liv",
 "Lucia, Lee e Liv"
+]
+},
+{
+"quem": "",
+"en": "Lucia nods earnestly.",
+"pts": [
+"Lucia assente com sinceridade.",
+"Lucia assente, muito séria."
 ]
 },
 {
@@ -18380,14 +18091,6 @@
 "pts": [
 "...Então, até breve, Comandante.",
 "Bem, então, até breve, Comandante."
-]
-},
-{
-"quem": "Logistics Officer",
-"en": "Logistics Officer",
-"pts": [
-"Diretor de Logística",
-"Oficial de Logística"
 ]
 },
 {
@@ -20098,14 +19801,6 @@
 ]
 },
 {
-"quem": "Twisted Voice",
-"en": "Twisted Voice",
-"pts": [
-"Voz Distorcida",
-"Voz distorcida"
-]
-},
-{
 "quem": "",
 "en": "No one can answer this question.",
 "pts": [
@@ -20126,6 +19821,7 @@
 "en": "Refugee Leader",
 "pts": [
 "Líder de refugiados",
+"Líder dos Refugiados",
 "Líder dos refugiados"
 ]
 },
@@ -20682,6 +20378,14 @@
 ]
 },
 {
+"quem": "Sica",
+"en": "Right... Of course, Commandant 【kuroname】!",
+"pts": [
+"Ah... Claro, Comandante 【kuroname】!",
+"Certo... Claro, Comandante 【kuroname】!"
+]
+},
+{
 "quem": "Lucia",
 "en": "Commandant, how are you feeling?",
 "pts": [
@@ -20798,7 +20502,7 @@
 "en": "～Of flexile and simulacrous make...～",
 "pts": [
 "De flexivel e simulacro...",
-"～De confecção flexível e simulacro...～"
+"～De feitura flexível e ilusória...～"
 ]
 },
 {
@@ -20806,14 +20510,30 @@
 "en": "～How transient its flutter...～",
 "pts": [
 "Como é transitório o seu flutter...",
-"～Quão transitória é sua vibração...～"
+"～Quão breve é o seu esvoaçar...～"
+]
+},
+{
+"quem": "",
+"en": "General Staff Conference Room, Babylonia.",
+"pts": [
+"Sala de Reuniões do Estado-Maior, Babylonia.",
+"Sala de conferências do Estado-Maior, Babylonia."
+]
+},
+{
+"quem": "",
+"en": "Not long ago.",
+"pts": [
+"Não faz muito tempo.",
+"Pouco tempo antes."
 ]
 },
 {
 "quem": "Exhibition Manager",
 "en": "Exhibition Manager",
 "pts": [
-"Gerente de Exposições",
+"Gerente da Exposição",
 "Responsável pela Exposição"
 ]
 },
@@ -20826,11 +20546,19 @@
 ]
 },
 {
+"quem": "???",
+"en": "You're awake.",
+"pts": [
+"Você acordou.",
+"Você está acordado."
+]
+},
+{
 "quem": "Cervantes",
 "en": "Losers will forever be losers. Nobody will remember what they \"could have\" achieved.",
 "pts": [
-"Os perdedores serão para sempre perdedores. Ninguém se lembrará do que “poderia” ter alcançado.",
-"Perdedores serão perdedores para sempre. Ninguém vai lembrar o que \"poderia\" ter conseguido."
+"Perdedores serão perdedores para sempre. Ninguém vai lembrar o que \"poderia\" ter conseguido.",
+"Perdedores serão sempre perdedores. Ninguém vai se lembrar do que \"poderiam ter\" conquistado."
 ]
 },
 {
@@ -20838,31 +20566,39 @@
 "en": "Allow me to be your enemy in this encore, Ayla. The \"story\" has come to its final act.",
 "pts": [
 "Permita-me ser seu inimigo neste bis, Ayla. A \"história\" chegou ao seu ato final.",
-"Permita-me ser seu inimigo neste encore, Ayla. A “história” chegou ao seu ato final."
+"Permita-me ser seu inimigo neste bis, Ayla. A \"história\" chegou ao último ato."
 ]
 },
 {
 "quem": "Cervantes",
 "en": "After hearing those words of yours, I want to see how you will prove them... or face your failure.",
 "pts": [
-"Depois de ouvir essas suas palavras, quero ver como você as provará... Ou enfrentar seu fracasso.",
-"Depois de ouvir essas suas palavras, quero ver como você as provará... ou enfrentará seu fracasso."
+"Depois daquelas suas palavras, quero ver como vai prová-las... ou encarar o seu fracasso.",
+"Depois de ouvir essas suas palavras, quero ver como você as provará... Ou enfrentar seu fracasso."
 ]
 },
 {
 "quem": "Cervantes",
 "en": "To this world, we are but dust and screws. It's only a matter of time before we rot in vain. Without victories, our memories are nothing but dirt and shameful fragments.",
 "pts": [
-"Para este mundo, somos apenas pó e parafusos. É apenas uma questão de tempo até apodrecermos em vão. Sem vitórias, nossas memórias não passam de sujeira e fragmentos vergonhosos.",
+"Para este mundo, não passamos de poeira e parafusos. É só questão de tempo até apodrecermos em vão. Sem vitórias, nossas memórias não são mais que terra suja e fragmentos vergonhosos.",
 "Para este mundo, somos apenas pó e parafusos. É só uma questão de tempo até apodrecermos em vão. Sem vitórias, nossas memórias não passam de sujeira e fragmentos vergonhosos."
+]
+},
+{
+"quem": "Alpha",
+"en": "What are you doing here?",
+"pts": [
+"O que está fazendo aqui?",
+"O que você veio fazer aqui?"
 ]
 },
 {
 "quem": "Xun",
 "en": "Lucia, do you want to return to Babylonia with us?",
 "pts": [
-"Lucia, quer voltar para Babylonia com a gente?",
-"Lucia, você quer voltar para Babylonia conosco?"
+"Lucia, quer voltar com a gente para Babylonia?",
+"Lucia, quer voltar para Babylonia com a gente?"
 ]
 },
 {
@@ -20877,7 +20613,7 @@
 "quem": "",
 "en": "Feeling the chill, he wraps himself closer with the coat.",
 "pts": [
-"Sentindo o frio, ele se agasalha mais com o casaco.",
+"Com frio, ele se encolhe dentro do casaco.",
 "Sentindo o frio, ele se envolve mais perto com o casaco."
 ]
 },
@@ -20886,47 +20622,79 @@
 "en": "This is also why he signed that suspiciously long contract and came here.",
 "pts": [
 "Foi por isso que ele assinou aquele contrato suspeito e veio aqui.",
-"É também por isso que ele assinou aquele contrato suspeitamente longo e veio para cá."
+"É também por isso que ele assinou aquele contrato suspeito de tão longo e veio para cá."
 ]
 },
 {
 "quem": "",
 "en": "As the black steel doors open, the sound of a rotating shaft brings Godwin back to reality.",
 "pts": [
-"Quando as portas de aço se abrem, o som de um eixo giratório traz Godwin de volta à realidade.",
-"À medida que as portas de aço preto se abrem, o som de um eixo giratório traz Godwin de volta à realidade."
+"As portas de aço preto se abrem, e o som do eixo que gira traz Godwin de volta à realidade.",
+"Quando as portas de aço se abrem, o som de um eixo giratório traz Godwin de volta à realidade."
 ]
 },
 {
 "quem": "",
 "en": "Godwin casts one last glance at the snowy mountains, then turns back and steps into the dark passage.",
 "pts": [
-"Godwin lança um último olhar para as montanhas nevadas, depois se vira e entra na passagem escura.",
-"Godwin lança um último olhar para as montanhas nevadas, depois volta e entra na passagem escura."
+"Godwin lança um último olhar para as montanhas nevadas, depois volta e entra na passagem escura.",
+"Godwin lança um último olhar às montanhas nevadas, vira-se e entra na passagem escura."
 ]
 },
 {
-"quem": "Lucia",
-"en": "What are you doing?",
+"quem": "Alpha",
+"en": "A human skeleton... They had lost all patience...",
 "pts": [
-"O que fazem?",
-"O que você está fazendo?"
+"Um esqueleto humano... Eles perderam mesmo toda a paciência...",
+"Um esqueleto humano... Eles perderam toda a paciência..."
+]
+},
+{
+"quem": "Alpha",
+"en": "Now, I am your cage.",
+"pts": [
+"Agora, eu sou sua gaiola.",
+"Agora, sou eu a sua jaula."
+]
+},
+{
+"quem": "",
+"en": "He did not answer.",
+"pts": [
+"Ele não responde.",
+"Ele não respondeu."
+]
+},
+{
+"quem": "Kurono Leader",
+"en": "Kurono Leader",
+"pts": [
+"Kurono Líder",
+"Líder da Kurono"
 ]
 },
 {
 "quem": "Kurono Leader",
 "en": "Good, Yarha. Let the show begin.",
 "pts": [
-"Bom, Yarha. Deixe o show começar.",
-"Bom, Yarha. Que o show comece."
+"Bom, Yarha. Que o show comece.",
+"Muito bem, Yarha. Que comece o espetáculo."
 ]
 },
 {
 "quem": "Kurono Leader",
 "en": "Show us that \"one-of-a-kind frame\" you're so proud of.",
 "pts": [
-"Mostre-nos aquele \"frame único\" do qual você tanto se orgulha.",
+"Mostre-nos esse \"frame único\" de que tem tanto orgulho.",
 "Mostre-nos que você está tão orgulhoso de um único frame."
+]
+},
+{
+"quem": "???",
+"en": "Did I scare you?",
+"pts": [
+"Eu assustei você?",
+"Eu te assustei?"
 ]
 },
 {
@@ -20934,7 +20702,23 @@
 "en": "Citizen of Conservation Area",
 "pts": [
 "Cidadã da Área de Conservação",
-"Cidadão da Área de Conservação"
+"Morador da Área de Conservação"
+]
+},
+{
+"quem": "No. 21",
+"en": "Buddy... Buddy is not here.",
+"pts": [
+"Amigo... Amigo não está aqui.",
+"O Buddy... O Buddy não está aqui."
+]
+},
+{
+"quem": "No. 21",
+"en": "I can feel it, but Buddy is not here.",
+"pts": [
+"Eu sinto ele, mas ele não está aqui.",
+"Posso sentir, mas Buddy não está aqui."
 ]
 },
 {
@@ -20943,14 +20727,6 @@
 "pts": [
 "Feche os olhos.",
 "Você fecha os olhos."
-]
-},
-{
-"quem": "Hassen",
-"en": "Simply put, we cannot guarantee that the existence of the Clean Zone hasn't caused unexpected mutations.",
-"pts": [
-"Em resumo, não podemos garantir que a existência da Zona Limpa não tenha causado mutações inesperadas.",
-"Simplificando, não podemos garantir que a existência da Zona Limpa não tenha causado mutações inesperadas."
 ]
 },
 {
