@@ -101,7 +101,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-447 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+469 termos (238 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -296,30 +296,43 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
+| Academy House* | Moradias da Academia | fem. | área de excursão, na Academia; plural em português | — | — |
+| Adventure Starport* | Porto Estelar da Aventura | masc. | área de excursão, no Resort | — | — |
 | Ark City | Cidade Ark | fem. | confirmado no teste C | — | — |
+| Ark Service Network* | Rede de Serviços da Ark | fem. | área de excursão, na Avenida Principal | — | — |
 | Ark Trion* | (manter) |  | Ark com a administração do Império; nos nomes próprios, "Ark" fica em inglês | — | — |
 | Caravan Ark* | (manter) |  | Ark da Azure Merchant Guild | — | — |
+| Central City* | Cidade Central | fem. | área de excursão, na Avenida Principal | — | — |
 | Chaos Galaxy* | Galáxia do Caos | fem. |  | — | — |
+| Chaos Lab* | Laboratório do Caos | masc. | área de excursão, na Academia | — | — |
 | City of Mist* | Cidade da Névoa | fem. | Caos no planeta Siren | — | — |
 | Dellang Shop | Loja Dellang | fem. |  | — | — |
 | Distorted Life | Vida Distorcida | fem. | área não identificada de Vida em Chamas | — | — |
 | Earth* | Terra | fem. | berço da humanidade, abandonada em 36 horas por causa do Caos | — | — |
+| Ecology Architect* | Arquitetura Ecológica | fem. | área de excursão, no Resort | — | — |
 | Edenity | (manter) |  | a nave escola SS Edenity | — | — |
 | Elvera* | (manter) |  | planeta gêmeo de Speitz | — | — |
 | End of Memories* | Fim das Memórias | masc. | área final do Bastião Celestial | — | — |
 | Epione Center* | Centro Epione | masc. | centro médico de saúde mental dos agentes | — | — |
 | Eternal Flame | Chama Eterna | fem. | área não identificada de Vida em Chamas; também equipamentos (Chama Eterna Pálida, Brilhante) | — | — |
+| Financial Plaza* | Praça Financeira | fem. | área de excursão, no Distrito Administrativo | — | — |
 | Haven | (manter) |  | Ark central dos Holy Crusaders | — | — |
+| Heritage Museum* | Museu do Patrimônio | masc. | área de excursão, no Distrito Administrativo | — | — |
 | Kaleidoscope Hatchery | Incubadora Caleidoscópio | fem. |  | — | — |
 | Laboratory 0 | Laboratório 0 | masc. |  | — | — |
 | Laino* | (manter) |  | planeta do sistema Poseidon, lar dos elementais | — | — |
+| Level Up Hub* | Centro Level Up | masc. | área de excursão, na Academia | — | — |
 | Lumen Trap | Armadilha de Lumen | fem. | área não identificada de Vida em Chamas (Dark Star Lumen Trap = Armadilha de Lumen da Estrela Sombria) | — | — |
 | Luminus's Call | Chamado de Luminus | masc. | área não identificada de Vida em Chamas | — | — |
+| Mecha Tower* | Torre Mecha | fem. | prédio da Cidade Ark | — | — |
+| Mega Stadium* | Mega Estádio | masc. | área de excursão, no Distrito Administrativo | — | — |
 | Memory Garden | Jardim da Memória | masc. | área não identificada de Vida em Chamas | — | — |
 | Memory Thief | Ladrão de Memórias | masc. | área não identificada de Vida em Chamas | — | — |
 | Multiplying Form | Forma que se Multiplica | fem. | área não identificada de Vida em Chamas | — | — |
 | Nightmare | (manter) | fem. | a nave (SS Nightmare): "a Nightmare" | — | — |
 | Nightmare Dream Park* | Parque dos Sonhos Nightmare | masc. | evento do Carnaval Nightmare | — | — |
+| Omatsuri Town* | Vila Omatsuri | fem. | área de excursão, no Resort | — | — |
+| Paradise Resort* | Resort Paraíso | masc. | área de excursão, no Resort | — | — |
 | Refracted Desire* | Desejo Refratado | masc. | área não identificada da Incubadora Caleidoscópio | — | — |
 | Sacred Tree | Árvore Sagrada | fem. | árvore que ligava as florestas | — | — |
 | Silence Street* | Rua do Silêncio | fem. | Caos de pequeno porte na Terra | — | — |
@@ -362,6 +375,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Chaos Storm* | Tempestade do Caos | fem. |  | — | — |
 | Chaos Zero Project* | Projeto Caos Zero | masc. |  | — | — |
 | Chimeranite | (manter) | masc. | mineral dos experimentos da Kaguya Pharmaceutical; nome próprio, como na maior parte do PT | — | Quimeranita |
+| Clockwork of Time* | Mecanismo do Tempo | masc. | recurso gasto ao usar a Oração (Prayer) na Cidade Ark | — | — |
 | Combatant | Combatente |  | confirmado no teste C | — | — |
 | Contamination Zone* | Zona de Contaminação | fem. | área tomada pela contaminação | — | — |
 | Counseling | Aconselhamento | masc. | sessões com os Combatentes | — | — |
@@ -400,6 +414,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Primordial Discord | Discórdia Primordial | fem. | origem da Discórdia, na Bíblia da Ordem do Caos | — | — |
 | Prism Module | Módulo Prisma | masc. |  | — | — |
 | Protos | (manter) |  | arma contra o Caos criada pelo Império; o protagonista é um Protos; invariável ("um Protos", "uma Protos") | — | — |
+| Psychotherapy* | Psicoterapia | fem. | tratamento do trauma no Centro Epione | — | — |
 | Pure White Fragment* | Fragmento Branco Puro | masc. | recurso da temporada 1 | — | — |
 | Radiant Life* | Vida Radiante | fem. | recurso da temporada 2 | — | — |
 | Rare Species | Espécie Rara | fem. |  | — | — |
@@ -480,6 +495,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Ego Point* | Ponto de Ego | masc. | sigla EP = PE | — | — |
 | Elite* | (manter) | fem. |  | — | — |
 | Evasion* | Esquiva | fem. |  | — | — |
+| Event Horizon* | Horizonte de Eventos | masc. | efeito de combatente | — | — |
 | Exhaust | Exaurir |  | palavra-chave de carta | — | — |
 | Exhaust Pile | Pilha de Exaustão | fem. |  | — | — |
 | Extra Attack | Ataque Extra | masc. |  | — | — |
@@ -515,6 +531,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Retain | Reter |  | palavra-chave de carta | — | — |
 | Safeguard | Salvaguarda | fem. | efeito do chefe no ranking do Desastre; nas histórias, "safeguard" comum é "proteção"; aprovado na v0.9 | — | — |
 | Scorched* | Chamuscado | masc. |  | — | — |
+| Shape Enhancement* | Aprimoramento de Forma | masc. | efeito de combatente | — | — |
 | Shield | Escudo | masc. |  | — | — |
 | Shock | Choque | masc. |  | — | — |
 | Stealth | Furtividade | fem. |  | — | — |
@@ -597,6 +614,11 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
+| Administrative Index* | Índice Administrativo | masc. | índice da Cidade Ark | — | — |
+| Communication Pass* | Passe de Comunicação | masc. | nome atual do passe das excursões | — | — |
+| Public Order Index* | Índice de Ordem Pública | masc. | índice da Cidade Ark | — | — |
+| Tour Pass* | Tíquete de excursão | masc. | gasto para sair em excursão com um agente | — | — |
+| Tourism Index* | Índice de Turismo | masc. | índice da Cidade Ark | — | — |
 | Unigram | (manter) |  | app de mensagens | — | — |
 | Weekly Progress* | Progresso Semanal | masc. |  | — | — |
 <!-- glossario:fim -->

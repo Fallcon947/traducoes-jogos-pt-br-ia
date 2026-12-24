@@ -4307,5 +4307,203 @@
   "notas": "apelido de Hilde",
   "variantes": [],
   "status": "proposta"
+ },
+ {
+  "termo": "Clockwork of Time",
+  "traducao": "Mecanismo do Tempo",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "recurso gasto ao usar a Oração (Prayer) na Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Tour Pass",
+  "traducao": "Tíquete de excursão",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "gasto para sair em excursão com um agente",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Communication Pass",
+  "traducao": "Passe de Comunicação",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "nome atual do passe das excursões",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Administrative Index",
+  "traducao": "Índice Administrativo",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "índice da Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Public Order Index",
+  "traducao": "Índice de Ordem Pública",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "índice da Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Tourism Index",
+  "traducao": "Índice de Turismo",
+  "categoria": "interface",
+  "genero": "m",
+  "notas": "índice da Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Psychotherapy",
+  "traducao": "Psicoterapia",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "tratamento do trauma no Centro Epione",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Central City",
+  "traducao": "Cidade Central",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, na Avenida Principal",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Ark Service Network",
+  "traducao": "Rede de Serviços da Ark",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, na Avenida Principal",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Mecha Tower",
+  "traducao": "Torre Mecha",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "prédio da Cidade Ark",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Financial Plaza",
+  "traducao": "Praça Financeira",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, no Distrito Administrativo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Mega Stadium",
+  "traducao": "Mega Estádio",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, no Distrito Administrativo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Heritage Museum",
+  "traducao": "Museu do Patrimônio",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, no Distrito Administrativo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Chaos Lab",
+  "traducao": "Laboratório do Caos",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, na Academia",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Level Up Hub",
+  "traducao": "Centro Level Up",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, na Academia",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Academy House",
+  "traducao": "Moradias da Academia",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, na Academia; plural em português",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Ecology Architect",
+  "traducao": "Arquitetura Ecológica",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, no Resort",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Paradise Resort",
+  "traducao": "Resort Paraíso",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, no Resort",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Adventure Starport",
+  "traducao": "Porto Estelar da Aventura",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "área de excursão, no Resort",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Omatsuri Town",
+  "traducao": "Vila Omatsuri",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de excursão, no Resort",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Event Horizon",
+  "traducao": "Horizonte de Eventos",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito de combatente",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shape Enhancement",
+  "traducao": "Aprimoramento de Forma",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito de combatente",
+  "variantes": [],
+  "status": "proposta"
  }
 ]
