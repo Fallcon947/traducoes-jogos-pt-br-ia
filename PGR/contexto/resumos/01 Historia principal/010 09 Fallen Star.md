@@ -33,3 +33,4 @@ Arquivo: `textos/historia/01 Historia principal/010 09 Fallen Star.json` · cena
 - Fenrir, Prism (traduzido como "Prisma"), Hetero-Core, Punishing Heteromer: conferir coerência entre falas.
 - Opção "I'm ready" do Comandante corrigida para forma neutra ("Tudo pronto.").
 - "Mr. Watanabe" = "Sr. Watanabe"; WGAA fica em inglês.
+- Falas de batalha: "Hawkeye" (sistema de Wanshi) = "Olho de Falcão", não "Gavião Arqueiro"; Jetavie e a Imagem do Desejo são femininas.

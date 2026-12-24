@@ -123,7 +123,6 @@ Revisar capítulo por capítulo, na ordem da história, para ter o contexto cont
   - notas de tradução.
 
   Leia os resumos dos capítulos anteriores antes de começar um bloco.
-- ⬜ Falas de batalha de três capítulos cujas cenas já foram revisadas: 09 Fallen Star (103), 10 Eternal Engine (152) e 11 Nona Ouroboros (39), marcados `[~]`. São traduções antigas, com espaços dentro das marcas e frases palavra por palavra. **[médio]**
 - ⬜ Falas de batalha sem capítulo (cerca de 4,6 mil, `revisar.py batalha-sem-capitulo`): testes do editor, minijogos, tutoriais e modos; revisar por tabela depois dos capítulos. **[alto]**
 - ⬜ Revisar as 3.275 correções de agentes em `contexto/por_linha_parcial/` (a–f) e importá-las com `lotes.py importar-por-linha`. **[alto]**
 - ⬜ Cenas novas da 7.0.0, fora das tabelas abaixo: o capítulo 45 (Let There Be Tomorrow), o evento The Sword Within e 7 cenas de `historia/Sem capitulo/`. A varredura atual é anterior a elas: rode `varredura.py` antes de começar.
