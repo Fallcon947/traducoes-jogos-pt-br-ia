@@ -18,15 +18,15 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-23 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**73,0% traduzido**: 133.245 de 182.472 textos (49.227 pendentes). Arquivos: 250 de 272 completos; faltam 22 (22 🔄 parciais e 0 ⬜ não iniciados).
+**73,0% traduzido**: 133.246 de 182.473 textos (49.227 pendentes). Arquivos: 250 de 272 completos; faltam 22 (22 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 16.792 / 16.792 | 0 | 36 / 0 / 0 | 0 |
 | historia | 100,0% | 79.865 / 79.865 | 0 | 29 / 0 / 0 | 0 |
-| interface | 100,0% | 13.040 / 13.040 | 0 | 96 / 0 / 0 | 0 |
+| interface | 100,0% | 13.041 / 13.041 | 0 | 96 / 0 / 0 | 0 |
 | tabelas | 32,4% | 23.548 / 72.775 | 49.227 | 89 / 22 / 0 | 22 |
 <!-- estado:fim -->
 
@@ -150,7 +150,7 @@ base para a memória (os mesmos rótulos se repetem em tabelas e cenas).
 
 ## 6. Demais textos de interface (`interface/` fora de `ui_*`) — ✅ concluída
 
-<!-- etapa: interface/ !interface/ui_ -->**Progresso:** ✅ 100% (9.070 textos em 48 arquivo(s)).<!-- /etapa -->
+<!-- etapa: interface/ !interface/ui_ -->**Progresso:** ✅ 100% (9.071 textos em 48 arquivo(s)).<!-- /etapa -->
 
 8.906 textos, ~104 mil palavras: popups, toasts, erros, tutoriais rápidos, títulos, SNS, Unigram (mensagens),
 aconselhamento, cidade.
@@ -262,7 +262,7 @@ arquivo.
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-23; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-24; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 

@@ -2692,7 +2692,7 @@
   "card@desc@c_1005_uni2": ["#result_coeff_ev_0# Damage to all enemies, #result_ev_1# $Passion Weakness$", null],
   "card@desc@c_1005_uni2_rsp2": ["#result_coeff_ev_0# Damage to all enemies<br>[fc]^TRIGGER_EGO_SEQ^ #result_ev_1# $Mark$ to all enemies[/]", null],
   "card@desc@c_1005_uni2_rsp3": ["#result_damage_0# Damage to all enemies<br>[fc]+#ecdv0_0#% base Damage Amount for each[/] <color_ego_love_light>Passion</color_ego_love_light> [fc]Attack Card $activate$d this turn[/]", null],
-  "card@desc@c_1005_uni2_rsp4": ["For <cc>1*</> turn, on $Weakness Attack$, <cc>100</>% $Coordinated Attack$ to the target", null],
+  "card@desc@c_1005_uni2_rsp4": ["For <cc>1*</> turn, on $Weakness Attack$, <cc>100</>% $Coordinated Attack$ to the target", "Por <cc>1*</> turno, ao realizar um $Weakness Attack$, $Coordinated Attack$ de <cc>100</>% no alvo"],
   "card@desc@c_1005_uni2_rsp5": ["When a <color_ego_love_light>Passion</color_ego_love_light> [fc]Attack Card is $activate$d, #cs_ev_0_0#% $Coordinated Attack$ to the target[/]", null],
   "card@desc@c_1005_uni3": ["#result_coeff_ev_0# $Shield$<br>#result_ev_1# $Tenacity Damage$", null],
   "card@desc@c_1005_uni3_rsp2": ["#result_coeff_ev_0# Damage<br>Increase $Tenacity Damage$ of this card by #result_ev_1#%", null],
