@@ -21,7 +21,7 @@
     "34": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["Of course. 【kuroname】 will make the arrangements.", "Claro. 【kuroname】 farão os arranjos."]},
     "35": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["Huh? So 【kuroname】 is in charge? Well, I guess I'll trust you for now.", "Huh? Então 【kuroname】 está no comando? Bem, acho que vou confiar em você por enquanto."]},
     "36": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["I gotta warn you... though what you'll see in the database belongs to Babylonia, you can also find secrets of the Kowloong Chamber of Commerce. So watch what you're watching!", "Tenho que te avisar... Embora o que você verá no banco de dados pertença a Babylonia, você também pode encontrar segredos da Câmara de Comércio Kowloong. Então, cuidado com o que está assistindo!"]},
-    "37": {"_quem": "", "_tipo": "301", "Params[2]": ["As Pulao gets more and more animated, her little fists dancing in the air, Hassen wisely speaks up to cut her off.", "À medida que Pulao ficam cada vez mais animadas, seus pequenos punhos dançando no ar, Hassen fala sabiamente para cortá-la."]},
+    "37": {"_quem": "", "_tipo": "301", "Params[2]": ["As Pulao gets more and more animated, her little fists dancing in the air, Hassen wisely speaks up to cut her off.", "À medida que Pulao fica cada vez mais animadas, seus pequenos punhos dançando no ar, Hassen fala sabiamente para cortá-la."]},
     "38": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["To conclude, please work together and perform your duties to the best of your ability.", "Para concluir, por favor, trabalhem juntos e cumpram seus deveres o melhor que puderem."]},
     "39": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["Because of the sensitive nature of this operation, as well as the complicated status of the Corrupted, I've arranged for Bianca to provide overwatch.", "Devido à natureza sensível desta operação, bem como ao estado complicado dos Corrompidos, eu providenciei Bianca para fornecer vigilância."]},
     "43": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["I've got you covered.", "Eu cuido de você."]},
@@ -74,7 +74,7 @@
     "63": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Commandant, I don't recommend playing along to her antics...", "Comandante, não recomendo que ela brinque com suas palhaçadas..."]},
     "64": {"_tipo": "302", "Params[1]": ["What's the harm.", "Qual é o mal?"], "Params[3]": ["We'll need her help in the future.", "Precisaremos da ajuda dela no futuro."]},
     "65": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["...Now that I think about it, you may be right.", "Agora que penso nisso, você pode estar certo."]},
-    "67": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee begins to clap for Pulao as well, and everyone joins in one by one.", "Lee começam a aplaudir Pulao também, e todos se juntam um a um."]},
+    "67": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee begins to clap for Pulao as well, and everyone joins in one by one.", "Lee começa a aplaudir Pulao também, e todos se juntam um a um."]},
     "70": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["W-what are you doing?", "O que está fazendo?"]}
   },
   "assets/temp/bytes/client/movie/movies/moviebj00208ba.tab.bytes": {
@@ -125,7 +125,7 @@
     "46": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["I'm here.", "Estou aqui."]},
     "47": {"_tipo": "302", "Params[1]": ["Follow Pulao and scout the path ahead.", "Siga Pulao e olhe o caminho à frente."]},
     "49": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Yes.", "Sim."]},
-    "51": {"_quem": "", "_tipo": "301", "Params[2]": ["Before Liv can even move, Pulao's indistinct but unmistakable voice comes drifting over from somewhere ahead.", "Antes que Liv possam se mover, Pulao é uma voz indistinta mas inconfundível vem à deriva de algum lugar à frente."]},
+    "51": {"_quem": "", "_tipo": "301", "Params[2]": ["Before Liv can even move, Pulao's indistinct but unmistakable voice comes drifting over from somewhere ahead.", "Antes que Liv possa se mover, Pulao é uma voz indistinta mas inconfundível vem à deriva de algum lugar à frente."]},
     "53": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["...Listen, all you have to do is refrain from showing any aggression... and just walk on through!", "...Ouça, tudo que você tem que fazer é evitar mostrar qualquer agressão... E apenas passe!"]}
   },
   "assets/temp/bytes/client/movie/movies/moviebj00209ba.tab.bytes": {
@@ -163,7 +163,7 @@
     "25": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["Sorry... I do not want to go against you all.", "Desculpe... Não quero ir contra todos vocês."]},
     "26": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["This is a backup data point designated by the boss. If I acquire the data, perhaps—", "Este é um ponto de dados de backup designado pelo chefe. Se eu adquirir os dados, talvez..."]},
     "27": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["That's no reason to hold 【kuroname】 hostage!", "Isso não é razão para manter 【kuroname】 reféns!"]},
-    "28": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["Once my pals on the Nighter get the data, we'll give you back your Commandant. You can take everything else that's left, if you want.", "Assim que meus amigos no Nighter pegarem os dados, devolveremos seus Comandante. Pode pegar tudo o que sobrou, se quiser."]},
+    "28": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["Once my pals on the Nighter get the data, we'll give you back your Commandant. You can take everything else that's left, if you want.", "Assim que meus amigos no Nighter pegarem os dados, devolveremos seu Comandante. Pode pegar tudo o que sobrou, se quiser."]},
     "29": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["We may not need much, but we do need our boss back.", "Podemos não precisar de muito, mas precisamos do nosso chefe de volta."]},
     "30": {"_tipo": "302", "Params[1]": ["There's no need for this, Pulao.", "Não há necessidade disso, Pulao."]},
     "31": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["【kuroname】... All that has happened was quite the coincidence, so I can't bring myself to trust you. If you're here for the boss' data... I have no choice but to go against you.", "【kuroname】... Tudo o que aconteceu foi uma coincidência, então não posso confiar em você. Se veio pelos dados do chefe... Não tenho escolha a não ser ir contra você."]},
@@ -196,7 +196,7 @@
     "84": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["After all, trust is not something that's built on words.", "Afinal, confiança não é algo que se baseia em palavras."]},
     "86": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["...Fine! In that case, I'll join your search for the guys who took the data... for the greater good!", "... Bem! Nesse caso, vou me juntar à sua busca pelos caras que pegaram os dados... para o bem maior!"]},
     "87": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["I did something bad, I'll admit. Sorry!", "Eu fiz algo ruim, eu admito. Desculpe!"]},
-    "88": {"_quem": "", "_tipo": "301", "Params[2]": ["Pulao twirls around and sets off towards the mechanoids from the performance troupe, here to pick her up.", "Pulao giram e partem em direção aos mecanoides da trupe de performance, aqui para pegá-la."]},
+    "88": {"_quem": "", "_tipo": "301", "Params[2]": ["Pulao twirls around and sets off towards the mechanoids from the performance troupe, here to pick her up.", "Pulao gira e parte em direção aos mecanoides da trupe de performance, aqui para pegá-la."]},
     "91": {"_tipo": "302", "Params[1]": ["Hey, about this \"collar\".", "Ei, sobre esse \"colar\"."]},
     "92": {"_quem": "Pulao", "_tipo": "301", "Params[2]": ["Oh, that? It doesn't! Actually! Work!", "Isso? Não faz! Na verdade! Trabalho!"]}
   }

@@ -1062,7 +1062,7 @@
     "52": {"_quem": "", "_tipo": "301", "Params[2]": ["Regaining consciousness from a brief daze, he saw the kid picking up stones and hurling them forcefully behind him.", "Recuperando a consciência de um breve torpor, ele viu o garoto pegando pedras e jogando-as com força atrás de si."]},
     "59": {"_quem": "", "_tipo": "301", "Params[2]": ["They're not the souls of the dead—but a few broken Corrupted.", "Eles não são as almas dos mortos, mas alguns Corrompidos quebrados."]},
     "62": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Run...", "Executar...\nOs lábios de"]},
-    "63": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe's lips moved, producing a faint sound, while the sound of blood rushing through his veins echoed in his ears.", "Watanabe se moveram, produzindo um som fraco, enquanto o som do sangue correndo em suas veias ecoava em seus ouvidos."]},
+    "63": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe's lips moved, producing a faint sound, while the sound of blood rushing through his veins echoed in his ears.", "Watanabe se moveu, produzindo um som fraco, enquanto o som do sangue correndo em suas veias ecoava em seus ouvidos."]},
     "64": {"_quem": "", "_tipo": "301", "Params[2]": ["Life gradually left him, returning to the black soil.", "A vida o deixou aos poucos, voltando à terra negra."]},
     "66": {"_quem": "??", "_tipo": "301", "Params[2]": ["Go away, go away!", "Vá embora, vá embora!"]},
     "67": {"_quem": "", "_tipo": "301", "Params[2]": ["The child's anger was tinged with fear and trembling.", "A raiva da criança estava tingida de medo e tremor."]},
@@ -1073,7 +1073,7 @@
     "77": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Someone, please...", "Alguém, por favor..."]},
     "78": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Save him...", "Salve-o...\nOs olhos de"]},
     "84": {"_quem": "???", "_tipo": "301", "Params[2]": ["Get down!", "Abaixe-se!"]},
-    "89": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe's eyes closed before gunfire drowned that voice he couldn't be more familiar with.", "Watanabe se fecharam antes que o tiroteio abafasse aquela voz com a qual ele não poderia estar mais familiarizado."]}
+    "89": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe's eyes closed before gunfire drowned that voice he couldn't be more familiar with.", "Watanabe se fechou antes que o tiroteio abafasse aquela voz com a qual ele não poderia estar mais familiarizado."]}
   },
   "assets/temp/bytes/client/movie/movies/moviezx04107ba.tab.bytes": {
     "_nome": "The Great Transfer",
@@ -1655,7 +1655,7 @@
     "19": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["Hmm... Let me see the agenda for this quick meeting.", "Hmm... Deixe-me ver a agenda desta reunião rápida."]},
     "21": {"_quem": "Celica", "_tipo": "301", "Params[2]": ["Aside from some routine reports...", "Além de alguns relatórios de rotina..."]},
     "22": {"_quem": "", "_tipo": "301", "Params[2]": ["Celica opens the tablet and highlights two items.", "Celica abre o tablet e destaca dois itens."]},
-    "23": {"_quem": "Celica", "_tipo": "301", "Params[2]": ["The two main focuses are whether to expand the search and rescue range for the Gray Raven Commandant and... the border conflict with the Forsaken.", "Os dois focos principais são expandir o alcance de busca e resgate para os Comandante da Gray Raven e... o conflito fronteiriço com os Abandonados."]},
+    "23": {"_quem": "Celica", "_tipo": "301", "Params[2]": ["The two main focuses are whether to expand the search and rescue range for the Gray Raven Commandant and... the border conflict with the Forsaken.", "Os dois focos principais são expandir o alcance de busca e resgate para o Comandante da Gray Raven e... o conflito fronteiriço com os Abandonados."]},
     "24": {"_quem": "Celica", "_tipo": "301", "Params[2]": ["These two can be merged as one, as the area controlled by the Forsaken is now a blind spot for our search and rescue.", "Esses dois podem ser fundidos como um só, já que a área controlada pelos Abandonados é agora um ponto cego para nossa busca e resgate."]},
     "26": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["Alright, let's go.", "Tudo bem, vamos lá."]},
     "27": {"_quem": "", "_tipo": "301", "Params[2]": ["The Clean Zone is a breather for humanity, but crises always arrive without notice.", "A Zona Limpa é um respiro para a humanidade, mas as crises sempre chegam sem aviso prévio."]},
@@ -3569,7 +3569,7 @@
     "98": {"_quem": "Max", "_tipo": "301", "Params[2]": ["The situation changed last week. After securing another area, Ballard suddenly announced your death and called on all Forsaken to liberate the conservation area.", "A situação mudou na semana passada. Depois de garantir outra área, Ballard anunciou repentinamente sua morte e convocou todos os Abandonados para libertar a área de conservação."]},
     "99": {"_quem": "Max", "_tipo": "301", "Params[2]": ["Many were incited, though some opposed.", "Muitos foram incitados, embora alguns se opuseram."]},
     "100": {"_quem": "Max", "_tipo": "301", "Params[2]": ["Those who opposed were summoned to Ballard's new headquarters, and they haven't been heard from since.", "Aqueles que se opuseram foram convocados à nova sede de Ballard e não houve notícias deles desde então."]},
-    "101": {"_quem": "Max", "_tipo": "301", "Params[2]": ["Both the Forsaken and Babylonia are now amassing troops at the border. No one knows who will fire the first shot.", "Tanto os Abandonados quanto os Babylonia estão agora reunindo tropas na fronteira. Ninguém sabe quem dará o primeiro tiro."]},
+    "101": {"_quem": "Max", "_tipo": "301", "Params[2]": ["Both the Forsaken and Babylonia are now amassing troops at the border. No one knows who will fire the first shot.", "Tanto os Abandonados quanto Babylonia estão agora reunindo tropas na fronteira. Ninguém sabe quem dará o primeiro tiro."]},
     "102": {"_quem": "Max", "_tipo": "301", "Params[2]": ["I'm just an outsider. That's all I know.", "Sou apenas um estranho. Isso é tudo que sei."]},
     "103": {"_quem": "Max", "_tipo": "301", "Params[2]": ["I assume you'll be discussing what your next steps should be, right?", "Presumo que você discutirá quais devem ser seus próximos passos, certo?"]},
     "106": {"_quem": "", "_tipo": "301", "Params[2]": ["Max stands up and walks toward the door.", "Max se levanta e caminha em direção à porta."]},
@@ -3768,7 +3768,7 @@
     "157": {"_quem": "", "_tipo": "301", "Params[2]": ["And just like that, you finally have a place to stay after months of hardship.", "E assim, finalmente tem um lugar para ficar depois de meses de dificuldades."]},
     "158": {"_quem": "", "_tipo": "301", "Params[2]": ["The long process of awakening comes afterward. During this time, you piece together the truth bit by bit from Zong's accounts and the information gathered from the outside world.", "O longo processo de despertar vem depois. Durante esse tempo, você junta a verdade pouco a pouco das contas de Zong e as informações recolhidas do mundo exterior."]},
     "161": {"_quem": "Zong", "_tipo": "301", "Params[2]": ["Let's get going too, Commandant.", "Vamos indo também, Comandante."]},
-    "162": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe has driven away, heading to his battlefield.", "Watanabe foram embora, indo para seu campo de batalha."]},
+    "162": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe has driven away, heading to his battlefield.", "Watanabe foi embora, indo para seu campo de batalha."]},
     "163": {"_tipo": "302", "Params[1]": ["Yeah.", "Sim."]},
     "164": {"_quem": "", "_tipo": "301", "Params[2]": ["And so you must fulfill your part of the deal too.", "E então você deve cumprir sua parte do acordo também."]}
   },
@@ -4196,7 +4196,7 @@
     "207": {"_quem": "Kurono-San", "_tipo": "301", "Params[2]": ["In contrast, Forsaken's armed forces can be fully utilized in the Clean Zone when they don't have to worry about the Punishing Virus.", "Em contraste, as forças armadas de Abandonados podem ser totalmente utilizadas na Zona Limpa quando não precisam se preocupar com o Vírus Punishing."]},
     "208": {"_quem": "Kurono-San", "_tipo": "301", "Params[2]": ["Do you want all your soldiers to die in vain?", "Você quer que todos os seus soldados morram em vão?"]},
     "210": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["...Our conflict with the Forsaken hasn't reached that point yet.", "...Nosso conflito com os Abandonados ainda não chegou a esse ponto."]},
-    "212": {"_quem": "Kurono-San", "_tipo": "301", "Params[2]": ["Are you waiting for those half-truths to slowly erode all of Babylonia before you can make up your mind?", "Você está esperando que essas meias verdades corroam lentamente todos os Babylonia antes que você possa se decidir?"]},
+    "212": {"_quem": "Kurono-San", "_tipo": "301", "Params[2]": ["Are you waiting for those half-truths to slowly erode all of Babylonia before you can make up your mind?", "Você está esperando que essas meias verdades corroam lentamente toda Babylonia antes que você possa se decidir?"]},
     "213": {"_quem": "Kurono-San", "_tipo": "301", "Params[2]": ["We both know Ballard will start a war. It's only a matter of time.", "Nós dois sabemos que Ballard iniciará uma guerra. É apenas uma questão de tempo."]},
     "214": {"_quem": "Kurono-San", "_tipo": "301", "Params[2]": ["The longer we wait, the more advantageous it is for him.", "Quanto mais esperarmos, mais vantajoso será para ele."]},
     "215": {"_quem": "Kurono-San", "_tipo": "301", "Params[2]": ["Therefore, using the Longinus Arsenal is the cost-effective option for us.", "Portanto, usar o Longinus Arsenal é a opção econômica para nós."]},

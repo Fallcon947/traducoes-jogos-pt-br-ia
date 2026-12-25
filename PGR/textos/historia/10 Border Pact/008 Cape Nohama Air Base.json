@@ -22,7 +22,7 @@
     "30": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Who goes there!", "Quem vai lá?"]},
     "32": {"_quem": "???", "_tipo": "301", "Params[2]": ["【kuroname】's instincts were right.", "Os instintos de 【kuroname】 estavam certos."]},
     "34": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["The rest of you, on the other hand... Can't believe you let an unidentified Attacker Construct come within 15 meters around your commandant.", "O resto de vocês, por outro lado... Não acredito que deixou um atacante não identificado Constructo chegar a 15 metros em torno do seu comandante."]},
-    "35": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["If I were a long-range Attacker, Babylonia would have lost an excellent commandant today.", "Se eu fosse um atacante de longo alcance, Babylonia teriam perdido um excelente comandante hoje."]},
+    "35": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["If I were a long-range Attacker, Babylonia would have lost an excellent commandant today.", "Se eu fosse um atacante de longo alcance, Babylonia teria perdido um excelente comandante hoje."]},
     "38": {"_tipo": "302", "Params[1]": ["Don't you think that's crossing the line?", "Não acha que isso está passando dos limites?"], "Params[3]": ["I trust Lucia.", "Eu confio em Lucia."]},
     "40": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Do you mean using my experience in guerilla warfare against Liv is unfair?", "Quer dizer que usar minha experiência em guerrilha contra Liv é injusto?"]},
     "41": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["She's not a rookie anymore. Underestimating the enemy is a bad habit to have.", "Ela não é mais uma novata. Subestimar o inimigo é um mau hábito."]},
@@ -34,7 +34,7 @@
     "48": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["I see I guessed right...", "Vejo que adivinhou bem..."]},
     "49": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Reasons that politicians don't talk about... and I don't care about...", "Razões das quais os políticos não falam... E eu não me importo com..."]},
     "50": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Back to the point, Commandant. Since our goals align, are you interested in working together?", "De volta ao ponto, Comandante. Já que nossos objetivos se alinham, estão interessados em trabalhar juntos?"]},
-    "51": {"_tipo": "302", "Params[1]": ["Gray Raven can complete the mission on our own.", "Gray Raven podem completar a missão sozinhos."], "Params[3]": ["What's your angle?", "Qual é o seu ponto de vista?"]},
+    "51": {"_tipo": "302", "Params[1]": ["Gray Raven can complete the mission on our own.", "Gray Raven pode completar a missão sozinha."], "Params[3]": ["What's your angle?", "Qual é o seu ponto de vista?"]},
     "52": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["I don't doubt it at all.", "Não duvido nada."]},
     "53": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["I understand that you may have doubts. But don't worry, I have no interest in tangling with Babylonia.", "Entendo que você possa ter dúvidas. Mas não se preocupe, não tenho interesse em me misturar com Babylonia."]},
     "54": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Judging by your formation, you're here for recon? Reclamation?", "A julgar pela sua formação, está aqui para reconhecimento? Recuperação?"]},
@@ -43,7 +43,7 @@
     "57": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["It will at least save you some trouble.", "Pelo menos, vai poupar-lhe algum trabalho."]},
     "58": {"_tipo": "302", "Params[1]": ["On what condition?", "Com que condição?"]},
     "59": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["The airforce HQ you have your eyes on is also the site of the only functioning marine radar station in the area.", "O QG da Força Aérea que você está de olho também é o local da única estação de radar marinho na área."]},
-    "60": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["What we want is temporary control of the radar station. Babylonia should find this reasonable.", "O que queremos é controle temporário da estação de radar. Babylonia devem achar isso razoável."]},
+    "60": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["What we want is temporary control of the radar station. Babylonia should find this reasonable.", "O que queremos é controle temporário da estação de radar. Babylonia deve achar isso razoável."]},
     "61": {"_tipo": "302", "Params[1]": ["Why is that?", "Por que isso?"]},
     "62": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["That's got nothing to do with Babylonia, right?", "Isso não tem nada a ver com Babylonia, certo?"]},
     "63": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Of course, when I said \"saving unnecessary trouble\", I was referring to more than intelligence-related affairs.", "Claro, quando eu disse \"economizando problemas desnecessários\", eu estava me referindo a mais do que assuntos relacionados à inteligência."]},
@@ -99,7 +99,7 @@
     "38": {"_quem": "", "_tipo": "301", "Params[2]": ["A tall, slim youth comes stumbling over, interrupting the conversation, heavy snow boots squeaking as he goes.", "Um jovem alto e magro vem tropeçando, interrompendo a conversa, botas de neve pesadas rangendo enquanto ele vai."]},
     "40": {"_quem": "???", "_tipo": "301", "Params[2]": ["Don't talk to this rascal!", "Não fale com esse patife!"]},
     "42": {"_quem": "", "_tipo": "301", "Params[2]": ["Panting, the youth stops in front of the group. He pushes his goggles up, revealing a scowling face. He lifts his rifle and points it at the strange man.", "Ofegante, a juventude pára na frente do grupo. Ele empurra os óculos para cima, revelando uma cara descaradamente. Ele levanta o rifle e aponta para o estranho."]},
-    "43": {"_quem": "", "_tipo": "301", "Params[2]": ["The man's face changes. Before he can retreat, Lucia stops him in his path.", "O rosto do homem muda. Antes que ele possa recuar, Lucia o param em seu caminho."]},
+    "43": {"_quem": "", "_tipo": "301", "Params[2]": ["The man's face changes. Before he can retreat, Lucia stops him in his path.", "O rosto do homem muda. Antes que ele possa recuar, Lucia o para em seu caminho."]},
     "44": {"_tipo": "302", "Params[1]": ["What's going on?", "O que está acontecendo?"]},
     "46": {"_quem": "???", "_tipo": "301", "Params[2]": ["This old menace is a fraud!", "Esta velha ameaça é uma fraude!"]},
     "48": {"_quem": "Clark", "_tipo": "301", "Params[2]": ["Yamamoto!", "Yamamoto!"]},
@@ -342,6 +342,6 @@
     "26": {"_quem": "Clark", "_tipo": "301", "Params[2]": ["We'll take care of that guy—Captain Morse, I mean.", "Cuidaremos daquele cara, o Capitão Morse, quero dizer."]},
     "27": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["...Yeah, I know.", "Sim, eu sei."]},
     "28": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["He chose to trust... and I can't betray this trust.", "Ele escolheu confiar... E não posso trair essa confiança."]},
-    "30": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe didn't really say it, but you know that half of his words are meant for you.", "Watanabe não disseram isso, mas sabe que metade das palavras dele são para você."]}
+    "30": {"_quem": "", "_tipo": "301", "Params[2]": ["Watanabe didn't really say it, but you know that half of his words are meant for you.", "Watanabe não disse isso, mas sabe que metade das palavras dele são para você."]}
   }
 }

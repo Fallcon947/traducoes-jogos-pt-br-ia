@@ -78,7 +78,7 @@
     "_nome": "Anti-Direct Hit Partition",
     "4": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["The path is clear now!", "O caminho está livre agora!"]},
     "7": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Get inside!", "Entre!"]},
-    "8": {"_quem": "", "_tipo": "301", "Params[2]": ["Once you all make it into the stairwell, Watanabe secures the airlock.", "Assim que chegarem à escada, Watanabe protegem a câmara de ar."]},
+    "8": {"_quem": "", "_tipo": "301", "Params[2]": ["Once you all make it into the stairwell, Watanabe secures the airlock.", "Assim que chegarem à escada, Watanabe protege a câmara de ar."]},
     "9": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["This should keep them busy for a while.", "Isso deve mantê-los ocupados por um tempo."]},
     "10": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Let's go. The elevator might not work, but surely the stairs will be fine.", "Vamos. O elevador pode não funcionar, mas as escadas vão ficar bem."]},
     "13": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Commandant, d'you think we'll find the \"King\" down there?", "Comandante, você acha que vamos encontrar o \"Rei\" lá embaixo?"]},

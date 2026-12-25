@@ -67,7 +67,7 @@
     "97": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Speaking of which... How's the \"war\" going?", "Falando nisso... Como está indo a guerra?"]},
     "99": {"_quem": "Mark the Great", "_tipo": "301", "Params[2]": ["The war? We Multidimensional Mechanical Cubists are winning, obviously.", "A guerra? Nós, Cubistas Mecânicos Multidimensionais, estamos ganhando, obviamente."]},
     "101": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Is that so? Let's focus on the Multidimensional Mechanical Cubists, then.", "É mesmo? Vamos nos concentrar nos Cubistas Mecânicos Multidimensionais, então."]},
-    "103": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee looks to you for confirmation before turning around and heading for the control panel of the platform lift.", "Lee procuram confirmação antes de virar e dirigir-se para o painel de controle do elevador da plataforma."]},
+    "103": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee looks to you for confirmation before turning around and heading for the control panel of the platform lift.", "Lee procura confirmação antes de virar e dirigir-se para o painel de controle do elevador da plataforma."]},
     "105": {"_quem": "Mark the Great", "_tipo": "301", "Params[2]": ["You said you'd be fair! Don't you just target us Multidimensional Mechanical Cubists!", "Você disse que seria justo! Não se meta em nós, Cubistas Mecânicos Multidimensionais!"]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd017106ba.tab.bytes": {
@@ -90,7 +90,7 @@
     "35": {"_quem": "Mark the Great", "_tipo": "301", "Params[2]": ["Stop your audio loop at once.", "Pare o áudio imediatamente."]},
     "37": {"_quem": "Awakened Machine", "_tipo": "301", "Params[2]": ["Traitor. Traitor... He-he-he-he-he-he-he-he...", "Traidor. Traidor... Ele-ele-ele-ele-ele-ele-ele..."]},
     "38": {"_quem": "", "_tipo": "301", "Params[2]": ["His head display shows a grinning grimace.", "A exibição da cabeça mostra uma careta sorridente."]},
-    "42": {"_quem": "", "_tipo": "301", "Params[2]": ["Having tallied up the number of mechanoids, Lee walks toward the smallest one, seemingly planning to start with him.", "Tendo contado o número de mecanoides, Lee caminham em direção ao menor, aparentemente planejando começar com ele."]},
+    "42": {"_quem": "", "_tipo": "301", "Params[2]": ["Having tallied up the number of mechanoids, Lee walks toward the smallest one, seemingly planning to start with him.", "Tendo contado o número de mecanoides, Lee caminha em direção ao menor, aparentemente planejando começar com ele."]},
     "44": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Let's chat.", "Vamos conversar."]},
     "45": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Why are you destroying the city's infrastructure?", "Por que está destruindo a infraestrutura da cidade?"]},
     "46": {"_quem": "Awakened Machine", "_tipo": "301", "Params[2]": ["This is just collateral damage.", "Isso é apenas dano colateral."]},
@@ -245,7 +245,7 @@
     "136": {"_tipo": "302", "Params[1]": ["The awakened machines will get more and more distant from us.", "As máquinas despertas ficarão cada vez mais distantes de nós."]},
     "137": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Are you trying to comfort me, Commandant...?", "Está tentando me confortar, Comandante...?"]},
     "138": {"_quem": "", "_tipo": "301", "Params[2]": ["I'm not. If it weren't for your frankness, we wouldn't have known what the awakened machines were thinking.", "Não estou. Se não fosse por sua franqueza, não saberíamos o que as máquinas despertas estavam pensando."]},
-    "139": {"_quem": "", "_tipo": "301", "Params[2]": ["The level of their obsession with art is way beyond what Babylonia imagined.", "O nível de sua obsessão com a arte está muito além do que Babylonia imaginavam."]},
+    "139": {"_quem": "", "_tipo": "301", "Params[2]": ["The level of their obsession with art is way beyond what Babylonia imagined.", "O nível de sua obsessão com a arte está muito além do que Babylonia imaginava."]},
     "143": {"_quem": "Mark the Great", "_tipo": "301", "Params[2]": ["This human is right, Lee.", "Este humano está certo, Lee."]},
     "144": {"_quem": "", "_tipo": "301", "Params[2]": ["Mark has stopped toying around with his arm.", "Mark parou de brincar com o braço."]},
     "145": {"_quem": "Mark the Great", "_tipo": "301", "Params[2]": ["They disagreed with how you painted it...", "Eles discordaram de como você pintou..."]},

@@ -135,7 +135,7 @@
     "74": {"_quem": "Father", "_tipo": "301", "Params[1]": ["Father", "Pai"]},
     "75": {"_quem": "Father", "_tipo": "301", "Params[1]": ["Father", "Pai"], "Params[2]": ["The battle's over. What's a soldier doing here...", "A batalha acabou. O que um soldado está fazendo aqui..."]},
     "76": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Is it a... death notification...?", "É um... Notificação de morte...?"]},
-    "79": {"_quem": "Soldier", "_tipo": "301", "Params[1]": ["Soldier", "Soldado"], "Params[2]": ["No, ma'am. Liv was seriously wounded in battle and was in critical condition... but she is making a stable recovery.", "Não, senhora. Liv foram gravemente feridos em batalha e estavam em estado crítico... Mas ela está se recuperando."]},
+    "79": {"_quem": "Soldier", "_tipo": "301", "Params[1]": ["Soldier", "Soldado"], "Params[2]": ["No, ma'am. Liv was seriously wounded in battle and was in critical condition... but she is making a stable recovery.", "Não, senhora. Liv foi gravemente ferida em batalha e estava em estado crítico... Mas ela está se recuperando."]},
     "81": {"_quem": "Father", "_tipo": "301", "Params[1]": ["Father", "Pai"], "Params[2]": ["Critical condition...", "Condição crítica..."]},
     "82": {"_quem": "", "_tipo": "301", "Params[2]": ["The man says solemnly, rubbing his head.", "O homem diz solenemente, esfregando a cabeça."]},
     "84": {"_quem": "Soldier", "_tipo": "301", "Params[1]": ["Soldier", "Soldado"], "Params[2]": ["In the last battle, Miss Liv has saved over thirty lives on the battlefield by herself—", "Na última batalha, a Srta. Liv salvou mais de trinta vidas no campo de batalha sozinha."]},
@@ -180,6 +180,6 @@
     "6": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Though you may be leaving this house, but you're still our family. Don't disgrace our name.", "Embora você possa estar saindo desta casa, mas você ainda é nossa família. Não desgrace nosso nome."]},
     "7": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Get changed, Liv... At least, you should leave gracefully. You can do it... I'm sure.", "Vá se trocar, Liv... Pelo menos, você deve sair graciosamente. Você consegue... Tenho certeza."]},
     "8": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Yes, Mother.", "Sim, mãe."]},
-    "9": {"_quem": "", "_tipo": "301", "Params[2]": ["Before departing, Liv looks at herself one last time in the mirror...", "Antes de partir, Liv se olham uma última vez no espelho..."]}
+    "9": {"_quem": "", "_tipo": "301", "Params[2]": ["Before departing, Liv looks at herself one last time in the mirror...", "Antes de partir, Liv se olha uma última vez no espelho..."]}
   }
 }

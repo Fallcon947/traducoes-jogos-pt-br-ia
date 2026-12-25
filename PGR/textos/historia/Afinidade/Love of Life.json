@@ -55,7 +55,7 @@
     "182": {"_quem": "", "_tipo": "301", "Params[2]": ["You hand her the binoculars. Rosetta sees the three pursuers arguing among themselves.", "Você passa os binóculos para ela. Rosetta vê os três perseguidores discutindo entre si."]},
     "183": {"_tipo": "302", "Params[1]": ["Well?", "Bem?"]},
     "188": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Standard three-man fire team. The big one—the dopey-looking one—is the only real threat. The other two aren't much. We can take them.", "Equipe de bombeiros padrão de três homens. O grande, o idiota, é a única ameaça real. Os outros dois não são muito. Podemos levá-los."]},
-    "190": {"_quem": "", "_tipo": "301", "Params[2]": ["Rosetta quickly sizes them up—at least the strength they're showing. But something still bothers her.", "Rosetta rapidamente os avaliam, pelo menos a força que estão mostrando. Mas algo ainda a incomoda."]},
+    "190": {"_quem": "", "_tipo": "301", "Params[2]": ["Rosetta quickly sizes them up—at least the strength they're showing. But something still bothers her.", "Rosetta rapidamente os avalia, pelo menos a força que estão mostrando. Mas algo ainda a incomoda."]},
     "192": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Strange...", "Estranho..."]},
     "193": {"_tipo": "302", "Params[1]": ["What's the problem?", "Qual é o problema?"]},
     "195": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["What are they hesitating for? Waiting for backup? They've stopped a few hundred meters out and haven't moved.", "Por que estão hesitando? Esperando por reforços? Eles pararam algumas centenas de metros e não se moveram."]},

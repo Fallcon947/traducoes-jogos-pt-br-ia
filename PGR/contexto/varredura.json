@@ -1050,7 +1050,7 @@
 "col": "Params[2]",
 "quem": "Lucia",
 "en": "Commandant doesn't even need to do anything. I can handle it right now, by myself.",
-"pt": "Comandante não precisam fazer nada. Eu posso lidar com isso agora, sozinho.",
+"pt": "Comandante não precisa fazer nada. Eu posso lidar com isso agora, sozinho.",
 "nota": "sozinho (falante F)"
 },
 {
@@ -1284,7 +1284,7 @@
 "col": "Params[2]",
 "quem": "Nanami",
 "en": "Nanami named it The Big Eater because simulating it alone ate up so much of Nanami's computing power...",
-"pt": "Nanami o nomearam de \"O Grande Devorador\" porque simular sozinho consumiu tanto do poder de computação de Nanami...",
+"pt": "Nanami o nomeou de \"O Grande Devorador\" porque simular sozinho consumiu tanto do poder de computação de Nanami...",
 "nota": "sozinho (falante F)"
 },
 {
@@ -5860,6 +5860,15 @@
 "nota": "estava tão assustada (falante M)"
 },
 {
+"cena": "movierg00321ba",
+"id": 11,
+"col": "Params[2]",
+"quem": "Lee",
+"en": "I agree with Commandant. Liv would not enter such a dangerous place alone.",
+"pt": "Concordo com Comandante. Liv não entraria em um lugar tão perigoso sozinha.",
+"nota": "sozinha (falante M)"
+},
+{
 "cena": "movierg00408ba",
 "id": 41,
 "col": "Params[2]",
@@ -6081,7 +6090,7 @@
 "col": "Params[2]",
 "quem": "Luna",
 "en": "By the way, how's Lucia doing under your wing? Not that I'm overly concerned, but it's worth asking.",
-"pt": "A propósito, como estão os Lucia sob sua asa? Não que eu esteja preocupado demais, mas vale a pena perguntar.",
+"pt": "A propósito, como está a Lucia sob sua asa? Não que eu esteja preocupado demais, mas vale a pena perguntar.",
 "nota": "preocupado (falante F)"
 },
 {
@@ -7219,6 +7228,24 @@
 "nota": "estava bem preparada (falante M)"
 },
 {
+"cena": "moviehd01206ba",
+"id": 16,
+"col": "Params[2]",
+"quem": "Lucia",
+"en": "Lee said there were some spices missing and went to the next street alone.",
+"pt": "Lee disse que faltavam algumas especiarias e foram para a próxima rua sozinho.",
+"nota": "sozinho (falante F)"
+},
+{
+"cena": "moviehd01206ba",
+"id": 59,
+"col": "Params[2]",
+"quem": "Liv",
+"en": "Lee must be tired after all that walking. I'll do it.",
+"pt": "Lee deve estar cansado depois de tanto andar. Eu faço.",
+"nota": "cansado (falante F)"
+},
+{
 "cena": "moviehd01307ba",
 "id": 19,
 "col": "Params[2]",
@@ -7242,7 +7269,7 @@
 "col": "Params[2]",
 "quem": "Celica",
 "en": "I wanted to join as a hero, but Ayla said \"Overlord Celica\" was way too powerful and must not be put in the hero team.",
-"pt": "Eu queria me juntar como herói, mas Ayla disseram que o \"Overlord Celica\" era muito poderoso e não deve ser colocado na equipe de herói.",
+"pt": "Eu queria me juntar como herói, mas Ayla disse que o \"Overlord Celica\" era muito poderoso e não deve ser colocado na equipe de herói.",
 "nota": "era muito poderoso (falante F)"
 },
 {
@@ -7306,6 +7333,15 @@
 "quem": "Liv",
 "en": "I never knew you couldn't stand being alone, Commandant.",
 "pt": "Nunca soube que não suportava ficar sozinho, Comandante.",
+"nota": "sozinho (falante F)"
+},
+{
+"cena": "moviehd01701ba",
+"id": 87,
+"col": "Params[2]",
+"quem": "Ayla",
+"en": "Huh? But I thought the meeting was at... Uhm... Seems like Commandant intends to do it alone, huh... Gotcha.",
+"pt": "Huh? Mas eu pensei que a reunião era em... Uhm... Parece que Comandante pretende fazer isso sozinho, hein... Peguei.",
 "nota": "sozinho (falante F)"
 },
 {
@@ -7451,15 +7487,6 @@
 "en": "I was prepared when I slashed my blade at those who used to be my comrades and savior.",
 "pt": "Eu estava preparado quando cortei minha lâmina naqueles que costumavam ser meus companheiros e salvadores.",
 "nota": "estava preparado (falante F)"
-},
-{
-"cena": "moviehd017304ba",
-"id": 180,
-"col": "Params[2]",
-"quem": "Bianca",
-"en": "I loved flowers and was touched by the wanderer, so I took those lily bulbs that were carefully placed in the sand and placed them in rooms with heating equipment and temperature control.",
-"pt": "Eu adorava flores e era tocado pelo andarilho, então peguei aquelas lâmpadas de lírio que foram cuidadosamente colocadas na areia e as coloquei em salas com equipamentos de aquecimento e controle de temperatura.",
-"nota": "era tocado (falante F)"
 },
 {
 "cena": "moviehd017304ea",
@@ -7782,7 +7809,7 @@
 "col": "Params[2]",
 "quem": "No. 21",
 "en": "No. 21 came to keep you company. I was worried that 【kuroname】 might feel lonely.",
-"pt": "No. 21 vieram fazer-lhe companhia. Estava preocupado que 【kuroname】 se sentissem sós.",
+"pt": "No. 21 veio fazer-lhe companhia. Estava preocupado que 【kuroname】 se sentissem sós.",
 "nota": "Estava preocupado (falante F)"
 },
 {
@@ -10356,7 +10383,7 @@
 "col": "Params[2]",
 "quem": "Leia",
 "en": "Oh come on, I have my reasons, just trust me. Besides, Vanessa did say the budget was generous. Might as well get somewhere nice and not let her kindness go to waste.",
-"pt": "Qual é, tenho minhas razões, confie em mim. Além disso, Vanessa disseram que o orçamento era generoso. Melhor ir a um lugar agradável e não deixar que a bondade dela vá para o lixo.",
+"pt": "Qual é, tenho minhas razões, confie em mim. Além disso, Vanessa disse que o orçamento era generoso. Melhor ir a um lugar agradável e não deixar que a bondade dela vá para o lixo.",
 "nota": "era generoso (falante F)"
 },
 {
@@ -11366,7 +11393,7 @@
 "col": "Params[2]",
 "quem": "",
 "en": "She doesn't want Alpha to leave, but after continuous battles, Alpha is already badly damaged. With the Punishing Virus having mutated to this extent, she cannot use it to repair the frame.",
-"pt": "Ela não quer que Alpha saiam, mas depois de batalhas contínuas, Alpha já está muito danificado. Com o Vírus Punishing mutantes até agora, ela não pode usá-lo para reparar o frame.",
+"pt": "Ela não quer que Alpha saia, mas depois de batalhas contínuas, Alpha já está muito danificado. Com o Vírus Punishing mutantes até agora, ela não pode usá-lo para reparar o frame.",
 "nota": "Alpha já está muito danificado (Alpha F)"
 },
 {
@@ -11870,7 +11897,7 @@
 "col": "Params[2]",
 "quem": "",
 "en": "Vanessa turns her gaze away from a corner of the room. Vera can glance from the corner of her eyes that Vanessa is still obsessed with the ballet shoes they found.",
-"pt": "Vanessa desviam o olhar de um canto do quarto. Vera podem olhar do canto dos olhos dela que Vanessa ainda está obcecado com os sapatos de balé que encontraram.",
+"pt": "Vanessa desvia o olhar de um canto do quarto. Vera pode olhar do canto dos olhos dela que Vanessa ainda está obcecado com os sapatos de balé que encontraram.",
 "nota": "Vanessa ainda está obcecado (Vanessa F)"
 },
 {
@@ -11953,6 +11980,15 @@
 "en": "Ruolin clenches her fists to show support while Trojan's face remains hidden in the shadows.",
 "pt": "Ruolin aperta os punhos para mostrar apoio enquanto o rosto de Trojan permanece escondido nas sombras.",
 "nota": "Trojan permanece escondido (Trojan F)"
+},
+{
+"cena": "moviezx04505ba",
+"id": 27,
+"col": "Params[2]",
+"quem": "",
+"en": "Bridget grows suspicious of the frequent attacks and an increasingly baffling situation.",
+"pt": "Bridget fica desconfiado dos ataques frequentes e de uma situação cada vez mais desconcertante.",
+"nota": "Bridget fica desconfiado (Bridget F)"
 },
 {
 "cena": "moviezx04506ba",
@@ -12360,6 +12396,15 @@
 "nota": "Nanami é ativado (Nanami F)"
 },
 {
+"cena": "moviejz11402ba",
+"id": 23,
+"col": "Params[2]",
+"quem": "",
+"en": "Puff shoves open the small door to the cabin. There are no signs of invasion by the tide, but Rosetta is nowhere to be found.",
+"pt": "Puff empurra abrir a porta pequena para a cabana. Não há sinais de invasão pela maré, mas Rosetta não foi encontrado.",
+"nota": "Rosetta não foi encontrado (Rosetta F)"
+},
+{
 "cena": "moviejz11704ba",
 "id": 76,
 "col": "Params[2]",
@@ -12457,6 +12502,15 @@
 "en": "Yoyo has somehow shaken off the two men in bamboo hats who were holding her, but \"Cradle\" is hardly alarmed. Instead, he laughs when he sees how angry and winded Yoyo looks.",
 "pt": "Yoyo de alguma forma abalou os dois homens com chapéus de bambu que a seguravam, mas \"Cradle\" não está alarmado. Em vez disso, ele ri quando vê como Yoyo está irritado e com vento.",
 "nota": "Yoyo está irritado (Yoyo F)"
+},
+{
+"cena": "moviejz12606ba",
+"id": 88,
+"col": "Params[2]",
+"quem": "Jin Man",
+"en": "So, in this critical hour after Hanying was taken, you dumb robot takes the girl to my place...?",
+"pt": "Então, nessa hora crítica depois que Hanying foi levado, seu robô idiota leva a garota para minha casa...?",
+"nota": "Hanying foi levado (Hanying F)"
 },
 {
 "cena": "moviejz12606ba",
@@ -12808,6 +12862,15 @@
 "en": "Stammering, Liv is reminded of the line of sheep that ran the length of the horizon.",
 "pt": "Gaguejando, Liv é lembrado da linha de ovelhas que percorreu o horizonte.",
 "nota": "Liv é lembrado (Liv F)"
+},
+{
+"cena": "moviehd01803ea",
+"id": 92,
+"col": "Params[2]",
+"quem": "Kamui",
+"en": "And things usually don't end well when Camu is upset.",
+"pt": "E as coisas geralmente não acabam bem quando Camu está chateada.",
+"nota": "Camu está chateada (Camu M)"
 },
 {
 "cena": "moviehd01807ba",
@@ -13512,6 +13575,24 @@
 "nota": "Pulao parece um pouco envergonhado (Pulao F)"
 },
 {
+"cena": "moviehg15201ba",
+"id": 15,
+"col": "Params[2]",
+"quem": "Sophia",
+"en": "The Female Construct on stage is looking for a partner. Apparently there's quite a lot of prize money at stake. Pulao was invited to serve as the host.",
+"pt": "A fêmea Constructo no palco está procurando um parceiro. Aparentemente há muito dinheiro em jogo. Pulao foi convidado para servir como o anfitrião.",
+"nota": "Pulao foi convidado (Pulao F)"
+},
+{
+"cena": "moviehg15202ba",
+"id": 30,
+"col": "Params[2]",
+"quem": "Guard",
+"en": "Well, maybe it's because Huaxu was kidnapped, so the authorization system has reset. We don't know how to fix it either... Wait, why am I telling you all of this?",
+"pt": "Talvez seja porque Huaxu foi sequestrada, então o sistema de autorização foi reiniciado. Nós também não sabemos como consertar... Espere, por que estou te contando tudo isso?",
+"nota": "Huaxu foi sequestrada (Huaxu M)"
+},
+{
 "cena": "moviehg15506ea",
 "id": 30,
 "col": "Params[2]",
@@ -13897,7 +13978,7 @@
 "col": "Params[2]",
 "quem": "Liv",
 "en": "I'm going to get surrounded. What to do...? What would Commandant do in this situation...",
-"pt": "Vou ficar cercado. O que fazer...? O que Comandante fariam nesta situação...",
+"pt": "Vou ficar cercado. O que fazer...? O que Comandante faria nesta situação...",
 "nota": "ficar cercado"
 },
 {
@@ -13960,7 +14041,7 @@
 "col": "Params[2]",
 "quem": "Nanami",
 "en": "The Gray Raven Commandant? Sounds fun! In that case, Nanami can't just pretend she didn't hear about this!",
-"pt": "O Comandante da Gray Raven? Parece divertido! Nesse caso, Nanami não podem fingir que ela não ouviu falar disso!",
+"pt": "O Comandante da Gray Raven? Parece divertido! Nesse caso, Nanami não pode fingir que ela não ouviu falar disso!",
 "nota": "Parece divertido"
 },
 {
@@ -14329,7 +14410,7 @@
 "col": "Params[2]",
 "quem": "Nanami",
 "en": "Commandant must know how bored Nanami is, because Commandant cares so deeply about Nanami! So, go out on a date with me!",
-"pt": "Comandante devem saber o quanto está entediado Nanami, porque Comandante se importa tão profundamente com Nanami! Então, saia comigo!",
+"pt": "Comandante deve saber o quanto está entediado Nanami, porque Comandante se importa tão profundamente com Nanami! Então, saia comigo!",
 "nota": "está entediado"
 },
 {
@@ -14574,7 +14655,7 @@
 "col": "Params[2]",
 "quem": "",
 "en": "She doesn't want Alpha to leave, but after continuous battles, Alpha is already badly damaged. With the Punishing Virus having mutated to this extent, she cannot use it to repair the frame.",
-"pt": "Ela não quer que Alpha saiam, mas depois de batalhas contínuas, Alpha já está muito danificado. Com o Vírus Punishing mutantes até agora, ela não pode usá-lo para reparar o frame.",
+"pt": "Ela não quer que Alpha saia, mas depois de batalhas contínuas, Alpha já está muito danificado. Com o Vírus Punishing mutantes até agora, ela não pode usá-lo para reparar o frame.",
 "nota": ""
 },
 {
@@ -15091,6 +15172,15 @@
 "en": "She was standing in the hallway, greeting me with a smile, saying she wanted to become Suzaku's captain.",
 "pt": "Ela estava parada no corredor, me cumprimentando com um sorriso, dizendo que queria se tornar capitã de Suzaku.",
 "nota": "estava parada"
+},
+{
+"cena": "moviezx04818ba",
+"id": 422,
+"col": "Params[1]",
+"quem": "",
+"en": "But Vonnegut was worried about Cradle being killed at that point.",
+"pt": "Mas Vonnegut estava preocupado com Cradle ser morto naquele momento.",
+"nota": "estava preocupado"
 },
 {
 "cena": "moviezx04825ba",
@@ -16880,7 +16970,7 @@
 "col": "Params[1]",
 "quem": "",
 "en": "If I had ended Toby and the priest's lives earlier, Bianca wouldn't have had to do it herself.",
-"pt": "Se eu tivesse terminado Toby e a vida do padre mais cedo, Bianca não teriam que fazer isso sozinha.",
+"pt": "Se eu tivesse terminado Toby e a vida do padre mais cedo, Bianca não teria que fazer isso sozinha.",
 "nota": "sozinha"
 },
 {
@@ -19555,7 +19645,7 @@
 "quem": "Roland",
 "en": "But as long as the Ascnet has a leash on her, Luna will never get what she really wants.",
 "pts": [
-"Mas enquanto o Ascnet tiver uma coleira nela, Luna nunca terão o que ela realmente quer.",
+"Mas enquanto o Ascnet tiver uma coleira nela, Luna nunca terá o que ela realmente quer.",
 "Mas, enquanto a Ascnet a mantiver na coleira, Luna nunca terá o que realmente quer."
 ]
 },
@@ -19733,7 +19823,7 @@
 "en": "Kurono wants to lock you up for conspiring with the enemy. The Parliament wants you to sacrifice everything for the fate of humanity.",
 "pts": [
 "A Kurono quer prender você por conspirar com o inimigo. O Parlamento quer que você sacrifique tudo pelo destino da humanidade.",
-"Kurono querem prendê-lo por conspirar com o inimigo. O Parlamento quer que sacrifique tudo pelo destino da humanidade."
+"Kurono quer prendê-lo por conspirar com o inimigo. O Parlamento quer que sacrifique tudo pelo destino da humanidade."
 ]
 },
 {
@@ -21454,7 +21544,7 @@
 "en": "Huaxu came up with Tabula Akasha, and it's obvious that these hackers are trying to copy that. They even went as far as stealing the technology that NARI had come up with on brain science.",
 "pts": [
 "Huaxu criou Tabula Akasha, e é óbvio que esses hackers estão tentando copiar isso. Eles chegaram ao ponto de roubar a tecnologia que o NARI havia desenvolvido para a ciência do cérebro.",
-"Huaxu vieram com Tabula Akasha, e é óbvio que esses hackers estão tentando copiar isso. Eles até roubaram a tecnologia que o NARI tinha inventado sobre ciência cerebral."
+"Huaxu veio com Tabula Akasha, e é óbvio que esses hackers estão tentando copiar isso. Eles até roubaram a tecnologia que o NARI tinha inventado sobre ciência cerebral."
 ]
 },
 {
@@ -21559,14 +21649,6 @@
 "pts": [
 "Como uma variável, você deve assumir... os deveres de uma variável.",
 "Como variável, você deve ombro... Os deveres de uma variável."
-]
-},
-{
-"quem": "",
-"en": "Qu chose to trust you.",
-"pts": [
-"Qu escolheram confiar em você.",
-"Qu escolheu confiar em você."
 ]
 },
 {

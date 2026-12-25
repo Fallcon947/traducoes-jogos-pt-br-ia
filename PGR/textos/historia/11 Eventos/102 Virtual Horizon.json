@@ -191,7 +191,7 @@
     "4": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Commandant... Are you conducting a command system test this week?", "Comandante... Você está conduzindo um teste de sistema de comando esta semana?"]},
     "5": {"_tipo": "302", "Params[1]": ["Yep.", "Sim."]},
     "6": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["Is it about the \"Virtual Horizon\" command system...? I suggest that you stop using it.", "É sobre o sistema de comando \"Virtual Horizon\"? Sugiro que pare de usá-lo."]},
-    "7": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["No... It's best that Babylonia no longer connects to it.", "Não... É melhor que Babylonia não se liguem mais a ele."]},
+    "7": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["No... It's best that Babylonia no longer connects to it.", "Não... É melhor que Babylonia não se ligue mais a ele."]},
     "8": {"_tipo": "302", "Params[1]": ["Why...", "Por que..."]},
     "10": {"_quem": "Rosetta", "_tipo": "301", "Params[2]": ["I have a bad feeling about it. I don't think it's a good idea to mess with anything Amberia-related.", "Tenho um mau pressentimento sobre isso. Não acho que seja uma boa ideia mexer com qualquer coisa relacionada à Amberia."]},
     "11": {"_tipo": "302", "Params[1]": ["Relax...", "Relaxe..."], "Params[3]": ["Well, I don't really have a choice in the matter.", "Bem, eu realmente não tenho escolha no assunto."]},

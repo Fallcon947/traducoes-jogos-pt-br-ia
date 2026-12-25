@@ -327,7 +327,7 @@
     "8": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["They move in coordination. There must be someone behind them.", "Eles se movem em coordenação. Deve haver alguém atrás deles."]},
     "11": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Let's focus on getting out of our current predicament first.", "Vamos nos concentrar em sair da nossa atual situação primeiro."]},
     "12": {"_tipo": "302", "Params[1]": ["How much longer until help arrives?", "Quanto tempo até a ajuda chegar?"]},
-    "13": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Babylonia has adjusted its orbit and is readying firepower support. There are still two to three minutes left.", "Babylonia ajustaram sua órbita e estão preparando o apoio de fogo. Ainda faltam dois ou três minutos."]},
+    "13": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Babylonia has adjusted its orbit and is readying firepower support. There are still two to three minutes left.", "Babylonia ajustou sua órbita e estão preparando o apoio de fogo. Ainda faltam dois ou três minutos."]},
     "14": {"_tipo": "302", "Params[1]": ["(Load gun) Get ready to fight our way out!", "Preparem-se para lutar para sair!"]},
     "17": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Yes, Commandant!", "Sim, Comandante!"]}
   },
@@ -362,7 +362,7 @@
     "_nome": "Two Frontlines",
     "5": {"_quem": "Roland", "_tipo": "301", "Params[2]": ["...That was a bit more well played than I expected.", "Foi um pouco mais bem jogado do que eu esperava."]},
     "6": {"_quem": "Roland", "_tipo": "301", "Params[2]": ["But let us not waste more time. I'll end this farce.", "Mas não vamos perder mais tempo. Vou acabar com essa farsa."]},
-    "8": {"_quem": "", "_tipo": "301", "Params[2]": ["(As the Musashi falls, Watanabe flies in from the side at the same time, crashing into the wall. An arm of his lays in complete waste, buzzing in a cacophony of sparks.)", "(Quando o Musashi cai, Watanabe voam pelo lado ao mesmo tempo, batendo na parede. Um braço dele se desfaz, zumbindo em uma cacofonia de faíscas."]},
+    "8": {"_quem": "", "_tipo": "301", "Params[2]": ["(As the Musashi falls, Watanabe flies in from the side at the same time, crashing into the wall. An arm of his lays in complete waste, buzzing in a cacophony of sparks.)", "(Quando o Musashi cai, Watanabe voa pelo lado ao mesmo tempo, batendo na parede. Um braço dele se desfaz, zumbindo em uma cacofonia de faíscas."]},
     "11": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Watanabe...!", "Watanabe...!"]},
     "12": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Don't mind me... go help them.", "Não se importe comigo... Vá ajudá-los."]}
   },

@@ -1160,7 +1160,7 @@
     "214": {"_tipo": "302", "Params[1]": ["After all, we still need to thank her in person.", "Afinal, ainda precisamos agradecê-la pessoalmente."]},
     "218": {"_quem": "Everyone", "_tipo": "301", "Params[1]": ["Everyone", "Todos"], "Params[2]": ["Yup.", "Sim."]},
     "219": {"_quem": "", "_tipo": "301", "Params[2]": ["Everyone on the team smiles, reaching an unspoken agreement.", "Todos na equipe sorriem, alcançando um acordo não dito."]},
-    "222": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["That settles it, then. Gray Raven will handle the follow-up from here.", "Então, está resolvido. Gray Raven cuidarão do acompanhamento daqui."]},
+    "222": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["That settles it, then. Gray Raven will handle the follow-up from here.", "Então, está resolvido. Gray Raven cuidará do acompanhamento daqui."]},
     "223": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["The Science Council still needs to track down that Dream Machine to prevent this from happening again. Now then, I'll take my—", "O Conselho Científico ainda precisa rastrear aquela Máquina de Sonhos para evitar que isso aconteça de novo. Agora, vou pegar o meu..."]},
     "227": {"_quem": "Hippocrates", "_tipo": "301", "Params[1]": ["Hippocrates", "Hippocrates"], "Params[2]": ["Hold on, Asimov.", "Espere, Asimov."]},
     "228": {"_quem": "", "_tipo": "301", "Params[2]": ["Hippocrates picks up on the deliberate shift in his words.", "Hippocrates pega o turno deliberado em suas palavras."]},
