@@ -25,7 +25,7 @@
     "19": {"_quem": "Nun", "_tipo": "301", "Params[1]": ["Nun", "Freira"], "Params[2]": ["Of course, your ol' sis here... I mean, I'm the one with exceptional caretaking abilities.", "Claro, a sua irmãzinha aqui... quer dizer, eu é que tenho uma habilidade excepcional para cuidar deles."]},
     "20": {"_quem": "Nun", "_tipo": "301", "Params[1]": ["Nun", "Freira"], "Params[2]": ["This amount of high-quality workforce is going to be a blessing to your...", "Essa quantidade de mão de obra de qualidade vai ser uma bênção para a sua..."]},
     "21": {"_quem": "Soldier", "_tipo": "301", "Params[1]": ["Soldier", "Soldado"], "Params[2]": ["Alright, alright, just get in already!", "Tá bom, tá bom, entrem logo!"]},
-    "22": {"_quem": "Nun", "_tipo": "301", "Params[1]": ["Nun", "Freira"], "Params[2]": ["Oh my, did you hear, children? Come now! Say thank you to Mr. Soldier!", "Ah, ouviram, crianças? Vamos! Digam obrigado ao Sr. Soldado!"]},
+    "22": {"_quem": "Nun", "_tipo": "301", "Params[1]": ["Nun", "Freira"], "Params[2]": ["Oh my, did you hear, children? Come now! Say thank you to Mr. Soldier!", "Ah, ouviram, crianças? Vamos! Digam obrigada ao Sr. Soldado!"]},
     "23": {"_quem": "Children", "_tipo": "301", "Params[1]": ["Children", "Crianças"], "Params[2]": ["Thank—you—Mr.—Sol—dier—", "O—bri—ga—do—Sr.—Sol—da—do—"]},
     "24": {"_quem": "Soldier", "_tipo": "301", "Params[1]": ["Soldier", "Soldado"]}
   },

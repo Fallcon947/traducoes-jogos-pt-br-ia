@@ -7,13 +7,13 @@
     "7": {"_quem": "Service Officer", "_tipo": "301", "Params[1]": ["Service Officer", "Oficial de Serviço"], "Params[2]": ["Be seated!", "Sente-se!"]},
     "8": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["All of you present are Commandants who have passed the APUS mock training with flying colors, so I'll cut to the chase.", "Todos vocês aqui são comandantes que passaram no treinamento simulado da APUS com sucesso, então eu vou direto ao ponto."]},
     "9": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["What awaits you next is an actual combat mission.", "O que te espera a seguir é uma missão de combate."]},
-    "10": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["As you all know, Babylonia has been engaged in tactical warfare with forces on the surface...", "Como todos sabem, Babylonia foram envolvidos em guerra tática com forças na superfície..."]},
+    "10": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["As you all know, Babylonia has been engaged in tactical warfare with forces on the surface...", "Como todos sabem, Babylonia foi envolvida em guerra tática com forças na superfície..."]},
     "11": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["And the effort to reclaim deserted urban areas in good conditions is well underway...", "E o esforço para recuperar áreas urbanas desertas em boas condições está bem em andamento..."]},
     "12": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["So, the next step is to send all of you to areas near where those forces are based.", "Então, o próximo passo é enviar todos vocês para áreas próximas onde essas forças estão baseadas."]},
     "13": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["There you will find strongholds on the brink of collapsing. And those forces are too preoccupied to do anything about them.", "Lá você encontrará fortalezas à beira de desmoronar. E essas forças estão muito preocupadas para fazer algo sobre elas."]},
     "14": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["So this is our chance.", "Então esta é nossa chance."]},
     "15": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["To use Babylonia as a bridge to reconnect the human strongholds driven apart by the virus.", "Usar Babylonia como ponte para reconectar as fortalezas humanas separadas pelo vírus."]},
-    "16": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["That's it. Celica will have additional information regarding the strongholds you've been assigned to. Dismissed!", "É isso. Celica terão informações adicionais sobre as fortalezas a que foi designado. Demitido!"]}
+    "16": {"_quem": "Hassen", "_tipo": "301", "Params[2]": ["That's it. Celica will have additional information regarding the strongholds you've been assigned to. Dismissed!", "É isso. Celica terá informações adicionais sobre as fortalezas a que foi designado. Demitido!"]}
   },
   "assets/temp/bytes/client/movie/movies/movierg00202ba.tab.bytes": {
     "_nome": "Wuming City - 1",
@@ -333,7 +333,7 @@
     "4": {"_quem": "", "_tipo": "301", "Params[2]": ["As the Corrupted swarm and topple the white giant tower, they take one last look back.", "Enquanto o enxame Corrompido derruba a torre gigante branca, eles dão uma última olhada para trás."]},
     "5": {"_quem": "Elder", "_tipo": "301", "Params[1]": ["Elder", "Ancião"], "Params[2]": ["...So, where is Babylonia taking us?", "Então, para onde Babylonia nos levam?"]},
     "8": {"_quem": "Celica", "_tipo": "301", "Params[1]": ["Celica", "Celica"], "Params[2]": ["Rest assured. Wuming City has agreed to take you in.", "Fique tranquilo. Wuming City concordou em levá-lo."]},
-    "9": {"_quem": "Celica", "_tipo": "301", "Params[1]": ["Celica", "Celica"], "Params[2]": ["Babylonia will send supplies your way later.", "Babylonia enviarão suprimentos depois."]},
+    "9": {"_quem": "Celica", "_tipo": "301", "Params[1]": ["Celica", "Celica"], "Params[2]": ["Babylonia will send supplies your way later.", "Babylonia enviará suprimentos depois."]},
     "12": {"_quem": "Elder", "_tipo": "301", "Params[1]": ["Elder", "Ancião"], "Params[2]": ["...So we're going to live under other people's roofs now, huh?", "Então vamos viver sob os tetos dos outros agora, hein?"]},
     "13": {"_quem": "Sagawa", "_tipo": "301", "Params[2]": ["Is that what's been bothering you?", "É isso que está te incomodando?"]},
     "14": {"_quem": "Elder", "_tipo": "301", "Params[1]": ["Elder", "Ancião"], "Params[2]": ["Living in someone else's home means losing control over your own life.", "Viver na casa de outra pessoa significa perder o controle sobre sua própria vida."]},
@@ -397,7 +397,7 @@
     "16": {"_quem": "Devil 7", "_tipo": "301", "Params[1]": ["Devil 7", "Diabo 7"], "Params[2]": ["But that's just him playing tough. He's probably thinking about hiring people he normally can't afford...", "Mas é só ele se fazendo de durão. Ele provavelmente está pensando em contratar pessoas que normalmente não pode pagar..."]},
     "17": {"_quem": "Devil 7", "_tipo": "301", "Params[1]": ["Devil 7", "Diabo 7"], "Params[2]": ["Or even selling us to the Ascendants, like Akdilek did.", "Ou mesmo nos vendendo para os Ascendentes, como Akdilek fez."]},
     "19": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["But how come you still contacted Babylonia?", "Mas como é que você ainda contatou Babylonia?"]},
-    "20": {"_quem": "Devil 7", "_tipo": "301", "Params[1]": ["Devil 7", "Diabo 7"], "Params[2]": ["Well, one day when I was selling fish, I heard from a merchant that Babylonia offered help to Akdilek.", "Bem, um dia quando eu estava vendendo peixe, eu ouvi de um comerciante que Babylonia ofereceram ajuda para Akdilek."]},
+    "20": {"_quem": "Devil 7", "_tipo": "301", "Params[1]": ["Devil 7", "Diabo 7"], "Params[2]": ["Well, one day when I was selling fish, I heard from a merchant that Babylonia offered help to Akdilek.", "Bem, um dia quando eu estava vendendo peixe, eu ouvi de um comerciante que Babylonia ofereceu ajuda para Akdilek."]},
     "21": {"_quem": "Devil 7", "_tipo": "301", "Params[1]": ["Devil 7", "Diabo 7"], "Params[2]": ["So I thought, \"What if they're willing to help us too?\"", "Então pensei: \"E se eles estiverem dispostos a nos ajudar também?\""]},
     "22": {"_tipo": "302", "Params[1]": ["All roads lead to Rome...", "Todos os caminhos levam a Roma..."], "Params[3]": ["...You've come to the right people.", "...você veio para as pessoas certas."]},
     "23": {"_quem": "Devil 7", "_tipo": "301", "Params[1]": ["Devil 7", "Diabo 7"], "Params[2]": ["Exactly!", "Exatamente!"]},

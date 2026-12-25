@@ -68,7 +68,7 @@
   "assets/temp/bytes/client/movie/movies/moviezx00504ba.tab.bytes": {
     "_nome": "A Smart Path",
     "4": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["There is one method.", "Há um método."]},
-    "5": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee fished out a small, square-shaped pendant from his collar.", "Lee pescaram um pequeno pingente quadrado do colarinho."]},
+    "5": {"_quem": "", "_tipo": "301", "Params[2]": ["Lee fished out a small, square-shaped pendant from his collar.", "Lee pescou um pequeno pingente quadrado do colarinho."]},
     "6": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["This is a souvenir Murray gave me.", "Esta é uma lembrança que Murray me deu."]},
     "9": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Murray... That's your little brother in Babylonia, right?", "Murray... É o seu irmãozinho em Babylonia, certo?"]},
     "10": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Yes, we talk occasionally.", "Sim, falamos ocasionalmente."]},

@@ -17,7 +17,7 @@
     "34": {"_quem": "", "_tipo": "301", "Params[2]": ["The memories of the Spring Gala are still fresh in your mind—all in all, it was a pleasant and enjoyable experience.", "As memórias da Gala da Primavera ainda estão frescas em sua mente. No total, foi uma experiência agradável e agradável."]},
     "35": {"_quem": "", "_tipo": "301", "Params[2]": ["You cannot help but think of your team members' constant reminders to take care of yourself... Perhaps participating in an event like this would be a good break from all the paperwork.", "Não pode deixar de pensar nos lembretes constantes de seus membros para cuidar de si mesmo. Talvez participar de um evento como este seja uma boa pausa de toda a papelada."]},
     "39": {"_tipo": "302", "Params[1]": ["All right, I'll do it.", "Tudo bem, eu faço."], "Params[3]": ["If it helps you, I'm willing to give it a try.", "Se isso te ajudar, estou disposto a tentar."]},
-    "41": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Woohoo! I'm so touched!", "Woohoo! Estou tão comovido!"]},
+    "41": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Woohoo! I'm so touched!", "Woohoo! Estou tão comovida!"]},
     "43": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["All right then! Commandant, you will be the planner for this year's \"Golden Age Cultural Festival\"!", "Tudo bem, então! Comandante, você será o planejador da \"Era de Ouro Festival Cultural deste ano\"!"]},
     "45": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["All right then! Commandant, you will be the planner for this year's \"Golden Age Cultural Festival\"!", "Tudo bem, então! Comandante, você será o planejador da \"Era de Ouro Festival Cultural deste ano\"!"]},
     "50": {"_quem": "", "_tipo": "301", "Params[2]": ["Ayla excitedly reaches across the desk for a high-five.", "Ayla empolgadas, chegam ao outro lado da mesa para dar um toque de cinco."]},
@@ -36,7 +36,7 @@
     "74": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["I used to go to Misono High there, so they roped me in as an advisor.", "Eu costumava ir para Misono High lá, então eles me amarraram como um conselheiro."]},
     "76": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["I didn't want to get dragged into this mess at first, but V... Valeria got me an extra week of annual leave, so I took the job.", "Não queria ser arrastado para essa confusão no começo, mas V... Valeria me deu uma semana extra de férias anuais, então aceitei o emprego."]},
     "77": {"_quem": "", "_tipo": "301", "Params[2]": ["After finishing her electrolyte drink, Yata crushes the can with her bare hands and tosses it perfectly into a trash bin several meters away.", "Depois de terminar sua bebida eletrólito, Yata esmaga a lata com suas próprias mãos e a joga perfeitamente em uma lixeira a vários metros de distância."]},
-    "78": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["I always see you on the frontlines, so I've been quite curious about what the Gray Raven Commandant is like off-duty.", "Sempre te vejo na linha de frente, então fiquei curioso sobre como o Comandante da Gray Raven é como fora de serviço."]},
+    "78": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["I always see you on the frontlines, so I've been quite curious about what the Gray Raven Commandant is like off-duty.", "Sempre te vejo na linha de frente, então fiquei curiosa sobre como o Comandante da Gray Raven é como fora de serviço."]},
     "79": {"_tipo": "302", "Params[1]": ["Not much different, really.", "Não muito diferente, na verdade."], "Params[3]": ["There's quite a contrast. You'd be surprised.", "Há um contraste. Você ficaria surpreso."]},
     "80": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["Heh, still better than Valeria, at least.", "Ainda melhor que Valeria, pelo menos."]},
     "81": {"_tipo": "302", "Params[1]": ["Your new frame has changed quite a bit too.", "Seu novo frame também mudou um pouco."]},
@@ -140,7 +140,7 @@
     "143": {"_tipo": "302", "Params[1]": ["Last time they had to bribe you with annual leave days to get you to help.", "Da última vez, tiveram que te subornar com dias de licença para te ajudar."]},
     "145": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["I get free food and drinks here anyway, so it's pretty much like a vacation.", "Eu recebo comida e bebidas de graça aqui de qualquer maneira, então é como umas férias."]},
     "146": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["Besides, you've changed my mind about this cultural festival thing... I actually like the atmosphere here.", "Além disso, você mudou minha mente sobre esse festival cultural... Eu gosto da atmosfera daqui."]},
-    "148": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["I am a graduate of Misono High, after all. Can't let you run wild and mess up the cultural festival.", "Sou formado em Misono High, afinal. Não posso deixar você correr selvagem e estragar o festival cultural."]},
+    "148": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["I am a graduate of Misono High, after all. Can't let you run wild and mess up the cultural festival.", "Sou formada em Misono High, afinal. Não posso deixar você correr selvagem e estragar o festival cultural."]},
     "149": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["That's wonderful! We'll have even more supplies for the second half of the festival, including hydrangeas from Hydrangea Island!", "Isso é maravilhoso! Teremos ainda mais suprimentos para a segunda metade do festival, incluindo hortênsias da Ilha Hydrangea!"]},
     "151": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["Hydrangeas, huh... I'll go take a look later.", "Hidrangeas, hein... Vou dar uma olhada depois."]},
     "153": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Everyone in Babylonia loves this festival! I'm sure you two'll make the second half even better!", "Todos em Babylonia amam este festival! Tenho certeza que vocês dois vão melhorar a segunda metade!"]},
@@ -206,7 +206,7 @@
   "assets/temp/bytes/client/movie/movies/moviehd03613ba.tab.bytes": {
     "_nome": "Hydrangea Gala",
     "4": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Ugh—dodge! Dodge! Double jump! Heal!", "-Dodge! Dodge! Salto duplo! Cura!"]},
-    "5": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Ah—! What's up with this boss?! It doesn't move when I'm standing still, but the moment I try to heal it attacks!", "Ah--! O que há com esse chefe? Não se mexe quando estou parado, mas no momento em que tento curá-lo ataca!"]},
+    "5": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Ah—! What's up with this boss?! It doesn't move when I'm standing still, but the moment I try to heal it attacks!", "Ah--! O que há com esse chefe? Não se mexe quando estou parada, mas no momento em que tento curá-lo ataca!"]},
     "10": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Nanami! Is! Angry! Now!", "Nanami! É! Zangado! Agora!"]},
     "11": {"_tipo": "302", "Params[1]": ["Why are you suddenly dismantling the arcade machine next to it?!", "Por que de repente você desmantela a máquina de arcade ao lado dela?"]},
     "13": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["I'll just have to do this, and then this—Ta-da! Arcade brothers, combine and unite!", "Eu vou ter que fazer isso, e então isso... Ta-da! Irmãos Arcade, juntem-se e unam-se!"]},
@@ -248,7 +248,7 @@
     "6": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["To be honest, it's even better than I remember.", "Para ser honesto, é ainda melhor do que eu me lembro."]},
     "8": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["I thought Hydrangea Island would be forgotten after everything that happened here.", "Pensei que a ilha Hydrangea fosse esquecida depois de tudo o que aconteceu aqui."]},
     "9": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["Yet here, those memories that I thought were lost forever have been reborn in a different way.", "Mas aqui, as memórias que eu pensava terem sido perdidas para sempre renasceram de uma forma diferente."]},
-    "11": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["Thanks, Gray Raven Commandant.", "Obrigado, Comandante da Gray Raven."]}
+    "11": {"_quem": "Yata", "_tipo": "301", "Params[2]": ["Thanks, Gray Raven Commandant.", "Obrigada, Comandante da Gray Raven."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd03606ba.tab.bytes": {
     "_nome": "Hydrangea Gala",
@@ -269,7 +269,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehd03610ba.tab.bytes": {
     "_nome": "Hydrangea Gala",
-    "4": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Conductor, thank you for sharing this unforgettable day with me.", "Maestro, obrigado por compartilhar este dia inesquecível comigo."]},
+    "4": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Conductor, thank you for sharing this unforgettable day with me.", "Maestro, obrigada por compartilhar este dia inesquecível comigo."]},
     "6": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["The festival you orchestrated went so smoothly, everything was perfectly in order.", "O festival que você organizou foi tão tranquilo, que tudo estava perfeitamente em ordem."]},
     "7": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["The atmosphere here has sparked my interest in Hydrangea Island's culture.", "A atmosfera aqui despertou meu interesse na cultura da Ilha Hydrangea."]},
     "9": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Inspired by this theme, I've composed a new piece that I'd like to play for you now.", "Inspirado neste tema, compus uma nova peça que gostaria de tocar para você agora."]},
@@ -297,7 +297,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehd03616ba.tab.bytes": {
     "_nome": "Hydrangea Gala",
-    "4": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Thank you for inviting me to today's festival, Commandant.", "Obrigado por me convidar para o festival de hoje, Comandante."]},
+    "4": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Thank you for inviting me to today's festival, Commandant.", "Obrigada por me convidar para o festival de hoje, Comandante."]},
     "5": {"_tipo": "302", "Params[1]": ["What did you think?", "O que você achou?"]},
     "7": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["It's quite pleasant here. The school festival theme creates such a lively and carefree atmosphere. You really have a knack for planning these kinds of events.", "É muito agradável aqui. O tema do festival escolar cria uma atmosfera tão animada e despreocupada. Você realmente tem um dom para planejar esses tipos de eventos."]},
     "8": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["...Come to think of it, I once dreamed of building a school on the surface, once everything settled down.", "Pensando bem, uma vez sonhei em construir uma escola na superfície, uma vez que tudo se acalmou."]},

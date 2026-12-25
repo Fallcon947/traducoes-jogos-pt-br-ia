@@ -65,7 +65,7 @@
     "35": {"_quem": "", "_tipo": "301", "Params[2]": ["Vera tosses out a few more teasing remarks, then adds a small decorative bow to the bandaged wound.", "Vera solta mais algumas provocações e então acrescenta um lacinho decorativo à ferida enfaixada."]},
     "37": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["All done. Next time, you can just remove it. It's healing fairly well.", "Pronto. Da próxima vez, pode tirar. Está cicatrizando bem."]},
     "38": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["I'll leave the first aid kit and fruit basket here. Next time you get yourself hurt, I'll just send my regards remotely through them.", "Vou deixar o kit de primeiros socorros e a cesta de frutas aqui. Da próxima vez que você se machucar, mando meus cumprimentos à distância por meio deles."]},
-    "39": {"_tipo": "302", "Params[1]": ["...Thanks?", "...Obrigado?"]},
+    "39": {"_tipo": "302", "Params[1]": ["...Thanks?", "...Valeu?"]},
     "40": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Since your lounge is empty, I'll take a break here. The Cerberus lounge is a complete disaster thanks to those two idiots... Ugh, never mind. Just thinking about it gives me a headache.", "Já que o seu salão está vazio, vou descansar aqui. O salão do Cerberus está um desastre total graças àqueles dois idiotas... Argh, deixa para lá. Só de pensar já me dá dor de cabeça."]},
     "41": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["This is a notification, not a negotiation.", "Isto é uma notificação, não uma negociação."]},
     "43": {"_quem": "", "_tipo": "301", "Params[2]": ["Vera stretches and tosses her hair over the chair back, sinking comfortably into the seat.", "Vera se espreguiça, joga o cabelo por cima do encosto da cadeira e afunda confortavelmente no assento."]}
@@ -143,7 +143,7 @@
     "12": {"_tipo": "302", "Params[1]": ["I saw some children playing with them on the base, so I took them away in case the kids hurt themselves.", "Vi umas crianças brincando com elas na base, então tirei delas para não se machucarem."]},
     "13": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["I see... They probably took the daggers when they sneaked into my tent to play. Zachery can't really handle the kids, so...", "Entendi... Devem ter pegado as adagas quando entraram escondidas na minha barraca para brincar. O Zachery não dá conta das crianças, então..."]},
     "14": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Thank you. You did the right thing, even though the daggers have been dull for a long time. They won't hurt anybody.", "Obrigado. Você fez bem, embora as adagas estejam cegas há muito tempo. Não machucariam ninguém."]},
-    "15": {"_tipo": "302", "Params[1]": ["Thanks.", "Obrigado."]},
+    "15": {"_tipo": "302", "Params[1]": ["Thanks.", "Valeu."]},
     "16": {"_tipo": "302", "Params[1]": ["They look like daggers from the Golden Age.", "Parecem adagas da Era de Ouro."], "Params[3]": ["The daggers look beyond repair.", "As adagas parecem não ter mais conserto."]},
     "17": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["You're right. There's no fixing them anymore.", "Você tem razão. Não dá mais para consertá-las."]},
     "18": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["You're right. They're something from the Golden Age. I've had them for a long time.", "Você tem razão. São coisas da Era de Ouro. Estão comigo há muito tempo."]},

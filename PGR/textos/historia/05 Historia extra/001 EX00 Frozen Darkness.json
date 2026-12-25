@@ -99,7 +99,7 @@
     "73": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It looked like... a lance...", "Parecia... uma lança..."]},
     "74": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["But why...", "Mas por que..."]},
     "75": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Watch out! Shockwave incoming!", "Cuidado! A onda de choque vem aí!"]},
-    "76": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant!", "(Puxa você para dentro da aeronave) Comandante!"]},
+    "76": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant!", "Comandante!"]},
     "77": {"_quem": "Aircraft System", "_tipo": "301", "Params[1]": ["Aircraft System", "Sistema de Aeronaves"], "Params[2]": ["—Entering the atmosphere blackout zone. Engaging silent mode—", "—Entrando na zona de apagão atmosférico. Ativando o modo silencioso—"]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd00403ba.tab.bytes": {
@@ -172,7 +172,7 @@
     "163": {"_quem": "", "_tipo": "301", "Params[2]": ["The centaur brandishes its lance, stopping Liv in her tracks.", "O centauro brandiu sua lança, parando Liv em seus rastros."]},
     "166": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Liv!", "Liv!"]},
     "167": {"_quem": "", "_tipo": "301", "Params[2]": ["Lucia pulls Liv behind her.", "Lucia puxa Liv atrás dela."]},
-    "168": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Thank you for your assistance just now. We are the Gray Raven task force. We just crash-landed here, and now we need to travel north to New Murmansk.", "Obrigado pela ajuda. Somos a força-tarefa Gray Raven. Acabamos de aterrissar aqui, e agora precisamos viajar para o norte para New Murmansk."]},
+    "168": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Thank you for your assistance just now. We are the Gray Raven task force. We just crash-landed here, and now we need to travel north to New Murmansk.", "Obrigada pela ajuda. Somos a força-tarefa Gray Raven. Acabamos de aterrissar aqui, e agora precisamos viajar para o norte para New Murmansk."]},
     "171": {"_quem": "???", "_tipo": "301", "Params[2]": ["As I've said, outsiders are prohibited from entering without express permission! Otherwise...", "Como eu disse, forasteiros são proibidos de entrar sem permissão expressa! Caso contrário..."]},
     "173": {"_quem": "", "_tipo": "301", "Params[2]": ["Just as the centaur raises her lance—", "Assim como o centauro levanta sua lança..."]},
     "174": {"_quem": "Chilling Voice", "_tipo": "301", "Params[1]": ["Chilling Voice", "Voz Fria"], "Params[2]": ["Diana!", "Diana!"]},
@@ -207,7 +207,7 @@
     "9": {"_quem": "Diana", "_tipo": "301", "Params[2]": ["Speaking of which, please give me a few minutes...", "Aliás, me deem uns minutos..."]},
     "11": {"_quem": "", "_tipo": "301", "Params[2]": ["With that, Diana goes into the tent and begins preparing something.", "Com isso, Diana entra na tenda e começa a preparar algo."]},
     "13": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Honestly, everything still feels surreal to me.", "Pra falar a verdade, tudo ainda parece meio irreal."]},
-    "15": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Me too...", "(Tira um punhado de pó de ouro) Eu também..."]},
+    "15": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Me too...", "Eu também..."]},
     "17": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Really? I think it's been an interesting experience...", "Sério? Acho que foi uma experiência interessante..."]},
     "19": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["It's just that I've only heard stories about Constructs like them...", "É que só ouvi histórias sobre Constructos como elas..."]},
     "21": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Stories...?", "Histórias...?"]},

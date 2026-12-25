@@ -427,7 +427,7 @@
     "204": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["In my mind, Miss Ayla probably prefers more aesthetically pleasing things.", "Na minha opinião, a senhorita Ayla deve preferir coisas mais agradáveis aos olhos."]},
     "208": {"_quem": "", "_tipo": "301", "Params[2]": ["(Which Zong should I give Bianca?)", "(Qual Zong eu devo dar para a Bianca?)"]},
     "209": {"_tipo": "302", "Params[1]": ["Red Date Paste (Sweet Zong)", "Pasta de tâmara vermelha (Zong doce)"], "Params[3]": ["Fresh Ham (Savory Zong)", "Presunto fresco (Zong salgado)"], "Params[5]": ["Ask Lucia for advice", "Pedir conselho à Lucia"]},
-    "210": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Thank you...", "Obrigado..."]},
+    "210": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["Thank you...", "Obrigada..."]},
     "211": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["But it is still too sweet for my taste.", "Mas ainda é doce demais para o meu gosto."]},
     "212": {"_quem": "", "_tipo": "301", "Params[2]": ["Suddenly, several Construct Soldiers rush over with whistles in their mouths.", "De repente, vários Soldados Constructos chegam correndo com apitos na boca."]},
     "217": {"_quem": "Zong Police A", "_tipo": "301", "Params[2]": ["Zong-related dispute detected!", "Disputa relacionada a Zong detectada!"]},

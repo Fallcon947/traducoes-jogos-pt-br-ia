@@ -559,6 +559,17 @@
   "traduzir": false
  },
  {
+  "termo": "Hetero Zone",
+  "traducao": "Zona Hetero",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "floresta globular do capítulo 24",
+  "variantes": [
+   "Heterozona"
+  ],
+  "status": "proposta"
+ },
+ {
   "termo": "Clean Zone",
   "traducao": "Zona Limpa",
   "categoria": "lugar",
