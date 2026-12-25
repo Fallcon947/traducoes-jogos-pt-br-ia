@@ -10416,7 +10416,7 @@
     "20200014": {"Text": ["20200014 No team configured for the stage", "20200014 Nenhuma equipe configurada para a etapa"]},
     "20200015": {"Text": ["20200015 Number of deployed characters error", "20200015 Erro no número de caracteres implantados"]},
     "20200016": {"Text": ["20200016 Number of deployed bots error", "20200016 Erro no número de bots implantados"]},
-    "20200017": {"Text": ["You must deploy all Cerberus members", "Você deve implantar todos os Cerberus membros"]},
+    "20200017": {"Text": ["You must deploy all Cerberus members", "Você deve implantar todos os membros da Cerberus"]},
     "20200018": {"Text": ["Character deployed is not in the team", "O personagem implantado não está na equipe"]},
     "20200019": {"Text": ["You have not met the conditions to unlock the stage", "Você não atendeu às condições para desbloquear a fase"]},
     "20200020": {"Text": ["Stage info error", "Erro nas informações do estágio"]},

@@ -160,7 +160,7 @@
     "19": {"_quem": "", "_tipo": "301", "Params[2]": ["However, as she expected, her mother coldly rejects her request.", "No entanto, como ela esperava, sua mãe rejeita friamente seu pedido."]},
     "20": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["You must become a commandant to follow in your father's footsteps.", "Você deve se tornar um comandante para seguir os passos de seu pai."]},
     "21": {"_quem": "", "_tipo": "301", "Params[2]": ["Rolla's mother turns her head toward the otherwise silent side of the dinner table, as a trace of tenderness adorns her face—a sight rarely witnessed.", "A mãe de Rolla vira a cabeça para o lado silencioso da mesa de jantar, como um traço de ternura adorna seu rosto - uma visão raramente testemunhada."]},
-    "22": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Am I right, honey?", "Estou certo, querida?"]}
+    "22": {"_quem": "Mother", "_tipo": "301", "Params[1]": ["Mother", "Mãe"], "Params[2]": ["Am I right, honey?", "Estou certa, querida?"]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd02406ba.tab.bytes": {
     "_nome": "Can Anyone Help Me?",
@@ -214,7 +214,7 @@
     "6": {"_quem": "", "_tipo": "301", "Params[2]": ["Freeman presses his hand against his stomach, the phantom pain from the cut still lingering within him.", "Freeman pressiona sua mão contra seu estômago, a dor fantasma do corte ainda permanece dentro dele."]},
     "8": {"_quem": "Freeman", "_tipo": "301", "Params[2]": ["Was it the same for them...", "Foi o mesmo para eles..."]},
     "9": {"_quem": "", "_tipo": "301", "Params[2]": ["As the thought crosses Freeman's mind, an excruciating pain surges from his stomach, causing him to feel as if his organs are melting like wax.", "Enquanto o pensamento atravessa a mente de Freeman, uma dor excruciante surge do estômago, fazendo-o sentir como se seus órgãos estivessem derretendo como cera."]},
-    "10": {"_quem": "Freeman", "_tipo": "301", "Params[2]": ["Ugh...", "Ufa..."]},
+    "10": {"_quem": "Freeman", "_tipo": "301", "Params[2]": ["Ugh...", "Argh..."]},
     "11": {"_quem": "", "_tipo": "301", "Params[2]": ["Freeman can't help but begin to retch. However, all that emerges from his empty stomach is a bitter discharge of acid.", "Freeman não pode evitar de começar a se retrair. No entanto, tudo que emerge de seu estômago vazio é uma amarga descarga de ácido."]},
     "12": {"_quem": "Nina", "_tipo": "301", "Params[2]": ["Brother?", "Irmão?"]},
     "14": {"_quem": "", "_tipo": "301", "Params[2]": ["From behind, he hears some gentle knocks on the door, accompanied by the worried voice of his younger sister, Nina.", "Por trás, ele ouve algumas batidas suaves na porta, acompanhada pela voz preocupada de sua irmã mais nova, Nina."]},
@@ -340,7 +340,7 @@
     "16": {"_quem": "", "_tipo": "301", "Params[2]": ["Freeman's stiff body slightly relaxes upon hearing the news. This means, at the very least, neither he nor his sister will be forced to leave Babylonia.", "O corpo de Freeman relaxa um pouco ao ouvir as notícias. Isso significa, no mínimo, que nem ele nem sua irmã serão forçados a deixar Babylonia."]},
     "17": {"_quem": "Staff Member", "_tipo": "301", "Params[1]": ["Staff Member", "Membro da equipe"], "Params[2]": ["Your affinity is very high, actually, so the military has a proposition for you—we'd like you to join our adaptation experiment for specialized frames.", "Sua afinidade é muito alta, na verdade, então os militares têm uma proposta para você. Gostaríamos que se juntasse ao nosso experimento de adaptação para frames especializados."]},
     "18": {"_quem": "Staff Member", "_tipo": "301", "Params[1]": ["Staff Member", "Membro da equipe"], "Params[2]": ["If the experiment proves successful, you, equipped with a specialized frame, will have the opportunity to directly join an elite squad.", "Se o experimento for bem sucedido, você, equipado com um frame especializado, terá a oportunidade de se juntar diretamente a um esquadrão de elite."]},
-    "20": {"_quem": "Freeman", "_tipo": "301", "Params[2]": ["Specialized frames... Like the ones Gray Raven has?", "frames especializados... Como os Gray Raven tem?"]},
+    "20": {"_quem": "Freeman", "_tipo": "301", "Params[2]": ["Specialized frames... Like the ones Gray Raven has?", "frames especializados... Como a Gray Raven tem?"]},
     "21": {"_quem": "", "_tipo": "301", "Params[2]": ["The staff member gives him a nod.", "O funcionário dá-lhe uma acenada."]},
     "22": {"_quem": "Freeman", "_tipo": "301", "Params[2]": ["Sorry... I'm not interested in joining this program.", "Desculpe... Não estou interessado em entrar neste programa."]},
     "23": {"_quem": "Freeman", "_tipo": "301", "Params[2]": ["Actually, what I'd like to join is... the Engineering Force.", "Na verdade, o que eu gostaria de participar é... A Força de Engenharia."]},

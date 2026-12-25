@@ -32,7 +32,7 @@
     "72": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Good morning, 【kuroname】.", "Bom dia, 【kuroname】."]},
     "76": {"_quem": "", "_tipo": "301", "Params[2]": ["A soft touch caresses your cheek...", "Um toque suave acaricia sua bochecha..."]},
     "78": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["What were you dreaming about? You look like you want to drift back to sleep.", "Com o que estava sonhando? Parece que quer voltar a dormir."]},
-    "81": {"_quem": "", "_tipo": "301", "Params[2]": ["Sunlight streams into the room as Liv gently wipes your face with a warm towel.", "A luz do sol entra no quarto enquanto Liv limpam seu rosto com uma toalha quente."]},
+    "81": {"_quem": "", "_tipo": "301", "Params[2]": ["Sunlight streams into the room as Liv gently wipes your face with a warm towel.", "A luz do sol entra no quarto enquanto Liv limpa seu rosto com uma toalha quente."]},
     "83": {"_tipo": "302", "Params[1]": ["I can do it myself.", "Eu posso fazer isso sozinho."], "Params[3]": ["(Lie back and let Liv continue)", "(Deite-se e deixe Liv continuar)"]},
     "85": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Let me take care of it. We should hurry. I have something I want to do with you today.", "Deixe-me cuidar disso. Devemos nos apressar. Tenho algo que quero fazer com você hoje."]},
     "86": {"_quem": "", "_tipo": "301", "Params[2]": ["She seems to be in high spirits, humming a cheerful little tune.", "Ela parece estar em um espírito alegre, cantarolando uma melodia alegre."]},

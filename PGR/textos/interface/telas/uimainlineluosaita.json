@@ -40,7 +40,7 @@
   "prefab:resource/matrix/8d3267a853488fa1.uab": {
     "_nome": "assets/product/ui/componentprefab/uimainlineluosaita/uimainlineluosaitaphase05.prefab",
     "-7693218996139180126": {"m_Text": ["Claimed", "Resgatado"]},
-    "-7628455645320748453": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]},
+    "-7628455645320748453": {"m_Text": ["Go to Babylonia", "Ir para Babylonia"]},
     "-6526623312551483237": {"m_Text": ["Confirm", "Confirmar"]},
     "-6019502187711622222": {"m_Text": ["Rosetta boosted the army's morale.", "Rosetta elevou o moral do exército."]},
     "-5156514303976874182": {"m_Text": ["Reward Preview", "Visualização da recompensa"]},
@@ -51,8 +51,8 @@
     "1784905100394290628": {"m_Text": ["Babylonia", "Babylonia"]},
     "3013339590656468476": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
     "4406654118122634835": {"m_Text": ["Confirm", "Confirmar"]},
-    "5982786028949045027": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]},
-    "6837194692490116321": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]},
+    "5982786028949045027": {"m_Text": ["Go to Babylonia", "Ir para Babylonia"]},
+    "6837194692490116321": {"m_Text": ["Go to Babylonia", "Ir para Babylonia"]},
     "7156684234697202335": {"m_Text": ["Babylonia", "Babylonia"]},
     "7936639309060498692": {"m_Text": ["Confirm", "Confirmar"]}
   }

@@ -865,12 +865,12 @@
     "4": {"ActorName": ["Navigator", "Navegador"], "ActorTalk": ["Did not expect trouble so early... Fangs system is ready. You're clear to use it.", "Eu não esperava problemas tão cedo... O sistema Presas está pronto. Uso liberado."]}
   },
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_025.tab.bytes": {
-    "1": {"ActorName": ["Female Construct", "Feminino Constructo"], "ActorTalk": ["The most distinctive parts of a civilization eventually become memes, spreading to every corner of it.", "As partes mais marcantes de uma civilização acabam virando memes e se espalham por cada canto dela."]},
+    "1": {"ActorName": ["Female Construct", "Constructo Feminina"], "ActorTalk": ["The most distinctive parts of a civilization eventually become memes, spreading to every corner of it.", "As partes mais marcantes de uma civilização acabam virando memes e se espalham por cada canto dela."]},
     "2": {"ActorName": ["Male Construct", "Masculino Constructo"], "ActorTalk": ["When did you start talking like a poet?", "Desde quando você fala como poeta?"]},
-    "3": {"ActorName": ["Female Construct", "Feminino Constructo"], "ActorTalk": ["Just inspired by the Arctic cyborgs. A civilization's ideals seep into its tech and daily life, turning into memes—and that's why each place ends up different.", "Só me inspirei nos ciborgues do Ártico. Os ideais de uma civilização penetram na tecnologia e no dia a dia dela e viram memes. É por isso que cada lugar acaba diferente."]},
+    "3": {"ActorName": ["Female Construct", "Constructo Feminina"], "ActorTalk": ["Just inspired by the Arctic cyborgs. A civilization's ideals seep into its tech and daily life, turning into memes—and that's why each place ends up different.", "Só me inspirei nos ciborgues do Ártico. Os ideais de uma civilização penetram na tecnologia e no dia a dia dela e viram memes. É por isso que cada lugar acaba diferente."]},
     "4": {"ActorName": ["Male Construct", "Masculino Constructo"], "ActorTalk": ["Differences are great though. More possibilities... even if it means more maintenance headaches.", "Mas diferenças são ótimas. Mais possibilidades... mesmo que isso traga mais dor de cabeça com a manutenção."]},
-    "5": {"ActorName": ["Female Construct", "Feminino Constructo"], "ActorTalk": ["It's not just about maintenance.", "Não é só questão de manutenção."]},
-    "6": {"ActorName": ["Female Construct", "Feminino Constructo"], "ActorTalk": ["When ideals drift so far apart that even our machines become incompatible... won't people—and entire civilizations—struggle to connect too, eventually forming divides we can't bridge?", "Quando os ideais se afastam tanto que até as nossas máquinas ficam incompatíveis... será que as pessoas, e civilizações inteiras, também não vão ter dificuldade para se conectar e acabar formando abismos que não dá para transpor?"]},
+    "5": {"ActorName": ["Female Construct", "Constructo Feminina"], "ActorTalk": ["It's not just about maintenance.", "Não é só questão de manutenção."]},
+    "6": {"ActorName": ["Female Construct", "Constructo Feminina"], "ActorTalk": ["When ideals drift so far apart that even our machines become incompatible... won't people—and entire civilizations—struggle to connect too, eventually forming divides we can't bridge?", "Quando os ideais se afastam tanto que até as nossas máquinas ficam incompatíveis... será que as pessoas, e civilizações inteiras, também não vão ter dificuldade para se conectar e acabar formando abismos que não dá para transpor?"]},
     "7": {"ActorName": ["Male Construct", "Masculino Constructo"], "ActorTalk": ["...You're really overthinking this.", "...Você está pensando demais nisso."]}
   },
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_026.tab.bytes": {
@@ -2041,10 +2041,10 @@
     "8": {"ActorTalk": ["(Are they just angry because they can't understand it...?)", "(Será que é só raiva por não conseguir entender...?)"]}
   },
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000203.tab.bytes": {
-    "1": {"ActorName": ["Rose", "Rosa"], "ActorTalk": ["This is a vulnerable species from the Golden Age—Stellar Asparagus, family Asparagaceae, genus Asparagus.", "Esta é uma espécie vulnerável da Era de Ouro: o Aspargo Estelar, família Asparagaceae, gênero Asparagus."]},
-    "2": {"ActorName": ["Rose", "Rosa"], "ActorTalk": ["It has relatively short flower stalks, but its leaf-like branches are longer and straighter than those of the Fern Asparagus. It's very unique! Everyone, please take a look—", "Tem hastes florais relativamente curtas, mas seus ramos, parecidos com folhas, são mais longos e retos que os do aspargo-samambaia. É muito singular! Pessoal, por favor, deem uma olhada..."]},
-    "3": {"ActorName": ["Rose", "Rosa"], "ActorTalk": ["Whaaaat?! What's going on here?!", "O quêêê?! O que está acontecendo aqui?!"]},
-    "4": {"ActorName": ["Rose", "Rosa"], "ActorTalk": ["Where's my asparagus? Who stole my Stellar Asparagus!", "Cadê o meu aspargo? Quem roubou o meu Aspargo Estelar?!"]},
+    "1": {"ActorName": ["Rose", "Rose"], "ActorTalk": ["This is a vulnerable species from the Golden Age—Stellar Asparagus, family Asparagaceae, genus Asparagus.", "Esta é uma espécie vulnerável da Era de Ouro: o Aspargo Estelar, família Asparagaceae, gênero Asparagus."]},
+    "2": {"ActorName": ["Rose", "Rose"], "ActorTalk": ["It has relatively short flower stalks, but its leaf-like branches are longer and straighter than those of the Fern Asparagus. It's very unique! Everyone, please take a look—", "Tem hastes florais relativamente curtas, mas seus ramos, parecidos com folhas, são mais longos e retos que os do aspargo-samambaia. É muito singular! Pessoal, por favor, deem uma olhada..."]},
+    "3": {"ActorName": ["Rose", "Rose"], "ActorTalk": ["Whaaaat?! What's going on here?!", "O quêêê?! O que está acontecendo aqui?!"]},
+    "4": {"ActorName": ["Rose", "Rose"], "ActorTalk": ["Where's my asparagus? Who stole my Stellar Asparagus!", "Cadê o meu aspargo? Quem roubou o meu Aspargo Estelar?!"]},
     "5": {"ActorTalk": ["It doesn't look like... an asparagus at all.", "Isso não parece... nem um pouco um aspargo."]},
     "6": {"ActorTalk": ["Seems like it's not growing according to your description.", "Parece que ele não está crescendo de acordo com a sua descrição."]}
   },
@@ -2076,7 +2076,7 @@
     "3": {"ActorName": ["Military Drone", "Drone Militar"], "ActorTalk": ["The first floor functions as a logistics transfer hub, where large quantities of military supplies are routed.", "O primeiro andar funciona como centro de transferência logística, por onde passam grandes quantidades de suprimentos militares."]},
     "4": {"ActorName": ["Military Drone", "Drone Militar"], "ActorTalk": ["The main body of the Military Security Area begins above the second floor. You are only considered to have entered the area after passing through the security checkpoint bridge.", "O corpo principal da Área de Segurança Militar começa acima do segundo andar. Só se considera que você entrou na área depois de passar pela ponte do posto de segurança."]},
     "5": {"ActorName": ["Military Drone", "Drone Militar"], "ActorTalk": ["This section also houses the War Conference Room and the Drone Control Room.", "Este setor também abriga a Sala de Conferências de Guerra e a Sala de Controle de Drones."]},
-    "6": {"ActorName": ["Military Drone", "Drone Militar"], "ActorTalk": ["The central elevator runs through all of Babylonia, serving as its primary artery.", "O elevador central atravessa toda a Babylonia e serve como sua artéria principal."]},
+    "6": {"ActorName": ["Military Drone", "Drone Militar"], "ActorTalk": ["The central elevator runs through all of Babylonia, serving as its primary artery.", "O elevador central atravessa Babylonia inteira e serve como sua artéria principal."]},
     "7": {"ActorName": ["Military Drone", "Drone Militar"], "ActorTalk": ["The Military Security Area is orderly and austere, maintained with strict precision.", "A Área de Segurança Militar é organizada e austera, mantida com precisão rigorosa."]},
     "8": {"ActorTalk": ["Please tell me about \"Military Security Area.\"", "Fale sobre a \"Área de Segurança Militar\", por favor."]},
     "9": {"ActorTalk": ["I'm fine.", "Estou bem."]}
@@ -2385,14 +2385,14 @@
     "100198": {"Name": ["Resentful Passerby", "Transeunte ressentido"]},
     "100202": {"Name": ["Huaiyue", "Huayue"], "Title": ["KCC Manager", "Gerente da KCC"]},
     "100100": {"Name": ["Service Robot XMAX", "Robô de serviço XMAX"], "Title": ["Inn Elite Owner", "Dono da Inn Elite"]},
-    "100271": {"Name": ["Rose", "Rosa"], "Title": ["Plant Guide", "Guia de Plantas"]},
+    "100271": {"Name": ["Rose", "Rose"], "Title": ["Plant Guide", "Guia de Plantas"]},
     "100272": {"Name": ["Repaired Kuroro", "Kuroro reparado"]},
     "100275": {"Name": ["Hatted Kuroro", "Kuroro com chapéu"]},
     "100276": {"Name": ["Three Conversing NPCs", "Três NPCs Conversando"]},
     "100277": {"Name": ["Three Conversing NPCs", "Três NPCs Conversando"]},
     "100285": {"Name": ["Two NPCs Conversing", "Dois NPCs conversando"]},
     "100286": {"Name": ["Two NPCs Conversing", "Dois NPCs conversando"]},
-    "100288": {"Name": ["Female Construct 2", "Feminino Constructo 2"]},
+    "100288": {"Name": ["Female Construct 2", "Constructo Feminina 2"]},
     "100321": {"Name": ["Qiu You", "Qiu Você"], "Title": ["Bud Isle Flowers Owner", "Dono da Flores da Ilha dos Botões"]},
     "100011": {"Name": ["Test Mission NPC", "NPC da missão de teste"], "Title": ["Shaoping's Exclusive Test Mission 1002 - Do Not Delete", "Missão de Teste Exclusiva do Shaoping 1002 - Não Excluir"]},
     "100013": {"Name": ["Three Conversing NPCs", "Três NPCs Conversando"]},
@@ -4461,7 +4461,7 @@
     "332": {"Name": ["Quill Pen", "Caneta de pena"]},
     "333": {"Name": ["Sofa", "Sofá"]},
     "337": {"Name": ["Dandelion Bud", "Botão de Dente-de-Leão"]},
-    "338": {"Name": ["Dandelion", "Dente de Leão"]},
+    "338": {"Name": ["Dandelion", "Dandelion"]},
     "340": {"Name": ["Garden Rocking Chair Base", "Base do Balanço de Jardim"]},
     "341": {"Name": ["Garden Rocking Chair Frame", "Estrutura do Balanço de Jardim"]},
     "345": {"Name": ["VR Glasses", "Óculos de realidade virtual"]},
@@ -6507,7 +6507,7 @@
     "4": {"ActorName": ["Projected Lecturer", "Palestrante Projetado"], "ActorTalk": ["With the signing and enactment of The New Earth Codex, the world gradually moved toward unification, paving the way for the establishment of the World Government.", "Com a assinatura e a entrada em vigor do Novo Código da Terra, o mundo avançou aos poucos rumo à unificação, abrindo caminho para a criação do Governo Mundial."]},
     "5": {"ActorName": ["Projected Lecturer", "Palestrante Projetado"], "ActorTalk": ["Through the joint initiative of Dominik, Chief Technician of the Science Council, and Trillard, the first President of the World Government, the F.O.S. Military Command College was formally established.", "Por iniciativa conjunta de Dominik, Técnico-Chefe do Conselho Científico, e Trillard, o primeiro Presidente do Governo Mundial, o Colégio de Comando Militar da F.O.S. foi oficialmente criado."]},
     "6": {"ActorName": ["Projected Lecturer", "Palestrante Projetado"], "ActorTalk": ["The Zero-point Reactor incident occurred, releasing the Punishing Virus, which began to slowly consume Earth, humanity's sole homeland.", "Ocorreu o incidente do Reator de Ponto Zero, que liberou o Vírus Punishing, e este começou a consumir lentamente a Terra, o único lar da humanidade."]},
-    "7": {"ActorName": ["Projected Lecturer", "Palestrante Projetado"], "ActorTalk": ["Led by the World Government, the people of Earth mounted a valiant defense. Yet, facing an unknown enemy, humanity found itself at a temporary disadvantage against the Punishing Virus threat. To preserve the final spark of civilization, the Acadia Evacuation was initiated.", "Liderados pelo Governo Mundial, os povos da Terra montaram uma defesa valente. No entanto, diante de um inimigo desconhecido, a humanidade se viu em desvantagem temporária contra a ameaça do Vírus Punishing. Para preservar a última centelha da civilização, teve início a Evacuação Acádia."]},
+    "7": {"ActorName": ["Projected Lecturer", "Palestrante Projetado"], "ActorTalk": ["Led by the World Government, the people of Earth mounted a valiant defense. Yet, facing an unknown enemy, humanity found itself at a temporary disadvantage against the Punishing Virus threat. To preserve the final spark of civilization, the Acadia Evacuation was initiated.", "Liderados pelo Governo Mundial, os povos da Terra montaram uma defesa valente. No entanto, diante de um inimigo desconhecido, a humanidade se viu em desvantagem temporária contra a ameaça do Vírus Punishing. Para preservar a última centelha da civilização, teve início a Evacuação Acadia."]},
     "8": {"ActorName": ["Projected Lecturer", "Palestrante Projetado"], "ActorTalk": ["The government executed a total of five surface-to-orbit relocations. As humanity's most critical military strategic institution, the current iteration of F.O.S. Military Command College was established in Babylonia following its transformation after the third relocation. The focus of talent cultivation shifted to training specialized commandants.", "O governo realizou, ao todo, cinco realocações da superfície para a órbita. Como a instituição estratégica militar mais importante da humanidade, a versão atual do Colégio de Comando Militar da F.O.S. foi fundada em Babylonia, após a sua transformação, depois da terceira realocação. O foco da formação de talentos passou a ser o treinamento de comandantes especializados."]},
     "9": {"ActorName": ["Kamui", "Kamui"], "ActorTalk": ["Whoa, so formal! Feels like my brain's about to get a stat boost.", "Uau, que formal! Parece que o meu cérebro vai ganhar um bônus de atributo."]},
     "10": {"ActorName": ["Kamui", "Kamui"], "ActorTalk": ["Oh, so F.O.S. dates back to the Golden Age.", "Ah, então a F.O.S. vem desde a Era de Ouro."]},
@@ -8694,7 +8694,7 @@
     "2": {"Text": ["Upon arriving at Dreamglow Gardens, the Gray Raven Commandant receives a message from an unknown sender, only to find secretly taken photos of themself. While following the clues, the suspect escapes. At the same time, the Commandant encounters Karenina and Engineering Force technician Dahei, who are also searching for the culprit.", "Ao chegar aos Jardins do Brilho Onírico, Comandante da Gray Raven recebe uma mensagem de remetente desconhecido com fotos suas tiradas em segredo. Enquanto segue as pistas, a pessoa suspeita escapa. Ao mesmo tempo, encontra Karenina e Dahei, técnico da Força de Engenharia, que também procuram o culpado."]},
     "6": {"Text": ["Stroll through Babylonia from Nanami's perspective", "Passeie por Babylonia pela perspectiva da Nanami"]},
     "7": {"Text": ["Upon arriving at Dreamglow Gardens, the Gray Raven Commandant receives a message from an unknown sender, only to find secretly taken photos of themself. While following the clues, the suspect escapes. At the same time, the Commandant encounters Karenina and Engineering Force technician Dahei, who are also searching for the culprit.", "Ao chegar aos Jardins do Brilho Onírico, Comandante da Gray Raven recebe uma mensagem de remetente desconhecido com fotos suas tiradas em segredo. Enquanto segue as pistas, a pessoa suspeita escapa. Ao mesmo tempo, encontra Karenina e Dahei, técnico da Força de Engenharia, que também procuram o culpado."]},
-    "8": {"Text": ["Ask around in Babylonia about the Gray Raven Commandant's whereabouts", "Pergunte pela Babylonia onde está o Comandante da Gray Raven"]},
+    "8": {"Text": ["Ask around in Babylonia about the Gray Raven Commandant's whereabouts", "Pergunte por Babylonia onde está o Comandante da Gray Raven"]},
     "9": {"Text": ["Upon arriving at Dreamglow Gardens, the Gray Raven Commandant receives a message from an unknown sender, only to find secretly taken photos of themself. While following the clues, the suspect escapes. At the same time, the Commandant encounters Karenina and Engineering Force technician Dahei, who are also searching for the culprit.", "Ao chegar aos Jardins do Brilho Onírico, Comandante da Gray Raven recebe uma mensagem de remetente desconhecido com fotos suas tiradas em segredo. Enquanto segue as pistas, a pessoa suspeita escapa. Ao mesmo tempo, encontra Karenina e Dahei, técnico da Força de Engenharia, que também procuram o culpado."]},
     "10": {"Text": ["Ask Kuroro about the Gray Raven Commandant's location", "Pergunte a Kuroro onde está o Comandante da Gray Raven"]},
     "11": {"Text": ["Upon arriving at Dreamglow Gardens, the Gray Raven Commandant receives a message from an unknown sender, only to find secretly taken photos of themself. While following the clues, the suspect escapes. At the same time, the Commandant encounters Karenina and Engineering Force technician Dahei, who are also searching for the culprit.", "Ao chegar aos Jardins do Brilho Onírico, Comandante da Gray Raven recebe uma mensagem de remetente desconhecido com fotos suas tiradas em segredo. Enquanto segue as pistas, a pessoa suspeita escapa. Ao mesmo tempo, encontra Karenina e Dahei, técnico da Força de Engenharia, que também procuram o culpado."]}
@@ -11295,8 +11295,8 @@
     "101454": {"Name": ["Chela Host (Basic)", "Anfitrião Chela (Básico)"]},
     "101455": {"Name": ["\"Sea Fairy\" (Basic)", "\"Fada do Mar\" (Básico)"]},
     "101456": {"Name": ["Surge Mimicry (Basic)", "Mimetismo de surto (Básico)"]},
-    "101467": {"Name": ["Mr. White", "Sr. Branco"]},
-    "101477": {"Name": ["Mr. White", "Sr. Branco"]}
+    "101467": {"Name": ["Mr. White", "Sr. White"]},
+    "101477": {"Name": ["Mr. White", "Sr. White"]}
   },
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene001/sceneobjecttext/sceneobjecttexts_1001.tab.bytes": {
     "1": {"Name": ["Universal Empty Item With Clicks", "Item Vazio Universal com Cliques"], "InteractOptionTexts[0]": ["[Advance to Babylonia]", "[Avançar para Babylonia]"]}

@@ -33,7 +33,7 @@
     "48": {"_quem": "", "_tipo": "301", "Params[2]": ["Eleanor tosses the terminal to you—clearly unconcerned about your injuries.", "Eleanor joga o terminal para você, claramente sem se preocupar com seus ferimentos."]},
     "49": {"_tipo": "302", "Params[1]": ["(Examine the terminal once more)", "(Examine o terminal mais uma vez)"]},
     "50": {"_quem": "", "_tipo": "301", "Params[2]": ["Your fingers trace the metal frame, brushing over the words about freedom etched along its edges.", "Seus dedos traçam o frame de metal, escovando as palavras sobre liberdade gravadas ao longo de suas bordas."]},
-    "51": {"_tipo": "302", "Params[1]": ["Thank you.", "Obrigado."]},
+    "51": {"_tipo": "302", "Params[1]": ["Thank you.", "Agradeço."]},
     "52": {"_quem": "", "_tipo": "301", "Params[2]": ["The woman takes the terminal and places it back on the table.", "A mulher pega o terminal e coloca na mesa."]},
     "53": {"_tipo": "302", "Params[1]": ["(Walk toward the sofa in the room)", "(Anda em direção ao sofá no quarto)"]},
     "55": {"_quem": "", "_tipo": "301", "Params[2]": ["You lean back into the sofa, carefully avoiding any contact with the wounds.", "Você se inclina para o sofá, evitando qualquer contato com as feridas."]},

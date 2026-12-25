@@ -559,6 +559,17 @@
   "traduzir": false
  },
  {
+  "termo": "Hetero Zone",
+  "traducao": "Zona Hetero",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "floresta globular do capítulo 24",
+  "variantes": [
+   "Heterozona"
+  ],
+  "status": "proposta"
+ },
+ {
   "termo": "Clean Zone",
   "traducao": "Zona Limpa",
   "categoria": "lugar",
@@ -1383,5 +1394,559 @@
   ],
   "status": "aprovado",
   "maiusculas": true
+ },
+ {
+  "termo": "Echo",
+  "traducao": "Echo",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Constructo da Utopia; nunca \"Eco\"",
+  "variantes": [
+   "Eco"
+  ],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Lena",
+  "traducao": "Lena",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capítulo 25",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Cecily",
+  "traducao": "Cecily",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capítulo 25",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Lithos",
+  "traducao": "Lithos",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "Ascendente a serviço de Vonnegut",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Cradle",
+  "traducao": "Cradle",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "garota de manto verde",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Ballard",
+  "traducao": "Ballard",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "instrutor de Watanabe, Generalíssimo do Oásis",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Backhaus",
+  "traducao": "Backhaus",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "companheiro do Esquadrão Oásis",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Nithart",
+  "traducao": "Nithart",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "assistente de Dominik",
+  "variantes": [
+   "Nihart"
+  ],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Trillard",
+  "traducao": "Trillard",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "primeiro presidente do Governo Mundial",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Cyril",
+  "traducao": "Cyril",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "desertor do Oásis",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Zong",
+  "traducao": "Zong",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "soldado do Oásis, Constructo",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Suma",
+  "traducao": "Suma",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Abandonada",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Jerry",
+  "traducao": "Jerry",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "Abandonado",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Nigel",
+  "traducao": "Nigel",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "subordinado de Ballard, \"Escorpião\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Kurono-San",
+  "traducao": "Kurono-San",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "chefe do Grupo Kurono",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Dominik",
+  "traducao": "Dominik",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "fundador do Projeto Gestalt; \"they\" = \"eles\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Pulao",
+  "traducao": "Pulao",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "líder da tripulação que leva o nome dela; apelido \"Yoyo\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Chaofeng",
+  "traducao": "Chaofeng",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "líder militar de Kowloong; \"a Chaofeng\" é a tripulação",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Duheng",
+  "traducao": "Duheng",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "conselheira de Kowloong no Parlamento",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Zhishi",
+  "traducao": "Zhishi",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "soldada da Tripulação da Pulao, neta de Ma",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Hanying",
+  "traducao": "Hanying",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "mecanoide que Pulao chama de \"irmã\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Villier",
+  "traducao": "Villier",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "cientista de Kowloong, irmão de Qu (= Dai)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Landau",
+  "traducao": "Landau",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "criador da Gestalt",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Luwei",
+  "traducao": "Luwei",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "colega de Landau",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Leibowitz",
+  "traducao": "Leibowitz",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "colega de Landau; \"a Pioneer Leibowitz\" é a nave",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Korolev",
+  "traducao": "Korolev",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "engenheiro da estação espacial",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Lustrous",
+  "traducao": "Lustrous",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "vice-diretora da Seção 1",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Schulz",
+  "traducao": "Schulz",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "mecanoide nascido da \"Consciência de Teste 04\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Zavier",
+  "traducao": "Zavier",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "mecanoide aliado de Nanami",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Lesti",
+  "traducao": "Lesti",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Constructo do Tribunal de Controle",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Shorthalt",
+  "traducao": "Shorthalt",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "capítulo 26",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Cinderelik",
+  "traducao": "Cinderelik",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "capítulo 26",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Utopia",
+  "traducao": "Utopia",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "filial da Kurono, sem artigo; \"Protocolos de Utopia\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "New Oakley",
+  "traducao": "New Oakley",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "cidade do capítulo 27; fica em inglês",
+  "variantes": [
+   "Nova Oakley",
+   "Novo Oakley"
+  ],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Constellia",
+  "traducao": "Constellia",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "fica em inglês",
+  "variantes": [
+   "Constelia",
+   "Constella"
+  ],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "The Nighter",
+  "traducao": "o Nighter",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "navio de Kowloong",
+  "variantes": [
+   "O Noturno"
+  ],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Longinus Arsenal",
+  "traducao": "Arsenal Longinus",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "capítulo 27",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Atlantis",
+  "traducao": "Atlantis",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "reator; em inglês na história (capítulos 15 e 28)",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false,
+  "maiusculas": true
+ },
+ {
+  "termo": "Aurora Squad",
+  "traducao": "Esquadrão Aurora",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "capítulo 25",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Aurora Bastion",
+  "traducao": "Bastião Aurora",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "capítulo 25",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Kowloong Crew",
+  "traducao": "Tripulação de Kowloong",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Pulao Crew",
+  "traducao": "Tripulação da Pulao",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "nas lembranças, \"Tripulação Pulao\"",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Security Intelligence Bureau",
+  "traducao": "Departamento de Inteligência e Segurança",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "capítulo 27",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Tall Guy",
+  "traducao": "Grandalhão",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "Constructo do capítulo 27; também o robô da estação no 28",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Paper Crane",
+  "traducao": "Tsuru de Papel",
+  "categoria": "personagem",
+  "genero": null,
+  "notas": "capítulo 26",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Project Eden",
+  "traducao": "Projeto Éden",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Project Orient",
+  "traducao": "Projeto Oriente",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Projeto Orient"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Project Ark",
+  "traducao": "Projeto Arca",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 28",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Great Evacuation",
+  "traducao": "Grande Evacuação",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Light Wall",
+  "traducao": "Muralha de Luz",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "defesa de Kowloong",
+  "variantes": [
+   "Parede de Luz",
+   "Muralha da Luz"
+  ],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Hetero-Core",
+  "traducao": "Heteronúcleo",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Hetero-Núcleo"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Aeon Reforged",
+  "traducao": "Era Reforjada",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "título do capítulo 27",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Polaris Bond",
+  "traducao": "Laço de Polaris",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "título do capítulo 28",
+  "variantes": [
+   "Ligação Polaris"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dragonbane",
+  "traducao": "Dragonbane",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "arma de Qu; \"a Dragonbane\"",
+  "variantes": [],
+  "status": "proposta",
+  "traduzir": false
  }
 ]
