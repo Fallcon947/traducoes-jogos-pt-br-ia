@@ -131,7 +131,7 @@ Revisar capítulo por capítulo, na ordem da história, para ter o contexto cont
 
 | Bloco | Sinalizados | Sugestões | Consumo | Estado |
 |---|---:|---:|---|---|
-| 01 História principal, do capítulo 25 em diante, e 02 História oculta, da 17 em diante (divididas abaixo) | 616 | 647 | muito alto | ⬜ |
+| 01 História principal, do capítulo 29 em diante, e 02 História oculta, da 17 em diante (divididas abaixo) | 523 | 631 | muito alto | ⬜ |
 | Afinidade | 544 | 718 | muito alto | ⬜ |
 | 12 Eventos festivos | 448 | 492 | muito alto | ⬜ |
 | 03 Floating Record | 429 | 427 | muito alto | ⬜ |
@@ -150,14 +150,13 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 
 | Bloco | Capítulos principais | Histórias ocultas | Sinalizados (principal + oculta) | Sugestões (principal + oculta) | Consumo | Estado |
 |---|---|---|---:|---:|---|---|
-| 1 | 25 Everglowing Justice a 28 Polaris Bond | — | 93 | 16 | médio | ⬜ |
-| 2 | 29 Source Beacon a 31 Shaper's Ripples | — | 86 | 56 | médio | ⬜ |
-| 3 | 32 To the Galaxies a 34 Dream till the Timeless End | — | 88 | 84 | médio | ⬜ |
-| 4 | 35 Echoes Adrift a 38 Sightline Breach | — | 84 | 70 | médio | ⬜ |
-| 5 | 39 Withering Crown a 41 Homecoming Voyage | — | 113 | 100 | alto | ⬜ |
-| 6 | 42 Steering By Light | 17 Steering By Light (786 textos) | 48 + 6 | 87 + 13 | médio | ⬜ |
-| 7 | 43 Anchored in Faith | 18 Anchored in Faith (535 textos) | 49 + 3 | 125 + 8 | médio | ⬜ |
-| 8 | 44 A Comet's Afterglow | — | 46 | 88 | médio | ⬜ |
+| 1 | 29 Source Beacon a 31 Shaper's Ripples | — | 86 | 56 | médio | ⬜ |
+| 2 | 32 To the Galaxies a 34 Dream till the Timeless End | — | 88 | 84 | médio | ⬜ |
+| 3 | 35 Echoes Adrift a 38 Sightline Breach | — | 84 | 70 | médio | ⬜ |
+| 4 | 39 Withering Crown a 41 Homecoming Voyage | — | 113 | 100 | alto | ⬜ |
+| 5 | 42 Steering By Light | 17 Steering By Light (786 textos) | 48 + 6 | 87 + 13 | médio | ⬜ |
+| 6 | 43 Anchored in Faith | 18 Anchored in Faith (535 textos) | 49 + 3 | 125 + 8 | médio | ⬜ |
+| 7 | 44 A Comet's Afterglow | — | 46 | 88 | médio | ⬜ |
 
 - Comando de cada capítulo: `python extrator/revisar.py capitulo "historia/01 Historia principal/<arquivo>"` e, para a oculta, `python extrator/revisar.py capitulo "historia/02 Historia oculta/<arquivo>"`. Andamento: `revisar.py capitulos "historia/01"` e `revisar.py capitulos "historia/02"`.
 - Leia inteiras também as cenas sem itens sinalizados: a varredura não pega tudo.
@@ -165,7 +164,6 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 - Leia o capítulo inteiro (não só os itens sinalizados), escreva o resumo e só então corrija. Nos capítulos 00 a 12, isso achou erros que a varredura não pegou: Comandante com gênero na narração, "corrupto" por Corrompido, "estrutura" por frame, "força tarefa".
 - Os capítulos com mais itens (31, 40 a 44) concentram as sugestões dos agentes: confira-as com cuidado antes de aceitar.
 - Importe ao fim de cada bloco, para que a varredura do bloco seguinte já parta do texto corrigido.
-- Bloco 1: a narração em 2ª pessoa do cap. 28 (Polaris Bond, cenas `moviezx04230*`) trata o Comandante no masculino ("o deixa", "encostado", "muito bom"). Reescreva na forma neutra.
 
 ### 4.2 Instruções
 

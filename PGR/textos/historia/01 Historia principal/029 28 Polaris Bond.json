@@ -7885,7 +7885,7 @@
     "131": {"_tipo": "307", "Params[0]": ["I have returned, having completed my initial task.", "Eu voltei, com a minha tarefa inicial cumprida."]},
     "132": {"_quem": "", "_tipo": "301", "Params[2]": ["I have returned, having completed my initial task.", "Eu voltei, tendo completado minha tarefa inicial."]},
     "134": {"_tipo": "307", "Params[0]": ["Humanity's future is no more; machines will forge their own world.", "O futuro da humanidade não existe mais. As máquinas forjarão o seu próprio mundo."]},
-    "135": {"_quem": "", "_tipo": "301", "Params[2]": ["Humanity's future is no more; machines will forge their own world.", "O futuro da humanidade não existe mais, as máquinas forjarão seu próprio mundo."]},
+    "135": {"_quem": "", "_tipo": "301", "Params[2]": ["Humanity's future is no more; machines will forge their own world.", "O futuro da humanidade não existe mais. As máquinas forjarão o seu próprio mundo."]},
     "137": {"_tipo": "307", "Params[0]": ["And in this world, there will be but one reign.", "E, neste mundo, haverá um só reinado."]},
     "138": {"_quem": "", "_tipo": "301", "Params[2]": ["And in this world, there will be but one reign.", "E neste mundo, haverá apenas um reinado."]},
     "145": {"_quem": "", "_tipo": "301", "Params[2]": ["Suddenly, a dazzling burst of white light explodes from beneath the Tabula Akasha, glowing like a newborn sun.", "De repente, uma luz branca ofuscante explode debaixo da Tabula Akasha e brilha como um sol recém-nascido."]},
