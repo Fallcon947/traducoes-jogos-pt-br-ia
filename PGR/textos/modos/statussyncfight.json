@@ -2041,10 +2041,10 @@
     "8": {"ActorTalk": ["(Are they just angry because they can't understand it...?)", "(Será que é só raiva por não conseguir entender...?)"]}
   },
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc9000203.tab.bytes": {
-    "1": {"ActorName": ["Rose", "Rosa"], "ActorTalk": ["This is a vulnerable species from the Golden Age—Stellar Asparagus, family Asparagaceae, genus Asparagus.", "Esta é uma espécie vulnerável da Era de Ouro: o Aspargo Estelar, família Asparagaceae, gênero Asparagus."]},
-    "2": {"ActorName": ["Rose", "Rosa"], "ActorTalk": ["It has relatively short flower stalks, but its leaf-like branches are longer and straighter than those of the Fern Asparagus. It's very unique! Everyone, please take a look—", "Tem hastes florais relativamente curtas, mas seus ramos, parecidos com folhas, são mais longos e retos que os do aspargo-samambaia. É muito singular! Pessoal, por favor, deem uma olhada..."]},
-    "3": {"ActorName": ["Rose", "Rosa"], "ActorTalk": ["Whaaaat?! What's going on here?!", "O quêêê?! O que está acontecendo aqui?!"]},
-    "4": {"ActorName": ["Rose", "Rosa"], "ActorTalk": ["Where's my asparagus? Who stole my Stellar Asparagus!", "Cadê o meu aspargo? Quem roubou o meu Aspargo Estelar?!"]},
+    "1": {"ActorName": ["Rose", "Rose"], "ActorTalk": ["This is a vulnerable species from the Golden Age—Stellar Asparagus, family Asparagaceae, genus Asparagus.", "Esta é uma espécie vulnerável da Era de Ouro: o Aspargo Estelar, família Asparagaceae, gênero Asparagus."]},
+    "2": {"ActorName": ["Rose", "Rose"], "ActorTalk": ["It has relatively short flower stalks, but its leaf-like branches are longer and straighter than those of the Fern Asparagus. It's very unique! Everyone, please take a look—", "Tem hastes florais relativamente curtas, mas seus ramos, parecidos com folhas, são mais longos e retos que os do aspargo-samambaia. É muito singular! Pessoal, por favor, deem uma olhada..."]},
+    "3": {"ActorName": ["Rose", "Rose"], "ActorTalk": ["Whaaaat?! What's going on here?!", "O quêêê?! O que está acontecendo aqui?!"]},
+    "4": {"ActorName": ["Rose", "Rose"], "ActorTalk": ["Where's my asparagus? Who stole my Stellar Asparagus!", "Cadê o meu aspargo? Quem roubou o meu Aspargo Estelar?!"]},
     "5": {"ActorTalk": ["It doesn't look like... an asparagus at all.", "Isso não parece... nem um pouco um aspargo."]},
     "6": {"ActorTalk": ["Seems like it's not growing according to your description.", "Parece que ele não está crescendo de acordo com a sua descrição."]}
   },
@@ -2385,7 +2385,7 @@
     "100198": {"Name": ["Resentful Passerby", "Transeunte ressentido"]},
     "100202": {"Name": ["Huaiyue", "Huayue"], "Title": ["KCC Manager", "Gerente da KCC"]},
     "100100": {"Name": ["Service Robot XMAX", "Robô de serviço XMAX"], "Title": ["Inn Elite Owner", "Dono da Inn Elite"]},
-    "100271": {"Name": ["Rose", "Rosa"], "Title": ["Plant Guide", "Guia de Plantas"]},
+    "100271": {"Name": ["Rose", "Rose"], "Title": ["Plant Guide", "Guia de Plantas"]},
     "100272": {"Name": ["Repaired Kuroro", "Kuroro reparado"]},
     "100275": {"Name": ["Hatted Kuroro", "Kuroro com chapéu"]},
     "100276": {"Name": ["Three Conversing NPCs", "Três NPCs Conversando"]},
@@ -4461,7 +4461,7 @@
     "332": {"Name": ["Quill Pen", "Caneta de pena"]},
     "333": {"Name": ["Sofa", "Sofá"]},
     "337": {"Name": ["Dandelion Bud", "Botão de Dente-de-Leão"]},
-    "338": {"Name": ["Dandelion", "Dente de Leão"]},
+    "338": {"Name": ["Dandelion", "Dandelion"]},
     "340": {"Name": ["Garden Rocking Chair Base", "Base do Balanço de Jardim"]},
     "341": {"Name": ["Garden Rocking Chair Frame", "Estrutura do Balanço de Jardim"]},
     "345": {"Name": ["VR Glasses", "Óculos de realidade virtual"]},
@@ -11295,8 +11295,8 @@
     "101454": {"Name": ["Chela Host (Basic)", "Anfitrião Chela (Básico)"]},
     "101455": {"Name": ["\"Sea Fairy\" (Basic)", "\"Fada do Mar\" (Básico)"]},
     "101456": {"Name": ["Surge Mimicry (Basic)", "Mimetismo de surto (Básico)"]},
-    "101467": {"Name": ["Mr. White", "Sr. Branco"]},
-    "101477": {"Name": ["Mr. White", "Sr. Branco"]}
+    "101467": {"Name": ["Mr. White", "Sr. White"]},
+    "101477": {"Name": ["Mr. White", "Sr. White"]}
   },
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene001/sceneobjecttext/sceneobjecttexts_1001.tab.bytes": {
     "1": {"Name": ["Universal Empty Item With Clicks", "Item Vazio Universal com Cliques"], "InteractOptionTexts[0]": ["[Advance to Babylonia]", "[Avançar para Babylonia]"]}

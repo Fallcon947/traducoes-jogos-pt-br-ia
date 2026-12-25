@@ -262,7 +262,7 @@
     "638": {"_quem": "", "_tipo": "301", "Params[2]": ["She doesn't answer. With the violin playing softly, the girl begins to hum, completely absorbed in the music.", "Ela não responde. Com o violino tocando suavemente, a garota começa a cantarolar, completamente absorvida pela música."]},
     "639": {"_tipo": "302", "Params[1]": ["(She's off-key again.)", "Ela está desorientada de novo."], "Params[3]": ["(Cute.)", "(Fofo.)"]},
     "641": {"_quem": "Teddy", "_tipo": "301", "Params[2]": ["This melody would make a perfect interlude... I wonder if Gerald would mind if I added it to my song.", "Esta melodia daria um perfeito interlúdio... Será que Gerald se importaria se eu adicionasse à minha música?"]},
-    "642": {"_tipo": "302", "Params[1]": ["The one you're preparing for the Constellia Music Festival?", "Aquele que está preparando para o Festival de Música Constella?"]},
+    "642": {"_tipo": "302", "Params[1]": ["The one you're preparing for the Constellia Music Festival?", "Aquele que está preparando para o Festival de Música Constellia?"]},
     "644": {"_quem": "Teddy", "_tipo": "301", "Params[2]": ["Yes. It's my most important piece for now.", "Sim. É a minha peça mais importante por enquanto."]},
     "645": {"_tipo": "302", "Params[1]": ["(Record Teddy's humming.)", "(Record Teddy's zumbido.)"]},
     "650": {"_quem": "", "_tipo": "301", "Params[2]": ["The violin music continues late into the night. Before it stops, you've already fallen asleep from the day's exhaustion.", "A música de violino continua tarde da noite. Antes que pare, você já dormiu desde o esgotamento do dia."]},
