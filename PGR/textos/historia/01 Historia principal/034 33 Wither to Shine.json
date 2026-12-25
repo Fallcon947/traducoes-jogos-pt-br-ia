@@ -3014,7 +3014,7 @@
     "122": {"_quem": "System", "_tipo": "301", "Params[1]": ["System", "Sistema"], "Params[2]": ["Welcome back. You have 27 offline messages. Would you like to play them?", "Bem-vindo de volta. Você tem 27 mensagens off-line. Gostaria de tocá-los?"]},
     "130": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["We're all looking for you, Commandant. No matter where you are now, please don't give up hope.", "Estamos todos procurando por você, Comandante. Não importa onde esteja agora, por favor, não perca a esperança."]},
     "138": {"_quem": "Shorthalt", "_tipo": "301", "Params[1]": ["Shorthalt", "Shorthalt"], "Params[2]": ["Our top priority now is to find where Lithos stores the M.I.N.D.s. Only by killing him can we escape.", "Nossa prioridade agora é encontrar onde Lithos armazena as M.I.N.D.s. Só matando-o podemos escapar."]},
-    "141": {"_tipo": "304", "Params[0]": ["Voodoo-001", "Vodu- 001"]},
+    "141": {"_tipo": "304", "Params[0]": ["Voodoo-001", "Voodoo-001"]},
     "142": {"_tipo": "304", "Params[0]": ["The experiment was a success. She became Loki's new vessel, the host of all her uncontrollable emotions.", "O experimento foi um sucesso. Ela se tornou a nova nave de Loki, o anfitrião de todas as suas emoções incontroláveis."]},
     "143": {"_tipo": "304", "Params[0]": ["This method can definitely be used to awaken Cthylla, for her consciousness also suffers from similar flaws.", "Este método pode ser usado para despertar Cthylla, pois sua consciência também sofre de falhas semelhantes."]},
     "149": {"_quem": "", "_tipo": "301", "Params[2]": ["And...", "E..."]},
