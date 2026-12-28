@@ -788,7 +788,7 @@
     "9": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["When the skylarks sing the overture of spring, the lovers search for the song of love in the maze...", "Quando os cotovias cantam a abertura da primavera, os amantes procuram a canção de amor no labirinto..."]},
     "10": {"_tipo": "302", "Params[1]": ["That sounds lovely.", "Parece adorável."]},
     "11": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["This is a rare opportunity. It's wonderful that we passed this test.", "Esta é uma oportunidade rara. É maravilhoso que tenhamos passado neste teste."]},
-    "12": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Do you want to dance with me, Conductor?", "Quer dançar comigo, Maestro?"]},
+    "12": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Do you want to dance with me, Conductor?", "Quer dançar comigo, Regente?"]},
     "13": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Accompanied by the waves, we dance to the melodies of the skylarks' songs...", "Acompanhados pelas ondas, dançamos com as melodias das canções dos skylarks..."]},
     "14": {"_quem": "", "_tipo": "301", "Params[2]": ["The smiling girl reaches out to you.", "A garota sorridente te procura."]},
     "15": {"_tipo": "302", "Params[1]": ["Of course.", "Claro."]},

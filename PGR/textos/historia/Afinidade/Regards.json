@@ -55,7 +55,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg15506ea.tab.bytes": {
     "_nome": "Regards",
-    "4": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Then... goodbye, Conductor.", "Então... Adeus, Maestro."]},
+    "4": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Then... goodbye, Conductor.", "Então... Adeus, Regente."]},
     "5": {"_tipo": "302", "Params[1]": ["Bye.", "Tchau."]},
     "7": {"_quem": "", "_tipo": "301", "Params[2]": ["The show has ended, and the night has sunk deep. It's time for farewells.", "O show terminou, e a noite foi fundo. É hora de despedidas."]},
     "9": {"_quem": "", "_tipo": "301", "Params[2]": ["The evening breeze grazes streets with scattered lights, past the dancing shadows of trees that rustle softly in response.", "A brisa da noite pasta ruas com luzes dispersas, passando pelas sombras dançantes de árvores que rugem suavemente em resposta."]},
@@ -75,7 +75,7 @@
     "79": {"_quem": "", "_tipo": "301", "Params[2]": ["She tries to ignore the flutter in her heart, yet her parched lips can only produce meaningless excuses.", "Ela tenta ignorar o movimento em seu coração, mas seus lábios secos só podem produzir desculpas sem sentido."]},
     "81": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Without you, I might've stayed lost in that half-empty shell of a memory, never seen again...", "Sem você, eu poderia ter ficado perdido naquela memória vazia, nunca mais vista."]},
     "82": {"_quem": "", "_tipo": "301", "Params[2]": ["No, she didn't mean to say something so shallow, but that person had probably already guessed her true feelings.", "Não, ela não quis dizer algo tão superficial, mas essa pessoa já deve ter adivinhado seus sentimentos verdadeiros."]},
-    "88": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["...Conductor, could you stay a little longer?", "...Condutor, pode ficar mais um pouco?"]},
+    "88": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["...Conductor, could you stay a little longer?", "...Regente, pode ficar mais um pouco?"]},
     "93": {"_quem": "", "_tipo": "301", "Params[2]": ["Her racing heart makes her body act before reason takes over.", "Seu coração acelerado faz seu corpo agir antes que a razão assuma o controle."]},
     "100": {"_quem": "", "_tipo": "301", "Params[2]": ["Selena gently tugs at the person's sleeve. She abandons the reserve that has bound her until now.", "Selena gentilmente puxa a manga da pessoa. Ela abandona a reserva que a amarrou até agora."]},
     "103": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Just like how you stood close to me just now... I want to be close to you too.", "Assim como você ficou perto de mim agora... Eu também quero estar perto de você."]},

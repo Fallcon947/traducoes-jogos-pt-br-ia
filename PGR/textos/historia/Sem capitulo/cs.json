@@ -383,11 +383,11 @@
     "32": {"_quem": "Aleksei", "_tipo": "301", "Params[2]": ["Wandering into a crossfire zone for no reason—were you trying to get yourself killed?", "Entrar numa zona de fogo cruzado sem motivo... estava tentando se matar?"]}
   },
   "assets/temp/bytes/client/movie/movies/moviecs00216ba.tab.bytes": {
-    "7": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=80>Selena—</size></color>", "<color=#ffffffff><size=80>Selena—</size></color>"]},
+    "7": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=80>Selena—</size></color>", "<color=#ffffffff><size=80>Selena...</size></color>"]},
     "8": {"_tipo": "309", "Params[1]": ["Selena—", "Selena—"]},
-    "15": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=80>—Iris</size></color>", "<color=#ffffffff><size=80>—Iris</size></color>"]},
+    "15": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=80>—Iris</size></color>", "<color=#ffffffff><size=80>...Iris</size></color>"]},
     "16": {"_tipo": "309", "Params[1]": ["—Iris", "—Íris"]},
-    "23": {"_quem": "", "_tipo": "301", "Params[2]": ["The memories of fighting beside Selena feel close yet worlds away. They are shattered chips sliced by distorted time, interweaving and rising in your mind.", "As lembranças de lutar ao lado de Selena parecem próximas e, ao mesmo tempo, a mundos de distância. São fragmentos estilhaçados, cortados por um tempo distorcido, que se entrelaçam e emergem na sua mente."]},
+    "23": {"_quem": "", "_tipo": "301", "Params[2]": ["The memories of fighting beside Selena feel close yet worlds away. They are shattered chips sliced by distorted time, interweaving and rising in your mind.", "As memórias de lutar ao lado de Selena parecem próximas e, ao mesmo tempo, a mundos de distância. São estilhaços cortados pelo tempo distorcido, que se entrelaçam e emergem na sua mente."]},
     "30": {"_tipo": "307", "Params[0]": ["Miracles will surely bloom with the dawn.", "Milagres certamente vão florescer com o amanhecer."]},
     "31": {"_tipo": "309", "Params[1]": ["Miracles will surely bloom with the dawn.", "Milagres certamente vão florescer com o amanhecer."]},
     "35": {"_tipo": "307", "Params[0]": ["Because—", "Porque—"]},

@@ -2177,5 +2177,248 @@
    "Estrelas Enredadas"
   ],
   "status": "proposta"
+ },
+ {
+  "termo": "Conductor",
+  "traducao": "Regente",
+  "categoria": "tratamento",
+  "genero": "m",
+  "notas": "sem gênero nas falas diretas; \"o Regente\" em 3ª pessoa",
+  "variantes": [],
+  "status": "proposta",
+  "contexto": "Selena falando do jogador"
+ },
+ {
+  "termo": "Conductor",
+  "traducao": "Condutor",
+  "categoria": "personagem",
+  "genero": "m",
+  "contexto": "mecanoide que conduz o trem",
+  "notas": "The Night Train on Reunion e Godfall Revelation (\"Condutor do Trem\")",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Selena",
+  "traducao": "Selena",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "Constructo da WGAA; no capítulo 34, sob o nome Iris",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Enora Lueya",
+  "traducao": "Enora Lueya",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capítulo 34: Constructo ruiva vinda de outro \"galho\" do tempo",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dandelion",
+  "traducao": "Dandelion",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capítulo 34: escritora",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Jonathan",
+  "traducao": "Jonathan",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "capítulo 34: advogado do Governo Unido",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "The New Earth Codex",
+  "traducao": "Códice da Nova Terra",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 34",
+  "variantes": [
+   "Códex da Nova Terra"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Fast City",
+  "traducao": "Fast City",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "capítulo 34; sem artigo",
+  "variantes": [
+   "Cidade Rápida"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Time Prison",
+  "traducao": "Prisão do Tempo",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "capítulo 34",
+  "variantes": [
+   "Prisão Temporal",
+   "Prisão Temporária"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Line Spacing",
+  "traducao": "Espaçamento entre linhas",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 34: contagem dos ciclos",
+  "variantes": [
+   "Espaçamento de linha"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "River of Time",
+  "traducao": "Rio do Tempo",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Sage",
+  "traducao": "Sábia",
+  "categoria": "tratamento",
+  "genero": "f",
+  "notas": "capítulo 32: como os Despertos chamam a Nanami; \"Sagemachina\" fica",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Trailblazer",
+  "traducao": "Trailblazer",
+  "categoria": "personagem",
+  "genero": "m",
+  "notas": "capítulo 32: mecanoide da Igreja de Machina",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Haicma",
+  "traducao": "Haicma",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capítulo 32",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Arcana",
+  "traducao": "Arcana",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capítulo 32",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Eternal Winter",
+  "traducao": "Inverno Eterno",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 32",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Keystaff",
+  "traducao": "Keystaff",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 33",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "High Wall",
+  "traducao": "Muro Alto",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 33: nome de final",
+  "variantes": [],
+  "status": "proposta",
+  "maiusculas": true
+ },
+ {
+  "termo": "Substance-0",
+  "traducao": "Substância-0",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "capítulo 33: o Vírus Punishing na civilização de Ishmael",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Raheleh",
+  "traducao": "Raheleh",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capítulo 33: professora de Ishmael",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Etha",
+  "traducao": "Etha",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capítulo 33: colega de Ishmael",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "heat death",
+  "traducao": "morte térmica",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "capítulo 33",
+  "variantes": [
+   "Calor Morte"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Wither to Shine",
+  "traducao": "Murchar para Brilhar",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "título do capítulo 33",
+  "variantes": [
+   "Definhar para Brilhar"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Dream till the Timeless End",
+  "traducao": "Sonhar até o Fim dos Tempos",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "título do capítulo 34",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Great Tombstone",
+  "traducao": "Grande Lápide",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "capítulos 32 e 33: monumento e assentamento",
+  "variantes": [
+   "Grande Túmulo"
+  ],
+  "status": "proposta"
  }
 ]

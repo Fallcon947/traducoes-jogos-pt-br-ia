@@ -184,7 +184,7 @@
     "_nome": "Hydrangea Gala",
     "3": {"_tipo": "302", "Params[1]": ["Let's go with this piece. It's perfect for piano four hands.", "Vamos com esta peça. É perfeito para piano de quatro mãos."]},
     "5": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["I agree. We're really on the same wavelength here.", "Concordo. Estamos no mesmo comprimento de onda."]},
-    "6": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Well then... Are you ready, Conductor?", "Bem, então... Está pronto, condutor?"]},
+    "6": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Well then... Are you ready, Conductor?", "Bem, então... Podemos começar, Regente?"]},
     "7": {"_tipo": "302", "Params[1]": ["Let's get started.", "Vamos começar."]},
     "11": {"_quem": "", "_tipo": "301", "Params[2]": ["Browsing through the sheet music, you press the keys. The melodious piano notes flow through the air, drawing passersby to stop and listen.", "Passando pela partitura, você aperta as teclas. As melodiosas notas de piano fluem pelo ar, atraindo os transeuntes para parar e ouvir."]},
     "12": {"_quem": "", "_tipo": "301", "Params[2]": ["Selena places both hands on the piano keys, closes her eyes, and feels the pulse of the melody.", "Selena coloca as duas mãos nas teclas do piano, fecha os olhos e sente o pulso da melodia."]},
@@ -269,11 +269,11 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehd03610ba.tab.bytes": {
     "_nome": "Hydrangea Gala",
-    "4": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Conductor, thank you for sharing this unforgettable day with me.", "Maestro, obrigada por compartilhar este dia inesquecível comigo."]},
+    "4": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Conductor, thank you for sharing this unforgettable day with me.", "Regente, obrigada por compartilhar este dia inesquecível comigo."]},
     "6": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["The festival you orchestrated went so smoothly, everything was perfectly in order.", "O festival que você organizou foi tão tranquilo, que tudo estava perfeitamente em ordem."]},
     "7": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["The atmosphere here has sparked my interest in Hydrangea Island's culture.", "A atmosfera aqui despertou meu interesse na cultura da Ilha Hydrangea."]},
     "9": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Inspired by this theme, I've composed a new piece that I'd like to play for you now.", "Inspirado neste tema, compus uma nova peça que gostaria de tocar para você agora."]},
-    "10": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["After listening, would you share your thoughts with me, Conductor?", "Depois de ouvir, você compartilharia seus pensamentos comigo, maestro?"]}
+    "10": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["After listening, would you share your thoughts with me, Conductor?", "Depois de ouvir, você compartilharia seus pensamentos comigo, Regente?"]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd03612ba.tab.bytes": {
     "_nome": "Hydrangea Gala",
