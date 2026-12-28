@@ -545,6 +545,9 @@
   },
   "113": {
    "Params[0]": "Só existe um caminho para o futuro: encontre o seu ódio perdido."
+  },
+  "114": {
+   "Params[2]": "Só existe um caminho para o futuro: encontre o seu ódio perdido."
   }
  },
  "moviezx04403ba": {
@@ -948,6 +951,9 @@
   "5": {
    "Params[0]": "O Agente Zero e Selene se tornaram um só. Transformados na \"estrela sombria\" envolta em arcos elétricos, em sua nova forma, eles se abatem sobre Babylonia."
   },
+  "6": {
+   "Params[2]": "O Agente Zero e Selene se tornaram um só. Transformados na \"estrela sombria\" envolta em arcos elétricos, em sua nova forma, eles se abatem sobre Babylonia."
+  },
   "9": {
    "Params[0]": "<b>O predador de aparência mais estranha até hoje se libertou de suas antigas correntes e entrou num pasto onde pode caçar à vontade.</b>"
   },
@@ -1067,6 +1073,9 @@
   },
   "120": {
    "Params[0]": "Este farol da esperança humana agora oscila à beira do colapso."
+  },
+  "121": {
+   "Params[2]": "Este farol da esperança humana agora oscila à beira do colapso."
   },
   "125": {
    "Params[0]": "Nível dos Motores"
@@ -4738,14 +4747,23 @@
   "8": {
    "Params[0]": "\"Não, tem algo errado...\""
   },
+  "9": {
+   "Params[2]": "\"Não, tem algo errado...\""
+  },
   "11": {
    "Params[2]": "A massa carmesim para por um momento, se reajusta e volta a se agitar e se aglutinar."
   },
   "13": {
    "Params[0]": "\"Aquela arma nas mãos dos humanos... que incômodo...\""
   },
+  "14": {
+   "Params[2]": "\"Aquela arma nas mãos dos humanos... que incômodo...\""
+  },
   "16": {
    "Params[0]": "\"Se o raio da explosão fosse só um pouco maior, eu teria perdido esta forma por completo...\""
+  },
+  "17": {
+   "Params[2]": "\"Se o raio da explosão fosse só um pouco maior, eu teria perdido esta forma por completo...\""
   },
   "21": {
    "Params[2]": "Depois de mais de meia hora de fusão agonizante, a garota imortal finalmente emerge da Maré Vermelha, retorcida e dilacerada."
@@ -5340,6 +5358,9 @@
   },
   "211": {
    "Params[0]": "Naquele dia, além do Portal da Torre Inver-Hetero, ela entrou num túnel etéreo banhado pela luz das estrelas."
+  },
+  "212": {
+   "Params[2]": "Naquele dia, além do Portal da Torre Inver-Hetero, ela entrou num túnel etéreo banhado pela luz das estrelas."
   },
   "214": {
    "Params[2]": "No plano de Selene, Luna seria sua \"chave\", o meio de voltar por inteiro ao passado."

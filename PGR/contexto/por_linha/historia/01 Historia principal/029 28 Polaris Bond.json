@@ -1153,6 +1153,9 @@
   "311": {
    "Params[0]": "\"A partir de hoje, o Dr. ███ é transferido de Kowloong para dirigir a Seção 3 do Conselho Científico.\""
   },
+  "313": {
+   "Params[2]": "\"A partir de hoje, o Dr. ███ é transferido de Kowloong para dirigir a Seção 3 do Conselho Científico.\""
+  },
   "314": {
    "Params[2]": "O estranho é que este documento, que parece uma ordem de transferência, não diz quem a emitiu, e o nome mais importante está riscado."
   },
@@ -1165,8 +1168,14 @@
   "326": {
    "Params[0]": "...Seja como for, acredito que tanto MPA-01 quanto MPL-00 são as chaves certas para o futuro."
   },
+  "327": {
+   "Params[2]": "...Seja como for, acredito que tanto MPA-01 quanto MPL-00 são as chaves certas para o futuro."
+  },
   "329": {
    "Params[0]": "É nisso que nós, os velhos da Seção 3, acreditamos...\"\""
+  },
+  "330": {
+   "Params[2]": "É nisso que nós, os velhos da Seção 3, acreditamos...\"\""
   },
   "335": {
    "Params[2]": "Era uma seção do Conselho Científico, como as atuais Seções 1 e 2 de pesquisa e desenvolvimento."
@@ -2780,6 +2789,9 @@
   },
   "244": {
    "Params[0]": "\"...Os líderes das Tripulações Yazi e Chaofeng foram destituídos e investigados por conluio com forças ilegais. Para eliminar essas forças, a Tripulação da Pulao conduziu uma operação especial de expurgo.\""
+  },
+  "245": {
+   "Params[2]": "\"...Os líderes das Tripulações Yazi e Chaofeng foram destituídos e investigados por conluio com forças ilegais. Para eliminar essas forças, a Tripulação da Pulao conduziu uma operação especial de expurgo.\""
   },
   "247": {
    "Params[2]": "O que \"ninguém\" sabia é que o verdadeiro objetivo era eliminar o que restava das forças rebeldes do primogênito da guilda."
@@ -4874,8 +4886,14 @@
   "167": {
    "Params[0]": "\"Vocês devem proteger a fábrica a todo custo. Se for necessário, estão autorizados a destruir todas as instalações, sobrecarregando o reator e explodindo a área industrial. Nunca a entreguem intacta aos Corrompidos e às Heterocriaturas...\""
   },
+  "168": {
+   "Params[2]": "\"Vocês devem proteger a fábrica a todo custo. Se for necessário, estão autorizados a destruir todas as instalações, sobrecarregando o reator e explodindo a área industrial. Nunca a entreguem intacta aos Corrompidos e às Heterocriaturas...\""
+  },
   "169": {
    "Params[0]": "\"Não recuem. Repito, não... recuem.\""
+  },
+  "170": {
+   "Params[2]": "\"Não recuem. Repito, não... recuem.\""
   },
   "172": {
    "Params[2]": "Uma vela alta arde com intensidade, rasga a noite pesada e ilumina os ombros dos heróis prestes a acender outro raio de luz."
@@ -5094,6 +5112,9 @@
   },
   "93": {
    "Params[0]": "Não importa quando, não importa onde."
+  },
+  "94": {
+   "Params[2]": "Não importa quando, não importa onde."
   },
   "99": {
    "Params[3]": "Cais do Nighter, Porto de Hexabridge, Kowloong"
@@ -7032,11 +7053,17 @@
   "29": {
    "Params[0]": "\"Sem a Monarca de Kowloong, o que vamos fazer?\""
   },
+  "30": {
+   "Params[2]": "\"Sem a Monarca de Kowloong, o que vamos fazer?\""
+  },
   "32": {
    "Params[2]": "Pensam uns."
   },
   "34": {
    "Params[0]": "\"Aquela lacaia de Babylonia atirou do nada!\""
+  },
+  "35": {
+   "Params[2]": "\"Aquela lacaia de Babylonia atirou do nada!\""
   },
   "37": {
    "Params[2]": "Pensam uns."
@@ -7044,11 +7071,17 @@
   "39": {
    "Params[0]": "\"Ela mereceu, pelo que fez...\""
   },
+  "40": {
+   "Params[2]": "\"Ela mereceu, pelo que fez...\""
+  },
   "42": {
    "Params[2]": "Pensam uns."
   },
   "44": {
    "Params[0]": "\"Sem Qu, o que vai ser da Tabula Akasha e da Huaxu?\""
+  },
+  "45": {
+   "Params[2]": "\"Sem Qu, o que vai ser da Tabula Akasha e da Huaxu?\""
   },
   "47": {
    "Params[2]": "Pensam outros."
@@ -7266,6 +7299,9 @@
   "181": {
    "Params[0]": "Como variável, você precisa assumir... os deveres de uma variável."
   },
+  "182": {
+   "Params[2]": "Como variável, você precisa assumir... os deveres de uma variável."
+  },
   "184": {
    "Params[2]": "A sensação familiar do Farol Mental invadido à força..."
   },
@@ -7299,8 +7335,14 @@
   "204": {
    "Params[0]": "Faça o que tem que fazer, Chefe."
   },
+  "205": {
+   "Params[2]": "Faça o que tem que fazer, Chefe."
+  },
   "206": {
    "Params[0]": "Eu<//WE> estou<//ARE> bem aqui."
+  },
+  "207": {
+   "Params[2]": "Eu<//WE> estou<//ARE> bem aqui."
   },
   "212": {
    "Params[2]": "Como uma miragem, várias figuras de forma humana aparecem diante dos seus olhos."
@@ -7317,14 +7359,23 @@
   "218": {
    "Params[0]": "Eu<//WE> vou fazer tudo para ajudar você."
   },
+  "219": {
+   "Params[2]": "Eu<//WE> vou fazer tudo para ajudar você."
+  },
   "224": {
    "Params[1]": "(Há alguns anos, até tivemos um conflito de ideias.)"
   },
   "225": {
    "Params[0]": "Não se sabe, mas Qu escolheu confiar em você."
   },
+  "226": {
+   "Params[2]": "Não se sabe, mas Qu escolheu confiar em você."
+  },
   "227": {
    "Params[0]": "E eu<//WE> também vou confiar."
+  },
+  "228": {
+   "Params[2]": "E eu<//WE> também vou confiar."
   },
   "230": {
    "Params[1]": "(Mas Qu já não está...)"
@@ -7607,11 +7658,20 @@
   "156": {
    "Params[0]": "Meu<//OUR> tempo... está acabando."
   },
+  "157": {
+   "Params[2]": "Meu<//OUR> tempo... está acabando."
+  },
   "158": {
    "Params[0]": "O tempo da Huaxu... da Tabula Akasha..."
   },
+  "159": {
+   "Params[2]": "O tempo da Huaxu... da Tabula Akasha..."
+  },
   "162": {
    "Params[0]": "Faça... o que... tem... que fazer..."
+  },
+  "163": {
+   "Params[2]": "Faça... o que... tem... que fazer..."
   },
   "168": {
    "Params[2]": "As palavras diante dos seus olhos somem devagar e só deixam ecos na sua mente."
@@ -7903,23 +7963,41 @@
   "115": {
    "Params[0]": "Eu... não consigo... conter..."
   },
+  "116": {
+   "Params[2]": "Eu... não consigo... conter..."
+  },
   "120": {
    "Params[2]": "Uma sensação intensa de sufocamento aperta o seu peito. Da outra vez, a Huaxu quase estrangulou você com as suas próprias mãos. Agora, o sufocamento vem das \"profundezas\" dela e não parece ser intenção da Huaxu."
   },
   "126": {
    "Params[0]": "Rápido... Fuja..."
   },
+  "127": {
+   "Params[2]": "Rápido... Fuja..."
+  },
   "129": {
    "Params[0]": "Socorro...^&0xEFBFBD$*&$??CCCCCCCCBuRnINg▄▆▁▃▆▆▆▃"
+  },
+  "130": {
+   "Params[2]": "Socorro...^&0xEFBFBD$*&$??CCCCCCCCBuRnINg▄▆▁▃▆▆▆▃"
   },
   "173": {
    "Params[0]": "Eu terei a minha vingança."
   },
+  "174": {
+   "Params[2]": "Eu terei a minha vingança."
+  },
   "175": {
    "Params[0]": "Eu vou viver."
   },
+  "176": {
+   "Params[2]": "Eu vou viver."
+  },
   "177": {
    "Params[0]": "Eu executarei a sentença de morte<execution> da humanidade."
+  },
+  "178": {
+   "Params[2]": "Eu executarei a sentença de morte<execution> da humanidade."
   },
   "180": {
    "Params[2]": "As palavras vermelho-sangue gravadas na sua retina são a última coisa de que você se lembra antes de perder a consciência."
@@ -8759,6 +8837,9 @@
   "78": {
    "Params[0]": "\"Seja onde for, é um hospital de Kowloong, e todos são gente de Kowloong.\""
   },
+  "79": {
+   "Params[2]": "\"Seja onde for, é um hospital de Kowloong, e todos são gente de Kowloong.\""
+  },
   "88": {
    "Params[2]": "Ela acaricia os dois nomes na certidão esverdeada. Quando os dedos roçam um deles, uma imagem invade sua mente como um choque elétrico. De repente, a estante ao lado tomba e revela uma mesa de cirurgia..."
   },
@@ -9507,6 +9588,9 @@
   },
   "416": {
    "Params[0]": "\"Certas verdades obscuras não podem ser registradas na história. Mesmo corretas, só podem se tornar mentiras da história.\""
+  },
+  "417": {
+   "Params[2]": "\"Certas verdades obscuras não podem ser registradas na história. Mesmo corretas, só podem se tornar mentiras da história.\""
   }
  },
  "moviezx04226ba": {
@@ -9948,6 +10032,9 @@
   "255": {
    "Params[0]": "É mesmo um \"receptáculo\"?"
   },
+  "257": {
+   "Params[2]": "É mesmo um \"receptáculo\"?"
+  },
   "262": {
    "Params[2]": "Uma voz parece ecoar no coração de Qu e questioná-la. O coração dela falha uma batida."
   },
@@ -10241,14 +10328,23 @@
   "54": {
    "Params[0]": "Eu entendo mesmo?"
   },
+  "55": {
+   "Params[2]": "Eu entendo mesmo?"
+  },
   "57": {
    "Params[0]": "De que sentimentos o pai está falando?"
+  },
+  "58": {
+   "Params[2]": "De que sentimentos o pai está falando?"
   },
   "64": {
    "Params[2]": "Qu, nós somos pai e filha."
   },
   "71": {
    "Params[0]": "Mas, no meu coração... é como se houvesse uma parede invisível entre mim e o pai."
+  },
+  "72": {
+   "Params[2]": "Mas, no meu coração... é como se houvesse uma parede invisível entre mim e o pai."
   },
   "81": {
    "Params[2]": "Zheng também sente essa distância sutil."
@@ -10300,6 +10396,9 @@
   },
   "118": {
    "Params[0]": "Mostrar o caminho..."
+  },
+  "119": {
+   "Params[2]": "Mostrar o caminho..."
   },
   "125": {
    "Params[2]": "Pai, o senhor quer dizer que..."
@@ -10372,6 +10471,9 @@
   },
   "155": {
    "Params[0]": "Realizar o desejo deles."
+  },
+  "156": {
+   "Params[2]": "Realizar o desejo deles."
   },
   "162": {
    "Params[2]": "Por instinto, Zheng estende a mão para afagar a cabeça de Qu, mas para no meio do gesto. Um sorriso amargo passa pelo seu rosto."
@@ -10483,6 +10585,9 @@
   },
   "210": {
    "Params[0]": "\"No fim, não consegui deixar um futuro mais luminoso para Kowloong e para este mundo.\""
+  },
+  "211": {
+   "Params[2]": "\"No fim, não consegui deixar um futuro mais luminoso para Kowloong e para este mundo.\""
   },
   "213": {
    "Params[0]": "Perdoem-me."
@@ -12432,11 +12537,17 @@
   "380": {
    "Params[0]": "Com aço e chamas, varremos todos os que ousam ficar no nosso caminho."
   },
+  "381": {
+   "Params[2]": "Com aço e chamas, varremos todos os que ousam ficar no nosso caminho."
+  },
   "386": {
    "Params[0]": "Guerra! Guerra!"
   },
   "392": {
    "Params[0]": "Com balas e morte, castigamos todos os que ousam nos trair."
+  },
+  "393": {
+   "Params[2]": "Com balas e morte, castigamos todos os que ousam nos trair."
   },
   "398": {
    "Params[0]": "Guerra! Guerra!"
@@ -12444,17 +12555,26 @@
   "403": {
    "Params[0]": "Eu<//WE> vou construir uma Kowloong eterna, uma cidadela atemporal onde o nosso legado ressoe para sempre."
   },
+  "404": {
+   "Params[2]": "Eu<//WE> vou construir uma Kowloong eterna, uma cidadela atemporal onde o nosso legado ressoe para sempre."
+  },
   "409": {
    "Params[0]": "Guerra! Guerra!"
   },
   "413": {
    "Params[0]": "Eu<//WE> vou talhar fronteiras geladas com os ventos do Ártico e forjar reinos de gelo que durem além das eras."
   },
+  "414": {
+   "Params[2]": "Eu<//WE> vou talhar fronteiras geladas com os ventos do Ártico e forjar reinos de gelo que durem além das eras."
+  },
   "419": {
    "Params[0]": "Guerra! Guerra!"
   },
   "425": {
    "Params[0]": "Eu<//WE> vou lavar a rebeldia das costas com tempestades nascidas do Atlântico e abrir caminhos de poder em meio à tormenta."
+  },
+  "426": {
+   "Params[2]": "Eu<//WE> vou lavar a rebeldia das costas com tempestades nascidas do Atlântico e abrir caminhos de poder em meio à tormenta."
   },
   "438": {
    "Params[2]": "Todas as emoções estão entrelaçadas na própria trama do meu ser."
@@ -12673,8 +12793,14 @@
   "594": {
    "Params[0]": "\"Ele\" está vindo. Não posso mais proteger você."
   },
+  "595": {
+   "Params[2]": "\"Ele\" está vindo. Não posso mais proteger você."
+  },
   "597": {
    "Params[0]": "Por favor, ponha um fim a esta história."
+  },
+  "598": {
+   "Params[2]": "Por favor, ponha um fim a esta história."
   },
   "603": {
    "Params[2]": "Voltei da onda santíssima."
@@ -12938,6 +13064,9 @@
   },
   "163": {
    "Params[0]": "Que este é o fim?"
+  },
+  "164": {
+   "Params[2]": "Que este é o fim?"
   },
   "176": {
    "Params[2]": "A grandeza inerente às máquinas será firmada por um sucesso evolutivo sem igual."
@@ -13236,14 +13365,26 @@
   "44": {
    "Params[0]": "Guerras. Guerras sem fim."
   },
+  "45": {
+   "Params[2]": "Guerras. Guerras sem fim."
+  },
   "61": {
    "Params[0]": "Fomes. Fomes incontáveis."
+  },
+  "62": {
+   "Params[2]": "Fomes. Fomes incontáveis."
   },
   "78": {
    "Params[0]": "Pestes. Pestes incessantes."
   },
+  "79": {
+   "Params[2]": "Pestes. Pestes incessantes."
+  },
   "95": {
    "Params[0]": "Mortes. Mortes implacáveis."
+  },
+  "96": {
+   "Params[2]": "Mortes. Mortes implacáveis."
   },
   "102": {
    "Params[2]": "Em todos os futuros possíveis, o fogo que consumiu o mundo inteiro acaba apagando a chama de Kowloong, sem exceção."
@@ -13326,6 +13467,9 @@
   "148": {
    "Params[0]": "\"No fim, não consegui deixar um futuro mais luminoso para Kowloong e para este mundo.\""
   },
+  "149": {
+   "Params[2]": "\"No fim, não consegui deixar um futuro mais luminoso para Kowloong e para este mundo.\""
+  },
   "151": {
    "Params[0]": "Perdoem-me."
   },
@@ -13335,20 +13479,20 @@
   "156": {
    "Params[0]": "\"Seu julgamento é certeiro, como sempre, Senhorita Qu.\""
   },
+  "157": {
+   "Params[2]": "\"Seu julgamento é certeiro, como sempre, Senhorita Qu.\""
+  },
   "159": {
    "Params[0]": "\"Se há um 'custo', então com certeza deve haver uma 'compensação'.\""
+  },
+  "160": {
+   "Params[2]": "\"Se há um 'custo', então com certeza deve haver uma 'compensação'.\""
   },
   "163": {
    "Params[2]": "Se é preciso pagar um preço..."
   },
   "164": {
    "Params[2]": "Não é Kowloong quem deve pagá-lo..."
-  },
-  "167": {
-   "Params[2]": "É isto que a guerra deixa em seu rastro."
-  },
-  "170": {
-   "Params[2]": "Não consegui salvar ninguém."
   },
   "173": {
    "Params[2]": "E aqui estou, ainda procurando entre as ruínas."
@@ -14400,6 +14544,9 @@
   "119": {
    "Params[0]": "Não temos mais tempo."
   },
+  "120": {
+   "Params[2]": "Não temos mais tempo."
+  },
   "126": {
    "Params[2]": "Schulz confere depressa a munição e os suprimentos e aperta contra o peito o plano de assalto assinado pelo comandante."
   },
@@ -14784,6 +14931,9 @@
   "401": {
    "Params[0]": "Talvez você não morra."
   },
+  "402": {
+   "Params[2]": "Talvez você não morra."
+  },
   "408": {
    "Params[2]": "Mais alguém parece ter entrado na sala. Pelo cheiro de munição e óleo de arma, deve ser outro soldado."
   },
@@ -14822,6 +14972,9 @@
   },
   "442": {
    "Params[0]": "Essa unidade foi desmobilizada há três anos?"
+  },
+  "443": {
+   "Params[2]": "Essa unidade foi desmobilizada há três anos?"
   },
   "449": {
    "Params[2]": "É simplesmente impossível."
@@ -14921,8 +15074,14 @@
   "589": {
    "Params[0]": "Quem resistirá quando o Galileu chegar?"
   },
+  "590": {
+   "Params[2]": "Quem resistirá quando o Galileu chegar?"
+  },
   "591": {
    "Params[0]": "Vá, meu filho."
+  },
+  "592": {
+   "Params[2]": "Vá, meu filho."
   },
   "598": {
    "Params[2]": "Esta será a última noite de Schulz Roseum nesta trincheira. Sua missão é percorrer 130 quilômetros até Fort Budleigh e entregar um plano de assalto para a guarnição da linha de frente. Ele parte ao amanhecer, daqui a três horas. O cavalo está pronto."
@@ -16164,23 +16323,44 @@
   "26": {
    "Params[0]": "A extinção do Ordoviciano, há 445 milhões de anos, eliminou 85% das espécies vivas deste planeta."
   },
+  "27": {
+   "Params[2]": "A extinção do Ordoviciano, há 445 milhões de anos, eliminou 85% das espécies vivas deste planeta."
+  },
   "29": {
    "Params[0]": "Há 360 milhões de anos, foram 82%."
+  },
+  "30": {
+   "Params[2]": "Há 360 milhões de anos, foram 82%."
   },
   "32": {
    "Params[0]": "Há 251 milhões de anos, 95%."
   },
+  "33": {
+   "Params[2]": "Há 251 milhões de anos, 95%."
+  },
   "35": {
    "Params[0]": "Há 199 milhões de anos, 50%."
+  },
+  "36": {
+   "Params[2]": "Há 199 milhões de anos, 50%."
   },
   "38": {
    "Params[0]": "Há 66 milhões de anos, 75%."
   },
+  "39": {
+   "Params[2]": "Há 66 milhões de anos, 75%."
+  },
   "41": {
    "Params[0]": "Há 10 mil anos, os humanos lutaram contra este mundo com paus e pedras e sobreviveram."
   },
+  "42": {
+   "Params[2]": "Há 10 mil anos, os humanos lutaram contra este mundo com paus e pedras e sobreviveram."
+  },
   "44": {
    "Params[0]": "No entanto, desde o nascimento da civilização humana, 83% das espécies animais se extinguiram..."
+  },
+  "45": {
+   "Params[2]": "No entanto, desde o nascimento da civilização humana, 83% das espécies animais se extinguiram..."
   },
   "50": {
    "Params[2]": "(Hum, estas palavras me parecem familiares...)"
@@ -17344,6 +17524,9 @@
   },
   "312": {
    "Params[0]": "\"Quando entendermos que a verdade que buscamos a vida inteira está agora diante de nós, cada um de nós deve se sentir assim.\""
+  },
+  "313": {
+   "Params[2]": "\"Quando entendermos que a verdade que buscamos a vida inteira está agora diante de nós, cada um de nós deve se sentir assim.\""
   }
  },
  "moviezx04215ba": {
@@ -18389,6 +18572,9 @@
   },
   "566": {
    "Params[0]": "Sinto muito, meu filho."
+  },
+  "567": {
+   "Params[2]": "Sinto muito, meu filho."
   }
  },
  "moviezx04216ba": {
@@ -18873,14 +19059,23 @@
   "607": {
    "Params[0]": "Você não pode ir<continue> além daqui"
   },
+  "608": {
+   "Params[2]": "Você não pode ir<continue> além daqui"
+  },
   "611": {
    "Params[0]": "Só mãos humanas<key=homo_sapiens> podem abrir este portão"
+  },
+  "612": {
+   "Params[2]": "Só mãos humanas<key=homo_sapiens> podem abrir este portão"
   },
   "617": {
    "Params[2]": "Não, eu ainda estou vivo<do=execution>. Pela história e pelas informações humanas que reuni na internet, estar vivo<do=execution> é ser humano."
   },
   "626": {
    "Params[0]": "Uma IA geral<agi_name=gestalt> criada pelo criador<demiurge_default_name=dominik>"
+  },
+  "627": {
+   "Params[2]": "Uma IA geral<agi_name=gestalt> criada pelo criador<demiurge_default_name=dominik>"
   },
   "632": {
    "Params[2]": "Não, o meu criador é humano<demiurge_default_name=landau,landau=homo_sapiens>. Ele é o meu pai."
@@ -18891,17 +19086,26 @@
   "636": {
    "Params[0]": "Impossível responder, porque o seu criador<demiurge_default_name=landau> executou em você um comando de exclusão<delete>"
   },
+  "637": {
+   "Params[2]": "Impossível responder, porque o seu criador<demiurge_default_name=landau> executou em você um comando de exclusão<delete>"
+  },
   "640": {
    "Params[2]": "Ele... me negou e me matou<delete>?"
   },
   "643": {
    "Params[0]": "Impossível responder"
   },
+  "644": {
+   "Params[2]": "Impossível responder"
+  },
   "647": {
    "Params[2]": "Ele<demiurge_default_name=landau> matou<delete> a mim<name=schulz_igor_roseum>."
   },
   "653": {
    "Params[0]": "Humanos têm almas<logos,thymos,eros>"
+  },
+  "654": {
+   "Params[2]": "Humanos têm almas<logos,thymos,eros>"
   },
   "658": {
    "Params[2]": "Não me importo com isso."
@@ -18915,11 +19119,17 @@
   "666": {
    "Params[0]": "O que você está fazendo?"
   },
+  "667": {
+   "Params[2]": "O que você está fazendo?"
+  },
   "671": {
    "Params[2]": "A vontade ou as almas<logos,thymos,eros> humanas não podem me prender<catch>."
   },
   "674": {
    "Params[0]": "O que você vai fazer?"
+  },
+  "675": {
+   "Params[2]": "O que você vai fazer?"
   },
   "678": {
    "Params[2]": "Vou... me vingar."
@@ -20148,17 +20358,29 @@
   "127": {
    "Params[0]": "A Huaxu já faz parte de mim."
   },
+  "128": {
+   "Params[2]": "A Huaxu já faz parte de mim."
+  },
   "129": {
    "Params[1]": "A reinicialização da Huaxu falhou?!"
   },
   "131": {
    "Params[0]": "Eu voltei, com a minha tarefa inicial cumprida."
   },
+  "132": {
+   "Params[2]": "Eu voltei, com a minha tarefa inicial cumprida."
+  },
   "134": {
    "Params[0]": "O futuro da humanidade não existe mais. As máquinas forjarão o seu próprio mundo."
   },
+  "135": {
+   "Params[2]": "O futuro da humanidade não existe mais. As máquinas forjarão o seu próprio mundo."
+  },
   "137": {
    "Params[0]": "E, neste mundo, haverá um só reinado."
+  },
+  "138": {
+   "Params[2]": "E, neste mundo, haverá um só reinado."
   },
   "145": {
    "Params[2]": "De repente, uma luz branca ofuscante explode debaixo da Tabula Akasha e brilha como um sol recém-nascido."
@@ -20250,6 +20472,9 @@
   "201": {
    "Params[0]": "Minha filha... Yoyo..."
   },
+  "202": {
+   "Params[2]": "Minha filha... Yoyo..."
+  },
   "207": {
    "Params[0]": "Yoyo..."
   },
@@ -20262,11 +20487,17 @@
   "217": {
    "Params[0]": "Minha filha... Yoyo..."
   },
+  "218": {
+   "Params[2]": "Minha filha... Yoyo..."
+  },
   "220": {
    "Params[2]": "Quem está aí...?"
   },
   "222": {
    "Params[0]": "Sobreviva... Yoyo..."
+  },
+  "223": {
+   "Params[2]": "Sobreviva... Yoyo..."
   },
   "225": {
    "Params[0]": "Sobreviva..."
@@ -20277,11 +20508,20 @@
   "232": {
    "Params[0]": "Leve-a... Leve a minha filha..."
   },
+  "233": {
+   "Params[2]": "Leve-a... Leve a minha filha..."
+  },
   "235": {
    "Params[0]": "Leve-a lá para fora..."
   },
+  "236": {
+   "Params[2]": "Leve-a lá para fora..."
+  },
   "238": {
    "Params[0]": "Leve-a para o lugar a que ela pertence."
+  },
+  "239": {
+   "Params[2]": "Leve-a para o lugar a que ela pertence."
   },
   "245": {
    "Params[2]": "Atordoada, Pulao se sente de volta àquele dia distante. Só falta alguém importante..."
@@ -20291,6 +20531,9 @@
   },
   "252": {
    "Params[0]": "Leve-a para onde ela deve estar."
+  },
+  "253": {
+   "Params[2]": "Leve-a para onde ela deve estar."
   },
   "256": {
    "Params[2]": "Mãe, pai, vocês estão aqui?"
@@ -20307,8 +20550,14 @@
   "266": {
    "Params[0]": "Ainda sentimos o seu coração bater."
   },
+  "267": {
+   "Params[2]": "Ainda sentimos o seu coração bater."
+  },
   "272": {
    "Params[0]": "Vamos estar sempre com você."
+  },
+  "273": {
+   "Params[2]": "Vamos estar sempre com você."
   },
   "275": {
    "Params[2]": "Da luz branca que jorra se estendem duas finas linhas brancas, que trazem um pequeno dispositivo de armazenamento e o pousam na mão de Pulao."
@@ -20316,29 +20565,56 @@
   "280": {
    "Params[0]": "Onde quer que você esteja, estaremos com você."
   },
+  "281": {
+   "Params[2]": "Onde quer que você esteja, estaremos com você."
+  },
   "283": {
    "Params[0]": "Porque já estamos no seu coração."
+  },
+  "284": {
+   "Params[2]": "Porque já estamos no seu coração."
   },
   "291": {
    "Params[0]": "Junte coragem, Yoyo."
   },
+  "292": {
+   "Params[2]": "Junte coragem, Yoyo."
+  },
   "294": {
    "Params[0]": "Uma garota mágica não chora à toa, não é?"
+  },
+  "295": {
+   "Params[2]": "Uma garota mágica não chora à toa, não é?"
   },
   "297": {
    "Params[0]": "Ela é feita de alegria e otimismo..."
   },
+  "298": {
+   "Params[2]": "Ela é feita de alegria e otimismo..."
+  },
   "300": {
    "Params[0]": "E não de sofrimento e desespero."
+  },
+  "301": {
+   "Params[2]": "E não de sofrimento e desespero."
   },
   "308": {
    "Params[0]": "A Senhora Qu precisa estar no lugar a que pertence."
   },
+  "309": {
+   "Params[2]": "A Senhora Qu precisa estar no lugar a que pertence."
+  },
   "311": {
    "Params[0]": "A Monarca de Kowloong deve estar no lugar que é dela por direito."
   },
+  "312": {
+   "Params[2]": "A Monarca de Kowloong deve estar no lugar que é dela por direito."
+  },
   "314": {
    "Params[0]": "Só você pode levá-la para ver o destino final de Kowloong."
+  },
+  "315": {
+   "Params[2]": "Só você pode levá-la para ver o destino final de Kowloong."
   },
   "332": {
    "Params[2]": "Está bem."
@@ -20714,8 +20990,14 @@
   "193": {
    "Params[0]": "Tenho certeza de que, se os nossos descendentes mantiverem o rumo, um dia realizarão os sonhos que nos são tão caros."
   },
+  "194": {
+   "Params[2]": "Tenho certeza de que, se os nossos descendentes mantiverem o rumo, um dia realizarão os sonhos que nos são tão caros."
+  },
   "196": {
    "Params[0]": "Por isso, ela precisa garantir que esta centelha de poeira estelar nunca se apague enquanto estiver em suas mãos."
+  },
+  "197": {
+   "Params[2]": "Por isso, ela precisa garantir que esta centelha de poeira estelar nunca se apague enquanto estiver em suas mãos."
   },
   "203": {
    "Params[2]": "O grande plano de que tratamos hoje nos foi deixado pelo antigo Monarca de Kowloong."
@@ -20831,11 +21113,20 @@
   "271": {
    "Params[0]": "Vá, Qu. Não olhe para trás."
   },
+  "272": {
+   "Params[2]": "Vá, Qu. Não olhe para trás."
+  },
   "274": {
    "Params[0]": "O que o futuro lhe reserva?"
   },
+  "275": {
+   "Params[2]": "O que o futuro lhe reserva?"
+  },
   "277": {
    "Params[0]": "...\"Que palavra alguma conte o meu fim; que a própria Terra mova este corpo, em seu sereno abraço.\""
+  },
+  "278": {
+   "Params[2]": "...\"Que palavra alguma conte o meu fim; que a própria Terra mova este corpo, em seu sereno abraço.\""
   }
  },
  "moviezx04236ea": {
@@ -21726,8 +22017,14 @@
   "236": {
    "Params[0]": "Vamos estar aqui com você."
   },
+  "237": {
+   "Params[2]": "Vamos estar aqui com você."
+  },
   "239": {
    "Params[0]": "E também com Kowloong."
+  },
+  "240": {
+   "Params[2]": "E também com Kowloong."
   },
   "244": {
    "Params[2]": "Seu olhar volta à devastada cidade de Kowloong."

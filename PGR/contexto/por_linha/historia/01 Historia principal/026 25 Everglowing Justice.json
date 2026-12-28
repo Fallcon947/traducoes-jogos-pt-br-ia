@@ -5001,6 +5001,9 @@
   "141": {
    "Params[0]": "\"Por favor, cuide bem de Cecily enquanto ajudo você a localizar Utopia.\""
   },
+  "142": {
+   "Params[2]": "\"Por favor, cuide bem de Cecily enquanto ajudo você a localizar Utopia.\""
+  },
   "145": {
    "Params[2]": "Só que você não vê em lugar nenhum a armadura que Echo chama de \"Cecily\" e considera uma irmã mais velha."
   },
@@ -5691,17 +5694,32 @@
   "5": {
    "Params[0]": "\"Alguns objetivos do plano são de fato alcançáveis, mas as descobertas sobre a M.I.N.D. são o resultado mais importante que o projeto pode oferecer.\""
   },
+  "6": {
+   "Params[2]": "\"Alguns objetivos do plano são de fato alcançáveis, mas as descobertas sobre a M.I.N.D. são o resultado mais importante que o projeto pode oferecer.\""
+  },
   "7": {
    "Params[0]": "\"Continuarei a explorar o vasto território da M.I.N.D., sobre o qual ainda temos muito a aprender, e um dia o mundo verá os frutos do meu esforço.\""
+  },
+  "8": {
+   "Params[2]": "\"Continuarei a explorar o vasto território da M.I.N.D., sobre o qual ainda temos muito a aprender, e um dia o mundo verá os frutos do meu esforço.\""
   },
   "9": {
    "Params[0]": "\"Os dados do passado praticamente não têm valor. Elas não passavam de abelhas operárias e rainhas, o que fazia delas um grupo disperso.\""
   },
+  "10": {
+   "Params[2]": "\"Os dados do passado praticamente não têm valor. Elas não passavam de abelhas operárias e rainhas, o que fazia delas um grupo disperso.\""
+  },
   "11": {
    "Params[0]": "\"É impossível fazer contato com a Rede de Ascensão só com Cthylla e sua filha... tornar-se um Ascendente... e um ser ainda maior.\""
   },
+  "12": {
+   "Params[2]": "\"É impossível fazer contato com a Rede de Ascensão só com Cthylla e sua filha... tornar-se um Ascendente... e um ser ainda maior.\""
+  },
   "13": {
    "Params[0]": "\"O experimento inicial já provou que minha teoria está certa. Criarei um local perfeito para os experimentos, e todas as vidas continuarão na nova forja...\""
+  },
+  "14": {
+   "Params[2]": "\"O experimento inicial já provou que minha teoria está certa. Criarei um local perfeito para os experimentos, e todas as vidas continuarão na nova forja...\""
   },
   "20": {
    "Params[2]": "Foi aqui que começou o plano de Kugawa Kurono."
@@ -5774,6 +5792,9 @@
   },
   "45": {
    "Params[2]": "Asimov suspira e bebe de uma vez o café frio que estava na mesa."
+  },
+  "46": {
+   "Params[2]": "A Evacuação de Acadia..."
   },
   "47": {
    "Params[2]": "Ela destruiu mais de 90% das atas de reunião e dos registros de pessoal do Conselho Científico da Era de Ouro."

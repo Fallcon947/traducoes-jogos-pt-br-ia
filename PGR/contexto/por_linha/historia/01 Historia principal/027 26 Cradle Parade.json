@@ -2897,6 +2897,9 @@
   "13": {
    "Params[0]": "Talvez a própria Lamia não tenha notado, mas já toma um pouco mais de iniciativa do que no começo."
   },
+  "14": {
+   "Params[2]": "Talvez a própria Lamia não tenha notado, mas já toma um pouco mais de iniciativa do que no começo."
+  },
   "17": {
    "Params[2]": "Ele nem deve se importar. Estou nesta área há quase um mês e sempre foi assim."
   },
@@ -4069,8 +4072,14 @@
   "151": {
    "Params[0]": "O que é isto...? Memórias? Ou uma visão do futuro? Eu matei aquela pessoa?"
   },
+  "152": {
+   "Params[2]": "O que é isto...? Memórias? Ou uma visão do futuro? Eu matei aquela pessoa?"
+  },
   "155": {
    "Params[0]": "A cabeça de Lamia lateja de dor, com a consciência quase despedaçada pelo turbilhão de informações."
+  },
+  "156": {
+   "Params[2]": "A cabeça de Lamia lateja de dor, com a consciência quase despedaçada pelo turbilhão de informações."
   },
   "159": {
    "Params[2]": "Isto é meu... e não vou dar a ninguém."
@@ -4078,8 +4087,14 @@
   "161": {
    "Params[0]": "A sensação pesada nas mãos... é como segurar um bebê."
   },
+  "162": {
+   "Params[2]": "A sensação pesada nas mãos... é como segurar um bebê."
+  },
   "165": {
    "Params[0]": "Ela perde o controle do corpo, e a consciência escorre do crânio feito água."
+  },
+  "166": {
+   "Params[2]": "Ela perde o controle do corpo, e a consciência escorre do crânio feito água."
   },
   "169": {
    "Params[2]": "Descanse em paz. Junte-se a Cthylla no seu túmulo eterno, no fundo do mar."
@@ -4090,8 +4105,14 @@
   "172": {
    "Params[0]": "Não, não, isto não está certo...!"
   },
+  "173": {
+   "Params[2]": "Não, não, isto não está certo...!"
+  },
   "176": {
    "Params[0]": "A sereia virou uma marionete que entregou tudo à monstruosidade em suas mãos."
+  },
+  "177": {
+   "Params[2]": "A sereia virou uma marionete que entregou tudo à monstruosidade em suas mãos."
   },
   "182": {
    "Params[2]": "Os olhos vazios do jovem estão cheios de intenção assassina."
@@ -5067,8 +5088,14 @@
   "442": {
    "Params[0]": "Mas por que ela se importa, se a relação dos dois é tão passageira...?"
   },
+  "443": {
+   "Params[2]": "Mas por que ela se importa, se a relação dos dois é tão passageira...?"
+  },
   "455": {
    "Params[0]": "Para uma Ascendente que mantém uma distância segura do Punishing, essas pessoas são, no fundo, \"xícaras de café\", \"cabos de rede\" ou \"blocos de escrever\"... Em suma, substitutos de brinquedos."
+  },
+  "456": {
+   "Params[2]": "Para uma Ascendente que mantém uma distância segura do Punishing, essas pessoas são, no fundo, \"xícaras de café\", \"cabos de rede\" ou \"blocos de escrever\"... Em suma, substitutos de brinquedos."
   },
   "461": {
    "Params[2]": "Mas eu gosto desta xícara, e é a única de que eu gosto."
@@ -5078,6 +5105,9 @@
   },
   "467": {
    "Params[0]": "De um jeito ou de outro, vai ter que enfrentar Cthylla sozinha: tanto se deixar o ser humano morrer quanto se deixar Cthylla ver que ela está aqui."
+  },
+  "468": {
+   "Params[2]": "De um jeito ou de outro, vai ter que enfrentar Cthylla sozinha: tanto se deixar o ser humano morrer quanto se deixar Cthylla ver que ela está aqui."
   },
   "471": {
    "Params[2]": "Eu... Eu..."
@@ -5147,6 +5177,9 @@
   },
   "531": {
    "Params[0]": "E a última coisa que você vê... é a sereia agarrada ao ovo cravado no chão."
+  },
+  "532": {
+   "Params[2]": "E a última coisa que você vê... é a sereia agarrada ao ovo cravado no chão."
   }
  },
  "moviezx03912ba": {
@@ -5344,6 +5377,9 @@
   "114": {
    "Params[0]": "Por favor, fique em ▁▂, é perigoso lá fora ▂▄▁."
   },
+  "115": {
+   "Params[2]": "Por favor, fique em ▁▂, é perigoso lá fora ▂▄▁."
+  },
   "118": {
    "Params[1]": "...Não vou ficar aqui esperando você vir me dar a última injeção, Lithos.",
    "Params[3]": "Hahaha! Já chega!"
@@ -5411,14 +5447,23 @@
   "161": {
    "Params[0]": "▁▄▂Não vou durar muito mais, e Cthylla está..."
   },
+  "162": {
+   "Params[2]": "▁▄▂Não vou durar muito mais, e Cthylla está..."
+  },
   "168": {
    "Params[0]": "Antes que eu ▁▂▄▁, por favor, fique aqui. Lá fora é perigoso demais."
+  },
+  "169": {
+   "Params[2]": "Antes que eu ▁▂▄▁, por favor, fique aqui. Lá fora é perigoso demais."
   },
   "171": {
    "Params[2]": "As palavras soam como a súplica de quem está à beira da morte."
   },
   "173": {
    "Params[0]": "Me desculpe, por favor▁▆▁▂é muito▄▁▂perigoso aqui▁▂▅▂▄perigoso▁▄▂perigoso"
+  },
+  "174": {
+   "Params[2]": "Me desculpe, por favor▁▆▁▂é muito▄▁▂perigoso aqui▁▂▅▂▄perigoso▁▄▂perigoso"
   },
   "176": {
    "Params[2]": "As palavras gritam nas paredes irregulares e imploram ao ser humano que fique."
@@ -5516,6 +5561,9 @@
   },
   "248": {
    "Params[0]": "...Mas será que isso está certo?"
+  },
+  "249": {
+   "Params[2]": "...Mas será que isso está certo?"
   },
   "251": {
    "Params[2]": "Os três olham para o corpo à sua frente, cujo coração ainda bate, e se entreolham em silêncio."
@@ -5923,6 +5971,9 @@
   },
   "77": {
    "Params[0]": "...Ela sente vontade de tocar nas \"mercadorias\"."
+  },
+  "78": {
+   "Params[2]": "...Ela sente vontade de tocar nas \"mercadorias\"."
   },
   "81": {
    "Params[2]": "Um frio repentino a faz estremecer. Lamia caminha pela rua quase congelada, com a consciência em farrapos, como as roupas de um Catador."
@@ -6437,8 +6488,14 @@
   "52": {
    "Params[0]": "\"Quero perguntar a ela... se tudo foi mesmo por minha causa.\""
   },
+  "53": {
+   "Params[2]": "\"Quero perguntar a ela... se tudo foi mesmo por minha causa.\""
+  },
   "62": {
    "Params[0]": ">>>>É preciso alterar 32 nós temporais"
+  },
+  "63": {
+   "Params[2]": ">>>>É preciso alterar 32 nós temporais"
   },
   "67": {
    "Params[2]": "Uma imagem desconcertante passa diante de seus olhos. Aquilo é... uma rachadura?"
@@ -6449,14 +6506,26 @@
   "74": {
    "Params[0]": "\"Quero responder a todas as perguntas sendo quem eu sou de verdade.\""
   },
+  "75": {
+   "Params[2]": "\"Quero responder a todas as perguntas sendo quem eu sou de verdade.\""
+  },
   "77": {
    "Params[0]": ">>>>É preciso alterar 172 nós temporais"
+  },
+  "79": {
+   "Params[2]": ">>>>É preciso alterar 172 nós temporais"
   },
   "84": {
    "Params[0]": "\"Quero ser como todo mundo, e não um macaco de zoológico para os outros ficarem olhando.\""
   },
+  "85": {
+   "Params[2]": "\"Quero ser como todo mundo, e não um macaco de zoológico para os outros ficarem olhando.\""
+  },
   "87": {
    "Params[0]": ">>>>É preciso alterar 392 nós temporais"
+  },
+  "89": {
+   "Params[2]": ">>>>É preciso alterar 392 nós temporais"
   },
   "94": {
    "Params[2]": "Mas essas ainda são vidas comuns, que qualquer pessoa teve em tempos de paz. Não são grandiosas o bastante para merecer um desejo."
@@ -6510,8 +6579,14 @@
   "144": {
    "Params[0]": "Basta tolerar que Cthylla e seu berço-matadouro surjam neste mundo para que ele se afogue numa enchente rubra."
   },
+  "145": {
+   "Params[2]": "Basta tolerar que Cthylla e seu berço-matadouro surjam neste mundo para que ele se afogue numa enchente rubra."
+  },
   "146": {
    "Params[0]": "A tragédia do Parque Florestal de Pulia está prestes a se repetir, multiplicada."
+  },
+  "147": {
+   "Params[2]": "A tragédia do Parque Florestal de Pulia está prestes a se repetir, multiplicada."
   },
   "149": {
    "Params[2]": "É este o futuro que ela deseja? Ou é a destruição guiada pela ignorância?"
@@ -8967,6 +9042,9 @@
   "60": {
    "Params[0]": "Eu me considero a pessoa mais feliz do mundo, e todas as minhas necessidades foram atendidas neste lugar."
   },
+  "61": {
+   "Params[2]": "Eu me considero a pessoa mais feliz do mundo, e todas as minhas necessidades foram atendidas neste lugar."
+  },
   "72": {
    "Params[2]": "A curva do aparelho reflete o verdadeiro estado mental de Lamia, que dá uma risada amarga."
   },
@@ -8976,11 +9054,17 @@
   "76": {
    "Params[0]": "As tarefas e os exercícios que o administrador me passou são muito fáceis."
   },
+  "77": {
+   "Params[2]": "As tarefas e os exercícios que o administrador me passou são muito fáceis."
+  },
   "89": {
    "Params[2]": "Mais... ou menos..."
   },
   "92": {
    "Params[0]": "Costumo me sentir triste."
+  },
+  "93": {
+   "Params[2]": "Costumo me sentir triste."
   },
   "104": {
    "Params[2]": "Já é difícil viver neste mundo! Não exijam tanto!"
@@ -8988,8 +9072,14 @@
   "107": {
    "Params[0]": "Tenho dificuldade para dormir ou costumo acordar em sobressalto."
   },
+  "108": {
+   "Params[2]": "Tenho dificuldade para dormir ou costumo acordar em sobressalto."
+  },
   "122": {
    "Params[0]": "Tenho vontade de gerar os mortos; é uma grande redenção."
+  },
+  "123": {
+   "Params[2]": "Tenho vontade de gerar os mortos; é uma grande redenção."
   },
   "136": {
    "Params[2]": "Sinto... um pouco de enjoo."
@@ -8997,11 +9087,17 @@
   "139": {
    "Params[0]": "Gerar os mortos me traz felicidade."
   },
+  "140": {
+   "Params[2]": "Gerar os mortos me traz felicidade."
+  },
   "151": {
    "Params[2]": "Todo mundo ligado a Cthylla precisa responder \"sim\" com sinceridade para sobreviver?"
   },
   "154": {
    "Params[0]": "Não me interesso por nada além de gerar os mortos."
+  },
+  "155": {
+   "Params[2]": "Não me interesso por nada além de gerar os mortos."
   },
   "169": {
    "Params[2]": "Só de olhar para as mais de cem questões restantes, Lamia fica tonta."
@@ -9144,6 +9240,9 @@
   "280": {
    "Params[0]": "No futuro, quem vai sorrir para mim<//XX003>?"
   },
+  "281": {
+   "Params[2]": "No futuro, quem vai sorrir para mim<//XX003>?"
+  },
   "292": {
    "Params[2]": "O navio está montado. Kana Kurono, faltam cinco minutos para o próximo item da sua agenda."
   },
@@ -9212,6 +9311,9 @@
   },
   "369": {
    "Params[0]": "Tudo bem. Se eu<//XX003> não posso realizar o seu desejo, basta me tornar outra pessoa."
+  },
+  "370": {
+   "Params[2]": "Tudo bem. Se eu<//XX003> não posso realizar o seu desejo, basta me tornar outra pessoa."
   },
   "376": {
    "Params[2]": "A plateia sem valor desapareceu, e neste mundo só restam Cthylla e Kana, as únicas coisas preciosas."
@@ -11087,8 +11189,14 @@
   }
  },
  "moviezx03924ba": {
+  "5": {
+   "Params[2]": "Desfile do Berço"
+  },
   "6": {
    "Params[0]": "1º de abril, madrugada. Faz um ano que o Comandante da Gray Raven desapareceu."
+  },
+  "7": {
+   "Params[2]": "1º de abril, madrugada. Faz um ano que o Comandante da Gray Raven desapareceu."
   },
   "16": {
    "Params[2]": "Com o corpo do Comandante, o caixão em forma de baleia se liberta da prisão do fundo do mar, junto com as outras 612 almas que se perderam aqui."
@@ -11096,14 +11204,26 @@
   "21": {
    "Params[0]": "São os esquecidos, com quem ninguém mais se importa."
   },
+  "22": {
+   "Params[2]": "São os esquecidos, com quem ninguém mais se importa."
+  },
   "24": {
    "Params[0]": "Suas mortes foram cheias de arrependimento, dúvida e solidão."
+  },
+  "25": {
+   "Params[2]": "Suas mortes foram cheias de arrependimento, dúvida e solidão."
   },
   "27": {
    "Params[0]": "E o destino a que esperavam chegar ainda nem se avista."
   },
+  "28": {
+   "Params[2]": "E o destino a que esperavam chegar ainda nem se avista."
+  },
   "30": {
    "Params[0]": "Mas, neste momento... se só este momento lhes fosse dado..."
+  },
+  "31": {
+   "Params[2]": "Mas, neste momento... se só este momento lhes fosse dado..."
   },
   "38": {
    "Params[2]": "Deixem-nos entoar as velhas canções, transformá-las num longo canto de baleia e, entre estes suspiros, tomar o caminho sem volta."
@@ -11117,8 +11237,14 @@
   "42": {
    "Params[0]": "— Mesmo que já sejamos parte da Maré Vermelha, e nossos lamentos fiquem sem resposta."
   },
+  "43": {
+   "Params[2]": "— Mesmo que já sejamos parte da Maré Vermelha, e nossos lamentos fiquem sem resposta."
+  },
   "45": {
    "Params[0]": "— Mesmo mortos, continuaremos a buscar o nosso caminho, em marcha neste desfile de cadáveres."
+  },
+  "46": {
+   "Params[2]": "— Mesmo mortos, continuaremos a buscar o nosso caminho, em marcha neste desfile de cadáveres."
   }
  },
  "moviezx03926ba": {

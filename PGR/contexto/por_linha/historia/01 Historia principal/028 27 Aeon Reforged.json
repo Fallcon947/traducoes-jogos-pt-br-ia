@@ -4,6 +4,9 @@
   "4": {
    "Params[0]": "Estamos aqui hoje para chorar a perda de alguém importante."
   },
+  "5": {
+   "Params[2]": "Estamos aqui hoje para chorar a perda de alguém importante."
+  },
   "36": {
    "Params[2]": "Soldado, Constructo, líder? Não. Watanabe não falava de nada disso."
   },
@@ -844,7 +847,7 @@
    "Params[2]": "O que pesa é a longa lista de assinaturas embaixo."
   },
   "145": {
-   "Params[0]": "Iniciador do \"Projeto Orient\", do Projeto Viagem Interestelar, e criador dos padrões modernos de projeto de naves estelares."
+   "Params[0]": "Iniciador do \"Projeto Oriente\", do Projeto Viagem Interestelar, e criador dos padrões modernos de projeto de naves estelares."
   },
   "147": {
    "Params[0]": "Criador dos padrões de processo da computação quântica e dos princípios fundamentais da física da Gestalt."
@@ -949,7 +952,7 @@
    "Params[2]": "No quinto ano, o \"Projeto Éden\" tem avanços importantes. Na Cidade Aeroespacial Tsiolkovsky, a nave-colônia interestelar Éden I conclui a verificação no SES (Simulador de Ambiente Espacial) de 32ª geração. Morar no espaço e viajar acima da velocidade da luz se tornam possíveis para a humanidade."
   },
   "214": {
-   "Params[2]": "No mesmo ano, o antigo projeto de navegação interestelar, o \"Projeto Orient\", é incorporado ao \"Projeto Éden\". O objetivo centenário da humanidade passa oficialmente da navegação à colonização interestelar."
+   "Params[2]": "No mesmo ano, o antigo projeto de navegação interestelar, o \"Projeto Oriente\", é incorporado ao \"Projeto Éden\". O objetivo centenário da humanidade passa oficialmente da navegação à colonização interestelar."
   },
   "218": {
    "Params[2]": "No mesmo ano, começa a reforma da base lunar, para pesquisar e montar a nave-colônia interestelar de segunda geração: a Éden II, com Motor de Ponto Zero."
@@ -1157,6 +1160,9 @@
   },
   "331": {
    "Params[0]": "Lembre-se do passado, mas nunca se esqueça do futuro."
+  },
+  "332": {
+   "Params[2]": "Lembre-se do passado, mas nunca se esqueça do futuro."
   },
   "334": {
    "Params[2]": "Mesmo que esteja decidido a superar suas feridas, nunca esqueça que elas existiram e que você faz isso para seguir rumo ao futuro."
@@ -2835,6 +2841,9 @@
   "12": {
    "Params[0]": "Ele quis abrir os olhos, mas só conseguiu uma fresta, por onde viu apenas uma luz branca ofuscante."
   },
+  "13": {
+   "Params[2]": "Ele quis abrir os olhos, mas só conseguiu uma fresta, por onde viu apenas uma luz branca ofuscante."
+  },
   "17": {
    "Params[2]": "Sentia o corpo ser aberto e substituído, mas sem dor."
   },
@@ -3311,6 +3320,9 @@
   "269": {
    "Params[0]": "Primeira Assembleia Geral sobre a Luta contra o Punishing"
   },
+  "270": {
+   "Params[2]": "Primeira Assembleia Geral sobre a Luta contra o Punishing"
+  },
   "273": {
    "Params[2]": "Desde que o Punishing saiu do Reator de Ponto Zero, a falta de comunicação nos fez lutar cada um por si."
   },
@@ -3749,6 +3761,9 @@
   "164": {
    "Params[0]": "Posto de comando temporário da operação de resgate da Gestalt"
   },
+  "165": {
+   "Params[2]": "Posto de comando temporário da operação de resgate da Gestalt"
+  },
   "167": {
    "Params[2]": "O veículo todo-terreno, todo arranhado, faz a curva derrapando, deixa marcas de freio queimadas no chão e para firme na beira da estrada."
   },
@@ -4144,17 +4159,26 @@
   "74": {
    "Params[0]": "Toda tarefa é importante. Acreditamos que você é a pessoa mais indicada."
   },
+  "75": {
+   "Params[2]": "Toda tarefa é importante. Acreditamos que você é a pessoa mais indicada."
+  },
   "77": {
    "Params[2]": "Se vai me deixar aqui, é porque provavelmente não vai conseguir voltar do Reator de Ponto Zero, não é?"
   },
   "79": {
    "Params[0]": "Não planejamos missões contando com sacrifícios, mas também não os tememos durante elas."
   },
+  "80": {
+   "Params[2]": "Não planejamos missões contando com sacrifícios, mas também não os tememos durante elas."
+  },
   "82": {
    "Params[2]": "O que é isso?"
   },
   "84": {
    "Params[0]": "Se a Gestalt sair do controle, conecte isto a ela."
+  },
+  "85": {
+   "Params[2]": "Se a Gestalt sair do controle, conecte isto a ela."
   },
   "93": {
    "Params[2]": "Ela já conectou à Gestalt o disco de dados de Dominik, mas o firewall continua a ser rompido, camada por camada."
@@ -4168,17 +4192,26 @@
   "103": {
    "Params[0]": "Com certeza vamos voltar."
   },
+  "104": {
+   "Params[2]": "Com certeza vamos voltar."
+  },
   "110": {
    "Params[2]": "Por acreditar nessas palavras, ela desistiu de ir com eles à zona de contaminação do Reator Um."
   },
   "116": {
    "Params[0]": "Você é a pessoa mais indicada. Você vai cumprir a missão."
   },
+  "117": {
+   "Params[2]": "Você é a pessoa mais indicada. Você vai cumprir a missão."
+  },
   "123": {
    "Params[2]": "Por acreditar nessas palavras, ela trocou seus métodos conservadores de sempre pela abordagem mais agressiva."
   },
   "129": {
    "Params[0]": "Se a Gestalt sair do controle, conecte isto a ela."
+  },
+  "130": {
+   "Params[2]": "Se a Gestalt sair do controle, conecte isto a ela."
   },
   "136": {
    "Params[2]": "Mas fez tudo como ele mandou e ainda não conseguiu. Será que o Chefe se enganou...?"
@@ -4207,8 +4240,14 @@
   "161": {
    "Params[0]": "Por último, e mais importante:"
   },
+  "163": {
+   "Params[2]": "Por último, e mais importante:"
+  },
   "164": {
    "Params[0]": "Confie nos seus companheiros e confie em si mesma."
+  },
+  "165": {
+   "Params[2]": "Confie nos seus companheiros e confie em si mesma."
   },
   "173": {
    "Params[2]": "Do mesmo jeito... que eles confiam em mim!"
@@ -4679,6 +4718,9 @@
   "289": {
    "Params[0]": "Detenham as naves. É nossa última chance."
   },
+  "290": {
+   "Params[2]": "Detenham as naves. É nossa última chance."
+  },
   "298": {
    "Params[2]": "A centelha de esperança em seu coração volta a se apagar. Chegam mais mensagens, e mais naves param de acelerar."
   },
@@ -4688,17 +4730,29 @@
   "303": {
    "Params[0]": "Façam isto parar."
   },
+  "305": {
+   "Params[2]": "Façam isto parar."
+  },
   "307": {
    "Params[0]": "O resto é com vocês."
   },
+  "309": {
+   "Params[2]": "O resto é com vocês."
+  },
   "315": {
    "Params[0]": "A gente se vê."
+  },
+  "317": {
+   "Params[2]": "A gente se vê."
   },
   "326": {
    "Params[2]": "Por fim, o terminal de Shin também toca. Ele sabe que será a última mensagem."
   },
   "332": {
    "Params[0]": "Não há saída. Só eu sobrevivi, então... não hesitem."
+  },
+  "334": {
+   "Params[2]": "Não há saída. Só eu sobrevivi, então... não hesitem."
   },
   "338": {
    "Params[2]": "Ninguém saberá do combate que travaram, e ninguém poderá se despedir deles."
@@ -5509,11 +5563,17 @@
   "36": {
    "Params[0]": "Altitude: 7.000 m; velocidade: 10 km/s"
   },
+  "37": {
+   "Params[2]": "Altitude: 7.000 m; velocidade: 10 km/s"
+  },
   "39": {
    "Params[2]": "Ele desvia por pouco de um destroço em chamas, que parece parte de um suporte de arma."
   },
   "41": {
    "Params[0]": "Altitude: 50 km; velocidade: 12 km/s"
+  },
+  "42": {
+   "Params[2]": "Altitude: 50 km; velocidade: 12 km/s"
   },
   "44": {
    "Params[2]": "Como um peixe ágil, ele serpenteia entre recifes em chamas."
@@ -5521,17 +5581,26 @@
   "46": {
    "Params[0]": "Altitude: 500 km; velocidade: 15 km/s"
   },
+  "47": {
+   "Params[2]": "Altitude: 500 km; velocidade: 15 km/s"
+  },
   "49": {
    "Params[2]": "Nessa velocidade, é impossível planejar a rota. Watanabe só pode contar com os reflexos para desviar de um destroço após o outro."
   },
   "51": {
    "Params[0]": "Altitude: 5.000 km; velocidade: 20 km/s"
   },
+  "52": {
+   "Params[2]": "Altitude: 5.000 km; velocidade: 20 km/s"
+  },
   "54": {
    "Params[2]": "A nave de transporte chega ao limite teórico de velocidade. O escudo térmico ainda funciona, mas a temperatura da cabine continua a subir."
   },
   "56": {
    "Params[0]": "Altitude: 8.000 km; velocidade: 20 km/s"
+  },
+  "57": {
+   "Params[2]": "Altitude: 8.000 km; velocidade: 20 km/s"
   },
   "63": {
    "Params[2]": "Assim que o sistema indica que eles saíram da atmosfera, incontáveis chamas saltam aos seus olhos."
@@ -11904,6 +11973,9 @@
   },
   "281": {
    "Params[0]": "A espinha que sustenta esse peso não serei eu..."
+  },
+  "283": {
+   "Params[2]": "A espinha que sustenta esse peso não serei eu..."
   },
   "288": {
    "Params[2]": "Hah..."

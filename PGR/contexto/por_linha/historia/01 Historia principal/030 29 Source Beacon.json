@@ -1641,8 +1641,14 @@
   "97": {
    "Params[0]": "Estamos dando início a uma Era de Ouro. Nela, iremos cada vez mais longe e mais alto."
   },
+  "98": {
+   "Params[2]": "Estamos dando início a uma Era de Ouro. Nela, iremos cada vez mais longe e mais alto."
+  },
   "100": {
    "Params[0]": "Guiaremos a humanidade rumo ao vasto céu estrelado."
+  },
+  "101": {
+   "Params[2]": "Guiaremos a humanidade rumo ao vasto céu estrelado."
   },
   "103": {
    "Params[2]": "Cientistas de vários institutos de pesquisa se aproximam de Dominik, ansiosos, e conversam animadamente, envoltos numa aura indescritível."
@@ -3117,17 +3123,32 @@
   "3": {
    "Params[0]": "Vocês são as pombas que voltam com ramos de oliveira."
   },
+  "4": {
+   "Params[2]": "Vocês são as pombas que voltam com ramos de oliveira."
+  },
   "6": {
    "Params[0]": "Vocês são os aventureiros que abrem caminho para o ouro e a glória."
+  },
+  "7": {
+   "Params[2]": "Vocês são os aventureiros que abrem caminho para o ouro e a glória."
   },
   "9": {
    "Params[0]": "Vocês são os \"Arautos\" enviados pela Norman Mining Corp."
   },
+  "10": {
+   "Params[2]": "Vocês são os \"Arautos\" enviados pela Norman Mining Corp."
+  },
   "12": {
    "Params[0]": "Vocês levarão os sonhos de todos e trarão de volta as centelhas da esperança."
   },
+  "13": {
+   "Params[2]": "Vocês levarão os sonhos de todos e trarão de volta as centelhas da esperança."
+  },
   "15": {
    "Params[0]": "Vocês serão o orgulho da Norman Mining Corp."
+  },
+  "16": {
+   "Params[2]": "Vocês serão o orgulho da Norman Mining Corp."
   },
   "21": {
    "Params[2]": "Sob aplausos, os Constructos de elite da Norman Mining Corp, equipados com os trajes de proteção mais avançados e armas de ponta, embarcam na nave de transporte com o emblema da empresa."
@@ -3450,8 +3471,14 @@
   "296": {
    "Params[0]": "\"Dia X-X, X:00, chegada ao destino designado.\""
   },
+  "297": {
+   "Params[2]": "\"Dia X-X, X:00, chegada ao destino designado.\""
+  },
   "299": {
    "Params[0]": "\"Próximo objetivo: entrar na cidade onde fica o Reator 1.\""
+  },
+  "300": {
+   "Params[2]": "\"Próximo objetivo: entrar na cidade onde fica o Reator 1.\""
   },
   "306": {
    "Params[2]": "Com o radar avariado, elas ficaram completamente perdidas na superfície. O sistema de comunicação também falhou sem explicação, impedindo o contato com Babylonia."
@@ -3461,6 +3488,9 @@
   },
   "314": {
    "Params[0]": "\"Levaremos os sonhos de todos e traremos de volta as centelhas da esperança.\""
+  },
+  "315": {
+   "Params[2]": "\"Levaremos os sonhos de todos e traremos de volta as centelhas da esperança.\""
   },
   "325": {
    "Params[2]": "Estou bem, mas preciso contar isso à Lucia agora mesmo..."
@@ -4000,11 +4030,17 @@
   "130": {
    "Params[0]": "Ninguém entende o Reator de Ponto Zero melhor do que quem o projetou. Esta catástrofe exige o esforço total de todos, inclusive o meu. Não vou ficar parado sem fazer nada."
   },
+  "131": {
+   "Params[2]": "Ninguém entende o Reator de Ponto Zero melhor do que quem o projetou. Esta catástrofe exige o esforço total de todos, inclusive o meu. Não vou ficar parado sem fazer nada."
+  },
   "134": {
    "Params[2]": "...Entendo. Então vamos começar os preparativos."
   },
   "139": {
    "Params[0]": "Todos os pesquisadores da Seção 1 do Conselho Científico entrarão na cidade para desligar o Reator 1."
+  },
+  "140": {
+   "Params[2]": "Todos os pesquisadores da Seção 1 do Conselho Científico entrarão na cidade para desligar o Reator 1."
   },
   "143": {
    "Params[2]": "Recebemos ordens de garantir sua segurança a qualquer custo!"
@@ -4012,17 +4048,32 @@
   "145": {
    "Params[0]": "Fique tranquilo, não planejamos missões baseadas em sacrifício."
   },
+  "146": {
+   "Params[2]": "Fique tranquilo, não planejamos missões baseadas em sacrifício."
+  },
   "148": {
    "Params[0]": "Precisamos de veículos, energia suficiente e trajes de proteção."
+  },
+  "149": {
+   "Params[2]": "Precisamos de veículos, energia suficiente e trajes de proteção."
   },
   "151": {
    "Params[0]": "Lembrem-se: assim que partirmos, vocês devem recuar para pelo menos 300 quilômetros de distância."
   },
+  "152": {
+   "Params[2]": "Lembrem-se: assim que partirmos, vocês devem recuar para pelo menos 300 quilômetros de distância."
+  },
   "154": {
    "Params[0]": "Vocês são a segunda linha de defesa. Vamos deixar a documentação do reator, incluindo as instruções para desligá-lo."
   },
+  "155": {
+   "Params[2]": "Vocês são a segunda linha de defesa. Vamos deixar a documentação do reator, incluindo as instruções para desligá-lo."
+  },
   "157": {
    "Params[0]": "Se falharmos, vocês serão a segunda equipe pioneira."
+  },
+  "158": {
+   "Params[2]": "Se falharmos, vocês serão a segunda equipe pioneira."
   },
   "162": {
    "Params[2]": "Eles observam os pesquisadores de branco, a bordo do veículo branco, sumirem além do horizonte enevoado, como um grupo de fantasmas brancos."
@@ -6492,6 +6543,9 @@
   },
   "90": {
    "Params[0]": "Nas profundezas da Zona Hetero"
+  },
+  "91": {
+   "Params[2]": "Nas profundezas da Zona Hetero"
   },
   "97": {
    "Params[2]": "A altíssima concentração do Vírus Punishing interfere no terminal, e a imagem virtual oscila, ora nítida, ora borrada."
