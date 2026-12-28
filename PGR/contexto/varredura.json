@@ -839,210 +839,48 @@
 },
 {
 "cena": "moviezx04304ba",
-"id": 237,
-"col": "Params[2]",
-"quem": "Karenina",
-"en": "****! Ta-da. Done.",
-"pt": "Pronto.",
-"nota": "Pronto (falante F)"
-},
-{
-"cena": "moviezx04305ba",
-"id": 113,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "We have to get out of here either today or tomorrow. We can't predict how fast the Red Tide is rising, which honestly is making me worried...",
-"pt": "Não podemos prever quão rápido a Maré Vermelha está subindo, o que honestamente me deixa preocupado...",
-"nota": "preocupado (falante F)"
-},
-{
-"cena": "moviezx04306ba",
-"id": 284,
-"col": "Params[2]",
-"quem": "Qu",
-"en": "Did you really think one Dominik could achieve all that on his own?",
-"pt": "Você realmente achou que um Dominik poderia conseguir tudo isso sozinho?",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04309ea",
-"id": 159,
-"col": "Params[2]",
-"quem": "Cradle",
-"en": "Ready to nurture our civilization right here.",
-"pt": "Pronto para alimentar nossa civilização aqui.",
-"nota": "Pronto (falante F)"
-},
-{
-"cena": "moviezx04313ba",
-"id": 209,
+"id": 74,
 "col": "Params[2]",
 "quem": "Leonardo",
-"en": "Even now, she's still worried about her brother...",
-"pt": "Mesmo agora, ela ainda está preocupada com o irmão...",
-"nota": "preocupada (falante M)"
+"en": "You were officially my security consultant, but I hired quite a few at the same time, not just you.",
+"pt": "Oficialmente, você era minha consultora de segurança, mas contratei várias pessoas ao mesmo tempo, não só você.",
+"nota": "era minha (falante M)"
 },
 {
-"cena": "moviezx04313ea",
-"id": 103,
+"cena": "moviezx04416ba",
+"id": 91,
 "col": "Params[2]",
-"quem": "Lucille",
-"en": "The old leader once drove a vehicle alone to lure the Corrupted away during a Corrupted Tide. He blew them all up in the wasteland.",
-"pt": "O velho líder dirigiu um veículo sozinho para atrair os Corrompidos durante uma Maré Corrompida.",
-"nota": "sozinho (falante F)"
+"quem": "Asimov",
+"en": "You could say that. The Ascendant's entry into the Inver-Hetero Tower has made many people nervous.",
+"pt": "Pode-se dizer que sim. A entrada da Ascendente na Torre Inver-Hetero deixou muita gente nervosa.",
+"nota": "nervosa (falante M)"
 },
 {
-"cena": "moviezx04314ba",
-"id": 205,
-"col": "Params[2]",
-"quem": "Victoria",
-"en": "Was I all wrong...?",
-"pt": "Eu estava errado...?",
-"nota": "estava errado (falante F)"
-},
-{
-"cena": "moviezx04403ba",
-"id": 21,
-"col": "Params[2]",
-"quem": "Lamia",
-"en": "When I first saw the egg in the ocean depths, I saw a future... where I was controlled by the egg and turned into her puppet...!",
-"pt": "Quando vi o ovo nas profundezas do oceano, vi um futuro... Onde eu era controlado pelo ovo e me transformei em seu fantoche...!",
-"nota": "era controlado (falante F)"
-},
-{
-"cena": "moviezx04405ba",
-"id": 360,
-"col": "Params[2]",
-"quem": "Luna",
-"en": "Besides, if my guess is correct, he'll come to us on his own soon enough. We won't need to search for him.",
-"pt": "Além disso, se meu palpite estiver correto, ele virá até nós sozinho em breve. Não precisaremos procurá-lo.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04407ba",
-"id": 163,
+"cena": "moviezx04802ba",
+"id": 74,
 "col": "Params[2]",
 "quem": "Liv",
-"en": "That's right. Facing an Ascendant alone is too dangerous. Let me come with you—I should be able to help in tracking down Cradle.",
-"pt": "Isso mesmo. Enfrentar um Ascendente sozinho é muito perigoso. Deixe-me ir com você. Eu posso ajudar a rastrear Cradle.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04410ba",
-"id": 40,
-"col": "Params[2]",
-"quem": "Luna",
-"en": "If you're worried about traps hidden in the Red Tide to deal with the Grey Ravens...",
-"pt": "Se está preocupado com armadilhas escondidas na Maré Vermelha para lidar com os Ravens Cinzentos...",
-"nota": "preocupado (falante F)"
-},
-{
-"cena": "moviezx04412ba",
-"id": 14,
-"col": "Params[2]",
-"quem": "Luna",
-"en": "The Ascension-Network is not set in stone. One day, it will advance and initiate a new round of Filtering... My wish has long since become something far beyond what I can achieve on my own.",
-"pt": "A Rede de Ascensão não está em pedra. Um dia, ele vai avançar e iniciar uma nova rodada de Filtragem... Meu desejo já faz muito tempo que se tornou algo muito além do que posso alcançar sozinho.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04412ba",
-"id": 275,
-"col": "Params[2]",
-"quem": "Luna",
-"en": "What's wrong? Worried about what we might do once we're out of your sight?",
-"pt": "O que foi? Preocupado com o que podemos fazer quando estivermos fora de sua vista?",
-"nota": "Preocupado (falante F)"
-},
-{
-"cena": "moviezx04802ba",
-"id": 218,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "After all, most of our battles here have been with those Hetero-Creatures inside. The only person who appeared from time to time is Vonnegut—but do those creatures really answer to him alone?",
-"pt": "Afinal, a maioria das nossas batalhas aqui foram com aquelas Heterocriaturas lá dentro. A única pessoa que apareceu de vez em quando é Vonnegut - mas essas criaturas realmente respondem a ele sozinho?",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04802ba",
-"id": 264,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "Still, you were clinging to that humanoid Hetero-Creature's hand... as if you've decided to go along with Vonnegut's plan, ready to accept becoming one with her.",
-"pt": "Ainda assim, você estava agarrado à mão da Heterocriatura-humoral... Como se você tivesse decidido seguir com o plano de Vonnegut, pronto para aceitar se tornar um com ela.",
-"nota": "estava agarrado (falante F)"
-},
-{
-"cena": "moviezx04803ea",
-"id": 35,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "From what we found out during our investigation, Vonnegut is still working on keeping Cradle in check without her catching on, so he's probably too preoccupied to stir up any other trouble.",
-"pt": "Pelo que descobrimos durante nossa investigação, Vonnegut ainda está trabalhando em manter Cradle sob controle sem que ela perceba, então ele deve estar muito preocupado para causar qualquer outro problema.",
-"nota": "preocupado (falante F)"
+"en": "Commandant, I'm ready. Our supplies are pretty limited, so if it gets too dangerous, please don't push yourself. Come back soon if you have to.",
+"pt": "Comandante, está tudo pronto. Nossos suprimentos são bem limitados, então, se ficar perigoso demais, não force a barra, por favor. Se precisar, volte logo.",
+"nota": "pronto (falante F)"
 },
 {
 "cena": "moviezx04804ba",
-"id": 71,
+"id": 75,
 "col": "Params[2]",
 "quem": "Cradle",
-"en": "But before he's ready for anything, Vonnegut goes ahead and tosses Lucia and that Commandant straight into my playground.",
-"pt": "Mas antes que ele esteja pronto para qualquer coisa, Vonnegut vai em frente e joga Lucia e que Comandante direto para o meu parque infantil.",
+"en": "Looks like he still won't give up. Well, I'm ready... This city is about to be consumed by the Red Tide.",
+"pt": "Pelo visto, ele ainda não desistiu. Bem, está tudo pronto... Esta cidade logo será consumida pela Maré Vermelha.",
 "nota": "pronto (falante F)"
-},
-{
-"cena": "moviezx04806ba",
-"id": 215,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "...when you were badly hurt and everything went dark, did you see it too?",
-"pt": "...quando você estava muito ferido e tudo ficou escuro, você viu isso também?",
-"nota": "estava muito ferido (falante F)"
-},
-{
-"cena": "moviezx04808ba",
-"id": 138,
-"col": "Params[2]",
-"quem": "Cradle",
-"en": "So you're that eager to ditch your commandant and head back to the Hetero Tower on your own?",
-"pt": "Então está tão ansioso para abandonar seu comandante e voltar para a Torre Hetero sozinho?",
-"nota": "ansioso (falante F)"
 },
 {
 "cena": "moviezx04811ea",
-"id": 48,
+"id": 71,
 "col": "Params[2]",
-"quem": "Lucia",
-"en": "Commandant doesn't even need to do anything. I can handle it right now, by myself.",
-"pt": "Comandante não precisa fazer nada. Eu posso lidar com isso agora, sozinho.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04812ba",
-"id": 171,
-"col": "Params[2]",
-"quem": "Cradle",
-"en": "Last time we met, you could barely walk on your own. Now look at you—no longer a doll but something more human.",
-"pt": "Da última vez que nos conhecemos, você mal podia andar sozinho. Agora olhe para você, não mais uma boneca, mas algo mais humano.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04812ba",
-"id": 231,
-"col": "Params[2]",
-"quem": "Cradle",
-"en": "You weren't ready last time, so it's still the same case now?",
-"pt": "Não estava pronto da última vez, então ainda é o mesmo caso agora?",
-"nota": "pronto (falante F)"
-},
-{
-"cena": "moviezx04815ba",
-"id": 256,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "EXPLAIN. YOUR. SELF.",
-"pt": "Explodir. -Seu. - Eu mesmo.",
-"nota": "Eu mesmo (falante F)"
+"quem": "Vonnegut",
+"en": "No. You're not ready yet to handle Agent Zero's authority and replace Cradle.",
+"pt": "Não. Você ainda não está pronta para assumir a autoridade da Agente Zero e substituir Cradle.",
+"nota": "pronta (falante M)"
 },
 {
 "cena": "moviezx04815ba",
@@ -1050,89 +888,35 @@
 "col": "Params[2]",
 "quem": "Vonnegut",
 "en": "Indeed. Initially, only the \"bridge\" was connected to that future. With Agent Zero's continued influence over the Inver-Hetero Tower, it would be effortless for her to steer you away from your desired destination.",
-"pt": "De fato. Inicialmente, apenas a \"ponte\" estava ligada a esse futuro. Com a influência contínua da Agente Zero sobre a Torre Inver-Hetero, seria fácil para ela afastar você do seu destino desejado.",
+"pt": "Exato. No início, só a \"ponte\" estava ligada àquele futuro. Com a influência contínua da Agente Zero sobre a Torre Inver-Hetero, seria muito fácil para ela desviar você do destino que queria.",
 "nota": "estava ligada (falante M)"
 },
 {
-"cena": "moviezx04815ba",
-"id": 567,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "You've always wanted me to die first in those clashes so you could take Commandant away alone, but it never went as you wished.",
-"pt": "Você sempre quis que eu morresse primeiro nesses confrontos para que pudesse levar Comandante sozinho, mas nunca foi como você queria.",
-"nota": "sozinho (falante F)"
-},
-{
 "cena": "moviezx04818ba",
-"id": 364,
+"id": 215,
 "col": "Params[2]",
 "quem": "Lucia",
-"en": "...Yes... I was worried Cradle might appear suddenly, so I kept holding you in the same position we used during flight tests...",
-"pt": "Sim... Estava preocupado que Cradle aparecesse de repente, então continuei mantendo você na mesma posição que usamos durante os testes de voo...",
-"nota": "Estava preocupado (falante F)"
-},
-{
-"cena": "moviezx04818ba",
-"id": 423,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "Yes, because Chaos wasn't ready yet to take over Agent Zero's authority.",
-"pt": "Sim, porque o Chaos ainda não estava pronto para assumir a autoridade do Agente Zero.",
-"nota": "pronto (falante F)"
+"en": "Alright, now tilt your head down... um... Liv... Liv said...",
+"pt": "Pronto, agora incline a cabeça para baixo... hum... Liv... Liv disse...",
+"nota": "Pronto (falante F)"
 },
 {
 "cena": "moviezx04819ba",
-"id": 87,
+"id": 286,
 "col": "Params[2]",
-"quem": "Lucia",
-"en": "If you think I can't handle this alone, feel free to test that theory.",
-"pt": "Se acha que não posso lidar com isso sozinho, sinta-se à vontade para testar essa teoria.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04829ba",
-"id": 43,
-"col": "Params[2]",
-"quem": "Vonnegut",
-"en": "Perhaps... I'm just tired.",
-"pt": "Talvez... Estou apenas cansada.",
-"nota": "cansada (falante M)"
+"quem": "Yuko Kirishima",
+"en": "We've talked already. She told me she kept her distance because of the sensitive nature of her work, and she realized those mercenaries died because... I sought help from Cradle.",
+"pt": "Já conversamos. Ela me disse que se afastou porque o trabalho dela era delicado e percebeu que aqueles mercenários morreram porque... eu pedi ajuda a Cradle.",
+"nota": "era delicado (falante F)"
 },
 {
 "cena": "moviezx04830ba",
-"id": 239,
+"id": 201,
 "col": "Params[2]",
-"quem": "Lucia",
-"en": "You were gone for so long... I was worried.",
-"pt": "Você ficou fora por tanto tempo... Eu estava preocupado.",
-"nota": "estava preocupado (falante F)"
-},
-{
-"cena": "moviezx04830ba",
-"id": 435,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "You found me, not for \"Lucia's\" combat abilities, but for who I was standing before you—you saw the heart that belonged to me alone.",
-"pt": "Você me encontrou, não por habilidades de combate Lucia, mas por quem eu estava diante de você. Você viu o coração que pertencia a mim sozinho.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04830ba",
-"id": 487,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "Don't worry... You'll see many familiar faces at the Arctic Route Union. This isn't the Hetero Tower. You won't be alone and helpless anymore.",
-"pt": "Não se preocupe... Você verá muitas faces familiares na União da Rota Ártica. Aqui não é a Torre Hetero. Não ficará mais sozinho e indefeso.",
-"nota": "sozinho (falante F)"
-},
-{
-"cena": "moviezx04830ba",
-"id": 520,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "And how could I ever forgive myself... for leaving you here all alone...",
-"pt": "E como eu poderia me perdoar... Por deixá-lo aqui sozinho...",
-"nota": "sozinho (falante F)"
+"quem": "Ayla",
+"en": "Everyone was working at breakneck speed to get themselves ready for when you're back.",
+"pt": "Todo mundo trabalhou a toque de caixa para deixar tudo pronto para quando vocês voltassem.",
+"nota": "pronto (falante F)"
 },
 {
 "cena": "moviezx05001ba",
@@ -11195,53 +10979,8 @@
 "col": "Params[2]",
 "quem": "Mika",
 "en": "I've read all the data from when Gestalt was compromised.",
-"pt": "Li todos os dados de quando Gestalt foi comprometida.",
+"pt": "Li todos os dados da época em que a Gestalt foi comprometida.",
 "nota": "Gestalt foi comprometida (Gestalt M)"
-},
-{
-"cena": "moviezx04303ba",
-"id": 62,
-"col": "Params[2]",
-"quem": "",
-"en": "Liv stands frozen in place.",
-"pt": "Liv fica congelado no lugar.",
-"nota": "Liv fica congelado (Liv F)"
-},
-{
-"cena": "moviezx04403ba",
-"id": 81,
-"col": "Params[2]",
-"quem": "",
-"en": "Luna is familiar with the data space of the Ascension-Network. She can recognize it even though the scenery changes between each visit.",
-"pt": "Luna está familiarizado com o espaço de dados da Rede de Ascensão. Ela pode reconhecê-lo, mesmo que o cenário mude entre cada visita.",
-"nota": "Luna está familiarizado (Luna F)"
-},
-{
-"cena": "moviezx04802ba",
-"id": 247,
-"col": "Params[2]",
-"quem": "Lucia",
-"en": "...So the reason you're helping Vonnegut is tied to all this, isn't it?",
-"pt": "Então a razão pela qual está ajudando Vonnegut está ligada a tudo isso, não é?",
-"nota": "Vonnegut está ligada (Vonnegut M)"
-},
-{
-"cena": "moviezx04825ba",
-"id": 156,
-"col": "Params[2]",
-"quem": "",
-"en": "While Vonnegut's voice remains unchanged, his tone is now tinted with subtle weariness and softness.",
-"pt": "Enquanto a voz de Vonnegut permanece inalterada, seu tom está agora corado de sutil cansaço e suavidade.",
-"nota": "Vonnegut permanece inalterada (Vonnegut M)"
-},
-{
-"cena": "moviezx04828ba",
-"id": 118,
-"col": "Params[2]",
-"quem": "",
-"en": "Caught in the explosion's epicenter, Lucia is sent flying backward by the blast. She crashes through cascading debris before her leg thrusters activate just in time to stabilize her mid-air.",
-"pt": "Preso no epicentro da explosão, Lucia é enviado voando para trás pela explosão. Ela bate em destroços em cascata antes de seus propulsores se ativarem bem a tempo de estabilizar seu ar.",
-"nota": "Lucia é enviado (Lucia F)"
 },
 {
 "cena": "moviezx05004ba",
@@ -13595,22 +13334,22 @@
 "nota": "está bloqueado"
 },
 {
-"cena": "moviezx04405ba",
-"id": 133,
-"col": "Params[2]",
-"quem": "Liv",
-"en": "If this is caused by another interference with the Inver-Hetero Tower... Commandant, are you feeling alright?",
-"pt": "Se isso for causado por outra interferência com a Torre Inver-Hetero... Comandante, você está se sentindo bem?",
-"nota": "for causado"
-},
-{
-"cena": "moviezx04824ba",
-"id": 546,
+"cena": "moviezx04401ba",
+"id": 95,
 "col": "Params[2]",
 "quem": "",
-"en": "Vonnegut glances at the time—May 10th. According to the correct timeline, the Gray Raven Commandant has been missing for just over a month.",
-"pt": "Vonnegut olhares na época - Maio 10th. De acordo com a linha do tempo correta, o Comandante da Gray Raven está desaparecido há pouco mais de um mês.",
-"nota": "está desaparecido"
+"en": "The female Commandant's face suddenly goes ashen.",
+"pt": "De repente, o rosto da Comandante fica pálido.",
+"nota": "fica pálido"
+},
+{
+"cena": "moviezx04813ba",
+"id": 280,
+"col": "Params[2]",
+"quem": "Mercenary Captain",
+"en": "So that's that. Listen here... Commandant from who-knows-where, either you take us with you, or you're not going anywhere either.",
+"pt": "Então está decidido. Escute aqui... Comandante de sei lá onde: ou você leva a gente junto, ou também não vai a lugar nenhum.",
+"nota": "está decidido"
 },
 {
 "cena": "moviezx05015ba",
@@ -14502,7 +14241,7 @@
 "col": "Params[2]",
 "quem": "Luna",
 "en": "Help me merge with the Red Tide, rebuild my frame within it, and reclaim my power.",
-"pt": "Ajude-me a me fundir com a Maré Vermelha, reconstruir meu frame dentro dela, e recuperar meu poder.",
+"pt": "Quero que me ajude a me fundir com a Maré Vermelha, a reconstruir meu frame dentro dela e a recuperar meu poder.",
 "nota": ""
 },
 {
@@ -14511,7 +14250,7 @@
 "col": "Params[2]",
 "quem": "Lamia",
 "en": "I think it's because she still can't fully control this frame... not that she could in her current state, anyway.",
-"pt": "Acho que é porque ela ainda não consegue controlar totalmente esse frame... Não que ela pudesse no seu estado atual, de qualquer forma.",
+"pt": "Acho que é porque ela ainda não consegue controlar totalmente este frame... Não que ela pudesse, no estado em que está.",
 "nota": ""
 },
 {
@@ -14520,7 +14259,7 @@
 "col": "Params[2]",
 "quem": "Asimov",
 "en": "Lucia's new frame is fully adapted now, so she can swap into it starting tomorrow.",
-"pt": "O novo frame de Lucia está totalmente adaptado agora, então ela pode trocar para ele a partir de amanhã.",
+"pt": "O novo frame da Lucia está totalmente adaptado, então ela pode trocar para ele a partir de amanhã.",
 "nota": ""
 },
 {
@@ -14529,16 +14268,7 @@
 "col": "Params[2]",
 "quem": "Vonnegut",
 "en": "Your \"Key\" is unusable because it has lost its operating energy, but the Omega Core in your frame... it originates from the same source as Chaos.",
-"pt": "Sua \"Chave\" não funciona porque perdeu a energia de operação, mas o Núcleo Ômega no seu frame... tem a mesma origem que Chaos.",
-"nota": ""
-},
-{
-"cena": "moviezx04829ba",
-"id": 198,
-"col": "Params[2]",
-"quem": "",
-"en": "Despite the Pyroath frame's perfection, it cannot possibly endure the ceaseless battles and the relentless strain on the Omega Core.",
-"pt": "Apesar da perfeição do frame de Pyroath, ela não pode suportar as batalhas incessantes e a tensão implacável no Núcleo Ómega.",
+"pt": "Sua \"Chave\" não funciona porque perdeu a energia de operação, mas o Núcleo Ômega do seu frame... tem a mesma origem que Chaos.",
 "nota": ""
 },
 {
@@ -14940,58 +14670,13 @@
 "nota": "estava errado"
 },
 {
-"cena": "moviezx04318ba",
-"id": 239,
-"col": "Params[1]",
-"quem": "",
-"en": "No need. I'm awake now.",
-"pt": "Não precisa, estou acordado agora.",
-"nota": "estou acordado"
-},
-{
-"cena": "moviezx04412ba",
-"id": 479,
-"col": "Params[1]",
-"quem": "",
-"en": "I'm ready as well.",
-"pt": "Estou pronto também.",
-"nota": "pronto"
-},
-{
-"cena": "moviezx04808ba",
-"id": 448,
-"col": "Params[1]",
-"quem": "",
-"en": "(And Lucia... am I really leaving her to handle this all by herself again?)",
-"pt": "(E Lucia... Estou realmente deixando-a sozinha para lidar com isso?",
-"nota": "sozinha"
-},
-{
 "cena": "moviezx04813ba",
 "id": 199,
 "col": "Params[1]",
 "quem": "",
 "en": "She was standing in the hallway, greeting me with a smile, saying she wanted to become Suzaku's captain.",
-"pt": "Ela estava parada no corredor, me cumprimentando com um sorriso, dizendo que queria se tornar capitã de Suzaku.",
+"pt": "Ela estava parada no corredor, me cumprimentou com um sorriso e disse que queria ser a capitã da Suzaku.",
 "nota": "estava parada"
-},
-{
-"cena": "moviezx04818ba",
-"id": 422,
-"col": "Params[1]",
-"quem": "",
-"en": "But Vonnegut was worried about Cradle being killed at that point.",
-"pt": "Mas Vonnegut estava preocupado com Cradle ser morto naquele momento.",
-"nota": "estava preocupado"
-},
-{
-"cena": "moviezx04825ba",
-"id": 291,
-"col": "Params[1]",
-"quem": "",
-"en": "If you win, I'll convince Lucia to leave with the core on her own, and I'll merge with Chaos.",
-"pt": "Se você ganhar, eu convenço Lucia a sair sozinha com o núcleo e me fundo com Chaos.",
-"nota": "sozinha"
 },
 {
 "cena": "moviezx05005ba",
@@ -17289,6 +16974,33 @@
 "en": "～May we have your compliment through all eternity...～",
 "pt": "～Que tenhamos o teu louvor por toda a eternidade...～",
 "nota": "teu"
+},
+{
+"cena": "moviezx04305ba",
+"id": 293,
+"col": "Params[2]",
+"quem": "Victoria",
+"en": "\"Remember what I told you about your life, and the toil we put in for you\".",
+"pt": "\"Lembra-te do que te contei sobre tua vida e do trabalho que por ti tivemos.\"",
+"nota": "tua"
+},
+{
+"cena": "moviezx04305ba",
+"id": 294,
+"col": "Params[2]",
+"quem": "Victoria",
+"en": "\"Now it's your turn to fulfill your duty. Don't forget what I asked you to do:\"",
+"pt": "\"Agora é tua vez de cumprir teu dever. Não te esqueças do que te pedi:\"",
+"nota": "tua"
+},
+{
+"cena": "moviezx04830ba",
+"id": 569,
+"col": "Params[0]",
+"quem": "",
+"en": "Is given thee till the break of day.",
+"pt": "São teus até romper o dia.",
+"nota": "teus"
 },
 {
 "cena": "moviezx05721ex",
@@ -19615,6 +19327,7 @@
 "en": "Construct Captain",
 "pts": [
 "Capitão Constructo",
+"Capitão dos Constructos",
 "Constructo Capitão"
 ]
 },
@@ -20352,8 +20065,8 @@
 "quem": "",
 "en": "\"Once you leave here, you will lose your ability to see the future and interfere with time.\"",
 "pts": [
-"\"Quando sair, perderá a capacidade de ver o futuro e interferir no tempo.\"",
-"\"Uma vez que você sair daqui, você perderá sua habilidade de ver o futuro e interferir com o tempo.\""
+"\"Quando sair daqui, você vai perder a capacidade de ver o futuro e de interferir no tempo.\"",
+"\"Quando sair, perderá a capacidade de ver o futuro e interferir no tempo.\""
 ]
 },
 {
@@ -20361,7 +20074,7 @@
 "en": "\"You will forget all that you have seen about the past and the future, and you will never get to change the past again. Everything that has happened here will be erased from history.\"",
 "pts": [
 "\"Esquecerá tudo o que viu do passado e do futuro e nunca mais poderá mudar o passado. Tudo que aconteceu aqui será apagado da história.\"",
-"\"Você vai esquecer tudo o que viu sobre o passado e o futuro, e nunca mais mudará o passado novamente. Tudo o que aconteceu aqui será apagado da história.\""
+"\"Vai esquecer tudo o que viu sobre o passado e o futuro e nunca mais poderá mudar o passado. Tudo o que aconteceu aqui será apagado da história.\""
 ]
 },
 {
@@ -20369,14 +20082,14 @@
 "en": "\"Even so, are you sure you do not want to go through this gate?\"",
 "pts": [
 "\"Ainda assim, tem certeza de que não quer atravessar este portal?\"",
-"\"Mesmo assim, tem certeza que não quer passar por este portão?\""
+"\"Mesmo assim, tem certeza de que não quer atravessar este portão?\""
 ]
 },
 {
 "quem": "Lee",
 "en": "No matter what the future is like, I will find it together with them.",
 "pts": [
-"Não importa como o futuro seja, eu o encontrarei junto com eles.",
+"Não importa como seja o futuro, vou encontrá-lo junto com eles.",
 "Seja qual for o futuro, vou encontrá-lo junto delas."
 ]
 },
@@ -20384,7 +20097,7 @@
 "quem": "Lee",
 "en": "This time, it's your turn to be used.",
 "pts": [
-"Desta vez, é a sua vez de ser usado.",
+"Desta vez, é a sua vez de ser usada.",
 "Desta vez, é sua vez de ser usada."
 ]
 },
@@ -20570,14 +20283,6 @@
 "pts": [
 "Agora, eu sou sua gaiola.",
 "Agora, sou eu a sua jaula."
-]
-},
-{
-"quem": "",
-"en": "He did not answer.",
-"pts": [
-"Ele não responde.",
-"Ele não respondeu."
 ]
 },
 {
@@ -21058,7 +20763,7 @@
 "en": "—We will continue to search for our path even in death, marching in the parade as corpses.",
 "pts": [
 "- Continuaremos procurando nosso caminho até mesmo na morte, marchando no desfile como cadáveres.",
-"—Continuaremos buscando nosso caminho mesmo na morte, marchando no desfile como cadáveres."
+"— Mesmo mortos, continuaremos a buscar o nosso caminho, em marcha neste desfile de cadáveres."
 ]
 },
 {
@@ -21280,6 +20985,14 @@
 ]
 },
 {
+"quem": "",
+"en": "Every task is important. We believe you are the most suitable candidate.",
+"pts": [
+"Toda tarefa é importante. Acreditamos que você é a pessoa mais indicada.",
+"Toda tarefa é importante. Acreditamos que você é o candidato mais adequado."
+]
+},
+{
 "quem": "Nithart",
 "en": "We have to stop them!",
 "pts": [
@@ -21392,14 +21105,6 @@
 ]
 },
 {
-"quem": "",
-"en": "She curtsies in almost the same way as last time.",
-"pts": [
-"Ela faz uma reverência quase da mesma maneira que da última vez.",
-"Ela faz uma reverência quase igual à da última vez."
-]
-},
-{
 "quem": "Cradle",
 "en": "I want to understand civilizations, societies... humanity.",
 "pts": [
@@ -21411,8 +21116,8 @@
 "quem": "Cradle",
 "en": "So I sincerely hope you will leave more stories behind.",
 "pts": [
-"Então, sinceramente espero que deixe mais histórias para trás.",
-"Por isso, espero de coração que vocês deixem mais histórias para trás."
+"Por isso, espero de coração que vocês deixem mais histórias para trás.",
+"Por isso, espero sinceramente que vocês deixem mais histórias."
 ]
 },
 {
@@ -21572,7 +21277,7 @@
 "en": "They also seem to be working together... and it seems like they are being controlled.",
 "pts": [
 "E parece que elas agem em conjunto... como se alguém as controlasse.",
-"Eles também parecem estar trabalhando juntos... e parece que estão sendo controlados."
+"Elas também parecem estar cooperando... e parece que algo as controla."
 ]
 },
 {
@@ -21580,7 +21285,7 @@
 "en": "This has been described in witness and combat reports since the beginning of this year.",
 "pts": [
 "Há relatos disso, de testemunhas e de combates, desde o começo do ano.",
-"Isso foi descrito em relatórios de testemunhas e combates desde o início deste ano."
+"Isso vem sendo descrito em depoimentos e relatórios de combate desde o começo do ano."
 ]
 },
 {
@@ -21588,14 +21293,14 @@
 "en": "The Hetero-Creatures were pretty crazy before, but they seemed to be moving slowly in an orderly fashion just now when we saw them from the airplane.",
 "pts": [
 "Antes elas eram bem descontroladas, mas agora há pouco, vistas do avião, pareciam avançar devagar e em ordem.",
-"As Heterocriaturas eram bem malucas antes, mas pareciam estar se movendo lentamente e de maneira ordenada agora mesmo, quando as vimos do avião."
+"As Heterocriaturas eram bem descontroladas antes, mas, agora há pouco, vistas do avião, pareciam se mover devagar e em ordem."
 ]
 },
 {
 "quem": "Pulao",
 "en": "Anyway, all we know now is that they are slowly moving north and it'll keep getting harder for us to launch counterattacks and break through.",
 "pts": [
-"De qualquer forma, tudo o que sabemos agora é que eles estão se movendo lentamente para o norte e será cada vez mais difícil para nós lançar contra-ataques e avançar.",
+"De qualquer forma, por enquanto só sabemos que elas estão avançando devagar para o norte, e que vai ficar cada vez mais difícil contra-atacar e romper as linhas delas.",
 "Enfim, só sabemos que elas avançam devagar para o norte, e que vai ficar cada vez mais difícil contra-atacar e romper o cerco."
 ]
 },
@@ -21643,8 +21348,16 @@
 "quem": "",
 "en": "As a variable, you must shoulder... the duties of a variable.",
 "pts": [
-"Como uma variável, você deve assumir... os deveres de uma variável.",
-"Como variável, você deve ombro... Os deveres de uma variável."
+"Como variável, você deve ombro... Os deveres de uma variável.",
+"Como variável, você precisa assumir... os deveres de uma variável."
+]
+},
+{
+"quem": "",
+"en": "My<//OUR> time... is running out.",
+"pts": [
+"Meu tempo de <//OUR>... Está acabando.",
+"Meu<//OUR> tempo... está acabando."
 ]
 },
 {
@@ -21660,7 +21373,7 @@
 "en": "Do... what... you... must...",
 "pts": [
 "Faça... O que... Você... Deve...",
-"Faça... o que... você... deve..."
+"Faça... o que... tem... que fazer..."
 ]
 },
 {
@@ -21677,6 +21390,22 @@
 "pts": [
 "Eu sou... Morte.",
 "Eu sou... a Morte."
+]
+},
+{
+"quem": "",
+"en": "This is what war leaves in its wake.",
+"pts": [
+"Isto é o que a guerra deixa em seu rastro.",
+"É isto que a guerra deixa em seu rastro."
+]
+},
+{
+"quem": "",
+"en": "I couldn't save anyone.",
+"pts": [
+"Não consegui salvar ninguém.",
+"Não pude salvar ninguém."
 ]
 },
 {
@@ -21709,14 +21438,6 @@
 "pts": [
 "Mas a minha presença aqui é a prova definitiva.",
 "Mas minha presença aqui é a prova final."
-]
-},
-{
-"quem": "",
-"en": "Wars. Endless wars.",
-"pts": [
-"Guerras sem fim.",
-"Guerras. Guerras sem fim."
 ]
 },
 {
@@ -21859,7 +21580,7 @@
 "quem": "Qu",
 "en": "It's never about a single name, but a spirit worth remembering.",
 "pts": [
-"Nunca é sobre um único nome, mas um espírito que vale a pena lembrar.",
+"Nunca se trata de um único nome, mas de um espírito que vale a pena lembrar.",
 "O que importa nunca é um único nome, e sim um espírito digno de ser lembrado."
 ]
 },
@@ -21868,15 +21589,15 @@
 "en": "That's probably why \"he\" wanted me to give this to you.",
 "pts": [
 "Deve ser por isso que \"ele\" quis que eu lhe desse isto.",
-"Por isso ele queria que eu desse isso a você."
+"Deve ser por isso que \"ele\" quis que eu lhe entregasse isto."
 ]
 },
 {
 "quem": "Qu",
 "en": "But perhaps because Huaxu isn't directly connected to Dominik, they had to take the form of that girl to convey this message to me.",
 "pts": [
-"Mas talvez porque Huaxu não está diretamente ligado a Dominik, eles tiveram que assumir a forma daquela garota para transmitir esta mensagem para mim.",
-"Mas, talvez porque a Huaxu não tenha ligação direta com Dominik, eles tiveram que assumir a forma daquela garota para me passar a mensagem."
+"Mas, talvez porque a Huaxu não tenha ligação direta com Dominik, eles tiveram que assumir a forma daquela garota para me passar a mensagem.",
+"Mas, talvez porque a Huaxu não tenha ligação direta com Dominik, foi preciso assumir a forma daquela garota para me transmitir a mensagem."
 ]
 },
 {
@@ -21908,23 +21629,15 @@
 "en": "Go forth, expand, and seize. Just like what other civilizations did when they developed.",
 "pts": [
 "Avancem, expandam e conquistem. Assim como fizeram as outras civilizações ao se desenvolverem.",
-"Vá em frente, expanda e aproveite. Assim como outras civilizações fizeram quando se desenvolveram."
+"Avancem, expandam, tomem. Como as outras civilizações fizeram quando se desenvolveram."
 ]
 },
 {
-"quem": "Cradle",
-"en": "Go absorb everything that can enrich us.",
+"quem": "Leonardo",
+"en": "Woah, is that all you've got to say to your brother?",
 "pts": [
-"Absorvam tudo o que possa nos enriquecer.",
-"Vá absorver tudo que pode nos enriquecer."
-]
-},
-{
-"quem": "Female Refugee",
-"en": "Female Refugee",
-"pts": [
-"Refugiada",
-"Refugiada Feminina"
+"Opa, é só isso que você tem a dizer ao seu irmão?",
+"É tudo que tem a dizer ao seu irmão?"
 ]
 },
 {
@@ -21932,23 +21645,31 @@
 "en": "Do you remember the Heteromer Shard from Bianca's Phantom Tracer?",
 "pts": [
 "Lembra do Fragmento de Heterômero da Phantom Tracer de Bianca?",
-"Lembra-se do Shard Heteromer de Bianca 's Phantom Tracer?"
-]
-},
-{
-"quem": "Leonardo",
-"en": "Just leave it to me... I won't let you get your hands dirty.",
-"pts": [
-"Deixe comigo, não deixarei você sujar as mãos.",
-"Deixe comigo... Não vou deixar você sujar as mãos."
+"Você se lembra do fragmento de Heterômero do Rastreador Fantasma, de Bianca?"
 ]
 },
 {
 "quem": "Leonardo",
 "en": "Children should trust their elders. It's my failure as an adult to have you face such a dark and terrifying world so early...",
 "pts": [
-"Crianças devem confiar nos mais velhos, é minha falha como adulta ter você encarando um mundo tão sombrio e assustador tão cedo.",
+"As crianças devem confiar nos mais velhos. É meu fracasso como adulto você ter que encarar tão cedo um mundo tão sombrio e assustador...",
 "Crianças devem confiar nos mais velhos. É meu fracasso como adulto ter você encarando um mundo tão sombrio e assustador tão cedo..."
+]
+},
+{
+"quem": "Lucia",
+"en": "Let's get out of here first.",
+"pts": [
+"Primeiro vamos sair daqui.",
+"Vamos sair daqui primeiro."
+]
+},
+{
+"quem": "",
+"en": "This is the graveyard of a collapsed civilization.",
+"pts": [
+"Este é o cemitério de uma civilização desmoronada.",
+"Este é o cemitério de uma civilização que ruiu."
 ]
 },
 {
@@ -21956,15 +21677,23 @@
 "en": "This is the story of civilizations—they fall, rise, and then fall again.",
 "pts": [
 "Esta é a história das civilizações. Elas caem, se levantam e depois caem novamente.",
-"Esta é a história das civilizações. Elas caem, sobem e depois caem novamente."
+"Esta é a história das civilizações: elas caem, se erguem e caem de novo."
+]
+},
+{
+"quem": "Cradle",
+"en": "There is always a pattern to follow.",
+"pts": [
+"Há sempre um padrão a seguir.",
+"Sempre há um padrão a seguir."
 ]
 },
 {
 "quem": "Asimov",
 "en": "Be careful out there.",
 "pts": [
-"Tenha cuidado aí.",
-"Tenha cuidado lá fora."
+"Tenha cuidado lá fora.",
+"Tome cuidado lá."
 ]
 },
 {
@@ -21976,26 +21705,34 @@
 ]
 },
 {
-"quem": "Staff Member 1",
-"en": "Staff Member 1",
+"quem": "",
+"en": "The hologram fades away.",
 "pts": [
-"Funcionário 1",
-"Membro do pessoal 1"
+"O holograma desaparece.",
+"O holograma se apaga."
 ]
 },
 {
-"quem": "Staff Member 2",
-"en": "Staff Member 2",
+"quem": "",
+"en": "She lets out a quiet sigh.",
 "pts": [
-"Funcionário 2",
-"Membro do pessoal 2"
+"Ela deixa sair um suspiro silencioso.",
+"Ela solta um suspiro baixinho."
+]
+},
+{
+"quem": "",
+"en": "He lowers his voice mysteriously.",
+"pts": [
+"Ele baixa a voz misteriosamente.",
+"Ele baixa a voz, misterioso."
 ]
 },
 {
 "quem": "Leonardo",
 "en": "I just want to bond with my little sister. You know, I don't often have the chance!",
 "pts": [
-"Só quero me relacionar com minha irmãzinha.",
+"Só quero estreitar os laços com minha irmãzinha. Sabe, não tenho essa chance sempre!",
 "Só quero me relacionar com minha irmãzinha. Sabe, eu não tenho muitas chances!"
 ]
 },
@@ -22003,7 +21740,7 @@
 "quem": "Lucille",
 "en": "Never mind, maybe don't tell Mika! Just say you passed by me on the ground, and that Gemira and I are still traveling around!",
 "pts": [
-"Diga que passou por mim no chão, e que Gemira e eu ainda estamos viajando!",
+"Deixa pra lá, melhor não contar à Mika! Só digam que cruzaram comigo na superfície e que Gemira e eu continuamos viajando por aí!",
 "Não importa, talvez não conte a Mika! Diga que passou por mim no chão, e que Gemira e eu ainda estamos viajando!"
 ]
 },
@@ -22011,15 +21748,15 @@
 "quem": "Teddy",
 "en": "Don't cry. Just go back... Victoria.",
 "pts": [
-"Não chore, volte para Victoria.",
-"Não chore. Apenas volte... Victoria."
+"Não chore. Apenas volte... Victoria.",
+"Não chore. Volte... Victoria."
 ]
 },
 {
 "quem": "Teddy",
 "en": "Go back. Children should trust their elders.",
 "pts": [
-"As crianças devem confiar nos mais velhos.",
+"Volte. As crianças devem confiar nos mais velhos.",
 "Volte. Crianças devem confiar nos mais velhos."
 ]
 },
@@ -22027,24 +21764,88 @@
 "quem": "Teddy",
 "en": "Go. I want cherry-flavored electrolyte in the celebration.",
 "pts": [
-"Quero eletrólito com sabor de cereja na celebração.",
-"Vá. Quero eletrólito com sabor de cereja na celebração."
+"Vá. Quero eletrólito com sabor de cereja na celebração.",
+"Vá. Quero eletrólito sabor cereja na comemoração."
 ]
 },
 {
 "quem": "Victoria",
 "en": "No matter what, I won't restart Project Herald. I've already handed over all the information on Project Herald to the military at Babylonia.",
 "pts": [
-"Não importa o que aconteça, não vou reiniciar o Projeto Herald, já entreguei toda a informação sobre o Projeto Herald aos militares em Babylonia.",
-"Não importa o que aconteça, não vou reiniciar o Projeto Herald. Já entreguei toda a informação sobre o Projeto Herald aos militares em Babylonia."
+"Não importa o que aconteça, não vou reiniciar o Projeto Herald. Já entreguei toda a informação sobre o Projeto Herald aos militares em Babylonia.",
+"Não importa o que aconteça, não vou retomar o Projeto Arauto. Já entreguei todas as informações dele ao exército de Babylonia."
+]
+},
+{
+"quem": "Victoria",
+"en": "Norman doesn't need glory that comes at the expense of human lives.",
+"pts": [
+"Norman não precisa de glória que vem às custas de vidas humanas.",
+"Os Norman não precisam de uma glória que custe vidas humanas."
+]
+},
+{
+"quem": "Teddy",
+"en": "Have they made a decision yet?",
+"pts": [
+"Eles já decidiram?",
+"Já tomaram uma decisão?"
 ]
 },
 {
 "quem": "Gestalt",
 "en": "Commander Nikola's proposal received 52.8% support, 35.1% opposition, and 12.1% abstentions.",
 "pts": [
-"A proposta do Comandante Nikola recebeu 52.8% apoio, 35.1% oposição, e 12.1% abstenções.",
-"A proposta do Comandante Nikola recebeu 52.8% de apoio, 35.1% de oposição e 12.1% de abstenções."
+"A proposta do Comandante Nikola recebeu 52,8% de votos a favor, 35,1% contra e 12,1% de abstenções.",
+"A proposta do Comandante Nikola recebeu 52.8% apoio, 35.1% oposição, e 12.1% abstenções."
+]
+},
+{
+"quem": "",
+"en": "At the Science Council's testing ground.",
+"pts": [
+"No Campo de Testes do Conselho Científico.",
+"No campo de testes do Conselho Científico."
+]
+},
+{
+"quem": "Teddy",
+"en": "Protocol decryption is complete.",
+"pts": [
+"A descriptografia do protocolo está completa.",
+"Descriptografia do protocolo concluída."
+]
+},
+{
+"quem": "Asimov",
+"en": "Initiating hijack.",
+"pts": [
+"Iniciando o sequestro.",
+"Iniciando sequestro."
+]
+},
+{
+"quem": "",
+"en": "The giant screen projected by the terminal scrolled with the latest updates, as layers of the data wall are systematically hijacked.",
+"pts": [
+"A tela gigante projetada pelo terminal rolou com as últimas atualizações, como camadas da parede de dados são sistematicamente seqüestradas.",
+"Na tela gigante projetada pelo terminal, passam as últimas atualizações, enquanto as camadas da muralha de dados são sequestradas uma a uma."
+]
+},
+{
+"quem": "Teddy",
+"en": "—Hijack complete.",
+"pts": [
+"- Hijack completo.",
+"...Sequestro concluído."
+]
+},
+{
+"quem": "",
+"en": "At the moment Teddy presses the final key, Gestalt's terminal flickers, unleashing a torrent of unknown data, with countless lost technologies cascading into the terminal's memory.",
+"pts": [
+"No instante em que Teddy aperta a última tecla, o terminal da Gestalt pisca e libera uma torrente de dados desconhecidos. Incontáveis tecnologias perdidas jorram para a memória do terminal.",
+"No momento, Teddy pressiona a chave final, os pisca-piscadores terminais de Gestalt, desencadeando uma torrente de dados desconhecidos, com inúmeras tecnologias perdidas caindo na memória do terminal."
 ]
 },
 {
@@ -22053,6 +21854,734 @@
 "pts": [
 "Funcionário da Área de Conservação",
 "Trabalhador da Área de Conservação"
+]
+},
+{
+"quem": "Nikola",
+"en": "According to our tests, your bodies show exceptional compatibility with the Tantalum-193 copolymer.",
+"pts": [
+"De acordo com nossos testes, seus corpos mostram compatibilidade excepcional com o copolímero Tântalo-193.",
+"Segundo nossos testes, seus corpos têm uma compatibilidade excepcional com o copolímero de Tântalo-193."
+]
+},
+{
+"quem": "Nikola",
+"en": "This means you have the potential to become Constructs.",
+"pts": [
+"Isso significa que você tem o potencial de se tornar Constructos.",
+"Isso significa que vocês têm potencial para se tornar Constructos."
+]
+},
+{
+"quem": "Luna",
+"en": "Now's my turn to protect you.",
+"pts": [
+"Agora é a minha vez de proteger você.",
+"Agora é a minha vez de te proteger."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "Only through Luna can you maintain your status as an Ascendant, and when necessary, intervene with Lilith's affairs.",
+"pts": [
+"Só até Luna você pode manter seu status como um Ascendente, e quando necessário, intervir com os assuntos de Lilith.",
+"Só por meio de Luna você poderá manter sua condição de Ascendente e, quando for preciso, intervir nos assuntos de Lilith."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "Until the \"right\" person takes this position.",
+"pts": [
+"Até que a pessoa \"certa\" ocupe esse posto.",
+"Até que a pessoa certa tome essa posição."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "Go to Luna, Lithos. This is your final mission.",
+"pts": [
+"Vá até Luna, Lithos. Esta é a sua última missão.",
+"Vá para Luna, Lithos. Esta é sua última missão."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "Once this mission is done, you're free to do as you please—seek your own death... or choose to live on.",
+"pts": [
+"Quando ela terminar, você estará livre para fazer o que quiser: buscar a própria morte... ou escolher viver.",
+"Quando esta missão acabar, você estará livre para fazer o que quiser. Ou escolher viver."
+]
+},
+{
+"quem": "Lithos",
+"en": "Now that I've heard Rose might still be alive, I'll stay alive—at least until I can verify it myself.",
+"pts": [
+"Agora que ouvi que Rose ainda pode estar viva, vou ficar viva. Pelo menos até que eu mesmo possa verificar.",
+"Agora que sei que Rose pode estar viva, vou continuar vivo. Pelo menos até confirmar isso com meus próprios olhos."
+]
+},
+{
+"quem": "Lucia",
+"en": "What's wrong?",
+"pts": [
+"O que foi?",
+"O que há de errado?"
+]
+},
+{
+"quem": "Lucia",
+"en": "What's our next move?",
+"pts": [
+"O que fazemos agora?",
+"Qual é o próximo passo?"
+]
+},
+{
+"quem": "Agent Zero",
+"en": "Without the key, even if we complete the Gate, we can't escape this place as a whole.",
+"pts": [
+"Sem a chave, mesmo que completemos o Portal, não podemos sair daqui por inteiro.",
+"Sem a chave, mesmo se completarmos o portal, não podemos escapar deste lugar como um todo."
+]
+},
+{
+"quem": "Cradle",
+"en": "This... I'll know soon enough.",
+"pts": [
+"Isso... logo vou descobrir.",
+"Isso... logo vou saber."
+]
+},
+{
+"quem": "Luna",
+"en": "I, and the Ascendants under my command, trust only 【kuroname】.",
+"pts": [
+"Eu e os Ascendentes sob meu comando só confiamos em 【kuroname】.",
+"Eu, e os Ascendentes sob meu comando, confio apenas 【kuroname】."
+]
+},
+{
+"quem": "",
+"en": "As this different response echoes, a blinding light fills your vision.",
+"pts": [
+"Como esta resposta diferente ecoa, uma luz ofuscante preenche sua visão.",
+"Enquanto essa resposta diferente ecoa, uma luz ofuscante enche sua visão."
+]
+},
+{
+"quem": "(Phone)",
+"en": "Goodnight, get some rest.",
+"pts": [
+"Boa noite, descanse um pouco.",
+"Boa noite. Descanse bem."
+]
+},
+{
+"quem": "",
+"en": "Can you see beyond the ordinary world, like me?",
+"pts": [
+"Consegue ver além do mundo comum, como eu?",
+"Você enxerga além do mundo comum, como eu?"
+]
+},
+{
+"quem": "",
+"en": "Is all that's left here just a projection, like me?",
+"pts": [
+"Tudo o que resta aqui é só uma projeção, como eu?",
+"Tudo o que sobrou aqui é apenas uma projeção, como eu?"
+]
+},
+{
+"quem": "Asimov",
+"en": "Beyond granting immunity to the Punishing Virus, the \"Omega Core\" lets the body harness Punishing as an energy source—like an Ascendant—so it no longer needs stasis pod recharges and can operate continuously.",
+"pts": [
+"Além de conceder imunidade ao Vírus Punishing, o \"Ómega Core\" permite que o corpo se arremesse como uma fonte de energia, como um Ascendente, para que não precise mais de recargas de cápsulas de estase e possa operar continuamente.",
+"Além de dar imunidade ao Vírus Punishing, o \"Núcleo Ômega\" permite que o corpo use o Punishing como fonte de energia, como um Ascendente. Assim, ele não precisa mais recarregar na cápsula de estase e pode operar continuamente."
+]
+},
+{
+"quem": "Dominik",
+"en": "Please note that destroying the tower's core will have severe consequences. This should only be used as a last resort.",
+"pts": [
+"Atenção: destruir o núcleo da torre terá consequências graves. Use isso só como último recurso.",
+"Por favor, note que destruir o núcleo da torre terá consequências graves. Isso só deve ser usado como último recurso."
+]
+},
+{
+"quem": "",
+"en": "After all, reaping Earth's civilization has always been Agent Zero's calling.",
+"pts": [
+"Afinal, colher a civilização da Terra sempre foi a missão da Agente Zero.",
+"Afinal, colher a civilização da Terra sempre foi o chamado do Agente Zero."
+]
+},
+{
+"quem": "Mercenary Captain",
+"en": "Mercenary Captain",
+"pts": [
+"Capitão Mercenário",
+"Capitão dos Mercenários"
+]
+},
+{
+"quem": "Cradle",
+"en": "You put it inside me so you can share the Agent Zero's authority, right?",
+"pts": [
+"Você colocou dentro de mim para compartilhar a autoridade do Agente Zero, certo?",
+"Você o pôs dentro de mim para compartilhar a autoridade da Agente Zero, não é?"
+]
+},
+{
+"quem": "Cradle",
+"en": "Vonnegut, it looks like you've finally made some progress—congrats. But you made it way too obvious. At least let me stay in the dark a bit longer before catching on.",
+"pts": [
+"Vonnegut, parece que finalmente fez algum progresso. Parabéns. Mas você tornou isso muito óbvio. Pelo menos deixe-me ficar no escuro um pouco mais antes de entender.",
+"Vonnegut, parece que você finalmente fez algum progresso. Parabéns. Mas deixou óbvio demais. Podia ao menos ter demorado um pouco mais para eu perceber."
+]
+},
+{
+"quem": "Cradle",
+"en": "There's still a bit of residue left that I can't totally clean off, but this ought to be enough to handle you.",
+"pts": [
+"Ainda há um pouco de resíduo que não posso limpar, mas isso deve ser o suficiente para lidar com você.",
+"Ainda sobrou um pouco de resíduo que não consigo limpar, mas isto deve bastar para cuidar de você."
+]
+},
+{
+"quem": "Chaos",
+"en": "Cradle's been itching to get your memories. If you go ahead and eat it, she might just end up swallowing both it and you together.",
+"pts": [
+"Cradle está louca para obter as suas memórias. Se você comer isto, ela pode acabar engolindo o fruto junto com você.",
+"Cradle tem se esforçado para ter suas memórias. Se você comer, ela pode acabar engolindo os dois e você juntos."
+]
+},
+{
+"quem": "Chaos",
+"en": "If all goes according to plan, this fruit will fuse with Cradle, making separation almost impossible. That way, I can keep her in check and stop her from freely controlling the Red Tide.",
+"pts": [
+"Se tudo correr como planejado, esta fruta vai se fundir com Cradle, tornando a separação quase impossível. Assim, posso mantê-la sob controle e impedi-la de controlar livremente a Maré Vermelha.",
+"Se tudo correr como planejado, este fruto vai se fundir a Cradle, e separá-los será quase impossível. Assim, posso contê-la e impedir que ela controle livremente a Maré Vermelha."
+]
+},
+{
+"quem": "Chaos",
+"en": "It's connected to the Inver-Hetero Tower, so it won't change even if time is reversed. Whatever happens—good or bad—sticks around, much like recovering old data, unless she manually wipes it out.",
+"pts": [
+"Ele está ligado à Torre Inver-Hetero, então não muda nem que o tempo volte. O que acontecer, de bom ou de ruim, permanece, como dados antigos recuperados, a menos que ela mesma apague.",
+"Está conectado à Torre Inver-Hetero, então não vai mudar mesmo que o tempo seja invertido. Aconteça o que acontecer, bom ou ruim, fica por perto, como recuperar dados antigos, a menos que ela o apague manualmente."
+]
+},
+{
+"quem": "Chaos",
+"en": "But if you swallow this fruit... you're guaranteed to die. No human can survive taking in a Hetero-Creature's memory like that.",
+"pts": [
+"Mas se engolir essa fruta... Você está garantido de morrer. Nenhum humano pode sobreviver a absorver a memória de uma Heterocriatura como essa.",
+"Mas, se você engolir este fruto... a morte é certa. Nenhum humano sobrevive a absorver assim a memória de uma Heterocriatura."
+]
+},
+{
+"quem": "Lucia",
+"en": "Out of the way!",
+"pts": [
+"Saia da frente!",
+"Saiam do caminho!"
+]
+},
+{
+"quem": "",
+"en": "...It's Lucia.",
+"pts": [
+"...São Lucia.",
+"...É Lucia."
+]
+},
+{
+"quem": "Lucia",
+"en": "...Commandant...",
+"pts": [
+"...Comandante...",
+"Comandante..."
+]
+},
+{
+"quem": "Cradle",
+"en": "I will cherish... no, make the most of everything I've gained from you.",
+"pts": [
+"Eu vou cuidar... Não, aproveite tudo que ganhei de você.",
+"Vou valorizar... não, vou aproveitar ao máximo tudo o que ganhei de você."
+]
+},
+{
+"quem": "Cradle",
+"en": "For calming the sound of tide on the planet, for that lives can bear greater fruits.",
+"pts": [
+"Para acalmar o som da maré no planeta, para que as vidas possam dar frutos maiores.",
+"Para acalmar o som das marés deste planeta, para que a vida dê frutos maiores."
+]
+},
+{
+"quem": "Lee",
+"en": "Since there are established \"rules,\" and we know the \"language\" that powers them, overwriting the Tower's core logic can fundamentally change the way it functions.",
+"pts": [
+"Como existem regras estabelecidas, e sabemos a linguagem que as alimenta, sobrescrever a lógica central da Torre pode mudar fundamentalmente o modo como ela funciona.",
+"Se existem \"regras\" definidas e conhecemos a \"linguagem\" que as move, sobrescrever a lógica do núcleo pode mudar por completo o funcionamento da torre."
+]
+},
+{
+"quem": "",
+"en": "This marks the start of the story—this is where everything begins.",
+"pts": [
+"Isso marca o início da história, é onde tudo começa.",
+"É aqui que a história começa. É aqui que tudo começa."
+]
+},
+{
+"quem": "Stepmother",
+"en": "Since we're family now, there's no need to be so formal. You can just call her Chiko, or Sis.",
+"pts": [
+"Agora somos uma família, não precisa de tanta formalidade. Pode chamá-la só de Chiko, ou de mana.",
+"Já que somos família agora, não precisa ser tão formal. Pode chamá-la de Chiko, ou irmã."
+]
+},
+{
+"quem": "Chiko Kirishima",
+"en": "Let you hold us back? If he hadn't been such a fool falling for that scam...",
+"pts": [
+"Atrapalhar? Se ele não tivesse sido burro a ponto de cair naquele golpe...",
+"Deixar você nos segurar? Se ele não tivesse sido tão tolo caindo nessa fraude..."
+]
+},
+{
+"quem": "Former Employer",
+"en": "You've been secretly recording us? Fine, this might prove you didn't break that vase, but there's no recording of what happened last time. Don't you dare try pinning that on my daughter too!",
+"pts": [
+"Você andou nos gravando escondido? Tá, isto pode provar que não foi você que quebrou o vaso, mas da outra vez não tem gravação nenhuma. Não ouse jogar aquilo nas costas da minha filha também!",
+"Você tem nos gravado secretamente? Isso pode provar que não quebrou o vaso, mas não há registro do que aconteceu da última vez. Não ouse colocar isso na minha filha também!"
+]
+},
+{
+"quem": "Former Employer",
+"en": "I'll pay you today, and you can leave! We don't want someone as sneaky as you at our home!",
+"pts": [
+"Eu pago hoje e você pode ir embora! Não queremos alguém tão sorrateiro quanto você em nossa casa!",
+"Eu pago hoje, e você vai embora! Não queremos alguém tão sorrateira na nossa casa!"
+]
+},
+{
+"quem": "Former Employer",
+"en": "I've sent your payslip to your terminal. After deducting compensation for damages, you still owe us three hundred. Don't forget to pay it.",
+"pts": [
+"Mandei o contracheque para o seu terminal. Descontada a indenização pelos danos, você ainda nos deve trezentos. Não se esqueça de pagar.",
+"Mandei seu salário para o terminal. Depois de deduzir indenização por danos, você ainda nos deve trezentos. Não esqueça de pagar."
+]
+},
+{
+"quem": "Current Employer",
+"en": "There were some complications... He needed a colostomy surgery... He'll probably need to wear the bag for the rest of his life. Well, he's already past 50, so at least he won't have to bear it for too long.",
+"pts": [
+"Houve algumas complicações... Ele precisava de uma cirurgia de colostomia... Ele provavelmente precisará usar a bolsa pelo resto da vida. Bem, ele já passou de 50, então pelo menos ele não terá que suportar por muito tempo.",
+"Houve umas complicações... Ele precisou de uma colostomia... Deve usar a bolsa pelo resto da vida. Bom, ele já passou dos 50, então pelo menos não vai ter que aguentar por muito tempo."
+]
+},
+{
+"quem": "Current Employer",
+"en": "Oh, and try not to upset him. The old man has quite a temper. That's actually why the last caregiver left.",
+"pts": [
+"Ah, e tente não irritá-lo. O velho tem um gênio difícil. Foi por isso que o último cuidador saiu.",
+"E tente não perturbá-lo. O velho tem um temperamento e tanto. Foi por isso que o último cuidador saiu."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "I hope those two can discern the true adversary during their stay in Constellia.",
+"pts": [
+"Espero que eles possam discernir o verdadeiro adversário durante sua estadia em Constellia.",
+"Espero que os dois consigam discernir o verdadeiro adversário enquanto estiverem em Constellia."
+]
+},
+{
+"quem": "Vanguard Member No. 5",
+"en": "Nemo! What happened to Dominik?!",
+"pts": [
+"Nemo! O que aconteceu com Dominik?",
+"Nemo! O que aconteceu com Dominik?!"
+]
+},
+{
+"quem": "Vanguard Member No. 4",
+"en": "...Let him rest. We made it back from that place thanks to him and the \"Key\" he carries.",
+"pts": [
+"...Deixem ele descansar. Só voltamos daquele lugar graças a ele e à \"Chave\" que ele carrega.",
+"Deixe-o descansar. Voltamos daquele lugar graças a ele e à \"Chave\" que ele carrega."
+]
+},
+{
+"quem": "Lucia",
+"en": "Are you okay?",
+"pts": [
+"Está tudo bem?",
+"Você está bem?"
+]
+},
+{
+"quem": "",
+"en": "...Keep going.",
+"pts": [
+"...Continue.",
+"Continue."
+]
+},
+{
+"quem": "Cradle",
+"en": "Well, hello there, Gray Raven Commandant.",
+"pts": [
+"Olá, Comandante da Gray Raven.",
+"Ora, olá, Comandante da Gray Raven."
+]
+},
+{
+"quem": "Cradle",
+"en": "I was in the Red Tide all along. How could Lucia possibly find someone made of the Red Tide within the Red Tide itself?",
+"pts": [
+"Eu estava na Maré Vermelha o tempo todo. Como Lucia encontraria, dentro da Maré Vermelha, alguém feita da própria Maré Vermelha?",
+"Eu estava na Maré Vermelha o tempo todo. Como Lucia poderia encontrar alguém feito da Maré Vermelha dentro da Maré Vermelha?"
+]
+},
+{
+"quem": "Lucia",
+"en": "Com... man... dant...",
+"pts": [
+"Co... man... dante...",
+"Com... Cara... Dant..."
+]
+},
+{
+"quem": "",
+"en": "She nods again.",
+"pts": [
+"Ela acena de novo.",
+"Ela assente de novo."
+]
+},
+{
+"quem": "",
+"en": "She nods firmly.",
+"pts": [
+"Ela acena com firmeza.",
+"Ela assente com firmeza."
+]
+},
+{
+"quem": "Chiko Kirishima",
+"en": "Where's your gun?",
+"pts": [
+"Cadê a sua arma?",
+"Onde está sua arma?"
+]
+},
+{
+"quem": "Yuko Kirishima",
+"en": "Still with me, but there's only one bullet left. Got any more for me?",
+"pts": [
+"Ainda estou comigo, mas só sobrou uma bala. Tem mais para mim?",
+"Ainda está comigo, mas só resta uma bala. Você tem mais?"
+]
+},
+{
+"quem": "Chiko Kirishima",
+"en": "Forget it. You've never been trained to use a gun.",
+"pts": [
+"Deixe para lá. Você nunca treinou para usar uma arma.",
+"Esqueça. Nunca foi treinado para usar uma arma."
+]
+},
+{
+"quem": "Yuko Kirishima",
+"en": "Let the rotten wood burn...",
+"pts": [
+"Deixe a madeira podre queimar...",
+"Que a madeira podre queime..."
+]
+},
+{
+"quem": "Lucia",
+"en": "I can't watch you die again.",
+"pts": [
+"Não aguento ver você morrer de novo.",
+"Não posso vê-la morrer de novo."
+]
+},
+{
+"quem": "Lucia",
+"en": "This is the future I've always longed for—a peaceful world, and a world where you're there.",
+"pts": [
+"Este é o futuro que sempre desejei. Um mundo pacífico, e um mundo onde você está.",
+"É este o futuro com que sempre sonhei: um mundo em paz, um mundo em que você esteja."
+]
+},
+{
+"quem": "",
+"en": "The house exudes a vintage charm, with daily necessities scattered about. A thin layer of dust blankets the corners, contrasting with the pristine gleam of frequently visited spaces.",
+"pts": [
+"A casa exala um charme vintage, com necessidades diárias espalhadas. Uma fina camada de poeira cobre os cantos, contrastando com o brilho puro de espaços visitados com frequência.",
+"A casa tem um charme antigo, com objetos do dia a dia espalhados. Uma fina camada de poeira cobre os cantos, em contraste com o brilho impecável dos espaços mais usados."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "It's the afternoon of May 10th, one month after you fell from the transport craft into the Red Tide.",
+"pts": [
+"É a tarde de 10 de maio, um mês depois que você caiu da nave de transporte na Maré Vermelha.",
+"É a tarde de maio de 10th, um mês depois que você caiu da nave de transporte para a Maré Vermelha."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "These symptoms of yours... they're remarkably similar to the effects of Agent Zero's authority.",
+"pts": [
+"Esses seus sintomas... Eles são notavelmente semelhantes aos efeitos da autoridade do Agente Zero.",
+"Esses seus sintomas... são notavelmente parecidos com os efeitos da autoridade da Agente Zero."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "The Gateway in the Hetero Tower serves as a shortcut to another Gate.",
+"pts": [
+"A Porta da Torre Hetero serve como atalho para outro Portal.",
+"O Portal da Torre Hetero serve de atalho para outro Portal."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "That lady once told me about another \"Gate,\" behind which exists a <color=#ff4e4eff>civilization without life</color>.",
+"pts": [
+"Aquela senhora me falou uma vez de outro \"Portal\", atrás do qual existe uma <color=#ff4e4eff>civilização sem vida</color>.",
+"Aquela senhora me falou uma vez sobre outro \"Gate\", atrás do qual existe uma civilização <color=#ff4e4eff>sem vida</color>."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "It's recycling what it deems valuable—civilizations that have mastered zero-point energy—and testing them. Those civilizations whose development is deemed unbalanced or incorrect have their data harvested and brought back through the \"Gate,\" where they're left to evolve on their own.",
+"pts": [
+"Ela recicla o que considera valioso, as civilizações que dominaram a energia de ponto zero, e as testa. As que têm o desenvolvimento julgado desequilibrado ou incorreto têm seus dados colhidos e levados de volta pelo \"Portal\", onde são deixadas para evoluir por conta própria.",
+"É reciclar o que considera valioso, as civilizações que dominaram a energia de ponto zero, e testá-los. Essas civilizações cujo desenvolvimento é considerado desequilibrado ou incorreto tiveram seus dados colhidos e trazidos de volta através do \"Portão\", onde eles são deixados para evoluir por conta própria."
+]
+},
+{
+"quem": "Lucia",
+"en": "Glad to be back.",
+"pts": [
+"Fico feliz em estar de volta.",
+"Que bom estar de volta."
+]
+},
+{
+"quem": "",
+"en": "The human, whom she calls the \"Curse Queller\", has made their final choice.",
+"pts": [
+"O humano a quem ela chama de \"Domador de Maldições\" fez sua escolha final.",
+"O humano, a quem ela chama de \"Domador de Maldições\", fez sua escolha final."
+]
+},
+{
+"quem": "Cradle",
+"en": "Why give up at the moment right before getting everything?",
+"pts": [
+"Por que desistir justo antes de conquistar tudo?",
+"Por que desistir no momento antes de pegar tudo?"
+]
+},
+{
+"quem": "Cradle",
+"en": "...In the end, \"I\" still couldn't understand anything.",
+"pts": [
+"...No fim, \"eu\" ainda não consegui entender nada.",
+"...no final, \"eu\" ainda não entendia nada."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "But remember, the Hetero Tower's collapse... has become... far too severe...",
+"pts": [
+"Mas lembre-se, o colapso da Torre Hetero... se tornou... Muito severa...",
+"Mas lembre-se: o colapso da Torre Hetero... ficou... grave demais..."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "Unless you return with results... I will never... let you enter again...",
+"pts": [
+"A menos que você retorne com resultados... Eu nunca... deixar você entrar novamente...",
+"A menos que você volte com resultados... eu nunca mais... vou deixar você entrar..."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "I hope those two can prove themselves right, so I can finally be freed from this endless cycle.",
+"pts": [
+"Espero que aqueles dois provem que têm razão, para que eu enfim me liberte deste ciclo sem fim.",
+"Espero que eles possam provar que estão certos, para que eu possa finalmente ser libertada desse ciclo interminável."
+]
+},
+{
+"quem": "Chaos",
+"en": "You won't find freedom... I need you to help me stay conscious a while longer.",
+"pts": [
+"Você não vai encontrar a liberdade... Preciso que me ajude a ficar consciente por mais um tempo.",
+"Você não vai se libertar... Preciso da sua ajuda para continuar consciente por mais um tempo."
+]
+},
+{
+"quem": "Vonnegut",
+"en": "Since I've been left behind...",
+"pts": [
+"Desde que fui deixado para trás...",
+"Já que fui deixado para trás..."
+]
+},
+{
+"quem": "Vanessa",
+"en": "I thought this time you were finally dead for real.",
+"pts": [
+"Achei que desta vez a sua morte fosse de verdade.",
+"Pensei que desta vez você estivesse morto de verdade."
+]
+},
+{
+"quem": "Lucia",
+"en": "I'll wait for you.",
+"pts": [
+"Eu vou esperar por você.",
+"Vou esperar por você."
+]
+},
+{
+"quem": "Ayla",
+"en": "Everyone was working at breakneck speed to get themselves ready for when you're back.",
+"pts": [
+"Todo mundo trabalhou a toque de caixa para deixar tudo pronto para quando vocês voltassem.",
+"Todos estavam trabalhando em velocidade para se prepararem para quando você voltar."
+]
+},
+{
+"quem": "Ayla",
+"en": "I can't wait to see her in this new coating!",
+"pts": [
+"Mal posso esperar para vê-la com este novo revestimento!",
+"Mal posso esperar para vê-la neste novo revestimento!"
+]
+},
+{
+"quem": "",
+"en": "Lucia falls silent for a moment, then nods.",
+"pts": [
+"Lucia se cala por um momento e depois assente.",
+"Lucia se cala por um momento, e acena."
+]
+},
+{
+"quem": "Lucia",
+"en": "Please forgive me... I'll have to stay in the past for now.",
+"pts": [
+"Me perdoe, por favor... Por enquanto, terei que ficar no passado.",
+"Por favor, me perdoe... Terei que ficar no passado por enquanto."
+]
+},
+{
+"quem": "Lucia",
+"en": "But you will press on, far beyond, until you reach the place where everyone can be brought back.",
+"pts": [
+"Mas você vai continuar, muito além, até chegar ao lugar onde todos podem ser trazidos de volta.",
+"Mas você vai seguir em frente, para muito além, até chegar ao lugar onde todos possam ser trazidos de volta."
+]
+},
+{
+"quem": "Lucia",
+"en": "Liv, Lee... and our other companions... They didn't leave Earth because they abandoned it... They left to look for hope in places far beyond... to look for you.",
+"pts": [
+"Liv, Lee... e nossos outros companheiros... Eles não deixaram a Terra porque a abandonaram... Partiram para buscar esperança em lugares muito distantes... para procurar você.",
+"Liv, Lee... e nossos outros companheiros... Eles não deixaram a Terra porque eles a abandonaram... Eles foram procurar esperança em lugares muito além... para procurar por você."
+]
+},
+{
+"quem": "Lucia",
+"en": "When that time comes... if you still want to, come find me.",
+"pts": [
+"Quando chegar a hora... Se ainda quiser, venha me encontrar.",
+"Quando chegar essa hora... se ainda quiser, venha me encontrar."
+]
+},
+{
+"quem": "Lucia",
+"en": "I will never regret paying this price. A future without you is meaningless, and a future that doesn't align with our vision of peace is even more futile.",
+"pts": [
+"Nunca me arrependerei de pagar esse preço. Um futuro sem você é sem sentido, e um futuro que não se alinha com nossa visão de paz é ainda mais fútil.",
+"Nunca vou me arrepender de pagar este preço. Um futuro sem você não tem sentido, e um futuro que não corresponda à paz que imaginamos é ainda mais vazio."
+]
+},
+{
+"quem": "Lucia",
+"en": "So please... don't blame yourself once I'm gone. It's not because we made the wrong choice.",
+"pts": [
+"Então, por favor... Não se culpe quando eu morrer. Não é porque fizemos a escolha errada.",
+"Então, por favor... não se culpe quando eu partir. Não é porque fizemos a escolha errada."
+]
+},
+{
+"quem": "Lucia",
+"en": "Commandant, every failure has its meaning. We've obtained the seeds of a miracle, and from here on, we'll surely find a miracle that belongs to this world... and to us.",
+"pts": [
+"Comandante, cada falha tem seu significado. Obtivemos as sementes de um milagre, e daqui em diante, certamente encontraremos um milagre que pertence a este mundo... e para nós.",
+"Comandante, todo fracasso tem seu significado. Conseguimos as sementes de um milagre e, daqui em diante, com certeza vamos achar um milagre que pertença a este mundo... e a nós."
+]
+},
+{
+"quem": "Lucia",
+"en": "Your suffering at the Hetero Tower is over... I believe better days will come, and from now on, you'll be safe and sound.",
+"pts": [
+"Seu sofrimento na Torre Hetero acabou... Acredito que dias melhores virão e que, de agora em diante, você vai ficar em segurança.",
+"Seu sofrimento na Torre Hetero acabou... Acredito que dias melhores virão, e a partir de agora, você estará são e salvo."
+]
+},
+{
+"quem": "Lucia",
+"en": "...Commandant...【kuroname】.",
+"pts": [
+"...Comandante...【kuroname】.",
+"Comandante 【kuroname】."
+]
+},
+{
+"quem": "Lucia",
+"en": "I just can't... bring myself to part ways with you like this...",
+"pts": [
+"Eu não posso... me levar para separar-me de você assim...",
+"Eu simplesmente não consigo... me separar de você assim..."
+]
+},
+{
+"quem": "Lucia",
+"en": "How could I forgive myself for... leaving you here all alone...",
+"pts": [
+"Como eu poderia me perdoar por... deixando você aqui sozinha...",
+"Como eu poderia me perdoar por... deixar você aqui, sem ninguém..."
+]
+},
+{
+"quem": "Lucia",
+"en": "I don't... want it all to end here...",
+"pts": [
+"Eu não... Quero que tudo acabe aqui...",
+"Eu não... quero que tudo termine aqui..."
+]
+},
+{
+"quem": "Lucia",
+"en": "Whenever I see a passage that moves me, I can't help but jot it down. That's how this new notebook came about...",
+"pts": [
+"Sempre que vejo um trecho que me emociona, não resisto a anotá-lo. Foi assim que surgiu este novo caderno...",
+"Sempre que vejo uma passagem que me comove, não consigo deixar de anotar. Foi assim que esse novo caderno surgiu..."
 ]
 },
 {

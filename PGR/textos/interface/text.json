@@ -9991,7 +9991,7 @@
     "20176027": {"Text": ["Event option ID error", "Erro de ID de opção de evento"]},
     "20176028": {"Text": ["Reward configuration not found", "Configuração de recompensa não encontrada"]},
     "20176029": {"Text": ["Reward already claimed", "Recompensa já resgatada"]},
-    "20176030": {"Text": ["Insufficient Curse Queller's Path level", "Nível insuficiente do Caminho do Curse Queller"]},
+    "20176030": {"Text": ["Insufficient Curse Queller's Path level", "Nível insuficiente do Caminho do Domador de Maldições"]},
     "20176031": {"Text": ["Reward does not exist", "A recompensa não existe"]},
     "20176032": {"Text": ["You cannot claim rewards in middle of an adventure", "Você não pode reivindicar recompensas no meio de uma aventura"]},
     "20176033": {"Text": ["Enhancement node configuration not found", "Configuração do nó de aprimoramento não encontrada"]},

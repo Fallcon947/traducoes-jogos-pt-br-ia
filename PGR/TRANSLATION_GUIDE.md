@@ -93,7 +93,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-184 termos (129 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+205 termos (129 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -108,6 +108,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
+| Agent Zero* | a Agente Zero | fem. | capítulo 31: Cradle, depois Chaos | quando é a personagem | — |
 | Alpha | (manter) | fem. | irmã de Lucia | — | — |
 | Asimov | (manter) | masc. | CTO de Babylonia | — | — |
 | Backhaus* | (manter) | masc. | companheiro do Esquadrão Oásis | — | — |
@@ -189,13 +190,16 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Church of Machina | Igreja de Machina |  |  | — | — |
 | Command Bureau | Gabinete de Comando | masc. |  | — | Bureau de Comando, Departamento de Comando |
 | Control Court | Tribunal de Controle |  |  | — | — |
+| Cosmos Technicians Union* | União de Técnicos Cosmos | fem. |  | — | União de Técnicos da Cosmos, União dos Técnicos Cosmos |
 | Dark Aries | (manter) | fem. | esquadrão | — | Áries Sombrio |
 | Engineering Force | Força de Engenharia |  |  | — | — |
 | Forsaken | Abandonados |  |  | — | Renegados |
+| Four-Winged White Raven* | Corvo Branco de Quatro Asas | masc. | civilização de Ishmael | — | Corvo Branco de Quatro Abas, Corvo Branco de Quatro Anais |
 | Gray Raven | (manter) | fem. | esquadrão: "a Gray Raven", "o esquadrão Gray Raven" | — | — |
 | Hetero-Hive Mother | Mãe da Heterocolmeia | fem. |  | — | Hetero-Colmeia |
 | Kowloong Crew* | Tripulação de Kowloong | fem. |  | — | — |
 | Mechanoid | Mecanoide | masc. | sem acento (Acordo Ortográfico) | — | Mecanóide, Mecanóides |
+| Norman Mining Corp* | (manter) | fem. | a empresa; a família é "os Norman", nunca "normandos" | — | Corporação Norman Mining |
 | Nozzle | (manter) | masc. | inimigo; nome próprio | — | Bocal |
 | Parliament | Parlamento |  |  | — | — |
 | Pulao Crew* | Tripulação da Pulao | fem. | nas lembranças, "Tripulação Pulao" | — | — |
@@ -218,10 +222,13 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Atlantis* | (manter) | fem. | reator; em inglês na história (capítulos 15 e 28) | — | — |
 | Aurora Bastion* | Bastião Aurora | masc. | capítulo 25 | — | — |
 | Babylonia | (manter) | fem. | estação orbital: "a Babylonia" | — | — |
+| Bridge Across Dreams* | Ponte Através dos Sonhos | fem. | capítulo 31: túnel que sai da Torre Hetero | — | Ponte entre os Sonhos |
 | Clean Zone | Zona Limpa |  |  | — | zona limpa |
 | Conservation Area | Área de Conservação |  |  | — | — |
 | Constellia* | (manter) | fem. | fica em inglês | — | Constelia, Constella |
+| Cradle of Deep Blue* | Berço do Azul Profundo | masc. |  | — | — |
 | Dead Zone | Zona Morta |  |  | — | zona limpa |
+| Golden Time Court* | Corte do Tempo Dourado | fem. | capítulo 31, em Constellia | — | — |
 | Hetero Zone* | Zona Hetero | fem. | floresta globular do capítulo 24 | — | Heterozona |
 | Hetero-Tower | Torre Hetero |  |  | — | — |
 | Hetero-Zone | Zona Hetero |  |  | — | — |
@@ -236,9 +243,13 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
 | Aeon Reforged* | Era Reforjada | fem. | título do capítulo 27 | — | — |
+| Agent Zero* | o Agente Zero | masc. | capítulo 30 | quando é só a memética contaminante | — |
+| Chaos Contamination* | Contaminação de Chaos | fem. |  | — | Contaminação do Caos |
 | Co-Bot | (manter) |  |  | — | — |
 | Construct | Constructo | masc. |  | só o substantivo; o verbo "to construct" = construir | Construct, Constructs |
+| contaminating memetic* | memética contaminante | fem. | capítulos 30 e 31 | — | — |
 | Corrupted | Corrompidos |  |  | — | — |
+| Curse Queller* | Domador de Maldições | masc. |  | — | Maldito Queller |
 | Deep M.I.N.D. | M.I.N.D. Profunda |  |  | — | — |
 | Dragonbane* | (manter) | fem. | arma de Qu; "a Dragonbane" | — | — |
 | EMP | PEM |  |  | — | — |
@@ -250,6 +261,8 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Hetero-Creature | Heterocriatura |  |  | — | criatura Hetero, Criaturas Hetero |
 | Hetero-Humanoid | Hetero-Humanoide |  |  | — | — |
 | Hetero-Sapiens | (manter) |  |  | — | — |
+| Heteromer Crystal* | Cristal de Heterômero | masc. |  | — | Cristal Heterômero |
+| Heteromer Shard* | Fragmento de Heterômero | masc. |  | — | Shard Héteromer, Héteromer Shard |
 | Inver-Device | Dispositivo Inver |  |  | — | dispositivos de Inver, Dispositivo Inver (minúsculas) |
 | Iso-Device | Dispositivo Iso |  | grafia antiga | — | — |
 | Light Wall* | Muralha de Luz | fem. | defesa de Kowloong | — | Parede de Luz, Muralha da Luz |
@@ -258,6 +271,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | M.I.N.D. deviation | desvio de M.I.N.D. |  |  | — | M.I.N.D. de desvios |
 | M.I.N.D. link | conexão de M.I.N.D. |  | também "M.I.N.D. connection" | — | — |
 | Mind Beacon | Farol Mental |  |  | — | Beacon Mente, MÍNIMAS BEM-VINDO |
+| Omega Core* | Núcleo Ômega | masc. |  | — | Núcleo Ómega |
 | Omega File | Arquivo Ômega |  |  | — | — |
 | Omega Weapon | Arma Ômega |  |  | — | — |
 | Omniframe | (manter) |  |  | — | — |
@@ -265,13 +279,20 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Pinion | Asa | fem. | nome poético, no Revestimento "Asa Estígia" (Stygian Pinion) | asa ou pena de ave; a peça mecânica (engrenagem) = pinhão | Pinhão Estígio |
 | Polaris Bond* | Laço de Polaris | masc. | título do capítulo 28 | — | Ligação Polaris |
 | Polyphage | Polífago |  |  | — | — |
+| Post-Pandemic Age* | Era Pós-Pandemia | fem. |  | — | Idade Pós-Pandemia, Idade Pós-Pandêmica |
 | Project Ark* | Projeto Arca | masc. | capítulo 28 | — | — |
 | Project Eden* | Projeto Éden | masc. |  | — | — |
+| Project Herald* | Projeto Arauto | masc. | capítulo 29 | — | Projeto Herald |
 | Project Orient* | Projeto Oriente | masc. |  | — | Projeto Orient |
+| Project String* | Projeto Corda | masc. | capítulo 31 | — | Projeto String |
+| Project Winter* | Projeto Inverno | masc. | capítulo 29 | — | — |
 | Punishing Virus | Vírus Punishing |  | singular | — | os Vírus Punishing, aos Vírus Punishing |
 | Red Tide | Maré Vermelha |  |  | — | Maré Corrupta ou Vermelha |
 | Sagemachina | (manter) |  |  | — | Sátima |
+| Shaper's Ripples* | Ondulações do Artífice | fem. | título do capítulo 31 | — | Ondulações do Moldador |
+| snow orchid* | orquídea-da-neve | fem. | flor de Luna e Lucia | — | orquídea de neve, orquídea da neve |
 | Spear of F.O.S. | Lança da F.O.S. |  |  | — | — |
+| Stars Ensnared* | Estrelas Aprisionadas | fem. | título do capítulo 30 | — | Estrelas Enredadas |
 | Tabula Akasha | (manter) | fem. |  | — | Tábua Akasha |
 | Uniframe | (manter) |  |  | — | — |
 | zero-point reactor | reator de ponto zero |  |  | — | — |

@@ -568,7 +568,7 @@
     "28": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Uh... Will people really like it?", "Uh... As pessoas vão gostar?"]},
     "30": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Ahem! Someone has raised an objection. I think we should respect the opinion of our \"producer,\" right?", "Ahem! Alguém levantou uma objeção. Acho que devemos respeitar a opinião do nosso \"produtor\", certo?"]},
     "32": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Sigh... That's so boring. Fine, we'll redesign this part of the performance...", "Suspiro... Isso é tão chato. Certo, vamos redesenhar essa parte da apresentação..."]},
-    "35": {"_tipo": "107", "Params[0]": ["Constellia Temporary Cafeteria", "CARTEIRA TEMPORÁRIA CONSTELLIA"], "Params[1]": ["11：55PM", "11: 55 PM"]},
+    "35": {"_tipo": "107", "Params[0]": ["Constellia Temporary Cafeteria", "Refeitório Temporário de Constellia"], "Params[1]": ["11：55PM", "11: 55 PM"]},
     "36": {"_quem": "", "_tipo": "301", "Params[2]": ["Constellia Temporary Cafeteria. 11:55 PM.", "Constellia Cafeteria Temporária. 11: 55 PM."]},
     "39": {"_quem": "Hanying", "_tipo": "301", "Params[2]": ["You've all worked hard! I've prepared some Kowloong noodles for you. Please enjoy them while they're hot.", "Vocês todos trabalharam duro! Preparei uns Kowloong de macarrão para você. Por favor, aproveitem enquanto estão quentes."]},
     "42": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Thank god. I'm starving... mentally speaking.", "Graças a Deus. Estou faminto... mentalmente falando."]},

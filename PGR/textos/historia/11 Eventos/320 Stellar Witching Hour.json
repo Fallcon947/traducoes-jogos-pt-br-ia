@@ -113,7 +113,7 @@
     "8": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["The Heteromer Forest has already spread over Kowloong...", "A Floresta de Heterômero já se espalhou por Kowloong..."]},
     "10": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Hey—! Is anybody there?!", "Hey...! Tem alguém aí?"]},
     "11": {"_quem": "", "_tipo": "301", "Params[2]": ["Nanami's voice echoes through the desolate underground structure. The silence that follows speaks for itself.", "A voz de Nanami ecoa através da estrutura subterrânea desolada. O silêncio que se segue fala por si mesmo."]},
-    "12": {"_tipo": "302", "Params[1]": ["If left unchecked, is the Heteromer Forest going to spread across the entire Earth?", "Se não for controlada, a Floresta de Héterómeros se espalhará por toda a Terra?"]},
+    "12": {"_tipo": "302", "Params[1]": ["If left unchecked, is the Heteromer Forest going to spread across the entire Earth?", "Se não for controlada, a Floresta de Heterômeros se espalhará por toda a Terra?"]},
     "13": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Nothing can stop their advance. The Red Tide will become their nourishment, and they will plunder all \"information\" from Earth.", "Nada pode parar o avanço deles. A Maré Vermelha se tornará seu alimento, e eles saquearão toda a \"informação\" da Terra."]},
     "14": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Looks like the Heteromer Forest has taken over this place, too...", "Parece que a Floresta de Heterômeros tomou este lugar também..."]},
     "15": {"_quem": "", "_tipo": "301", "Params[2]": ["Plant tendrils hang from the top of the mega-structure as they feed voraciously on the nutrients of civilization.", "Os tentáculos de plantas pendem do topo da megaestrutura enquanto se alimentam vorazmente dos nutrientes da civilização."]},
@@ -251,8 +251,8 @@
     "34": {"_quem": "", "_tipo": "301", "Params[2]": ["After a brief exchange with the Scavenger, the two resume their journey back.", "Após uma breve troca com o Catador, os dois retomam sua jornada de volta."]},
     "36": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["In this world, Babylonia is gone now...", "Neste mundo, Babylonia se foi agora..."]},
     "39": {"_quem": "", "_tipo": "301", "Params[2]": ["Nanami comes to a halt, gazing at the Hetero-Forest in the distance, where an eerie purple glow expands at a visibly alarming rate.", "Nanami chega a uma parada, olhando para o Hetero-Forest à distância, onde um brilho roxo assustador se expande a uma taxa visivelmente alarmante."]},
-    "40": {"_tipo": "302", "Params[1]": ["Here, humanity has failed to contain the Hetero-Forest.", "Aqui, a humanidade falhou em conter a Floresta Hétero."]},
-    "42": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Yes. The Hetero-Forest continuously encroached upon human territory, which forced the dwellers on Earth into constant migration.", "Sim. A Floresta Hétero invadiu continuamente o território humano, o que forçou os habitantes da Terra a migrarem constantemente."]},
+    "40": {"_tipo": "302", "Params[1]": ["Here, humanity has failed to contain the Hetero-Forest.", "Aqui, a humanidade falhou em conter a Floresta Hetero."]},
+    "42": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Yes. The Hetero-Forest continuously encroached upon human territory, which forced the dwellers on Earth into constant migration.", "Sim. A Floresta Hetero invadiu continuamente o território humano, o que forçou os habitantes da Terra a migrarem constantemente."]},
     "44": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["I hate this world, Commandant! Let's get out of here!", "Odeio este mundo, Comandante! Vamos sair daqui!"]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd03707ba.tab.bytes": {

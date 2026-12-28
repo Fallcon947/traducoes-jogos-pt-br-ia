@@ -150,7 +150,7 @@
     "414": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["Got it!", "Entendi!"]},
     "415": {"_quem": "", "_tipo": "301", "Params[2]": ["She claps her hands, done with her brainstorming.", "Ela bate palmas, acaba com a ideia."]},
     "417": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["The nebula was gray when I brought you here, so how about \"Gray Raven\"?", "A nebulosa estava cinza quando te trouxe aqui, então que tal \"Gray Raven\"?"]},
-    "419": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["It's said the Four-Winged White Raven brings good fortune.", "Dizem que o Corvo Branco de Quatro Abas traz boa sorte."]},
+    "419": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["It's said the Four-Winged White Raven brings good fortune.", "Dizem que o Corvo Branco de Quatro Asas traz boa sorte."]},
     "420": {"_quem": "Ishmael", "_tipo": "301", "Params[2]": ["So? What do you think?", "E daí? O que você acha?"]},
     "421": {"_tipo": "302", "Params[1]": ["Gray Raven...", "Gray Raven..."], "Params[3]": ["This name...", "Este nome..."]},
     "433": {"_quem": "", "_tipo": "301", "Params[2]": ["Something stirs inside you like a ripple, but then it is gone.", "Algo se mexe dentro de você como uma ondulação, mas então ele se foi."]},

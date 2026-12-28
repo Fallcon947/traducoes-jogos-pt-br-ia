@@ -1948,5 +1948,234 @@
   "variantes": [],
   "status": "proposta",
   "traduzir": false
+ },
+ {
+  "termo": "Project Herald",
+  "traducao": "Projeto Arauto",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 29",
+  "variantes": [
+   "Projeto Herald"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Project String",
+  "traducao": "Projeto Corda",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 31",
+  "variantes": [
+   "Projeto String"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Project Winter",
+  "traducao": "Projeto Inverno",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 29",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Norman Mining Corp",
+  "traducao": "Norman Mining Corp",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "a empresa; a família é \"os Norman\", nunca \"normandos\"",
+  "variantes": [
+   "Corporação Norman Mining"
+  ],
+  "status": "proposta",
+  "traduzir": false
+ },
+ {
+  "termo": "Cosmos Technicians Union",
+  "traducao": "União de Técnicos Cosmos",
+  "categoria": "faccao",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "União de Técnicos da Cosmos",
+   "União dos Técnicos Cosmos"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "contaminating memetic",
+  "traducao": "memética contaminante",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "capítulos 30 e 31",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Agent Zero",
+  "traducao": "a Agente Zero",
+  "categoria": "personagem",
+  "genero": "f",
+  "notas": "capítulo 31: Cradle, depois Chaos",
+  "variantes": [],
+  "status": "proposta",
+  "contexto": "quando é a personagem",
+  "maiusculas": true
+ },
+ {
+  "termo": "Agent Zero",
+  "traducao": "o Agente Zero",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "capítulo 30",
+  "variantes": [],
+  "status": "proposta",
+  "contexto": "quando é só a memética contaminante",
+  "maiusculas": true
+ },
+ {
+  "termo": "Chaos Contamination",
+  "traducao": "Contaminação de Chaos",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Contaminação do Caos"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Omega Core",
+  "traducao": "Núcleo Ômega",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Núcleo Ómega"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Heteromer Shard",
+  "traducao": "Fragmento de Heterômero",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Shard Héteromer",
+   "Héteromer Shard"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Heteromer Crystal",
+  "traducao": "Cristal de Heterômero",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Cristal Heterômero"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Golden Time Court",
+  "traducao": "Corte do Tempo Dourado",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "capítulo 31, em Constellia",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Cradle of Deep Blue",
+  "traducao": "Berço do Azul Profundo",
+  "categoria": "lugar",
+  "genero": "m",
+  "notas": "",
+  "variantes": [],
+  "status": "proposta"
+ },
+ {
+  "termo": "Bridge Across Dreams",
+  "traducao": "Ponte Através dos Sonhos",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "capítulo 31: túnel que sai da Torre Hetero",
+  "variantes": [
+   "Ponte entre os Sonhos"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Four-Winged White Raven",
+  "traducao": "Corvo Branco de Quatro Asas",
+  "categoria": "faccao",
+  "genero": "m",
+  "notas": "civilização de Ishmael",
+  "variantes": [
+   "Corvo Branco de Quatro Abas",
+   "Corvo Branco de Quatro Anais"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Curse Queller",
+  "traducao": "Domador de Maldições",
+  "categoria": "conceito",
+  "genero": "m",
+  "notas": "",
+  "variantes": [
+   "Maldito Queller"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "snow orchid",
+  "traducao": "orquídea-da-neve",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "flor de Luna e Lucia",
+  "variantes": [
+   "orquídea de neve",
+   "orquídea da neve"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Post-Pandemic Age",
+  "traducao": "Era Pós-Pandemia",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "",
+  "variantes": [
+   "Idade Pós-Pandemia",
+   "Idade Pós-Pandêmica"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Shaper's Ripples",
+  "traducao": "Ondulações do Artífice",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "título do capítulo 31",
+  "variantes": [
+   "Ondulações do Moldador"
+  ],
+  "status": "proposta"
+ },
+ {
+  "termo": "Stars Ensnared",
+  "traducao": "Estrelas Aprisionadas",
+  "categoria": "conceito",
+  "genero": "f",
+  "notas": "título do capítulo 30",
+  "variantes": [
+   "Estrelas Enredadas"
+  ],
+  "status": "proposta"
  }
 ]

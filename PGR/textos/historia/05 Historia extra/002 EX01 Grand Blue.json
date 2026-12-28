@@ -378,7 +378,7 @@
     "259": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Here, Commandant.", "Aqui, Comandante."]},
     "260": {"_quem": "", "_tipo": "301", "Params[2]": ["You find a large number of disorderly footprints where Lee is pointing. The recesses are also hiding capsules covered in sand.", "Você encontra um grande número de pegadas desordenadas onde Lee aponta. Os recessos também estão escondendo cápsulas cobertas de areia."]},
     "262": {"_quem": "", "_tipo": "301", "Params[2]": ["Liv approaches and scans the capsules.", "Liv aproxima-se e escaneia as cápsulas."]},
-    "264": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["...It's vital fluid, but something's wrong. This kind of vital fluid can only be found in early Constructs built in the Post-Pandemic Age.", "É fluido vital, mas algo está errado. Este tipo de fluido vital só pode ser encontrado no início de Constructos construído na Idade Pós-Pandemic."]},
+    "264": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["...It's vital fluid, but something's wrong. This kind of vital fluid can only be found in early Constructs built in the Post-Pandemic Age.", "É fluido vital, mas algo está errado. Este tipo de fluido vital só pode ser encontrado no início de Constructos construído na Era Pós-Pandemia."]},
     "265": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["But it's been injected with many other substances so that it's now half as effective as our current one.", "Mas foi injetado com muitas outras substâncias para que agora seja metade tão eficaz quanto a nossa atual."]},
     "266": {"_tipo": "302", "Params[1]": ["A Construct?", "Um Constructo?"]},
     "267": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["It seems so.", "Parece que sim."]},

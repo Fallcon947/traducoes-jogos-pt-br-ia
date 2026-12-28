@@ -517,7 +517,7 @@
     "264": {"_quem": "", "_tipo": "301", "Params[2]": ["When Alisa loosens her grip, her terminal drops to the ground, still aflame.", "Quando Alisa afrouxa o aperto, seu terminal cai no chão, ainda em chamas."]},
     "265": {"_quem": "", "_tipo": "301", "Params[2]": ["In the firelight, she takes one last look at the city with a smile on her face.", "Na luz do fogo, ela dá uma última olhada na cidade com um sorriso no rosto."]},
     "267": {"_quem": "", "_tipo": "301", "Params[2]": ["When she turns around again at Silver Facon's screech that reverberates through the skies, her face is as cold as winter.", "Quando ela se vira novamente no grito de Silver Facon que reverbera através dos céus, seu rosto é tão frio quanto o inverno."]},
-    "268": {"_quem": "Alisa", "_tipo": "301", "Params[1]": ["Alisa", "Alisa"], "Params[2]": ["Echo here. Management AI data of Constellia confirmed.", "Echo falando. Dados de IA de gestão confirmados."]},
+    "268": {"_quem": "Alisa", "_tipo": "301", "Params[1]": ["Alisa", "Alisa"], "Params[2]": ["Echo here. Management AI data of Constellia confirmed.", "Aqui é a Echo. Dados da IA de gestão de Constellia confirmados."]},
     "269": {"_quem": "Alisa", "_tipo": "301", "Params[1]": ["Alisa", "Alisa"], "Params[2]": ["Order issued. Advancing to the next stage of mission.", "Ordem emitida. Avançando para a próxima fase da missão."]}
   }
 }
