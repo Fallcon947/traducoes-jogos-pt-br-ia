@@ -1098,7 +1098,7 @@
     "106": {"_quem": "", "_tipo": "301", "Params[2]": ["You're lost in thought for a moment until you see Iris's gentle smile again. You realize you've been holding her hand for too long and quickly let go.", "Você está perdido em pensamentos por um momento até ver o sorriso gentil de Iris novamente. Você percebe que está segurando a mão dela por muito tempo e rapidamente deixa ir."]},
     "107": {"_tipo": "302", "Params[1]": ["...Sorry, I was a bit distracted.", "Desculpe, estava um pouco distraído."]},
     "108": {"_tipo": "302", "Params[1]": ["Enora Lueya must be stopped.", "Enora Lueya deve ser parada."]},
-    "109": {"_tipo": "302", "Params[1]": ["Is there anything I can do to help?", "Posso ajudar em alguma coisa?"]},
+    "109": {"_tipo": "302", "Params[1]": ["Is there anything I can do to help?", "Posso fazer alguma coisa para ajudar?"]},
     "110": {"_quem": "Iris", "_tipo": "301", "Params[1]": ["Iris", "Iris"], "Params[2]": ["...Relax. This war is almost over. I'm executing the final... and most critical mission—escorting the target to the designated location.", "Relaxe. Esta guerra está quase no fim. Estou executando a final... E missão mais crítica, acompanhando o alvo para o local designado."]},
     "112": {"_quem": "Iris", "_tipo": "301", "Params[1]": ["Iris", "Iris"], "Params[2]": ["If all goes according to plan, Enora Lueya will be waiting for me there. Once I defeat her, everything will be fine.", "Se tudo correr como planejado, Enora Lueya estará me esperando lá. Quando eu derrotá-la, tudo ficará bem."]},
     "114": {"_quem": "Iris", "_tipo": "301", "Params[1]": ["Iris", "Iris"], "Params[2]": ["As for returning... you don't need to worry about that...", "Quanto a retornar... Não precisa se preocupar com isso..."]},

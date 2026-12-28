@@ -24,17 +24,17 @@
     "7": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["The instructor is too behind the times... It's one thing the training conditions are barbaric, but to insist on physical training and not even permitting the use of the medical capsule when hurt... Saying stuff like—", "O instrutor está muito atrasado... Uma coisa é que as condições de treinamento são bárbaras, mas insistir em treinamento físico e nem mesmo permitir o uso da cápsula médica quando machucada... Dizendo coisas como..."]},
     "11": {"_quem": "Instructor", "_tipo": "301", "Params[1]": ["Instructor", "Instrutor"], "Params[2]": ["When in a pinch, it's not machines or God who'll save you!", "Quando em uma enrascada, não são máquinas ou Deus que vai salvá-lo!"]},
     "15": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["—It's yourself!", "- É você mesmo!"]},
-    "16": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["I'm sure he has his reasons, so stop complaining.", "Tenho certeza que ele tem suas razões, então pare de reclamar."]},
+    "16": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["I'm sure he has his reasons, so stop complaining.", "Ele deve ter seus motivos. Pare de reclamar."]},
     "17": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["—Alright, now that's taken care of. By the way, training's almost over, I guess the next step will be the team allocation.", "- Certo, já está resolvido. A propósito, o treinamento está quase acabando, acho que o próximo passo será a alocação da equipe."]},
     "18": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Yeah... Did you change your mind? Or are you still thinking of joining the Ground Forces to die on the front lines?", "Sim... Você mudou de ideia? Ou ainda está pensando em se juntar às Forças Terrestres para morrer nas linhas de frente?"]},
-    "19": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["I'm not going to die, I'm going so that fewer people die. Enough about me, what about you?", "Não vou morrer, vou para que menos pessoas morram. Chega de falar de mim, e você?"]},
+    "19": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["I'm not going to die, I'm going so that fewer people die. Enough about me, what about you?", "Não vou para morrer. Vou para que morra menos gente. Mas chega de falar de mim. E você?"]},
     "20": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["I'm going to be a mercenary once training ends. Will probably end up as a bodyguard of some rich people.", "Serei mercenário quando o treinamento acabar. Provavelmente acabará como guarda-costas de alguns ricos."]},
     "21": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["Being wealthy and free, huh?", "Ser rico e livre, hein?"]},
     "22": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Exactly! Money and survival, that's what humans live for.", "Exatamente! Dinheiro e sobrevivência, é para isso que os humanos vivem."]},
-    "23": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["...And here I thought it was because you couldn't stand the sight of too much blood. Don't you get sick when you do?", "E eu pensando que era porque você não suportava ver muito sangue. Você não fica doente quando você faz?"]},
-    "25": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["Are you too kind, or are you just a chicken?", "Você é muito gentil, ou é só uma galinha?"]},
+    "23": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["...And here I thought it was because you couldn't stand the sight of too much blood. Don't you get sick when you do?", "...E eu achando que era porque você não aguenta ver muito sangue. Você não passa mal?"]},
+    "25": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["Are you too kind, or are you just a chicken?", "Você tem o coração mole ou é só medroso?"]},
     "26": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["...I'm just not used to it! Once we're on the battlefield, I'll be fine!", "...Eu não estou acostumado com isso! Quando estivermos no campo de batalha, ficarei bem!"]},
-    "27": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["I'll look forward to that day then.", "Vou esperar por esse dia então."]}
+    "27": {"_quem": "Bruce", "_tipo": "301", "Params[2]": ["I'll look forward to that day then.", "Então vou esperar por esse dia."]}
   },
   "assets/temp/bytes/client/movie/movies/moviejz10803ba.tab.bytes": {
     "_nome": "Snow Rescue",

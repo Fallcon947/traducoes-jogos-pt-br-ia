@@ -56,7 +56,7 @@
     "95": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"], "Params[2]": ["Apologies, Commandant. I really wish we could have met under better circumstances.", "Desculpe, Comandante. Eu realmente gostaria de ter nos conhecido em melhores circunstâncias."]},
     "99": {"_quem": "", "_tipo": "301", "Params[2]": ["You recognize the voice but can't quite match it to a face—and it's when your eyes have grown used to the light that you finally start to make out the Construct standing in front of you.", "Você reconhece a voz, mas não consegue combiná-la com um rosto. E é quando seus olhos se acostumam com a luz que você finalmente começa a ver os Constructo em pé na sua frente."]},
     "100": {"_quem": "", "_tipo": "301", "Params[2]": ["Wait, a Construct?", "Espere, um Constructo?"]},
-    "101": {"_quem": "???", "_tipo": "301", "Params[2]": ["Nice to meet you, Gray Raven Commandant...", "Prazer em conhecê-lo, Comandante da Gray Raven..."]},
+    "101": {"_quem": "???", "_tipo": "301", "Params[2]": ["Nice to meet you, Gray Raven Commandant...", "É um prazer, Comandante da Gray Raven..."]},
     "102": {"_quem": "", "_tipo": "301", "Params[2]": ["The Construct sounds and seems friendly enough, except you still don't understand why you were brought here.", "Os Constructo sons e parece amigável o suficiente, exceto que você ainda não entende por que você foi trazido aqui."]},
     "108": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"], "Params[2]": ["Shh... quiet now.", "Shh... Silêncio agora."]},
     "109": {"_quem": "???", "_tipo": "301", "Params[2]": ["Follow us...", "Siga-nos..."]},

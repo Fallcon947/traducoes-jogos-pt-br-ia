@@ -308,7 +308,7 @@
     "17": {"_quem": "Bridget", "_tipo": "301", "Params[2]": ["It's been over a year? How are you?", "Já faz mais de um ano? Como vai?"]},
     "20": {"_quem": "Charles", "_tipo": "301", "Params[1]": ["Charles", "Charles"], "Params[2]": ["Doing alright! Just here for the festival with my kid.", "Está tudo bem! Só vim para o festival com meu filho."]},
     "21": {"_quem": "Charles", "_tipo": "301", "Params[1]": ["Charles", "Charles"], "Params[2]": ["And who might this be?", "E quem será esse?"]},
-    "22": {"_tipo": "302", "Params[1]": ["I am the Gray Raven Commandant, 【kuroname】.", "Eu sou o Comandante da Gray Raven, 【kuroname】."]},
+    "22": {"_tipo": "302", "Params[1]": ["I am the Gray Raven Commandant, 【kuroname】.", "Estou no comando da Gray Raven. Meu nome é 【kuroname】."]},
     "23": {"_quem": "Charles", "_tipo": "301", "Params[1]": ["Charles", "Charles"], "Params[2]": ["Ah, the renowned Gray Raven Commandant!", "Ah, o renomado Comandante da Gray Raven!"]},
     "24": {"_tipo": "302", "Params[1]": ["Oh, you're too kind...", "Oh, você é muito gentil..."], "Params[3]": ["That's right, the one and only!", "Isso mesmo, o primeiro e único!"]},
     "25": {"_quem": "Little Girl", "_tipo": "301", "Params[1]": ["Little Girl", "Menina"], "Params[2]": ["You're super famous!", "Você é super famosa!"]},

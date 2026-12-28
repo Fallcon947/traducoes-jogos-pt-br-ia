@@ -479,7 +479,7 @@
     "13": {"_tipo": "302", "Params[1]": ["This is...", "Isto é..."]},
     "15": {"_quem": "", "_tipo": "301", "Params[2]": ["You lay your hands on the corpse's neck. It is cold and stiff. Then, you rip off a slightly-worn name tag.", "Ponha as mãos no pescoço do cadáver. Está frio e duro. Então, você pega uma etiqueta de nome um pouco desgastada."]},
     "16": {"_quem": "", "_tipo": "301", "Params[2]": ["You wipe off the bloodstain on it and realize this name tag belongs to...", "Você limpa a mancha de sangue e percebe que esta etiqueta pertence a..."]},
-    "17": {"_quem": "", "_tipo": "301", "Params[2]": ["【kuroname】, the Gray Raven Commandant.", "【kuroname】, o Comandante da Gray Raven."]},
+    "17": {"_quem": "", "_tipo": "301", "Params[2]": ["【kuroname】, the Gray Raven Commandant.", "【kuroname】, Comandante da Gray Raven."]},
     "21": {"_quem": "", "_tipo": "301", "Params[2]": ["You wake up from the nightmare and your pillow is soaked in your cold sweat.", "Você acorda do pesadelo e seu travesseiro está encharcado de suor frio."]},
     "23": {"_quem": "", "_tipo": "301", "Params[2]": ["Hurried footsteps come from outside the door. A figure in pink pushes open the door and looks at you with a worried look on her face.", "Os passos apressados vêm do lado de fora da porta. Uma figura em rosa empurra a porta e olha para você com um olhar preocupado no rosto dela."]},
     "25": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Morning, Commandant... Did you have a nightmare?", "Bom dia, Comandante... Teve um pesadelo?"]},

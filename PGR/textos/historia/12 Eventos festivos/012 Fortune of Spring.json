@@ -362,7 +362,7 @@
     "82": {"_quem": "", "_tipo": "301", "Params[2]": ["A lot of gray-black balls swarm out from all the corners: wall corner, bricks and tiles, under the tree... They soon take up almost half of the yard.", "Um monte de bolas cinza-negras enxame de todos os cantos: canto da parede, tijolos e azulejos, sob a árvore... Logo ocupam quase metade do pátio."]},
     "84": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Corrupted?", "Corrompido?"]},
     "87": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["No, I can't detect any Punishing reaction on them.", "Não, não consigo detectar nenhuma reação Punishing neles."]},
-    "88": {"_tipo": "302", "Params[1]": ["Liv, can I have an update on the surroundings?", "Liv, posso ter uma atualização sobre o ambiente?"], "Params[3]": ["Relax, Lucia.", "Relaxe, Lucia."]},
+    "88": {"_tipo": "302", "Params[1]": ["Liv, can I have an update on the surroundings?", "Liv, como está a situação ao redor?"], "Params[3]": ["Relax, Lucia.", "Relaxe, Lucia."]},
     "91": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["No radar signal outside the mansion. They only show up here.", "Nenhum sinal de radar fora da mansão. Eles só aparecem aqui."]},
     "95": {"_quem": "", "_tipo": "301", "Params[2]": ["Lucia nods at you, but still clenches her weapon and looks at the front vigilantly.", "Lucia acenando para você, mas ainda aperta sua arma e olha para a frente de forma vigilante."]},
     "98": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Their number keeps rising, but they don't seem aggressive.", "O número deles continua aumentando, mas não parecem agressivos."]},
