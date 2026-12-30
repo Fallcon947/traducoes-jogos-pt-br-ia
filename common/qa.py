@@ -3,8 +3,9 @@
 Cada jogo escreve a sua função `verificar(en, pt, x)` (x = o texto inteiro: arq, chave, quem...) com as
 checagens próprias (marcações, regras de gênero, espaço) e usa as daqui, que valem para todos:
 
-  glossario(en, pt, g, ...)   termo do glossário no EN sem a tradução padronizada no PT
-  variantes(pt, g)            forma errada já vista (campo "variantes" do glossário) no PT
+  glossario(en, pt, g, ...)   termo do glossário no EN sem a tradução padronizada no PT (todas as palavras dela)
+  variantes(pt, g, en=...)    forma errada já vista (campo "variantes" do glossário) no PT
+  concordancia(pt, g)         artigo que não combina com o gênero do termo ("o Contaminação de Chaos")
   neutro(pt)                  "(a)", "o(a)", "/a": o protagonista não leva marca de gênero
   tamanho(en, pt)             PT muito maior ou menor que o EN (possível corte ou alucinação)
   repeticao(en, pt)           trecho repetido em loop
@@ -20,6 +21,7 @@ Na verificação completa, também avisa de arquivos de textos/ fora do formato 
 Para corrigir o que foi sinalizado: python extrator/lotes.py revisar <qtd> --qa <tipo>.
 """
 import collections
+import functools
 import json
 import os
 import re
@@ -30,14 +32,21 @@ from common import integridade as I
 from common import lotes as L
 
 RE_NEUTRO = re.compile(r'\b\w+ ?\((?:a|as|o|os)\)|\b\w+[oa]/[ao]s?\b')
+RE_MARCA = re.compile(r'<[^<>]*>')
 RE_LOOP = re.compile(r'(.{6,}?)(?:\W*\1){3,}', re.S)
+RE_LOOP_EN = re.compile(r'(.{2,}?)(?:\W*\1){3,}', re.S)   # "WHY WHY WHY WHY": a repetição já vem do EN
 RE_FRASE_EN = re.compile(r'[A-Za-z]{3,}\s+[A-Za-z]{3,}')
 
 
-def raiz_traducao(traducao):
-    """Começo da primeira palavra da tradução (aceita flexões: "Construto" casa "Construtos")."""
-    palavra = traducao.split()[0]
-    return palavra.lower()[:max(4, len(palavra) - 2)]
+LIGACOES = frozenset('de da do das dos e a o as os em no na nos nas ao aos à às para por com até sem um uma'.split())
+
+
+@functools.lru_cache(maxsize=None)
+def raizes(traducao):
+    """Começo de cada palavra da tradução, menos as de ligação: aceita flexões ("Construto" casa "Construtos") e
+    confere o termo inteiro ("Projeto Winter" não casa "Projeto Inverno")."""
+    palavras = [p for p in re.findall(r'\w+', traducao.lower()) if p not in LIGACOES] or [traducao.lower()]
+    return tuple(p[:max(4, len(p) - 2)] for p in palavras)
 
 
 def glossario(en, pt, g, pular=None, exigir_mantidos=True):
@@ -45,36 +54,96 @@ def glossario(en, pt, g, pular=None, exigir_mantidos=True):
 
     pular(termo, en) -> True ignora o termo naquele texto. Termos que ficam em inglês (traduzir: false ou
     tradução igual ao termo) exigem o termo no PT se `exigir_mantidos`; senão, são ignorados. Um termo com mais de
-    uma entrada (uma por sentido) passa se o PT tiver a tradução de qualquer uma."""
+    uma entrada (uma por sentido) passa se o PT tiver a tradução de qualquer uma.
+    Se o PT só tem parte da tradução, sai 'glossario?:<termo>', suspeita mais fraca: pode ser abreviação ("o vírus",
+    por "o Vírus Punishing"). Com palavra do termo ainda em inglês ("Projeto Winter"), é 'glossario'."""
     ptl = pt.lower()
-    r, certos = [], set()
+    faltam, certos = {}, set()
     for t in G.termos_em(en, g):
         if pular and pular(t, en):
             continue
+        tipo = 'glossario'
         if t.get('traduzir') is False or t['traducao'] == t['termo']:
             ok = not exigir_mantidos or t['termo'].lower() in ptl
         else:
-            ok = raiz_traducao(t['traducao']) in ptl
+            achadas = [r in ptl for r in raizes(t['traducao'])]
+            ok = all(achadas)
+            if any(achadas) and not sobra_ingles(t['termo'], t['traducao'], ptl):
+                tipo = 'glossario?'
         if ok:
             certos.add(t['termo'])
-        elif t['termo'] not in r:
-            r.append(t['termo'])
-    return [f'glossario:{t}' for t in r if t not in certos]
+        else:
+            faltam.setdefault(t['termo'], tipo)
+    return [f'{tipo}:{t}' for t, tipo in faltam.items() if t not in certos]
 
 
-def variantes(pt, g, minimo=4, pular=()):
-    """Formas erradas do glossário no PT, sem a forma certa: [(termo, variante), ...]."""
-    r = []
-    certas = G.traducoes(g)
-    for t in g:
-        if t['termo'] in pular:
+def sobra_ingles(termo, traducao, ptl):
+    """Alguma palavra do termo, que a tradução não mantém, ficou em inglês no PT (em minúsculas)."""
+    fica = set(re.findall(r'\w+', traducao.lower()))
+    return any(len(p) > 3 and p not in fica and re.search(rf'(?<!\w){p}(?!\w)', ptl)
+               for p in re.findall(r'\w+', termo.lower()))
+
+
+_CACHE = {}
+
+
+def _indice(g, nome, montar):
+    """Índice de um glossário já carregado, montado uma vez só."""
+    chave = (id(g), len(g), nome)
+    if chave not in _CACHE:
+        _CACHE[chave] = (g, montar())   # guarda `g` para o id() não ser reaproveitado
+    return _CACHE[chave][1]
+
+
+def variantes(pt, g, minimo=4, pular=(), en=None):
+    """Formas erradas do glossário no PT: [(termo, variante), ...].
+
+    Uma forma certa em outro ponto do texto não esconde a errada: "Projeto Inverno... Projeto Winter" é sinalizado.
+    Com `en`, só conta a variante cujo termo está no EN ("pingar" por "dripping" não é erro de "Ping")."""
+    def montar():
+        certas = G.traducoes(g)
+        return [(t, v, re.compile(r'(?<!\w)' + re.escape(v) + r'(?!\w)'),
+                 certas[t['termo']])
+                for t in g for v in t.get('variantes', ()) if v not in certas[t['termo']]]
+    r, vistos = [], set()
+    for t, v, padrao, certas in _indice(g, 'variantes', montar):
+        if v not in pt or len(v) < minimo or t['termo'] in pular or id(t) in vistos:
             continue
-        for v in t.get('variantes', ()):
-            if len(v) >= minimo and v not in certas[t['termo']] and not any(c in pt for c in certas[t['termo']]) \
-                    and re.search(r'(?<!\w)' + re.escape(v) + r'(?!\w)', pt):
-                r.append((t, v))
-                break
+        if len(certas) > 1 and any(c in pt for c in certas):
+            continue   # termo com vários sentidos: a forma errada de um pode ser palavra comum ao lado de outro
+        resto = pt
+        for c in certas:   # a forma certa pode conter a errada ("Projeto" em "Projeto Inverno")
+            if v in c:
+                resto = resto.replace(c, ' ')
+        if padrao.search(resto) and (en is None or t['padrao'].search(en)):
+            r.append((t, v))
+            vistos.add(id(t))
     return r
+
+
+_ART_M = 'o os do dos no nos ao aos pelo pelos um esse este aquele nosso meu seu'
+_ART_F = 'da das na nas à às pela pelas uma essa esta aquela nossa minha sua'   # "a" fica de fora: também é preposição
+
+
+def concordancia(pt, g, pular=()):
+    """Artigo ou pronome do gênero errado logo antes de um termo do glossário: ['do Contaminação de Chaos', ...].
+
+    `pular`: termos que valem para pessoas dos dois gêneros ("uma Constructo", "a Chefe de Família")."""
+    def montar():
+        generos = {}
+        for t in g:
+            # nome em inglês que só vale num contexto ("Cradle": personagem ou grupo) não tem um gênero só
+            if t['termo'] not in pular and not (t.get('contexto') and t['traducao'] == t['termo']):
+                generos.setdefault(t['traducao'], set()).add(t.get('genero'))
+        r = {}
+        for genero, artigos in (('f', _ART_M), ('m', _ART_F)):
+            termos = sorted((t for t, s in generos.items() if s == {genero}), key=len, reverse=True)
+            if termos:
+                r[genero] = re.compile(r'(?<![\w-])(?<!em )((?i:' + '|'.join(artigos.split()) + r'))\s+["“\'‘]?('
+                                       + '|'.join(map(re.escape, termos)) + r')(?![\w-])')
+        return r
+    limpo = RE_MARCA.sub('', pt)
+    return [f'{m.group(1)} {m.group(2)}' for p in _indice(g, ('concordancia', *sorted(pular)), montar).values() for m in p.finditer(limpo)]
 
 
 def neutro(pt):
@@ -86,7 +155,12 @@ def tamanho(en, pt, minimo=25):
 
 
 def repeticao(en, pt):
-    return bool(RE_LOOP.search(pt)) and not RE_LOOP.search(en)
+    # a regex é lenta em textos longos: só vale testá-la onde começa um trecho de 6 letras que aparece 4 vezes ou mais
+    trechos = [pt[i:i + 6] for i in range(len(pt) - 5)]
+    if len(trechos) - len(set(trechos)) < 3:
+        return False
+    vezes = collections.Counter(trechos)
+    return any(vezes[t] > 3 and RE_LOOP.match(pt, i) for i, t in enumerate(trechos)) and not RE_LOOP_EN.search(en)
 
 
 def ingles(en, pt):

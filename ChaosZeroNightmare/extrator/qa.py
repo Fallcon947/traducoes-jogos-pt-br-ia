@@ -3,6 +3,8 @@
 O motor e as checagens comuns ficam em ../common/qa.py (as mesmas no PGR). Verificações por texto:
   marcas      – <...>, {...}, #xx#, [c]/[fc]/[/], %s diferentes do EN (o montador recusa esses textos)
   glossario   – termo do glossário no EN sem a tradução padronizada no PT, ou uma das "variantes" (formas erradas) no PT
+  glossario?  – suspeita mais fraca: só parte da tradução no PT; pode ser abreviação
+  concordancia – artigo que não combina com o gênero do termo no glossário ("o Carta de Ataque")
   genero      – "(a)", "o(a)", "/a": o protagonista é o "Comandante" de qualquer gênero; reescreva sem marcar
   tamanho     – PT muito maior ou menor que o EN (possível corte ou alucinação)
   longo       – na interface, PT com mais de 1,6x os bytes do EN (botões e menus podem não caber)
@@ -13,6 +15,7 @@ O motor e as checagens comuns ficam em ../common/qa.py (as mesmas no PGR). Verif
   acento?     – suspeita mais fraca do mesmo defeito ("est? ali")
   mojibake    – UTF-8 lido como Latin-1 ("Ã©") ou U+FFFD; controle: caractere de controle que o EN não tem
   misto       – palavras do inglês no meio do PT ("moving cartas para the top"): retraduza a frase inteira
+  ordinal     – ordinal do inglês no PT ("14th"); europeu: grafia de Portugal ("económica"); hora: "10: 00 AM"
   marcas:dupla – a mesma marca de abertura repetida em sequência
 
 Uso (a partir de ChaosZeroNightmare/):
@@ -44,6 +47,9 @@ MARCAS = re.compile(r'<[^>]*>|\{[^}]*\}|#[a-z_]+#|\[/?[a-z]{0,3}\]|\$[^$<>\n]+\$
 # (<$shake>) e ruído ($%!@#$) não casam
 RE_CHAVE = re.compile(r"(?<!<)(?<!</)\$([A-Za-z][\w'’ :+!().-]*?)(#\d+)?\$")
 FOLGA_LEGADO = 917222   # bytes liberados ao esvaziar os textos enact@ (build 196, teste D)
+# valem para homens e mulheres ("a Chefe de Família"): o artigo segue a pessoa. Rei é a agente e também "o rei"
+DOIS_GENEROS = {'Family Head', 'Boss', 'Captain', 'Chevalier', 'Controller', 'Hunter', 'Psionic', 'Ranger', 'Vanguard',
+                'Forest Guide', "forest's proxy", 'Rei'}
 _G = None
 _MANTIDAS = None
 
@@ -80,7 +86,8 @@ def verificar(en, pt, x=None):
     if marcas(en) != marcas(pt):
         p.append('marcas')
     p += Q.glossario(en, pt, _G, pular=_pular)
-    p += [f"glossario:{t['termo']}" for t, v in Q.variantes(pt, _G)]
+    p += [f"glossario:{t['termo']}" for t, v in Q.variantes(pt, _G, en=en)]
+    p += [f'concordancia:{c}' for c in Q.concordancia(pt, _G, pular=DOIS_GENEROS)]
     if Q.neutro(pt):
         p.append('genero')
     if Q.tamanho(MARCAS.sub('', en), MARCAS.sub('', pt)):

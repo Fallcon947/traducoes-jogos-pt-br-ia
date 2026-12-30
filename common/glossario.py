@@ -52,8 +52,9 @@ PADRAO = '''### 2.1. Como usar
   Leia a frase antes de escolher a linha. O QA aceita a tradução de qualquer uma delas: o sentido certo é com você.
   Se o sentido não estiver em nenhuma linha, traduza pelo contexto, mesmo que o QA sinalize.
 - O lote mostra, na linha `#glossário`, os termos que aparecem nos textos dele.
-- O QA sinaliza o texto em que o termo do EN não aparece com a tradução padronizada (tipo `glossario`) e o texto
-  que usa uma das formas da coluna "Variantes (corrigir)" (`glossario` no CZN, `variante` no PGR). Para corrigir:
+- O QA sinaliza o texto em que o termo do EN não aparece com a tradução padronizada (tipo `glossario`; `glossario?` se
+  só parte dela aparece), o artigo que não combina com a coluna "Gênero" (`concordancia`) e o texto que usa uma das
+  formas da coluna "Variantes (corrigir)" (`glossario` no CZN, `variante` no PGR). Para corrigir:
   `lotes.py revisar <qtd> --qa <tipo>`.
 - Termos com * são propostas, ainda não aprovadas pelo usuário. Use-as, mas não as trate como definitivas.
 
@@ -111,6 +112,8 @@ def compilar(g):
             base = base[:-1] + '(?:y|ies)'
         flags = 0 if x.get('maiusculas') else re.I
         x['padrao'] = re.compile(r'(?<![A-Za-z])' + base + r"(?:s|es|'s)?(?![A-Za-z])", flags)
+        # começo do termo em minúsculas: filtro barato antes da regex (o QA passa por centenas de milhares de textos)
+        x['chave'] = re.split(r'[\s-]', x['termo'].lower())[0].rstrip('y')
     return g
 
 
@@ -123,7 +126,8 @@ def termos_em(texto, g):
     """Termos presentes no texto. Um termo que só aparece dentro de outro mais longo (Faint em "Faint Memory")
     não conta: vale o mais longo."""
     texto = texto or ''
-    achados = [(x, [m.span() for m in x['padrao'].finditer(texto)]) for x in g]
+    baixo = texto.lower()
+    achados = [(x, [m.span() for m in x['padrao'].finditer(texto)]) for x in g if x.get('chave', '') in baixo]
     achados = [(x, s) for x, s in achados if s]
     longos = [(len(x['termo']), a, b) for x, s in achados for a, b in s]
     return [x for x, spans in achados

@@ -6,6 +6,9 @@ Pegam defeitos que o tradutor (pessoa ou agente) não vê no próprio texto:
   controle  – caractere de controle que o EN não tem
   neutra    – linguagem neutra ("juntes", "todes", "elu", "sozinhx", "amig@s"): não existe no português oficial
   misto     – palavras do inglês no meio do PT (tradução por substituição palavra a palavra: "moving cartas para the top")
+  ordinal   – ordinal do inglês no PT ("tempo 14th"): use "14ª vez", "3º"
+  europeu   – grafia de Portugal ("Ómega", "pandémica", "facto"): o projeto é em português do Brasil
+  hora      – espaço dentro da hora ("08: 30 PM"), que o EN não tem
   marcas    – dupla: mesma marca de abertura repetida em sequência ("<#111><#111>"), que o EN não tem;
               enchimento: marca de cor vazia ou solta depois do ponto final, posta só para igualar a contagem do EN
               (reestruture a frase para as marcas envolverem os termos que o EN destaca)
@@ -44,8 +47,16 @@ enemy ally target turn turns card cards damage attack attacks if than per after 
 _PALAVRA = re.compile(rf"[{LETRA}']+")
 # Nome próprio: palavras com maiúscula ligadas por conectivos ("Shadow of the Moon", "Commence the Hunt")
 _NOME = re.compile(r"[A-Z][\w'’-]*(?:[ :]+(?:(?:of|the|and|in|on|upon|to|a|an|for|with|from|at|de|till|under|beyond|against|without|into|over|by|as)\s+)*[A-Z0-9][\w'’-]*)+")
+_GAGUEJO = re.compile(rf'(?<![{LETRA}])([{LETRA}]{{1,3}})-(?=\1)', re.I)   # "Is-isso"
 _PLURAL = re.compile(r'\(\w{1,3}\)')   # adicional(is), carta(s)
-_SEM_TEXTO = re.compile(r'<[^>]*>|\[[^\]]*\]|\{[^}]*\}|\$[^$\s]+\$|【[^】]*】|%[0-9.]*[sdf]')
+_SEM_TEXTO = re.compile(r'<[^>]*>|\[[^\]]*\]|\{[^}]*\}|\$[^$\s]+\$|【[^】]*】|%[0-9.]*[sdf]|#[a-z][a-z0-9_]*#|\^[^^\s]+\^')
+_ORDINAL = re.compile(r'(?<![\w.])\d+(?:st|nd|rd|th)(?!\w)')
+# Grafias que só existem em Portugal (lista fechada: "também", "alguém" e "história" levam agudo nos dois países)
+_EUROPEU = re.compile(r'(?<!\w)(?:ómega|(?:pand|epid|acad|pol)émic[oa]s?|génios?|géneros?|géneses?|genéticamente|fenómenos?|'
+                      r'(?:econ|anat|astron|at)ómic[oa]s?|autónom[oa]s?|electrónic[oa]s?|eletrónic[oa]s?|h[eé]terómer[oa]s?|'
+                      r'factos?|óptim[oa]s?|direcç(?:ão|ões)|acç(?:ão|ões)|projectos?|equipas?|ecrãs?|connosco|registos?)(?!\w)', re.I)
+_HORA = re.compile(r'(?<!\d)\d{1,2}: \d{2}(?!\d)')
+_HORA_EN = re.compile(r'(?<!\d)\d{1,2}:\d{2}(?!\d)')
 
 # Linguagem neutra: palavras em "-e" (lista fechada: "cidade" e "grandes" também terminam assim) e em "-x"/"-@"
 _NEUTRA = re.compile(
@@ -74,9 +85,9 @@ def _sem_nomes(en, pt):
 
 def ingles_no_pt(en, pt):
     """Palavras do inglês que sobraram no PT (fora de marcas e de nomes copiados do EN)."""
-    if not pt or pt == en:
+    if not pt or pt == en or INGLES.isdisjoint(_PALAVRA.findall(pt.lower())):
         return []
-    return [w for w in _PALAVRA.findall(_sem_nomes(en, pt)) if w.lower() in INGLES and not (len(w) > 1 and w.isupper())]
+    return [w for w in _PALAVRA.findall(_GAGUEJO.sub(' ', _sem_nomes(en, pt))) if w.lower() in INGLES and not (len(w) > 1 and w.isupper())]
 
 
 def corrompido(en, pt):
@@ -104,6 +115,13 @@ def verificar(en, pt):
     ing = ingles_no_pt(en, pt)
     if ing:
         p.append('misto:' + ' '.join(sorted(set(w.lower() for w in ing))[:5]))
+    if _ORDINAL.search(pt) and _ORDINAL.search(_sem_nomes(en, pt)):
+        p.append('ordinal')
+    m = _EUROPEU.search(pt)
+    if m and m.group() not in en:
+        p.append('europeu:' + m.group().lower())
+    if _HORA.search(pt) and _HORA_EN.search(en) and not _HORA.search(en):
+        p.append('hora')
     if _DUPLA.search(pt) and not _DUPLA.search(en):
         p.append('marcas:dupla')
     if any(len(r.findall(pt)) > len(r.findall(en)) for r in _ENCHIMENTO):
