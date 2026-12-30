@@ -86,6 +86,16 @@ Legendas `subtitle/en/*.srt`; imagens `banner/lobby/en/*.sct`, `event/en/`, `dis
 
 `font_main.ttf` e `font_lobby.ttf` têm todos os acentos do português. `font_tutorial.ttf` não tem nenhum: será preciso trocar a fonte ou evitar acentos nos tutoriais.
 
+### Telas e quebra de linha
+
+Cada tela escolhe como quebra a linha: por palavra ou na letra que não cabe, cortando palavras no meio ("supero / u"). O inglês sofre do mesmo jeito.
+
+- `telas.json` diz em que tela aparece cada grupo de textos (prefixo da chave) e como ela quebra: `"quebra": "palavra"` ou `"letra"`. Para os grupos `"letra"`, o montador (`quebra.py`) põe `<br>` antes da palavra que não caberia, medindo com a `font_main.ttf` do jogo. As quebras entram só no pacote: não as escreva em `textos/`.
+- **Como achar os valores:** a tela é um `wnd/<tela>.csb` (Cocos, FlatBuffers), com o nome, a letra e a largura de cada caixa; o código fica em `bin/arm64l/main.jbin` (bytecode do V8), onde os nomes continuam legíveis. No trecho de cada módulo (termina em `<módulo>.js.map`) aparecem a tela, a tabela de textos e o modo: `CHARACTER_WRAP` é por letra, `WORD_WRAP` é por palavra. `applyWrapModeForLocale` escolhe pela região do idioma.
+- **Confirmado:** `narrative_snippet@desc` (registros do Caos), por letra, 900 de largura com letra 24 = 37,5 vezes o tamanho da letra. Uma captura do jogo deu entre 37,40 e 37,47.
+- **A conferir com captura:** `overlay_popup_story_log` (histórico da história, caixas de 920 a 1110) cita `CHARACTER_WRAP`, e `tutorial_guide` (caixas de 440 e 550) cita os dois modos. O histórico usa os mesmos textos das falas: uma quebra feita para ele apareceria também na caixa de diálogo, então ele não entra em `telas.json`.
+- Só inclua um grupo `"letra"` se os textos dele aparecem numa única tela, ou se todas têm a mesma largura.
+
 ### Tamanho
 
 Regras confirmadas no jogo (veja "Histórico dos testes"):
@@ -106,6 +116,7 @@ O fluxo: **`textos/`** (EN + PT de cada texto, por categoria) → **lotes** para
 | `traducao.json` | Versão da tradução e último build traduzido (`build 210`, lido do cabeçalho do `manifest.ssra`). `montar.py` atualiza `jogo`; o launcher compara com o build instalado (veja `../AGENTS.md`) |
 | `manifest.json` | Arquivos do pacote, com `ranges` (trechos) para os volumes. Gerado por `montar.py`. O launcher só aceita o manifest com o SHA-256 fixo no código |
 | `pacote.json` | Resumo gerado por `montar.py`: textos por banco, folga, volumes alterados |
+| `telas.json` | Em que tela aparece cada grupo de textos e como ela quebra a linha (seção "Telas e quebra de linha") |
 | `glossario.json` | Glossário (formato comum, `../common/glossario.py`): 295 termos, 136 aprovados pelo usuário e o resto em proposta. É a fonte: edite à mão, rode `lotes.py glossario` para regravar a seção 2 do guia e registre as decisões na seção 12 |
 | `AGENTS.md` | Este arquivo: formato do jogo, pastas, scripts, fluxo e estado |
 | `TRANSLATION_GUIDE.md` | Guia de tradução, nas 12 seções padrão |
@@ -172,6 +183,7 @@ Cada arquivo é um JSON plano `{chave: [EN, PT]}`, na ordem do jogo, uma linha p
 | Arquivo | Função |
 |---|---|
 | `montar.py` | `montar.py ["<jogo>"] [--textos <pasta>] [--saida <pasta>] [--ignorar-qa]`: lê o PT de `textos/` (só os textos com PT diferente do EN), grava `manifest.json`, `payload/`, `pacote.json` e o build em `traducao.json`. Confere que o EN de cada texto traduzido é o EN atual do jogo (senão, reextraia) e que as marcações do PT batem com as do EN |
+| `quebra.py` | Quebras de linha para as telas que cortam palavras, conforme `telas.json`; usado por `montar.py` ("Telas e quebra de linha") |
 | `pacote.py` | Motor comum ao montador e aos testes (`gerar`, `reescrever_story`, `story_dbs`) |
 | `montar_teste.py` | `montar_teste.py "<jogo>" [C\|D]`: refaz os pacotes de teste em `teste_<X>/` (o D leva ~10 min) |
 
