@@ -2356,12 +2356,27 @@
  },
  {
   "termo": "Damage Amount",
-  "traducao": "Quantidade de Dano",
+  "traducao": "Aumento de Dano",
   "categoria": "combate",
-  "genero": "f",
-  "notas": "em frases, \"aumenta o dano\" pode ficar mais natural",
-  "variantes": [],
-  "status": "aprovado"
+  "genero": "m",
+  "notas": "\"+40% de Aumento de Dano para as cartas\"; também em nomes de atributo",
+  "variantes": [
+   "Quantidade de Dano"
+  ],
+  "status": "aprovado",
+  "contexto": "bônus no formato \"+N%\""
+ },
+ {
+  "termo": "Damage Amount",
+  "traducao": "Dano",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "\"aumenta em 20% o Dano\", \"-15% de Dano sofrido\", \"+10% de Dano base\", \"25% do Dano causado\"",
+  "variantes": [
+   "Quantidade de Dano"
+  ],
+  "status": "aprovado",
+  "contexto": "com verbo, redução, ou Dano base, de Fraqueza, sofrido ou causado"
  },
  {
   "termo": "Damage Reduction",
