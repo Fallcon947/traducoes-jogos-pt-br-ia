@@ -7,8 +7,13 @@ Pegam defeitos que o tradutor (pessoa ou agente) não vê no próprio texto:
   neutra    – linguagem neutra ("juntes", "todes", "elu", "sozinhx", "amig@s"): não existe no português oficial
   misto     – palavras do inglês no meio do PT (tradução por substituição palavra a palavra: "moving cartas para the top")
   ordinal   – ordinal do inglês no PT ("tempo 14th"): use "14ª vez", "3º"
-  europeu   – grafia de Portugal ("Ómega", "pandémica", "facto"): o projeto é em português do Brasil
-  hora      – espaço dentro da hora ("08: 30 PM"), que o EN não tem
+  europeu   – grafia de Portugal ("Ómega", "pandémica", "facto") e "está a brilhar" (use "está brilhando"): o projeto é em português do Brasil
+  hora      – espaço dentro da hora ("08: 30 PM") ou hora sem os dois-pontos ("5 00 PM", "6, 55"), que o EN não tem
+  data      – data na ordem do inglês ("Fevereiro 4, 2162", "dezembro de 20, 2160"): use "4 de fevereiro de 2162"
+  possessivo – possessivo do inglês no PT ("Wanshi 's cabelos")
+  espaco    – espaço que o EN não tem: "Mako- 3", "24 / 7", "(Olhe para Lucia )"
+  milhar    – milhar com a vírgula do inglês ("7,000 de Soro"): use ponto ("7.000")
+  repetida? – palavra repetida ("suave e suave", "azul azul"): suspeita fraca, porque às vezes a frase está certa
   marcas    – dupla: mesma marca de abertura repetida em sequência ("<#111><#111>"), que o EN não tem;
               enchimento: marca de cor vazia ou solta depois do ponto final, posta só para igualar a contagem do EN
               (reestruture a frase para as marcas envolverem os termos que o EN destaca)
@@ -59,6 +64,21 @@ _EUROPEU = re.compile(r'(?<!\w)(?:ómega|(?:pand|epid|acad|pol)émic[oa]s?|géni
 _HORA = re.compile(r'(?<!\d)\d{1,2}: \d{2}(?!\d)')
 _HORA_EN = re.compile(r'(?<!\d)\d{1,2}:\d{2}(?!\d)')
 
+_HORAS_EN = re.compile(r'(?<![\d:.])\d{1,2}:\d{2}(?::\d{2})?(?![\d:])')
+_MES = '(?:janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)'
+_DATA = re.compile(rf'(?<!\w){_MES} (?:(?:de )?\d{{1,2}}, ?\d{{4}}|\d{{1,2}}(?!\w| ?[h:]))', re.I)
+_POSSESSIVO = re.compile(r"([^\W\d_]+) ?[’']s(?= [a-zà-ÿ])")
+_ESPACO = [re.compile(r'(?<!\w)[A-Za-z]{1,12}- \d+(?!\w)'),      # Mako- 3
+           re.compile(r'\d (?:/ ?|/)\d|\d/ \d'),                 # 24 / 7
+           re.compile(r'\( |(?<=\S) \)')]                       # ( Lucia chamando )
+_MILHAR = re.compile(r'(?<![\d.,])\d{1,3}(?:,\d{3})+(?![\d,])')
+# só minúsculas: "Epifanias e Epifanias Divinas" e "Zero e Zero" são nomes
+_REPETIDA = re.compile(r'(?<![\w-])(?!(?:muit[oa]s?|mais|cada|vezes|tempos?|anos?|dias?|horas?|para|quando|fazer|como|assim|'
+                       r'amanhã|nada|tudo|segue|passo|pouco)(?!\w))([a-zà-ÿ]{4,})(?: e)? \1(?![\w-])')
+_REPETIDA_EN = re.compile(r"\b([\w']+)\b(?:\W+|,? and )\1\b", re.I)
+_A_INFINITIVO = re.compile(r'(?<!\w)(?:estou|estás?|estamos|estão|estava[ms]?|estávamos|esteve|estiveram|estar) a '
+                           r'(?!(?:par|mar|mulher|líder)(?!\w))[a-zà-ÿ]+[aeiô]r(?:-\w+)*(?!\w)', re.I)
+
 # Linguagem neutra: palavras em "-e" (lista fechada: "cidade" e "grandes" também terminam assim) e em "-x"/"-@"
 _NEUTRA = re.compile(
     r'(?<!\w)(?i:elus?|delus?|nelus?|aquelus?|todes|juntes|nosses|vosses|mesmes?|algumes|nenhumes?|outres|'
@@ -106,6 +126,12 @@ def corrompido(en, pt):
     return p
 
 
+def _hora_sem_pontos(en, pt):
+    """O EN tem uma hora que o PT escreve sem os dois-pontos ("5 00 PM", "6, 55", "00 00 03")."""
+    return any(h not in pt and re.search(r'(?<![\d,.])' + '(?: |, )'.join(h.split(':')) + r'(?![\d,])', pt)
+               for h in _HORAS_EN.findall(en))
+
+
 def verificar(en, pt):
     """Todos os defeitos de integridade, para o QA."""
     en = en or ''
@@ -121,8 +147,22 @@ def verificar(en, pt):
     m = _EUROPEU.search(pt)
     if m and m.group() not in en:
         p.append('europeu:' + m.group().lower())
-    if _HORA.search(pt) and _HORA_EN.search(en) and not _HORA.search(en):
+    if m := _A_INFINITIVO.search(pt):
+        p.append('europeu:' + m.group().lower())
+    if ':' in en and (_HORA.search(pt) and _HORA_EN.search(en) and not _HORA.search(en) or _hora_sem_pontos(en, pt)):
         p.append('hora')
+    if (m := _DATA.search(pt)) and m.group() not in en:
+        p.append('data')
+    if "'s" in pt or '’s' in pt:
+        limpo = _sem_nomes(en, pt)
+        if any(m.group(1).lower() != 'let' for m in _POSSESSIVO.finditer(limpo)):
+            p.append('possessivo')
+    if any(len(r.findall(pt)) > len(r.findall(en)) for r in _ESPACO):
+        p.append('espaco')
+    if ',' in pt and any(n in _MILHAR.findall(en) for n in _MILHAR.findall(pt)):
+        p.append('milhar')
+    if (m := _REPETIDA.search(pt)) and not _REPETIDA_EN.search(en):
+        p.append('repetida?:' + m.group(1))
     if _DUPLA.search(pt) and not _DUPLA.search(en):
         p.append('marcas:dupla')
     if any(len(r.findall(pt)) > len(r.findall(en)) for r in _ENCHIMENTO):
