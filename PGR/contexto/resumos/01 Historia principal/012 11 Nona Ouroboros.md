@@ -41,3 +41,4 @@ Arquivo: `textos/historia/01 Historia principal/012 11 Nona Ouroboros.json` · c
 - Huaxu é feminina para Qu e no diálogo final; manter "ela" e "a Huaxu" nas falas de Qu.
 - Comandante: "Unhand that fair maiden!" e "Unhand me, fair maiden" são piadas do Comandante; sem gênero do Comandante.
 - Corrigido nesta revisão: `moviezx01105ba` 40, 42 e 44 ("mecanoides", "preocupada").
+- Falas de batalha: "ship" = navio (não "nave"); "performer-bots" = robôs artistas.
