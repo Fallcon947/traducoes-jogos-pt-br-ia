@@ -26,6 +26,32 @@ from common.memoria import Memoria  # noqa: E402
 
 
 class Integridade(unittest.TestCase):
+    def test_restos_do_ingles_e_de_portugal(self):
+        casos = [('data', 'February 4, 2162', 'Fevereiro 4, 2162', '4 de fevereiro de 2162'),
+                 ('data', 'On December 20, 2160', 'Em dezembro de 20, 2160', 'Em dezembro de 2160'),
+                 ('hora', 'at 5:00 PM', 'às 5 00 PM', 'às 17h'),
+                 ('hora', '00:00:03', '00 00 03', '00:00:03'),
+                 ('possessivo', "Wanshi's curly hair", "Wanshi 's cabelos cacheados", 'cabelos cacheados de Wanshi'),
+                 ('espaco', 'Mako-3', 'Mako- 3', 'Mako-3'),
+                 ('espaco', 'open 24/7', 'aberto 24 / 7', 'aberto 24/7'),
+                 ('espaco', '(Look at Lucia)', '(Olhe para Lucia )', '(Olhe para Lucia)'),
+                 ('milhar', '7,000 Serum', '7,000 de Soro', '7.000 de Soro'),
+                 ('milhar', '0.001', '0.001', '0,001'),
+                 ('repetida?:suave', 'soft, gentle song', 'canção suave e suave', 'canção suave e gentil'),
+                 ('repetida?:azul', 'azure blue', 'azul azul', 'azul-celeste'),
+                 ('europeu:está a brilhar', 'is glowing', 'está a brilhar', 'está brilhando')]
+        for tipo, en, errado, certo in casos:
+            if errado != en:
+                self.assertIn(tipo, I.verificar(en, errado))
+            self.assertEqual(I.verificar(en, certo), [])
+        for en, pt in (('I know', 'Estou a par disso'), ('There lies the woman', 'Lá está a mulher'),
+                       ('sense where I am at any time', 'sentir onde estou a qualquer momento'),
+                       ('hundreds upon hundreds', 'centenas e centenas'), ('thousands upon thousands', 'milhares e milhares'), ('He continues to sing', 'Ele continua a cantar'),
+                       ('Epiphanies and Divine Epiphanies', 'Epifanias e Epifanias Divinas'),
+                       ('very very cold', 'frio frio'), ("Hugo's Solutions here", "a Hugo's Solutions aqui"),
+                       ('time and again', 'muitas e muitas vezes'), ('It stops to rest', 'Ele para para descansar')):
+            self.assertEqual(I.verificar(en, pt), [], pt)
+
     def test_acento_trocado_por_interrogacao(self):
         self.assertIn('acento', I.corrompido('No', 'N?o'))
         self.assertIn('acento', I.corrompido('Punishment', 'Puni??o'))
@@ -213,6 +239,34 @@ class QAComum(unittest.TestCase):
         self.assertEqual([v for t, v in Q.variantes('Um Constructo', self.g)], ['Constructo'])
         self.assertTrue(Q.neutro('Obrigado(a)'))
         self.assertFalse(Q.neutro('Agradeço'))
+        self.assertFalse(Q.neutro('Abrir caixa (o)', 'Open box (o)'))
+        self.assertTrue(Q.neutro('Obrigado(a)', 'Thanks (o)'))
+
+    def _g(self, *termos):
+        base = dict(categoria='combate', genero=None, notas='', variantes=[], status='aprovado')
+        return G.compilar([dict(base, termo=a, traducao=b) for a, b in termos])
+
+    def test_glossario_aceita_flexoes(self):
+        g = self._g(('Believer', 'Fiel'), ('Retain', 'Reter'), ('Freeze', 'Congelamento'), ('Beacon', 'Farol'))
+        for en, pt in (('Believers pray', 'Os Fiéis rezam'), ('Retain 1 card', 'retém 1 carta'),
+                       ('$Retain$ed', '$retida$'), ('Retain', 'Retenção'), ('Retain', 'Retenha'), ("Won't Freeze", 'que Não Congela'), ('Beacons', 'Faróis')):
+            self.assertEqual(Q.glossario(en, pt, g), [], pt)
+        for en, pt in (('Retain 1 card', 'retorno de 1 carta'), ('Believers', 'Os crentes'), ('Beacons', 'faroeste')):
+            self.assertTrue(Q.glossario(en, pt, g), pt)
+
+    def test_ingles_ignora_nomes_mantidos_e_sons(self):
+        g = self._g(('White Altair', 'White Altair'))
+        self.assertFalse(Q.ingles('White Altair...!', 'White Altair...!', g))
+        self.assertTrue(Q.ingles('White Altair...!', 'White Altair...!'))
+        self.assertTrue(Q.ingles('White Altair attacks', 'White Altair attacks', g))
+        self.assertFalse(Q.ingles('*bang bang*', '*bang bang*'))
+
+    def test_concordancia_antes_de_marca_e_nome_composto(self):
+        g = self._g(('Hugo', 'Hugo'), ('Shield', 'Escudo'))
+        for t in g:
+            t['genero'] = 'm'
+        self.assertEqual(Q.concordancia("da Hugo's Solutions", g), [])
+        self.assertEqual(Q.concordancia('a perda da $Escudo$', g), ['da Escudo'])
         self.assertTrue(Q.tamanho('This sentence is long enough to count', 'Curta'))
         self.assertFalse(Q.tamanho('Short', 'Uma frase muito mais longa que o EN'))
         self.assertTrue(Q.repeticao('Run', 'corra corra corra corra corra corra'))
