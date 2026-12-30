@@ -46,7 +46,7 @@
     "_nome": "Karenina: Blast III",
     "4": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Commandant, expanding the base is priority number one. We should deploy defenses outside as well.", "Comandante, expandir a base é prioridade número um. Devemos colocar defesas lá fora também."]},
     "5": {"_tipo": "302", "Params[1]": ["Agreed.", "Concordo."], "Params[3]": ["How much time is left?", "Quanto tempo ainda falta?"]},
-    "6": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Hmph, who knows? Hindsight's always 20/20.", "Hmph, quem sabe? A visão é sempre 20 / 20."]},
+    "6": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Hmph, who knows? Hindsight's always 20/20.", "Hmph, quem sabe? A visão é sempre 20/20."]},
     "7": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Time's of the essence. We're about to be dispatched on our next mission.", "O tempo é essencial. Estamos prestes a ser enviados em nossa próxima missão."]},
     "8": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["We need to repair the base before then, or we'll be in a world of hurt.", "Precisamos consertar a base antes disso, ou estaremos em um mundo de dor."]},
     "9": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I've been wanting to do inventory and confirm the layout of the interior. Commandant, you supervise the construction of the periphery.", "Eu queria fazer o inventário e confirmar o layout do interior. Comandante, você supervisiona a construção da periferia."]},

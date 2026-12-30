@@ -663,7 +663,7 @@
     "92": {"_quem": "???", "_tipo": "301", "Params[2]": ["I knew there would be monsters!", "Eu sabia que haveria monstros!"]},
     "93": {"_quem": "???", "_tipo": "301", "Params[2]": ["Cut the nonsense. Just get rid of them as soon as possible.", "Pare com essa bobagem. Apenas se livre deles o mais rápido possível."]},
     "96": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Who are you...", "Quem é você..."]},
-    "99": {"_quem": "Door God 1", "_tipo": "301", "Params[1]": ["Door God 1", "Deus da Porta 1"], "Params[2]": ["Hello there! I am Door God 1, the best performer in the security business. At your service 24/7, 365 days a year!", "Olá! Sou Door God 1, o melhor artista no negócio da segurança. Ao seu serviço 24 / 7, 365 dias por ano!"]},
+    "99": {"_quem": "Door God 1", "_tipo": "301", "Params[1]": ["Door God 1", "Deus da Porta 1"], "Params[2]": ["Hello there! I am Door God 1, the best performer in the security business. At your service 24/7, 365 days a year!", "Olá! Sou Door God 1, o melhor artista no negócio da segurança. Ao seu serviço 24/7, 365 dias por ano!"]},
     "101": {"_quem": "Door God 1", "_tipo": "301", "Params[1]": ["Door God 1", "Deus da Porta 1"], "Params[2]": ["Here's my best partner, Door God 2.", "Aqui está meu melhor parceiro, o Deus da Porta 2."]},
     "104": {"_quem": "", "_tipo": "301", "Params[2]": ["Door God 1 wants to grab the shoulder of his \"best partner,\" but the latter completely ignores him and charges directly at the monsters.", "Deus da porta 1 quer agarrar o ombro de seu \"melhor parceiro\", mas o último ignora completamente ele e cobra diretamente contra os monstros."]}
   },

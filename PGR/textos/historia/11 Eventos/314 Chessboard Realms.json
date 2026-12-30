@@ -133,7 +133,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehd02703ba.tab.bytes": {
     "_nome": "Archrival",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["It has been a week since you agreed to be Leonie's test subject for Hamlet Gen-2.", "Faz uma semana desde que você concordou em ser o sujeito de teste de Leonie para Hamlet Gen- 2."]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["It has been a week since you agreed to be Leonie's test subject for Hamlet Gen-2.", "Faz uma semana desde que você concordou em ser o sujeito de teste de Leonie para Hamlet Gen-2."]},
     "4": {"_quem": "", "_tipo": "301", "Params[2]": ["During this week, Leonie's mental state has noticeably taken a great turn.", "Durante esta semana, o estado mental de Leonie teve uma grande reviravolta."]},
     "5": {"_quem": "", "_tipo": "301", "Params[2]": ["From which you've learned that it would only take 147 consecutive error alerts for a person's great passion to rapidly dissipate into despair.", "De onde você aprendeu que só seria preciso 147 alertas de erro consecutivos para a grande paixão de uma pessoa rapidamente dissipar-se em desespero."]},
     "10": {"_quem": "", "_tipo": "301", "Params[2]": ["After knocking on the WGAA's door once more, you are greeted with an unexpected figure inside.", "Depois de bater na porta da WGAA mais uma vez, você é saudado com uma figura inesperada dentro."]},
@@ -275,7 +275,7 @@
     "48": {"_quem": "Leonie", "_tipo": "301", "Params[2]": ["Computer language is still a language, and the ultimate pursuit of any language is to seek beauty!", "A linguagem computacional ainda é uma linguagem, e a busca final de qualquer língua é buscar beleza!"]},
     "50": {"_quem": "Teddy", "_tipo": "301", "Params[2]": ["This statement absolutely deserves a prime spot on the engine's startup screen. When this mess turns into a steaming pile of code shit after a few years of iteration, hopefully, your great quote will be right there to provide comfort to future programmers.", "Esta declaração merece um ponto de partida na tela do motor. Quando essa bagunça se transformar em uma pilha de merda de código depois de alguns anos de iteração, espero que sua grande citação esteja lá para dar conforto aos futuros programadores."]},
     "53": {"_quem": "", "_tipo": "301", "Params[2]": ["All in all, a lot has happened.", "No total, muita coisa aconteceu."]},
-    "54": {"_quem": "", "_tipo": "301", "Params[2]": ["And today marks your last day as Hamlet Gen-2's tester.", "E hoje marca seu último dia como testador de Hamlet Gen- 2."]},
+    "54": {"_quem": "", "_tipo": "301", "Params[2]": ["And today marks your last day as Hamlet Gen-2's tester.", "E hoje marca seu último dia como testador de Hamlet Gen-2."]},
     "56": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Nanami initiating intervention!", "Nanami iniciando intervenção!"]},
     "57": {"_tipo": "302", "Params[1]": ["Nanami?", "Nanami?"]},
     "59": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Hehe, surprise! The final boss is none other than yours truly, Nanami!", "Hehe, surpresa! O último chefe é ninguém menos que o seu, verdadeiramente, Nanami!"]},

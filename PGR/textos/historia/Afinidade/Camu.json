@@ -42,7 +42,7 @@
     "67": {"_tipo": "302", "Params[1]": ["Yep.", "Sim."], "Params[3]": ["You're in charge now, Lucia.", "Você está no comando agora, Lucia."]},
     "68": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["We'll leave it to you, Camu.", "Deixaremos com você, Camu."]},
     "70": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["I'll handle the rest.", "Eu cuido do resto."]},
-    "72": {"_tipo": "302", "Params[1]": ["(Connect M.I.N.D.)", "(Ligar M.I.N.D. )"]},
+    "72": {"_tipo": "302", "Params[1]": ["(Connect M.I.N.D.)", "(Ligar M.I.N.D.)"]},
     "76": {"_quem": "", "_tipo": "301", "Params[2]": ["After a short loading screen, your visual module gradually syncs up with Camu's. He is running, the dilapidated buildings on either side flashing by like tapestries scrolling past.", "Após uma tela de carregamento, seu módulo visual gradualmente sincroniza com Camu. Ele está correndo, os prédios desvairados de cada lado passando como tapeçarias passando."]},
     "78": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Camu, the energy field will collapse in 9 minutes and 42 seconds. Let us know if anything comes up.", "Camu, o campo de energia irá cair em 9 minutos e 42 segundos. Avise-nos se algo aparecer."]},
     "79": {"_quem": "", "_tipo": "301", "Params[2]": ["Liv's voice is heard from the terminal.", "A voz de Liv é ouvida do terminal."]},
