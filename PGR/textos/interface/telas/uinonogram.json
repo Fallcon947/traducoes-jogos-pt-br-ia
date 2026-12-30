@@ -1,9 +1,8 @@
 {
-  "prefab:document/matrix/a1d77746f58b7887.uab": {
+  "prefab:resource/matrix/a1d77746f58b7887.uab": {
     "_nome": "assets/product/ui/prefab/uinonogram/uinonogramgame.prefab",
     "-8273951724818842208": {"m_Text": ["End exploration", "Finalizar exploração"]},
     "-8250300812092564117": {"m_Text": ["Back", "Voltar"]},
-    "-8128471278154855891": {"m_Text": ["Exploration\ncompleted", "Exploração\nconcluída"]},
     "-7231535487374323366": {"m_Text": ["Finish Exploring", "Concluir a exploração"]},
     "-5956497033714064154": {"m_Text": ["Back", "Voltar"]},
     "-4962991809530448961": {"m_Text": ["CG available to unlock", "CG disponível para desbloquear"]},
@@ -20,29 +19,8 @@
     "2471293245562492884": {"m_Text": ["Back", "Voltar"]},
     "3971411065759661182": {"m_Text": ["Back", "Voltar"]},
     "7244299709854781275": {"m_Text": ["Back", "Voltar"]},
-    "7747034798405532476": {"m_Text": ["Main", "Início"]}
-  },
-  "prefab:resource/matrix/a1d77746f58b7887.uab": {
-    "_nome": "assets/product/ui/prefab/uinonogram/uinonogramgame.prefab",
-    "-8273951724818842208": {"m_Text": ["End exploration", "Encerrar exploração"]},
-    "-8250300812092564117": {"m_Text": ["Back", "Voltar"]},
-    "-7231535487374323366": {"m_Text": ["Finish Exploring", "Concluir exploração"]},
-    "-5956497033714064154": {"m_Text": ["Back", "Voltar"]},
-    "-4962991809530448961": {"m_Text": ["CG available to unlock", "CG disponível para desbloquear"]},
-    "-4227087780801505682": {"m_Text": ["Main", "Principal"]},
-    "-3835399987488653134": {"m_Text": ["Event Info", "Info. do Evento"]},
-    "-3532689993382942067": {"m_Text": ["Main", "Principal"]},
-    "-3376311810534168263": {"m_Text": ["End exploration", "Encerrar exploração"]},
-    "-3244955102692954597": {"m_Text": ["Back", "Voltar"]},
-    "-2436832478045296066": {"m_Text": ["Get ready", "Prepare-se"]},
-    "284203713477385765": {"m_Text": ["Clues Obtained:", "Pistas obtidas:"]},
-    "2134008730471185607": {"m_Text": ["Main", "Principal"]},
-    "2304770750898656866": {"m_Text": ["Main", "Principal"]},
-    "2398329225412994136": {"m_Text": ["Main", "Principal"]},
-    "2471293245562492884": {"m_Text": ["Back", "Voltar"]},
-    "3971411065759661182": {"m_Text": ["Back", "Voltar"]},
-    "7244299709854781275": {"m_Text": ["Back", "Voltar"]},
-    "7747034798405532476": {"m_Text": ["Main", "Principal"]}
+    "7747034798405532476": {"m_Text": ["Main", "Início"]},
+    "-8128471278154855891": {"m_Text": ["Exploration\ncompleted", "Exploração\nconcluída"]}
   },
   "prefab:resource/matrix/a2d8dff7d46dd07a.uab": {
     "_nome": "assets/product/ui/prefab/uinonogram/uinonogrampopupsettlement.prefab",

@@ -8134,7 +8134,14 @@
     "106111": {"Name": ["The Sword's Reflection", "O Reflexo da Espada"], "Desc": ["The world knows only her ruthless resolve. You alone understand her blade and her heart—you see her compassion, and who she chooses to love.", "O mundo conhece apenas a determinação implacável dela. Só você entende a lâmina e o coração dela: vê a compaixão que tem e quem ela escolhe amar."]},
     "106112": {"Name": ["Odyssey of All Beings", "Odisseia de Todos os Seres"], "Desc": ["You and I, one above the waves and one below, are bound by a red thread. All life sustains us, all life loves us.", "Você e eu, um acima das ondas e outro abaixo, estamos ligados por um fio vermelho. Toda a vida nos sustenta, toda a vida nos ama."]},
     "106113": {"Name": ["Hardcore Service", "Serviço Pesado"], "Desc": ["Spy or agent, no professional should leave a holster in plain sight. But she never meant to hide hers.", "Espiã ou agente, nenhum profissional deixa um coldre à vista. Mas ela nunca quis esconder o dela."]},
-    "110059": {"Name": ["A Comet's Afterglow", "O Brilho Residual de um Cometa"]}
+    "110059": {"Name": ["A Comet's Afterglow", "O Brilho Residual de um Cometa"]},
+    "105110": {"Name": ["Soul in the Blade", "Alma na Lâmina"], "Desc": ["From then on, the girl once known as Guang became the new Alpha.", "A partir dali, a menina antes conhecida como Guang se tornou a nova Alpha."]},
+    "105111": {"Name": ["A Long Time Ago", "Muito Tempo Atrás"], "Desc": ["Her friends, her kin, her people are all here.", "Seus amigos, sua família, seu povo: estão todos aqui."]},
+    "105112": {"Name": ["In the Bamboo Grove", "No Bambuzal"], "Desc": ["She removes her conical hat and gives a light, dismissive shake of her head. The horns on her forehead catch the light like crystal, her long white hair fluttering in the wind.", "Ela tira o chapéu cônico e balança a cabeça de leve, com desdém. Os chifres na testa refletem a luz como cristal, e os longos cabelos brancos esvoaçam ao vento."]},
+    "105113": {"Name": ["Farewell", "Adeus"], "Desc": ["I bring ruin upon everything I hold dear. I wasn't fast enough to hide you. The world found you all the same.", "Eu trago a ruína a tudo o que me é caro. Não fui rápida o bastante para esconder você. O mundo encontrou você mesmo assim."]},
+    "105114": {"Name": ["Blood Kiss", "Beijo de Sangue"], "Desc": ["...Remember me.", "...Lembre-se de mim."]},
+    "105115": {"Name": ["A Thousand Years", "Mil Anos"], "Desc": ["A thousand years is enough to become the grave of anything.", "Mil anos bastam para se tornar o túmulo de qualquer coisa."]},
+    "105116": {"Name": ["A Millennium", "Um Milênio"], "Desc": ["But in an impossible time and an impossible place, you once saw a greater possibility.", "Mas, num tempo impossível e num lugar impossível, você um dia viu uma possibilidade maior."]}
   },
   "assets/temp/bytes/share/archive/cggroup.tab.bytes": {
     "1": {"Name": ["Main Story", "História principal"]},

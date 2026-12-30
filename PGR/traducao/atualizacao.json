@@ -1,8 +1,114 @@
 {
- "assets/temp/bytes/share/headportrait/headportrait.tab.bytes": {
+ "assets/temp/bytes/client/text/text.tab.bytes": {
   "textos novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/sceneobject/sceneobjectbase.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/dlcsystem_hideandseek04/sceneobjecttext/sceneobjecttexts_1.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/share/archive/cgdetail.tab.bytes": {
+  "textos novos": 14
+ },
+ "assets/temp/bytes/share/scoretitle/scoretitle.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "13019749",
+    "Name",
+    "<size=28>\"Let There Be Tomorrow\" Combat Data Sample</size>",
+    "\"Let There Be Tomorrow\" Combat Data Sample"
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/item/item.tab.bytes": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "97098",
+    "WorldDesc",
+    "Use it to select and obtain one of the following Coatings: Aegis: Sash of Silence, Crepuscule: Thorns of Crimson, Geiravor: Hollow Crown, Pianissimo: Obsidian Balladeer, Daemonissa: Conceited Mirage, Parhelion: Wings of Equilibrium, Startrail: Candy Rider, Pyroath: Prestigious Accolade, Wanshi: Frosty Perch, or Luna: Moonlight Soliloquy.",
+    "Use it to select and obtain one of the following Coatings: Aegis: Sash of Silence, Crepuscule: Thorns of Crimson, Geiravor: Hollow Crown, Pianissimo: Obsidian Balladeer, Daemonissa: Conceited Mirage, Parhelion: Wings of Equilibrium, Startrail: Candy Rider, Pyroath: Prestigious Accolade, Lucid Dreamer: Frosty Perch, or Oblivion: Moonlight Soliloquy."
+   ]
+  ]
+ },
+ "assets/temp/bytes/share/statussyncfight/npc/levelnpcbase.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/movie/drama/datas/zx07211ba.bytes": {
+  "linhas removidas": 20,
+  "chave nova, PT reaproveitado": 91
  },
  "assets/temp/bytes/share/condition/condition.tab.bytes": {
   "textos novos": 1
- }
+ },
+ "prefab:document/matrix/0c4f9d1c7690081c.uab": {
+  "linhas removidas": 5,
+  "chave nova, PT reaproveitado": 5
+ },
+ "prefab:document/matrix/54db5263605566c3.uab": {
+  "linhas removidas": 110,
+  "chave nova, PT reaproveitado": 105,
+  "textos novos": 1,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7712149801279168482",
+    "m_Text",
+    "Current Best Sellers",
+    "Featured"
+   ]
+  ]
+ },
+ "_prefabs_realocados": [
+  [
+   "document/matrix/4d8e308f4da7c0d4.uab",
+   "resource/matrix/4d8e308f4da7c0d4.uab"
+  ],
+  [
+   "document/matrix/6c6f7ee114c6d823.uab",
+   "resource/matrix/6c6f7ee114c6d823.uab"
+  ],
+  [
+   "document/matrix/88afb4e0be170f7e.uab",
+   "resource/matrix/88afb4e0be170f7e.uab"
+  ],
+  [
+   "document/matrix/994ecb0306edac73.uab",
+   "resource/matrix/994ecb0306edac73.uab"
+  ],
+  [
+   "document/matrix/9a62e524ac2e2861.uab",
+   "resource/matrix/9a62e524ac2e2861.uab"
+  ],
+  [
+   "document/matrix/a1d77746f58b7887.uab",
+   "resource/matrix/a1d77746f58b7887.uab"
+  ],
+  [
+   "document/matrix/a8597915e8b9787b.uab",
+   "resource/matrix/a8597915e8b9787b.uab"
+  ],
+  [
+   "document/matrix/bed493a908b799b7.uab",
+   "resource/matrix/bed493a908b799b7.uab"
+  ],
+  [
+   "document/matrix/c401611d87b6c908.uab",
+   "resource/matrix/c401611d87b6c908.uab"
+  ],
+  [
+   "document/matrix/caf7e93625fef6c3.uab",
+   "resource/matrix/caf7e93625fef6c3.uab"
+  ],
+  [
+   "document/matrix/e5dd75dce6c26b65.uab",
+   "resource/matrix/e5dd75dce6c26b65.uab"
+  ],
+  [
+   "document/matrix/fdd19d327d15ad94.uab",
+   "resource/matrix/fdd19d327d15ad94.uab"
+  ]
+ ]
 }
