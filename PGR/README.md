@@ -8,14 +8,17 @@ Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mo
 
 ## O que está traduzido
 
-- **História:** todas as cenas (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade), inclusive as 45 no formato novo da 7.0.0, e 97 vídeos com legendas (14 delas vindas do PGR Localizer, do colaborador DridTy).
+Todos os textos do jogo:
+
+- **História:** todas as cenas (história principal, oculta, extras, interlúdios, eventos, colaborações e histórias de afinidade), inclusive as 45 no formato novo da 7.0.0, e 97 vídeos com legendas (14 delas vindas do PGR Localizer, do colaborador DridTy). A história principal e as ocultas estão revisadas por contexto até o capítulo 34.
 - **Interface:** menus, mensagens, erros do servidor e textos fixos das telas.
 - **Outros textos:** missões, conquistas, condições, eventos, resumos de capítulo e das cenas puladas, termos das cenas e créditos dos vídeos. Ficam no original os nomes próprios, os títulos de capítulos e eventos e os marcadores de editor ("New Text", "Placeholder text"), que o jogo substitui em tempo de execução.
+- **Personagens:** habilidades, formas, guias, histórias de confiança e falas.
 - **Tutoriais:** todos os passos dos tutoriais, guias de personagem e guias de funções.
 - **Arquivo:** toda a lore do Arquivo: armas, memórias, CUBs, inimigos, e-mails e histórias.
 - **Combate e itens:** dicas, objetivos e mensagens das fases de combate; nomes, descrições e lore de todos os itens.
 - **Fases e modos:** nomes e descrições das fases, habilidades dos chefes e efeitos e regras dos modos de jogo.
-- **Ainda em inglês:** as falas dos vídeos que ainda não têm legenda em português.
+- **Ainda sem tradução:** as falas dos vídeos em que o jogo não traz legenda; elas precisam ser transcritas do áudio.
 
 ## Como instalar
 

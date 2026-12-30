@@ -16,6 +16,8 @@ Acompanhe o progresso de cada jogo e baixe o launcher na página do projeto: **[
 | Punishing: Gray Raven (Steam global) | v2.0, para o jogo 7.0.0 | 100,0% <!-- progresso:PGR --> | [Leia-me](PGR/README.md) · [Roadmap](PGR/ROADMAP.md) · [Mapa do progresso](PGR/ROADMAP.md#mapa-por-arquivo) |
 | Chaos Zero Nightmare (STOVE) | v1.0, para o build 234 | 100,0% <!-- progresso:ChaosZeroNightmare --> | [Leia-me](ChaosZeroNightmare/README.md) · [Roadmap](ChaosZeroNightmare/ROADMAP.md) · [Mapa do progresso](ChaosZeroNightmare/ROADMAP.md#mapa-por-arquivo) |
 
+Os dois jogos estão com todos os textos em português, já nas versões publicadas. O trabalho agora é a revisão por contexto das histórias, capítulo a capítulo, e os textos novos de cada atualização dos jogos.
+
 "Traduzido" é a parte dos textos do jogo já em português. O leia-me de cada jogo diz o que está traduzido e o que mudou em cada versão; o roadmap traz as próximas etapas; o mapa do progresso, o que falta em cada arquivo.
 
 ## Como usar

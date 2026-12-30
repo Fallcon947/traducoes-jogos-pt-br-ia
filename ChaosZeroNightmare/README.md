@@ -10,9 +10,9 @@ Feita para o build 234 do jogo (cliente global da STOVE). A tela inicial do laun
 
 Todos os textos do jogo:
 
-- **Interface:** menus, botões, avisos e mensagens de erro, missões, eventos, loja, gacha, afinidade, Cidade Ark, Dados Salvos, arquivos de pesquisa e descrições das áreas do Caos (cerca de 12 mil textos).
-- **História principal:** as partes 1 a 6 (cerca de 22 mil falas), com a voz de cada personagem e o protagonista sem gênero, e a parte 7.
-- **Histórias secundárias** das partes 1 a 6 (cerca de 7.900 falas) e da parte 7.
+- **Interface:** menus, botões, avisos e mensagens de erro, missões, eventos, loja, gacha, afinidade, Cidade Ark, Dados Salvos, arquivos de pesquisa e descrições das áreas do Caos (cerca de 13 mil textos).
+- **História principal:** as partes 1 a 7 (cerca de 23 mil falas), com a voz de cada personagem e o protagonista sem gênero. A parte 1 está revisada por contexto.
+- **Histórias secundárias** das partes 1 a 7 (cerca de 8 mil falas).
 - **Cenas** (cerca de 15.600 textos), **visitas** (cerca de 3.700 falas) e os **Trauma Codes** 1004, 1041, 1052, 1062, 30048 e 30134 (cerca de 7.500 falas).
 - **Histórias de amizade** (cerca de 5.400 falas), **mensagens** dos personagens (cerca de 4.700), os momentos dos **eventos ao vivo** (cerca de 440) e a versão antiga da parte 1 da história principal (cerca de 2.600).
 - **Aconselhamento** (cerca de 13.800 falas) e as histórias dos **eventos** (cerca de 9 mil).
