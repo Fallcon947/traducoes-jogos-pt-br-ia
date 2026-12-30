@@ -36,7 +36,7 @@ Arquivo: `textos/historia/01 Historia principal/034 33 Wither to Shine.json` · 
 ## Notas de tradução
 
 - Finais: `Fim da Humanidade: "Amanhã"`, `"Muro Alto"`, `"Guarda do Túmulo da Civilização"`, `"Aniquilação"`; a opção traz "(Libera o final: …)".
-- "Observer" → "Observador" (Ishmael, "a Observadora"); "Gatekeeper" → "Guardiã do Portal". "Keystaff" fica em inglês.
+- "Observer" → "Observador" (Ishmael, "a Observadora"); "Gatekeeper" → "Guardiã do Portal". "Keystaff" → "Bastão-Chave".
 - "heat death" → "morte térmica"; "Substance-0" → "Substância-0"; "The Punisher" → "o Punidor"; "time mainframe" → "computador central do tempo"; "standard year" → "ano-padrão"; "Code Virtual Particle" → "Partícula Virtual de Código".
 - "worldline" → "linha do mundo"; "closed loop" → "ciclo fechado"; "stellar sea" → "mar de estrelas"; "crimson-gold" → "rubro-dourado"; "to harvest" → "colher"; "filtering" → "filtragem".
 - As marcas `<//WE>`, `<//HUMANITY>`, `<//COMMANDANT>` ficam em inglês, coladas à palavra traduzida.

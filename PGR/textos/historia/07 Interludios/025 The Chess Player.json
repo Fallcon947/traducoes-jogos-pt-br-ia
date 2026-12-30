@@ -222,7 +222,7 @@
     "40": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["Captain Chrome from Strike Hawk! We've cleared the Corrupted from C2 to C4, and we're here to back you up!", "Capitão Chrome de Strike Hawk! Nós limpamos o Corrompido de C2 para C4, e estamos aqui para apoiá-lo!"]},
     "41": {"_quem": "Construct Captain", "_tipo": "301", "Params[1]": ["Construct Captain", "Constructo Capitão"], "Params[2]": ["If we retreat now, the Corrupted will take over the area!", "Se recuarmos agora, os Corrompidos tomarão a área!"]},
     "42": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["They won't.", "Eles não vão."]},
-    "43": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["There are facilities from the Post-Pandemic Age in this area. If we lure all the Corrupted here, we can launch an EMP strike.", "Há instalações da Era Pós-Pandemic nesta área. Se atrairmos todos os Corrompidos aqui, podemos lançar um ataque de PEM."]},
+    "43": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["There are facilities from the Post-Pandemic Age in this area. If we lure all the Corrupted here, we can launch an EMP strike.", "Há instalações da Era Pós-Pandemia nesta área. Se atrairmos todos os Corrompidos aqui, podemos lançar um ataque de PEM."]},
     "44": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["But if you don't leave in time, the Constructs will also get affected.", "Mas se não sair a tempo, os Constructos também serão afetados."]},
     "45": {"_quem": "Construct Captain", "_tipo": "301", "Params[1]": ["Construct Captain", "Constructo Capitão"], "Params[2]": ["How do you know about this...", "Como você sabe sobre isso..."]},
     "46": {"_quem": "Chrome", "_tipo": "301", "Params[2]": ["Retreat first! I'll cover you!", "Retirar primeiro! Eu te cubro!"]}

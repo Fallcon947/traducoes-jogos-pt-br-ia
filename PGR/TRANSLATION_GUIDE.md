@@ -93,7 +93,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-230 termos (129 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+230 termos (230 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -101,93 +101,93 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 |---|---|---|---|---|---|
 | Chosen One | o Escolhido |  | título do Comandante em Begin Anew; decisão: manter | — | — |
 | Commandant | Comandante |  |  | — | comandante (minúsculo como título) |
-| Conductor* | Regente | masc. | sem gênero nas falas diretas; "o Regente" em 3ª pessoa | Selena falando do jogador | — |
+| Conductor | Regente | masc. | sem gênero nas falas diretas; "o Regente" em 3ª pessoa | Selena falando do jogador | — |
 | Madam | Madame | fem. | forma de tratamento | com nome ou como apelido da personagem ("Madame Monzano", "a Madame"); só como tratamento = senhora | — |
-| Sage* | Sábia | fem. | capítulo 32: como os Despertos chamam a Nanami; "Sagemachina" fica | — | — |
+| Sage | Sábia | fem. | capítulo 32: como os Despertos chamam a Nanami; "Sagemachina" fica | quando é a Nanami, para os Despertos; "Sábio" para outros (o Sábio Sem Nome) | — |
 | The Merciful One | o Misericordioso |  | Ishmael; título no masculino; o pronome continua "ela" | — | a Misericordiosa |
 
 **Personagens**
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
-| Agent Zero* | a Agente Zero | fem. | capítulo 31: Cradle, depois Chaos | quando é a personagem | — |
+| Agent Zero | a Agente Zero | fem. | capítulo 31: Cradle, depois Chaos | quando é a personagem | — |
 | Alpha | (manter) | fem. | irmã de Lucia | — | — |
-| Arcana* | (manter) | fem. | capítulo 32 | — | — |
+| Arcana | (manter) | fem. | capítulo 32 | — | — |
 | Asimov | (manter) | masc. | CTO de Babylonia | — | — |
-| Backhaus* | (manter) | masc. | companheiro do Esquadrão Oásis | — | — |
-| Ballard* | (manter) | masc. | instrutor de Watanabe, Generalíssimo do Oásis | — | — |
+| Backhaus | (manter) | masc. | companheiro do Esquadrão Oásis | — | — |
+| Ballard | (manter) | masc. | instrutor de Watanabe, Generalíssimo do Oásis | — | — |
 | Bianca | (manter) | fem. | Força Purificadora | — | — |
 | Camu | (manter) | masc. | consciência agressiva dentro de Kamui | — | — |
-| Cecily* | (manter) | fem. | capítulo 25 | — | — |
+| Cecily | (manter) | fem. | capítulo 25 | — | — |
 | Changyu | (manter) | masc. | Akdilek | — | — |
-| Chaofeng* | (manter) | masc. | líder militar de Kowloong; "a Chaofeng" é a tripulação | — | — |
+| Chaofeng | (manter) | masc. | líder militar de Kowloong; "a Chaofeng" é a tripulação | — | — |
 | Chrome | (manter) | masc. | capitão da Strike Hawk | — | — |
-| Cinderelik* | (manter) |  | capítulo 26 | — | — |
-| Conductor* | Condutor | masc. | The Night Train on Reunion e Godfall Revelation ("Condutor do Trem") | mecanoide que conduz o trem | — |
-| Cradle* | (manter) | fem. | garota de manto verde | — | — |
-| Cyril* | (manter) | masc. | desertor do Oásis | — | — |
-| Dandelion* | (manter) | fem. | capítulo 34: escritora | — | — |
-| Dominik* | (manter) | masc. | fundador do Projeto Gestalt; "they" = "eles" | — | — |
-| Duheng* | (manter) | fem. | conselheira de Kowloong no Parlamento | — | — |
-| Echo* | (manter) | fem. | Constructo da Utopia; nunca "Eco" | — | Eco |
-| Enora Lueya* | (manter) | fem. | capítulo 34: Constructo ruiva vinda de outro "galho" do tempo | — | — |
-| Etha* | (manter) | fem. | capítulo 33: colega de Ishmael | — | — |
+| Cinderelik | (manter) | fem. | capítulo 26 | — | — |
+| Conductor | Condutor | masc. | The Night Train on Reunion e Godfall Revelation ("Condutor do Trem") | mecanoide que conduz o trem | — |
+| Cradle | (manter) | fem. | garota de manto verde | quando é a personagem; "Berço" em títulos e lugares (Desfile do Berço) | — |
+| Cyril | (manter) | masc. | desertor do Oásis | — | — |
+| Dandelion | (manter) | fem. | capítulo 34: escritora | — | — |
+| Dominik | (manter) | masc. | fundador do Projeto Gestalt; "they" = "eles" | — | — |
+| Duheng | (manter) | fem. | conselheira de Kowloong no Parlamento | — | — |
+| Echo | (manter) | fem. | Constructo da Utopia | quando é a personagem; "Eco" nos outros usos (Ressonância de Eco, Eco Feral) | — |
+| Enora Lueya | (manter) | fem. | capítulo 34: Constructo ruiva vinda de outro "galho" do tempo | — | — |
+| Etha | (manter) | fem. | capítulo 33: colega de Ishmael | — | — |
 | Froggie | (manter) |  | sapo dos desenhos e pelúcias | — | Sapinho |
 | Gabriel | (manter) | masc. | Ascendente arrogante | — | — |
 | Gestalt | (manter) |  | IA central de Babylonia; o jogo a trata por "it"; "a Gestalt" | — | — |
-| Haicma* | (manter) | fem. | capítulo 32 | — | — |
-| Hanying* | (manter) | fem. | mecanoide que Pulao chama de "irmã" | — | — |
+| Haicma | (manter) | fem. | capítulo 32 | — | — |
+| Hanying | (manter) | fem. | mecanoide que Pulao chama de "irmã" | — | — |
 | Hassen | (manter) | masc. | presidente de Babylonia | — | — |
 | Huaxu | (manter) | fem. | IA de Kowloong; "a Huaxu" | — | — |
 | Ishmael | (manter) | fem. | "o Misericordioso" (título no masculino; pronome "ela") | — | — |
 | Jamilah | (manter) | fem. | Akdilek; negociante | — | — |
-| Jerry* | (manter) | masc. | Abandonado | — | — |
-| Jonathan* | (manter) | masc. | capítulo 34: advogado do Governo Unido | — | — |
+| Jerry | (manter) | masc. | Abandonado | — | — |
+| Jonathan | (manter) | masc. | capítulo 34: advogado do Governo Unido | — | — |
 | Kamui | (manter) | masc. | Strike Hawk; animado (Camu é a consciência agressiva dentro dele) | — | — |
 | Karenina | (manter) | fem. | Força de Engenharia | — | — |
-| Korolev* | (manter) | masc. | engenheiro da estação espacial | — | — |
-| Kurono-San* | (manter) | masc. | chefe do Grupo Kurono | — | — |
+| Korolev | (manter) | masc. | engenheiro da estação espacial | — | — |
+| Kurono-San | (manter) | masc. | chefe do Grupo Kurono | — | — |
 | Lamia | (manter) | fem. | Ascendente manipuladora | — | — |
-| Landau* | (manter) | masc. | criador da Gestalt | — | — |
+| Landau | (manter) | masc. | criador da Gestalt | — | — |
 | Lee | (manter) | masc. | atirador e técnico da Gray Raven; sarcástico; irmão de Murray | — | — |
-| Leibowitz* | (manter) | masc. | colega de Landau; "a Pioneer Leibowitz" é a nave | — | — |
-| Lena* | (manter) | fem. | capítulo 25 | — | — |
-| Lesti* | (manter) | fem. | Constructo do Tribunal de Controle | — | — |
-| Lithos* | (manter) | masc. | Ascendente a serviço de Vonnegut | — | — |
+| Leibowitz | (manter) | masc. | colega de Landau; "a Pioneer Leibowitz" é a nave | — | — |
+| Lena | (manter) | fem. | capítulo 25 | — | — |
+| Lesti | (manter) | fem. | Constructo do Tribunal de Controle | — | — |
+| Lithos | (manter) | masc. | Ascendente a serviço de Vonnegut | — | — |
 | Liv | (manter) | fem. | suporte e médica da Gray Raven; tímida e gentil | — | — |
 | Lucia | (manter) | fem. | líder de campo da Gray Raven; calma, leal; irmã de Luna | — | — |
 | Luna | (manter) | fem. | irmã de Lucia; Ascendente e Agente | — | — |
-| Lustrous* | (manter) | fem. | vice-diretora da Seção 1 | — | — |
-| Luwei* | (manter) | masc. | colega de Landau | — | — |
+| Lustrous | (manter) | fem. | vice-diretora da Seção 1 | — | — |
+| Luwei | (manter) | masc. | colega de Landau | — | — |
 | Murray | (manter) | masc. | irmão de Lee | — | — |
 | Nanami | (manter) | fem. | Constructo alegre; na verdade a primeira máquina desperta; às vezes fala de si na 3ª pessoa | — | — |
-| Nigel* | (manter) | masc. | subordinado de Ballard, "Escorpião" | — | — |
+| Nigel | (manter) | masc. | subordinado de Ballard, "Escorpião" | — | — |
 | Nikola | (manter) | masc. | comandante militar de Babylonia | — | — |
-| Nithart* | (manter) | fem. | assistente de Dominik | — | Nihart |
+| Nithart | (manter) | fem. | assistente de Dominik | — | Nihart |
 | No. 21 | (manter) | fem. |  | — | Nº 21 |
 | Noctis | (manter) | masc. | Cerberus; brigão e orgulhoso | — | — |
-| Paper Crane* | Tsuru de Papel |  | capítulo 26 | — | — |
-| Pulao* | (manter) | fem. | líder da tripulação que leva o nome dela; apelido "Yoyo" | — | — |
+| Paper Crane | Tsuru de Papel |  | capítulo 26 | — | — |
+| Pulao | (manter) | fem. | líder da tripulação que leva o nome dela; apelido "Yoyo" | — | — |
 | Qu | (manter) | fem. | Monarca de Kowloong ("Lady Qu") | — | — |
-| Raheleh* | (manter) | fem. | capítulo 33: professora de Ishmael | — | — |
+| Raheleh | (manter) | fem. | capítulo 33: professora de Ishmael | — | — |
 | Roland | (manter) | masc. | Ascendente teatral | — | — |
-| Schulz* | (manter) | masc. | mecanoide nascido da "Consciência de Teste 04" | — | — |
-| Selena* | (manter) | fem. | Constructo da WGAA; no capítulo 34, sob o nome Iris | — | — |
-| Shorthalt* | (manter) |  | capítulo 26 | — | — |
+| Schulz | (manter) | masc. | mecanoide nascido da "Consciência de Teste 04" | — | — |
+| Selena | (manter) | fem. | Constructo da WGAA; no capítulo 34, sob o nome Iris | — | — |
+| Shorthalt | (manter) | masc. | capítulo 26 | — | — |
 | Sophia | (manter) | fem. | Akdilek | — | — |
-| Suma* | (manter) | fem. | Abandonada | — | — |
-| Tall Guy* | Grandalhão | masc. | Constructo do capítulo 27; também o robô da estação no 28 | — | — |
+| Suma | (manter) | fem. | Abandonada | — | — |
+| Tall Guy | Grandalhão | masc. | Constructo do capítulo 27; também o robô da estação no 28 | — | — |
 | Teddy | (manter) | fem. | vice-capitã da Força de Engenharia | — | — |
-| Trailblazer* | (manter) | masc. | capítulo 32: mecanoide da Igreja de Machina | — | — |
-| Trillard* | (manter) | masc. | primeiro presidente do Governo Mundial | — | — |
+| Trailblazer | (manter) | masc. | capítulo 32: mecanoide da Igreja de Machina | quando é o mecanoide da Igreja de Machina; "Pioneiro" ou "Desbravador" nos outros usos | — |
+| Trillard | (manter) | masc. | primeiro presidente do Governo Mundial | — | — |
 | Vera | (manter) | fem. | capitã do Cerberus; sarcástica | — | — |
-| Villier* | (manter) | masc. | cientista de Kowloong, irmão de Qu (= Dai) | — | — |
+| Villier | (manter) | masc. | cientista de Kowloong, irmão de Qu (= Dai) | — | — |
 | Vonnegut | (manter) | masc. | Agente | — | — |
 | Wanshi | (manter) | masc. | Strike Hawk; preguiçoso e sonolento | — | — |
 | Watanabe | (manter) | masc. | líder dos Abandonados | — | — |
-| Zavier* | (manter) | masc. | mecanoide aliado de Nanami | — | — |
-| Zhishi* | (manter) | fem. | soldada da Tripulação da Pulao, neta de Ma | — | — |
-| Zong* | (manter) | masc. | soldado do Oásis, Constructo | — | — |
+| Zavier | (manter) | masc. | mecanoide aliado de Nanami | — | — |
+| Zhishi | (manter) | fem. | soldada da Tripulação da Pulao, neta de Ma | — | — |
+| Zong | (manter) | masc. | soldado do Oásis, Constructo | — | — |
 
 **Facções, organizações e espécies**
 
@@ -197,28 +197,28 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Arctic Route Union | União da Rota Ártica | fem. |  | — | União da Rota do Ártico |
 | Ascendant | Ascendente |  | com maiúscula; plural Ascendentes | — | ascendentes |
 | Ascension Network | Rede de Ascensão | fem. |  | — | dos Rede de Ascensão |
-| Aurora Squad* | Esquadrão Aurora | masc. | capítulo 25 | — | — |
+| Aurora Squad | Esquadrão Aurora | masc. | capítulo 25 | — | — |
 | Cerberus | (manter) | masc. | esquadrão | — | — |
 | Church of Machina | Igreja de Machina |  |  | — | — |
 | Command Bureau | Gabinete de Comando | masc. |  | — | Bureau de Comando, Departamento de Comando |
 | Control Court | Tribunal de Controle |  |  | — | — |
-| Cosmos Technicians Union* | União de Técnicos Cosmos | fem. |  | — | União de Técnicos da Cosmos, União dos Técnicos Cosmos |
+| Cosmos Technicians Union | União de Técnicos Cosmos | fem. |  | — | União de Técnicos da Cosmos, União dos Técnicos Cosmos |
 | Dark Aries | (manter) | fem. | esquadrão | — | Áries Sombrio |
 | Engineering Force | Força de Engenharia |  |  | — | — |
 | Forsaken | Abandonados |  |  | — | Renegados |
-| Four-Winged White Raven* | Corvo Branco de Quatro Asas | masc. | civilização de Ishmael | — | Corvo Branco de Quatro Abas, Corvo Branco de Quatro Anais |
+| Four-Winged White Raven | Corvo Branco de Quatro Asas | masc. | civilização de Ishmael | — | Corvo Branco de Quatro Abas, Corvo Branco de Quatro Anais |
 | Gray Raven | (manter) | fem. | esquadrão: "a Gray Raven", "o esquadrão Gray Raven" | — | — |
 | Hetero-Hive Mother | Mãe da Heterocolmeia | fem. |  | — | Hetero-Colmeia |
-| Kowloong Crew* | Tripulação de Kowloong | fem. |  | — | — |
+| Kowloong Crew | Tripulação de Kowloong | fem. |  | — | — |
 | Mechanoid | Mecanoide | masc. | sem acento (Acordo Ortográfico) | — | Mecanóide, Mecanóides |
-| Norman Mining Corp* | (manter) | fem. | a empresa; a família é "os Norman", nunca "normandos" | — | Corporação Norman Mining |
+| Norman Mining Corp | Mineradora Norman | fem. | a empresa, "a Mineradora Norman"; a família é "os Norman", nunca "normandos" | — | Corporação Norman Mining, Corporação de Mineração Norman, Norman Mining Corp |
 | Nozzle | (manter) | masc. | inimigo; nome próprio | — | Bocal |
 | Parliament | Parlamento |  |  | — | — |
-| Pulao Crew* | Tripulação da Pulao | fem. | nas lembranças, "Tripulação Pulao" | — | — |
+| Pulao Crew | Tripulação da Pulao | fem. | nas lembranças, "Tripulação Pulao" | — | — |
 | Purifying Force | Força Purificadora |  |  | — | Força de Purificação |
 | Scavenger | Catador |  | plural Catadores | pessoa que vive de catar nas ruínas; "scavenger hunt" = caça ao tesouro | carniceiros, caxugas |
 | Science Council | Conselho Científico |  |  | — | Conselho de Ciência(s) |
-| Security Intelligence Bureau* | Departamento de Inteligência e Segurança | masc. | capítulo 27 | — | — |
+| Security Intelligence Bureau | Departamento de Inteligência e Segurança | masc. | capítulo 27 | — | — |
 | squad | esquadrão |  |  | — | equipe (aceitável em fala informal) |
 | Strike Hawk | (manter) | fem. | esquadrão | — | — |
 | Support Force | Força de Apoio |  |  | — | — |
@@ -231,95 +231,95 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
-| Atlantis* | (manter) | fem. | reator; em inglês na história (capítulos 15 e 28) | — | — |
-| Aurora Bastion* | Bastião Aurora | masc. | capítulo 25 | — | — |
+| Atlantis | (manter) | fem. | reator; em inglês na história (capítulos 15 e 28) | quando é o reator; "Atlântida" em títulos (Elegia da Atlântida) | — |
+| Aurora Bastion | Bastião Aurora | masc. | capítulo 25 | — | — |
 | Babylonia | (manter) | fem. | estação orbital: "a Babylonia" | — | — |
-| Bridge Across Dreams* | Ponte Através dos Sonhos | fem. | capítulo 31: túnel que sai da Torre Hetero | — | Ponte entre os Sonhos |
+| Bridge Across Dreams | Ponte Através dos Sonhos | fem. | capítulo 31: túnel que sai da Torre Hetero | — | Ponte entre os Sonhos |
 | Clean Zone | Zona Limpa |  |  | — | zona limpa |
 | Conservation Area | Área de Conservação |  |  | — | — |
-| Constellia* | (manter) | fem. | fica em inglês | — | Constelia, Constella |
-| Cradle of Deep Blue* | Berço do Azul Profundo | masc. |  | — | — |
+| Constellia | (manter) | fem. | fica em inglês | — | Constelia, Constella |
+| Cradle of Deep Blue | Berço do Azul Profundo | masc. |  | — | — |
 | Dead Zone | Zona Morta |  |  | — | zona limpa |
-| Fast City* | (manter) | fem. | capítulo 34; sem artigo | — | Cidade Rápida |
-| Golden Time Court* | Corte do Tempo Dourado | fem. | capítulo 31, em Constellia | — | — |
-| Great Tombstone* | Grande Lápide | fem. | capítulos 32 e 33: monumento e assentamento | — | Grande Túmulo |
-| Hetero Zone* | Zona Hetero | fem. | floresta globular do capítulo 24 | — | Heterozona |
+| Fast City | (manter) | fem. | capítulo 34; sem artigo | — | Cidade Rápida |
+| Golden Time Court | Corte do Tempo Dourado | fem. | capítulo 31, em Constellia | — | — |
+| Great Tombstone | Grande Lápide | fem. | capítulos 32 e 33: monumento e assentamento | — | Grande Túmulo |
+| Hetero Zone | Zona Hetero | fem. | floresta globular do capítulo 24 | — | Heterozona |
 | Hetero-Tower | Torre Hetero |  |  | — | — |
 | Hetero-Zone | Zona Hetero |  |  | — | — |
 | Inver-Hetero Tower | Torre Inver-Hetero |  |  | — | — |
-| Longinus Arsenal* | Arsenal Longinus | masc. | capítulo 27 | — | — |
-| New Oakley* | (manter) | fem. | cidade do capítulo 27; fica em inglês | — | Nova Oakley, Novo Oakley |
-| The Nighter* | o Nighter | masc. | navio de Kowloong | — | O Noturno |
-| Utopia* | (manter) | fem. | filial da Kurono, sem artigo; "Protocolos de Utopia" | — | — |
+| Longinus Arsenal | Arsenal Longinus | masc. | capítulo 27 | — | — |
+| New Oakley | (manter) | fem. | cidade do capítulo 27; fica em inglês | — | Nova Oakley, Novo Oakley |
+| The Nighter | o Nighter | masc. | navio de Kowloong | — | O Noturno |
+| Utopia | (manter) | fem. | filial da Kurono, sem artigo; "Protocolos de Utopia" | — | — |
 
 **Conceitos do mundo**
 
 | Inglês | PT-BR (usar) | Gênero | Notas | Contexto | Variantes (corrigir) |
 |---|---|---|---|---|---|
-| Aeon Reforged* | Era Reforjada | fem. | título do capítulo 27 | — | — |
-| Agent Zero* | o Agente Zero | masc. | capítulo 30 | quando é só a memética contaminante | — |
-| Chaos Contamination* | Contaminação de Chaos | fem. |  | — | Contaminação do Caos |
+| Aeon Reforged | Era Reforjada | fem. | título do capítulo 27 | — | — |
+| Agent Zero | o Agente Zero | masc. | capítulo 30 | quando é só a memética contaminante | — |
+| Chaos Contamination | Contaminação de Chaos | fem. |  | — | Contaminação do Caos |
 | Co-Bot | (manter) |  |  | — | — |
 | Construct | Constructo | masc. |  | só o substantivo; o verbo "to construct" = construir | Construct, Constructs |
-| contaminating memetic* | memética contaminante | fem. | capítulos 30 e 31 | — | — |
+| contaminating memetic | memética contaminante | fem. | capítulos 30 e 31 | — | — |
 | Corrupted | Corrompidos |  |  | — | — |
-| Curse Queller* | Domador de Maldições | masc. |  | — | Maldito Queller |
+| Curse Queller | Domador de Maldições | masc. |  | — | Maldito Queller |
 | Deep M.I.N.D. | M.I.N.D. Profunda |  |  | — | — |
-| Dragonbane* | (manter) | fem. | arma de Qu; "a Dragonbane" | — | — |
-| Dream till the Timeless End* | Sonhar até o Fim dos Tempos | masc. | título do capítulo 34 | — | — |
+| Dragonbane | (manter) | fem. | arma de Pulao; "a Dragonbane" | — | — |
+| Dream till the Timeless End | Sonhar até o Fim dos Tempos | masc. | título do capítulo 34 | — | — |
 | EMP | PEM |  |  | — | — |
-| Eternal Winter* | Inverno Eterno | masc. | capítulo 32 | — | — |
+| Eternal Winter | Inverno Eterno | masc. | capítulo 32 | — | — |
 | frame | (manter) | masc. | corpo do Construct | só o corpo do Constructo; quadro de animação ("dodge frames") = quadro; de foto = moldura; "time frame" = período; corpo humano ("thin frame") = corpo | quadro, moldura, chassi |
 | Golden Age | Era de Ouro | fem. |  | — | do Era de Ouro, dos Era de Ouro |
 | Gravity core | núcleo gravitacional |  |  | — | — |
-| Great Evacuation* | Grande Evacuação | fem. |  | — | — |
-| heat death* | morte térmica | fem. | capítulo 33 | — | Calor Morte |
-| Hetero-Core* | Heteronúcleo | masc. |  | — | Hetero-Núcleo |
+| Great Evacuation | Grande Evacuação | fem. |  | — | — |
+| heat death | morte térmica | fem. | capítulo 33 | — | Calor Morte |
+| Hetero-Core | Heteronúcleo | masc. |  | — | Hetero-Núcleo |
 | Hetero-Creature | Heterocriatura |  |  | — | criatura Hetero, Criaturas Hetero |
 | Hetero-Humanoid | Hetero-Humanoide |  |  | — | — |
 | Hetero-Sapiens | (manter) |  |  | — | — |
-| Heteromer Crystal* | Cristal de Heterômero | masc. |  | — | Cristal Heterômero |
-| Heteromer Shard* | Fragmento de Heterômero | masc. |  | — | Shard Héteromer, Héteromer Shard |
-| High Wall* | Muro Alto | masc. | capítulo 33: nome de final | — | — |
+| Heteromer Crystal | Cristal de Heterômero | masc. |  | — | Cristal Heterômero |
+| Heteromer Shard | Fragmento de Heterômero | masc. |  | — | Shard Héteromer, Héteromer Shard |
+| High Wall | Muro Alto | masc. | nome de um final (capítulo 33) e apelido de um personagem | — | — |
 | Inver-Device | Dispositivo Inver |  |  | — | dispositivos de Inver, Dispositivo Inver (minúsculas) |
 | Iso-Device | Dispositivo Iso |  | grafia antiga | — | — |
-| Keystaff* | (manter) | masc. | capítulo 33 | — | — |
-| Light Wall* | Muralha de Luz | fem. | defesa de Kowloong | — | Parede de Luz, Muralha da Luz |
-| Line Spacing* | Espaçamento entre linhas | masc. | capítulo 34: contagem dos ciclos | — | Espaçamento de linha |
+| Keystaff | Bastão-Chave | masc. | arma da Ishmael | — | Cajado-Chave |
+| Light Wall | Muralha de Luz | fem. | defesa de Kowloong | — | Parede de Luz, Muralha da Luz |
+| Line Spacing | Espaçamento entre linhas | masc. | capítulo 34: contagem dos ciclos | — | Espaçamento de linha |
 | link chamber | câmara de conexão |  |  | — | — |
 | M.I.N.D. | (manter) | fem. |  | — | o M.I.N.D. |
 | M.I.N.D. deviation | desvio de M.I.N.D. |  |  | — | M.I.N.D. de desvios |
 | M.I.N.D. link | conexão de M.I.N.D. |  | também "M.I.N.D. connection" | — | — |
 | Mind Beacon | Farol Mental |  |  | — | Beacon Mente, MÍNIMAS BEM-VINDO |
-| Omega Core* | Núcleo Ômega | masc. |  | — | Núcleo Ómega |
+| Omega Core | Núcleo Ômega | masc. |  | — | Núcleo Ómega |
 | Omega File | Arquivo Ômega |  |  | — | — |
 | Omega Weapon | Arma Ômega |  |  | — | — |
 | Omniframe | (manter) |  |  | — | — |
 | Phantom Tracer | (manter) |  |  | — | — |
 | Pinion | Asa | fem. | nome poético, no Revestimento "Asa Estígia" (Stygian Pinion) | asa ou pena de ave; a peça mecânica (engrenagem) = pinhão | Pinhão Estígio |
-| Polaris Bond* | Laço de Polaris | masc. | título do capítulo 28 | — | Ligação Polaris |
+| Polaris Bond | Laço de Polaris | masc. | título do capítulo 28 | — | Ligação Polaris |
 | Polyphage | Polífago |  |  | — | — |
-| Post-Pandemic Age* | Era Pós-Pandemia | fem. |  | — | Idade Pós-Pandemia, Idade Pós-Pandêmica |
-| Project Ark* | Projeto Arca | masc. | capítulo 28 | — | — |
-| Project Eden* | Projeto Éden | masc. |  | — | — |
-| Project Herald* | Projeto Arauto | masc. | capítulo 29 | — | Projeto Herald |
-| Project Orient* | Projeto Oriente | masc. |  | — | Projeto Orient |
-| Project String* | Projeto Corda | masc. | capítulo 31 | — | Projeto String |
-| Project Winter* | Projeto Inverno | masc. | capítulo 29 | — | — |
+| Post-Pandemic Age | Era Pós-Pandemia | fem. |  | — | Idade Pós-Pandemia, Idade Pós-Pandêmica |
+| Project Ark | Projeto Arca | masc. | capítulo 28 | — | — |
+| Project Eden | Projeto Éden | masc. |  | — | — |
+| Project Herald | Projeto Arauto | masc. | capítulo 29 | — | Projeto Herald |
+| Project Orient | Projeto Oriente | masc. |  | — | Projeto Orient |
+| Project String | Projeto Corda | masc. | capítulo 31 | — | Projeto String |
+| Project Winter | Projeto Inverno | masc. | capítulo 29 | — | — |
 | Punishing Virus | Vírus Punishing |  | singular | — | os Vírus Punishing, aos Vírus Punishing |
 | Red Tide | Maré Vermelha |  |  | — | Maré Corrupta ou Vermelha |
-| River of Time* | Rio do Tempo | masc. |  | — | — |
+| River of Time | Rio do Tempo | masc. |  | — | — |
 | Sagemachina | (manter) |  |  | — | Sátima |
-| Shaper's Ripples* | Ondulações do Artífice | fem. | título do capítulo 31 | — | Ondulações do Moldador |
-| snow orchid* | orquídea-da-neve | fem. | flor de Luna e Lucia | — | orquídea de neve, orquídea da neve |
+| Shaper's Ripples | Ondulações do Artífice | fem. | título do capítulo 31 | — | Ondulações do Moldador |
+| snow orchid | orquídea-da-neve | fem. | flor de Luna e Lucia | — | orquídea de neve, orquídea da neve |
 | Spear of F.O.S. | Lança da F.O.S. |  |  | — | — |
-| Stars Ensnared* | Estrelas Aprisionadas | fem. | título do capítulo 30 | — | Estrelas Enredadas |
-| Substance-0* | Substância-0 | fem. | capítulo 33: o Vírus Punishing na civilização de Ishmael | — | — |
+| Stars Ensnared | Estrelas Aprisionadas | fem. | título do capítulo 30 | — | Estrelas Enredadas |
+| Substance-0 | Substância-0 | fem. | capítulo 33: o Vírus Punishing na civilização de Ishmael | — | — |
 | Tabula Akasha | (manter) | fem. |  | — | Tábua Akasha |
-| The New Earth Codex* | Códice da Nova Terra | masc. | capítulo 34 | — | Códex da Nova Terra |
-| Time Prison* | Prisão do Tempo | fem. | capítulo 34 | — | Prisão Temporal, Prisão Temporária |
+| The New Earth Codex | Códice da Nova Terra | masc. | capítulo 34 | — | Códex da Nova Terra |
+| Time Prison | Prisão do Tempo | fem. | capítulo 34 | — | Prisão Temporal, Prisão Temporária |
 | Uniframe | (manter) |  |  | — | — |
-| Wither to Shine* | Murchar para Brilhar | masc. | título do capítulo 33 | — | Definhar para Brilhar |
+| Wither to Shine | Murchar para Brilhar | masc. | título do capítulo 33 | — | Definhar para Brilhar |
 | zero-point reactor | reator de ponto zero |  |  | — | — |
 
 **Modos, menus e sistemas**
@@ -726,6 +726,10 @@ Decisões de estilo e de termos tomadas pelo usuário. Os termos aprovados ficam
 11. **"Signature - X"** (rótulo de habilidade) é "Assinatura - X"; o nome da habilidade fica como já estiver.
 12. **Gênero dos personagens.** Vale o da coluna "Gênero" do glossário, também em artigos e adjetivos ("a pequena Luna",
     "onde está o Wanshi"). Huaxu é "a Huaxu". Gestalt não tem gênero no inglês ("it"); em português, use "a Gestalt".
+13. **Norman Mining Corp** é "a Mineradora Norman". A família continua "os Norman", nunca "normandos".
+14. **Sage** é "a Sábia" quando é a Nanami (Despertos e Igreja de Machina), com artigo e concordância no feminino. O mago
+    dos eventos ("Nameless Sage") é "o Sábio Sem Nome", no masculino.
+15. **Keystaff** (arma da Ishmael) é "o Bastão-Chave". **High Wall** é "Muro Alto", também como apelido de personagem.
 
 
 ---

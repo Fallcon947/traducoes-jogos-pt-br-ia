@@ -567,7 +567,7 @@
   "variantes": [
    "Heterozona"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Clean Zone",
@@ -1400,13 +1400,12 @@
   "traducao": "Echo",
   "categoria": "personagem",
   "genero": "f",
-  "notas": "Constructo da Utopia; nunca \"Eco\"",
-  "variantes": [
-   "Eco"
-  ],
-  "status": "proposta",
+  "notas": "Constructo da Utopia",
+  "variantes": [],
+  "status": "aprovado",
   "traduzir": false,
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "quando é a personagem; \"Eco\" nos outros usos (Ressonância de Eco, Eco Feral)"
  },
  {
   "termo": "Lena",
@@ -1415,7 +1414,7 @@
   "genero": "f",
   "notas": "capítulo 25",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -1426,7 +1425,7 @@
   "genero": "f",
   "notas": "capítulo 25",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1436,7 +1435,7 @@
   "genero": "m",
   "notas": "Ascendente a serviço de Vonnegut",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1446,9 +1445,10 @@
   "genero": "f",
   "notas": "garota de manto verde",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "quando é a personagem; \"Berço\" em títulos e lugares (Desfile do Berço)"
  },
  {
   "termo": "Ballard",
@@ -1457,7 +1457,7 @@
   "genero": "m",
   "notas": "instrutor de Watanabe, Generalíssimo do Oásis",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1467,7 +1467,7 @@
   "genero": "m",
   "notas": "companheiro do Esquadrão Oásis",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1479,7 +1479,7 @@
   "variantes": [
    "Nihart"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1489,7 +1489,7 @@
   "genero": "m",
   "notas": "primeiro presidente do Governo Mundial",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1499,7 +1499,7 @@
   "genero": "m",
   "notas": "desertor do Oásis",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1509,7 +1509,7 @@
   "genero": "m",
   "notas": "soldado do Oásis, Constructo",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1519,7 +1519,7 @@
   "genero": "f",
   "notas": "Abandonada",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -1530,7 +1530,7 @@
   "genero": "m",
   "notas": "Abandonado",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1540,7 +1540,7 @@
   "genero": "m",
   "notas": "subordinado de Ballard, \"Escorpião\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1550,7 +1550,7 @@
   "genero": "m",
   "notas": "chefe do Grupo Kurono",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1560,7 +1560,7 @@
   "genero": "m",
   "notas": "fundador do Projeto Gestalt; \"they\" = \"eles\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1570,7 +1570,7 @@
   "genero": "f",
   "notas": "líder da tripulação que leva o nome dela; apelido \"Yoyo\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1580,7 +1580,7 @@
   "genero": "m",
   "notas": "líder militar de Kowloong; \"a Chaofeng\" é a tripulação",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1590,7 +1590,7 @@
   "genero": "f",
   "notas": "conselheira de Kowloong no Parlamento",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1600,7 +1600,7 @@
   "genero": "f",
   "notas": "soldada da Tripulação da Pulao, neta de Ma",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1610,7 +1610,7 @@
   "genero": "f",
   "notas": "mecanoide que Pulao chama de \"irmã\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1620,7 +1620,7 @@
   "genero": "m",
   "notas": "cientista de Kowloong, irmão de Qu (= Dai)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1630,7 +1630,7 @@
   "genero": "m",
   "notas": "criador da Gestalt",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1640,7 +1640,7 @@
   "genero": "m",
   "notas": "colega de Landau",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1650,7 +1650,7 @@
   "genero": "m",
   "notas": "colega de Landau; \"a Pioneer Leibowitz\" é a nave",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1660,7 +1660,7 @@
   "genero": "m",
   "notas": "engenheiro da estação espacial",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1670,7 +1670,7 @@
   "genero": "f",
   "notas": "vice-diretora da Seção 1",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1680,7 +1680,7 @@
   "genero": "m",
   "notas": "mecanoide nascido da \"Consciência de Teste 04\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1690,7 +1690,7 @@
   "genero": "m",
   "notas": "mecanoide aliado de Nanami",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1700,27 +1700,27 @@
   "genero": "f",
   "notas": "Constructo do Tribunal de Controle",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
   "termo": "Shorthalt",
   "traducao": "Shorthalt",
   "categoria": "personagem",
-  "genero": null,
+  "genero": "m",
   "notas": "capítulo 26",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
   "termo": "Cinderelik",
   "traducao": "Cinderelik",
   "categoria": "personagem",
-  "genero": null,
+  "genero": "f",
   "notas": "capítulo 26",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1730,7 +1730,7 @@
   "genero": "f",
   "notas": "filial da Kurono, sem artigo; \"Protocolos de Utopia\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
   "maiusculas": true
  },
@@ -1744,7 +1744,7 @@
    "Nova Oakley",
    "Novo Oakley"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1757,7 +1757,7 @@
    "Constelia",
    "Constella"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1769,7 +1769,7 @@
   "variantes": [
    "O Noturno"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1779,7 +1779,7 @@
   "genero": "m",
   "notas": "capítulo 27",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Atlantis",
@@ -1788,9 +1788,10 @@
   "genero": "f",
   "notas": "reator; em inglês na história (capítulos 15 e 28)",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false,
-  "maiusculas": true
+  "maiusculas": true,
+  "contexto": "quando é o reator; \"Atlântida\" em títulos (Elegia da Atlântida)"
  },
  {
   "termo": "Aurora Squad",
@@ -1799,7 +1800,7 @@
   "genero": "m",
   "notas": "capítulo 25",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Aurora Bastion",
@@ -1808,7 +1809,7 @@
   "genero": "m",
   "notas": "capítulo 25",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Kowloong Crew",
@@ -1817,7 +1818,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Pulao Crew",
@@ -1826,7 +1827,7 @@
   "genero": "f",
   "notas": "nas lembranças, \"Tripulação Pulao\"",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Security Intelligence Bureau",
@@ -1835,7 +1836,7 @@
   "genero": "m",
   "notas": "capítulo 27",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Tall Guy",
@@ -1844,7 +1845,7 @@
   "genero": "m",
   "notas": "Constructo do capítulo 27; também o robô da estação no 28",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1854,7 +1855,7 @@
   "genero": null,
   "notas": "capítulo 26",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1864,7 +1865,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Project Orient",
@@ -1875,7 +1876,7 @@
   "variantes": [
    "Projeto Orient"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Project Ark",
@@ -1884,7 +1885,7 @@
   "genero": "m",
   "notas": "capítulo 28",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Great Evacuation",
@@ -1893,7 +1894,7 @@
   "genero": "f",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Light Wall",
@@ -1905,7 +1906,7 @@
    "Parede de Luz",
    "Muralha da Luz"
   ],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -1917,7 +1918,7 @@
   "variantes": [
    "Hetero-Núcleo"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Aeon Reforged",
@@ -1926,7 +1927,7 @@
   "genero": "f",
   "notas": "título do capítulo 27",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Polaris Bond",
@@ -1937,16 +1938,16 @@
   "variantes": [
    "Ligação Polaris"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Dragonbane",
   "traducao": "Dragonbane",
   "categoria": "conceito",
   "genero": "f",
-  "notas": "arma de Qu; \"a Dragonbane\"",
+  "notas": "arma de Pulao; \"a Dragonbane\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "traduzir": false
  },
  {
@@ -1958,7 +1959,7 @@
   "variantes": [
    "Projeto Herald"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Project String",
@@ -1969,7 +1970,7 @@
   "variantes": [
    "Projeto String"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Project Winter",
@@ -1978,19 +1979,20 @@
   "genero": "m",
   "notas": "capítulo 29",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Norman Mining Corp",
-  "traducao": "Norman Mining Corp",
+  "traducao": "Mineradora Norman",
   "categoria": "faccao",
   "genero": "f",
-  "notas": "a empresa; a família é \"os Norman\", nunca \"normandos\"",
+  "notas": "a empresa, \"a Mineradora Norman\"; a família é \"os Norman\", nunca \"normandos\"",
   "variantes": [
-   "Corporação Norman Mining"
+   "Corporação Norman Mining",
+   "Corporação de Mineração Norman",
+   "Norman Mining Corp"
   ],
-  "status": "proposta",
-  "traduzir": false
+  "status": "aprovado"
  },
  {
   "termo": "Cosmos Technicians Union",
@@ -2002,7 +2004,7 @@
    "União de Técnicos da Cosmos",
    "União dos Técnicos Cosmos"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "contaminating memetic",
@@ -2011,7 +2013,7 @@
   "genero": "f",
   "notas": "capítulos 30 e 31",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Agent Zero",
@@ -2020,7 +2022,7 @@
   "genero": "f",
   "notas": "capítulo 31: Cradle, depois Chaos",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "contexto": "quando é a personagem",
   "maiusculas": true
  },
@@ -2031,7 +2033,7 @@
   "genero": "m",
   "notas": "capítulo 30",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "contexto": "quando é só a memética contaminante",
   "maiusculas": true
  },
@@ -2044,7 +2046,7 @@
   "variantes": [
    "Contaminação do Caos"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Omega Core",
@@ -2055,7 +2057,7 @@
   "variantes": [
    "Núcleo Ómega"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Heteromer Shard",
@@ -2067,7 +2069,7 @@
    "Shard Héteromer",
    "Héteromer Shard"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Heteromer Crystal",
@@ -2078,7 +2080,7 @@
   "variantes": [
    "Cristal Heterômero"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Golden Time Court",
@@ -2087,7 +2089,7 @@
   "genero": "f",
   "notas": "capítulo 31, em Constellia",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Cradle of Deep Blue",
@@ -2096,7 +2098,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Bridge Across Dreams",
@@ -2107,7 +2109,7 @@
   "variantes": [
    "Ponte entre os Sonhos"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Four-Winged White Raven",
@@ -2119,7 +2121,7 @@
    "Corvo Branco de Quatro Abas",
    "Corvo Branco de Quatro Anais"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Curse Queller",
@@ -2130,7 +2132,7 @@
   "variantes": [
    "Maldito Queller"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "snow orchid",
@@ -2142,7 +2144,7 @@
    "orquídea de neve",
    "orquídea da neve"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Post-Pandemic Age",
@@ -2154,7 +2156,7 @@
    "Idade Pós-Pandemia",
    "Idade Pós-Pandêmica"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Shaper's Ripples",
@@ -2165,7 +2167,7 @@
   "variantes": [
    "Ondulações do Moldador"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Stars Ensnared",
@@ -2176,7 +2178,7 @@
   "variantes": [
    "Estrelas Enredadas"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Conductor",
@@ -2185,7 +2187,7 @@
   "genero": "m",
   "notas": "sem gênero nas falas diretas; \"o Regente\" em 3ª pessoa",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "contexto": "Selena falando do jogador"
  },
  {
@@ -2196,7 +2198,7 @@
   "contexto": "mecanoide que conduz o trem",
   "notas": "The Night Train on Reunion e Godfall Revelation (\"Condutor do Trem\")",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Selena",
@@ -2205,7 +2207,7 @@
   "genero": "f",
   "notas": "Constructo da WGAA; no capítulo 34, sob o nome Iris",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Enora Lueya",
@@ -2214,7 +2216,7 @@
   "genero": "f",
   "notas": "capítulo 34: Constructo ruiva vinda de outro \"galho\" do tempo",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Dandelion",
@@ -2223,7 +2225,7 @@
   "genero": "f",
   "notas": "capítulo 34: escritora",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Jonathan",
@@ -2232,7 +2234,7 @@
   "genero": "m",
   "notas": "capítulo 34: advogado do Governo Unido",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "The New Earth Codex",
@@ -2243,7 +2245,7 @@
   "variantes": [
    "Códex da Nova Terra"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Fast City",
@@ -2254,7 +2256,7 @@
   "variantes": [
    "Cidade Rápida"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Time Prison",
@@ -2266,7 +2268,7 @@
    "Prisão Temporal",
    "Prisão Temporária"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Line Spacing",
@@ -2277,7 +2279,7 @@
   "variantes": [
    "Espaçamento de linha"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "River of Time",
@@ -2286,7 +2288,7 @@
   "genero": "m",
   "notas": "",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Sage",
@@ -2295,7 +2297,8 @@
   "genero": "f",
   "notas": "capítulo 32: como os Despertos chamam a Nanami; \"Sagemachina\" fica",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado",
+  "contexto": "quando é a Nanami, para os Despertos; \"Sábio\" para outros (o Sábio Sem Nome)"
  },
  {
   "termo": "Trailblazer",
@@ -2304,7 +2307,8 @@
   "genero": "m",
   "notas": "capítulo 32: mecanoide da Igreja de Machina",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado",
+  "contexto": "quando é o mecanoide da Igreja de Machina; \"Pioneiro\" ou \"Desbravador\" nos outros usos"
  },
  {
   "termo": "Haicma",
@@ -2313,7 +2317,7 @@
   "genero": "f",
   "notas": "capítulo 32",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Arcana",
@@ -2322,7 +2326,7 @@
   "genero": "f",
   "notas": "capítulo 32",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Eternal Winter",
@@ -2331,25 +2335,27 @@
   "genero": "m",
   "notas": "capítulo 32",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Keystaff",
-  "traducao": "Keystaff",
+  "traducao": "Bastão-Chave",
   "categoria": "conceito",
   "genero": "m",
-  "notas": "capítulo 33",
-  "variantes": [],
-  "status": "proposta"
+  "notas": "arma da Ishmael",
+  "variantes": [
+   "Cajado-Chave"
+  ],
+  "status": "aprovado"
  },
  {
   "termo": "High Wall",
   "traducao": "Muro Alto",
   "categoria": "conceito",
   "genero": "m",
-  "notas": "capítulo 33: nome de final",
+  "notas": "nome de um final (capítulo 33) e apelido de um personagem",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -2359,7 +2365,7 @@
   "genero": "f",
   "notas": "capítulo 33: o Vírus Punishing na civilização de Ishmael",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Raheleh",
@@ -2368,7 +2374,7 @@
   "genero": "f",
   "notas": "capítulo 33: professora de Ishmael",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Etha",
@@ -2377,7 +2383,7 @@
   "genero": "f",
   "notas": "capítulo 33: colega de Ishmael",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "heat death",
@@ -2388,7 +2394,7 @@
   "variantes": [
    "Calor Morte"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Wither to Shine",
@@ -2399,7 +2405,7 @@
   "variantes": [
    "Definhar para Brilhar"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Dream till the Timeless End",
@@ -2408,7 +2414,7 @@
   "genero": "m",
   "notas": "título do capítulo 34",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Great Tombstone",
@@ -2419,6 +2425,6 @@
   "variantes": [
    "Grande Túmulo"
   ],
-  "status": "proposta"
+  "status": "aprovado"
  }
 ]

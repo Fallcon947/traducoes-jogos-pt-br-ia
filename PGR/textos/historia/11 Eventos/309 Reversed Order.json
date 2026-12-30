@@ -100,10 +100,10 @@
     "_nome": "Reversed Order",
     "6": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"], "Params[2]": ["This is...", "Isto é..."]},
     "12": {"_quem": "", "_tipo": "301", "Params[2]": ["The small figure sitting on a giant mech on the screen seems to have noticed the gazes from beyond the screen, smiling and waving at the figures in the real world.", "A pequena figura sentada em um mech gigante na tela parece ter notado os olhares do além da tela, sorrindo e acenando para as figuras no mundo real."]},
-    "19": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"], "Params[2]": ["The Sage from the Church of Machina?", "O Sábio da Igreja de Machina?"]},
+    "19": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"], "Params[2]": ["The Sage from the Church of Machina?", "A Sábia da Igreja de Machina?"]},
     "20": {"_quem": "Cervantes", "_tipo": "301", "Params[2]": ["That's right. She has given me her permission to input her data sample into the simulation machine.", "Isso mesmo. Ela me deu permissão para inserir sua amostra de dados na máquina de simulação."]},
     "21": {"_quem": "Cervantes", "_tipo": "301", "Params[2]": ["She herself was curious about this game, as well as this \"Guardian of Order\".", "Ela mesma estava curiosa sobre este jogo, assim como este \"Guardian of Order\"."]},
-    "22": {"_quem": "Cervantes", "_tipo": "301", "Params[2]": ["I believe the results of this simulation will be more valuable if we include the Sage as a variable.", "Acredito que os resultados desta simulação serão mais valiosos se incluirmos o Sage como variável."]},
+    "22": {"_quem": "Cervantes", "_tipo": "301", "Params[2]": ["I believe the results of this simulation will be more valuable if we include the Sage as a variable.", "Acredito que os resultados desta simulação serão mais valiosos se incluirmos a Sábia como variável."]},
     "23": {"_quem": "Cervantes", "_tipo": "301", "Params[2]": ["After all, who can say what kind of people and things the \"Guardian of Order\" will encounter now that she is traveling on the surface?", "Afinal, quem pode dizer que tipo de pessoas e coisas o \"Guardião da Ordem\" vai encontrar agora que ela está viajando na superfície?"]},
     "24": {"_quem": "", "_tipo": "301", "Params[2]": ["Echo, bearing the title of the \"Guardian of Order\", is still wandering alone on the screen.", "Echo, com o título de \"Guardião da Ordem\", ainda está vagando sozinho na tela."]},
     "25": {"_quem": "", "_tipo": "301", "Params[2]": ["Despite having discussed the future and the past with many people, she has yet to change her mind about her goal, marching on toward her destination.", "Apesar de ter discutido o futuro e o passado com muitas pessoas, ela ainda não mudou de ideia sobre seu objetivo, marchando em direção ao seu destino."]},
@@ -113,7 +113,7 @@
     "29": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"], "Params[2]": ["What will the Sagemachina bring to Echo?", "O que a Sagemachina trará para Echo?"]},
     "30": {"_quem": "Cervantes", "_tipo": "301", "Params[2]": ["Hmm... I don't know. Maybe she would take Echo to Venus Splash Park, or they would race around Constellia. Who knows?", "Hmm... Eu não sei. Talvez ela levasse Echo ao Parque Venus Splash, ou eles correriam em torno de Constellia. Quem sabe?"]},
     "31": {"_quem": "Dulcinea", "_tipo": "301", "Params[1]": ["Dulcinea", "Dulcinea"]},
-    "32": {"_quem": "Cervantes", "_tipo": "301", "Params[2]": ["No one has ever guessed what the Sage was thinking successfully... Ah. They're about to meet.", "Ninguém nunca adivinhou o que o Sage estava pensando com sucesso... Ah. Eles estão prestes a se encontrar."]}
+    "32": {"_quem": "Cervantes", "_tipo": "301", "Params[2]": ["No one has ever guessed what the Sage was thinking successfully... Ah. They're about to meet.", "Ninguém nunca adivinhou o que a Sábia estava pensando com sucesso... Ah. Eles estão prestes a se encontrar."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd02107ba.tab.bytes": {
     "_nome": "Reversed Order",

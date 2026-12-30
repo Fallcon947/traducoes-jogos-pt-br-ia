@@ -2515,7 +2515,7 @@
     "149": {"_quem": "", "_tipo": "301", "Params[2]": ["With that, Nikola ends the call.", "Com isso, Nikola termina a ligação."]},
     "150": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["Back to our theory...", "De volta à nossa teoria..."]},
     "151": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["How certain are you?", "- Tem certeza?"]},
-    "152": {"_tipo": "302", "Params[1]": ["Lucia's Omega Core can trace the enemy's exact location.", "O Omega Core de Lucia pode rastrear a localização exata do inimigo."]},
+    "152": {"_tipo": "302", "Params[1]": ["Lucia's Omega Core can trace the enemy's exact location.", "O Núcleo Ômega de Lucia pode rastrear a localização exata do inimigo."]},
     "153": {"_tipo": "302", "Params[1]": ["So...", "Então..."]},
     "154": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["Understood. Say no more.", "Entendido. Não diga mais nada."]},
     "155": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["Do your thing, 【kuroname】.", "Faça o que quiser, 【kuroname】."]},

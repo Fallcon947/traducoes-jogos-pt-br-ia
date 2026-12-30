@@ -4409,7 +4409,7 @@
     "91": {"_quem": "", "_tipo": "301", "Params[2]": ["After blasting through the last wave of Hetero-Creatures blocking the way, a vast underground chamber unfolds before Wanshi's eyes—the Red Tide churns at the edge of the cage, ready to swallow both the prison and prisoner in the next instant.", "Depois de explodir a última onda de Heterocriaturas bloqueando o caminho, uma vasta câmara subterrânea se desdobra diante dos olhos de Wanshi - a Maré Vermelha gira na beira da gaiola, pronto para engolir tanto a prisão quanto o prisioneiro no próximo instante."]},
     "92": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["Such a \"soul\" should not be bound within this dark \"cage\".", "Tal \"alma\" não deve ser presa dentro desta \"caja\" escura."]},
     "95": {"_quem": "", "_tipo": "301", "Params[2]": ["Wanshi leaps down into the cage, just like how he, as a military doctor, jumped from the ruins with repair components in his arms years ago.", "Wanshi salta para dentro da jaula, assim como ele, como médico militar, pulou das ruínas com componentes de reparo em seus braços anos atrás."]},
-    "96": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["—Shorthalt!", "—Curto!"]}
+    "96": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["—Shorthalt!", "—Shorthalt!"]}
   },
   "assets/temp/bytes/client/movie/movies/moviezx04722ea.tab.bytes": {
     "_nome": "Mint",
@@ -4941,7 +4941,7 @@
     "23": {"_quem": "Shorthalt", "_tipo": "301", "Params[1]": ["Shorthalt", "Shorthalt"], "Params[2]": ["Besides, it's just some simple cleanup work. You could use the exercise.", "Além disso, é só um simples trabalho de limpeza. Você poderia usar o exercício."]},
     "24": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["\"Simple cleanup\"...? You mean like last time when you put two wounded Constructs who were exes together, and I had to play mediator for an hour?", "\"Limpeza simples\"? Como da última vez quando colocou dois feridos Constructos que eram exs juntos, e eu tive que bancar mediador por uma hora?"]},
     "25": {"_quem": "Shorthalt", "_tipo": "301", "Params[1]": ["Shorthalt", "Shorthalt"], "Params[2]": ["Isn't that easier than fighting? But now that you mention those weirdos—I heard they actually teamed up to file a complaint against you? Seriously?", "Não é mais fácil do que lutar? Mas agora que mencionou aqueles esquisitos... Ouvi dizer que eles se uniram para apresentar uma queixa contra você? Sério?"]},
-    "26": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["...Shorthalt.", "...curto."]},
+    "26": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["...Shorthalt.", "...Shorthalt."]},
     "27": {"_quem": "Shorthalt", "_tipo": "301", "Params[1]": ["Shorthalt", "Shorthalt"], "Params[2]": ["Yeah, yeah, I get it. I'll be more careful from now on.", "Sim, sim, eu entendo. Serei mais cuidadoso a partir de agora."]},
     "28": {"_quem": "Shorthalt", "_tipo": "301", "Params[1]": ["Shorthalt", "Shorthalt"], "Params[2]": ["This is the last time, I promise. I left some unfinished business at the previous location, but I've gone too far to turn back now. You'll have to help me clean it up.", "Esta é a última vez, eu prometo. Deixei alguns assuntos inacabados no local anterior, mas fui longe demais para voltar atrás agora. Você vai ter que me ajudar a limpar."]},
     "29": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["...Fine. I'm a scout. Next time, I'll insist on taking point.", "- Bem. Sou um olheiro. Da próxima vez, insistirei em assumir o comando."]},
@@ -4961,7 +4961,7 @@
     "58": {"_quem": "", "_tipo": "301", "Params[2]": ["The mint candy detonates in Wanshi's hand, causing a mild \"explosion\" that sends him stumbling to the ground. Electricity crawls up his mechanical arm, temporarily paralyzing the entire limb.", "O doce de menta detona na mão de Wanshi, causando uma leve \"explosão\" que o faz tropeçar no chão. A eletricidade sobe pelo braço mecânico, temporariamente paralisando o membro inteiro."]},
     "62": {"_quem": "Shorthalt", "_tipo": "301", "Params[1]": ["Shorthalt", "Shorthalt"], "Params[2]": ["You actually fell for that?", "Você realmente caiu nessa?"]},
     "66": {"_quem": "", "_tipo": "301", "Params[2]": ["Shorthalt approaches from behind and helps Wanshi up from the ground.", "Shorthalt se aproxima por trás e ajuda Wanshi acima do solo."]},
-    "67": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["...Shorthalt!", "...Curto!"]},
+    "67": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["...Shorthalt!", "...Shorthalt!"]},
     "68": {"_quem": "Shorthalt", "_tipo": "301", "Params[1]": ["Shorthalt", "Shorthalt"], "Params[2]": ["You're being way too careless. What if it had been a trap left by the enemy?", "Está sendo muito descuidado. E se fosse uma armadilha deixada pelo inimigo?"]},
     "69": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["How could the Corrupted set up this kind of trap? Besides, I only picked it up because it belonged to you—", "Como os Corrompidos podem armar uma armadilha dessas? Além disso, só peguei porque pertencia a você..."]},
     "71": {"_quem": "", "_tipo": "301", "Params[2]": ["A lilting melody echoes from the \"mint candy\".", "Uma melodia ressequindo ecoa do \"doce de menta\"."]},
