@@ -20,7 +20,7 @@ Só lê a pasta do jogo; nunca grava nela.
 import collections, hashlib, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import textos as T
-from aplicar import original, hashes_nossos, PREF, NUCLEOS
+from aplicar import original, hashes_nossos, sha1_do_indice, PREF, NUCLEOS
 
 
 def _ler_bundle(args):
@@ -80,12 +80,28 @@ def _prefabs_no_bundle(args):
     return rel, [n for n in nomes if n.encode('utf-8') in dados]
 
 
-def realocar_prefabs(jogo, existente, arq_de, prefabs):
+def copias_antigas(jogo, bundles, nossos):
+    """Bundles de document/ cujo original não é o do índice do jogo e que têm cópia em resource/: sobras (ex.:
+    repostas do backup ao restaurar) que o jogo não usa. Valem como removidos."""
+    idx = sha1_do_indice(jogo); r = set()
+    for b in bundles:
+        if (b.startswith('document/') and idx.get(b) and os.path.exists(os.path.join(jogo, PREF + b))
+                and os.path.exists(os.path.join(jogo, PREF + b.replace('document/', 'resource/', 1)))):
+            try:
+                raw = original(jogo, PREF + b, nossos)
+            except (FileNotFoundError, RuntimeError):
+                continue
+            if hashlib.sha1(raw).hexdigest() != idx[b]:
+                r.add(b)
+    return r
+
+
+def realocar_prefabs(jogo, existente, arq_de, prefabs, antigas=frozenset()):
     """Prefabs cujo bundle saiu do jogo: acha pelo nome do prefab (_nome) o bundle que o tem agora e move a
     chave para ele (o PT segue; o path_id que mudou é resolvido pelo EN na mescla). Devolve [[de, para]]."""
     outra = lambda b: b.replace('document/', 'resource/', 1) if b.startswith('document/') else b.replace('resource/', 'document/', 1)
     faltam = {b: existente[T.PREFAB + b].get('_nome') for b in prefabs
-              if T.PREFAB + b in existente and not os.path.exists(os.path.join(jogo, PREF + b))}
+              if T.PREFAB + b in existente and (b in antigas or not os.path.exists(os.path.join(jogo, PREF + b)))}
     if not faltam:
         return []
     pastas = sorted({os.path.dirname(b) for b in faltam})
@@ -153,6 +169,13 @@ def main():
                 if not k.startswith('_'):
                     cols_ex[chave][k] = {c for c in lin if not c.startswith('_')}
 
+    prefabs = {chave[len(T.PREFAB):]: set(k for k in cont if not k.startswith('_'))
+               for chave, cont in existente.items() if chave.startswith(T.PREFAB)}
+    antigas = copias_antigas(jogo, set(prefabs) | set(alvos.get('prefabs', [])) | {b for bs in ind['tabelas'].values() for b in bs},
+                             nossos)
+    if antigas:
+        print('cópias antigas em document/ ignoradas (o jogo usa as de resource/):', len(antigas), flush=True)
+
     # containers a ler: os que têm textos, cenas, interface e alvos
     quer = set(c for c in existente if not c.startswith(T.PREFAB))
     quer |= {c for c in onde if T.eh_cena(c) or c in T.TABELAS_UI or c in alvos['tabelas']}
@@ -160,16 +183,16 @@ def main():
     for c in quer:
         b = onde.get(c) if (onde.get(c) or '').startswith('document/') else None
         velho = (ind['tabelas'].get(c) or [None])[0]
-        if velho and not os.path.exists(os.path.join(jogo, PREF + velho)):
+        if velho and (velho in antigas or not os.path.exists(os.path.join(jogo, PREF + velho))):
             velho = None            # o jogo removeu o bundle do índice: vale onde a extração achou a tabela
         b = b or velho or onde.get(c)
         if b:
             por_bundle[b].add(c)
-    prefabs = {chave[len(T.PREFAB):]: set(k for k in cont if not k.startswith('_'))
-               for chave, cont in existente.items() if chave.startswith(T.PREFAB)}
     for b in alvos.get('prefabs', []):
-        prefabs.setdefault(b, set())
-    realocados = realocar_prefabs(jogo, existente, arq_de, prefabs)
+        if b not in antigas and (os.path.exists(os.path.join(jogo, PREF + b)) or not os.path.exists(
+                os.path.join(jogo, PREF + b.replace('document/', 'resource/', 1)))):
+            prefabs.setdefault(b, set())
+    realocados = realocar_prefabs(jogo, existente, arq_de, prefabs, antigas)
     if realocados:
         print('prefabs realocados para o bundle novo:', len(realocados), flush=True)
     bundles = sorted(set(por_bundle) | set(prefabs))

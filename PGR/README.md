@@ -1,7 +1,7 @@
-# PGR PT-BR v1.9.2 — tradução de Punishing: Gray Raven
+# PGR PT-BR v2.0 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 100,0% dos textos do jogo traduzidos** (905.083 de 905.083). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 100,0% dos textos do jogo traduzidos** (904.791 de 904.791). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
 Feita para a versão 7.0.0 do jogo (Steam global). A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**. O botão **Atualizações**, na tela inicial, consulta versões novas no GitHub.
@@ -25,6 +25,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v2.0):** todos os textos do jogo em português, e compatível com o patch de recursos de 30/12/2026 (a versão continua 7.0.0). Entram cerca de 105 mil textos que ainda apareciam em inglês, a maior parte em modos de jogo, missões, habilidades e guias dos personagens, além dos textos novos do patch. A história principal foi revisada por contexto até o capítulo 34, com as histórias ocultas 13 a 16: falas trocadas ou sem sentido, gênero de quem fala e nomes que mudavam de uma cena para outra. O glossário foi aplicado em todo o jogo, a linguagem neutra ("todes", "sozinhx") saiu das falas, e datas, horas e números seguem o padrão brasileiro. Telas e tabelas que o jogo passou a ler de outra pasta voltam a aparecer traduzidas. Basta aplicar por cima.
 - **Dezembro de 2026 (v1.9.2):** compatível com o patch de recursos do jogo de 20/12/2026 (a versão continua 7.0.0). Com a v1.9.1 aplicada, esse patch fazia o jogo parar na tela inicial: ele troca a lista que confere os arquivos de combate, e a tradução deles era recusada. Se o jogo travou, use **Restaurar original**, abra o jogo uma vez para concluir a atualização e depois aplique a v1.9.2. Também entram os 2 textos novos do patch.
 - **Dezembro de 2026 (v1.9.1):** cerca de 2.500 textos a mais traduzidos (contribuição da comunidade): telas e regras de vários modos e eventos menores (corrida, xadrez, Pokémon, tocador de músicas, sinal de rádio, lojas e recompensas, login e calendário de eventos), mais missões e trajes. O nome Phylotree volta a ficar em inglês em todo o jogo (algumas telas e resumos mostravam "Filoárvore"). Basta aplicar por cima.
 - **Dezembro de 2026 (v1.9):** toda a história traduzida. Entram as 45 cenas no formato novo da 7.0.0 (cerca de 11 mil falas): o capítulo 45 da história principal, "Let There Be Tomorrow", o evento The Sword Within e as cenas da história da Chaos e da Marcy com a Lucia. A personagem Chaos, que aparecia como "Caos" nos capítulos 24 a 44, no Arquivo e nas fases, agora tem o nome original. Basta aplicar por cima.

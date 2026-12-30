@@ -20,7 +20,7 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-30 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**100,0% traduzido**: 905.083 de 905.083 textos (0 pendentes). Arquivos: 1310 de 1310 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
+**100,0% traduzido**: 904.791 de 904.791 textos (0 pendentes). Arquivos: 1310 de 1310 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
@@ -47,7 +47,7 @@ Atualizado em 2026-12-30 por `python extrator/lotes.py estado`. O que falta, arq
 | historia/Sem capitulo | 100,0% | 5.594 / 5.594 | 0 | 8 / 0 / 0 | 0 |
 | historia/resumos.json | 100,0% | 6.549 / 6.549 | 0 | 1 / 0 / 0 | 0 |
 | interface | 100,0% | 14.681 / 14.681 | 0 | 7 / 0 / 0 | 0 |
-| interface/telas | 100,0% | 46.134 / 46.134 | 0 | 803 / 0 / 0 | 0 |
+| interface/telas | 100,0% | 45.842 / 45.842 | 0 | 803 / 0 / 0 | 0 |
 | itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
 | missoes | 100,0% | 103.121 / 103.121 | 0 | 8 / 0 / 0 | 0 |
 | modos | 100,0% | 88.903 / 88.903 | 0 | 76 / 0 / 0 | 0 |
@@ -83,7 +83,7 @@ O PGR recebe atualizações de recursos sem mudar a versão e, às vezes, versõ
 3. Traduzir o que ficou pendente (`lotes.py resumo`). Costuma ser **[pouco]**; um evento grande novo pode chegar a **[médio]**.
 4. Publicar (etapa 3).
 
-Última vez: patch de recursos de 20/12/2026 (v1.9.2).
+Última vez: patch de recursos de 30/12/2026 (v2.0).
 
 ## 2. QA contínuo — [mínimo] por etapa
 
@@ -106,7 +106,7 @@ O QA dos PT novos ou alterados também roda na verificação automática de cada
 - `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: v1.9.2 (20/12/2026, jogo 7.0.0), com 88,6% dos textos. A próxima será a primeira com 100%.
+Última vez: v2.0 (30/12/2026, jogo 7.0.0), a primeira com 100% dos textos.
 
 ---
 

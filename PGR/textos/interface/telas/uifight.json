@@ -1,10 +1,4 @@
 {
-  "prefab:document/matrix/5d3345aa8f56bad7.uab": {
-    "_nome": "assets/product/ui/prefab/uifight/uifighthackergamev449.prefab",
-    "-5323483192336832976": {"m_Text": ["Reset", "Redefinir"]},
-    "-288997784788796679": {"m_Text": ["Reset", "Redefinir"]},
-    "1294565871030052253": {"m_Text": ["Reset", "Redefinir"]}
-  },
   "prefab:resource/matrix/01153edf87c21a4e.uab": {
     "_nome": "assets/product/ui/prefab/uifight/uifightscoretower33.prefab",
     "-3870359821211296053": {"m_Text": ["Objectives:", "Objetivos:"]},
