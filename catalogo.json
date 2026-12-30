@@ -4,6 +4,23 @@
   "jogos": {
     "pgr": [
       {
+        "traducao": "2.0",
+        "jogo": "7.0.0",
+        "atualizado_em": "2026-12-30",
+        "conteudo": "Todos os textos do jogo: história (inclusive as cenas no formato novo da 7.0.0), eventos, afinidade, interface, missões, modos, tutoriais, Arquivo, habilidades, combate e itens. Legendas dos vídeos que têm texto. História principal e ocultas revisadas por contexto até o capítulo 34.",
+        "tag": "pgr-v2.0",
+        "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/pgr-v2.0/PGR-v2.0.zip",
+        "tamanho": 576492357,
+        "sha256": "b86420a2fabda19046f5ae503367fcb5cd37a62ea6718180b5c34ac11851924d",
+        "manifest_sha256": "3ffddbfde753e731c8915e75430fd739b8b525aaa4d20327bbda43c33322d400",
+        "indices": {
+          "PGR_Data/StreamingAssets/document/matrix/index": "34473e11ba4c3ba8157ebc2bf55c28182894fbda212e519b2228126e4ca9c1f6",
+          "PGR_Data/StreamingAssets/document/launch/index": "852a8a8c26ca50b2d6c32a044de2124a5dc257a309a19020c0a797c2261161af",
+          "PGR_Data/StreamingAssets/resource/matrix/InPkgIndex": "19445c995fe501cb2dbb45e6a8086cf47a5e5e91abb1df850fdccb2d135b9287",
+          "PGR_Data/StreamingAssets/resource/launch/index": "e57dd37c0fff41ccfd9e1e30760d2c1eccc2855a86cc3027784d4696abe04da1"
+        }
+      },
+      {
         "traducao": "1.9.2",
         "jogo": "7.0.0",
         "atualizado_em": "2026-12-20",
@@ -295,6 +312,18 @@
     ],
     "czn": [
       {
+        "traducao": "1.0",
+        "jogo": "build 234",
+        "atualizado_em": "2026-12-30",
+        "conteudo": "Todos os textos do jogo: interface, cenas, todas as histórias, cartas, itens, relíquias, personagens, encontros e demais tabelas. Parte 1 da história principal revisada por contexto.",
+        "tag": "czn-v1.0",
+        "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/czn-v1.0/ChaosZeroNightmare-v1.0.zip",
+        "tamanho": 30487274,
+        "sha256": "d539d3695b1ddd565697948a80fb7741c26a94ec615a668dd52309862dcb2784",
+        "manifest_sha256": "b050f5192d9bf4875acf1a11d97e289eef58049c44a4f6b3315f8dd58fcd1999",
+        "indices": {}
+      },
+      {
         "traducao": "0.10",
         "jogo": "build 210",
         "atualizado_em": "2026-12-18",
@@ -428,7 +457,7 @@
       }
     ]
   },
-  "gerado_em": "2026-12-20T10:40:35",
+  "gerado_em": "2026-12-30T10:27:57",
   "launcher": {
     "versao": "1.8",
     "tag": "v1.8",
