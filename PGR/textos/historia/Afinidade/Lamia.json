@@ -1,7 +1,7 @@
 {
   "assets/temp/bytes/client/movie/movies/moviehg14001ba.tab.bytes": {
     "_nome": "Lamia: Lost Lullaby I",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["4:00 PM, Refugee Camp", "4: 00 PM, Campo de refugiados"]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["4:00 PM, Refugee Camp", "4:00 PM, Campo de refugiados"]},
     "6": {"_quem": "Kind Old Man", "_tipo": "301", "Params[1]": ["Kind Old Man", "Bom Velho"], "Params[2]": ["What's your name again, little one?", "Qual é mesmo o seu nome, pequenino?"]},
     "7": {"_quem": "Elene", "_tipo": "301", "Params[1]": ["Elene", "Elene"], "Params[2]": ["My name is Elene, Sir.", "Meu nome é Elene, senhor."]},
     "8": {"_quem": "Kind Old Man", "_tipo": "301", "Params[1]": ["Kind Old Man", "Bom Velho"], "Params[2]": ["Oh, right, I knew it started with an E.", "Certo, eu sabia que começou com um E."]},
@@ -105,7 +105,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg14002ba.tab.bytes": {
     "_nome": "Lamia: Lost Lullaby II",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:00 PM, Refugee Camp", "3: 00 PM, Campo de refugiados"]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:00 PM, Refugee Camp", "3:00 PM, Campo de refugiados"]},
     "5": {"_quem": "Kind Old Man", "_tipo": "301", "Params[1]": ["Kind Old Man", "Bom Velho"], "Params[2]": ["What's your name again?", "Qual é mesmo o seu nome?"]},
     "6": {"_tipo": "302", "Params[1]": ["My name is...", "Meu nome é..."]},
     "7": {"_quem": "Kind Old Man", "_tipo": "301", "Params[1]": ["Kind Old Man", "Bom Velho"], "Params[2]": ["Wait, you're Elene, right?", "Espere, você é a Elene, certo?"]},

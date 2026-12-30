@@ -644,7 +644,7 @@
     "256": {"_quem": "", "_tipo": "301", "Params[2]": ["In the exam room, over a dozen dogs lay receiving emergency treatment, while several veterinarians worked to save them.", "Na sala de exames, mais de uma dúzia de cães estavam recebendo tratamento de emergência, enquanto vários veterinários trabalhavam para salvá-los."]},
     "257": {"_quem": "", "_tipo": "301", "Params[2]": ["You persuaded them to join you in reporting Kaiji's misconduct. Seeing the dogs collapsed because of his greed and vanity, the veterinarians agreed immediately.", "Você os convenceu a se juntarem a você para relatar a má conduta de Kaiji. Vendo os cães desmaiarem por causa de sua ganância e vaidade, os veterinários concordaram imediatamente."]},
     "263": {"_quem": "Kaiji", "_tipo": "301", "Params[2]": ["No, no... I put in sponsorship money—at least let my dog win the title—", "Não, não... Eu coloquei dinheiro para patrocínio, pelo menos deixar meu cachorro ganhar o título."]},
-    "268": {"_tipo": "107", "Params[0]": ["Temporary Dorm", "Dormitório Temporário"], "Params[1]": ["4:00 PM", "4: 00 PM"]},
+    "268": {"_tipo": "107", "Params[0]": ["Temporary Dorm", "Dormitório Temporário"], "Params[1]": ["4:00 PM", "4:00 PM"]},
     "269": {"_quem": "", "_tipo": "301", "Params[2]": ["4 PM, temporary dormitory", "4 PM, dormitório temporário"]},
     "272": {"_tipo": "302", "Params[1]": ["Discord...", "Discord..."]},
     "276": {"_quem": "Discord", "_tipo": "301", "Params[1]": ["Discord", "Discord"], "Params[2]": ["Here... and here... hmm...", "Aqui... E aqui... Hmm..."]},

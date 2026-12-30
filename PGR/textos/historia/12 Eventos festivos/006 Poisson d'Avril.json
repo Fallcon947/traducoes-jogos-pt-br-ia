@@ -46,7 +46,7 @@
     "50": {"_quem": "Female Voice", "_tipo": "301", "Params[1]": ["Female Voice", "Voz Feminina"], "Params[2]": ["It's April Fool's! My favorite.", "É de abril Tolo! Meu favorito."]},
     "51": {"_quem": "Female Voice", "_tipo": "301", "Params[1]": ["Female Voice", "Voz Feminina"], "Params[2]": ["I do want to give you an April Fool's that you won't forget, but just to make things clear—this isn't a joke.", "Quero dar-lhe um \"April Fool\" que não vai esquecer, mas só para deixar as coisas claras, isso não é uma piada."]},
     "52": {"_quem": "Female Voice", "_tipo": "301", "Params[1]": ["Female Voice", "Voz Feminina"], "Params[2]": ["Well then, before the game starts, here's a timely greeting for you.", "Bem, então, antes do jogo começar, aqui está uma saudação oportuna para você."]},
-    "53": {"_quem": "Female Voice", "_tipo": "301", "Params[1]": ["Female Voice", "Voz Feminina"], "Params[2]": ["Happy April Fool's Day, Gray Raven Commandant.", "Feliz Dia dos Tolos de Abril, Comandante da Gray Raven."]}
+    "53": {"_quem": "Female Voice", "_tipo": "301", "Params[1]": ["Female Voice", "Voz Feminina"], "Params[2]": ["Happy April Fool's Day, Gray Raven Commandant.", "Feliz Dia da Mentira, Comandante da Gray Raven."]}
   },
   "assets/temp/bytes/client/movie/movies/moviery00102ba.tab.bytes": {
     "_nome": "Little Red Cap",
@@ -126,7 +126,7 @@
     "30": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["I'm assisting ■■■■■ in a temporary clean-up mission.", "Estou ajudando ■■■■■ em uma missão de limpeza temporária."]},
     "31": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Commandant, care to explain what's going on?", "Comandante, quer explicar o que está acontecendo?"]},
     "32": {"_tipo": "302", "Params[1]": ["(Explain)", "(Explicar)"]},
-    "33": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["So you were kidnapped and put into a connection chamber, because of April Fool's Day... And you have problems identifying us.", "Então você foi sequestrada e colocada em uma câmara de conexão, por causa do Dia dos Tolos de Abril... E você tem problemas em nos identificar."]},
+    "33": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["So you were kidnapped and put into a connection chamber, because of April Fool's Day... And you have problems identifying us.", "Então você foi sequestrada e colocada em uma câmara de conexão, por causa do Dia da Mentira... E você tem problemas em nos identificar."]},
     "34": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["But from what you said, the recognition discrepancy didn't happen to Lucia.", "Mas pelo que você disse, a discrepância de reconhecimento não aconteceu com Lucia."]},
     "35": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Perhaps that connection chamber wasn't fully activated just then... Or maybe there was another reason. Anyway, could you describe what we look like to you?", "Talvez a câmara de conexão não tenha sido ativada... Ou talvez houvesse outra razão. De qualquer forma, poderia descrever como nos parecemos para você?"]},
     "36": {"_tipo": "302", "Params[1]": ["You're Ayla and Watanabe.", "Você é Ayla e Watanabe."]},
@@ -285,7 +285,7 @@
     "32": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["You...!", "Você...!"]},
     "35": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["So, are you going to join the fight now?", "Então, você vai se juntar à luta agora?"]},
     "37": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Wait a sec... How can you possibly move?", "Espere um segundo... Como você pode se mover?"]},
-    "39": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Because I cut off the control devices to the connection chamber, the ones you planted nearby before I entered the mansion. No need to thank me for my return gift... Happy April Fool's Day, Vera.", "Porque cortei os dispositivos de controle da câmara de conexão, os que você plantou perto antes de eu entrar na mansão. Não precisa me agradecer pelo meu presente de volta... Feliz Dia dos Tolos de Abril, Vera."]},
+    "39": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Because I cut off the control devices to the connection chamber, the ones you planted nearby before I entered the mansion. No need to thank me for my return gift... Happy April Fool's Day, Vera.", "Porque cortei os dispositivos de controle da câmara de conexão, os que você plantou perto antes de eu entrar na mansão. Não precisa me agradecer pelo meu presente de volta... Feliz Dia da Mentira, Vera."]},
     "41": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Tch...", "Tc..."]},
     "43": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Bloody Cerberus! You're not going to walk away easily!", "Maldito Cerberus! Você não vai sair fácil!"]},
     "45": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Even if Cerberus has privileges, you can't do whatever you want... You will face punishment.", "Mesmo que Cerberus tenha privilégios, não pode fazer o que quiser... Você vai enfrentar o castigo."]},
@@ -325,7 +325,7 @@
     "51": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["It's great when everyone comes together, Commandant. I hope we can spend every year, every month, and every holiday like this.", "É ótimo quando todos se juntam, Comandante. Espero que possamos passar todos os anos, todos os meses, e todas as férias como esta."]},
     "52": {"_tipo": "302", "Params[1]": ["I'm sure we will.", "Tenho certeza que sim."]},
     "55": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["...Yeah.", "...Sim."]},
-    "62": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Happy April Fool's Day, Asimov.", "Feliz Dia dos Tolos de Abril, Asimov."]},
+    "62": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Happy April Fool's Day, Asimov.", "Feliz Dia da Mentira, Asimov."]},
     "63": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["Stop digressing. You took the connection chamber out, didn't you? And you let those outside the project know about it.", "Pare de divagar. Você tirou a câmara de conexão, não foi? E você deixou aqueles fora do projeto saberem sobre isso."]},
     "64": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Does it really matter? I've got the discovery of the century on my hands though. The Gray Raven Commandant can use the remote connection technique almost perfectly.", "Isso realmente importa? Mas tenho a descoberta do século em minhas mãos. O Comandante da Gray Raven pode usar a técnica de conexão remota quase perfeitamente."]},
     "65": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["But you knew that long ago, didn't you?", "Mas você sabia disso há muito tempo, não sabia?"]},

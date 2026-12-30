@@ -208,7 +208,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg15102ba.tab.bytes": {
     "_nome": "Camu: Crocotta II",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:15 p.m. Combat Drill Training Lobby, Command Central Building", "3: 15 P.m. Treino de Perfuração de Combate Lobby, Comando Central"]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:15 p.m. Combat Drill Training Lobby, Command Central Building", "3:15 p.m. Saguão de Treinamento de Combate, Edifício do Comando Central"]},
     "5": {"_quem": "", "_tipo": "301", "Params[2]": ["Due to it being a holiday, the Combat Drill Training Lobby is emptier than usual.", "Devido a ser feriado, o Lobby de Treinamento de Perfuração de Combate é mais vazio que o normal."]},
     "7": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["Whew... Commandant!", "Ufa... Comandante!"]},
     "8": {"_quem": "Kamui", "_tipo": "301", "Params[2]": ["I made the adjustments according to your request. Come check it out!", "Fiz os ajustes de acordo com seu pedido. Venha ver!"]},
@@ -505,7 +505,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg15104ba.tab.bytes": {
     "_nome": "Camu: Crocotta IV",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:35 p.m., Command Central Office, Council Building", "3: 35 P.m., Comando Central, Edifício do Conselho"]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:35 p.m., Command Central Office, Council Building", "3:35 p.m., Comando Central, Edifício do Conselho"]},
     "4": {"_tipo": "302", "Params[1]": ["(Knock on door)", "(Batendo na porta)"]},
     "5": {"_quem": "??", "_tipo": "301", "Params[2]": ["Come in.", "Entre."]},
     "7": {"_quem": "", "_tipo": "301", "Params[2]": ["You enter the office to see Hassen flipping through files at his desk.", "Você entra no escritório para ver Hassen passando por arquivos na mesa dele."]},
@@ -739,7 +739,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg15106ba.tab.bytes": {
     "_nome": "Camu: Crocotta VI",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:00 p.m. Outside the Training Room, Command Central", "3: 00 P.m. Fora da sala de treinamento, Comando Central"]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:00 p.m. Outside the Training Room, Command Central", "3:00 p.m. Fora da sala de treinamento, Comando Central"]},
     "4": {"_quem": "", "_tipo": "301", "Params[2]": ["It is one of those rare days when Camu arrives at training on time. Babylonia is as sunny as usual, the artificial weather system making sure that the humidity and UV levels are perfect.", "É um daqueles raros dias em que Camu chega no treinamento a tempo. Babylonia é tão ensolarado como de costume, o sistema de clima artificial certificando-se de que a umidade e os níveis UV são perfeitos."]},
     "5": {"_quem": "", "_tipo": "301", "Params[2]": ["It gives Camu a sense of comfort.", "Dá Camu uma sensação de conforto."]},
     "6": {"_quem": "", "_tipo": "301", "Params[2]": ["He is heading towards the battle training room at the end of the corridor. The training has yet to begin, but he is already wondering what snacks he should get after it ends.", "Ele está indo para a sala de treinamento no final do corredor. O treinamento ainda não começou, mas ele já está se perguntando que lanches ele deve comer depois que terminar."]},

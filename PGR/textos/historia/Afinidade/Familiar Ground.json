@@ -185,7 +185,7 @@
     "539": {"_quem": "", "_tipo": "301", "Params[2]": ["You flank from the side and fire in rapid bursts, trying to cut off her escape.", "Você flanqueia pela lateral e dispara em rajadas rápidas, tentando cortar a fuga dela."]},
     "540": {"_quem": "", "_tipo": "301", "Params[2]": ["All three reach the rift's edge at nearly the same time.", "Todos os três alcançam a borda da fenda ao mesmo tempo."]},
     "542": {"_quem": "Shadow", "_tipo": "301", "Params[1]": ["Shadow", "Sombra"], "Params[2]": ["Hah!", "Rá!"]},
-    "544": {"_quem": "", "_tipo": "301", "Params[2]": ["Shadow's aura erupts. She spins around and blocks both Alpha's slash and your shots.", "A aura da Sombra está em erupção. Ela gira e bloqueia os Alpha e as suas fotos."]},
+    "544": {"_quem": "", "_tipo": "301", "Params[2]": ["Shadow's aura erupts. She spins around and blocks both Alpha's slash and your shots.", "A aura da Sombra está em erupção. Ela gira e bloqueia o corte de Alpha e os seus disparos."]},
     "547": {"_quem": "", "_tipo": "301", "Params[2]": ["Clang!", "Clang!"]},
     "548": {"_quem": "", "_tipo": "301", "Params[2]": ["Alpha's strike gets knocked aside with a sharp ring. Shadow rolls her blade through the motion. Your bullets skim the spine with a metallic ping.", "A greve de Alpha é derrubada com um anel afiado. Sombra rola a lâmina através do movimento. Suas balas tiram a espinha com um sinal metálico."]},
     "549": {"_quem": "Shadow", "_tipo": "301", "Params[1]": ["Shadow", "Sombra"], "Params[2]": ["Keep that body safe for me. I'll come back for it.", "Mantenha esse corpo seguro para mim. Eu voltarei para buscá-lo."]},

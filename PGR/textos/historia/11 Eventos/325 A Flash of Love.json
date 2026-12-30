@@ -433,7 +433,7 @@
   "assets/temp/bytes/client/movie/movies/moviehd05106ba.tab.bytes": {
     "_nome": "A Flash of Love",
     "3": {"_tipo": "107", "Params[0]": ["Kuroro Coffee", "Café Kuroro"], "Params[1]": ["Babylonia", "Babylonia"]},
-    "4": {"_tipo": "309", "Params[1]": ["Babylonia, Kuroro Coffee, 10:00", "Babylonia, Kuroro Café, 10: 00"]},
+    "4": {"_tipo": "309", "Params[1]": ["Babylonia, Kuroro Coffee, 10:00", "Babylonia, Kuroro Café, 10:00"]},
     "6": {"_quem": "", "_tipo": "301", "Params[2]": ["Festivals always bring a special atmosphere, and even the combat-ready Babylonia is no exception. Lush, vibrant roses, pink ribbons visible everywhere, and fast-selling liquor-filled chocolates all come together to form the Valentine's Day theme.", "Festivais sempre trazem uma atmosfera especial, e até mesmo o combate-pronto Babylonia não é exceção. Rosas vibrantes, fitas cor-de-rosa visíveis em todos os lugares, e chocolates cheios de bebida, que se juntam para formar o tema do Dia dos Namorados."]},
     "7": {"_quem": "", "_tipo": "301", "Params[2]": ["A long line has already formed outside the coffee shop...", "Uma longa fila já se formou fora da cafeteria..."]},
     "9": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["Commandant, have you decided what you'd like to drink?", "Comandante, já decidiu o que gostaria de beber?"]},

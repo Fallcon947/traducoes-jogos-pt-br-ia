@@ -896,7 +896,7 @@
     "16": {"_tipo": "302", "Params[1]": ["Sure.", "Claro."]},
     "17": {"_quem": "", "_tipo": "301", "Params[2]": ["He walks toward you, standing closer than usual.", "Ele caminha em sua direção, mais perto do que o normal."]},
     "18": {"_quem": "", "_tipo": "301", "Params[2]": ["The two of you cast long shadows under the clear moonlight, and you are reminded of the night you followed Noan's shadow into the forest.", "Vocês dois lançam sombras longas sob o claro luar, e são lembrados da noite em que seguiram a sombra de Noan até a floresta."]},
-    "19": {"_tipo": "302", "Params[1]": ["You've been on Babylonia for quite a while now.", "Você está no Babylonia há um bom tempo."]},
+    "19": {"_tipo": "302", "Params[1]": ["You've been on Babylonia for quite a while now.", "Você está em Babylonia há um bom tempo."]},
     "21": {"_quem": "Noan", "_tipo": "301", "Params[2]": ["Yeah. It feels like not that long ago when I came back with you.", "Sim. Parece que não faz muito tempo quando voltei com você."]},
     "23": {"_tipo": "302", "Params[1]": ["I was worried that you wouldn't be able to fit in at first.", "Estava preocupado que não se encaixasse no início."]},
     "24": {"_quem": "", "_tipo": "301", "Params[2]": ["He looks back at you with a smile as if asking why you would think that.", "Ele olha para você com um sorriso como se perguntasse por que você pensaria isso."]},

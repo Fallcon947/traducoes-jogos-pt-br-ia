@@ -2,7 +2,7 @@
   "assets/temp/bytes/client/activity/activity.tab.bytes": {
     "998": {"Name": ["Invite Friend", "Convidar amigo"], "ActivityTitle": ["Invite Friend", "Convidar amigo"], "ActivityDes": ["You can share your invite code to Lv.≥40 commandants. If they use your code, you will have invited them successfully.", "Você pode compartilhar seu código de convite com comandantes de Nv.≥40. Se eles usarem seu código, você terá conseguido convidá-los."]},
     "999": {"Name": ["Invite Code", "Código de convite"], "ActivityTitle": ["Invite Code", "Código de convite"], "ActivityDes": ["Welcome back to Gray Raven HQ. You can input the invite code of other commandants to receive corresponding rewards.", "Que bom ter você de volta ao QG da Gray Raven. Você pode inserir o código de convite de outros comandantes para receber as recompensas correspondentes."]},
-    "970": {"Name": ["Return Support", "Suporte para devolução"], "ActivityTitle": ["Return Support", "Suporte para devolução"], "ActivityDes": ["During the event, Commandants in the \"Return\" state can complete the missions and get the rewards (the event ends when the Return state expires).", "Durante o evento, os Comandantes no estado \"Retorno\" podem completar as missões e receber as recompensas (o evento termina quando o estado de Retorno expira)."]},
+    "970": {"Name": ["Return Support", "Apoio ao Retorno"], "ActivityTitle": ["Return Support", "Apoio ao Retorno"], "ActivityDes": ["During the event, Commandants in the \"Return\" state can complete the missions and get the rewards (the event ends when the Return state expires).", "Durante o evento, os Comandantes no estado \"Retorno\" podem completar as missões e receber as recompensas (o evento termina quando o estado de Retorno expira)."]},
     "960": {"Name": ["Phase Rewards", "Recompensas da Fase"], "ShowEndTime": ["Permanent", "Permanente"]},
     "961": {"Name": ["Meritorious Reward", "Recompensa Meritória"], "ShowEndTime": ["Permanent", "Permanente"]},
     "962": {"Name": ["Phase Mission", "Missão de Fase"], "ShowEndTime": ["Permanent", "Permanente"]},
@@ -33,7 +33,7 @@
   },
   "assets/temp/bytes/client/activity/activitygroup.tab.bytes": {
     "3": {"Name": ["Invite Event", "Convidar Evento"]},
-    "5": {"Name": ["Return Support", "Suporte para devolução"]},
+    "5": {"Name": ["Return Support", "Apoio ao Retorno"]},
     "16": {"Name": ["Survey", "Pesquisa"]},
     "152": {"Name": ["Thunderbolt Manual", "Manual do Thunderbolt"]},
     "153": {"Name": ["Insatiable Research", "Pesquisa Insaciável"]},

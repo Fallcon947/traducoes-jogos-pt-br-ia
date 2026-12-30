@@ -60,6 +60,7 @@ class Integridade(unittest.TestCase):
         self.assertEqual(I.verificar('the 14th time', 'pela 14th vez'), ['ordinal'])
         self.assertEqual(I.verificar('the 14th time', 'pela 14ª vez'), [])
         self.assertEqual(I.verificar('Economic data', 'Comunidade Económica'), ['europeu:económica'])
+        self.assertEqual(I.verificar('It equips no item', 'Ela não equipa um item'), [])   # verbo, igual nos dois países
         self.assertEqual(I.verificar('Economic data', 'Comunidade Econômica também'), [])
         self.assertEqual(I.verificar('At 10:00 AM', 'Às 10: 00 AM'), ['hora'])
         self.assertEqual(I.verificar('2-Set: 10 Resolve', 'Conjunto 2: 10 de Determinação'), [])

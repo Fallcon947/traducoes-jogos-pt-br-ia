@@ -1341,7 +1341,7 @@
     "168": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["... (Moans)", "... (Gemidos)"]},
     "169": {"_tipo": "302", "Params[1]": ["Liv...!", "Liv...!"]},
     "172": {"_quem": "Hippocrates", "_tipo": "301", "Params[1]": ["Hippocrates", "Hippocrates"], "Params[2]": ["She is waking up. How goes the simulated repair?", "Ela está acordando. Como vai o reparo simulado?"]},
-    "173": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["Looking good. But it is too dangerous to repair her Empyrea frame. I'm heading to the 2nd maintenance deck to change her frame.", "Parece bom. Mas é muito perigoso consertar o frame da Empyrea. Estou indo para o deck de manutenção 2nd para mudar o frame dela."]},
+    "173": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["Looking good. But it is too dangerous to repair her Empyrea frame. I'm heading to the 2nd maintenance deck to change her frame.", "Parece bom. Mas é muito perigoso consertar o frame da Empyrea. Estou indo para o 2º deck de manutenção para trocar o frame dela."]},
     "174": {"_quem": "Hippocrates", "_tipo": "301", "Params[1]": ["Hippocrates", "Hippocrates"], "Params[2]": ["Alright. We'll head there and get prepared. Bring Liv and meet us there when you are ready.", "Certo. Vamos lá e nos prepararemos. Traga Liv e nos encontre lá quando estiver pronto."]},
     "175": {"_tipo": "302", "Params[1]": ["Alright.", "Tudo bem."]},
     "178": {"_quem": "", "_tipo": "301", "Params[2]": ["The two hustle, taking the terminals and equipment with them before leaving the laboratory in a hurry.", "Os dois se apressam, levando os terminais e equipamentos com eles antes de sair do laboratório com pressa."]},

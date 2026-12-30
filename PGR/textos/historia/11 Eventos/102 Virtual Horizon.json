@@ -1,7 +1,7 @@
 {
   "assets/temp/bytes/client/movie/movies/moviezz00101ba.tab.bytes": {
     "_nome": "SP-01",
-    "4": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["It's 16:33. You're late by three minutes.", "São 16: 33. Você está atrasado por três minutos."]},
+    "4": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["It's 16:33. You're late by three minutes.", "São 16:33. Você está atrasado por três minutos."]},
     "5": {"_tipo": "302", "Params[1]": ["Sorry, Chief...", "Desculpe, Chefe..."]},
     "6": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["Hah... Maybe I should make an appointment the next time I want to see you, hmm?", "Hah... Talvez eu deva marcar uma consulta na próxima vez que quiser te ver."]},
     "7": {"_quem": "Nikola", "_tipo": "301", "Params[2]": ["Forget it. Let's make haste. Asimov, are the equipment ready?", "Esqueça. Vamos nos apressar. Asimov, o equipamento está pronto?"]},

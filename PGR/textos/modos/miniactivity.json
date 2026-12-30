@@ -5873,7 +5873,7 @@
     "3": {"Name": ["EXP Pod (L)", "Módulo EXP (L)"]},
     "4": {"Name": ["Skill Point", "Ponto de Habilidade"]},
     "5": {"Name": ["Support Overclock Bundle (S)", "Pacote de Overclock de Suporte (S)"]},
-    "6": {"Name": ["Support Skill Component", "Componente de Habilidade de Suporte"]},
+    "6": {"Name": ["Support Skill Component", "Componente de Habilidade de Apoio"]},
     "7": {"Name": ["Minor Overclock Alloy", "Liga de Overclock Menor"]},
     "8": {"Name": ["Weapon Overclock Core I", "Núcleo de Overclock de Arma I"]},
     "9": {"Name": ["Memory Overclock Circuit I", "Circuito de Overclock de Memória I"]}
@@ -8495,7 +8495,7 @@
     "1": {"Name": ["S-Rank Character Inver-Shard Pick", "Escolha de Inver-Shard de Personagem Rank S"]},
     "2": {"Name": ["S-Rank Booster Structural Part Pick", "Escolha de Peça Estrutural de Booster Rank S"]},
     "3": {"Name": ["A-Rank Booster Structural Part Pick", "Escolha de Peça Estrutural de Booster Rank A"]},
-    "4": {"Name": ["Support Skill Component", "Componente de Habilidade de Suporte"]},
+    "4": {"Name": ["Support Skill Component", "Componente de Habilidade de Apoio"]},
     "5": {"Name": ["EXP Pod (L)", "Módulo EXP (L)"]},
     "6": {"Name": ["Weapon Enhancer IV", "Aprimorador de Arma IV"]},
     "7": {"Name": ["Memory Enhancer IV", "Aprimorador de Memória IV"]},

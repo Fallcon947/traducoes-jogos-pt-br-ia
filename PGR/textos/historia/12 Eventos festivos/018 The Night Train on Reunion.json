@@ -278,7 +278,7 @@
   "assets/temp/bytes/client/movie/movies/moviehd01804ba.tab.bytes": {
     "_nome": "The Show Goes On",
     "3": {"_quem": "", "_tipo": "301", "Params[2]": ["Getting off the train, you now see that it doesn't seem to bother Conductor that humans, surprisingly, need to eat.", "Saindo do trem, você vê que não parece incomodar o condutor que os humanos, surpreendentemente, precisam comer."]},
-    "4": {"_quem": "", "_tipo": "301", "Params[2]": ["On the 6:00 am Administrative Avenue now watching the virtual public servants going about their day...", "Na 6: 00 Avenida Administrativa agora assistindo os servidores virtuais que estão a fazer o seu dia..."]},
+    "4": {"_quem": "", "_tipo": "301", "Params[2]": ["On the 6:00 am Administrative Avenue now watching the virtual public servants going about their day...", "Agora, às 6:00, na Avenida Administrativa, assistindo aos servidores públicos virtuais em sua rotina..."]},
     "8": {"_quem": "", "_tipo": "301", "Params[2]": ["You, Nikola, Allen, and Sica feel every bit as hungry as you usually do in the real world.", "Você, Nikola, Allen, e Sica sentem tanta fome quanto você costuma sentir no mundo real."]},
     "9": {"_quem": "Sica", "_tipo": "301", "Params[2]": ["And I thought we were in a virtual space?", "E eu pensei que estávamos em um espaço virtual?"]},
     "12": {"_quem": "Conductor", "_tipo": "301", "Params[2]": ["While it's true that mechanoids and Constructs see mankind's hunger as a burden and deficiency...", "Embora seja verdade que os mecanoides e Constructos vêem a fome da humanidade como um fardo e deficiência..."]},

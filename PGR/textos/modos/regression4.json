@@ -15,7 +15,7 @@
     "2": {"Name": ["Letter Records", "Registros de cartas"]},
     "3": {"Name": ["Homecoming Missions", "Missões de Retorno"]},
     "4": {"Name": ["Homecoming Picks", "Seleções de Retorno"]},
-    "5": {"Name": ["Return Support", "Suporte para devolução"]}
+    "5": {"Name": ["Return Support", "Apoio ao Retorno"]}
   },
   "assets/temp/bytes/client/regression4/regression4clientconfig.tab.bytes": {
     "PassTips": {"Values[0]": ["Earn up to <Icon=2|52|52/>2100 and<Icon=50005|52|52/> 1000", "Ganhe até <Icon=2|52|52/>2100 e <Icon=50005|52|52/> 1000"]},

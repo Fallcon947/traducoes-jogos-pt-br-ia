@@ -1,13 +1,13 @@
 {
   "assets/temp/bytes/client/movie/movies/moviehg16703ba.tab.bytes": {
     "_nome": "Exterior",
-    "3": {"_tipo": "107", "Params[0]": ["Helentine's Room", "Quarto de Helentine"], "Params[1]": ["8:15 AM", "8: 15 AM"], "Params[3]": ["The Spelmin Manor", "A mansão Spelmin"]},
-    "4": {"_tipo": "309", "Params[1]": ["8:15 AM. Helentine's Room, The Spelmin Manor.", "8: 15 AM. Quarto de Helentine, a mansão Spelmin."]},
+    "3": {"_tipo": "107", "Params[0]": ["Helentine's Room", "Quarto de Helentine"], "Params[1]": ["8:15 AM", "8:15 AM"], "Params[3]": ["The Spelmin Manor", "A mansão Spelmin"]},
+    "4": {"_tipo": "309", "Params[1]": ["8:15 AM. Helentine's Room, The Spelmin Manor.", "8:15 AM. Quarto de Helentine, a mansão Spelmin."]},
     "8": {"_quem": "", "_tipo": "301", "Params[2]": ["Helentine lies in the modulation pod before you, unconscious and unresponsive.", "Helentine está na cápsula de modulação antes de você, inconsciente e sem resposta."]},
     "9": {"_quem": "", "_tipo": "301", "Params[2]": ["Her breathing is calm, and she is in no immediate danger, but she cannot be awakened by any means.", "A respiração dela está calma, e ela não está em perigo imediato, mas ela não pode ser despertada de forma alguma."]},
     "12": {"_tipo": "302", "Params[1]": ["Looks like establishing a M.I.N.D. connection is the only option.", "Parece que estabelecer uma conexão M.I.N.D. é a única opção."]},
     "17": {"_quem": "", "_tipo": "301", "Params[2]": ["This morning should have been like any other... until the head butler knocked on your door.", "Esta manhã deveria ter sido como qualquer outro... até o mordomo bater na sua porta."]},
-    "19": {"_quem": "Head Butler", "_tipo": "301", "Params[2]": ["Our lady should have woken at exactly 7:00 AM, according to the modulation pod's treatment protocol.", "Nossa senhora deveria ter acordado exatamente em 7: 00 AM, de acordo com o protocolo de tratamento da cápsula de modulação."]},
+    "19": {"_quem": "Head Butler", "_tipo": "301", "Params[2]": ["Our lady should have woken at exactly 7:00 AM, according to the modulation pod's treatment protocol.", "Nossa senhora deveria ter acordado exatamente às 7:00 AM, de acordo com o protocolo de tratamento da cápsula de modulação."]},
     "20": {"_quem": "Head Butler", "_tipo": "301", "Params[2]": ["We attempted several procedures after she failed to wake on her own, but nothing worked. An expert believes the issue lies within her M.I.N.D.", "Tentamos vários procedimentos depois que ela não acordou sozinha, mas nada funcionou. Um especialista acredita que a questão está dentro de sua M.I.N.D."]},
     "27": {"_quem": "Head Butler", "_tipo": "301", "Params[2]": ["Gray Raven Commandant, you have extensive experience with matters related to the M.I.N.D. We're counting on you.", "Comandante da Gray Raven, você tem vasta experiência com assuntos relacionados com a M.I.N.D. Contamos com você."]},
     "28": {"_quem": "Head Butler", "_tipo": "301", "Params[2]": ["I'll be right by your side. Call for me if you need anything.", "Estarei ao seu lado. Ligue para mim se precisar de algo."]},

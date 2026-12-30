@@ -267,7 +267,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg12901ba.tab.bytes": {
     "_nome": "Karenina: Scire I",
-    "7": {"_quem": "", "_tipo": "301", "Params[2]": ["1:36 PM. Outside City 072.", "1: 36 PM. Fora da cidade 072."]},
+    "7": {"_quem": "", "_tipo": "301", "Params[2]": ["1:36 PM. Outside City 072.", "1:36 PM. Fora da cidade 072."]},
     "8": {"_quem": "", "_tipo": "301", "Params[2]": ["The sights beside you fly backward. You have not been to the surface for a while. Right now, you are on your way to conservation area 072.", "As vistas ao seu lado voam para trás. Você não foi à superfície por um tempo. Agora, você está a caminho da área de conservação 072."]},
     "11": {"_quem": "", "_tipo": "301", "Params[2]": ["You hear a comms notification from your terminal.", "Você ouve uma comunicação do seu terminal."]},
     "14": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant? How is it going?", "Comandante? Como está indo?"]},
