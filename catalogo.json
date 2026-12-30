@@ -4,6 +4,23 @@
   "jogos": {
     "pgr": [
       {
+        "traducao": "2.1.2",
+        "jogo": "7.0.0",
+        "atualizado_em": "2026-12-30",
+        "conteudo": "Todos os textos do jogo: história (inclusive as cenas no formato novo da 7.0.0), eventos, afinidade, interface, missões, modos, tutoriais, Arquivo, habilidades, combate e itens. Legendas dos vídeos que têm texto. História principal e ocultas revisadas por contexto até o capítulo 34.",
+        "tag": "pgr-v2.1.2",
+        "url": "https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases/download/pgr-v2.1.2/PGR-v2.1.2.zip",
+        "tamanho": 542441843,
+        "sha256": "63faf2fbb62bab0cbdee1909afbf949ab627f9f12957e420632117c5bca1e9b6",
+        "manifest_sha256": "b62b9ee76fca0062c9d9ca433afb0c12fbe6a3054a095a193624e57d427294d9",
+        "indices": {
+          "PGR_Data/StreamingAssets/document/matrix/index": "34473e11ba4c3ba8157ebc2bf55c28182894fbda212e519b2228126e4ca9c1f6",
+          "PGR_Data/StreamingAssets/document/launch/index": "852a8a8c26ca50b2d6c32a044de2124a5dc257a309a19020c0a797c2261161af",
+          "PGR_Data/StreamingAssets/resource/matrix/InPkgIndex": "19445c995fe501cb2dbb45e6a8086cf47a5e5e91abb1df850fdccb2d135b9287",
+          "PGR_Data/StreamingAssets/resource/launch/index": "e57dd37c0fff41ccfd9e1e30760d2c1eccc2855a86cc3027784d4696abe04da1"
+        }
+      },
+      {
         "traducao": "2.1.1",
         "jogo": "7.0.0",
         "atualizado_em": "2026-12-30",
@@ -491,7 +508,7 @@
       }
     ]
   },
-  "gerado_em": "2026-12-30T13:51:08",
+  "gerado_em": "2026-12-30T14:11:12",
   "launcher": {
     "versao": "1.8",
     "tag": "v1.8",
