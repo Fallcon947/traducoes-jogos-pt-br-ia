@@ -1,10 +1,10 @@
 # CZN PT-BR v0.10 — tradução de Chaos Zero Nightmare (em desenvolvimento)
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
-**Progresso: 100,0% dos textos do jogo traduzidos** (182.473 de 182.473). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
+**Progresso: 100,0% dos textos do jogo traduzidos** (182.474 de 182.474). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
 <!-- progresso:fim -->
 
-A versão publicada, v0.10, é para o build 210 do jogo (cliente global da STOVE) e cobre 71,5% dos textos. A porcentagem acima é a do projeto, já no build 230: o que falta sai na próxima versão. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
+A versão publicada, v0.10, é para o build 210 do jogo (cliente global da STOVE) e cobre 71,5% dos textos. A porcentagem acima é a do projeto, já no build 234: o que falta sai na próxima versão. A tela inicial do launcher mostra a versão instalada e se ela é compatível com a tradução. Na tela do jogo ficam os botões **Aplicar tradução** e **Restaurar original**.
 
 ## O que está traduzido
 
@@ -32,7 +32,7 @@ O launcher guarda um backup dos arquivos originais; preserve-o para poder usar *
 
 ## Mudanças
 
-- **Próxima versão (ainda não publicada):** 100% dos textos do jogo, para o build 230. Entram cerca de 57 mil textos: as cartas, os tooltips, os itens, os personagens, a Cidade Ark e os encontros, mais a parte 7 da história e a temporada Evolução Semeada. As cartas citadas em táticas e descrições usam o nome traduzido, a Guardiã da Floresta e a Profeta Iona aparecem no feminino, e o Esquadrão Raposa tem o mesmo nome em todo o jogo. As palavras-chave no corpo das cartas, relíquias e tooltips (Bind, Heal, Draw, Shield...), que apareciam em inglês, agora estão em português (Amarra, Cura, Compra, Escudo).
+- **Próxima versão (ainda não publicada):** 100% dos textos do jogo, para o build 234. Entram cerca de 57 mil textos: as cartas, os tooltips, os itens, os personagens, a Cidade Ark e os encontros, mais a parte 7 da história e a temporada Evolução Semeada. As cartas citadas em táticas e descrições usam o nome traduzido, a Guardiã da Floresta e a Profeta Iona aparecem no feminino, e o Esquadrão Raposa tem o mesmo nome em todo o jogo. As palavras-chave no corpo das cartas, relíquias e tooltips (Bind, Heal, Draw, Shield...), que apareciam em inglês, agora estão em português (Amarra, Cura, Compra, Escudo).
 - **v0.10:** mais 20 tabelas traduzidas (cerca de 6 mil textos): medalhas, palavras-chave, arquivo, peças, nomes, capítulos, atalhos, códice, temporadas, Ego, batalha e parte dos equipamentos do Caos. O glossário ganhou 92 nomes de monstros, chefes, áreas e cartas, e os textos antigos foram alinhados a eles: Farmacêutica Kaguya, Chimeranite, Fada Lava, Sir Kowalski e os nomes das cartas que aparecem na interface. As cartas Shelter da Maribell viraram Baluarte (Golpe de Baluarte, Defesa de Baluarte). A Lepidola passou ao feminino nas histórias, Heidemarie aparece como prefeita e "Set Effect" virou "Efeito de Conjunto". Com o launcher v1.6, basta clicar em **Aplicar tradução** por cima da versão anterior.
 - **v0.9:** traduzidas as primeiras tabelas do jogo, 60 arquivos (cerca de 9.200 textos novos): condições e efeitos de status, descrições, loja, gacha, correio, mensagens, configurações, missões, ajuda, teclado, classes, ranques, potencial, modos de jogo e eventos de sistema. Corrigidas falas das visitas que usavam linguagem neutra com "x" ("adultx", "sozinhx", "amigues"). Cartas, itens, tooltips, personagens e encontros continuam em inglês.
 - **v0.8:** a parte 1 da história principal e as secundárias dela revisadas por contexto, capítulo a capítulo (cerca de 170 falas corrigidas). Agora a Monarca Sagrada aparece no feminino, Judas e Christian são "Sir", e "Vossa Santidade" é usado ao falar com ela. Traduzidos os títulos dos episódios, o mapa da história, os resumos e as condições de desbloqueio (cerca de 670 textos). Em todo o jogo, "Waypoint" virou "Ponto de Retorno" e Arkhianon passou a ser "a Arkhianon". Com o launcher v1.5, basta clicar em **Aplicar tradução** por cima da versão anterior.
