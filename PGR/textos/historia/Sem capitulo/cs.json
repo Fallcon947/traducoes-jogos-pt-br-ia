@@ -25,9 +25,9 @@
   },
   "assets/temp/bytes/client/movie/movies/moviecs00155ba.tab.bytes": {
     "4": {"_tipo": "304", "Params[0]": ["It is... (Static)", "É... (Estática)"]},
-    "5": {"_tipo": "304", "Params[0]": ["What will the world look like when humans are gone?", "Como será o mundo quando os humanos se forem?"]},
-    "6": {"_tipo": "304", "Params[0]": ["The blue planet will still spin without humans. Life existed before humanity, and it will continue afterward.", "O planeta azul continuará girando sem os humanos. A vida existia antes da humanidade e continuará depois dela."]},
-    "7": {"_tipo": "304", "Params[0]": ["—I leave no trace of wings in the air, but I am glad I have had my flight.", "—Não deixo rastro de asas no ar, mas fico feliz por ter voado."]},
+    "5": {"_tipo": "304", "Params[0]": ["What will the world look like when humans are gone?", "Como será o mundo quando os humanos desaparecerem?"]},
+    "6": {"_tipo": "304", "Params[0]": ["The blue planet will still spin without humans. Life existed before humanity, and it will continue afterward.", "O planeta azul continuará girando sem humanos. A vida existia antes da humanidade e continuará depois dela."]},
+    "7": {"_tipo": "304", "Params[0]": ["—I leave no trace of wings in the air, but I am glad I have had my flight.", "—Não deixo vestígios de asas no ar, mas me alegro por ter voado."]},
     "9": {"_tipo": "102", "Params[0]": ["Her Last Bow", "Seu último arco"], "Params[1]": ["Chapter 18", "Capítulo 18"]},
     "10": {"_quem": "", "_tipo": "301", "Params[2]": ["End", "Fim"]}
   },
@@ -48,9 +48,9 @@
   },
   "assets/temp/bytes/client/movie/movies/moviecs00159ba.tab.bytes": {
     "3": {"_quem": "", "_tipo": "301", "Params[2]": ["Test test", "Teste de teste"]},
-    "4": {"_tipo": "307", "Params[0]": ["Ayla had her own little fantasies about what Earth would be like before her first assignment.", "Antes da primeira missão, Ayla tinha suas próprias fantasias sobre como seria a Terra."]},
-    "5": {"_tipo": "307", "Params[0]": ["Having only read about Earth in textbooks, she'd often imagine what's become of Earth now...", "Como só conhecia a Terra pelos livros didáticos, ela vivia imaginando o que teria sido feito dela..."]},
-    "6": {"_tipo": "307", "Params[0]": ["The kind of poetry people on Earth are now writing, and how drastically different their culture must be from that of the Golden Age.", "Que tipo de poesia as pessoas da Terra escrevem hoje, e o quanto a cultura delas deve ser diferente da cultura da Era de Ouro."]}
+    "4": {"_tipo": "307", "Params[0]": ["Ayla had her own little fantasies about what Earth would be like before her first assignment.", "Antes de sua primeira missão, Ayla tinha suas próprias fantasias sobre como seria a Terra."]},
+    "5": {"_tipo": "307", "Params[0]": ["Having only read about Earth in textbooks, she'd often imagine what's become of Earth now...", "Como só conhecia a Terra pelos livros didáticos, ela costumava imaginar como o planeta estaria agora..."]},
+    "6": {"_tipo": "307", "Params[0]": ["The kind of poetry people on Earth are now writing, and how drastically different their culture must be from that of the Golden Age.", "Que tipo de poesia as pessoas na Terra estariam escrevendo e o quanto sua cultura devia ser diferente daquela da Era de Ouro."]}
   },
   "assets/temp/bytes/client/movie/movies/moviecs00166ba.tab.bytes": {
     "4": {"_quem": "", "_tipo": "301", "Params[2]": ["spine animation test", "teste de animação spine"]}
@@ -383,11 +383,11 @@
     "32": {"_quem": "Aleksei", "_tipo": "301", "Params[2]": ["Wandering into a crossfire zone for no reason—were you trying to get yourself killed?", "Entrar numa zona de fogo cruzado sem motivo... estava tentando se matar?"]}
   },
   "assets/temp/bytes/client/movie/movies/moviecs00216ba.tab.bytes": {
-    "7": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=80>Selena—</size></color>", "<color=#ffffffff><size=80>Selena—</size></color>"]},
+    "7": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=80>Selena—</size></color>", "<color=#ffffffff><size=80>Selena...</size></color>"]},
     "8": {"_tipo": "309", "Params[1]": ["Selena—", "Selena—"]},
-    "15": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=80>—Iris</size></color>", "<color=#ffffffff><size=80>—Iris</size></color>"]},
+    "15": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=80>—Iris</size></color>", "<color=#ffffffff><size=80>...Iris</size></color>"]},
     "16": {"_tipo": "309", "Params[1]": ["—Iris", "—Íris"]},
-    "23": {"_quem": "", "_tipo": "301", "Params[2]": ["The memories of fighting beside Selena feel close yet worlds away. They are shattered chips sliced by distorted time, interweaving and rising in your mind.", "As lembranças de lutar ao lado de Selena parecem próximas e, ao mesmo tempo, a mundos de distância. São fragmentos estilhaçados, cortados por um tempo distorcido, que se entrelaçam e emergem na sua mente."]},
+    "23": {"_quem": "", "_tipo": "301", "Params[2]": ["The memories of fighting beside Selena feel close yet worlds away. They are shattered chips sliced by distorted time, interweaving and rising in your mind.", "As memórias de lutar ao lado de Selena parecem próximas e, ao mesmo tempo, a mundos de distância. São estilhaços cortados pelo tempo distorcido, que se entrelaçam e emergem na sua mente."]},
     "30": {"_tipo": "307", "Params[0]": ["Miracles will surely bloom with the dawn.", "Milagres certamente vão florescer com o amanhecer."]},
     "31": {"_tipo": "309", "Params[1]": ["Miracles will surely bloom with the dawn.", "Milagres certamente vão florescer com o amanhecer."]},
     "35": {"_tipo": "307", "Params[0]": ["Because—", "Porque—"]},

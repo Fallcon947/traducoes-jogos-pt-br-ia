@@ -304,7 +304,7 @@
     "43": {"_quem": "Bridget", "_tipo": "301", "Params[2]": ["There might be signal interference on Route 452, which you'll likely pass through. This usually works better in such situations.", "Pode haver interferência de sinal na Rota 452, por onde vocês provavelmente vão passar. Nessas situações, isto aqui costuma funcionar melhor."]},
     "44": {"_quem": "", "_tipo": "301", "Params[2]": ["You give a nod of thanks and accept the map covered in Bridget's multicolored notes and markings.", "Você agradece com um aceno e aceita o mapa coberto de anotações e marcações coloridas de Bridget."]},
     "45": {"_tipo": "302", "Params[1]": ["This is perfect...", "Isto é perfeito..."]},
-    "46": {"_tipo": "302", "Params[1]": ["Thanks.", "Obrigado."]},
+    "46": {"_tipo": "302", "Params[1]": ["Thanks.", "Valeu."]},
     "47": {"_quem": "Bridget", "_tipo": "301", "Params[2]": ["It's almost time.", "Está quase na hora."]},
     "49": {"_quem": "", "_tipo": "301", "Params[2]": ["Bridget's relaxed posture tenses up and she pats you on the shoulder again.", "A postura relaxada de Bridget fica tensa, e ela te dá outro tapinha no ombro."]},
     "50": {"_quem": "Bridget", "_tipo": "301", "Params[2]": ["I hope we'll work together on more missions like this, 【kuroname】.", "Espero que a gente trabalhe junto em mais missões como esta, 【kuroname】."]},

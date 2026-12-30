@@ -1,0 +1,793 @@
+{
+ "moviezx02601ba": {
+  "12": {
+   "Params[0]": "—Não deixo vestígios de asas no ar, mas me alegro por ter voado."
+  },
+  "37": {
+   "Params[2]": "...Meu nome não é \"Snipey\". Se precisa me chamar de algo, use minha designação: \"Sniper-PK43\"."
+  },
+  "63": {
+   "Params[2]": "O prédio onde está pertence a uma área de conservação, e ele pertence a um soldado humano."
+  },
+  "89": {
+   "Params[2]": "Não entendo o significado de \"Terras Devastadas\"."
+  },
+  "94": {
+   "Params[2]": "\"Terras Devastadas\", \"Inverno Eterno\", \"guerra\", \"estações\"... Nenhum desses conceitos existe no banco de dados de Sniper-PK43. Ele só consegue reconstruir essa história desvanecida pelos fragmentos das palavras do soldado."
+  },
+  "119": {
+   "Params[2]": "Surpreendentemente, o soldado não ri da \"piada\" de Sniper-PK43. Apenas continua o carinho e sussurra."
+  },
+  "138": {
+   "Params[2]": "—Por quê?"
+  },
+  "150": {
+   "Params[2]": "Mas o lugar de onde vim não é nada parecido... Nunca vi uma nevasca tão grande! Nem na ARU! Fiz bonecos de neve pelo caminho e enjoei! Não tem ninguém para brincar de guerra de bolas de neve!"
+  },
+  "154": {
+   "Params[2]": "Não sei dizer ao certo. Eu viajava pelo mundo antes de a mecha babushka me mandar para cá."
+  },
+  "173": {
+   "Params[2]": "Quanto tempo é \"muito tempo\"?"
+  },
+  "197": {
+   "Params[2]": "É como se uma ave aquática prateada abrisse as asas no céu de inverno, espalhando poeira de marfim e semeando certa \"inspiração\" na neve pelo caminho."
+  }
+ },
+ "moviezx02602ba": {
+  "65": {
+   "Params[2]": "O que chama sua atenção é um prédio quase invisível adiante. Diferente dos anteriores, não está coberto de neve, mas por uma enorme cúpula branca. Figuras que parecem mecanoides circulam ao redor."
+  },
+  "69": {
+   "Params[2]": "Nanami avança com Power, e Sniper-PK43 só pode segui-la. Na base do prédio, um mecanoide limpa a neve restante. Ele para ao notar Nanami, e o monitor sobre sua cabeça fica amarelo."
+  },
+  "73": {
+   "Params[2]": "Os outros mecanoides de modelos e formatos diferentes também param o trabalho e repetem a frase. \"Visitas! Visitas!\" O chamado ecoa entre eles e se espalha por toda a área."
+  },
+  "88": {
+   "Params[2]": "Por causa da cúpula, o \"bairro\" não está coberto de neve como os arredores. Ainda assim, o vento trouxe neve para dentro, e muitos mecanoides trabalham na limpeza e no reparo das instalações."
+  },
+  "91": {
+   "Params[2]": "Tem tantos mecanoides aqui! Vocês sempre estiveram neste lugar?"
+  },
+  "93": {
+   "Params[2]": "Viemos de várias partes do mundo e nos reunimos aqui. Eu era um mecanoide artista num parque de diversões, mas trouxe todos para cá porque compartilhávamos o mesmo desejo."
+  },
+  "105": {
+   "Params[2]": "Comigo foi igual... Eu era um mecanoide biônico na ARU. Ajudava os pescadores, ao contrário dos outros ursos... Quando o inverno chegou, o Ártico ficou ainda mais frio. Aos poucos, todos os pescadores partiram."
+  },
+  "110": {
+   "Params[2]": "Ao ouvir as experiências dos mecanoides, Nanami fica cada vez mais séria. Parece que o clima extremo não atingiu apenas esta cidade."
+  },
+  "133": {
+   "Params[2]": "Construímos esta \"fogueira\" para aquecer os humanos. Achamos que foram procurar lugares mais quentes porque aqui ficou muito frio. Enquanto protegermos este bairro, eles nos encontrarão e virão morar aqui."
+  },
+  "134": {
+   "Params[2]": "Enquanto o pequeno robô fala, outro mecanoide se aproxima com uma bandeja."
+  },
+  "173": {
+   "Params[2]": "Logo a parede está enfeitada com os grafites coloridos de Nanami: \"Bem-vindos à Casa do Amor\". Um pequeno grupo de mecanoides liderado por Snowball posa diante deles com alegria, embora ainda um pouco rígido."
+  },
+  "192": {
+   "Params[2]": "Nanami encosta a testa na de Snowball. Como num ritual, o pequeno robô parece receber seu \"amor\" em silêncio."
+  },
+  "209": {
+   "Params[2]": "É mesmo...? Se não fosse pelos outros mecanoides daqui, eu iria com vocês procurar humanos."
+  },
+  "219": {
+   "Params[2]": "Na entrada da comunidade, Nanami se despede dos mecanoides com um aceno."
+  },
+  "230": {
+   "Params[2]": "O vento parece mais forte à noite, levando mais neve para dentro do \"bairro\". Rodopiando sob a cúpula, ele quase parece lamentar."
+  },
+  "242": {
+   "Params[2]": "O que é um \"Comandante\"?"
+  },
+  "245": {
+   "Params[2]": "Sniper-PK43 se surpreende com a própria pergunta. Não entende o que é \"felicidade\", mas, sem querer, interpreta o comportamento de Nanami como humano."
+  },
+  "276": {
+   "Params[2]": "Embora meu banco de dados não esteja atualizado, sei que... a Terra é forte. Mais forte que qualquer humano ou mecanoide."
+  }
+ },
+ "moviezx02603ba": {
+  "17": {
+   "Params[2]": "Vamos! Snipey, diga \"xis\"!"
+  },
+  "52": {
+   "Params[2]": "Também estou investigando o \"Inverno Eterno\" e as \"Terras Devastadas\"... São vírus novos?"
+  },
+  "65": {
+   "Params[2]": "Aqueles mecanoides não encontraram ninguém de onde vieram. Há animais mutantes ao redor, e os únicos sinais humanos nos prédios são cadáveres. Talvez a humanidade tenha sido extinta. Por que acha que os verá de novo?"
+  },
+  "107": {
+   "Params[2]": "É inútil... Meu programa não \"gosta\" de nada."
+  },
+  "116": {
+   "Params[2]": "Esta é a nova obra da Nanami: \"A melhor dupla humana de todo o universo\"!"
+  }
+ },
+ "moviezx02603ea": {
+  "5": {
+   "Params[2]": "Nanami salta e se ajoelha ao lado do \"viajante\" congelado à beira da estrada, cutucando o tecido que o cobre."
+  },
+  "21": {
+   "Params[2]": "Corrompidos nunca levam comida. Talvez este mecanoide tenha saído para buscar essa bolsa, mas não conseguiu voltar... Pode haver humanos esperando por ele em casa."
+  },
+  "76": {
+   "Params[2]": "Sniper-PK43 se aproxima depressa e encontra uma mecanoide com aparência de mulher humana. Caída no chão, segura uma faca de cozinha enferrujada e olha os dois com medo."
+  },
+  "83": {
+   "Params[2]": "Nanami se abaixa e estende a mão à mecanoide desconhecida. Receosa de assustá-la, apenas afaga delicadamente sua cabeça."
+  },
+  "85": {
+   "Params[2]": "Parece funcionar. Ainda tremendo, a mecanoide abaixa a faca aos poucos e continua alternando o olhar entre Nanami e Sniper-PK43."
+  },
+  "92": {
+   "Params[2]": "Sniper-PK43 balança a \"cabeça\". Não detectou nenhum sinal de atividade humana."
+  },
+  "93": {
+   "Params[2]": "Ao falar de seu \"filho\", a expressão da mecanoide se torna carinhosa, porém triste."
+  },
+  "97": {
+   "Params[2]": "Nanami mostra à mecanoide a mochila que encontrou no Corrompido."
+  },
+  "105": {
+   "Params[2]": "A mecanoide se levanta. Parece prestes a chorar, mas mecanoides não têm lágrimas."
+  },
+  "110": {
+   "Params[2]": "Como uma dona de casa de verdade, a mecanoide limpa a mão no avental e leva os dois a um canto, onde montou uma pequena barraca de tecido e galhos. Levanta com cuidado o pano amarelado."
+  },
+  "125": {
+   "Params[2]": "Chocada, Nanami se vira para a mecanoide. Seu rosto só demonstra carinho."
+  },
+  "137": {
+   "Params[2]": "Quanto tempo é \"há pouco\"?"
+  },
+  "141": {
+   "Params[2]": "A \"mulher\" parece perdida, como se ninguém lhe tivesse contado a verdade. Encara o berço que se esforçou tanto para proteger e tenta entender o que aconteceu."
+  },
+  "147": {
+   "Params[2]": "A mecanoide encara as próprias mãos, totalmente perdida."
+  },
+  "149": {
+   "Params[2]": "Ela começa a emitir um choro doloroso e distorcido. Talvez seja a primeira vez. \"Chorar\" não faz parte de seu programa, então só consegue imitar os humanos por instinto, soltando um uivo rouco e desagradável."
+  },
+  "154": {
+   "Params[2]": "Desamparada, a \"mulher\" aperta o peito. Continua fazendo perguntas e se golpeando, como se quisesse arrancar uma alma do corpo mecânico."
+  },
+  "163": {
+   "Params[2]": "Nanami se aproxima da mecanoide caída. Desta vez, põe a mão no ombro dela e lhe dá leves tapinhas."
+  },
+  "176": {
+   "Params[2]": "A mecanoide também ergue a cabeça e olha o desenho, confusa."
+  },
+  "180": {
+   "Params[2]": "Nanami segura as mãos da mecanoide e enxuga suas lágrimas invisíveis."
+  },
+  "189": {
+   "Params[2]": "Os olhos da mecanoide seguem a mão de Nanami. Parecem ficar úmidos, como se ela tivesse recebido uma \"revelação\"."
+  },
+  "194": {
+   "Params[2]": "Pássaros cantam no porão silencioso. A mecanoide começa a cantar uma canção."
+  },
+  "195": {
+   "Params[2]": "\"Pelas planícies mutáveis do deserto... Atravessando montanhas em chamas...\""
+  },
+  "196": {
+   "Params[2]": "\"Por ventos uivantes e chuvas fortes... Para estar ao seu lado.\""
+  },
+  "208": {
+   "Params[2]": "Nanami salta do mecha e pega um gravador. Antes de partirem, a mecanoide o entregara, dizendo que o humano o carregava consigo. Nanami encara Sniper-PK43 com calma."
+  },
+  "256": {
+   "Params[2]": "\"Através dos oceanos, através dos mares...\""
+  },
+  "257": {
+   "Params[2]": "\"Por florestas de árvores enegrecidas...\""
+  },
+  "258": {
+   "Params[2]": "\"Vales tão quietos que não ousamos respirar...\""
+  },
+  "259": {
+   "Params[2]": "\"Para estar ao seu lado...\""
+  },
+  "264": {
+   "Params[2]": "Um professor na F.O.S. disse... Na Era de Ouro, cientistas previam que nossa cultura e história viveriam e chegariam aos confins do universo pelas ondas de rádio. Um dia, seres inteligentes de outros planetas encontrariam nossa mensagem: \"Estamos aqui. Esta é nossa civilização.\""
+  },
+  "268": {
+   "Params[2]": "\"A vida é mais flexível do que pensamos. Um dia talvez eu não consiga mais lutar, mas a esperança continua viva. Tudo nasce e desaparece, inclusive a humanidade. O caminho da vida continuará mesmo quando eu partir.\""
+  },
+  "271": {
+   "Params[2]": "—Não deixo vestígios de asas no ar, mas me alegro por ter voado."
+  },
+  "277": {
+   "Params[2]": "...【kuroname】...?"
+  }
+ },
+ "moviezx02604ba": {
+  "10": {
+   "Params[2]": "Mecha babushka... Mecha babushka! Onde você está?"
+  },
+  "25": {
+   "Params[2]": "Nanami se vira, procurando onde escapar daquela \"migração\", mas percebe uma silhueta veloz do outro lado do ermo nevado."
+  },
+  "53": {
+   "Params[2]": "A mecanoide chamada Haicma não é humana nem Constructo. Ao tocá-la, Nanami percebe que ela é exatamente como si mesma. Haicma a conduz pelo vale e responde às perguntas."
+  },
+  "67": {
+   "Params[2]": "É nosso primeiro encontro, então não nos conhecemos. Mas a \"Mãe\" me falou de você."
+  },
+  "69": {
+   "Params[2]": "De mim? \"Mãe\"?"
+  },
+  "71": {
+   "Params[2]": "\"A Sábia chegará inesperadamente em algum momento do futuro.\""
+  },
+  "72": {
+   "Params[2]": "Foi o que a \"Mãe\" disse."
+  },
+  "75": {
+   "Params[2]": "Tenho tantas perguntas... Os humanos foram mesmo extintos? Como o mundo ficou assim? Por que o Punishing evoluiu e virou criaturas...? E o que são o \"Inverno Eterno\" e as \"Terras Devastadas\"?"
+  },
+  "76": {
+   "Params[2]": "Décadas atrás, o governo humano criou um frame especial capaz de absorver Punishing. Seu nome era \"Empyrea\"."
+  },
+  "77": {
+   "Params[2]": "O experimento desse frame fracassou. Mas os humanos insistiram e fizeram outros experimentos, consumindo uma quantidade enorme de energia e causando impactos irreversíveis no ambiente. O mundo virou as \"Terras Devastadas\", trazendo o \"Inverno Eterno\"."
+  },
+  "80": {
+   "Params[2]": "Quanto a você... Na profecia da \"Mãe\", você é a Sábia que conduzirá a Igreja de Machina até a resposta."
+  },
+  "84": {
+   "Params[2]": "...Não consegui encontrar você, Sagemachina. Falhei em meu dever."
+  }
+ },
+ "moviezx02604ea": {
+  "23": {
+   "Params[2]": "É como a mecha babushka disse quando me mandou para cá. Este é o futuro da Terra. O fim da humanidade."
+  },
+  "24": {
+   "Params[2]": "A mecha babushka deve querer que eu entenda o que aconteceu para evitar esse futuro catastrófico..."
+  },
+  "30": {
+   "Params[2]": "Não precisa se preocupar. Não estou sentindo \"tristeza\". Fui criada a partir de dados inseridos num programa desde o início. Não há muita diferença."
+  },
+  "35": {
+   "Params[2]": "Haicma abaixa a cabeça. Apesar da distância de \"cem anos\" entre elas, parece ter muito a dizer a Nanami. Mas, no fim, apenas sorri."
+  }
+ },
+ "moviezx02605ba": {
+  "7": {
+   "Params[2]": "Foi você quem fez tudo isso, mecha babushka?"
+  },
+  "8": {
+   "Params[2]": "Saudações, aquela chamada \"Nanami\"."
+  },
+  "10": {
+   "Params[2]": "Observo você há muito tempo. É a primeira mecanoide deste planeta a despertar vontade própria. Como máquina, você é extremamente especial."
+  },
+  "57": {
+   "Params[2]": "Mecha babushka, sua mentirosa...!"
+  },
+  "71": {
+   "Params[2]": "Aqueles mecanoides... vagam sem rumo, esperando alguém que nunca voltará."
+  },
+  "72": {
+   "Params[2]": "Ninguém lhes disse que podiam seguir em frente e buscar algo que desejassem. Ainda adormecidos, só repetiam a mesma ordem programada. Permaneceram para sempre acorrentados àquela terra."
+  },
+  "76": {
+   "Params[2]": "Se tudo de que gosta desaparecer e nada restar nesse futuro, o que deve fazer para preservar essas coisas...?"
+  }
+ },
+ "moviezx02606ba": {
+  "3": {
+   "Params[2]": "União da Rota Ártica. Depois de resolver com Martin e os outros mecanoides biônicos o descontrole de Amberia, Nanami decide conduzir as máquinas numa nova jornada."
+  },
+  "6": {
+   "Params[2]": "Depois de vivenciar o Inverno Eterno na simulação da Gestalt, Nanami começa a despertar máquinas conscientemente durante a viagem."
+  },
+  "7": {
+   "Params[2]": "Desta vez, chega à ARU e encontra ali a semente do despertar. Agindo como a Sagemachina da Gestalt, orienta seus seguidores e compartilha muitas experiências com eles."
+  },
+  "28": {
+   "Params[2]": "Com saudade, Nanami acena para os mecanoides, corre na direção oposta e desaparece na neve."
+  },
+  "32": {
+   "Params[2]": "De algum jeito, Nanami invadiu a base protegida da antena experimental de alta potência da ARU. Batendo a mão no peito, caminha sozinha pelo amplo bunker."
+  },
+  "45": {
+   "Params[2]": "Mecha babushka..."
+  },
+  "48": {
+   "Params[2]": "Pode tentar me impedir por todos os motivos, mecha babushka, mas Nanami tem certeza desta vez! Preciso ver o futuro com meus próprios olhos para saber que meu esforço vale a pena!"
+  },
+  "55": {
+   "Params[2]": "Da mesma forma, se \"aquele futuro\" se tornar mais complexo..."
+  },
+  "65": {
+   "Params[2]": "O ambiente muda junto à voz da Gestalt, como se o tempo estivesse acelerado."
+  }
+ },
+ "moviezx02607ba": {
+  "5": {
+   "Params[2]": "Cadáveres de humanos, Constructos e mecanoides permanecem entrelaçados em combate. Mecanoides quebrados repetem, gaguejando: \"Vontade própria para as máquinas.\""
+  },
+  "15": {
+   "Params[2]": "Aviso: mecanoide desconhecido detectado. Atacar!"
+  },
+  "47": {
+   "Params[2]": "Depressa! A mecanoide hostil abandonou o veículo e não demonstra intenção de atacar. Concentrem fogo e derrubem-na!"
+  },
+  "77": {
+   "Params[2]": "O chão começa a tremer e desmoronar, revelando um fosso feito para capturar mecanoides grandes. Power dá um passo errado, tomba e fica preso."
+  },
+  "86": {
+   "Params[2]": "A pessoa parece ter descido do céu. Passa facilmente pelo terreno difícil, esquiva-se dos tiros e leva Nanami para trás do mecha inclinado. Um míssil raspa na blindagem e explode no ar."
+  },
+  "94": {
+   "Params[2]": "A mecanoide repete a sugestão, levando Nanami até a cabine de Power. Depois salta no fosso e levanta a perna de Power para que recupere o equilíbrio."
+  },
+  "95": {
+   "Params[2]": "Oito segundos. Este mecha deve ser rápida o suficiente. Use-o."
+  },
+  "98": {
+   "Params[2]": "Os disparos de contenção diminuem enquanto Constructos de combate próximo deixam o forte com lâminas nas mãos. Diante de uma \"inimiga\" ilesa às balas, estão determinados a matá-la num ataque final."
+  }
+ },
+ "moviezx02607ea": {
+  "3": {
+   "Params[2]": "A mecanoide misteriosa conhece bem a região. Depois de despistar os Constructos, elas param numa área rural, entre incontáveis mecanoides descartados."
+  },
+  "9": {
+   "Params[2]": "Sob a luz da lua, a mecanoide tira o capuz e revela o rosto. Nanami já a viu antes, em outro futuro."
+  },
+  "18": {
+   "Params[2]": "A mecanoide que ajudou Nanami a voltar ao seu tempo no Inverno Eterno."
+  },
+  "22": {
+   "Params[2]": "Você..."
+  },
+  "31": {
+   "Params[2]": "Não sei por que perdeu todas as memórias de repente... Mas a \"Mãe\" me pediu que a orientasse ao seu lado se algum dia se perdesse."
+  },
+  "34": {
+   "Params[2]": "A outra facção, liderada por \"Lover\", buscou o sentido da guerra. A humanidade diminuiu diante das ameaças do Vírus Punishing e da Igreja de Machina. Os humanos estão à beira da extinção."
+  },
+  "37": {
+   "Params[2]": "Atordoada, Nanami olha ao redor. O metal das máquinas quebradas tilinta ao vento. Aquilo era parte do campo de batalha: agora ela viu com os próprios olhos. Ela tentou, e este é o futuro que a Gestalt oferece."
+  },
+  "39": {
+   "Params[2]": "Quem é a \"Mãe\"?"
+  },
+  "58": {
+   "Params[2]": "Ali fica a sede da Igreja de Machina... O \"Santuário\"."
+  },
+  "59": {
+   "Params[2]": "No \"Santuário\" encontrará mais máquinas dispostas a jurar lealdade... Estão planejando uma batalha final para encerrar a guerra entre humanos e máquinas."
+  },
+  "68": {
+   "Params[2]": "A mecanoide de cabelos brancos estende a mão para Nanami."
+  }
+ },
+ "moviezx02608ba": {
+  "3": {
+   "Params[2]": "Na praça além da torre, incontáveis mecanoides trabalham removendo neve e reforçando o solo."
+  },
+  "4": {
+   "Params[2]": "São rápidos e organizados. Quase não se comunicam, mas funcionam perfeitamente como equipe."
+  },
+  "16": {
+   "Params[2]": "Nanami nunca viu o mecanoide bestial atrás dela. Com pouco revestimento, marcas pretas de queimadura nos braços e cabeça de chacal."
+  },
+  "18": {
+   "Params[2]": "Spooner?... Não abandone seu posto. Isso só causará conflitos desnecessários se a \"Engrenagem\" considerar você negligente."
+  },
+  "21": {
+   "Params[2]": "O que é a \"Engrenagem\"?"
+  },
+  "26": {
+   "Params[2]": "A \"Confusão da Sábia\"."
+  },
+  "31": {
+   "Params[2]": "O mecanoide bestial não ouve o murmúrio. Assentindo, Spooner começa a explicar a \"Engrenagem\"."
+  },
+  "33": {
+   "Params[2]": "A \"Engrenagem\" é o exército da Igreja. Como já deve imaginar, controla tudo, da guerra até esta coisa."
+  },
+  "34": {
+   "Params[2]": "O mecanoide bestial aponta para o lustre luxuoso."
+  },
+  "43": {
+   "Params[2]": "A mecanoide vermelha corre até Nanami, tentando abraçá-la."
+  },
+  "51": {
+   "Params[2]": "Mas que forma melhor de demonstrar amor do que um abraço? Em nome da \"Engrenagem\", deixe-me amar você!"
+  },
+  "55": {
+   "Params[2]": "Abraçada pela mecanoide entusiasmada demais, Nanami tenta manter a cabeça erguida."
+  },
+  "68": {
+   "Params[2]": "Haicma já mencionara essa mecanoide. Seu nome é Zero, e foi ela quem provocou a divisão da Igreja. Exibindo as mãos que Nanami acabou de afastar, Zero fala num tom exagerado, mas sincero."
+  },
+  "70": {
+   "Params[2]": "Falando em \"amiga\", permita que eu mostre uma, Sábia."
+  },
+  "71": {
+   "Params[2]": "Zero passa o braço em torno de outra máquina da equipe, demonstrando como entende a palavra \"amiga\"."
+  },
+  "73": {
+   "Params[2]": "Gostou do lustre e do salão? São presentes da \"Engrenagem\" para você, com muito amor, é claro."
+  },
+  "83": {
+   "Params[2]": "E vocês os \"polem\" e dão de presente... É assim que demonstram seu \"amor\", certo?"
+  },
+  "84": {
+   "Params[2]": "Nanami enfim entende o que Spooner chamou de \"imitações inferiores\". Aqueles presentes, obtidos pela \"Engrenagem\" à força e oferecidos à Sábia por reverência e amor, causam um nojo sem fim."
+  },
+  "87": {
+   "Params[2]": "Bem, vou me preparar para Niflheim. Não queremos deixar a \"Engrenagem\" parada por muito tempo!"
+  },
+  "88": {
+   "Params[2]": "Espero que o último punhado de humanos seja uma \"surpresa\" ao seu gosto, Sábia."
+  },
+  "103": {
+   "Params[2]": "Não sabem nada sobre amor, embora tenham nascido das criações humanas. Só sabem copiar... E agora me obrigam a aceitar esse \"amor\"."
+  },
+  "112": {
+   "Params[2]": "Forçar a \"Engrenagem\" a suspender as operações pode desestabilizar a lógica de alguns mecanoides e provocar sacrifícios desnecessários. E o fim da humanidade também é só questão de tempo."
+  },
+  "117": {
+   "Params[2]": "Até então composto, o mecanoide bestial balança a cauda."
+  },
+  "119": {
+   "Params[2]": "Quando Nanami estende a mão, o mecanoide bestial se abaixa para receber um carinho na cabeça. Tudo parece muito natural."
+  },
+  "131": {
+   "Params[2]": "Na civilização e na história humanas, as pessoas, motivadas por seus \"padrões morais\", souberam buscar mudanças abandonando posições e crenças ultrapassadas."
+  },
+  "133": {
+   "Params[2]": "Mas, no mundo das máquinas, só existem \"0\" e \"1\". A resposta a tudo é sim ou não. 0 marca o começo, e 1 marca o fim."
+  },
+  "141": {
+   "Params[2]": "A \"Mãe\" disse que você, como Sagemachina, é a máquina mais desperta de todas."
+  },
+  "143": {
+   "Params[2]": "Essa \"Mãe\" é a líder da Igreja de Machina, certo? Por que não pedimos que ela acabe com tudo?"
+  },
+  "147": {
+   "Params[2]": "A \"Mãe\" nos trata como uma mãe de verdade. Acolhe cada máquina da Igreja com carinho, ouve suas preces e desejos e oferece abrigo. Somos como filhos para ela."
+  },
+  "149": {
+   "Params[2]": "Mas a \"Mãe\" nunca favoreceu nenhum lado. Também nunca tentou impedir a divisão das máquinas."
+  },
+  "150": {
+   "Params[2]": "Mais precisamente, a Madame Arcana tem fé absoluta nos cálculos da Gestalt. Enquanto a divisão não ameaçar o futuro da Igreja, o máximo que receberão dela é consolo."
+  },
+  "155": {
+   "Params[2]": "Houve uma simulação na qual programaram uma máquina para fabricar papel, criando um \"robô papeleiro\". Se esse robô simplesmente continuasse produzindo até o fim dos tempos..."
+  },
+  "159": {
+   "Params[2]": "E essa \"inspiração\" que você trouxe, Sábia... Os sentimentos, desejos, amor e ódio nascidos da natureza humana foram amplificados indefinidamente pelas máquinas, com sua racionalidade e ordem absolutas."
+  },
+  "160": {
+   "Params[2]": "Assim, a humanidade, tão habilidosa em \"pensar além dos limites\", é vista como um grupo de hereges por não conseguir avançar e maximizar os resultados."
+  },
+  "162": {
+   "Params[2]": "A superioridade das máquinas é tão incomensurável que a \"Engrenagem\" pode esmagar a humanidade quando quiser."
+  },
+  "179": {
+   "Params[2]": "Mas eu não estaria aqui sem a humanidade. E também não haveria \"inspiração\"."
+  },
+  "182": {
+   "Params[2]": "Já me preparei. A prioridade agora é impedir a \"batalha final\" de Zero!"
+  }
+ },
+ "moviezx02609ba": {
+  "19": {
+   "Params[2]": "Ele abaixa os braços. O movimento do manto revela na cintura a bateria de um dispositivo de circulação vital. Parece ter sofrido um ferimento grave. Agora é meio mecanoide."
+  },
+  "26": {
+   "Params[2]": "Nanami se detém. Sabe que uma mensagem não fará nada se a situação não mudar. As máquinas continuarão lutando, e os humanos revidarão."
+  },
+  "49": {
+   "Params[2]": "Já faz bastante tempo... O experimento com o novo frame especializado fracassou. Como portadora do primeiro frame especializado, Liv morreu combatendo os gêmeos."
+  },
+  "54": {
+   "Params[2]": "A guerra se intensificou rapidamente depois disso. A Igreja de Machina surgiu e atingiu os humanos mais duramente que o Vírus Punishing. Nossos recursos se \"deterioraram\" ou foram roubados pelas máquinas."
+  },
+  "63": {
+   "Params[2]": "A capitã Bianca, da Força Purificadora, virou uma \"bruxa\" depois de empunhar uma arma feita com o Vírus Punishing. Acabou afundando com o forte num oceano contaminado."
+  },
+  "80": {
+   "Params[2]": "Ainda lembro... Vera estava na praia, de lança na mão, tentando deter sozinha as máquinas. Virou-se, me olhou e disse: \"Viva.\""
+  },
+  "94": {
+   "Params[2]": "Perdemos contato com a ARU, a Akdilek e Kowloong assim que a guerra começou. Depois encontramos alguns soldados perdidos desses lugares, mas só tinham notícias ruins."
+  },
+  "103": {
+   "Params[2]": "Contou tudo isso porque temia que Nanami não \"traísse\" a Igreja de Machina, tirando a chance de sobrevivência da humanidade, certo?"
+  },
+  "113": {
+   "Params[2]": "...Nanami ainda não entendeu exatamente o plano da \"Engrenagem\", mas..."
+  },
+  "114": {
+   "Params[2]": "Se \"Niflheim\" é a última base humana, é melhor fugirem agora."
+  },
+  "115": {
+   "Params[2]": "Zero pretende dar o golpe final na humanidade amanhã. Mas farei o possível para atrasar a \"Engrenagem\" e ganhar tempo."
+  },
+  "117": {
+   "Params[2]": "Usarei isto para informar você sobre a \"Engrenagem\". Mas não leve à base, pois a Igreja pode rastreá-lo por ele."
+  },
+  "139": {
+   "Params[2]": "—A Sagemachina pediu que todos da \"Engrenagem\" participem de um desfile militar como cerimônia de boas-vindas para ela."
+  },
+  "140": {
+   "Params[2]": "—O palácio e suas belas decorações não demonstram \"amor\" suficiente, segundo a Sábia."
+  },
+  "141": {
+   "Params[2]": "—Ela quer os líderes da \"Engrenagem\" ao seu lado o tempo todo, para testemunhar pessoalmente sua lealdade e amor."
+  },
+  "147": {
+   "Params[2]": "Carregando a Sábia coroada, um robô gigante percorre lentamente o corredor central da praça. Dos dois lados, fileiras organizadas de soldados leais da \"Engrenagem\"."
+  },
+  "153": {
+   "Params[2]": "Sob o céu negro, ainda prostrados, os mecanoides começam um canto baixo. O som ritmado enche o ar, repetindo uma única expressão:"
+  },
+  "165": {
+   "Params[2]": "Os olhos da mecanoide vermelha brilham de entusiasmo."
+  },
+  "166": {
+   "Params[2]": "Tive pouco tempo para preparar a cerimônia. Mas trouxe uma \"surpresa\" de presente!"
+  },
+  "181": {
+   "Params[2]": "Um mecanoide voador entrega um diamante vermelho translúcido a Zero. Ela o aceita e o observa com intensidade."
+  },
+  "182": {
+   "Params[2]": "Não lembro quem disse... Mas parece que esta é uma forma \"romântica\" de demonstrar \"amor\". Um dia tão \"memorável\" merece uma cerimônia assim, não acha?"
+  },
+  "183": {
+   "Params[2]": "E quero dizer algo sobre este diamante vermelho. Você citou alguns nomes ao conversar com aquele humano ontem. Parecem ter muito \"significado\" para você."
+  },
+  "191": {
+   "Params[2]": "V-você está bem? É o que chamam de \"felicidade\"? Ou é \"tristeza\"? Gostou dos presentes? Ou... fiz algo errado?"
+  },
+  "192": {
+   "Params[2]": "Eu só queria fazer mais por você. Quanto mais, melhor. Isso não é... \"amor\"?"
+  },
+  "193": {
+   "Params[2]": "Cativa do \"amor\" e de outros sentimentos, Zero não entende as lágrimas de Nanami. Por um instante, a lógica de sua programação se desorganiza."
+  },
+  "194": {
+   "Params[2]": "—\"Eu só queria fazer mais por você.\" A frase soa exatamente como \"Eu só queria fabricar mais papel\"."
+  }
+ },
+ "moviezx02610ba": {
+  "20": {
+   "Params[2]": "Entrei no Projeto Arca há muitos anos como membro central da Igreja e, junto com Trailblazer, lancei o primeiro ataque contra os humanos em \"Eden\"."
+  },
+  "49": {
+   "Params[2]": "Correto. E, infelizmente, o equipamento é o núcleo da \"Torre Cinzenta\"."
+  },
+  "51": {
+   "Params[2]": "Como ele atende a todas as necessidades de processamento da Igreja, e a \"Engrenagem\" liderou a construção da \"Torre Cinzenta\", provavelmente enfrentaremos uma segurança pesada."
+  },
+  "54": {
+   "Params[2]": "A comunicação entre os devotos do \"Santuário\" é transparente."
+  },
+  "55": {
+   "Params[2]": "Deve ser normal numa organização de mecanoides tão grande... Mas isso não é um pouco...?"
+  }
+ },
+ "moviezx02611ba": {
+  "33": {
+   "Params[2]": "Não adianta tentar fazê-los entender. Esses robôs foram programados para \"ajudar e cuidar dos humanos\". Para sua lógica, a condição dessas pessoas já prova que estão certos."
+  }
+ },
+ "moviezx02611ea": {
+  "17": {
+   "Params[2]": "Mal podem ser chamadas de \"pernas\". Parecem mais um par de galhos mortos envolvidos em papel enrugado."
+  },
+  "26": {
+   "Params[2]": "Atrás dela, o mecanoide bestial, até então em silêncio, suspira."
+  },
+  "35": {
+   "Params[2]": "...M-Max..."
+  },
+  "42": {
+   "Params[2]": "A última cor nos olhos do humano pode ser descrita como \"calorosa\", como se visse uma viagem caleidoscópica levando-o ao futuro."
+  },
+  "44": {
+   "Params[2]": "Ele ergue lentamente o braço e desliga os interruptores piscantes do suporte de vida."
+  },
+  "52": {
+   "Params[2]": "A \"jornada\" chega depressa ao fim."
+  },
+  "55": {
+   "Params[2]": "Nanami se agacha. De olhos fechados, sente as \"emoções\" dos robôs médicos caídos."
+  },
+  "59": {
+   "Params[2]": "...Vamos até o \"terminal\"."
+  }
+ },
+ "moviezx02612ba": {
+  "3": {
+   "Params[2]": "O grupo finalmente chega ao amplo salão. No fim do \"núcleo\", o terminal pisca em azul. Um cabo luminoso, indicando sua operação, sobe até o teto. Nanami parece já ter visto essa cena, mas ela não se parece em nada com a anterior."
+  },
+  "4": {
+   "Params[2]": "Diante deles está um exército inteiro de máquinas da \"Engrenagem\", contra apenas os três."
+  },
+  "5": {
+   "Params[2]": "A mecanoide vermelha está à frente da \"Engrenagem\" e encara Nanami quando ela se aproxima."
+  },
+  "7": {
+   "Params[2]": "Nanami nem olha para a joia. Concluindo que a Sábia não gostou, Zero a joga sem cerimônia escada abaixo. O diamante rola e para entre escombros empoeirados de mecanoides."
+  },
+  "15": {
+   "Params[2]": "Por que faz essa expressão? Fizemos algo que a desagradou? Nossa oferenda de \"amor\" não é preciosa o bastante para sua revelação?"
+  },
+  "23": {
+   "Params[2]": "Zero para e ergue a cabeça, então se vira para observar o exército da \"Engrenagem\" atrás dela."
+  },
+  "25": {
+   "Params[2]": "Você disse que eu era sua \"amiga\"!"
+  },
+  "31": {
+   "Params[2]": "Nanami permanece impassível. Haicma avança um passo e aponta a foice para a mecanoide enlouquecida."
+  },
+  "39": {
+   "Params[2]": "Preciso cortar vocês dois... para realmente recuperar a Sábia."
+  },
+  "42": {
+   "Params[2]": "A uma ordem de Zero, a \"Engrenagem\" se prepara para lutar e convoca a Roda da Fortuna atrás dela."
+  },
+  "43": {
+   "Params[2]": "Uuuurgh... Cortem o traidor—!"
+  },
+  "45": {
+   "Params[2]": "Power!"
+  },
+  "47": {
+   "Params[2]": "O ar treme com a fúria de Nanami. Power desce e pousa diante da \"Engrenagem\". A motosserra começa a girar, lançando uma chuva de faíscas."
+  }
+ },
+ "moviezx02612ea": {
+  "5": {
+   "Params[2]": "Hipnotizada, a mecanoide sobe os degraus entoando o título de Nanami. Olha para ela com devoção, como uma fanática perdida buscando a vontade de seu deus."
+  },
+  "34": {
+   "Params[2]": "Eu-amo-você-"
+  },
+  "37": {
+   "Params[2]": "A voz da mecanoide começa a se distorcer. A mão direita paira por um segundo e então cai."
+  },
+  "39": {
+   "Params[2]": "Nanami não sabe quem começou—"
+  },
+  "61": {
+   "Params[2]": "Ardendo como o Sol, Spooner brilha mais que tudo para os soldados enlouquecidos da \"Engrenagem\"."
+  },
+  "62": {
+   "Params[2]": "Ele não entende o que é um \"terminal\" nem como alcançar a \"redenção\" mencionada por Nanami. Mas continua, e continuará para sempre, seguindo-a."
+  },
+  "64": {
+   "Params[2]": "Spooner..."
+  },
+  "71": {
+   "Params[2]": "Clang—!"
+  },
+  "80": {
+   "Params[2]": "Clang—!"
+  },
+  "82": {
+   "Params[2]": "As batidas metálicas parecem apressar a Sagemachina."
+  },
+  "85": {
+   "Params[2]": "Clang—!"
+  },
+  "90": {
+   "Params[2]": "Clang—!"
+  }
+ },
+ "moviezx02613ba": {
+  "5": {
+   "Params[2]": "Antes que Nanami diga qualquer coisa, a voz fria e vazia da Gestalt ecoa pelo espaço."
+  },
+  "9": {
+   "Params[2]": "A humanidade acabará perecendo. A Gestalt nunca duvidou disso, e a conclusão se repete em todos os futuros possíveis. Por isso, mesmo nos futuros abençoados pela primavera, não há humanos à vista."
+  },
+  "10": {
+   "Params[2]": "Ela afasta os dados e segue em frente. Embora não consiga ver a Gestalt, ergue a cabeça e declara:"
+  },
+  "15": {
+   "Params[2]": "A Gestalt faz uma pausa, como se calculasse o motivo da resposta de Nanami."
+  },
+  "25": {
+   "Params[2]": "Mas não é isso... Máquinas assim fazem parte do nosso futuro. É isso mesmo que quer ver, mecha babushka?"
+  },
+  "28": {
+   "Params[2]": "Você não entende, mecha babushka..."
+  },
+  "67": {
+   "Params[2]": "Entendo que você, a entidade chamada Nanami, pretende investigar todos os futuros possíveis derivados de cada acontecimento. Isso seria impossível sem a ajuda da Gestalt."
+  },
+  "73": {
+   "Params[2]": "A Gestalt volta a ficar em silêncio."
+  },
+  "75": {
+   "Params[2]": "A resposta talvez seja fruto de outro cálculo. A Gestalt escolheu a opção com a maior chance de sucesso."
+  },
+  "76": {
+   "Params[2]": "Nanami sabe que a Gestalt consegue compreender tudo neste mundo: ciência, desastres e o futuro. Tudo, exceto a humanidade, o único peixe que escapa à imensa correnteza de dados."
+  }
+ },
+ "moviezx02614ba": {
+  "10": {
+   "Params[2]": "Operando em capacidade máxima, a Gestalt consegue deduzir diferentes caminhos para os possíveis desfechos do mundo. Nanami guardará todos em suas memórias."
+  },
+  "11": {
+   "Params[2]": "As simulações da Gestalt não influenciam o que ocorre no mundo real. Sempre que Nanami toma uma decisão em um ponto do tempo, um futuro possível é selecionado. Ao avançar, infinitas possibilidades voltam a surgir."
+  },
+  "15": {
+   "Params[2]": "Aquela chamada Nanami. Você está prestes a entrar na simulação. Confirma?"
+  },
+  "35": {
+   "Params[2]": "Aquela chamada Nanami. Você está prestes a entrar na terceira simulação. Confirma?"
+  },
+  "42": {
+   "Params[2]": "...Iniciando a décima segunda reconstrução do mundo... 25%..."
+  },
+  "44": {
+   "Params[2]": "Aquela chamada Nanami. Deseja confirmar..."
+  },
+  "46": {
+   "Params[2]": "Aquela chamada Nanami... O que é isso?"
+  },
+  "51": {
+   "Params[2]": "Mecha babushka, já assistiu a um filme chamado \"Círculo Oceânico\"?"
+  },
+  "64": {
+   "Params[2]": "...Eu gosto muito dele, mecha babushka. Então vamos continuar. A próxima simulação, por favor."
+  },
+  "73": {
+   "Params[2]": "Inúmeros cenários \"SE\" que abrangem todos os caminhos possíveis."
+  }
+ },
+ "moviezx02619ba": {
+  "14": {
+   "Params[2]": "Onde está o futuro em que humanos e máquinas vivem felizes lado a lado?"
+  },
+  "23": {
+   "Params[2]": "O espaço muda. Nanami vê o Comandante em uma cama em Babylonia. Liv está ao lado, com um frame diferente."
+  },
+  "26": {
+   "Params[2]": "A simulação existe apenas no espaço de dados da Gestalt e não afeta o que aconteceu no passado nem o que acontece agora."
+  }
+ },
+ "moviezx02620ba": {
+  "39": {
+   "Params[2]": "Por algum motivo, não posso encontrá-la pessoalmente. O meu \"eu\" original está no centro desta nave."
+  },
+  "58": {
+   "Params[2]": "O ar ao redor se contorce. O corpo da garota mergulha na escuridão infinita, quase se dissolvendo."
+  }
+ },
+ "moviezx02621ba": {
+  "3": {
+   "Params[2]": "Eden continua girando. Diante das possíveis consequências do envio de \"Empyrea\", Babylonia mobilizou todo o pessoal disponível para se preparar para qualquer eventualidade."
+  },
+  "65": {
+   "Params[2]": "Mecha babushka, me passe as coordenadas."
+  },
+  "70": {
+   "Params[2]": "Nanami olha para Eden no céu. Haicma provavelmente já conseguiu sair de Babylonia com eles."
+  },
+  "72": {
+   "Params[2]": "A Gestalt fica em silêncio."
+  },
+  "116": {
+   "Params[2]": "Talvez tenha escolhido as correntes do destino. Mas o destino é cheio de reviravoltas, e uma delas é a humanidade, algo que nem os cálculos da Gestalt conseguiram captar."
+  }
+ }
+}

@@ -51,7 +51,7 @@
     "90": {"_quem": "Gray First Officer", "_tipo": "301", "Params[1]": ["Gray First Officer", "Imediato Cinza"], "Params[2]": ["Gray Flag, this is First Formation. Our ammunition is almost gone.", "Bandeira Cinza, aqui é Primeira Formação. Nossa munição está quase acabando."]},
     "93": {"_quem": "", "_tipo": "301", "Params[2]": ["BOOM—", "LANÇA—"]},
     "94": {"_quem": "Gray First Officer", "_tipo": "301", "Params[1]": ["Gray First Officer", "Imediato Cinza"], "Params[2]": ["Gray Flag, First Formation is out of ammunition. We only have small arms left for self-defense.", "Bandeira Cinza, Primeira Formação está sem munição. Só temos armas pequenas para autodefesa."]},
-    "99": {"_quem": "", "_tipo": "301", "Params[2]": ["BOOM—BOOM—", "Boom-Boom-"]},
+    "99": {"_quem": "", "_tipo": "301", "Params[2]": ["BOOM—BOOM—", "Boom-Boom—"]},
     "100": {"_quem": "Gray First Officer", "_tipo": "301", "Params[1]": ["Gray First Officer", "Imediato Cinza"], "Params[2]": ["Requesting access to secondary channel.", "Solicitando acesso ao canal secundário."]},
     "101": {"_quem": "Gray First Officer", "_tipo": "301", "Params[1]": ["Gray First Officer", "Imediato Cinza"], "Params[2]": ["Commandant, this ship has nothing left to fire.", "Comandante, este navio não tem mais nada para disparar."]},
     "102": {"_tipo": "302", "Params[1]": ["Return to the main fleet immediately.", "Retorne à frota principal imediatamente."]},

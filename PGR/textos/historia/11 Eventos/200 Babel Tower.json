@@ -75,7 +75,7 @@
     "20": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["Alright then. Any battle intensity works, I'll be able to collect more data comprehensively.", "Tudo bem, então. Qualquer intensidade de batalha funciona, eu vou ser capaz de coletar mais dados abrangentemente."]},
     "21": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["Well, I've told you everything you need to know. I'll tell you the rest inside the tower.", "Bem, eu já disse tudo o que você precisa saber. Vou te dizer o resto dentro da torre."]},
     "22": {"_quem": "Asimov", "_tipo": "301", "Params[2]": ["Hopefully, you can provide more useful combat data to make all this overtime worthwhile.", "Espero que possa fornecer dados de combate mais úteis para fazer todas essas horas extras valerem a pena."]},
-    "23": {"_tipo": "302", "Params[1]": ["Me too...", "(Tira um punhado de pó de ouro) Eu também..."]}
+    "23": {"_tipo": "302", "Params[1]": ["Me too...", "Eu também..."]}
   },
   "assets/temp/bytes/client/movie/movies/moviehd00201bc.tab.bytes": {
     "_nome": "Bai Ze Chamber",

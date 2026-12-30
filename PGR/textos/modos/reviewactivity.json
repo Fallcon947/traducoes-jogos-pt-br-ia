@@ -6,7 +6,7 @@
     "10": {"TextFormat": ["<color=#34AFF8>{0}</color> {1}", "<color=#34AFF8>{0}</color> {1}"]},
     "12": {"TextFormat": ["You have reached Area <color=#34AFF8>{0}</color>", "Você alcançou a Área <color=#34AFF8>{0}</color>"]},
     "26": {"TextFormat": ["<color=#34AFF8>{0}</color> day(s) from now", "Faltam <color=#34AFF8>{0}</color> dia(s)"]},
-    "28": {"TextFormat": ["You've been on missions in Babylonia for <color=#34AFF8>{0}</color> days this year.", "Você esteve em missões na Babylonia por <color=#34AFF8>{0}</color> dias este ano."]},
+    "28": {"TextFormat": ["You've been on missions in Babylonia for <color=#34AFF8>{0}</color> days this year.", "Você esteve em missões em Babylonia por <color=#34AFF8>{0}</color> dias este ano."]},
     "29": {"TextFormat": ["You have used <color=#34AFF8>{0}</color>ml Serum", "Você usou <color=#34AFF8>{0}</color>ml de Soro"]},
     "30": {"TextFormat": ["You have used  <color=#34AFF8>{0}</color> Cog(s)", "Você usou <color=#34AFF8>{0}</color> Engrenagem(ns)"]},
     "34": {"TextFormat": ["You have reached [{1}] Affection\\nwith <color=#34AFF8><size=50>{0}</size></color> member(s)", "Você alcançou a Afinidade [{1}]\\ncom <color=#34AFF8><size=50>{0}</size></color> membro(s)"]},

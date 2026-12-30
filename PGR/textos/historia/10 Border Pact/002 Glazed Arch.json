@@ -35,7 +35,7 @@
     "17": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["...What a waste of ammunition.", "Que desperdício de munição."]},
     "18": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["And you even got yourself a face mask of fermented apples and melons.", "E você até conseguiu uma máscara de maçãs e melões fermentados."]},
     "19": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["Pah! Get lost!", "Pah! Cai fora!"]},
-    "21": {"_quem": "", "_tipo": "301", "Params[2]": ["Karenina callously snatches a crusty towel from the ground, dried for who knows how long. She abstractedly scrubs her face in several ups and downs, then walks off on her own.", "Karenina pegam uma toalha crusto do chão, secam por quem sabe por quanto tempo. Ela esfrega o rosto em vários altos e baixos, e depois sai sozinha."]}
+    "21": {"_quem": "", "_tipo": "301", "Params[2]": ["Karenina callously snatches a crusty towel from the ground, dried for who knows how long. She abstractedly scrubs her face in several ups and downs, then walks off on her own.", "Karenina pega uma toalha crusto do chão, secam por quem sabe por quanto tempo. Ela esfrega o rosto em vários altos e baixos, e depois sai sozinha."]}
   },
   "assets/temp/bytes/client/movie/movies/moviebj00105ba.tab.bytes": {
     "_nome": "Dream Terrace",
@@ -80,7 +80,7 @@
     "64": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["H-huh? Oh, no. I just... think we should help him finish his last act.", "H-huh? Não, eu só... Acho que devemos ajudá-lo a terminar seu último ato."]},
     "65": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["To pine for a turn that will never arrive, to wait for a Godot that never comes... For any artist or performer... That's too cruel a fate.", "Para ansiar por uma volta que nunca chegará, para esperar por um Godot que nunca vem... Para qualquer artista ou artista... É um destino muito cruel."]},
     "66": {"_tipo": "302", "Params[1]": ["...Then let's get the show going.", "Então vamos começar o show."]},
-    "67": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Yes! Thank you, Commandant!", "Sim! Obrigado, Comandante!"]},
+    "67": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Yes! Thank you, Commandant!", "Sim! Obrigada, Comandante!"]},
     "69": {"_quem": "", "_tipo": "301", "Params[2]": ["—The performance will be beginning shortly. Please take your seats.—", "- A apresentação começará em breve. Por favor, sentem-se."]},
     "70": {"_quem": "", "_tipo": "301", "Params[2]": ["\"——Wait-droids will be serving complimentary fruit platters and face towels. Please feel free to employ their services——\"", "\"...---Wait-droids servirão pratos de frutas e toalhas de rosto. Por favor, sinta-se livre para empregar seus serviços...\""]},
     "72": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["I found records of this play in the WGAA archives. Looks like the plot concerned a main character provoking some soldiers in an attempt to start a fight.", "Achei registros dessa peça nos arquivos da WGAA. Parece que o enredo dizia respeito a um personagem principal provocando alguns soldados na tentativa de começar uma luta."]},

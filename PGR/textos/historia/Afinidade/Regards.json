@@ -55,7 +55,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg15506ea.tab.bytes": {
     "_nome": "Regards",
-    "4": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Then... goodbye, Conductor.", "Então... Adeus, Maestro."]},
+    "4": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Then... goodbye, Conductor.", "Então... Adeus, Regente."]},
     "5": {"_tipo": "302", "Params[1]": ["Bye.", "Tchau."]},
     "7": {"_quem": "", "_tipo": "301", "Params[2]": ["The show has ended, and the night has sunk deep. It's time for farewells.", "O show terminou, e a noite foi fundo. É hora de despedidas."]},
     "9": {"_quem": "", "_tipo": "301", "Params[2]": ["The evening breeze grazes streets with scattered lights, past the dancing shadows of trees that rustle softly in response.", "A brisa da noite pasta ruas com luzes dispersas, passando pelas sombras dançantes de árvores que rugem suavemente em resposta."]},
@@ -75,9 +75,9 @@
     "79": {"_quem": "", "_tipo": "301", "Params[2]": ["She tries to ignore the flutter in her heart, yet her parched lips can only produce meaningless excuses.", "Ela tenta ignorar o movimento em seu coração, mas seus lábios secos só podem produzir desculpas sem sentido."]},
     "81": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Without you, I might've stayed lost in that half-empty shell of a memory, never seen again...", "Sem você, eu poderia ter ficado perdido naquela memória vazia, nunca mais vista."]},
     "82": {"_quem": "", "_tipo": "301", "Params[2]": ["No, she didn't mean to say something so shallow, but that person had probably already guessed her true feelings.", "Não, ela não quis dizer algo tão superficial, mas essa pessoa já deve ter adivinhado seus sentimentos verdadeiros."]},
-    "88": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["...Conductor, could you stay a little longer?", "...Condutor, pode ficar mais um pouco?"]},
+    "88": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["...Conductor, could you stay a little longer?", "...Regente, pode ficar mais um pouco?"]},
     "93": {"_quem": "", "_tipo": "301", "Params[2]": ["Her racing heart makes her body act before reason takes over.", "Seu coração acelerado faz seu corpo agir antes que a razão assuma o controle."]},
-    "100": {"_quem": "", "_tipo": "301", "Params[2]": ["Selena gently tugs at the person's sleeve. She abandons the reserve that has bound her until now.", "Selena gentilmente puxam a manga da pessoa. Ela abandona a reserva que a amarrou até agora."]},
+    "100": {"_quem": "", "_tipo": "301", "Params[2]": ["Selena gently tugs at the person's sleeve. She abandons the reserve that has bound her until now.", "Selena gentilmente puxa a manga da pessoa. Ela abandona a reserva que a amarrou até agora."]},
     "103": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Just like how you stood close to me just now... I want to be close to you too.", "Assim como você ficou perto de mim agora... Eu também quero estar perto de você."]},
     "104": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Promise me, tomorrow, the day after, or in some distant future, you'll stay by my side, just like today.", "Prometa-me, amanhã, no dia seguinte, ou em um futuro distante, você ficará ao meu lado, como hoje."]},
     "105": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["We've already lost so much time... From now on, I want to hold onto every second with you.", "Já perdemos tanto tempo... De agora em diante, quero ficar com você a cada segundo."]},
@@ -99,9 +99,9 @@
     "157": {"_tipo": "302", "Params[1]": ["I will never leave you alone again, Selena.", "Nunca mais vou deixá-lo sozinho, Selena."]},
     "164": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["...I know.", "...Eu sei."]},
     "173": {"_quem": "", "_tipo": "301", "Params[2]": ["She carefully holds onto this warmth, burying her cheek into your hand.", "Ela cuidadosamente se agarra a esse calor, enterrando sua bochecha em sua mão."]},
-    "174": {"_tipo": "109", "Params[1]": ["<color=#06414Dff><size=50>No matter how far apart we are,\\n\\nI'll carry these words with me, always.</size></color>", "<color=#06414Dff><size=50>Não importa o quão longe estejamos, \\n  \\n Levarei estas palavras comigo, sempre.</size></color>"]},
+    "174": {"_tipo": "109", "Params[1]": ["<color=#06414Dff><size=50>No matter how far apart we are,\\n\\nI'll carry these words with me, always.</size></color>", "<color=#06414Dff><size=50>Por mais longe que estejamos,\\n\\nvou levar estas palavras comigo, sempre.</size></color>"]},
     "175": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["No matter how far apart we are, I'll carry these words with me, always.", "Não importa o quanto estejamos separados, sempre levarei essas palavras comigo."]},
-    "176": {"_tipo": "109", "Params[1]": ["<color=#06414Dff><size=50>With your promise,\\n\\nI will never again be lost in endless darkness.</size></color>", "<color=#06414Dff><size=50>Com sua promessa, \\n  \\n Nunca mais me perderei em uma escuridão infinita.</size></color>"]},
+    "176": {"_tipo": "109", "Params[1]": ["<color=#06414Dff><size=50>With your promise,\\n\\nI will never again be lost in endless darkness.</size></color>", "<color=#06414Dff><size=50>Com a sua promessa,\\n\\nnunca mais vou me perder na escuridão sem fim.</size></color>"]},
     "177": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["As long as I have your promise, I won't be lost in the dark again.", "Enquanto eu tiver sua promessa, não estarei perdido no escuro novamente."]},
     "182": {"_quem": "", "_tipo": "301", "Params[2]": ["After repeated tests show that her frame is safe and her M.I.N.D. stable, Selena is finally allowed to join the Task Force for simple surface missions.", "Após testes repetidos, mostram que seu frame está seguro e sua M.I.N.D. estável, Selena finalmente é permitido a se juntar à Força-Tarefa para missões simples de superfície."]},
     "186": {"_quem": "", "_tipo": "301", "Params[2]": ["Selena softly sighs when her feet touch the soil once more.", "Selena suspira suavemente quando seus pés tocam o solo mais uma vez."]},
@@ -130,10 +130,10 @@
     "228": {"_quem": "", "_tipo": "301", "Params[2]": ["No one notices as the iris placed on the desk turns transparent before dissolving into specks of light and fading away.", "Ninguém percebe que a íris colocada na mesa fica transparente antes de dissolver em pedaços de luz e desaparecer."]},
     "229": {"_quem": "", "_tipo": "301", "Params[2]": ["And the entire world is also about to be nurtured and reborn in this darkness, reborn anew.", "E o mundo inteiro também está prestes a ser nutrido e renascer nesta escuridão, renascer de novo."]},
     "234": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>08:30 PM</size></color>", "<color=#ffffffff><size=45>08: 30 PM</size></color>"]},
-    "235": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>Line Spacing: 0</size></color>", "<color=#ffffffff><size=45>espaço de linha: 0</size></color>"]},
-    "236": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>Days since the completion of \"The New Earth Codex\": ▁▅▃▃▅</size></color>", "<color=#ffffffff><size=45>Dias desde a conclusão do \"Novo Codex da Terra\": ▁▅▃▃▅</size></color>"]},
-    "237": {"_quem": "", "_tipo": "301", "Params[2]": ["08:30 PM\\nLine Spacing: 0\\nDays since the completion of \"The New Earth Codex\": ▁▅▃▃▅", "08: 30 PM \\n Espaço de Linha: 0 \\n Dias desde a conclusão do \"Novo Codex da Terra\": ▁▅▃▃▅"]},
-    "239": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>Line Spacing: 1</size></color>", "<color=#ffffffff><size=45>espaço de linha: 1</size></color>"]},
-    "240": {"_quem": "", "_tipo": "301", "Params[2]": ["08:30 PM\\nLine Spacing: 1\\nDays since the completion of \"The New Earth Codex\": ▁▅▃▃▅", "08: 30 PM \\n Espaço de Linha: 1 \\n Dias desde a conclusão do \"Novo Codex da Terra\": ▁▅▃▃▅"]}
+    "235": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>Line Spacing: 0</size></color>", "<color=#ffffffff><size=45>Espaçamento entre linhas: 0</size></color>"]},
+    "236": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>Days since the completion of \"The New Earth Codex\": ▁▅▃▃▅</size></color>", "<color=#ffffffff><size=45>Dias desde a conclusão do \"Códice da Nova Terra\": ▁▅▃▃▅</size></color>"]},
+    "237": {"_quem": "", "_tipo": "301", "Params[2]": ["08:30 PM\\nLine Spacing: 0\\nDays since the completion of \"The New Earth Codex\": ▁▅▃▃▅", "08: 30 PM \\n Espaçamento entre linhas: 0 \\n Dias desde a conclusão do \"Códice da Nova Terra\": ▁▅▃▃▅"]},
+    "239": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>Line Spacing: 1</size></color>", "<color=#ffffffff><size=45>Espaçamento entre linhas: 1</size></color>"]},
+    "240": {"_quem": "", "_tipo": "301", "Params[2]": ["08:30 PM\\nLine Spacing: 1\\nDays since the completion of \"The New Earth Codex\": ▁▅▃▃▅", "08: 30 PM \\n Espaçamento entre linhas: 1 \\n Dias desde a conclusão do \"Códice da Nova Terra\": ▁▅▃▃▅"]}
   }
 }

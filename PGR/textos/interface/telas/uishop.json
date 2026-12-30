@@ -367,13 +367,13 @@
   "prefab:resource/matrix/fcb845b0af990a11.uab": {
     "_nome": "assets/product/ui/prefab/uiaccumulateexpendshoplog.prefab",
     "-8916592048494899311": {"m_Text": ["New", "Novo"]},
-    "-8770965731284531897": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]},
+    "-8770965731284531897": {"m_Text": ["Go to Babylonia", "Ir para Babylonia"]},
     "-3576669608531195043": {"m_Text": ["Current", "Atual"]},
     "-1364595836880443579": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
     "-1128212881169694030": {"m_Text": ["Rules", "Regras"]},
     "-621981418111805523": {"m_Text": ["Guarantee Inheritance", "Herança garantida"]},
     "2875040971859418116": {"m_Text": ["Set", "Conjunto"]},
-    "6739262469444404273": {"m_Text": ["Go to Babylonia", "Ir para a Babylonia"]},
+    "6739262469444404273": {"m_Text": ["Go to Babylonia", "Ir para Babylonia"]},
     "7026185189638247907": {"m_Text": ["Same pool after update, same pool after update, same pool after update", "Mesmo pool após a atualização, mesmo pool após a atualização, mesmo pool após a atualização"]}
   }
 }

@@ -107,7 +107,7 @@
     "65": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["The piping still works here?", "O tubo ainda funciona aqui?"]},
     "67": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["It's more of a filter than a pipe, if anything. It purifies the rainwater collected above ground.", "É mais um filtro do que um tubo, se é que alguma coisa. Purifica a água da chuva coletada acima do solo."]},
     "68": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["Relax, though. Sure, it's not completely sterilized, but it's clean enough to drink.", "Relaxe, no entanto. Claro, não está completamente esterilizado, mas está limpo o suficiente para beber."]},
-    "69": {"_quem": "", "_tipo": "301", "Params[2]": ["Throwing the jiaozi into the pot, Changyu seasons them with a pinch of salt. The water quickly begins bubbling.", "Jogando o jiaozi no pote, Changyu os temperam com uma pitada de sal. A água começa a borbulhar rapidamente."]},
+    "69": {"_quem": "", "_tipo": "301", "Params[2]": ["Throwing the jiaozi into the pot, Changyu seasons them with a pinch of salt. The water quickly begins bubbling.", "Jogando o jiaozi no pote, Changyu os tempera com uma pitada de sal. A água começa a borbulhar rapidamente."]},
     "70": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["Almost there...", "Quase lá..."]},
     "71": {"_quem": "", "_tipo": "301", "Params[2]": ["He lightly rinses the plate in his hand with the boiling water.", "Ele lava levemente o prato em sua mão com a água fervente."]},
     "73": {"_quem": "Liv", "_tipo": "301", "Params[2]": ["What was that?", "O que foi isso?"]},
@@ -218,7 +218,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg11604ba.tab.bytes": {
     "_nome": "Changyu: Qilin IV",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["Putting on the heavy cloak and the tailor-made mask Changyu passed you, the two of you approach the heart of the abandoned dock.", "Colocando o manto pesado e a máscara feita sob medida Changyu passaram por vocês, vocês dois se aproximam do coração da doca abandonada."]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["Putting on the heavy cloak and the tailor-made mask Changyu passed you, the two of you approach the heart of the abandoned dock.", "Colocando o manto pesado e a máscara feita sob medida Changyu passou por vocês, vocês dois se aproximam do coração da doca abandonada."]},
     "4": {"_quem": "", "_tipo": "301", "Params[2]": ["You enter a small, half-collapsed room under the countless watchful eyes of the guards.", "Você entra em um pequeno quarto, meio desfeito, sob os incontáveis olhos vigilantes dos guardas."]},
     "6": {"_quem": "???", "_tipo": "301", "Params[2]": ["Wait there. Bossman will be with you in a sec.", "Espere aí. O chefe já vem."]},
     "7": {"_quem": "", "_tipo": "301", "Params[2]": ["The man in guard attire directs you further into the room.", "O homem de guarda te leva mais para o quarto."]},
@@ -248,7 +248,7 @@
     "40": {"_quem": "", "_tipo": "301", "Params[2]": ["Changyu ignores your question. He just... smiles, and stares, before reaching for your face.", "Changyu ignora sua pergunta. Ele só... Sorri e olha, antes de pegar seu rosto."]},
     "41": {"_tipo": "302", "Params[1]": ["(Stop him)", "(Pare ele)"], "Params[3]": ["(Let him touch you)", "Deixe-o tocar em você."]},
     "42": {"_quem": "", "_tipo": "301", "Params[2]": ["You go ahead and grab his hand, but the moment your hands meet, a piercing sting penetrates your arm.", "Vá em frente e pegue a mão dele, mas no momento em que suas mãos se encontram, uma picada penetra no seu braço."]},
-    "43": {"_quem": "", "_tipo": "301", "Params[2]": ["Changyu tenderly caresses your cheek, his fingertips moving lower and lower... until they stop by your neck.", "Changyu carinhosamente acariciam sua bochecha, suas pontas dos dedos se movendo cada vez mais baixo... até que eles parem pelo seu pescoço."]},
+    "43": {"_quem": "", "_tipo": "301", "Params[2]": ["Changyu tenderly caresses your cheek, his fingertips moving lower and lower... until they stop by your neck.", "Changyu carinhosamente acaricia sua bochecha, suas pontas dos dedos se movendo cada vez mais baixo... até que eles parem pelo seu pescoço."]},
     "44": {"_quem": "", "_tipo": "301", "Params[2]": ["All of a sudden, a piercing sting penetrates where he touches you.", "De repente, uma picada penetra onde ele toca em você."]},
     "45": {"_tipo": "302", "Params[1]": ["You...!", "Você...!"]},
     "46": {"_quem": "", "_tipo": "301", "Params[2]": ["Your body begins to numb, your vision getting blurry.", "Seu corpo começa a entorpecimento, sua visão fica embaçada."]},
@@ -367,7 +367,7 @@
     "9": {"_tipo": "302", "Params[1]": ["Is that... vital fluid?", "Isso é... Fluído vital?"]},
     "10": {"_quem": "", "_tipo": "301", "Params[2]": ["Your vision trails downward, and you find Changyu's body lying on yours.", "Sua visão se move para baixo, e você encontra o corpo de Changyu deitado no seu."]},
     "11": {"_tipo": "302", "Params[3]": ["Changyu!", "Changyu!"]},
-    "13": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant!", "(Puxa você para dentro da aeronave) Comandante!"]},
+    "13": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Commandant!", "Comandante!"]},
     "14": {"_quem": "", "_tipo": "301", "Params[2]": ["Hearing your voice, Lucia knocks out the remaining guard and hurries toward you with the rest of Gray Raven.", "Ouvindo sua voz, Lucia derruba o resto da guarda e corre em sua direção com o resto de Gray Raven."]},
     "15": {"_tipo": "302", "Params[1]": ["Is everyone alright?", "Estão todos bem?"]},
     "16": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Everyone's fine. It's just a flashbang.", "Todos estão bem. É só uma flashbang."]},
@@ -394,7 +394,7 @@
     "51": {"_quem": "", "_tipo": "301", "Params[2]": ["Changyu scratches his head, embarrassed.", "Changyu arranhões na cabeça, envergonhado."]},
     "55": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["Sorry for keeping this from y'all.", "Desculpe por esconder isso de vocês."]},
     "56": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["You were discovered the first time you set foot on the dock.", "Você foi descoberto na primeira vez que pôs os pés na doca."]},
-    "57": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["These were some dirty, rich folks screwing around. They didn't think Babylonia would get involved.", "Eram uns ricos sujos que estavam brincando. Eles não pensaram que Babylonia se envolveriam."]},
+    "57": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["These were some dirty, rich folks screwing around. They didn't think Babylonia would get involved.", "Eram uns ricos sujos que estavam brincando. Eles não pensaram que Babylonia se envolveria."]},
     "58": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["And when they realized that we knew each other, they came to me with an offer: remove the Babylonians, and they'll remove some of the more audacious terms on their deal with Akdilek.", "E quando perceberam que nos conhecíamos, vieram até mim com uma oferta: remover os babilônios, e eles removerão alguns dos termos mais audaciosos em seu acordo com Akdilek."]},
     "59": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["Audacious terms that I'd have to follow to get this—", "Termos audaciosos que eu teria que seguir para conseguir isso..."]},
     "60": {"_quem": "", "_tipo": "301", "Params[2]": ["He picks up the leather suitcase he threw aside and takes out an authenticator, carefully inspecting it.", "Ele pega a mala de couro que jogou de lado e tira um autenticador, inspecionando-a cuidadosamente."]},
@@ -407,7 +407,7 @@
     "68": {"_quem": "", "_tipo": "301", "Params[2]": ["He gives the authenticator in his hand a spin. Then he walks away and sits on a piece of rubble, mumbling to himself.", "Ele dá uma volta no autenticador em sua mão. Então ele se afasta e senta em um pedaço de escombro, murmurando para si mesmo."]},
     "69": {"_tipo": "302", "Params[1]": ["Why didn't you tell me the plan?", "Por que não me contou o plano?"]},
     "71": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["Would you have said yes?", "Você teria dito sim?"]},
-    "72": {"_tipo": "302", "Params[1]": ["No.", "Não."], "Params[3]": ["Maybe.", "(Troca as peças danificadas da arma) Talvez."]},
+    "72": {"_tipo": "302", "Params[1]": ["No.", "Não."], "Params[3]": ["Maybe.", "Talvez."]},
     "73": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["Duh! What do you think?", "Duh! O que você acha?"]},
     "74": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["Even if you agreed, your buddies here wouldn't!", "Mesmo que concordasse, seus amigos aqui não fariam isso!"]},
     "77": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["What exactly was the plan?", "Qual era o plano?"]},
@@ -446,6 +446,6 @@
     "123": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["I'll see you soon, 【kuroname】.", "Vejo você em breve, 【kuroname】."]},
     "124": {"_quem": "", "_tipo": "301", "Params[2]": ["He smiles at you and waves one last time, with a sincerity that you can perhaps recognize now.", "Ele sorri para você e acena uma última vez, com uma sinceridade que talvez possa reconhecer agora."]},
     "125": {"_quem": "Changyu", "_tipo": "301", "Params[2]": ["Next time I'll be an open book.", "Da próxima vez, serei um livro aberto."]},
-    "126": {"_quem": "", "_tipo": "301", "Params[2]": ["With that, Changyu dashes away through the ruins, leaping from one broken wall to another, looking almost lighter than he ever was, as he vanishes from your sight...", "Com isso, Changyu corram pelas ruínas, saltando de uma parede quebrada para outra, parecendo quase mais leve do que ele já foi, enquanto ele desaparece de sua vista..."]}
+    "126": {"_quem": "", "_tipo": "301", "Params[2]": ["With that, Changyu dashes away through the ruins, leaping from one broken wall to another, looking almost lighter than he ever was, as he vanishes from your sight...", "Com isso, Changyu corra pelas ruínas, saltando de uma parede quebrada para outra, parecendo quase mais leve do que ele já foi, enquanto ele desaparece de sua vista..."]}
   }
 }

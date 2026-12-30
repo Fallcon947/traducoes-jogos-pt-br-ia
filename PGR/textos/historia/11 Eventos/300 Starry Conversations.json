@@ -49,7 +49,7 @@
     "64": {"_quem": "Club Member", "_tipo": "301", "Params[1]": ["Club Member", "Membro do Clube"], "Params[2]": ["What do you mean? It's clearly a win-win situation!", "O que quer dizer? É claramente uma situação de vitória!"]},
     "65": {"_quem": "Club Member", "_tipo": "301", "Params[1]": ["Club Member", "Membro do Clube"], "Params[2]": ["And I guarantee you that whatever you find in that box will be so captivating that you'll want to join us regardless.", "E garanto que o que encontrar nessa caixa será tão cativante que quer se juntar a nós."]},
     "66": {"_quem": "Club Member", "_tipo": "301", "Params[1]": ["Club Member", "Membro do Clube"], "Params[2]": ["At the very least, you can give it to someone you care about on this day. Think of the surprise you will share when you open it together! Our members will definitely deliver a proper dose of starry romance!", "No mínimo, pode dar para alguém que você gosta neste dia. Pense na surpresa que compartilharão quando abrirem juntos! Nossos membros definitivamente entregarão uma dose adequada de romance estrelado!"]},
-    "67": {"_quem": "", "_tipo": "301", "Params[2]": ["With 70 percent sincerity and 30 percent confidence, he makes it hard for you to reject him.", "Com  70  - Por cento de sinceridade.  30  Por cento de confiança, ele torna difícil para você rejeitá-lo."]},
+    "67": {"_quem": "", "_tipo": "301", "Params[2]": ["With 70 percent sincerity and 30 percent confidence, he makes it hard for you to reject him.", "Com 70% de sinceridade e 30% de confiança, ele torna difícil dizer não."]},
     "69": {"_quem": "", "_tipo": "301", "Params[2]": ["And his words have indeed made you curious about the \"captivating\" mystery box.", "E suas palavras realmente o deixaram curioso sobre a caixa misteriosa \"cativante\"."]},
     "70": {"_tipo": "302", "Params[1]": ["...Want to give it a shot, Bianca?", "...Quer tentar, Bianca?"]},
     "72": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["It sounds interesting, but I'm not good at this kind of game...", "Parece interessante, mas não sou bom nesse tipo de jogo..."]},
@@ -143,8 +143,8 @@
   "assets/temp/bytes/client/movie/movies/movieqx00204ba.tab.bytes": {
     "_nome": "Starry Conversations",
     "5": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Wow! Can Nanami open it? Now?", "Uau! Pode abrir Nanami? Agora?"]},
-    "6": {"_quem": "", "_tipo": "301", "Params[2]": ["With your approval, Nanami immediately goes after the wrapping paper, but she suddenly stops before tearing it apart. She shakes the mystery box, and it makes a quiet grating sound inside.", "Com sua aprovação, Nanami vão imediatamente atrás do papel de embrulho, mas ela de repente pára antes de rasgá-lo. Ela sacode a caixa misteriosa, e faz um som silencioso dentro."]},
-    "7": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["If this is a mystery box, won't it be cool if Nanami can guess what's inside before opening it?", "Se esta é uma caixa misteriosa, não seria legal se Nanami pudessem adivinhar o que tem dentro antes de abri-la?"]},
+    "6": {"_quem": "", "_tipo": "301", "Params[2]": ["With your approval, Nanami immediately goes after the wrapping paper, but she suddenly stops before tearing it apart. She shakes the mystery box, and it makes a quiet grating sound inside.", "Com sua aprovação, Nanami vai imediatamente atrás do papel de embrulho, mas ela de repente pára antes de rasgá-lo. Ela sacode a caixa misteriosa, e faz um som silencioso dentro."]},
+    "7": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["If this is a mystery box, won't it be cool if Nanami can guess what's inside before opening it?", "Se esta é uma caixa misteriosa, não seria legal se Nanami pudesse adivinhar o que tem dentro antes de abri-la?"]},
     "9": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Hmm, it's pretty light... Don't tell me you didn't actually put anything in there, Commandant?", "É bem leve... Não me diga que você não colocou nada lá, Comandante?"]},
     "11": {"_tipo": "302", "Params[1]": ["That can't be...", "Isso não pode ser..."]},
     "12": {"_quem": "Nanami", "_tipo": "301", "Params[2]": ["Well, then I'm going to guess that it's a secret component to upgrade Power!", "Então vou adivinhar que é um componente secreto para atualizar o Power!"]},
@@ -167,7 +167,7 @@
     "16": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I-I-I—why are you giving me a gift out of nowhere?! What's your agenda?", "Por que está me dando um presente do nada? Qual é o seu plano?"]},
     "17": {"_quem": "", "_tipo": "301", "Params[2]": ["Karenina does not wait for you to answer before she tears the wrapper off loudly as if trying to shift the focus.", "Karenina não espera que você responda antes que ela arranque o invólucro alto como se estivesse tentando mudar o foco."]},
     "19": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["One... two... tickets to the Space Museum?", "Uma... Dois... Bilhetes para o Museu Espacial?"]},
-    "21": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I'm not petty! Since you gave me these, I-I'll go with you... But I'm only going because I'm interested in the Big Bang!", "Não sou mesquinho! Já que me deu isso, vou com você... Mas só vou porque estou interessado no Big Bang!"]}
+    "21": {"_quem": "Karenina", "_tipo": "301", "Params[2]": ["I'm not petty! Since you gave me these, I-I'll go with you... But I'm only going because I'm interested in the Big Bang!", "Não sou mesquinho! Já que me deu isso, vou com você... Mas só vou porque estou interessada no Big Bang!"]}
   },
   "assets/temp/bytes/client/movie/movies/movieqx00220ba.tab.bytes": {
     "_nome": "Starry Conversations",
@@ -175,7 +175,7 @@
     "5": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["You went all this way to give me this?", "Você fez todo esse caminho para me dar isso?"]},
     "6": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["Isn't that a little... And I thought it was some kind of emergency.", "Isso não é um pouco... E eu pensei que era algum tipo de emergência."]},
     "7": {"_quem": "", "_tipo": "301", "Params[2]": ["He stares at the gift for a few seconds before sighing resignedly and opening it.", "Ele olha para o presente por alguns segundos antes de suspirar resignada e abri-lo."]},
-    "9": {"_quem": "", "_tipo": "301", "Params[2]": ["There is a wooden music box inside. Watanabe winds it up, and the music box starts playing a lullaby about stars.", "Tem uma caixa de música de madeira dentro. Watanabe terminam, e a caixa de música começa a tocar uma canção de ninar sobre estrelas."]},
+    "9": {"_quem": "", "_tipo": "301", "Params[2]": ["There is a wooden music box inside. Watanabe winds it up, and the music box starts playing a lullaby about stars.", "Tem uma caixa de música de madeira dentro. Watanabe termina, e a caixa de música começa a tocar uma canção de ninar sobre estrelas."]},
     "11": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["...I haven't seen something like this for a very long time. The kids in the Oasis will love it.", "Não vejo algo assim há muito tempo. As crianças do Oásis vão adorar."]},
     "12": {"_quem": "Watanabe", "_tipo": "301", "Params[2]": ["I was wondering why the kids kept asking for stories about immortals visiting our realms. They must have heard something from the adults.", "Eu estava me perguntando por que as crianças ficavam perguntando por histórias sobre imortais visitando nossos reinos. Devem ter ouvido algo dos adultos."]},
     "13": {"_tipo": "302", "Params[1]": ["Do you need a storyteller? I can improvise with you.", "Precisa de um contador de histórias? Posso improvisar com você."]},
@@ -301,7 +301,7 @@
     "7": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["What is worth all your effort just to give me this...?", "O que vale todo o seu esforço só para me dar isso...?"]},
     "8": {"_tipo": "302", "Params[1]": ["(Explain where the mystery box comes from)", "(Explique de onde vem a caixa misteriosa)"]},
     "10": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["Valentine's Day... You still care about something like this even now?", "Dia dos Namorados... Ainda se importa com algo assim?"]},
-    "12": {"_quem": "", "_tipo": "301", "Params[2]": ["That said, Luna finally reaches out and takes the box. She opens the box slowly to find an intricate hourglass inside—glow-in-the-dark stars are revealed once the sand is emptied on one side.", "Dito isso, Luna finalmente alcançam e pegam a caixa. Ela abre a caixa lentamente para encontrar uma ampulheta intrincada dentro de estrelas brilhantes no escuro são reveladas uma vez que a areia é esvaziada de um lado."]},
+    "12": {"_quem": "", "_tipo": "301", "Params[2]": ["That said, Luna finally reaches out and takes the box. She opens the box slowly to find an intricate hourglass inside—glow-in-the-dark stars are revealed once the sand is emptied on one side.", "Dito isso, Luna finalmente alcança e pegam a caixa. Ela abre a caixa lentamente para encontrar uma ampulheta intrincada dentro de estrelas brilhantes no escuro são reveladas uma vez que a areia é esvaziada de um lado."]},
     "13": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["Stars within the sand? Hmm... They're certainly hard to see when they're buried inside.", "Estrelas dentro da areia? Hmm... Eles são difíceis de ver quando estão enterrados lá dentro."]},
     "15": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["A heart is equally hard to see when it's buried beneath the surface.", "Um coração é igualmente difícil de ver quando está enterrado sob a superfície."]},
     "17": {"_quem": "Luna", "_tipo": "301", "Params[2]": ["Are you someone who sees the truth, then? Perhaps I do expect something more from you, even though I shouldn't...", "Você é alguém que vê a verdade, então? Talvez eu espere algo mais de você, mesmo que eu não devesse..."]}
@@ -317,7 +317,7 @@
     "10": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["Now I'm wondering if you really didn't know what was inside.", "Agora me pergunto se você realmente não sabia o que estava dentro."]},
     "11": {"_quem": "", "_tipo": "301", "Params[2]": ["Wanshi flips open the book as he says that. After speed-reading through it, his eyes suddenly light up a bit.", "Wanshi abre o livro como ele diz. Depois de ler rápido através dele, seus olhos de repente se iluminam um pouco."]},
     "13": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["Hold on... this author knows his stuff. According to this, the place with the best magnetic field for sleeping... is that breakroom.", "Espere... Este autor sabe suas coisas. De acordo com isso, o lugar com o melhor campo magnético para dormir... É aquela sala de descanso."]},
-    "14": {"_quem": "", "_tipo": "301", "Params[2]": ["Wanshi stands up and gathers his things, seemingly preparing to leave for a better magnetic field.", "Wanshi levantam-se e recolhem as suas coisas, aparentemente preparando-se para partir para um melhor campo magnético."]},
+    "14": {"_quem": "", "_tipo": "301", "Params[2]": ["Wanshi stands up and gathers his things, seemingly preparing to leave for a better magnetic field.", "Wanshi levanta-se e recolhe as suas coisas, aparentemente preparando-se para partir para um melhor campo magnético."]},
     "16": {"_quem": "Wanshi", "_tipo": "301", "Params[2]": ["Do you want to join me, Commandant? His theory claims that that room offers the best sleeping experience.", "Quer se juntar a mim, Comandante? Sua teoria afirma que esse quarto oferece a melhor experiência de sono."]},
     "17": {"_tipo": "302", "Params[1]": ["If you say so. Yawn... I'm a little tired anyway.", "Se você diz. Yawn... Estou um pouco cansado mesmo."]}
   },
@@ -334,13 +334,13 @@
     "15": {"_tipo": "302", "Params[1]": ["Does this standing pole form a rest sign with the jumbled wires above?!", "Este poste de pé forma um sinal de descanso com os fios misturados acima?"]},
     "17": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["\"The night is long that never finds the day.\"", "A noite é longa e nunca encontra o dia."]},
     "18": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Indeed, what we see to be true might not be the truth.", "Na verdade, o que vemos ser verdade pode não ser a verdade."]},
-    "19": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Thank you, Commandant. I'll remember to look at the world from more perspectives.", "Obrigado, Comandante. Vou me lembrar de olhar o mundo de mais perspectivas."]}
+    "19": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Thank you, Commandant. I'll remember to look at the world from more perspectives.", "Obrigada, Comandante. Vou me lembrar de olhar o mundo de mais perspectivas."]}
   },
   "assets/temp/bytes/client/movie/movies/movieqx00219ba.tab.bytes": {
     "_nome": "Starry Conversations",
     "4": {"_quem": "No. 21", "_tipo": "301", "Params[2]": ["Sniff. It doesn't smell suspicious. Should be safe.", "Cheire. Não cheira a suspeito. Deve ser seguro."]},
     "5": {"_tipo": "302", "Params[1]": ["It's safe!", "É seguro!"]},
-    "6": {"_quem": "No. 21", "_tipo": "301", "Params[2]": ["Noctis gave me a box last time. It exploded when I opened it and covered my face with grease.", "Noctis me deram uma caixa da última vez. Explodiu quando eu abri e cobri meu rosto com gordura."]},
+    "6": {"_quem": "No. 21", "_tipo": "301", "Params[2]": ["Noctis gave me a box last time. It exploded when I opened it and covered my face with grease.", "Noctis me deu uma caixa da última vez. Explodiu quando eu abri e cobri meu rosto com gordura."]},
     "7": {"_quem": "No. 21", "_tipo": "301", "Params[2]": ["He also gave me a box the time before that. My hands were stuck to the box with glue when I opened it.", "Ele também me deu uma caixa antes disso. Minhas mãos estavam presas na caixa com cola quando a abri."]},
     "8": {"_quem": "No. 21", "_tipo": "301", "Params[2]": ["And the time before that time...", "E antes daquela vez..."]},
     "9": {"_tipo": "302", "Params[1]": ["It's the person that's suspicious, not the box!", "É a pessoa que é suspeita, não a caixa!"]},
@@ -445,7 +445,7 @@
   },
   "assets/temp/bytes/client/movie/movies/movieqx00227ba.tab.bytes": {
     "_nome": "Starry Conversations",
-    "4": {"_quem": "Bambinata", "_tipo": "301", "Params[2]": ["Hmm... A mystery box... Do you wish Bambinata to open it with her eyes closed, Commandant?", "Hmm... Uma caixa misteriosa... Deseja que Bambinata abram de olhos fechados, Comandante?"]},
+    "4": {"_quem": "Bambinata", "_tipo": "301", "Params[2]": ["Hmm... A mystery box... Do you wish Bambinata to open it with her eyes closed, Commandant?", "Hmm... Uma caixa misteriosa... Deseja que Bambinata abra de olhos fechados, Comandante?"]},
     "5": {"_tipo": "302", "Params[1]": ["Just how you usually unwrap a box is fine.", "Como você normalmente desembrulha uma caixa é bom."], "Params[3]": ["(Explain the mystery box)", "(Explique a caixa misteriosa)"]},
     "6": {"_quem": "Bambinata", "_tipo": "301", "Params[2]": ["Okay, Bambinata understood.", "Ok, Bambinata entendido."]},
     "7": {"_quem": "", "_tipo": "301", "Params[2]": ["With care, she takes the gift and opens it gracefully on the table.", "Com cuidado, ela pega o presente e o abre graciosamente na mesa."]},

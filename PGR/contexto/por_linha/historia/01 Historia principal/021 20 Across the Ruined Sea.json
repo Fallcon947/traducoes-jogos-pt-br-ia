@@ -1,0 +1,416 @@
+{
+ "moviezx03001ba": {
+  "332": {
+   "Params[2]": "Segundo Bianca, o \"Phantom Tracer\", em forma de lanterna, permite reconstruir o passado de uma área específica."
+  },
+  "338": {
+   "Params[2]": "O \"Phantom Tracer\" preenche essa lacuna. Como a superfície está repleta de Vírus Punishing, podemos usá-lo para descobrir o passado de uma região."
+  },
+  "347": {
+   "Params[2]": "E, como a decodificação envolve o Vírus Punishing, estabelecer uma conexão profunda com a M.I.N.D. enquanto o rastreador está ativo cobra do comandante mais do que o normal."
+  },
+  "353": {
+   "Params[2]": "Noan chegou a Babylonia há pouco. Se os pesquisadores só concluíram o Phantom Tracer depois disso, Stigmata deve ser muito recente."
+  },
+  "358": {
+   "Params[2]": "Quanto ao aparelho em si... Não havia um local adequado em Babylonia, e já era tarde para testá-lo na superfície."
+  }
+ },
+ "moviezx03002ba": {
+  "78": {
+   "Params[2]": "Vesalius."
+  }
+ },
+ "moviezx03002ea": {
+  "176": {
+   "Params[2]": "\"Clang— nhec...\""
+  }
+ },
+ "moviezx03003ba": {
+  "83": {
+   "Params[1]": "A conexão profunda com a M.I.N.D. tem alcance limitado. Preciso ir com ela."
+  }
+ },
+ "moviezx03004ea": {
+  "85": {
+   "Params[2]": "É um cilindro com desenhos infantis feitos com marcador. O revestimento está um pouco enferrujado, mas o aparelho parece bem cuidado, embora seja muito diferente dos fornecidos por Babylonia."
+  },
+  "88": {
+   "Params[1]": "Agradeço."
+  },
+  "98": {
+   "Params[2]": "Olá, pessoal de Babylonia. Meu nome é Grace. Minha equipe e eu impedimos o fechamento do portão."
+  },
+  "101": {
+   "Params[2]": "Grace?"
+  }
+ },
+ "moviezx03006ba": {
+  "17": {
+   "Params[2]": "Precisa reduzir as baixas para, no máximo, vinte por cento. Babylonia não tem tantos soldados para desperdiçar!"
+  },
+  "135": {
+   "Params[2]": "Precisamos da autorização de um comandante para abrir esta caixa de suprimentos."
+  },
+  "147": {
+   "Params[2]": "Como assim? Um amigo de Babylonia avisou que o Parlamento não pretende impedir a Maré de entrar no mar. O que podemos fazer além de recuar?"
+  },
+  "153": {
+   "Params[2]": "Os corpos deles ainda estão aqui! Vamos abandonar a capitã Bianca, ver o vírus entrar no mar e devorar o mundo, enquanto nos escondemos como covardes em Babylonia?"
+  },
+  "225": {
+   "Params[2]": "\"Aqui é o Comandante da Gray Raven, enviando uma comunicação programada a Babylonia.\""
+  },
+  "286": {
+   "Params[2]": "\"Não forçamos Babylonia a decidir. É só uma declaração. Seja qual for a decisão, alguém precisa se sacrificar aqui por algo mais importante.\""
+  }
+ },
+ "moviezx03007ba": {
+  "312": {
+   "Params[2]": "O Phantom Tracer está revidando a invasão…"
+  }
+ },
+ "moviezx03008ba": {
+  "70": {
+   "Params[2]": "Lucia olha o céu enquanto embainha a katana. Talvez Babylonia esteja ali. Lee e Liv esperam seu retorno."
+  },
+  "76": {
+   "Params[2]": "Nós e a Força Purificadora fizemos o possível para eliminá-las... Mesmo assim, muitas Heterocriaturas romperam nossa defesa e avançaram para o interior. Se encontrarem abrigos ou áreas de conservação ocupados, muitos inocentes vão morrer."
+  },
+  "79": {
+   "Params[2]": "Babylonia aprovou o envio das armas para conter e eliminar a Maré na entrada do mar. Mas reunir tantas armas e tropas exige mais alguns dias."
+  },
+  "129": {
+   "Params[1]": "Lucia, contate Babylonia agora..."
+  },
+  "202": {
+   "Params[2]": "Ninguém mais em Babylonia faria isso."
+  },
+  "211": {
+   "Params[1]": "Valeu, Kamui."
+  },
+  "244": {
+   "Params[2]": "Uma embarcação leve de Babylonia se aproxima rapidamente. Deve ser Vera e a Cerberus."
+  }
+ },
+ "moviezx03009ba": {
+  "3": {
+   "Params[2]": "Por coincidência, Lee e Liv se encontram diante do comando de Babylonia. Lee acena com o documento na mão."
+  },
+  "56": {
+   "Params[2]": "Mas... O Comandante também é essencial a esses frames. Sem essa pessoa, já teríamos morrido... Não, talvez nosso fim fosse pior que a morte."
+  },
+  "71": {
+   "Params[2]": "Mas a única da Scarab em Babylonia é Yata... Está de prontidão com Harley Jo, seu comandante temporário."
+  },
+  "80": {
+   "Params[2]": "Lee quase esqueceu que o irmão já é comandante. Sem perceber, Murray se tornou essencial a Babylonia."
+  },
+  "115": {
+   "Params[2]": "IR-22... IR-22..."
+  },
+  "137": {
+   "Params[2]": "Está dizendo que Babylonia não pode impedir o desastre sozinha...?"
+  },
+  "239": {
+   "Params[2]": "Você se feriu, Comandante?"
+  },
+  "243": {
+   "Params[1]": "Não, mas a Força Purificadora..."
+  }
+ },
+ "moviezx03009ea": {
+  "30": {
+   "Params[2]": "É um prazer, Comandante da Gray Raven..."
+  },
+  "73": {
+   "Params[2]": "Ha, aprendeu essa educação com o pessoal de Babylonia?"
+  },
+  "76": {
+   "Params[2]": "Isso... Rosetta, não precisa de tanta formalidade. Se a Maré contaminar o oceano, a União da Rota Ártica será devastada, já que depende quase inteiramente dele."
+  },
+  "94": {
+   "Params[2]": "Comandante... Desta vez, luto por mim, e não estou sozinha... Toda a ARU lutará por si mesma, pelo futuro!"
+  }
+ },
+ "moviezx03010ba": {
+  "37": {
+   "Params[1]": "Entendido..."
+  },
+  "75": {
+   "Params[2]": "Pouco mais de dez da \"Revelação Escarlate\" sobreviveram... Têm sorte de estar vivos, mas viver neste mundo talvez seja outra desgraça."
+  },
+  "107": {
+   "Params[2]": "Ao saberem do incidente, Noan e Simon, comandante da Dark Aries, correm até lá e encontram os dois se enfrentando."
+  },
+  "221": {
+   "Params[2]": "Foi enviada a todos os comandantes, claro que ele vai receber. Veja, já estão se preparando para sair."
+  },
+  "274": {
+   "Params[2]": "Hehe, adoraria conversar, Chefe. Mas vou deixar a Dark Aries explicar. Eles partiram primeiro e não devem estar longe de vocês."
+  },
+  "278": {
+   "Params[3]": "Noan?"
+  },
+  "322": {
+   "Params[2]": "Acredito em você. \"Com o Chefe, tudo vai dar certo.\""
+  }
+ },
+ "moviezx03010ea": {
+  "13": {
+   "Params[2]": "Não acredito que Babylonia enviou tantas forças. Aquele \"Chefe\" realmente não está se poupando, como sempre."
+  }
+ },
+ "moviezx03011ba": {
+  "237": {
+   "Params[2]": "Bianca olha nos olhos de Chiko e vê a própria silhueta. A aparência original deste frame é, na verdade, seu lado \"Bruxa\"."
+  },
+  "278": {
+   "Params[2]": "Ela abre os olhos e percebe que a reinicialização do frame terminou. Está num canto intacto do aquário, com resquícios da Maré Vermelha ao redor."
+  },
+  "359": {
+   "Params[2]": "Daedalus...?"
+  },
+  "413": {
+   "Params[2]": "Mas, como uma aparência familiar pode ajudar a estabilizar a M.I.N.D., fizemos esse revestimento devido ao curto prazo de produção do frame..."
+  }
+ },
+ "moviezx03011ea": {
+  "15": {
+   "Params[2]": "Mesmo assim, a cor desperta nostalgia na garota. Ela se lembra do futuro que viu nos cálculos da Gestalt, muito tempo atrás."
+  }
+ },
+ "moviezx03012ba": {
+  "9": {
+   "Params[2]": "A costa está coberta de corpos e soldados feridos. Até você tem sangue por todo o corpo. De repente, uma silhueta aparece no mar."
+  },
+  "18": {
+   "Params[2]": "Um comandante dá a ordem com a voz trêmula. A Constructo desconhecida tem uma aura negra e assustadora. Os outros a encaram com medo e apontam as armas, como se ela pudesse cortar a garganta de todos com um simples gesto."
+  },
+  "32": {
+   "Params[2]": "A mulher desconhecida se aproxima. Seu frame é escuro e ela segura uma espada-cajado. A água carmesim ferve ao redor, fazendo-a parecer..."
+  },
+  "40": {
+   "Params[2]": "Aquele frame..."
+  },
+  "66": {
+   "Params[2]": "Acho que também cheguei ao fim... Recruta... Proteja nosso comandante..."
+  },
+  "71": {
+   "Params[2]": "O comandante segura o Constructo que cai. Ao mesmo tempo, o último Constructo de seu esquadrão avança e arranca o veterano das garras da morte."
+  },
+  "74": {
+   "Params[2]": "As baixas são devastadoras... Segundo os ensinamentos da F.O.S., com perdas desse nível, um comandante só pode organizar uma retirada e preservar o máximo de vidas possível antes que as tropas se desorganizem por completo."
+  },
+  "78": {
+   "Params[2]": "\"Quando a batalha chega a um impasse, os comandantes de campo devem decidir rapidamente. Em especial, devem tomar as medidas necessárias se as tropas precisarem ser evacuadas e reagrupadas.\""
+  },
+  "190": {
+   "Params[2]": "Bang! Bang!"
+  }
+ },
+ "moviezx03013ba": {
+  "3": {
+   "Params[2]": "Quando o corpo inerte de Lithos cai na superfície, muitos Corrompidos surgem na água e impedem Bianca de recuperar o frame dele."
+  },
+  "45": {
+   "Params[2]": "Não ouviu o pedido de ajuda dela?"
+  },
+  "78": {
+   "Params[2]": "Pedi ao Conselho Científico que desenvolvesse esse frame exclusivamente para você. Considere um presente. Estarei observando."
+  },
+  "130": {
+   "Params[2]": "O Conselho Científico usou tecidos da Mãe da Heterocolmeia para desenvolver esse dispositivo. Preciso admitir: o novo frame de Bianca é mais poderoso que o da maioria dos Constructos aqui."
+  },
+  "148": {
+   "Params[2]": "Bianca olha para Palma e assente com um sorriso. É o mesmo sorriso de antes. A aparência do frame já não importa, pois todos entendem claramente: Bianca continua sendo Bianca, mais determinada do que nunca."
+  },
+  "153": {
+   "Params[2]": "Volte sã e salva, Bianca! Ainda nem consegui olhar direito seu frame novo!"
+  }
+ },
+ "moviezx03013ea": {
+  "3": {
+   "Params[2]": "Depois de chamar \"Bianca\" pela última vez, Chiko caiu no mar. Não afundou: transformou-se em inúmeras partículas do Vírus Punishing, que aos poucos desapareceram no ar."
+  },
+  "4": {
+   "Params[2]": "Bianca estende a mão, mas não consegue segurar nada."
+  },
+  "5": {
+   "Params[2]": "A brisa do mar parece trazer as palavras que Chiko não terminou."
+  },
+  "10": {
+   "Params[2]": "Era isso que Chiko desejava?"
+  },
+  "11": {
+   "Params[2]": "Em seu último momento, ela deve ter sentido medo de perder a vida."
+  },
+  "12": {
+   "Params[2]": "Mas o medo é a origem de muitas emoções. É ele que impulsiona as pessoas."
+  },
+  "13": {
+   "Params[2]": "Os humanos são perfeitos porque são imperfeitos. A coragem de continuar vivendo vem de encarar as próprias fraquezas, não de negá-las ou afastá-las."
+  },
+  "14": {
+   "Params[2]": "Como disse Chiko, Bianca sabia que não havia mais salvação para ela. Por isso pôs fim ao seu sofrimento e seguiu em frente carregando essa culpa."
+  },
+  "15": {
+   "Params[2]": "Chiko... Vou carregar o peso da sua vida e seguir em frente."
+  },
+  "16": {
+   "Params[2]": "Um fragmento de núcleo se desprende do que resta do corpo de Chiko, como se ela tivesse ouvido a resposta de Bianca. O fragmento se deixa absorver pela lanterna de Bianca. Parece haver uma conexão entre os dois."
+  },
+  "20": {
+   "Params[2]": "Karenina chega da linha de defesa costeira. Depois de confirmar que Bianca está bem, volta-se para o fragmento, desconfiada."
+  },
+  "23": {
+   "Params[2]": "Espero que não seja alguma arma secreta dos Ascendentes..."
+  },
+  "24": {
+   "Params[2]": "Parece até um item que o chefão deixou cair..."
+  },
+  "27": {
+   "Params[2]": "Argh, Kamui... Pare de pensar nos seus jogos. Ainda precisamos limpar o campo de batalha."
+  },
+  "28": {
+   "Params[2]": "Depois de matar uma Heterocriatura que tentava rastejar até a costa, Wanshi também se aproxima."
+  },
+  "30": {
+   "Params[2]": "A onda de Heterocriaturas recuou quase por completo. Depois da derrota da Hetero-Humanoide, a supressão das Armas Ômega também se intensificou. Todos se reúnem perto da praia, contemplando aquela cena surreal."
+  },
+  "32": {
+   "Params[2]": "Enfim acabou... Bianca, Chiko..."
+  },
+  "34": {
+   "Params[2]": "Comandante... Acha que Chiko encontrou sua redenção no fim?"
+  },
+  "35": {
+   "Params[1]": "Nada pode salvar o coração das pessoas num campo de batalha."
+  },
+  "37": {
+   "Params[2]": "...É verdade. O coração humano é a última coisa que se consegue salvar numa guerra."
+  },
+  "38": {
+   "Params[1]": "Mesmo assim, acredito que a alma de Chiko, depois de tanto sofrimento..."
+  },
+  "39": {
+   "Params[1]": "Foi salva por Bianca."
+  },
+  "40": {
+   "Params[2]": "Hm...?"
+  },
+  "42": {
+   "Params[1]": "Mas dá para ver que ela está fazendo algo parecido."
+  },
+  "47": {
+   "Params[2]": "É mesmo. Também acredito que Bianca cumpriu a promessa que fez a Chiko."
+  },
+  "50": {
+   "Params[2]": "Sim. Assim como a Gray Raven sempre cumpre suas promessas."
+  },
+  "55": {
+   "Params[1]": "Que cara é essa, Lee?"
+  },
+  "57": {
+   "Params[2]": "Lee desvia o olhar, como se não quisesse que os outros vissem sua expressão."
+  },
+  "58": {
+   "Params[2]": "Nada. É só certo Comandante bancando o sentimental de novo."
+  },
+  "59": {
+   "Params[3]": "Como assim?"
+  },
+  "60": {
+   "Params[2]": "Lee realmente parece um pouco estranho. Nos últimos tempos, tem trabalhado no Conselho Científico, adaptando-se a um novo frame. Nem os outros membros da Gray Raven conseguem vê-lo com frequência."
+  },
+  "62": {
+   "Params[1]": "Aliás, esta é a primeira missão da Gray Raven reunida desde aquilo."
+  },
+  "64": {
+   "Params[2]": "Que bom que ainda se lembra de que estamos numa missão. Vamos limpar o campo de batalha primeiro."
+  },
+  "68": {
+   "Params[2]": "Liv olha para Lee e para você, enfim percebendo que há algo um pouco estranho."
+  },
+  "69": {
+   "Params[2]": "Claro. Concordo com o Comandante e com Lee. Só estou muito feliz por podermos lutar juntos e vencer de novo. A Gray Raven vai eliminar o resto das Heterocriaturas do lado oeste."
+  },
+  "70": {
+   "Params[2]": "Lucia é franca como sempre."
+  },
+  "73": {
+   "Params[2]": "O que foi?"
+  },
+  "76": {
+   "Params[2]": "Não... Mas fazia muito tempo que não ficávamos juntos assim. Estou tão feliz, Lucia!"
+  },
+  "81": {
+   "Params[2]": "Esta grande batalha está prestes a terminar com o pôr do sol. Na praia devastada pela guerra, Lee franze a testa e olha fixamente para o ponto onde a Hetero-Humanoide desapareceu."
+  }
+ },
+ "moviezx03014ba": {
+  "70": {
+   "Params[2]": "Ajuste do frame concluído. Todos os parâmetros normais."
+  },
+  "71": {
+   "Params[2]": "Bianca sai da sala de treinamento. Voltou ao frame Veritas depois de retornar a Babylonia."
+  },
+  "72": {
+   "Params[1]": "Corrigiu a instabilidade da M.I.N.D. deste frame?"
+  },
+  "103": {
+   "Params[2]": "A testa de Hassen relaxa um pouco. Ele aponta para a taxa de baixas na tela. O número final é ainda menor que a estimativa da Gestalt."
+  },
+  "107": {
+   "Params[2]": "Só lamento não termos recuperado o frame de Lithos."
+  },
+  "109": {
+   "Params[2]": "Eu já me aproximava do lugar onde Lithos afundou quando muitas Heterocriaturas surgiram do mar. Quando acabamos com elas, o frame havia desaparecido."
+  },
+  "111": {
+   "Params[1]": "Apareceram de propósito para retirar o frame de Lithos antes que você o recuperasse."
+  },
+  "250": {
+   "Params[2]": "Estrela da Vida, quarto de comandantes."
+  },
+  "254": {
+   "Params[2]": "Ela pega o pequeno terminal danificado e abre uma pasta de imagens oculta pelo nível máximo de permissão de comandante."
+  },
+  "274": {
+   "Params[2]": "Teasell não entende por que sua antiga comandante quer fotografar um traidor, mas já não deseja descobrir os motivos das mudanças dela. Decidiu deixá-los."
+  },
+  "279": {
+   "Params[2]": "Bambinata assente obedientemente. Segue a instrução de Vanessa, fica ao lado de Teasell e faz uma pose \"para a foto\"."
+  },
+  "341": {
+   "Params[2]": "Espero que aquele Chefe se arrependa de ter passado três meses na cama sem fazer nada quando vir meu rosto."
+  },
+  "346": {
+   "Params[2]": "Se aquele Chefe insiste em pedir desculpas e agradecer, não me importo de aceitar."
+  },
+  "355": {
+   "Params[2]": "Vanessa realmente nos salvou na evacuação da City 043."
+  },
+  "362": {
+   "Params[2]": "Liv e Lucia já haviam contado o que aconteceu na City 043."
+  },
+  "394": {
+   "Params[2]": "Além de não esperar o suficiente, chegou com 34 minutos de atraso."
+  },
+  "435": {
+   "Params[2]": "Que idiota, nem conseguiu se proteger. Até seus Constructos queriam jogar a vida fora. Se não fosse por mim, não estaria aqui."
+  },
+  "436": {
+   "Params[2]": "Faz ideia do estado em que estava naquela cama velha no porão? Sabe o trabalho que deu?"
+  },
+  "446": {
+   "Params[1]": "Você..."
+  },
+  "455": {
+   "Params[2]": "Hah... O Comandante da Gray Raven me servindo com tanta obediência? Essa é nova. Não estou acostumada."
+  },
+  "465": {
+   "Params[2]": "Como está se sentindo, Vanessa? Ah, Chefe, você também está aqui!"
+  }
+ }
+}
