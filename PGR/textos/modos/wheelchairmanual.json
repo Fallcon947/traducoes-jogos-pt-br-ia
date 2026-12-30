@@ -81,5 +81,13 @@
     "1004": {"Name": ["Norman Revival Plan", "Plano de Renascimento Normando"]},
     "1005": {"Name": ["Clash Reflection", "Reflexão de conflito"]},
     "1006": {"Name": ["Simulated Siege", "Cerco Simulado"]}
+  },
+  "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualcorereward.tab.bytes": {
+    "1": {"Name": ["Phase Rewards", null], "Desc": ["Phase Rewards", null]},
+    "2": {"Name": ["Phase Rewards", null], "Desc": ["Phase Rewards", null]},
+    "3": {"Name": ["Basic Protocol", null], "Desc": ["Basic Protocol", null]},
+    "4": {"Name": ["Basic Protocol", null], "Desc": ["Basic Protocol", null]},
+    "5": {"Name": ["Firestorm Research", null], "Desc": ["Firestorm Research", null]},
+    "6": {"Name": ["Thunderbolt Research", null], "Desc": ["Thunderbolt Research", null]}
   }
 }

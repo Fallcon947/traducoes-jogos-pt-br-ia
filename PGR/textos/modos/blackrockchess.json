@@ -991,15 +991,15 @@
     "102": {"Name": ["Chess Shop", "Loja de Xadrez"], "Desc": ["What supplies do you need? I'll help you.", "De que suprimentos você precisa? Eu ajudo."]}
   },
   "assets/temp/bytes/share/blackrockchess/blackrockchessstage.tab.bytes": {
-    "1": {"TargetDesc[0]": ["Learn the ropes.", "Aprenda o básico."]},
-    "2": {"TargetDesc[0]": ["Powerful enemies await", "Inimigos poderosos aguardam"]},
-    "3": {"TargetDesc[0]": ["Game difficulty has increased. Please be more cautious.", "A dificuldade do jogo aumentou. Tenha mais cautela."]},
-    "4": {"TargetDesc[0]": ["Some shark has been waiting for a long while. Watch out for its moves!", "Um certo tubarão espera há muito tempo. Cuidado com os movimentos dele!"]},
-    "5": {"TargetDesc[0]": ["A comprehensive game with two bosses.", "Uma partida completa com dois chefes."]},
-    "6": {"TargetDesc[0]": ["Less revivals. Stronger enemies. Higher points.", "Menos ressurreições. Inimigos mais fortes. Mais pontos."]},
-    "7": {"TargetDesc[0]": ["Less revivals. Stronger enemies. Higher points.", "Menos ressurreições. Inimigos mais fortes. Mais pontos."]},
-    "8": {"TargetDesc[0]": ["Less revivals. Stronger enemies. Higher points.", "Menos ressurreições. Inimigos mais fortes. Mais pontos."]},
-    "9": {"TargetDesc[0]": ["Less revivals. Stronger enemies. Higher points.", "Menos ressurreições. Inimigos mais fortes. Mais pontos."]}
+    "1": {"TargetDesc[0]": ["Learn the ropes.", "Aprenda o básico."], "Name": ["Prologue", null]},
+    "2": {"TargetDesc[0]": ["Powerful enemies await", "Inimigos poderosos aguardam"], "Name": ["Chapter 1", null]},
+    "3": {"TargetDesc[0]": ["Game difficulty has increased. Please be more cautious.", "A dificuldade do jogo aumentou. Tenha mais cautela."], "Name": ["Chapter 2", null]},
+    "4": {"TargetDesc[0]": ["Some shark has been waiting for a long while. Watch out for its moves!", "Um certo tubarão espera há muito tempo. Cuidado com os movimentos dele!"], "Name": ["Chapter 3", null]},
+    "5": {"TargetDesc[0]": ["A comprehensive game with two bosses.", "Uma partida completa com dois chefes."], "Name": ["Chapter 4", null]},
+    "6": {"TargetDesc[0]": ["Less revivals. Stronger enemies. Higher points.", "Menos ressurreições. Inimigos mais fortes. Mais pontos."], "Name": ["Chapter 1 β", null]},
+    "7": {"TargetDesc[0]": ["Less revivals. Stronger enemies. Higher points.", "Menos ressurreições. Inimigos mais fortes. Mais pontos."], "Name": ["Chapter 2 β", null]},
+    "8": {"TargetDesc[0]": ["Less revivals. Stronger enemies. Higher points.", "Menos ressurreições. Inimigos mais fortes. Mais pontos."], "Name": ["Chapter 3 β", null]},
+    "9": {"TargetDesc[0]": ["Less revivals. Stronger enemies. Higher points.", "Menos ressurreições. Inimigos mais fortes. Mais pontos."], "Name": ["Chapter 4 β", null]}
   },
   "assets/temp/bytes/client/blackrockchess/blackrockchessarchive.tab.bytes": {
     "1": {"Name": ["Mistery of Chess", "Mistério do Xadrez"], "UnlockTip": ["Clear ST-01 to unlock the story", "Conclua ST-01 para desbloquear a história"], "ArchiveDesc": ["Show me what else you have up your sleeve.", "Mostre o que mais você tem na manga."]},
@@ -1058,5 +1058,16 @@
     "43": {"Text[0]": ["Hehe... keep up with the fight!", "Hehe... acompanhe o ritmo da luta!"]},
     "44": {"Text[0]": ["Don't blame us for picking on you!", "Não reclame se a gente pegar no seu pé!"]},
     "45": {"Text[0]": ["Secret technique—copy and paste!", "Técnica secreta: copiar e colar!"]}
+  },
+  "assets/temp/bytes/share/blackrockchess/blackrockchesschapter.tab.bytes": {
+    "1": {"Name": ["Prologue", null]},
+    "2": {"Name": ["Chapter 1", null]},
+    "3": {"Name": ["Chapter 2", null]},
+    "4": {"Name": ["Chapter 3", null]},
+    "5": {"Name": ["Chapter 4", null]},
+    "6": {"Name": ["Chapter 1", null]},
+    "7": {"Name": ["Chapter 2", null]},
+    "8": {"Name": ["Chapter 3", null]},
+    "9": {"Name": ["Chapter 4", null]}
   }
 }

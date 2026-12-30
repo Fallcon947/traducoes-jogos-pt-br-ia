@@ -8,40 +8,6 @@
     "_nome": "assets/product/ui/prefab/uifightdlc/uitheatre5/theatre5paneltimer.prefab",
     "-192807097789291519": {"m_Text": ["Stage Countdown", "Contagem regressiva da fase"]}
   },
-  "prefab:resource/matrix/1ee5539486cb7ec9.uab": {
-    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkdatapanel.prefab",
-    "-6489993612497599773": {"m_Text": ["Resurrection", "Ressurreição"]},
-    "-2411030567462735779": {"m_Text": ["Resurrection", "Ressurreição"]},
-    "-1805662783168137141": {"m_Text": ["Under Maintenance...", "Em manutenção..."]},
-    "1353382519844991151": {"m_Text": ["Completed", "Concluído"]},
-    "1534967272323015718": {"m_Text": ["Here is the tutorial content", "Aqui fica o conteúdo do tutorial"]},
-    "2187101565219136615": {"m_Text": ["Luna Tutorial", "Tutorial da Luna"]},
-    "2453738459379134301": {"m_Text": ["You", "Você"]},
-    "8646507584075229410": {"m_Text": ["Enemy", "Inimigo"]},
-    "-8966436832460429423": {"m_Text": ["Return to Default", "Voltar ao padrão"]},
-    "-8445428997558039946": {"m_Text": ["Return to Default", "Voltar ao padrão"]},
-    "-4791220466309583477": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
-    "-2711878122402328911": {"m_Text": ["Return to Default", "Voltar ao padrão"]},
-    "-1193739358835422295": {"m_Text": ["Practice Settings", "Configurações de Treino"]},
-    "-45370846523706138": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
-    "6379849093069775232": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
-    "6387403915185409224": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
-    "7146954780514448777": {"m_Text": ["Setting Name", "Nome da Configuração"]},
-    "8553364443900335516": {"m_Text": ["Setting Name", "Nome da Configuração"]}
-  },
-  "prefab:resource/matrix/262fb11bf8101636.uab": {
-    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinktargetpanel.prefab",
-    "-276773458273618901": {"m_Text": ["Break", "Quebra"]},
-    "478744096828003929": {"_antes": {"m_Text": ["OD Phase", "Fase OD"]}, "m_Text": ["OD阶段", "Fase OD"]},
-    "8591507686193018808": {"_antes": {"m_Text": ["Boss Name", "Nome do chefe"]}, "m_Text": ["BOSS名字", "Nome do CHEFE"]}
-  },
-  "prefab:resource/matrix/71644f64c0b06559.uab": {
-    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkchatroulette.prefab",
-    "-5040047607290184525": {"m_Text": ["In Use", "Em uso"]},
-    "-3690665963364278476": {"m_Text": ["Well Played!", "Bem jogado!"]},
-    "3686993991492287633": {"m_Text": ["Cancel", "Cancelar"]},
-    "6456963278382393806": {"m_Text": ["Emoji Description", "Descrição do emoji"]}
-  },
   "prefab:resource/matrix/a5816e26d6730f6a.uab": {
     "_nome": "assets/product/ui/componentprefab/uifightdlc/common/interact/panelinteract.prefab",
     "-7866243006989044757": {"m_Text": ["Placeholder text", "Placeholder text"]},
@@ -50,12 +16,6 @@
     "-2376997770014915196": {"m_Text": ["Placeholder text", "Placeholder text"]},
     "1831690744287062577": {"m_Text": ["Placeholder text", "Placeholder text"]},
     "4323028761302980742": {"m_Text": ["[Enemy Toughness Break]", "[Quebra de Resistência do Inimigo]"]}
-  },
-  "prefab:resource/matrix/ad584a9cbdb2b6b0.uab": {
-    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkguidetipstypeconversation.prefab",
-    "-8485000456227787257": {"m_Text": ["Connecting", "Conectando"]},
-    "-7177171423113378499": {"m_Text": ["Skip", "Pular"]},
-    "-5869291020313498818": {"m_Text": ["Connecting", "Conectando"]}
   },
   "prefab:resource/matrix/cd57edbf60441399.uab": {
     "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkteaminfo.prefab",
@@ -69,13 +29,6 @@
     "5728119094509018491": {"m_Text": ["Skill Name", "Nome da habilidade"]},
     "5874965583035584304": {"m_Text": ["My Name", "Meu nome"]},
     "6643943149722057965": {"m_Text": ["Skill Name", "Nome da habilidade"]}
-  },
-  "prefab:resource/matrix/eedc9779771c7ee6.uab": {
-    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkaffixtemplate.prefab",
-    "-51543931452435413": {"m_Text": ["Special Energy Bar", "Barra de energia especial"]},
-    "2239586788241120924": {"m_Text": ["Emoji Description", "Descrição do emoji"]},
-    "2919783533133248475": {"m_Text": ["In Use", "Em uso"]},
-    "8799287164909659208": {"m_Text": ["Well Played!", "Bem jogado!"]}
   },
   "prefab:resource/matrix/f85e62bf4fbb2086.uab": {
     "_nome": "assets/product/ui/prefab/uifightdlc/uitheatre5/uitheatre5fight.prefab",
@@ -164,5 +117,52 @@
     "-324557036979567436": {"m_Text": ["OD Phase", "Fase OD"]},
     "3437629800360343678": {"m_Text": ["Textual description placement", "Posição da descrição em texto"]},
     "3573703632541676856": {"m_Text": ["Select <color=#0c6bb3>this one</color>Select\nSelect <color=#0c6bb3>this one</color>Select", "Selecione <color=#0c6bb3>este</color>Selecione\nSelecione <color=#0c6bb3>este</color>Selecione"]}
+  },
+  "prefab:document/matrix/1ee5539486cb7ec9.uab": {
+    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkdatapanel.prefab",
+    "-6489993612497599773": {"m_Text": ["Resurrection", "Ressurreição"]},
+    "-2411030567462735779": {"m_Text": ["Resurrection", "Ressurreição"]},
+    "-1805662783168137141": {"m_Text": ["Under Maintenance...", "Em manutenção..."]},
+    "1353382519844991151": {"m_Text": ["Completed", "Concluído"]},
+    "1534967272323015718": {"m_Text": ["Here is the tutorial content", "Aqui fica o conteúdo do tutorial"]},
+    "2187101565219136615": {"m_Text": ["Luna Tutorial", "Tutorial da Luna"]},
+    "2453738459379134301": {"m_Text": ["You", "Você"]},
+    "8646507584075229410": {"m_Text": ["Enemy", "Inimigo"]},
+    "-8966436832460429423": {"m_Text": ["Return to Default", "Voltar ao padrão"]},
+    "-8445428997558039946": {"m_Text": ["Return to Default", "Voltar ao padrão"]},
+    "-4791220466309583477": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
+    "-2711878122402328911": {"m_Text": ["Return to Default", "Voltar ao padrão"]},
+    "-1193739358835422295": {"m_Text": ["Practice Settings", "Configurações de Treino"]},
+    "-45370846523706138": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
+    "6379849093069775232": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
+    "6387403915185409224": {"m_Text": ["Reset Training", "Reiniciar treinamento"]},
+    "7146954780514448777": {"m_Text": ["Setting Name", "Nome da Configuração"]},
+    "8553364443900335516": {"m_Text": ["Setting Name", "Nome da Configuração"]}
+  },
+  "prefab:document/matrix/262fb11bf8101636.uab": {
+    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinktargetpanel.prefab",
+    "-276773458273618901": {"m_Text": ["Break", "Quebra"]},
+    "478744096828003929": {"_antes": {"m_Text": ["OD阶段", "Fase OD"]}, "m_Text": ["OD Phase", null]},
+    "8591507686193018808": {"_antes": {"m_Text": ["BOSS名字", "Nome do CHEFE"]}, "m_Text": ["Boss Name", null]}
+  },
+  "prefab:document/matrix/71644f64c0b06559.uab": {
+    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkchatroulette.prefab",
+    "-5040047607290184525": {"m_Text": ["In Use", "Em uso"]},
+    "-3690665963364278476": {"m_Text": ["Well Played!", "Bem jogado!"]},
+    "3686993991492287633": {"m_Text": ["Cancel", "Cancelar"]},
+    "6456963278382393806": {"m_Text": ["Emoji Description", "Descrição do emoji"]}
+  },
+  "prefab:document/matrix/ad584a9cbdb2b6b0.uab": {
+    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkguidetipstypeconversation.prefab",
+    "-8485000456227787257": {"m_Text": ["Connecting", "Conectando"]},
+    "-7177171423113378499": {"m_Text": ["Skip", "Pular"]},
+    "-5869291020313498818": {"m_Text": ["Connecting", "Conectando"]}
+  },
+  "prefab:document/matrix/eedc9779771c7ee6.uab": {
+    "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkaffixtemplate.prefab",
+    "-51543931452435413": {"m_Text": ["Special Energy Bar", "Barra de energia especial"]},
+    "2239586788241120924": {"m_Text": ["Emoji Description", "Descrição do emoji"]},
+    "2919783533133248475": {"m_Text": ["In Use", "Em uso"]},
+    "8799287164909659208": {"m_Text": ["Well Played!", "Bem jogado!"]}
   }
 }

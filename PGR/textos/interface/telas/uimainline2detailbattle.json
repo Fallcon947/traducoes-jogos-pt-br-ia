@@ -1,5 +1,5 @@
 {
-  "prefab:resource/matrix/b0300ced7521181f.uab": {
+  "prefab:document/matrix/b0300ced7521181f.uab": {
     "_nome": "assets/product/ui/prefab/uimainline2detailbattle.prefab",
     "-8380926645821085601": {"m_Text": ["Quick Clear", "Limpeza rápida"]},
     "-7586771811537623047": {"m_Text": ["1-1 Unexpected Visitor Text Placeholder", "1-1 Texto placeholder de Visitante Inesperado"]},
@@ -16,15 +16,15 @@
     "4889872570141944260": {"m_Text": ["Complete all missions in 30s", "Complete todas as missões em 30s"]},
     "4951858121490499890": {"m_Text": ["Objectives", "Objetivos"]},
     "5437474700693859264": {"m_Text": ["A Nightmare placeholder", "Placeholder de Pesadelo"]},
-    "-4248740825629618482": {"m_Text": ["Starter", "Inicial"]},
     "-4083806879156411123": {"m_Text": ["Reset", "Redefinir"]},
     "-572985837753082693": {"m_Text": ["Reset", "Redefinir"]},
-    "646884696694292573": {"m_Text": ["Deploy", "Implantar"]},
-    "2131070956235384236": {"m_Text": ["Achievement", "Conquista"]},
-    "2198074444609371242": {"m_Text": ["Normal POV", "Ponto de vista normal"]},
-    "2916611112429258586": {"m_Text": ["Continue", "Continuar"]},
-    "5678529359820619351": {"m_Text": ["Deploy", "Implantar"]},
-    "7626170788675938712": {"m_Text": ["Unseen POV", "Ponto de vista invisível"]},
-    "8147550856110879082": {"m_Text": ["Continue", "Continuar"]}
+    "2198074444609371242": {"_antes": {"m_Text": ["Normal POV", "Ponto de vista normal"]}, "m_Text": ["Starter", null]},
+    "2916611112429258586": {"_antes": {"m_Text": ["Continue", "Continuar"]}, "m_Text": ["Deploy", null]},
+    "8147550856110879082": {"_antes": {"m_Text": ["Continue", "Continuar"]}, "m_Text": ["Deploy", null]},
+    "-3519647259000404200": {"m_Text": ["Continue", null]},
+    "-694224963152311863": {"m_Text": ["Continue", null]},
+    "2958750225336159516": {"m_Text": ["Normal POV", null]},
+    "3858618783341018723": {"m_Text": ["Achievement", "Conquista"]},
+    "7323324776110503214": {"m_Text": ["Unseen POV", "Ponto de vista invisível"]}
   }
 }

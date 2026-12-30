@@ -2,23 +2,6 @@
   "prefab:document/matrix/25703561c8526f13.uab": {
     "_nome": "assets/product/ui/componentprefab/uirestaurant/uirestaurant3dareatxt.prefab"
   },
-  "prefab:resource/matrix/25703561c8526f13.uab": {
-    "_nome": "assets/product/ui/componentprefab/uirestaurant/uirestaurant3dareatxt.prefab",
-    "-8059549990844282100": {"m_Text": ["Next Order:", "Próximo pedido:"]},
-    "-7766839111796390779": {"m_Text": ["Fruit Puff", "Fruit Puff"]},
-    "-7034778192626324903": {"m_Text": ["Dear customer, the Braised Pork Trotters you ordered has been delivered.\nYour collection code is: 526327", "Prezado cliente, o Braised Pork Trotters que você pediu foi entregue.\nSeu código de retirada: 526327"]},
-    "-4186684558335940797": {"m_Text": ["Full", "Cheio"]},
-    "-2872736275091416207": {"m_Text": ["Next Order:", "Próximo pedido:"]},
-    "-555728945589431493": {"m_Text": ["Material", "Material"]},
-    "370583558044893898": {"_antes": {"m_Text": ["Pause", "Pausar"]}, "m_Text": ["Paused", "Pausado"]},
-    "2143451841632664721": {"m_Text": ["Move In", "Mudar-se"]},
-    "2371279572693050885": {"m_Text": ["Staff and items in the new zone are not shared with the previous zone.", "Equipe e itens da nova zona não são compartilhados com a zona anterior."]},
-    "3242555996908759356": {"m_Text": ["Tap the empty space to close", "Toque na área vazia para fechar"]},
-    "4351793751358741199": {"m_Text": ["Reserved String", "Texto reservado"]},
-    "4552509177947914920": {"m_Text": ["Zone C", "Zona C"]},
-    "9111451094059753060": {"m_Text": ["Move In", "Mudar-se"]},
-    "9197940300398667981": {"m_Text": ["Zone C", "Zona C"]}
-  },
   "prefab:resource/matrix/4fef3bd7ba3545b0.uab": {
     "_nome": "assets/product/ui/componentprefab/uirestaurant/uiskilleffectactive_up.prefab",
     "-8797393883491049039": {"m_Text": ["Main", "Principal"]},

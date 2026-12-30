@@ -1,42 +1,3238 @@
 {
- "prefab:resource/matrix/5d3345aa8f56bad7.uab": {
-  "linhas removidas": 3
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_1002.tab.bytes": {
+  "textos novos": 7
  },
- "prefab:resource/matrix/97d3f59bdbd89a6e.uab": {
-  "linhas removidas": 29
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_1101.tab.bytes": {
+  "textos novos": 108,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_110101.tab.bytes": {
+  "textos novos": 3,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_1102.tab.bytes": {
+  "textos novos": 10,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2007.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2010.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2011.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2017.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2018.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_3010.tab.bytes": {
+  "textos novos": 5,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4010.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4034.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4037.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4038.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4044.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4045.tab.bytes": {
+  "textos novos": 34,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4046.tab.bytes": {
+  "textos novos": 11,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_5001.tab.bytes": {
+  "textos novos": 5,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500101.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500102.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500106.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500107.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600101.tab.bytes": {
+  "textos novos": 12
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600102.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600104.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_666666.tab.bytes": {
+  "textos novos": 10,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_7003.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_700302.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/share/commander/commanderitem.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/commander/commandermodule.tab.bytes": {
+  "textos novos": 18,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/commander/commanderskill.tab.bytes": {
+  "textos novos": 20,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualcorereward.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_100000301.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_100000401.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_100000701.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010201.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010301.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010401.tab.bytes": {
+  "textos novos": 13,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010501.tab.bytes": {
+  "textos novos": 53,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010801.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10019901.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_20700201.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_20700401.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_4047.tab.bytes": {
+  "textos novos": 7,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7001.tab.bytes": {
+  "textos novos": 17,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_700101.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_701010101.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010201.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_701020101.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010202.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_701020202.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010203.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010204.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010205.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_99999991.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/fuben/fubenonlinemsg.tab.bytes": {
+  "textos novos": 13
+ },
+ "assets/temp/bytes/client/activitycenter/activitycenter.tab.bytes": {
+  "textos novos": 82,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/activitycenter/activitycentertab.tab.bytes": {
+  "textos novos": 3,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100101_001.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100102_001.tab.bytes": {
+  "textos novos": 51,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_001.tab.bytes": {
+  "textos novos": 3,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_002.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_003.tab.bytes": {
+  "textos novos": 10,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_004.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_005.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_006.tab.bytes": {
+  "textos novos": 8,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100104_001.tab.bytes": {
+  "textos novos": 20,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100104_002.tab.bytes": {
+  "textos novos": 30,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_001.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_002.tab.bytes": {
+  "textos novos": 16,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_004.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_005.tab.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_006.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_007.tab.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_001.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_002.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_003.tab.bytes": {
+  "textos novos": 3,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_004.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_005.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_006.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_015.tab.bytes": {
+  "textos novos": 34,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_017.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_018.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_001.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_003.tab.bytes": {
+  "textos novos": 21,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_004.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_006.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_007.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_008.tab.bytes": {
+  "textos novos": 11,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_009.tab.bytes": {
+  "textos novos": 39,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_010.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_011.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_012.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_013.tab.bytes": {
+  "textos novos": 22,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_015.tab.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_016.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_097.tab.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_098.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_002.tab.bytes": {
+  "textos novos": 12
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_004.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_014.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_017.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_019.tab.bytes": {
+  "textos novos": 15
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_021.tab.bytes": {
+  "textos novos": 13
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_025.tab.bytes": {
+  "textos novos": 16
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_027.tab.bytes": {
+  "textos novos": 11
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_028.tab.bytes": {
+  "textos novos": 21
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_029.tab.bytes": {
+  "textos novos": 12
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_030.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_031.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_032.tab.bytes": {
+  "textos novos": 16
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_033.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_040.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_043.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_044.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_001.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_005.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_006.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_007.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_010.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_011.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_012.tab.bytes": {
+  "textos novos": 14
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_017.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_018.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_01.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_02.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_03.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_04.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_05.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_06.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_11011_01.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_11011_02.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_11011_03.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_01.tab.bytes": {
+  "textos novos": 23,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_02.tab.bytes": {
+  "textos novos": 22,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_03.tab.bytes": {
+  "textos novos": 24,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_05.tab.bytes": {
+  "textos novos": 30,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_06.tab.bytes": {
+  "textos novos": 14,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_07.tab.bytes": {
+  "textos novos": 18,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_08.tab.bytes": {
+  "textos novos": 13,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_09.tab.bytes": {
+  "textos novos": 20,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_10.tab.bytes": {
+  "textos novos": 10,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_14.tab.bytes": {
+  "textos novos": 28,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_15.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_16.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_17.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_18.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_19.tab.bytes": {
+  "textos novos": 11,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_20.tab.bytes": {
+  "textos novos": 8,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_21.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_22.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2006_02.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2006_03.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2006_04.tab.bytes": {
+  "textos novos": 16
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2007_001.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2007_002.tab.bytes": {
+  "textos novos": 21
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2007_003.tab.bytes": {
+  "textos novos": 21
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2008_001.tab.bytes": {
+  "textos novos": 26,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2008_002.tab.bytes": {
+  "textos novos": 35,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2008_003.tab.bytes": {
+  "textos novos": 36,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2009_001.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2009_002.tab.bytes": {
+  "textos novos": 23
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2009_003.tab.bytes": {
+  "textos novos": 28
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_001.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_002.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_003.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_004.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_005.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_006.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_007.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_008.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2013_004.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2014_001.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2014_003.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2014_004.tab.bytes": {
+  "textos novos": 11
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_002.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_004.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_006.tab.bytes": {
+  "textos novos": 18
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_007.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_011.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2016_004.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2016_006.tab.bytes": {
+  "textos novos": 17
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_001.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_002.tab.bytes": {
+  "textos novos": 19,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_003.tab.bytes": {
+  "textos novos": 46,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_004.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_005.tab.bytes": {
+  "textos novos": 16,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_006.tab.bytes": {
+  "textos novos": 27,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_007.tab.bytes": {
+  "textos novos": 34,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_008.tab.bytes": {
+  "textos novos": 44,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3004_004.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3013_001.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3013_002.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3013_003.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3013_004.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3014_002.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3014_003.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3014_004.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_001.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_002.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_003.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_004.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_005.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_006.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_001.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_002.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_003.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_004.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_005.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_006.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_007.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_001.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_002.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_003.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_004.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_005.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_006.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_001.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_002.tab.bytes": {
+  "textos novos": 18
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_003.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_004.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_005.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3019_001.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3019_002.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_001.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_002.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_003.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_004.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_009.tab.bytes": {
+  "textos novos": 5
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_010.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_011.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_003.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7001_001.tab.bytes": {
+  "textos novos": 13
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7001_003.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_001.tab.bytes": {
+  "textos novos": 13
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_003.tab.bytes": {
+  "textos novos": 7
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_004.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_005.tab.bytes": {
+  "textos novos": 14
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_006.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_007.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_008.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_009.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_011.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_012.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_013.tab.bytes": {
+  "textos novos": 8
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_015.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_017.tab.bytes": {
+  "textos novos": 23
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_020.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_024.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7777_001.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7777_003.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/draw/drawactivitytargetshow.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/draw/drawgrouprule.tab.bytes": {
+  "textos novos": 94
+ },
+ "assets/temp/bytes/share/race/racecharacter.tab.bytes": {
+  "textos novos": 30
+ },
+ "assets/temp/bytes/share/race/racedanmaku.tab.bytes": {
+  "textos novos": 40,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/race/raceguess.tab.bytes": {
+  "textos novos": 15
+ },
+ "assets/temp/bytes/share/race/raceguessoption.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/race/raceteam.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/race/racetitle.tab.bytes": {
+  "textos novos": 70,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/item/dlcmainlinequestitem.tab.bytes": {
+  "textos novos": 55,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramabubble.bytes": {
+  "textos novos": 1016,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramacaption.bytes": {
+  "textos novos": 1400,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramatext.bytes": {
+  "textos novos": 99,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/bigworld/fuben/stage.tab.bytes": {
+  "textos novos": 76,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_100000101.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10010301.tab.bytes": {
+  "textos novos": 17,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10010401.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10010501.tab.bytes": {
+  "textos novos": 7,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10019901.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023101.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023201.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023301.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023401.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023501.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023601.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_1101.tab.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_110101.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_1102.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700001.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700101.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700201.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700301.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700401.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700501.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700601.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_3017.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_6006.tab.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_6007.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_6008.tab.bytes": {
+  "textos novos": 16,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_6009.tab.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_700101.tab.bytes": {
+  "textos novos": 27,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70101.tab.bytes": {
+  "textos novos": 17,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70102.tab.bytes": {
+  "textos novos": 34,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_7010202.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70103.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70104.tab.bytes": {
+  "textos novos": 5,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70105.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/bigworldmainlineachievement.tab.bytes": {
+  "textos novos": 39,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/bigworldmainlinemain.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_10010101.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_10010301.tab.bytes": {
+  "textos novos": 19,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_10010501.tab.bytes": {
+  "textos novos": 7,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_10019901.tab.bytes": {
+  "textos novos": 20,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_4047.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_7001.tab.bytes": {
+  "textos novos": 11,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_7010201.tab.bytes": {
+  "textos novos": 7,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_7010202.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_7010205.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/miniactivity/dyemerge/dyemergecolormapper.tab.bytes": {
+  "textos novos": 27,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/gacha/gachafashionselfchoicegroup.tab.bytes": {
+  "textos novos": 23
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_100104.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1101.tab.bytes": {
+  "textos novos": 34,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_110101.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1102.tab.bytes": {
+  "textos novos": 10,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_2001.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4037.tab.bytes": {
+  "textos novos": 15,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4039.tab.bytes": {
+  "textos novos": 3,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4040.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4046.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500102.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500103.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_666666.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_9001.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/dormitory/dormtemplatecollect.tab.bytes": {
+  "textos novos": 36,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/photomode/mainuiskin.tab.bytes": {
+  "textos novos": 75,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_10010301.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_600130251.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_600130252.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_600130253.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_701010101.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_701020101.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_701020202.tab.bytes": {
+  "textos novos": 19,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_80021001.tab.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/bigworld/common/character/bigworldnpcskilldisplay.tab.bytes": {
+  "textos novos": 48,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/fuben/nier/niersupportskillclient.tab.bytes": {
+  "textos novos": 36
+ },
+ "assets/temp/bytes/client/statussyncfight/resourcelut/effect/leveleffectwordsconfig.tab.bytes": {
+  "textos novos": 5,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/bigworld/fuben/bigworldmainline/message/bigworldmainlinemessagecontents.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/stage/bigworldmainlinechallengereward.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/stage/bigworldmainlinestage.tab.bytes": {
+  "textos novos": 56,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkabsorbmaterialeffect.tab.bytes": {
+  "textos novos": 5,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkequipquality.tab.bytes": {
+  "textos novos": 3
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkitem.tab.bytes": {
+  "textos novos": 24,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinklevel.tab.bytes": {
+  "textos novos": 32
+ },
+ "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinktalent.tab.bytes": {
+  "textos novos": 2840,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/commander/commandermoduledisplay.tab.bytes": {
+  "textos novos": 8,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkclientconfig.tab.bytes": {
+  "textos novos": 218,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkloadingtips.tab.bytes": {
+  "textos novos": 5,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkshowdrop.tab.bytes": {
+  "textos novos": 166,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkskilldesc.tab.bytes": {
+  "textos novos": 226
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/npctext/npctext_1002.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/npctext/npctext_20700001.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/sceneobjecttext/sceneobjecttexts_1002.tab.bytes": {
+  "textos novos": 6,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/sceneobjecttext/sceneobjecttexts_20700001.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene007/sceneobjecttext/sceneobjecttexts_1002.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/client/fuben/doubletower/doubletowerinformation.tab.bytes": {
+  "textos novos": 123
+ },
+ "assets/temp/bytes/share/theatre5/theatre5pve/theatre5pvestorylinecontent.tab.bytes": {
+  "textos novos": 2
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/sceneobjecttext/sceneobjecttexts_4001.tab.bytes": {
+  "textos novos": 4
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/sceneobjecttext/sceneobjecttexts_4048.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/sceneobjecttext/sceneobjecttexts_5002.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene007/npctext/npctext_1002.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100102_002.tab.bytes": {
+  "textos novos": 8,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/bountytask/bountytaskdifficultstage.tab.bytes": {
+  "textos novos": 115,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fuben/rift/riftlayer.tab.bytes": {
+  "textos novos": 35
+ },
+ "assets/temp/bytes/share/fuben/shortstory/shortstorychapter.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/share/fuben/shortstory/shortstorydetails.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/share/miniactivity/accumulateexpend/accumulateexpendactivity.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/v7_0_test/sceneobjecttext/sceneobjecttexts_7001.tab.bytes": {
+  "textos novos": 8,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/fuben/transfinite/transfinitemedal.tab.bytes": {
+  "textos novos": 15
+ },
+ "assets/temp/bytes/share/guild/boss/guildbosslevel.tab.bytes": {
+  "textos novos": 10,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/dormitory/dormitory.tab.bytes": {
+  "textos novos": 30,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fuben/fpsgame/fpsgamestage.tab.bytes": {
+  "textos novos": 31
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/uibigworld3d/sceneobjecttext/sceneobjecttexts_100000501.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel01/npctext/npctext_4030.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/race/racetimeline.tab.bytes": {
+  "textos novos": 162,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/scenehunt01/sceneobjecttext/sceneobjecttexts_13.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10000000.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10320102.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10320109.bytes": {
+  "textos novos": 26,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10320111.bytes": {
+  "textos novos": 3,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10320116.bytes": {
+  "textos novos": 16,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10320216.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10320316.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10320416.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10370111.bytes": {
+  "textos novos": 65,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10370121.bytes": {
+  "textos novos": 12,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10390101.bytes": {
+  "textos novos": 32,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10390110.bytes": {
+  "textos novos": 34,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10390117.bytes": {
+  "textos novos": 63,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10400101.bytes": {
+  "textos novos": 44,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10410119.bytes": {
+  "textos novos": 93,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/10430198.bytes": {
+  "textos novos": 7,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/13021207.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/13021604.bytes": {
+  "textos novos": 35,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/15021105.bytes": {
+  "textos novos": 16,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/15021108.bytes": {
+  "textos novos": 21,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fight/map/dialoguestring/96992230.bytes": {
+  "textos novos": 3,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/statussyncfight/minigame/choicepaneltips.tab.bytes": {
+  "textos novos": 10,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fuben/bfrt/bfrtchapter.tab.bytes": {
+  "textos novos": 78
+ },
+ "assets/temp/bytes/share/biancatheatre/biancatheatreevent.tab.bytes": {
+  "textos novos": 149
+ },
+ "assets/temp/bytes/share/miniactivity/fangkuai/fangkuaistage.tab.bytes": {
+  "textos novos": 62
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/npctext/npctext_1001.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/npctext/npctext_4001.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel03/npctext/npctext_4026.tab.bytes": {
+  "textos novos": 7,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/blackrockchess/blackrockchesschapter.tab.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/blackrockchess/blackrockchessstage.tab.bytes": {
+  "textos novos": 9
+ },
+ "assets/temp/bytes/share/fuben/stagelineuptype.tab.bytes": {
+  "textos novos": 21,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/roguesim/roguesimclientconfig.tab.bytes": {
+  "textos novos": 118,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel03/sceneobjecttext/sceneobjecttexts_4028.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0704/sceneobjecttext/sceneobjecttexts_100000201.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0704/sceneobjecttext/sceneobjecttexts_100000401.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0704/sceneobjecttext/sceneobjecttexts_100000601.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fuben/arenaonline/arenaonlinestage.tab.bytes": {
+  "textos novos": 92
+ },
+ "assets/temp/bytes/client/bigworld/fuben/bigworldmainline/item/dlcmainlinequestitemtabs.tab.bytes": {
+  "textos novos": 2,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_4_2mainstorylevel01/sceneobjecttext/sceneobjecttexts_1002.tab.bytes": {
+  "textos novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/scene06502/sceneobjecttext/sceneobjecttexts_80021001.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/fuben/expedition/expeditionstagetier.tab.bytes": {
+  "textos novos": 56,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/client/fuben/simulatetrain/simulatetrainskill.tab.bytes": {
+  "textos novos": 24
+ },
+ "assets/temp/bytes/share/fuben/twosidetower/twosidetowerchapter.tab.bytes": {
+  "textos novos": 10
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/sceneobjecttext/sceneobjecttexts_10022301.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fuben/arena/areastage.tab.bytes": {
+  "textos novos": 485
+ },
+ "assets/temp/bytes/share/fuben/bossonline/bossonlinesection.tab.bytes": {
+  "textos novos": 42
+ },
+ "assets/temp/bytes/client/bigworld/common/board/bigworldboarddisplay.tab.bytes": {
+  "textos novos": 15,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/fuben/mechanism/mechanismstage.tab.bytes": {
+  "textos novos": 18
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel04/npctext/npctext_4027.tab.bytes": {
+  "textos novos": 4,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/npctext/npctext_10022301.tab.bytes": {
+  "textos novos": 1,
+  "containers novos": 1
+ },
+ "assets/temp/bytes/share/miniactivity/combaccumulateexpend/combaccumulateexpendactivity.tab.bytes": {
+  "textos novos": 6
+ },
+ "assets/temp/bytes/share/trpg/trpgitem.tab.bytes": {
+  "textos novos": 9,
+  "containers novos": 1
+ },
+ "prefab:document/matrix/04ba2634e9b11d28.uab": {
+  "linhas removidas": 16,
+  "chave nova, PT reaproveitado": 15,
+  "textos novos": 1,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "976996426305903917",
+    "m_Text",
+    "Tutorial",
+    "Level"
+   ],
+   [
+    "9195419541658366940",
+    "m_Text",
+    "Guidance: Only <color=#0D70BC>Omniframes</color> can be deployed",
+    "Guidance: Only <color=#0D70BC>Omni Characters</color> can be deployed"
+   ]
+  ]
+ },
+ "prefab:document/matrix/052fab421fd8ddc4.uab": {
+  "textos novos": 1
+ },
+ "prefab:document/matrix/109b24ea462a0bcb.uab": {
+  "linhas removidas": 88,
+  "chave nova, PT reaproveitado": 88,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-2292565149061095522",
+    "m_Text",
+    "Resonance",
+    "Set Stats"
+   ]
+  ]
+ },
+ "prefab:document/matrix/0f3bacd298d08eef.uab": {
+  "linhas removidas": 39,
+  "chave nova, PT reaproveitado": 34,
+  "textos novos": 6,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "-4515239597622730173",
+    "m_Text",
+    "Dormitory 1",
+    "Christmas Song"
+   ],
+   [
+    "7439572306960354973",
+    "m_Text",
+    "Dormitory 1",
+    ""
+   ]
+  ]
+ },
+ "prefab:document/matrix/030754b9715e2d38.uab": {
+  "linhas removidas": 34,
+  "EN mudou": 9,
+  "chave nova, PT reaproveitado": 33,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-9050972061780715497",
+    "m_Text",
+    "Construct Coating",
+    "Member Coating"
+   ],
+   [
+    "-9015981102921962986",
+    "m_Text",
+    "Construct Coating",
+    "Member Coating"
+   ],
+   [
+    "-8706277111935867881",
+    "m_Text",
+    "Construct Coating",
+    "Member Coating"
+   ]
+  ]
+ },
+ "prefab:document/matrix/0af13607dafb990a.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-3764745373253887200",
+    "m_Text",
+    "Construct Coating Display",
+    "Member Coating Display"
+   ]
+  ]
+ },
+ "prefab:document/matrix/20a2b53b0f7fc713.uab": {
+  "EN mudou": 4,
+  "exemplos": [
+   [
+    "-1643386418812137079",
+    "m_Text",
+    "This Construct is already in the team",
+    "Identical character found in team"
+   ],
+   [
+    "-687736586937780554",
+    "m_Text",
+    "This Construct is already in the team",
+    "Identical character found in team"
+   ],
+   [
+    "989552396707678222",
+    "m_Text",
+    "Identical Construct found in team",
+    "Identical character found in team"
+   ]
+  ]
+ },
+ "prefab:document/matrix/11995ed2dbb9e9c0.uab": {
+  "linhas removidas": 24,
+  "chave nova, PT reaproveitado": 22,
+  "textos novos": 2,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-2312132675193901760",
+    "m_Text",
+    "   Begin mission",
+    "Mission Start"
+   ]
+  ]
+ },
+ "prefab:document/matrix/25703561c8526f13.uab": {
+  "linhas removidas": 14
+ },
+ "prefab:document/matrix/02b089a6f5bb98f3.uab": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "1473694063990548812",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ],
+   [
+    "7351958756237400483",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ]
+  ]
+ },
+ "prefab:document/matrix/2777fdfd5ee8feb8.uab": {
+  "EN mudou": 18,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-9118782581333809920",
+    "m_Text",
+    "领 取 <color=#ed691a>100</color> 黑 卡",
+    "Claim <color=#ed691a>100</color> BC"
+   ],
+   [
+    "-8995551804294886601",
+    "m_Text",
+    "<color=#ed691a>30</color>虹卡    前往购买",
+    "Purchase <color=#ed691a>30</color> RC"
+   ],
+   [
+    "-8898699088760071941",
+    "m_Text",
+    "本月漏卡次数：",
+    "Missed sign-ins this month:"
+   ]
+  ]
+ },
+ "prefab:document/matrix/2a719f43aac692f4.uab": {
+  "EN mudou": 8,
+  "exemplos": [
+   [
+    "-9056743639212463154",
+    "m_Text",
+    "第一轮",
+    "Round 1"
+   ],
+   [
+    "-6620368995593875083",
+    "m_Text",
+    "7 天 登 录 领 取 奖 励",
+    "Login 7 Days & Get Rewards"
+   ],
+   [
+    "-4478107639795868005",
+    "m_Text",
+    "第一轮",
+    "Round 1"
+   ]
+  ]
+ },
+ "prefab:document/matrix/07e76d26227e9ef2.uab": {
+  "linhas removidas": 30,
+  "chave nova, PT reaproveitado": 29
+ },
+ "prefab:document/matrix/22b876dd048f2165.uab": {
+  "linhas removidas": 96,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7156379946028664838",
+    "m_Text",
+    "Troupe Leader",
+    "Support"
+   ]
+  ]
+ },
+ "prefab:document/matrix/1f012bed557c00cd.uab": {
+  "linhas removidas": 11,
+  "chave nova, PT reaproveitado": 10,
+  "textos novos": 1,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "8695080173080514194",
+    "m_Text",
+    "Available",
+    "Phase Rewards"
+   ]
+  ]
+ },
+ "prefab:document/matrix/25d3034decd9ac48.uab": {
+  "linhas removidas": 28,
+  "chave nova, PT reaproveitado": 28,
+  "textos novos": 1
+ },
+ "prefab:document/matrix/262fb11bf8101636.uab": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "478744096828003929",
+    "m_Text",
+    "OD阶段",
+    "OD Phase"
+   ],
+   [
+    "8591507686193018808",
+    "m_Text",
+    "BOSS名字",
+    "Boss Name"
+   ]
+  ]
+ },
+ "prefab:document/matrix/32b9d835208c5a96.uab": {
+  "linhas removidas": 35,
+  "textos novos": 11,
+  "EN mudou": 11,
+  "chave nova, PT reaproveitado": 19,
+  "exemplos": [
+   [
+    "-8354886793701600787",
+    "m_Text",
+    "Blueprint",
+    "Decor"
+   ],
+   [
+    "-5390212705637345195",
+    "m_Text",
+    "Blueprint",
+    "Decor"
+   ],
+   [
+    "-1591089059701263471",
+    "m_Text",
+    "Decor Blueprint",
+    "Decorate Dormitory"
+   ]
+  ]
+ },
+ "prefab:document/matrix/338c38f2f9c12e8a.uab": {
+  "linhas removidas": 7,
+  "EN mudou": 1,
+  "chave nova, PT reaproveitado": 6,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-7936430547962029747",
+    "m_Text",
+    "Details",
+    "Quick Buy"
+   ]
+  ]
+ },
+ "prefab:document/matrix/33b0e32c1422b43d.uab": {
+  "linhas removidas": 6,
+  "textos novos": 2,
+  "chave nova, PT reaproveitado": 5,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "2704457659609853364",
+    "m_Text",
+    "Extra Requirement",
+    "Stage Affix"
+   ],
+   [
+    "7428566080947517094",
+    "m_Text",
+    "Clear within 60s",
+    ""
+   ]
+  ]
+ },
+ "prefab:document/matrix/33422604b61bedbb.uab": {
+  "linhas removidas": 77,
+  "chave nova, PT reaproveitado": 77,
+  "textos novos": 6
+ },
+ "prefab:document/matrix/36561764d97b8b4a.uab": {
+  "textos novos": 1
+ },
+ "prefab:document/matrix/2c2ac201693da316.uab": {
+  "linhas removidas": 12,
+  "chave nova, PT reaproveitado": 12
+ },
+ "prefab:document/matrix/3ec56268549992a6.uab": {
+  "linhas removidas": 33,
+  "chave nova, PT reaproveitado": 33
+ },
+ "prefab:document/matrix/3ec6b2be42a2408b.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "5919650626751107233",
+    "m_Text",
+    "This Construct is already in the team",
+    "Identical character found in team"
+   ]
+  ]
+ },
+ "prefab:document/matrix/39ddc2d05ad07a40.uab": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "-8096637055804040026",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ],
+   [
+    "-7210873646148927013",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ]
+  ]
+ },
+ "prefab:document/matrix/3f47ec3583f5c95e.uab": {
+  "linhas removidas": 40,
+  "chave nova, PT reaproveitado": 37,
+  "EN mudou": 2,
+  "textos novos": 3,
+  "exemplos": [
+   [
+    "-6647774850100742744",
+    "m_Text",
+    "Meritorious Points:",
+    "Meritorious Points: "
+   ],
+   [
+    "1193621811585235519",
+    "m_Text",
+    "Meritorious Points:",
+    "Meritorious Points: "
+   ]
+  ]
+ },
+ "prefab:document/matrix/41d291a3d04b6e3c.uab": {
+  "linhas removidas": 51,
+  "chave nova, PT reaproveitado": 49,
+  "textos novos": 3,
+  "EN mudou": 4,
+  "exemplos": [
+   [
+    "-5735660100547423259",
+    "m_Text",
+    "Identical Construct found in team",
+    "Identical character found in team"
+   ],
+   [
+    "-4454412648754906468",
+    "m_Text",
+    "Uniframe",
+    "Tutorial"
+   ],
+   [
+    "-2077420781495816942",
+    "m_Text",
+    "Regular Zone: <color=#0D70BC>Omniframes</color> recommended",
+    "Regular Zone: <color=#0D70BC>Omni Characters</color> recommended"
+   ]
+  ]
+ },
+ "prefab:document/matrix/4716a3a0246a0608.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-178289432958434206",
+    "m_Text",
+    "Your",
+    "Player"
+   ]
+  ]
+ },
+ "prefab:document/matrix/4779706651655315.uab": {
+  "EN mudou": 6,
+  "exemplos": [
+   [
+    "-8884931090817952051",
+    "m_Text",
+    "Recommended Partner",
+    "Recommended\nPartner"
+   ],
+   [
+    "-7517535088796336910",
+    "m_Text",
+    "Recommended Equipment",
+    "Recommended\nEquipment"
+   ],
+   [
+    "-3784492750414730415",
+    "m_Text",
+    "Recommended Equipment",
+    "Recommended\nEquipment"
+   ]
+  ]
+ },
+ "prefab:document/matrix/4309e9cb2d390ccb.uab": {
+  "linhas removidas": 41,
+  "chave nova, PT reaproveitado": 35,
+  "EN mudou": 2,
+  "textos novos": 2,
+  "exemplos": [
+   [
+    "-7147803116434438134",
+    "m_Text",
+    "No Construct",
+    "Current"
+   ],
+   [
+    "7952714263607866776",
+    "m_Text",
+    "泛用机体",
+    "Omni Character"
+   ]
+  ]
+ },
+ "prefab:document/matrix/49081c7b2f8b9255.uab": {
+  "linhas removidas": 11,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "-933161645243471764",
+    "m_Text",
+    "Omniframe",
+    "Omni Character"
+   ],
+   [
+    "5897284256685788247",
+    "m_Text",
+    "Omniframe Collection Rate",
+    "Omni Character Collection Rate"
+   ]
+  ]
+ },
+ "prefab:document/matrix/488f60d39a853048.uab": {
+  "linhas removidas": 8,
+  "chave nova, PT reaproveitado": 8
+ },
+ "prefab:document/matrix/5135acfffb243f5b.uab": {
+  "linhas removidas": 135,
+  "chave nova, PT reaproveitado": 123,
+  "textos novos": 14,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-1228187904741669135",
+    "m_Text",
+    "Normal Portrait",
+    "Standard"
+   ]
+  ]
+ },
+ "prefab:document/matrix/50e96165ff15e14e.uab": {
+  "linhas removidas": 9,
+  "chave nova, PT reaproveitado": 9,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7090572511248937830",
+    "m_Text",
+    "Select Material",
+    "Highest"
+   ]
+  ]
+ },
+ "prefab:document/matrix/65ab3f79c3010dce.uab": {
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "5832623423248677796",
+    "m_Text",
+    "This Construct is already in the team",
+    "Identical character found in team"
+   ],
+   [
+    "5904792381294317957",
+    "m_Text",
+    "Identical Construct found in team",
+    "Identical character found in team"
+   ]
+  ]
+ },
+ "prefab:document/matrix/6507eeebbb1c6d5f.uab": {
+  "linhas removidas": 14,
+  "chave nova, PT reaproveitado": 13,
+  "textos novos": 2,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "5228205190086704773",
+    "m_Text",
+    "Go",
+    "Incomplete"
+   ]
+  ]
+ },
+ "prefab:document/matrix/5f3367ec3d9407d0.uab": {
+  "linhas removidas": 145,
+  "chave nova, PT reaproveitado": 144,
+  "textos novos": 1
+ },
+ "prefab:document/matrix/68012e8ea4536517.uab": {
+  "linhas removidas": 85,
+  "chave nova, PT reaproveitado": 84,
+  "EN mudou": 1,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-8160714035330938464",
+    "m_Text",
+    "Kills         <size=38><color=#0E70BDFF>100</color></size>",
+    "Defeat         <size=38><color=#0E70BDFF>200</color></size>"
+   ]
+  ]
+ },
+ "prefab:document/matrix/57c368bd8c6118bf.uab": {
+  "linhas removidas": 1,
+  "textos novos": 1,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "5668944197945096096",
+    "m_Text",
+    "Frame Name Placeholder",
+    "占位文本角色名称"
+   ]
+  ]
+ },
+ "prefab:document/matrix/68f1fdf367a8242a.uab": {
+  "linhas removidas": 8,
+  "chave nova, PT reaproveitado": 8
+ },
+ "prefab:document/matrix/6dd307a4d4210218.uab": {
+  "linhas removidas": 8,
+  "textos novos": 1,
+  "chave nova, PT reaproveitado": 6
+ },
+ "prefab:document/matrix/71645bf9860f4416.uab": {
+  "linhas removidas": 2,
+  "EN mudou": 2,
+  "chave nova, PT reaproveitado": 2,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-5021817390228054923",
+    "m_Text",
+    "Carefully consider the choice of Constructs.",
+    "Pay attention to your team composition."
+   ],
+   [
+    "-4029984190679956579",
+    "m_Text",
+    "Objectives",
+    " )"
+   ]
+  ]
+ },
+ "prefab:document/matrix/4ab6a5c6270dcc13.uab": {
+  "linhas removidas": 62,
+  "chave nova, PT reaproveitado": 62
+ },
+ "prefab:document/matrix/3de425e424848253.uab": {
+  "linhas removidas": 18,
+  "chave nova, PT reaproveitado": 18
+ },
+ "prefab:document/matrix/7df014590269684b.uab": {
+  "linhas removidas": 19
+ },
+ "prefab:document/matrix/748eb5ccd7bdd768.uab": {
+  "linhas removidas": 13,
+  "chave nova, PT reaproveitado": 13
+ },
+ "prefab:document/matrix/71093a14be61a3f6.uab": {
+  "linhas removidas": 36,
+  "chave nova, PT reaproveitado": 33,
+  "textos novos": 3,
+  "EN mudou": 2,
+  "exemplos": [
+   [
+    "3441432015535020922",
+    "m_Text",
+    "Special Rewards",
+    "Permanent"
+   ],
+   [
+    "5753332638743215883",
+    "m_Text",
+    " Research 01 Research 01",
+    "Star of Bethlehem"
+   ]
+  ]
+ },
+ "prefab:document/matrix/751abacb33609399.uab": {
+  "EN mudou": 4,
+  "exemplos": [
+   [
+    "-7516778528036692023",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ],
+   [
+    "-5621906832948027125",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ],
+   [
+    "-1715216834224162374",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ]
+  ]
+ },
+ "prefab:document/matrix/73a74c9059eeb275.uab": {
+  "linhas removidas": 21,
+  "textos novos": 20,
+  "chave nova, PT reaproveitado": 21
+ },
+ "prefab:document/matrix/797801b3d39c5c90.uab": {
+  "linhas removidas": 53,
+  "chave nova, PT reaproveitado": 53
+ },
+ "prefab:document/matrix/7aff668386bad9ce.uab": {
+  "EN mudou": 4,
+  "exemplos": [
+   [
+    "-6363042070285763506",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ],
+   [
+    "-4059700799732968324",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ],
+   [
+    "3107963771673410032",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ]
+  ]
+ },
+ "prefab:document/matrix/8efe21e67340f480.uab": {
+  "EN mudou": 4,
+  "exemplos": [
+   [
+    "-7463553764097827765",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ],
+   [
+    "-6375190310765422044",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ],
+   [
+    "-4054825586170434602",
+    "m_Text",
+    "Chapter Mission",
+    "Chapter Missions"
+   ]
+  ]
+ },
+ "prefab:document/matrix/7d979ab5a418ea1b.uab": {
+  "linhas removidas": 1,
+  "chave nova, PT reaproveitado": 1
+ },
+ "prefab:document/matrix/950bba358f269354.uab": {
+  "linhas removidas": 4,
+  "chave nova, PT reaproveitado": 4
+ },
+ "prefab:document/matrix/8eff058b3287d283.uab": {
+  "linhas removidas": 20,
+  "chave nova, PT reaproveitado": 20
+ },
+ "prefab:document/matrix/956e1b374c9d229c.uab": {
+  "linhas removidas": 57,
+  "chave nova, PT reaproveitado": 57
+ },
+ "prefab:document/matrix/9a1f5455bf0ab719.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "1736820057702265773",
+    "m_Text",
+    "Construct Coating",
+    "Member Coating"
+   ]
+  ]
+ },
+ "prefab:document/matrix/98814a3dc22e363a.uab": {
+  "linhas removidas": 9,
+  "chave nova, PT reaproveitado": 8,
+  "textos novos": 1,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "-1698417918546124563",
+    "m_Text",
+    "Go to Spectate",
+    "Spectate"
+   ],
+   [
+    "4387182618423005093",
+    "m_Text",
+    "Not now",
+    "Not Now"
+   ],
+   [
+    "6987477720183732479",
+    "m_Text",
+    "Prediction Options:",
+    "Predictions Made:"
+   ]
+  ]
+ },
+ "prefab:document/matrix/9c6911dd29cab7f8.uab": {
+  "linhas removidas": 1,
+  "chave nova, PT reaproveitado": 1
+ },
+ "prefab:document/matrix/9f853ad9844064f3.uab": {
+  "linhas removidas": 2
+ },
+ "prefab:document/matrix/a22f36e95058d8f2.uab": {
+  "linhas removidas": 37,
+  "textos novos": 21,
+  "chave nova, PT reaproveitado": 37,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-8747279466403600685",
+    "m_Text",
+    "Team Name Placeholder Text",
+    "Team Preset"
+   ]
+  ]
+ },
+ "prefab:document/matrix/ac5994befe284beb.uab": {
+  "linhas removidas": 7
+ },
+ "prefab:document/matrix/0ae67a98db61fccc.uab": {
+  "linhas removidas": 31,
+  "EN mudou": 4,
+  "chave nova, PT reaproveitado": 26,
+  "textos novos": 3,
+  "exemplos": [
+   [
+    "-8379616224014294139",
+    "m_Text",
+    "Tutorial",
+    "CUB"
+   ],
+   [
+    "-5496918027150135275",
+    "m_Text",
+    "Omniframe",
+    "Omni Characters"
+   ],
+   [
+    "2569345429589688259",
+    "m_Text",
+    "Regular Zone: <color=#0D70BC>Omniframes</color> recommended",
+    "Regular Zone: <color=#0D70BC>Omni Characters</color> recommended"
+   ]
+  ]
+ },
+ "prefab:document/matrix/afef5205d4de6254.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "2482511354337875024",
+    "m_Text",
+    "This Construct is already in the team",
+    "Identical character found in team"
+   ]
+  ]
+ },
+ "prefab:document/matrix/834851f40479c2da.uab": {
+  "linhas removidas": 46,
+  "chave nova, PT reaproveitado": 46,
+  "textos novos": 1,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "3965519645792614802",
+    "m_Text",
+    "[Top-Secret Intel] Upgrade Reward",
+    "Purchase Top-Secret File to claim"
+   ],
+   [
+    "4838401734121421758",
+    "m_Text",
+    "\"Alternate Coating\" ",
+    ".01"
+   ],
+   [
+    "5869456730224434484",
+    "m_Text",
+    "Purchase Top-Secret File to claim",
+    "[Top-Secret Intel] Upgrade Reward"
+   ]
+  ]
+ },
+ "prefab:document/matrix/b21963eb6c69a951.uab": {
+  "linhas removidas": 15,
+  "chave nova, PT reaproveitado": 14,
+  "textos novos": 1,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "5897530336095730649",
+    "m_Text",
+    "Remaining Materials",
+    "Level"
+   ]
+  ]
+ },
+ "prefab:document/matrix/a11483741113c4cc.uab": {
+  "linhas removidas": 11
+ },
+ "prefab:document/matrix/b0300ced7521181f.uab": {
+  "linhas removidas": 5,
+  "textos novos": 3,
+  "EN mudou": 3,
+  "chave nova, PT reaproveitado": 2,
+  "exemplos": [
+   [
+    "2198074444609371242",
+    "m_Text",
+    "Normal POV",
+    "Starter"
+   ],
+   [
+    "2916611112429258586",
+    "m_Text",
+    "Continue",
+    "Deploy"
+   ],
+   [
+    "8147550856110879082",
+    "m_Text",
+    "Continue",
+    "Deploy"
+   ]
+  ]
+ },
+ "prefab:document/matrix/b6cb6bf0bfe6d81d.uab": {
+  "EN mudou": 18,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-9109683005367838085",
+    "m_Text",
+    "本月漏卡次数：",
+    "Missed sign-ins this month:"
+   ],
+   [
+    "-8939812478600521687",
+    "m_Text",
+    "月卡剩余天数：",
+    "Monthly Pass Days Left: "
+   ],
+   [
+    "-8481772508903922077",
+    "m_Text",
+    "<color=#ed691a>30</color>虹卡    前往购买",
+    "Purchase <color=#ed691a>30</color> RC"
+   ]
+  ]
+ },
+ "prefab:document/matrix/aec5a6438b8abafd.uab": {
+  "linhas removidas": 21,
+  "chave nova, PT reaproveitado": 21
+ },
+ "prefab:document/matrix/bf705cb786567b85.uab": {
+  "linhas removidas": 7,
+  "chave nova, PT reaproveitado": 7
+ },
+ "prefab:document/matrix/bc85a58c4aa91437.uab": {
+  "linhas removidas": 13,
+  "chave nova, PT reaproveitado": 11
+ },
+ "prefab:document/matrix/d465c434552ccac9.uab": {
+  "textos novos": 6
+ },
+ "prefab:document/matrix/ce71a86a844a1873.uab": {
+  "linhas removidas": 72,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "-1442527240401705863",
+    "m_Text",
+    "99 Days",
+    "Anniversary"
+   ]
+  ]
+ },
+ "prefab:document/matrix/d6bfcabd32e9a5b3.uab": {
+  "linhas removidas": 50,
+  "EN mudou": 1,
+  "chave nova, PT reaproveitado": 50,
+  "exemplos": [
+   [
+    "-8370936389730419627",
+    "m_Text",
+    "Wardrobe",
+    "Log out"
+   ]
+  ]
+ },
+ "prefab:document/matrix/346971ac65be55a6.uab": {
+  "textos novos": 1
+ },
+ "prefab:document/matrix/dc6aaf65e18f21e7.uab": {
+  "EN mudou": 9,
+  "exemplos": [
+   [
+    "-8082335540007720369",
+    "m_Text",
+    "已 获 得",
+    "Obtained"
+   ],
+   [
+    "-7771315634651932085",
+    "m_Text",
+    "领  取",
+    "Claim"
+   ],
+   [
+    "-3057937394459239563",
+    "m_Text",
+    "领  取",
+    "Claim"
+   ]
+  ]
+ },
+ "prefab:document/matrix/df0132e787996c04.uab": {
+  "linhas removidas": 57,
+  "chave nova, PT reaproveitado": 54,
+  "textos novos": 7,
+  "EN mudou": 6,
+  "exemplos": [
+   [
+    "-507101526046106873",
+    "m_Text",
+    "Off: Do not show subtitles when playing Construct pose in main interface",
+    "Default"
+   ],
+   [
+    "4824523908062724420",
+    "m_Text",
+    "Enable portrait animations in Babylonia. This increases system load and may cause lag on some devices.",
+    "When enabled, portrait animations will be displayed in Babylonia. This feature may consume additional system resources and cause lag on some devices."
+   ],
+   [
+    "5513516264292298524",
+    "m_Text",
+    "Enable portrait animations on the battle screen. This increases system load and may cause lag on some devices.",
+    "When enabled, portrait animations will be displayed on the battle screen. This feature may consume additional system resources and cause lag on some devices."
+   ]
+  ]
+ },
+ "prefab:document/matrix/de0b0cdc18039957.uab": {
+  "linhas removidas": 1,
+  "chave nova, PT reaproveitado": 1
+ },
+ "prefab:document/matrix/e5f3f26bf60d6ffb.uab": {
+  "linhas removidas": 86,
+  "chave nova, PT reaproveitado": 81,
+  "EN mudou": 12,
+  "textos novos": 1,
+  "exemplos": [
+   [
+    "-7346851356256139287",
+    "m_Text",
+    "Combine Omniframe",
+    "Combine Omni Character"
+   ],
+   [
+    "-4472101535882668496",
+    "m_Text",
+    "Combine Omniframe",
+    "Combine Omni Character"
+   ],
+   [
+    "-4369667261581588838",
+    "m_Text",
+    "Omniframe Weapon",
+    "Omni Character Weapon"
+   ]
+  ]
+ },
+ "prefab:document/matrix/e5eaea03b0a900e5.uab": {
+  "linhas removidas": 10,
+  "chave nova, PT reaproveitado": 10
+ },
+ "prefab:document/matrix/e7f84a2dcfbe247f.uab": {
+  "linhas removidas": 11
+ },
+ "prefab:document/matrix/ea8f6044a95fb2c7.uab": {
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "5393114475625320756",
+    "m_Text",
+    "A     级     泛     用     角     色",
+    "A-Rank Omni Character"
+   ]
+  ]
+ },
+ "prefab:document/matrix/f1c1e0847d9e7d24.uab": {
+  "linhas removidas": 48
+ },
+ "prefab:document/matrix/f2869d46dc100f4c.uab": {
+  "textos novos": 2
+ },
+ "prefab:document/matrix/f5f4d59880861167.uab": {
+  "linhas removidas": 100,
+  "chave nova, PT reaproveitado": 97,
+  "textos novos": 3,
+  "EN mudou": 3,
+  "exemplos": [
+   [
+    "-6721886667616230353",
+    "m_Text",
+    "Text",
+    "Player name has 8 characters"
+   ],
+   [
+    "-3798424799002161080",
+    "m_Text",
+    "<color=#00A0FFE6>[Guild]</color> New achievement medal unlocked in guild",
+    "This task is too easy!"
+   ],
+   [
+    "7569815792491732694",
+    "m_Text",
+    "Scatter Laser Content",
+    "Scatter Laser"
+   ]
+  ]
+ },
+ "prefab:document/matrix/f9244ceb28f8e24d.uab": {
+  "textos novos": 1
+ },
+ "prefab:document/matrix/fff14879bc4d2587.uab": {
+  "linhas removidas": 20,
+  "chave nova, PT reaproveitado": 18,
+  "textos novos": 2,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "5676290447505150970",
+    "m_Text",
+    "Apply Theme Interface",
+    "Matching Theme Interface"
+   ]
+  ]
+ },
+ "prefab:document/matrix/54db5263605566c3.uab": {
+  "linhas removidas": 108,
+  "EN mudou": 1,
+  "exemplos": [
+   [
+    "7712149801279168482",
+    "m_Text",
+    "Current Best Sellers",
+    "Featured"
+   ]
+  ]
  },
  "_prefabs_realocados": [
   [
-   "document/matrix/031afe2da3c3da6e.uab",
-   "resource/matrix/031afe2da3c3da6e.uab"
+   "resource/matrix/02b089a6f5bb98f3.uab",
+   "document/matrix/02b089a6f5bb98f3.uab"
   ],
   [
-   "document/matrix/26016024de050113.uab",
-   "resource/matrix/26016024de050113.uab"
+   "resource/matrix/030754b9715e2d38.uab",
+   "document/matrix/030754b9715e2d38.uab"
   ],
   [
-   "document/matrix/5d3345aa8f56bad7.uab",
-   "resource/matrix/5d3345aa8f56bad7.uab"
+   "resource/matrix/04ba2634e9b11d28.uab",
+   "document/matrix/04ba2634e9b11d28.uab"
   ],
   [
-   "document/matrix/94eab88f7d8a4ee3.uab",
-   "resource/matrix/94eab88f7d8a4ee3.uab"
+   "resource/matrix/052fab421fd8ddc4.uab",
+   "document/matrix/052fab421fd8ddc4.uab"
   ],
   [
-   "document/matrix/97d3f59bdbd89a6e.uab",
-   "resource/matrix/97d3f59bdbd89a6e.uab"
+   "resource/matrix/07e76d26227e9ef2.uab",
+   "document/matrix/07e76d26227e9ef2.uab"
   ],
   [
-   "document/matrix/9db9a24baa3265e5.uab",
-   "resource/matrix/9db9a24baa3265e5.uab"
+   "resource/matrix/0ae67a98db61fccc.uab",
+   "document/matrix/0ae67a98db61fccc.uab"
   ],
   [
-   "document/matrix/ab473a9929bc5d20.uab",
-   "resource/matrix/ab473a9929bc5d20.uab"
+   "resource/matrix/0af13607dafb990a.uab",
+   "document/matrix/0af13607dafb990a.uab"
   ],
   [
-   "document/matrix/e733cb7bea71375a.uab",
-   "resource/matrix/e733cb7bea71375a.uab"
+   "resource/matrix/0e38b2e224c8cc39.uab",
+   "document/matrix/0e38b2e224c8cc39.uab"
+  ],
+  [
+   "resource/matrix/0f3bacd298d08eef.uab",
+   "document/matrix/0f3bacd298d08eef.uab"
+  ],
+  [
+   "resource/matrix/0ffbe02d0baf6ffa.uab",
+   "document/matrix/0ffbe02d0baf6ffa.uab"
+  ],
+  [
+   "resource/matrix/109b24ea462a0bcb.uab",
+   "document/matrix/109b24ea462a0bcb.uab"
+  ],
+  [
+   "resource/matrix/10f938e9fd5aae85.uab",
+   "document/matrix/10f938e9fd5aae85.uab"
+  ],
+  [
+   "resource/matrix/11995ed2dbb9e9c0.uab",
+   "document/matrix/11995ed2dbb9e9c0.uab"
+  ],
+  [
+   "resource/matrix/17ca1158c48648c1.uab",
+   "document/matrix/17ca1158c48648c1.uab"
+  ],
+  [
+   "resource/matrix/1ee5539486cb7ec9.uab",
+   "document/matrix/1ee5539486cb7ec9.uab"
+  ],
+  [
+   "resource/matrix/1f012bed557c00cd.uab",
+   "document/matrix/1f012bed557c00cd.uab"
+  ],
+  [
+   "resource/matrix/20a2b53b0f7fc713.uab",
+   "document/matrix/20a2b53b0f7fc713.uab"
+  ],
+  [
+   "resource/matrix/22b876dd048f2165.uab",
+   "document/matrix/22b876dd048f2165.uab"
+  ],
+  [
+   "resource/matrix/22df4e5fddd847e8.uab",
+   "document/matrix/22df4e5fddd847e8.uab"
+  ],
+  [
+   "resource/matrix/25703561c8526f13.uab",
+   "document/matrix/25703561c8526f13.uab"
+  ],
+  [
+   "resource/matrix/25d3034decd9ac48.uab",
+   "document/matrix/25d3034decd9ac48.uab"
+  ],
+  [
+   "resource/matrix/262fb11bf8101636.uab",
+   "document/matrix/262fb11bf8101636.uab"
+  ],
+  [
+   "resource/matrix/2777fdfd5ee8feb8.uab",
+   "document/matrix/2777fdfd5ee8feb8.uab"
+  ],
+  [
+   "resource/matrix/2a719f43aac692f4.uab",
+   "document/matrix/2a719f43aac692f4.uab"
+  ],
+  [
+   "resource/matrix/2c2ac201693da316.uab",
+   "document/matrix/2c2ac201693da316.uab"
+  ],
+  [
+   "resource/matrix/2e308c74a0bccc2a.uab",
+   "document/matrix/2e308c74a0bccc2a.uab"
+  ],
+  [
+   "resource/matrix/2f15fe867cc54a6f.uab",
+   "document/matrix/2f15fe867cc54a6f.uab"
+  ],
+  [
+   "resource/matrix/3133fb07b95d41d2.uab",
+   "document/matrix/3133fb07b95d41d2.uab"
+  ],
+  [
+   "resource/matrix/32b9d835208c5a96.uab",
+   "document/matrix/32b9d835208c5a96.uab"
+  ],
+  [
+   "resource/matrix/33422604b61bedbb.uab",
+   "document/matrix/33422604b61bedbb.uab"
+  ],
+  [
+   "resource/matrix/338c38f2f9c12e8a.uab",
+   "document/matrix/338c38f2f9c12e8a.uab"
+  ],
+  [
+   "resource/matrix/33b0e32c1422b43d.uab",
+   "document/matrix/33b0e32c1422b43d.uab"
+  ],
+  [
+   "resource/matrix/346971ac65be55a6.uab",
+   "document/matrix/346971ac65be55a6.uab"
+  ],
+  [
+   "resource/matrix/36561764d97b8b4a.uab",
+   "document/matrix/36561764d97b8b4a.uab"
+  ],
+  [
+   "resource/matrix/38360db76fb61684.uab",
+   "document/matrix/38360db76fb61684.uab"
+  ],
+  [
+   "resource/matrix/394e32d0f799d3a6.uab",
+   "document/matrix/394e32d0f799d3a6.uab"
+  ],
+  [
+   "resource/matrix/39ddc2d05ad07a40.uab",
+   "document/matrix/39ddc2d05ad07a40.uab"
+  ],
+  [
+   "resource/matrix/3de425e424848253.uab",
+   "document/matrix/3de425e424848253.uab"
+  ],
+  [
+   "resource/matrix/3ec56268549992a6.uab",
+   "document/matrix/3ec56268549992a6.uab"
+  ],
+  [
+   "resource/matrix/3ec6b2be42a2408b.uab",
+   "document/matrix/3ec6b2be42a2408b.uab"
+  ],
+  [
+   "resource/matrix/3f47ec3583f5c95e.uab",
+   "document/matrix/3f47ec3583f5c95e.uab"
+  ],
+  [
+   "resource/matrix/41d291a3d04b6e3c.uab",
+   "document/matrix/41d291a3d04b6e3c.uab"
+  ],
+  [
+   "resource/matrix/4309e9cb2d390ccb.uab",
+   "document/matrix/4309e9cb2d390ccb.uab"
+  ],
+  [
+   "resource/matrix/446b2f792ea4cda8.uab",
+   "document/matrix/446b2f792ea4cda8.uab"
+  ],
+  [
+   "resource/matrix/465b83b26c260aa1.uab",
+   "document/matrix/465b83b26c260aa1.uab"
+  ],
+  [
+   "resource/matrix/46d22906387ddb0f.uab",
+   "document/matrix/46d22906387ddb0f.uab"
+  ],
+  [
+   "resource/matrix/4716a3a0246a0608.uab",
+   "document/matrix/4716a3a0246a0608.uab"
+  ],
+  [
+   "resource/matrix/4779706651655315.uab",
+   "document/matrix/4779706651655315.uab"
+  ],
+  [
+   "resource/matrix/488f60d39a853048.uab",
+   "document/matrix/488f60d39a853048.uab"
+  ],
+  [
+   "resource/matrix/49081c7b2f8b9255.uab",
+   "document/matrix/49081c7b2f8b9255.uab"
+  ],
+  [
+   "resource/matrix/4ab6a5c6270dcc13.uab",
+   "document/matrix/4ab6a5c6270dcc13.uab"
+  ],
+  [
+   "resource/matrix/4dac098f699afc73.uab",
+   "document/matrix/4dac098f699afc73.uab"
+  ],
+  [
+   "resource/matrix/50e96165ff15e14e.uab",
+   "document/matrix/50e96165ff15e14e.uab"
+  ],
+  [
+   "resource/matrix/5135acfffb243f5b.uab",
+   "document/matrix/5135acfffb243f5b.uab"
+  ],
+  [
+   "resource/matrix/54db5263605566c3.uab",
+   "document/matrix/54db5263605566c3.uab"
+  ],
+  [
+   "resource/matrix/57c368bd8c6118bf.uab",
+   "document/matrix/57c368bd8c6118bf.uab"
+  ],
+  [
+   "resource/matrix/5f3367ec3d9407d0.uab",
+   "document/matrix/5f3367ec3d9407d0.uab"
+  ],
+  [
+   "resource/matrix/60a181d4309b31b5.uab",
+   "document/matrix/60a181d4309b31b5.uab"
+  ],
+  [
+   "resource/matrix/6507eeebbb1c6d5f.uab",
+   "document/matrix/6507eeebbb1c6d5f.uab"
+  ],
+  [
+   "resource/matrix/65ab3f79c3010dce.uab",
+   "document/matrix/65ab3f79c3010dce.uab"
+  ],
+  [
+   "resource/matrix/68012e8ea4536517.uab",
+   "document/matrix/68012e8ea4536517.uab"
+  ],
+  [
+   "resource/matrix/68f1fdf367a8242a.uab",
+   "document/matrix/68f1fdf367a8242a.uab"
+  ],
+  [
+   "resource/matrix/6bcc8cc94b6a1abd.uab",
+   "document/matrix/6bcc8cc94b6a1abd.uab"
+  ],
+  [
+   "resource/matrix/6dd307a4d4210218.uab",
+   "document/matrix/6dd307a4d4210218.uab"
+  ],
+  [
+   "resource/matrix/71093a14be61a3f6.uab",
+   "document/matrix/71093a14be61a3f6.uab"
+  ],
+  [
+   "resource/matrix/71644f64c0b06559.uab",
+   "document/matrix/71644f64c0b06559.uab"
+  ],
+  [
+   "resource/matrix/71645bf9860f4416.uab",
+   "document/matrix/71645bf9860f4416.uab"
+  ],
+  [
+   "resource/matrix/73a74c9059eeb275.uab",
+   "document/matrix/73a74c9059eeb275.uab"
+  ],
+  [
+   "resource/matrix/748eb5ccd7bdd768.uab",
+   "document/matrix/748eb5ccd7bdd768.uab"
+  ],
+  [
+   "resource/matrix/751abacb33609399.uab",
+   "document/matrix/751abacb33609399.uab"
+  ],
+  [
+   "resource/matrix/759e752bc07ad3e5.uab",
+   "document/matrix/759e752bc07ad3e5.uab"
+  ],
+  [
+   "resource/matrix/77e908972af436f0.uab",
+   "document/matrix/77e908972af436f0.uab"
+  ],
+  [
+   "resource/matrix/797801b3d39c5c90.uab",
+   "document/matrix/797801b3d39c5c90.uab"
+  ],
+  [
+   "resource/matrix/7aff668386bad9ce.uab",
+   "document/matrix/7aff668386bad9ce.uab"
+  ],
+  [
+   "resource/matrix/7d979ab5a418ea1b.uab",
+   "document/matrix/7d979ab5a418ea1b.uab"
+  ],
+  [
+   "resource/matrix/7df014590269684b.uab",
+   "document/matrix/7df014590269684b.uab"
+  ],
+  [
+   "resource/matrix/8024c0073394fed9.uab",
+   "document/matrix/8024c0073394fed9.uab"
+  ],
+  [
+   "resource/matrix/834851f40479c2da.uab",
+   "document/matrix/834851f40479c2da.uab"
+  ],
+  [
+   "resource/matrix/89d4a65ad084d56b.uab",
+   "document/matrix/89d4a65ad084d56b.uab"
+  ],
+  [
+   "resource/matrix/8c4ba8429fd158b6.uab",
+   "document/matrix/8c4ba8429fd158b6.uab"
+  ],
+  [
+   "resource/matrix/8efe21e67340f480.uab",
+   "document/matrix/8efe21e67340f480.uab"
+  ],
+  [
+   "resource/matrix/8eff058b3287d283.uab",
+   "document/matrix/8eff058b3287d283.uab"
+  ],
+  [
+   "resource/matrix/8f99a6aeed49b3d8.uab",
+   "document/matrix/8f99a6aeed49b3d8.uab"
+  ],
+  [
+   "resource/matrix/91ce1d1c9c057715.uab",
+   "document/matrix/91ce1d1c9c057715.uab"
+  ],
+  [
+   "resource/matrix/950bba358f269354.uab",
+   "document/matrix/950bba358f269354.uab"
+  ],
+  [
+   "resource/matrix/956e1b374c9d229c.uab",
+   "document/matrix/956e1b374c9d229c.uab"
+  ],
+  [
+   "resource/matrix/98814a3dc22e363a.uab",
+   "document/matrix/98814a3dc22e363a.uab"
+  ],
+  [
+   "resource/matrix/9a1f5455bf0ab719.uab",
+   "document/matrix/9a1f5455bf0ab719.uab"
+  ],
+  [
+   "resource/matrix/9a93c0a5521a4f96.uab",
+   "document/matrix/9a93c0a5521a4f96.uab"
+  ],
+  [
+   "resource/matrix/9c6911dd29cab7f8.uab",
+   "document/matrix/9c6911dd29cab7f8.uab"
+  ],
+  [
+   "resource/matrix/9cbed1d8e9d3dd83.uab",
+   "document/matrix/9cbed1d8e9d3dd83.uab"
+  ],
+  [
+   "resource/matrix/9d76e85dad77798a.uab",
+   "document/matrix/9d76e85dad77798a.uab"
+  ],
+  [
+   "resource/matrix/9df1a04e29c72d93.uab",
+   "document/matrix/9df1a04e29c72d93.uab"
+  ],
+  [
+   "resource/matrix/9e6acc585133fd79.uab",
+   "document/matrix/9e6acc585133fd79.uab"
+  ],
+  [
+   "resource/matrix/9f853ad9844064f3.uab",
+   "document/matrix/9f853ad9844064f3.uab"
+  ],
+  [
+   "resource/matrix/a11483741113c4cc.uab",
+   "document/matrix/a11483741113c4cc.uab"
+  ],
+  [
+   "resource/matrix/a22f36e95058d8f2.uab",
+   "document/matrix/a22f36e95058d8f2.uab"
+  ],
+  [
+   "resource/matrix/a39eb948fcfa0dc8.uab",
+   "document/matrix/a39eb948fcfa0dc8.uab"
+  ],
+  [
+   "resource/matrix/a63f129de1cdd8f1.uab",
+   "document/matrix/a63f129de1cdd8f1.uab"
+  ],
+  [
+   "resource/matrix/a74674406d193ebf.uab",
+   "document/matrix/a74674406d193ebf.uab"
+  ],
+  [
+   "resource/matrix/ac5994befe284beb.uab",
+   "document/matrix/ac5994befe284beb.uab"
+  ],
+  [
+   "resource/matrix/ad584a9cbdb2b6b0.uab",
+   "document/matrix/ad584a9cbdb2b6b0.uab"
+  ],
+  [
+   "resource/matrix/aec5a6438b8abafd.uab",
+   "document/matrix/aec5a6438b8abafd.uab"
+  ],
+  [
+   "resource/matrix/aef9f4f767f9a503.uab",
+   "document/matrix/aef9f4f767f9a503.uab"
+  ],
+  [
+   "resource/matrix/afef5205d4de6254.uab",
+   "document/matrix/afef5205d4de6254.uab"
+  ],
+  [
+   "resource/matrix/b0300ced7521181f.uab",
+   "document/matrix/b0300ced7521181f.uab"
+  ],
+  [
+   "resource/matrix/b0423de791d4ff58.uab",
+   "document/matrix/b0423de791d4ff58.uab"
+  ],
+  [
+   "resource/matrix/b21963eb6c69a951.uab",
+   "document/matrix/b21963eb6c69a951.uab"
+  ],
+  [
+   "resource/matrix/b255b49836a4f35a.uab",
+   "document/matrix/b255b49836a4f35a.uab"
+  ],
+  [
+   "resource/matrix/b2ffd3c02cb8f1f3.uab",
+   "document/matrix/b2ffd3c02cb8f1f3.uab"
+  ],
+  [
+   "resource/matrix/b65082a152849fda.uab",
+   "document/matrix/b65082a152849fda.uab"
+  ],
+  [
+   "resource/matrix/b6cb6bf0bfe6d81d.uab",
+   "document/matrix/b6cb6bf0bfe6d81d.uab"
+  ],
+  [
+   "resource/matrix/b915c8cef2b6320f.uab",
+   "document/matrix/b915c8cef2b6320f.uab"
+  ],
+  [
+   "resource/matrix/bb70c91861d8479c.uab",
+   "document/matrix/bb70c91861d8479c.uab"
+  ],
+  [
+   "resource/matrix/bc85a58c4aa91437.uab",
+   "document/matrix/bc85a58c4aa91437.uab"
+  ],
+  [
+   "resource/matrix/bf705cb786567b85.uab",
+   "document/matrix/bf705cb786567b85.uab"
+  ],
+  [
+   "resource/matrix/c2a44e7e82f335f1.uab",
+   "document/matrix/c2a44e7e82f335f1.uab"
+  ],
+  [
+   "resource/matrix/c2d56cb71299ef9f.uab",
+   "document/matrix/c2d56cb71299ef9f.uab"
+  ],
+  [
+   "resource/matrix/c51a075ad12312eb.uab",
+   "document/matrix/c51a075ad12312eb.uab"
+  ],
+  [
+   "resource/matrix/c7beccfef12b3332.uab",
+   "document/matrix/c7beccfef12b3332.uab"
+  ],
+  [
+   "resource/matrix/c7ca818f0dff262f.uab",
+   "document/matrix/c7ca818f0dff262f.uab"
+  ],
+  [
+   "resource/matrix/c9474ca8408fadc4.uab",
+   "document/matrix/c9474ca8408fadc4.uab"
+  ],
+  [
+   "resource/matrix/cac2c6c0784034fe.uab",
+   "document/matrix/cac2c6c0784034fe.uab"
+  ],
+  [
+   "resource/matrix/ce71a86a844a1873.uab",
+   "document/matrix/ce71a86a844a1873.uab"
+  ],
+  [
+   "resource/matrix/d465c434552ccac9.uab",
+   "document/matrix/d465c434552ccac9.uab"
+  ],
+  [
+   "resource/matrix/d6868fcd313fb565.uab",
+   "document/matrix/d6868fcd313fb565.uab"
+  ],
+  [
+   "resource/matrix/d6bfcabd32e9a5b3.uab",
+   "document/matrix/d6bfcabd32e9a5b3.uab"
+  ],
+  [
+   "resource/matrix/dc2d1bf2c566a5c0.uab",
+   "document/matrix/dc2d1bf2c566a5c0.uab"
+  ],
+  [
+   "resource/matrix/dc6aaf65e18f21e7.uab",
+   "document/matrix/dc6aaf65e18f21e7.uab"
+  ],
+  [
+   "resource/matrix/de0b0cdc18039957.uab",
+   "document/matrix/de0b0cdc18039957.uab"
+  ],
+  [
+   "resource/matrix/df0132e787996c04.uab",
+   "document/matrix/df0132e787996c04.uab"
+  ],
+  [
+   "resource/matrix/e200b9e88cb4ad37.uab",
+   "document/matrix/e200b9e88cb4ad37.uab"
+  ],
+  [
+   "resource/matrix/e5eaea03b0a900e5.uab",
+   "document/matrix/e5eaea03b0a900e5.uab"
+  ],
+  [
+   "resource/matrix/e5eea9262f56beb7.uab",
+   "document/matrix/e5eea9262f56beb7.uab"
+  ],
+  [
+   "resource/matrix/e5f3f26bf60d6ffb.uab",
+   "document/matrix/e5f3f26bf60d6ffb.uab"
+  ],
+  [
+   "resource/matrix/e7f84a2dcfbe247f.uab",
+   "document/matrix/e7f84a2dcfbe247f.uab"
+  ],
+  [
+   "resource/matrix/ea8f6044a95fb2c7.uab",
+   "document/matrix/ea8f6044a95fb2c7.uab"
+  ],
+  [
+   "resource/matrix/eac23711d1e5edbc.uab",
+   "document/matrix/eac23711d1e5edbc.uab"
+  ],
+  [
+   "resource/matrix/eedc9779771c7ee6.uab",
+   "document/matrix/eedc9779771c7ee6.uab"
+  ],
+  [
+   "resource/matrix/f1c1e0847d9e7d24.uab",
+   "document/matrix/f1c1e0847d9e7d24.uab"
+  ],
+  [
+   "resource/matrix/f2869d46dc100f4c.uab",
+   "document/matrix/f2869d46dc100f4c.uab"
+  ],
+  [
+   "resource/matrix/f5f4d59880861167.uab",
+   "document/matrix/f5f4d59880861167.uab"
+  ],
+  [
+   "resource/matrix/f9244ceb28f8e24d.uab",
+   "document/matrix/f9244ceb28f8e24d.uab"
+  ],
+  [
+   "resource/matrix/fff14879bc4d2587.uab",
+   "document/matrix/fff14879bc4d2587.uab"
   ]
  ]
 }

@@ -10,8 +10,8 @@ Para cada tabela das cenas, da interface, de traducao/alvos.json ou que já tem 
   - célula nova que é texto exibido: entra com PT null, ou com o PT de uma célula que saiu do mesmo
     container com o mesmo EN (o jogo trocou só a chave, como o path_id de um prefab reconstruído);
   - célula que sumiu do jogo: sai de textos/;
-  - prefab cujo bundle saiu do jogo: movido para o bundle de mesmo nome na outra pasta (o jogo apaga a cópia
-    de document/ e volta à de resource/) ou, sem ele, procurado pelo nome (_nome) nos bundles da mesma pasta;
+  - prefab cujo bundle saiu do jogo ou não é a cópia em uso: movido para o bundle de mesmo nome na outra pasta
+    (o jogo baixa a versão nova em document/, ou apaga essa cópia e volta à de resource/) ou, sem ele, procurado pelo nome (_nome) nos bundles da mesma pasta;
   - cena no formato novo (drama): a chave é a posição na lista, que anda quando entra uma fala no meio; o PT
     segue o EN (e quem fala), não a posição.
 Cenas novas vão para o arquivo do capítulo (mapa de extracao/). Depois rode lotes.py e aplicar.py.
@@ -81,18 +81,21 @@ def _prefabs_no_bundle(args):
 
 
 def copias_antigas(jogo, bundles, nossos):
-    """Bundles de document/ cujo original não é o do índice do jogo e que têm cópia em resource/: sobras (ex.:
-    repostas do backup ao restaurar) que o jogo não usa. Valem como removidos."""
-    idx = sha1_do_indice(jogo); r = set()
+    """Bundles que têm cópia nas duas pastas e não são a que o jogo usa. Vale a de document/ quando o original
+    dela é o do índice do jogo (a de resource/ é a versão de fábrica); com outro SHA-1, ela é sobra (ex.: reposta
+    do backup ao restaurar) e vale a de resource/. As fora de uso contam como removidas."""
+    idx = sha1_do_indice(jogo); r = set(); vale = {}
     for b in bundles:
-        if (b.startswith('document/') and idx.get(b) and os.path.exists(os.path.join(jogo, PREF + b))
-                and os.path.exists(os.path.join(jogo, PREF + b.replace('document/', 'resource/', 1)))):
-            try:
-                raw = original(jogo, PREF + b, nossos)
-            except (FileNotFoundError, RuntimeError):
-                continue
-            if hashlib.sha1(raw).hexdigest() != idx[b]:
-                r.add(b)
+        doc = b.replace('resource/', 'document/', 1); res = b.replace('document/', 'resource/', 1)
+        if doc not in vale:
+            vale[doc] = None
+            if idx.get(doc) and all(os.path.exists(os.path.join(jogo, PREF + x)) for x in (doc, res)):
+                try:
+                    vale[doc] = hashlib.sha1(original(jogo, PREF + doc, nossos)).hexdigest() == idx[doc]
+                except (FileNotFoundError, RuntimeError):
+                    pass
+        if vale[doc] is not None and b == (res if vale[doc] else doc):
+            r.add(b)
     return r
 
 
@@ -174,7 +177,7 @@ def main():
     antigas = copias_antigas(jogo, set(prefabs) | set(alvos.get('prefabs', [])) | {b for bs in ind['tabelas'].values() for b in bs},
                              nossos)
     if antigas:
-        print('cópias antigas em document/ ignoradas (o jogo usa as de resource/):', len(antigas), flush=True)
+        print('cópias que o jogo não usa (vale a da outra pasta):', len(antigas), flush=True)
 
     # containers a ler: os que têm textos, cenas, interface e alvos
     quer = set(c for c in existente if not c.startswith(T.PREFAB))
@@ -189,7 +192,11 @@ def main():
         if b:
             por_bundle[b].add(c)
     for b in alvos.get('prefabs', []):
-        if b not in antigas and (os.path.exists(os.path.join(jogo, PREF + b)) or not os.path.exists(
+        if b in antigas:                 # alvo gravado com a outra pasta: vale a cópia em uso
+            b = b.replace('document/', 'resource/', 1) if b.startswith('document/') else b.replace('resource/', 'document/', 1)
+            if T.PREFAB + b not in existente:
+                prefabs.setdefault(b, set())
+        elif (os.path.exists(os.path.join(jogo, PREF + b)) or not os.path.exists(
                 os.path.join(jogo, PREF + b.replace('document/', 'resource/', 1)))):
             prefabs.setdefault(b, set())
     realocados = realocar_prefabs(jogo, existente, arq_de, prefabs, antigas)

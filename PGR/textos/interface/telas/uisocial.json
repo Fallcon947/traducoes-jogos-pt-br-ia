@@ -1,5 +1,5 @@
 {
-  "prefab:resource/matrix/38360db76fb61684.uab": {
+  "prefab:document/matrix/38360db76fb61684.uab": {
     "_nome": "assets/product/ui/prefab/uisocial.prefab",
     "-8970284541396428198": {"m_Text": ["All received <color=#34aff8>(0/10)</color>", "Todos recebidos <color=#34aff8>(0/10)</color>"]},
     "-8960496134147051734": {"m_Text": ["Enter player ID", "Insira o ID do jogador"]},

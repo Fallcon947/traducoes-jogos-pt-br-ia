@@ -415,5 +415,17 @@
   "assets/temp/bytes/client/guild/guildwelfare.tab.bytes": {
     "1": {"Name": ["Beacon Amplifier", "Amplificador de Farol"]},
     "2": {"Name": ["Point Shop", "Loja de pontos"]}
+  },
+  "assets/temp/bytes/share/guild/boss/guildbosslevel.tab.bytes": {
+    "1": {"Name": ["Difficulty 1", null]},
+    "2": {"Name": ["Difficulty 2", null]},
+    "3": {"Name": ["Difficulty 3", null]},
+    "4": {"Name": ["Difficulty 4", null]},
+    "5": {"Name": ["Difficulty 5", null]},
+    "6": {"Name": ["Difficulty 6", null]},
+    "7": {"Name": ["Difficulty 7", null]},
+    "8": {"Name": ["Difficulty 8", null]},
+    "9": {"Name": ["Difficulty 9", null]},
+    "10": {"Name": ["Difficulty 10", null]}
   }
 }

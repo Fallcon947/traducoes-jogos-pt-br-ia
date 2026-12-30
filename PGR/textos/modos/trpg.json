@@ -2528,5 +2528,16 @@
     "4001": {"Name": ["Preparation Cavern", "Caverna de Preparação"]},
     "4002": {"Name": ["Supply Delivery", "Entrega de suprimentos"]},
     "4003": {"Name": ["Branch Clue", "Pista secundária"]}
+  },
+  "assets/temp/bytes/share/trpg/trpgitem.tab.bytes": {
+    "61201": {"Desc": ["Combat +3", null]},
+    "61202": {"Desc": ["Combat +6", null]},
+    "61203": {"Desc": ["Combat +9", null]},
+    "61211": {"Desc": ["Perception +3", null]},
+    "61212": {"Desc": ["Perception +6", null]},
+    "61213": {"Desc": ["Perception +9", null]},
+    "61221": {"Desc": ["Arithmetic +3", null]},
+    "61222": {"Desc": ["Arithmetic +6", null]},
+    "61223": {"Desc": ["Arithmetic +9", null]}
   }
 }

@@ -1,0 +1,59 @@
+{
+  "assets/temp/bytes/share/commander/commanderitem.tab.bytes": {
+    "37000001": {"Name": ["Field Experience", null], "Desc": ["Used to upgrade Combat Level at the Command Terminal.", null]},
+    "37000002": {"Name": ["Tactical Merit", null], "Desc": ["Used to upgrade Tactical Specialist at the Command Terminal.", null]},
+    "37000003": {"Name": ["Research", null], "Desc": ["Used to exchange for extra supplies at the Command Terminal.", null]}
+  },
+  "assets/temp/bytes/share/commander/commandermodule.tab.bytes": {
+    "1": {"ModuleName": ["Blade Enhancement", null]},
+    "2": {"ModuleName": ["Blade Enhancement", null]},
+    "3": {"ModuleName": ["Blade Enhancement", null]},
+    "4": {"ModuleName": ["Blade Enhancement", null]},
+    "5": {"ModuleName": ["Blade Enhancement", null]},
+    "6": {"ModuleName": ["Blade Enhancement", null]},
+    "12": {"ModuleName": ["Firearm enhancement", null]},
+    "13": {"ModuleName": ["Firearm enhancement", null]},
+    "14": {"ModuleName": ["Firearm enhancement", null]},
+    "15": {"ModuleName": ["Firearm enhancement", null]},
+    "16": {"ModuleName": ["Firearm enhancement", null]},
+    "17": {"ModuleName": ["Firearm enhancement", null]},
+    "23": {"ModuleName": ["Fortified Armor", null]},
+    "24": {"ModuleName": ["Fortified Armor", null]},
+    "25": {"ModuleName": ["Fortified Armor", null]},
+    "26": {"ModuleName": ["Fortified Armor", null]},
+    "27": {"ModuleName": ["Fortified Armor", null]},
+    "28": {"ModuleName": ["Fortified Armor", null]}
+  },
+  "assets/temp/bytes/share/commander/commanderskill.tab.bytes": {
+    "1": {"Name": ["F.O.S. CQC", null]},
+    "2": {"Name": ["Beacon Momentum Protocol", null]},
+    "3": {"Name": ["Strike Protocol", null]},
+    "4": {"Name": ["Lock-On Protocol", null]},
+    "5": {"Name": ["Finishing Protocol", null]},
+    "6": {"Name": ["Gray Raven Mobility", null]},
+    "7": {"Name": ["Glimpse Protocol", null]},
+    "8": {"Name": ["Overload Protocol", null]},
+    "201": {"Name": ["Ultralimit", null]},
+    "301": {"Name": ["Strike", null]},
+    "401": {"Name": ["Lock-On", null]},
+    "501": {"Name": ["Severed Night", null]},
+    "502": {"Name": ["Finish", null]},
+    "701": {"Name": ["Mobility", null]},
+    "70011": {"Name": ["Blade Lv.1 stat placeholder", null]},
+    "70015": {"Name": ["Radiant Combo", null]},
+    "70021": {"Name": ["Gun Lv.1 stat placeholder", null]},
+    "70025": {"Name": ["Hyper Blitz", null]},
+    "70031": {"Name": ["Armor Lv.1 stat placeholder", null]},
+    "70035": {"Name": ["All-Encompassing Realm", null]}
+  },
+  "assets/temp/bytes/client/commander/commandermoduledisplay.tab.bytes": {
+    "1": {"Name": ["Blade DMG multiplier", null]},
+    "2": {"Name": ["Basic Attack Assault Value recovery", null]},
+    "3": {"Name": ["ATK / Break Power boost", null]},
+    "4": {"Name": ["Firearm DMG multiplier", null]},
+    "5": {"Name": ["Reload Speed", null]},
+    "6": {"Name": ["HP multiplier boost", null]},
+    "7": {"Name": ["Dodge Gauge Limit increase", null]},
+    "8": {"Name": ["Beacon Value multiplied", null]}
+  }
+}

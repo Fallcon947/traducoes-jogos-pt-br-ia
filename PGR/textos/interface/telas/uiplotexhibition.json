@@ -5,19 +5,6 @@
     "8176411422050032604": {"m_Text": ["Skip regular stages with story, exploration, and interactions. Defeat all enemies to clear.", "Pule fases normais com história, exploração e interações. Derrote todos os inimigos para concluir."]},
     "8593390753208352584": {"m_Text": ["Quick Clear", "Limpeza rápida"]}
   },
-  "prefab:resource/matrix/57c368bd8c6118bf.uab": {
-    "_nome": "assets/product/ui/prefab/uiplotexhibition/uiplotexhibitionpopupcoverchange.prefab",
-    "-8257916693718369560": {"m_Text": ["Select", "Selecionar"]},
-    "1732441263175260803": {"m_Text": ["New", "Novo"]},
-    "2805449223678448087": {"m_Text": ["Set Character Cover", "Definir capa do personagem"]},
-    "3046537848103433055": {"m_Text": ["Select", "Selecionar"]},
-    "3955429972210933506": {"m_Text": ["Current", "Atual"]},
-    "5561920331648700284": {"m_Text": ["Tap any character cover to replace", "Toque em qualquer capa de personagem para substituir"]},
-    "5668944197945096096": {"m_Text": ["Frame Name Placeholder", "Marcador do nome do frame"]},
-    "5904971584284922717": {"m_Text": ["Faction Name Placeholder", "Nome provisório da facção"]},
-    "7824384501726811148": {"m_Text": ["Clear Progress:", "Progresso de conclusão:"]},
-    "8730377485532853793": {"m_Text": ["Frame", "Moldura"]}
-  },
   "prefab:resource/matrix/d3db00470ec313eb.uab": {
     "_nome": "assets/product/ui/prefab/uiplotexhibition/uiplotexhibitiondetail.prefab",
     "-9216592955363495153": {"m_Text": ["Clear Progress:", "Progresso de conclusão:"]},
@@ -76,5 +63,18 @@
     "4435291832116344989": {"m_Text": ["Limited", "Limitado"]},
     "7061244355371760080": {"m_Text": ["New", "Novo"]},
     "7193447796318934961": {"m_Text": ["New", "Novo"]}
+  },
+  "prefab:document/matrix/57c368bd8c6118bf.uab": {
+    "_nome": "assets/product/ui/prefab/uiplotexhibition/uiplotexhibitionpopupcoverchange.prefab",
+    "-8257916693718369560": {"m_Text": ["Select", "Selecionar"]},
+    "1732441263175260803": {"m_Text": ["New", "Novo"]},
+    "2805449223678448087": {"m_Text": ["Set Character Cover", "Definir capa do personagem"]},
+    "3046537848103433055": {"m_Text": ["Select", "Selecionar"]},
+    "3955429972210933506": {"m_Text": ["Current", "Atual"]},
+    "5561920331648700284": {"m_Text": ["Tap any character cover to replace", "Toque em qualquer capa de personagem para substituir"]},
+    "5668944197945096096": {"_antes": {"m_Text": ["Frame Name Placeholder", "Marcador do nome do frame"]}, "m_Text": ["占位文本角色名称", null]},
+    "5904971584284922717": {"m_Text": ["Faction Name Placeholder", "Nome provisório da facção"]},
+    "7824384501726811148": {"m_Text": ["Clear Progress:", "Progresso de conclusão:"]},
+    "5105814180811230800": {"m_Text": ["Character", null]}
   }
 }
