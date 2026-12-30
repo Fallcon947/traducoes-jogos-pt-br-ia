@@ -7,6 +7,7 @@ O motor e as checagens comuns ficam em ../common/qa.py (as mesmas no CZN). Verif
   glossario?  – suspeita mais fraca: só parte da tradução no PT; pode ser abreviação ("o vírus", por "Vírus Punishing")
   variante    – forma errada do glossário (campo "variantes") no PT
   concordancia – artigo que não combina com o gênero do termo no glossário ("o Contaminação de Chaos")
+  ordem       – nome da organização antes do substantivo, na ordem do inglês ("Kurono soldados" = "soldados da Kurono")
   comandante  – "(a)", "o(a)", "/a" ou particípio/adjetivo com gênero referido ao Comandante
   tamanho     – PT muito maior ou menor que o EN (possível corte ou alucinação)
   repeticao   – trecho repetido em loop
@@ -50,9 +51,11 @@ RE_TAG = re.compile(r'</?(?:b|i|u|s|size|color|material|quad|sprite|icon|phoneti
 # Na ênfase, o PT mantém os sinais do EN: quantos "<" e ">" e nenhum espaço novo junto deles ("< Zayin >", "< < ... > >")
 RE_ESPACO = re.compile(r'<\s+[^\s<>]|[^\s<>]\s+>')
 # Comandante + (verbo de ligação) + palavra com gênero
-RE_CMD = re.compile(r'\bComandante\b(?:,\s+você)?\s+(?:\w+\s+){0,2}?(?:está|estava|esteve|parece|parecia|ficou|fica|foi|é|era|'
+RE_CMD = re.compile(r'(?<!\bd[oae] )(?<!\bentre )\bComandante\b(?:,\s+você)?\s+(?:\w+\s+){0,2}?(?:está|estava|esteve|parece|parecia|ficou|fica|foi|é|era|'
                     r'anda|continua|permanece|se sente|sentiu-se)\s+(?:muito\s+|tão\s+|bem\s+)?'
                     r'(\w+(?:ado|ada|ido|ida|oso|osa|ado|eiro|eira|inho|inha))\b', re.I)
+# "o sinal do Comandante está bloqueado": o adjetivo é do sinal. "Comandante Simon foi resgatado": é outra pessoa.
+RE_OUTRO_CMD = re.compile(r'\b[Cc]omandante\s+(?!Gray Raven\b)[A-ZÀ-Ý]')
 RE_CMD_VOC = re.compile(r'\b(?:o|a)\s+Comandante\s+(?:é|está|parece)\s+(\w+(?:ado|ada|ido|ida))\b', re.I)
 RE_NEUTRO = re.compile(r'\b\w+\((?:a|as|o|os)\)|\b\w+[oa]/[ao]s?\b')
 # Texto dentro de marcas (<phonetic=Commandant>, <//COMMANDANT>) não é a fala: o glossário não vale nele
@@ -60,7 +63,41 @@ RE_ANOTACAO = re.compile(r'<phonetic=[^<>]*>|<//[^<>]*>|</?(?:size|color|link)[^
 # valem para homens e mulheres ("uma Constructo", "uma Atacante"): o artigo segue a pessoa
 DOIS_GENEROS = {'Construct', 'Mechanoid', 'Conductor', 'Attacker', 'Tank', 'Amplifier', 'Support', 'Vanguard',
                 'Annihilator', 'Observer', 'Breaker', 'Overlinker'}
+# nome de pessoa e de organização ("o Chaofeng", "a Chaofeng"; "a Leibowitz Company"): o artigo segue o sentido
+PESSOA_E_GRUPO = {'Chaofeng', 'Leibowitz'}
 SEM_GLOSSARIO = {'squad', 'EMP', 'Agent', 'Scavenger'}
+# Outras traduções certas, pelo sentido (campo "contexto" do glossário) ou por abreviação: o PT com uma delas passa.
+ACEITA = {t: re.compile(r, re.I) for t, r in {
+    'Support': r'\bapoi|\breforç|\bajud',
+    'Breaker': r'\bquebra|\bromp',
+    'Teleport': r'\bteleport(?:a|e|ou)',              # o verbo é "teleportar-se"
+    'Berserk': r'\bfurios[oa]s?\b',
+    'Construct': r'\bconstru(?!ct|tos?\b)',           # verbo: "Construct 8 buildings"
+    'Commandant': r'\bcomand(?:o|a|ar|ava|ou)\b',     # "quem comanda", "no comando": sem marcar gênero
+    'Madam': r'\bsenhora\b',
+    'Conductor': r'\bmaestro\b|\bmaquinista\b',
+    'Sage': r'\bsálvias?\b',
+    'Tank': r'\baquários?\b',
+    'Punishing Virus': r'\bvírus\b',
+    'Red Tide': r'\bmarés?\b',
+    'Conservation Area': r'\báreas?\b',
+    'Omega Weapon': r'\barmas?\b',
+    'Signature Move': r'\bassinaturas?\b',
+    'Signal Orb': r'\borbes?\b',
+}.items()}
+# ... menos onde o EN fala da classe do personagem ("Attacker/Support", "Breaker Construct"): aí vale só o glossário
+_CLASSES = 'Attacker|Tank|Amplifier|Vanguard|Annihilator|Observer|Breaker|Overlinker|Support'
+RE_CLASSE = {t: re.compile(rf'\b{t}s?[ -](?:class|type|role|Constructs?|characters?|Omniframes?)\b|'
+                           rf'\b{t}s?\b(?:,| or| and|/|,? &) ?\b(?!{t})(?:{_CLASSES})s?\b|'
+                           rf'\b(?!{t})(?:{_CLASSES})s?\b(?:,| or| and|/|,? &) ?{t}s?\b|\bclass:? {t}\b', re.I)
+             for t in ('Support', 'Breaker', 'Tank')}
+# Podem virar pronome ou sujeito oculto numa boa tradução: sem rastro do termo no PT ("Construto", "Corruptos"), é só suspeita ("glossario?")
+OMITE = {'Commandant', 'Construct', 'Hetero-Creature', 'Corrupted', 'Mechanoid', 'Sage'}
+# "Kurono soldados", "Cerberus Comandante": em português, o substantivo vem antes ("soldados da Kurono")
+RE_ORDEM = re.compile(r'(?<![\w-])(?<!pediram a )((?:Babylonia|Gray Raven|Kowloong|Pulao|Strike Hawk|Cerberus|Kurono|Egret|WGAA) '
+                      r'(?:Constructos?|Comandantes?|membros?|soldad[oa]s?|tripulantes?|líder(?:es)?|forças|tropas?|naves?|'
+                      r'navios?|equipes?|salas?|salão|esquadr(?:ão|ões)|uniformes?|veículos?|pesquisador(?:es|as?)?|'
+                      r'cientistas?|representantes?))(?!\w)', re.I)
 _G = None
 
 
@@ -71,6 +108,25 @@ def _tags(s):
     return c
 
 
+def _glossario(en, pt):
+    """O glossário comum, menos o que o PGR aceita pelo sentido (ACEITA) e com as omissões como suspeita (OMITE)."""
+    r = []
+    ptl = pt.lower()
+    for p in Q.glossario(en, pt, _G, pular=lambda t, en: t['termo'] in SEM_GLOSSARIO, exigir_mantidos=False):
+        tipo, termo = p.split(':', 1)
+        if termo in ACEITA and ACEITA[termo].search(pt) and not (termo in RE_CLASSE and RE_CLASSE[termo].search(en)):
+            continue
+        if tipo == 'glossario' and termo in OMITE and termo.lower()[:6] not in ptl:
+            p = 'glossario?:' + termo
+        r.append(p)
+    return r
+
+
+def _curto(en, pt):
+    """EN curto encolhe muito em português coloquial ("Which book are you looking for?" = "Que livro?")."""
+    return len(en) < 60 and 0.3 <= len(pt) / len(en) <= 2.2
+
+
 def verificar(en, pt, x=None):
     global _G
     if _G is None:
@@ -79,16 +135,21 @@ def verificar(en, pt, x=None):
     if _tags(en) != _tags(pt):
         p.append('tags')
     visivel = RE_ANOTACAO.sub(' ', en)
-    p += Q.glossario(visivel, pt, _G, pular=lambda t, en: t['termo'] in SEM_GLOSSARIO, exigir_mantidos=False)
+    p += _glossario(visivel, pt)
     p += [f'variante:{v}' for t, v in Q.variantes(pt, _G, minimo=5, pular={'frame'}, en=visivel)]
-    p += [f'concordancia:{c}' for c in Q.concordancia(pt, _G, pular=DOIS_GENEROS)]
+    p += [f'concordancia:{c}' for c in Q.concordancia(pt, _G, pular=DOIS_GENEROS | PESSOA_E_GRUPO)]
+    m = RE_ORDEM.search(RE_ANOTACAO.sub('', pt))
+    if m:
+        p.append('ordem:' + m.group(1))
     if RE_NEUTRO.search(pt):
         p.append('comandante:(a)')
     if re.search(r'\bCommandant\b', en):
         for m in list(RE_CMD.finditer(pt)) + list(RE_CMD_VOC.finditer(pt)):
+            if RE_OUTRO_CMD.search(m.group()):
+                continue
             p.append(f'comandante:{m.group(1)}')
             break
-    if not re.search(r'[぀-鿿]', en) and Q.tamanho(en, pt):
+    if not re.search(r'[぀-鿿]', en) and Q.tamanho(en, pt) and not _curto(en, pt):
         p.append('tamanho')
     if Q.repeticao(en, pt):
         p.append('repeticao')
