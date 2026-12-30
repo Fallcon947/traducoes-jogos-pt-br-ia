@@ -87,7 +87,7 @@
   "settings_option@title@key_combat_skill": ["Prayer", "Oração"],
   "settings_option@title@key_combat_card_pickup": ["Draw Pile", "Pilha de Compra"],
   "settings_option@title@key_combat_card_grave": ["Graveyard", "Cemitério"],
-  "settings_option@title@key_combat_card_remove": ["Exhaust Pile", "Pilha para exaurir"],
+  "settings_option@title@key_combat_card_remove": ["Exhaust Pile", "Pilha de Exaustão"],
   "settings_option@title@key_combat_turn_over": ["End Turn", "Encerrar turno"],
   "settings_option@title@key_combat_toggle_auto": ["Auto Battle On/Off", "Ligar/desligar batalha automática"],
   "settings_option@title@key_combat_toggle_ff": ["Change Speed", "Mudar velocidade"],

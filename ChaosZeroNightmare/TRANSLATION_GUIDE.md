@@ -104,7 +104,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.5. Termos
 
-551 termos (551 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
+562 termos (551 aprovados; os marcados com * são propostas, à espera do usuário). "(manter)" = fica em inglês.
 
 **Tratamento e títulos**
 
@@ -112,8 +112,10 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 |---|---|---|---|---|---|
 | Captain | Comandante |  | o protagonista (pode ser homem ou mulher): "Comandante" serve aos dois; não use adjetivos com gênero referidos a ele | o protagonista | — |
 | Captain | Capitão | masc. | feminino "capitã"; Khalipe é "a líder" ou "a capitã" | quem comanda outra nave, tropa ou guarda (a Estrela Sombria, a guarda) | — |
+| Captain* | Chefe |  | jeito informal da Magna falar com o protagonista | Magna, nas mensagens e na amizade | — |
 | Excellency | Excelência | fem. | tratamento dos Crux Cardinalis: "Your Excellency" = "Vossa Excelência"; "His/Her Excellency" = "Sua Excelência" | — | — |
-| Family Head | Chefe de Família | masc. | título dos líderes de família (ex.: Chefe de Família Blazebell); também o chefe do Vazio | — | — |
+| Family Head | Chefe de Família | masc. | título dos líderes de família (ex.: Chefe de Família Blazebell); também o chefe do Vazio | título, antes do nome ou sozinho | — |
+| Family Head* | Chefe da Casa |  | "a Chefe da Casa Freyja" | cargo, seguido ou não do nome da Casa | — |
 | Holiness | Santidade | fem. | "Your Holiness" (falando com a pessoa) = "Vossa Santidade"; "Her/His Holiness" (falando dela) = "Sua Santidade" | — | — |
 | Holy Monarch | Monarca Sagrada | fem. | governante de Haven, hoje Azelante: "a Monarca Sagrada"; no masculino só para o cargo em geral ("o primeiro Monarca Sagrado") | — | — |
 
@@ -320,6 +322,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | City of Mist | Cidade da Névoa | fem. | Caos no planeta Siren | — | — |
 | Dellang Shop | Loja Dellang | fem. |  | — | — |
 | Dimensional Tunnel | Túnel Dimensional | masc. |  | — | — |
+| Dispatch Support Station* | Estação de Apoio de Envio | fem. | área de descanso, com Criar Pratos e Apoio de Envio | — | — |
 | Distorted Life | Vida Distorcida | fem. | área não identificada de Vida em Chamas | — | — |
 | Earth | Terra | fem. | berço da humanidade, abandonada em 36 horas por causa do Caos | — | — |
 | Ecology Architect | Arquitetura Ecológica | fem. | área de excursão, no Resort | — | — |
@@ -477,6 +480,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Codex | Códice | masc. |  | — | — |
 | Core Break | Quebra de Núcleo | fem. | Operação Conjunta | — | — |
 | Dimensional Twilight | Crepúsculo Dimensional | masc. | fase da Bacia do Hiperespaço, par de Alvorada Dimensional | — | Ocaso Dimensional |
+| Dispatch Support* | Apoio de Envio | masc. | modo que rende ingredientes para os pratos | — | — |
 | Elite Battle | Batalha de Elite | fem. |  | — | — |
 | Episode | Episódio | masc. |  | — | — |
 | Equipment | Equipamento | masc. |  | — | — |
@@ -546,6 +550,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Focus | Foco | masc. |  | efeito de combate | — |
 | Fracture | Fratura | fem. |  | — | — |
 | Freeze | Congelamento | masc. |  | — | — |
+| Full Course* | Menu Completo | masc. | efeito de equipar as três categorias de Cartas de Prato | — | — |
 | Graveyard | Cemitério | masc. |  | — | — |
 | Guilt | Culpa | fem. | efeito de encontro | — | — |
 | Haste | Pressa | fem. |  | — | — |
@@ -564,6 +569,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Metallization | Metalização | fem. |  | — | Metallization |
 | Monster | Monstro | masc. |  | — | — |
 | Poison | Veneno | masc. |  | — | — |
+| Powder Snow* | Neve em Pó | fem. | efeito do conjunto Floco de Neve do Nosso Primeiro Encontro | — | — |
 | Primonium Shard | Fragmento de Primonium | masc. | efeito do chefe Pharanes | — | — |
 | Protection | Proteção | fem. |  | — | — |
 | Quietus | Quietude | fem. |  | — | — |
@@ -610,10 +616,12 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Common Card | Carta Comum | fem. |  | — | — |
 | Contaminated Spore | Esporo Contaminado | masc. | carta de Vida em Chamas | — | — |
 | Controller | Controlador | masc. | classe | — | — |
+| Course Number* | Número da Etapa | masc. | ordem em que os pratos aparecem na batalha | — | — |
 | Dark Blade | Lâmina Sombria | fem. | carta | — | — |
 | Dark Mist Sword | Espada da Névoa Sombria | fem. | carta e técnica | — | — |
 | Desire Card | Carta do Desejo | fem. | temporada Luz Estilhaçada e Garra; sinergias Pesquisa, Controle, Posse e Sobrevivência | — | — |
 | Dice Trick | Truque dos Dados | masc. | carta | — | — |
+| Dish Card* | Carta de Prato | fem. | cartas de culinária da temporada Evolução Semeada | — | — |
 | Ego | (manter) | masc. |  | — | — |
 | Ego Skill | Habilidade de Ego | fem. |  | — | — |
 | Energy Charge | Carga de Energia | fem. | carta | — | — |
@@ -648,6 +656,7 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Ranger | Caçador | masc. |  | só na carta "Big Game Ranger" = Caçador de Grandes Presas | — |
 | Reorganize | Recomposição | fem. | carta neutra | nome da carta neutra | — |
 | Rhythm: Arpeggio | Ritmo: Arpejo | masc. | carta da Tenebria; a série "Ritmo:" tem também Staccato e Fortissimo | — | — |
+| Seeded* | Semeado | masc. | a temporada "Seeded Evolution" é "Evolução Semeada" | categoria de Carta de Prato | — |
 | Shard:Dark | Fragmento:Trevas | masc. | carta da Rossweisse; variações Amplificado e Ciclo | — | — |
 | Shard:Light | Fragmento:Luz | masc. | carta da Rossweisse; variações Amplificado e Ciclo | — | — |
 | Shattered Memory | Memória Estilhaçada | fem. | temporada Uma Promessa sobre a Neve | — | — |
@@ -656,9 +665,11 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 | Skill Card | Carta de Habilidade | fem. |  | — | — |
 | Soul Riff | Riff da Alma | masc. | carta | — | — |
 | Source of Water | Fonte de Água | fem. | carta da Mika | — | — |
+| Spiritbeast* | Fera Espiritual | fem. | categoria de Carta de Prato | — | — |
 | Status Ailment | Efeito Negativo | masc. | cartas de efeito negativo | — | Ailmento de status, Problema de Status |
 | Strike of Darkness | Golpe das Trevas | masc. | carta de Rei | — | — |
 | Striker | Atacante |  | classe | — | — |
+| Swarm* | Enxame | masc. | categoria de Carta de Prato; também em nomes de golpes | — | — |
 | Time Axis Collapse | Colapso do Eixo Temporal | masc. |  | — | — |
 | Upgrade Card | Carta de Aprimoramento | fem. |  | — | — |
 | Vanguard | Vanguarda | fem. | classe | — | — |
