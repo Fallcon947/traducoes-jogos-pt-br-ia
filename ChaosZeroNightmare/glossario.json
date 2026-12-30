@@ -5351,7 +5351,7 @@
   "genero": "f",
   "notas": "cartas de culinária da temporada Evolução Semeada",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Course Number",
@@ -5360,7 +5360,7 @@
   "genero": "m",
   "notas": "ordem em que os pratos aparecem na batalha",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Full Course",
@@ -5369,7 +5369,7 @@
   "genero": "m",
   "notas": "efeito de equipar as três categorias de Cartas de Prato",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Seeded",
@@ -5378,7 +5378,7 @@
   "genero": "m",
   "notas": "a temporada \"Seeded Evolution\" é \"Evolução Semeada\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "contexto": "categoria de Carta de Prato",
   "maiusculas": true
  },
@@ -5389,7 +5389,7 @@
   "genero": "f",
   "notas": "categoria de Carta de Prato",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Swarm",
@@ -5398,7 +5398,7 @@
   "genero": "m",
   "notas": "categoria de Carta de Prato; também em nomes de golpes",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "maiusculas": true
  },
  {
@@ -5408,7 +5408,7 @@
   "genero": "f",
   "notas": "efeito do conjunto Floco de Neve do Nosso Primeiro Encontro",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Dispatch Support",
@@ -5417,7 +5417,7 @@
   "genero": "m",
   "notas": "modo que rende ingredientes para os pratos",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Dispatch Support Station",
@@ -5426,7 +5426,7 @@
   "genero": "f",
   "notas": "área de descanso, com Criar Pratos e Apoio de Envio",
   "variantes": [],
-  "status": "proposta"
+  "status": "aprovado"
  },
  {
   "termo": "Captain",
@@ -5435,7 +5435,7 @@
   "genero": null,
   "notas": "jeito informal da Magna falar com o protagonista",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "contexto": "Magna, nas mensagens e na amizade"
  },
  {
@@ -5445,7 +5445,7 @@
   "genero": null,
   "notas": "\"a Chefe da Casa Freyja\"",
   "variantes": [],
-  "status": "proposta",
+  "status": "aprovado",
   "contexto": "cargo, seguido ou não do nome da Casa"
  }
 ]
