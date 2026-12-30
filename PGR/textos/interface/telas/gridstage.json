@@ -184,7 +184,7 @@
   "prefab:resource/matrix/7bc830875f57834d.uab": {
     "_nome": "assets/product/ui/componentprefab/gridstage/gridstagerealistictrainingboss.prefab",
     "4800611526246934659": {"m_Text": ["Event", "Evento"]},
-    "7548981545289680799": {"m_Text": ["Shieldbearer", "Shieldbearer"]},
+    "7548981545289680799": {"m_Text": ["Shieldbearer", "Portador de Escudo"]},
     "8911076686343874669": {"m_Text": ["Event", "Evento"]}
   },
   "prefab:resource/matrix/837d0cd2e1f8af3b.uab": {
@@ -304,7 +304,7 @@
   },
   "prefab:resource/matrix/ca749580f8231852.uab": {
     "_nome": "assets/product/ui/componentprefab/gridstage/gridstagerealistictraininginfernalmobs.prefab",
-    "-7245855472111901419": {"m_Text": ["Shieldbearer", "Shieldbearer"]},
+    "-7245855472111901419": {"m_Text": ["Shieldbearer", "Portador de Escudo"]},
     "3065832738391100291": {"m_Text": ["Event", "Evento"]}
   },
   "prefab:resource/matrix/d032590a88f4e7bc.uab": {

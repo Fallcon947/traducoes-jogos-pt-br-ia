@@ -445,7 +445,8 @@
   "assets/temp/bytes/client/draw/drawgrouprule.tab.bytes": [
    "BaseRules",
    "EventRules",
-   "DrawName"
+   "DrawName",
+   "MainRules"
   ],
   "assets/temp/bytes/client/fight/fightmovietalknew/fightmovietalkactor.tab.bytes": [
    "Name"
@@ -488,7 +489,8 @@
    "Name"
   ],
   "assets/temp/bytes/share/fuben/arena/areastage.tab.bytes": [
-   "Desc"
+   "Desc",
+   "BuffDesc"
   ],
   "assets/temp/bytes/client/character/skill/characterskillexchangedes.tab.bytes": [
    "SpecificDesLite"
@@ -560,7 +562,8 @@
    "Tags",
    "Name",
    "TypeDesc",
-   "Subtitle"
+   "Subtitle",
+   "EntryName"
   ],
   "assets/temp/bytes/share/fuben/supertower/supertowerenhancer.tab.bytes": [
    "Name"
@@ -623,7 +626,9 @@
    "Description"
   ],
   "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinklevel.tab.bytes": [
-   "LoadingTips"
+   "LoadingTips",
+   "Name",
+   "TutorialDesc"
   ],
   "assets/temp/bytes/share/trust/characterstory.tab.bytes": [
    "Name"
@@ -740,7 +745,8 @@
   ],
   "assets/temp/bytes/share/theatre5/theatre5pve/theatre5pvestorylinecontent.tab.bytes": [
    "CharacterStoryDesc",
-   "DisabledCharactersTips"
+   "DisabledCharactersTips",
+   "ChooseLabels"
   ],
   "assets/temp/bytes/client/fuben/arena/arenaareabuffdetails.tab.bytes": [
    "Desc",
@@ -821,7 +827,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/fuben/nier/niersupportskillclient.tab.bytes": [
-   "Desc"
+   "Desc",
+   "Name"
   ],
   "assets/temp/bytes/share/equip/weaponoverrun.tab.bytes": [
    "Desc",
@@ -836,7 +843,8 @@
   ],
   "assets/temp/bytes/share/fuben/bossonline/bossonlinesection.tab.bytes": [
    "SkillDes",
-   "SkillName"
+   "SkillName",
+   "Description"
   ],
   "assets/temp/bytes/share/fuben/killzone/killzonepluginlevel.tab.bytes": [
    "SkillDesc"
@@ -959,7 +967,8 @@
   ],
   "assets/temp/bytes/share/gacha/gachafashionselfchoicegroup.tab.bytes": [
    "RuleText",
-   "Desc"
+   "Desc",
+   "RuleTitle"
   ],
   "assets/temp/bytes/share/planetrunning/planetrunningevent.tab.bytes": [
    "UseDesc",
@@ -1027,7 +1036,8 @@
    "InteractOptionTexts"
   ],
   "assets/temp/bytes/client/fuben/simulatetrain/simulatetrainskill.tab.bytes": [
-   "Desc"
+   "Desc",
+   "Name"
   ],
   "assets/temp/bytes/share/theatre/theatreitem.tab.bytes": [
    "Explain"
@@ -1191,10 +1201,12 @@
    "Introduce"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2009_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2009_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/lifetree/lifetreeconstellation.tab.bytes": [
    "Descs",
@@ -1262,10 +1274,12 @@
    "Desc"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_006.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_028.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/theatre/theatreeventclientconfig.tab.bytes": [
    "NodeTypeDesc"
@@ -1278,7 +1292,8 @@
    "InteractOptionTexts"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_019.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/theatre5/theatre5clientconfig.tab.bytes": [
    "Values"
@@ -1293,7 +1308,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/theatre6/theatre6stageanno.tab.bytes": [
    "AnnoDesc",
@@ -1358,7 +1374,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2007_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_quest_302701.tab.bytes": [
    "ActorTalk",
@@ -1369,7 +1386,8 @@
    "ActorName"
   ],
   "assets/temp/bytes/share/fuben/mechanism/mechanismstage.tab.bytes": [
-   "AffixDesc"
+   "AffixDesc",
+   "StarDesc"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_001.tab.bytes": [
    "ActorTalk",
@@ -1429,7 +1447,8 @@
    "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_025.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200402.tab.bytes": [
    "ActorTalk"
@@ -1492,7 +1511,8 @@
    "Desc"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2016_006.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/bountytask/bountytask.tab.bytes": [
    "Desc",
@@ -1503,14 +1523,16 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2007_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/guilddorm/guilddormfurnitureinteraction.tab.bytes": [
    "InteractionText",
    "ReplyTexts"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_032.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3004_006.tab.bytes": [
    "ActorTalk"
@@ -1533,7 +1555,8 @@
   ],
   "assets/temp/bytes/share/fuben/rift/riftlayer.tab.bytes": [
    "NodeDesc",
-   "Desc"
+   "Desc",
+   "Name"
   ],
   "assets/temp/bytes/client/fuben/stagegameplaydescsheet.tab.bytes": [
    "Desc2"
@@ -1589,7 +1612,8 @@
    "PlayTips"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_006.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_plaza/npctext/npctext_4021.tab.bytes": [
    "Name",
@@ -1600,7 +1624,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2006_04.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/theatre5/theatre5character.tab.bytes": [
    "Info",
@@ -1637,14 +1662,16 @@
    "Content"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_021.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/theatre3/theatre3itembox.tab.bytes": [
    "Desc",
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_012.tab.bytes": [
    "ActorTalk"
@@ -1662,7 +1689,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_012.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/bigworld/common/commanderdiy/bigworlddiypart.tab.bytes": [
    "WorldDescription",
@@ -1746,7 +1774,8 @@
    "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7001_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/dlchunt/character/dlchuntcharacter.tab.bytes": [
    "Name"
@@ -1822,13 +1851,15 @@
   ],
   "assets/temp/bytes/share/fuben/twosidetower/twosidetowerchapter.tab.bytes": [
    "OverviewDesc",
-   "Name"
+   "Name",
+   "SecondName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2100018.tab.bytes": [
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_029.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/miniactivity/colortable/colortableeventcondition.tab.bytes": [
    "Desc"
@@ -1855,7 +1886,8 @@
    "Desc"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/blackrockchess/blackrockchessconfig.tab.bytes": [
    "Values"
@@ -1868,7 +1900,8 @@
    "Content"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_044.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/uinode/uibufficon.tab.bytes": [
    "DetailDesc"
@@ -1918,7 +1951,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_012.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fuben/maverick/mavericktalent.tab.bytes": [
    "Intro",
@@ -1984,14 +2018,16 @@
    "ProgressDesc"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_006.tab.bytes": [
    "ActorTalk",
    "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_014.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/mappintext/mappintext_5001.tab.bytes": [
    "Desc"
@@ -2026,7 +2062,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2009_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/miniactivity/turntable/turntableactivity.tab.bytes": [
    "BaseRules"
@@ -2036,7 +2073,8 @@
    "Desc"
   ],
   "assets/temp/bytes/share/miniactivity/accumulateexpend/accumulateexpendactivity.tab.bytes": [
-   "BaseRules"
+   "BaseRules",
+   "BaseRuleTitles"
   ],
   "assets/temp/bytes/share/theatre4/theatre4ending.tab.bytes": [
    "Desc",
@@ -2088,7 +2126,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_005.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_001.tab.bytes": [
    "ActorTalk"
@@ -2104,7 +2143,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_017.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_042.tab.bytes": [
    "ActorTalk"
@@ -2135,7 +2175,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_005.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/login/logincode.tab.bytes": [
    "Msg"
@@ -2162,7 +2203,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fight/map/dialoguestring/15021108.tab.bytes": [
    "Content"
@@ -2178,10 +2220,12 @@
    "Description"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_007.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/bigworld/skygarden/shoppingstreet/sgstreetreview.tab.bytes": [
    "Desc"
@@ -2207,13 +2251,15 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_017.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_dramanpc2100005.tab.bytes": [
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_011.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fuben/maintaineraction/maintaineractionevent.tab.bytes": [
    "DescText",
@@ -2234,7 +2280,8 @@
    "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_005.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/areawar/areawarclientconfig.tab.bytes": [
    "Values"
@@ -2254,7 +2301,8 @@
   "assets/temp/bytes/client/draw/drawactivitytargetshow.tab.bytes": [
    "Desc",
    "ActiveTipTxt",
-   "RuleTipTxt"
+   "RuleTipTxt",
+   "OpenTipTxt"
   ],
   "assets/temp/bytes/client/movie/moviespineactor.tab.bytes": [
    "Name"
@@ -2266,7 +2314,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/share/miniactivity/combaccumulateexpend/combaccumulateexpendactivity.tab.bytes": [
-   "BaseRules"
+   "BaseRules",
+   "BaseRuleTitles"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_deamanpctest1.tab.bytes": [
    "ActorTalk"
@@ -2275,10 +2324,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_043.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/trpg/roletalentgroup/2.tab.bytes": [
    "Intro",
@@ -2313,7 +2364,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_006.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3004_003.tab.bytes": [
    "ActorTalk"
@@ -2348,7 +2400,8 @@
    "Desc"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/dlchunt/attrib/dlchuntattribdesc.tab.bytes": [
    "Des"
@@ -2396,7 +2449,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_010.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_jumpplayer/sceneobjecttext/sceneobjecttexts_4029.tab.bytes": [
    "Name"
@@ -2420,7 +2474,8 @@
    "Description"
   ],
   "assets/temp/bytes/share/fuben/bfrt/bfrtchapter.tab.bytes": [
-   "RewardTitleList"
+   "RewardTitleList",
+   "RewardDescList"
   ],
   "assets/temp/bytes/share/fuben/explore/explorebuffitem.tab.bytes": [
    "Explain",
@@ -2428,7 +2483,8 @@
    "BuffName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2006_02.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fuben/bountychallenge/bountychallengestage.tab.bytes": [
    "GameplayDescription",
@@ -2515,7 +2571,8 @@
    "TipText"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_013.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fuben/fpsgame/fpsgamescore.tab.bytes": [
    "TipsScore"
@@ -2579,7 +2636,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_quest_302703.tab.bytes": [
    "ActorTalk"
@@ -2603,7 +2661,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_020.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/subpackage/dlclist.tab.bytes": [
    "Title",
@@ -2630,10 +2689,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/theatre3/theatre3chapter.tab.bytes": [
    "ChapterName"
@@ -2653,7 +2714,8 @@
    "Values"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/dlchunt/chip/dlchuntchipbreakthrough.tab.bytes": [
    "ConsumeDes"
@@ -2703,7 +2765,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_006.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/guilddorm/guilddormnpc.tab.bytes": [
    "Name"
@@ -2737,7 +2800,8 @@
    "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fuben/nier/niereastereggmessage.tab.bytes": [
    "Message"
@@ -2784,7 +2848,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/fuben/experiment/experimentskillexplainid.tab.bytes": [
    "SkillDesc",
@@ -2863,7 +2928,8 @@
    "Value"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_006.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/bigworld/skygarden/shoppingstreet/sgstreetshop.tab.bytes": [
    "Desc",
@@ -2891,7 +2957,8 @@
    "InteractOptionTexts"
   ],
   "assets/temp/bytes/client/fuben/doubletower/doubletowerinformation.tab.bytes": [
-   "TypeDesc"
+   "TypeDesc",
+   "RoundDesc"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama200106.tab.bytes": [
    "ActorTalk",
@@ -2900,7 +2967,8 @@
   "assets/temp/bytes/share/miniactivity/fangkuai/fangkuaistage.tab.bytes": [
    "SettleDesc",
    "Name",
-   "BuffTitle"
+   "BuffTitle",
+   "BuffDesc"
   ],
   "assets/temp/bytes/share/miniactivity/luckytenant/luckytenantstage.tab.bytes": [
    "Desc",
@@ -2942,7 +3010,8 @@
    "Text"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_009.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3027_002.tab.bytes": [
    "ActorTalk"
@@ -2959,7 +3028,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fuben/bossinshot/bossinshottalent.tab.bytes": [
    "Name"
@@ -2983,7 +3053,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_008.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkshowleveldrop.tab.bytes": [
    "Desc",
@@ -3006,7 +3077,8 @@
    "ActionName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_027.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/fuben/course/courseclientconfig.tab.bytes": [
    "Values"
@@ -3015,10 +3087,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/bigworld/skygarden/cafe/sgcafeconfig.tab.bytes": [
    "Value"
@@ -3032,16 +3106,19 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_031.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_003.tab.bytes": [
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2014_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_006.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/bigworld/skygarden/shoppingstreet/sgstreetstageres.tab.bytes": [
    "Name",
@@ -3054,7 +3131,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/archive/archivecomicchapter.tab.bytes": [
    "Name"
@@ -3075,10 +3153,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_007.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/guild/guildtalent.tab.bytes": [
    "Name"
@@ -3098,7 +3178,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3019_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/dlcworld/questsystem/dlcquestitem.tab.bytes": [
    "Name"
@@ -3124,7 +3205,8 @@
    "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3013_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/chesspursuit/chesspursuitcardeffect.tab.bytes": [
    "KeepTypeDesc"
@@ -3167,7 +3249,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3019_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/attrib/attribpool.tab.bytes": [
    "Name",
@@ -3203,13 +3286,16 @@
    "Values"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_040.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2007_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_005.tab.bytes": [
    "ActorTalk"
@@ -3222,7 +3308,8 @@
    "Name"
   ],
   "assets/temp/bytes/share/race/raceguess.tab.bytes": [
-   "Name"
+   "Name",
+   "Des"
   ],
   "assets/temp/bytes/share/theatre4/theatre4fateevent.tab.bytes": [
    "Desc"
@@ -3256,10 +3343,12 @@
    "Name"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_2001.tab.bytes": [
-   "Name"
+   "Name",
+   "InteractOptionTexts"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_007.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_200208.tab.bytes": [
    "ActorTalk"
@@ -3320,10 +3409,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3014_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/gameplay/mousehunter/mousehuntertext.tab.bytes": [
    "Content"
@@ -3347,7 +3438,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_007.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fuben/specialtrain/ranktier.tab.bytes": [
    "TierDescribe"
@@ -3417,10 +3509,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_005.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/character/cute/charactercute.tab.bytes": [
    "Name"
@@ -3444,7 +3538,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2006_03.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_300704.tab.bytes": [
    "ActorTalk"
@@ -3520,7 +3615,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_007.tab.bytes": [
    "ActorTalk"
@@ -3554,7 +3650,8 @@
    "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fuben/reform/reformmembergroup.tab.bytes": [
    "Des"
@@ -3584,10 +3681,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_005.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_023.tab.bytes": [
    "ActorTalk"
@@ -3650,7 +3749,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/biancatheatre/biancatheatreteam.tab.bytes": [
    "Desc",
@@ -3665,13 +3765,15 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_030.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_300604.tab.bytes": [
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_008.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/blackrockchess/blackrockchesscharacter.tab.bytes": [
    "Desc",
@@ -3763,7 +3865,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_005.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/bigworld/skygarden/cafe/sgcafestage.tab.bytes": [
    "Name"
@@ -3791,7 +3894,8 @@
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500107.tab.bytes": [
    "Name",
-   "Title"
+   "Title",
+   "InteractOptionTexts"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama201201.tab.bytes": [
    "ActorTalk"
@@ -3833,10 +3937,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3017_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/archive/archivecomicgroup.tab.bytes": [
    "Name"
@@ -3855,7 +3961,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2012_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fuben/repeatchallenge/repeatchallengeactivity.tab.bytes": [
    "ActDescription",
@@ -3874,7 +3981,8 @@
    "Desc"
   ],
   "assets/temp/bytes/share/blackrockchess/blackrockchessstage.tab.bytes": [
-   "TargetDesc"
+   "TargetDesc",
+   "Name"
   ],
   "assets/temp/bytes/share/fight/map/minimap/scene03602/map100005/staticmappin.tab.bytes": [
    "PinDesc",
@@ -3905,7 +4013,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3016_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/uievent/relinkskilltips.tab.bytes": [
    "Text"
@@ -3944,7 +4053,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3013_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinktextemoji.tab.bytes": [
    "Text"
@@ -3975,10 +4085,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3014_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_006.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_011.tab.bytes": [
    "ActorTalk"
@@ -4174,7 +4286,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3004_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_301005.tab.bytes": [
    "ActorTalk"
@@ -4214,7 +4327,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3013_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_vera004.tab.bytes": [
    "ActorTalk"
@@ -4232,7 +4346,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_011.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualclientconfig.tab.bytes": [
    "Values"
@@ -4255,7 +4370,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_011.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/guilddorm/guilddormfurniturerandombox.tab.bytes": [
    "InteractionTexts",
@@ -4280,7 +4396,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2013_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/fight/map/minimap/scene03602/mappintemplate.tab.bytes": [
    "Desc",
@@ -4343,7 +4460,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2014_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/chat/emojipack.tab.bytes": [
    "Description",
@@ -4448,10 +4566,12 @@
    "Values"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_017.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_018.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_026.tab.bytes": [
    "ActorTalk"
@@ -4521,7 +4641,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2014_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/theatre4/theatre4blockicon.tab.bytes": [
    "Desc"
@@ -4579,7 +4700,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3013_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/archive/cggroup.tab.bytes": [
    "Name"
@@ -4593,7 +4715,9 @@
   ],
   "assets/temp/bytes/share/fuben/fpsgame/fpsgamestage.tab.bytes": [
    "Name",
-   "BuffTitle"
+   "BuffTitle",
+   "StarDesc",
+   "BuffDesc"
   ],
   "assets/temp/bytes/client/miniactivity/livwarmactivity/livwarmactivitystagelocal.tab.bytes": [
    "CgText",
@@ -4631,7 +4755,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2016_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/clickcleargame/clickcleargamestage.tab.bytes": [
    "RewardConditionDesc",
@@ -4667,10 +4792,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3015_002.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7001_003.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_008.tab.bytes": [
    "ActorTalk"
@@ -4727,7 +4854,8 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1002_001.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/chesspursuit/chesspursuitmapgroup.tab.bytes": [
    "Name"
@@ -4867,7 +4995,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_005.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/switchablescene/switchablescenesettings.tab.bytes": [
    "TipsOpInCloud",
@@ -4878,7 +5007,8 @@
    "Name"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/sceneobjecttext/sceneobjecttexts_4001.tab.bytes": [
-   "Name"
+   "Name",
+   "InteractOptionTexts"
   ],
   "assets/temp/bytes/share/trpg/trpgthirdarea.tab.bytes": [
    "Name"
@@ -4907,7 +5037,8 @@
    "Name"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4038.tab.bytes": [
-   "InteractOptionTexts"
+   "InteractOptionTexts",
+   "Name"
   ],
   "assets/temp/bytes/client/camera/cameraparam.tab.bytes": [
    "Desc"
@@ -5018,10 +5149,12 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_009.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_015.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/subpackage/uidownloadpreviewcontrol.tab.bytes": [
    "Desc",
@@ -5064,7 +5197,8 @@
    "InteractOptionTexts"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene007/sceneobjecttext/sceneobjecttexts_1002.tab.bytes": [
-   "Name"
+   "Name",
+   "InteractOptionTexts"
   ],
   "assets/temp/bytes/client/roguesim/roguesimscoretitle.tab.bytes": [
    "Content"
@@ -5073,13 +5207,16 @@
    "ActorTalk"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1001_033.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_010.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7003_024.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/share/equip/equipconfig.tab.bytes": [
    "Desc"
@@ -5088,10 +5225,12 @@
    "Desc"
   ],
   "assets/temp/bytes/share/fuben/shortstory/shortstorychapter.tab.bytes": [
-   "ChapterEn"
+   "ChapterEn",
+   "ChapterName"
   ],
   "assets/temp/bytes/share/fuben/shortstory/shortstorydetails.tab.bytes": [
-   "ChapterEn"
+   "ChapterEn",
+   "ChapterName"
   ],
   "assets/temp/bytes/share/miniactivity/anniversarypreheating/anniversarypreheatinggroup.tab.bytes": [
    "Name"
@@ -5142,7 +5281,8 @@
    "Name"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500106.tab.bytes": [
-   "Name"
+   "Name",
+   "InteractOptionTexts"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500107.tab.bytes": [
    "Name"
@@ -5355,7 +5495,8 @@
    "Name"
   ],
   "assets/temp/bytes/share/race/racecharacter.tab.bytes": [
-   "Name"
+   "Name",
+   "Desc"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4041.tab.bytes": [
    "InteractOptionTexts"
@@ -5604,7 +5745,8 @@
    "Title"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2015_007.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_artscene_012.tab.bytes": [
    "ActorTalk"
@@ -5695,10 +5837,12 @@
    "Name"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3018_004.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3025_011.tab.bytes": [
-   "ActorTalk"
+   "ActorTalk",
+   "ActorName"
   ],
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_600103_01.tab.bytes": [
    "ActorTalk"
@@ -5746,7 +5890,8 @@
    "Name"
   ],
   "assets/temp/bytes/client/fuben/transfinite/transfinitemedal.tab.bytes": [
-   "Name"
+   "Name",
+   "Desc"
   ],
   "assets/temp/bytes/client/goldenminer/goldenminerpartner.tab.bytes": [
    "Name"
@@ -5857,7 +6002,8 @@
    "Name"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_9001.tab.bytes": [
-   "Name"
+   "Name",
+   "InteractOptionTexts"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel01/sceneobjecttext/sceneobjecttexts_4030.tab.bytes": [
    "Name"
@@ -5922,14 +6068,16 @@
    "Name"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_7003.tab.bytes": [
-   "Title"
+   "Title",
+   "InteractOptionTexts"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4038.tab.bytes": [
    "InteractOptionTexts",
    "Name"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_4_2mainstorylevel01/sceneobjecttext/sceneobjecttexts_1002.tab.bytes": [
-   "Name"
+   "Name",
+   "InteractOptionTexts"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel01/npctext/npctext_4011.tab.bytes": [
    "Name"
@@ -6255,7 +6403,8 @@
    "Name"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene007/npctext/npctext_1002.tab.bytes": [
-   "Name"
+   "Name",
+   "InteractOptionTexts"
   ],
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/sceneobjecttext/sceneobjecttexts_5003.tab.bytes": [
    "Name"
@@ -6391,7 +6540,8 @@
    "StringValues"
   ],
   "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkequipquality.tab.bytes": [
-   "QualityName"
+   "QualityName",
+   "QualityTitle"
   ],
   "assets/temp/bytes/share/festivalactivity/collectwords/collectwords.tab.bytes": [
    "Name"
@@ -6584,90 +6734,1165 @@
   ],
   "assets/temp/bytes/share/theatre3/theatre3chaptergroup.tab.bytes": [
    "GroupName"
+  ],
+  "assets/temp/bytes/client/activitycenter/activitycenter.tab.bytes": [
+   "Name",
+   "Title",
+   "ShortDes",
+   "Rules"
+  ],
+  "assets/temp/bytes/client/activitycenter/activitycentertab.tab.bytes": [
+   "TitleText"
+  ],
+  "assets/temp/bytes/client/bigworld/common/board/bigworldboarddisplay.tab.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/client/bigworld/common/character/bigworldnpcskilldisplay.tab.bytes": [
+   "SkillTitles",
+   "SkillContents"
+  ],
+  "assets/temp/bytes/client/bigworld/fuben/bigworldmainline/item/dlcmainlinequestitemtabs.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/client/bigworld/fuben/bigworldmainline/message/bigworldmainlinemessagecontents.tab.bytes": [
+   "Name",
+   "Desc"
+  ],
+  "assets/temp/bytes/client/commander/commandermoduledisplay.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkclientconfig.tab.bytes": [
+   "Params"
+  ],
+  "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkloadingtips.tab.bytes": [
+   "Desc"
+  ],
+  "assets/temp/bytes/client/dlcworld/dlcrelink/dlcrelinkshowdrop.tab.bytes": [
+   "Name",
+   "Desc"
+  ],
+  "assets/temp/bytes/client/dormitory/dormtemplatecollect.tab.bytes": [
+   "DefaultName"
+  ],
+  "assets/temp/bytes/client/fuben/expedition/expeditionstagetier.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/client/fuben/fubenonlinemsg.tab.bytes": [
+   "Msg"
+  ],
+  "assets/temp/bytes/client/miniactivity/dyemerge/dyemergecolormapper.tab.bytes": [
+   "Title",
+   "Desc",
+   "LockDesc"
+  ],
+  "assets/temp/bytes/client/roguesim/roguesimclientconfig.tab.bytes": [
+   "Params"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramabubble.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramacaption.bytes": [
+   "Text",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100101_001.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100102_001.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100102_002.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_001.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_002.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_003.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_004.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_005.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100103_006.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100104_001.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100104_002.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_001.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_002.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_004.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_005.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_006.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100105_007.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_001.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_002.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_003.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_004.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_005.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_006.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_015.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_017.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100106_018.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_001.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_003.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_004.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_006.tab.bytes": [
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_007.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_008.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_009.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_010.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_011.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_012.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_013.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_015.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_016.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_097.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_100107_098.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_01.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_02.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_03.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_04.tab.bytes": [
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_05.tab.bytes": [
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_110101_06.tab.bytes": [
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_11011_01.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_11011_02.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_11011_03.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_01.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_02.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_03.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_05.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_06.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_07.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_08.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_09.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_10.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_14.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_15.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_16.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_17.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_18.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_19.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_20.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_21.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_1101_22.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2008_001.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2008_002.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2008_003.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_001.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_002.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_003.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_004.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_005.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_006.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_007.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_2017_008.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_3014_004.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7777_001.tab.bytes": [
+   "ActorTalk",
+   "ActorName"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramalines/dramalines_drama_7777_003.tab.bytes": [
+   "ActorTalk"
+  ],
+  "assets/temp/bytes/client/statussyncfight/dramasystem/dramatext.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/client/statussyncfight/minigame/choicepaneltips.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/client/statussyncfight/resourcelut/effect/leveleffectwordsconfig.tab.bytes": [
+   "Desc"
+  ],
+  "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualcorereward.tab.bytes": [
+   "Name",
+   "Desc"
+  ],
+  "assets/temp/bytes/share/biancatheatre/biancatheatreevent.tab.bytes": [
+   "OptionDesc"
+  ],
+  "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/bigworldmainlineachievement.tab.bytes": [
+   "Name",
+   "Desc",
+   "BriefDesc"
+  ],
+  "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/bigworldmainlinemain.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/item/dlcmainlinequestitem.tab.bytes": [
+   "Name",
+   "WorldDescription",
+   "Description"
+  ],
+  "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/stage/bigworldmainlinechallengereward.tab.bytes": [
+   "ChallengeQuestDesc"
+  ],
+  "assets/temp/bytes/share/bigworld/fuben/bigworldmainline/stage/bigworldmainlinestage.tab.bytes": [
+   "TargetDesc",
+   "BattleFailTips",
+   "TipText"
+  ],
+  "assets/temp/bytes/share/bigworld/fuben/stage.tab.bytes": [
+   "Name",
+   "Description"
+  ],
+  "assets/temp/bytes/share/blackrockchess/blackrockchesschapter.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/bountytask/bountytaskdifficultstage.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/commander/commanderitem.tab.bytes": [
+   "Name",
+   "Desc"
+  ],
+  "assets/temp/bytes/share/commander/commandermodule.tab.bytes": [
+   "ModuleName"
+  ],
+  "assets/temp/bytes/share/commander/commanderskill.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkabsorbmaterialeffect.tab.bytes": [
+   "Desc"
+  ],
+  "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinkitem.tab.bytes": [
+   "Name",
+   "Desc"
+  ],
+  "assets/temp/bytes/share/dlcworld/dlcrelink/dlcrelinktalent.tab.bytes": [
+   "Name",
+   "Desc"
+  ],
+  "assets/temp/bytes/share/dormitory/dormitory.tab.bytes": [
+   "InitName"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10000000.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10320102.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10320109.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10320111.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10320116.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10320216.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10320316.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10320416.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10370111.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10370121.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10390101.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10390110.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10390117.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10400101.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10410119.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/10430198.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/13021207.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/13021604.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/15021105.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/15021108.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fight/map/dialoguestring/96992230.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/fuben/arenaonline/arenaonlinestage.tab.bytes": [
+   "SkillDesc"
+  ],
+  "assets/temp/bytes/share/fuben/stagelineuptype.tab.bytes": [
+   "RobotLabels"
+  ],
+  "assets/temp/bytes/share/guild/boss/guildbosslevel.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/photomode/mainuiskin.tab.bytes": [
+   "Name",
+   "Description",
+   "WorldDescription",
+   "LockDec"
+  ],
+  "assets/temp/bytes/share/race/racedanmaku.tab.bytes": [
+   "Content"
+  ],
+  "assets/temp/bytes/share/race/raceguessoption.tab.bytes": [
+   "Desc"
+  ],
+  "assets/temp/bytes/share/race/raceteam.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/race/racetimeline.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/race/racetitle.tab.bytes": [
+   "Name",
+   "Desc"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_10010101.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_10010301.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_10010501.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_10019901.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_4047.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_7001.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_7010201.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_7010202.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/npctext/npctext_7010205.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_100000301.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_100000401.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_100000701.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010201.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010301.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010401.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010501.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10010801.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_10019901.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_20700201.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_20700401.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_4047.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7001.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_700101.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_701010101.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010201.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_701020101.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010202.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_701020202.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010203.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010204.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_7010205.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0700/sceneobjecttext/sceneobjecttexts_99999991.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0704/sceneobjecttext/sceneobjecttexts_100000201.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0704/sceneobjecttext/sceneobjecttexts_100000401.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/newscene0704/sceneobjecttext/sceneobjecttexts_100000601.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/scene06502/sceneobjecttext/sceneobjecttexts_80021001.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/scenehunt01/sceneobjecttext/sceneobjecttexts_13.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_1002.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_1101.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_110101.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_1102.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2007.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2010.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2011.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2012.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2017.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_2018.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_3010.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4010.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4034.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4037.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4044.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4045.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_4046.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_5001.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500101.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_500102.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600101.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600102.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_600104.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_666666.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/npctext/npctext_700302.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_100104.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1101.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_110101.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_1102.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4037.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4039.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4040.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_4046.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500102.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_500103.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden/sceneobjecttext/sceneobjecttexts_666666.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel01/npctext/npctext_4030.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel03/npctext/npctext_4026.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel03/sceneobjecttext/sceneobjecttexts_4028.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel04/npctext/npctext_4027.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/npctext/npctext_1002.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/npctext/npctext_10022301.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/npctext/npctext_20700001.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/sceneobjecttext/sceneobjecttexts_1002.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/sceneobjecttext/sceneobjecttexts_10022301.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene00001exb/sceneobjecttext/sceneobjecttexts_20700001.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/npctext/npctext_1001.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/npctext/npctext_4001.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/sceneobjecttext/sceneobjecttexts_4048.tab.bytes": [
+   "Name",
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_sushe/sceneobjecttext/sceneobjecttexts_5002.tab.bytes": [
+   "InteractOptionTexts"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/uibigworld3d/sceneobjecttext/sceneobjecttexts_100000501.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/level/sceneconfig/v7_0_test/sceneobjecttext/sceneobjecttexts_7001.tab.bytes": [
+   "Name"
+  ],
+  "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_10010301.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_600130251.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_600130252.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_600130253.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_701010101.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_701020101.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_701020202.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/levelplay/levelplaytext/levelplaytext_80021001.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_100000101.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10010301.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10010401.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10010501.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10019901.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023101.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023201.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023301.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023401.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023501.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_10023601.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_1101.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_110101.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_1102.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700001.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700101.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700201.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700301.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700401.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700501.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_20700601.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_3017.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_6006.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_6007.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_6008.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_6009.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_700101.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70101.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70102.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_7010202.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70103.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70104.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/statussyncfight/quest/questtext/questtext_70105.tab.bytes": [
+   "Text"
+  ],
+  "assets/temp/bytes/share/trpg/trpgitem.tab.bytes": [
+   "Desc"
   ]
  },
  "prefabs": [
+  "document/matrix/005f79ab19641a0e.uab",
+  "document/matrix/0138de98c9406b48.uab",
   "document/matrix/031afe2da3c3da6e.uab",
+  "document/matrix/03a59c0a8dd89c83.uab",
+  "document/matrix/03cd379815894cd0.uab",
+  "document/matrix/040d4a3d243b13a7.uab",
   "document/matrix/05400db1d4d5a494.uab",
   "document/matrix/0544465120878376.uab",
   "document/matrix/097214d97d476e8a.uab",
+  "document/matrix/0b0eb9eddcca3c7e.uab",
+  "document/matrix/0c47d434996761bd.uab",
   "document/matrix/0c4f9d1c7690081c.uab",
+  "document/matrix/0d614edbf5177ea7.uab",
+  "document/matrix/0fb23eb0a356eff0.uab",
+  "document/matrix/12075efa5319a7c0.uab",
+  "document/matrix/1487ebb943d97c43.uab",
   "document/matrix/17ca1158c48648c1.uab",
+  "document/matrix/19ebae85230b1802.uab",
+  "document/matrix/1e81f641f0c84008.uab",
+  "document/matrix/1f9e099448014be3.uab",
   "document/matrix/22b876dd048f2165.uab",
+  "document/matrix/22cbd0c46548b1e9.uab",
+  "document/matrix/24e633651ce2d8f4.uab",
   "document/matrix/25525c0149837af9.uab",
   "document/matrix/25703561c8526f13.uab",
   "document/matrix/26016024de050113.uab",
+  "document/matrix/27b9b08497b06c78.uab",
+  "document/matrix/282c5f8ae5537f13.uab",
+  "document/matrix/297608b60364c619.uab",
+  "document/matrix/29ab0c6e51964082.uab",
+  "document/matrix/29c19462e51b3680.uab",
+  "document/matrix/2a13dd7e676e0d76.uab",
+  "document/matrix/2abd3c785acb9456.uab",
+  "document/matrix/2b847ec97f18f082.uab",
+  "document/matrix/2dff2d02c1549838.uab",
   "document/matrix/2eb1daedb0a19cfd.uab",
+  "document/matrix/3071801af9cda542.uab",
   "document/matrix/322b0d5bc5d8fd5c.uab",
+  "document/matrix/32f65d4c56c2ca59.uab",
   "document/matrix/338a8d1242e8cc09.uab",
+  "document/matrix/3569b98e3a3ce262.uab",
+  "document/matrix/36cc3155872f6fe6.uab",
+  "document/matrix/36f80f5e6c6e8f54.uab",
   "document/matrix/378ad9f1e15c0305.uab",
+  "document/matrix/37c65aa5a588646b.uab",
   "document/matrix/395cd914e89588ad.uab",
+  "document/matrix/3a3f6dab905b7df2.uab",
+  "document/matrix/3a87976a0e7bd0e2.uab",
   "document/matrix/3f00a04bc7886d9e.uab",
   "document/matrix/3fe5cd74657119b9.uab",
+  "document/matrix/4372f7439e22881c.uab",
+  "document/matrix/43df94140964f5ee.uab",
   "document/matrix/45d054354c9b047a.uab",
+  "document/matrix/46ae5205b8cd4428.uab",
   "document/matrix/46d22906387ddb0f.uab",
+  "document/matrix/47c87814b12f0936.uab",
+  "document/matrix/484ee92460b91091.uab",
+  "document/matrix/486133bd7e45555b.uab",
   "document/matrix/49081c7b2f8b9255.uab",
+  "document/matrix/490ae6ac9baa0298.uab",
   "document/matrix/4a0d32ad76eaba0c.uab",
   "document/matrix/4b19af2298591b5f.uab",
   "document/matrix/4d8e308f4da7c0d4.uab",
   "document/matrix/4ef03718a32c2c51.uab",
+  "document/matrix/4f68a5a2c8a22cd7.uab",
   "document/matrix/4fef3bd7ba3545b0.uab",
   "document/matrix/51910f98ba37bb34.uab",
+  "document/matrix/51be52aa99f042a3.uab",
+  "document/matrix/53c95225abcd3bac.uab",
+  "document/matrix/553c7b88a1e1d891.uab",
+  "document/matrix/58f967a17e1c6eb3.uab",
+  "document/matrix/592318cebc813a36.uab",
+  "document/matrix/5b11de680c7a3e7e.uab",
   "document/matrix/5d3345aa8f56bad7.uab",
+  "document/matrix/5e32d3d856db6176.uab",
+  "document/matrix/5e58c1cd205bbd32.uab",
   "document/matrix/5eba9fa31c2c7615.uab",
   "document/matrix/60a181d4309b31b5.uab",
+  "document/matrix/614d2f31e4938dc6.uab",
+  "document/matrix/6700b2612c04e1b9.uab",
   "document/matrix/684846adb8336f85.uab",
+  "document/matrix/6b21df171f83ba90.uab",
   "document/matrix/6bcc8cc94b6a1abd.uab",
   "document/matrix/6c6f7ee114c6d823.uab",
+  "document/matrix/6cbb3b9b48029f54.uab",
+  "document/matrix/6e54f742c27119cb.uab",
+  "document/matrix/6e94e5471c78385c.uab",
   "document/matrix/748eb5ccd7bdd768.uab",
+  "document/matrix/74980fdf8edc67b3.uab",
+  "document/matrix/7635c6ac2760192e.uab",
+  "document/matrix/774783a979c7c4cc.uab",
   "document/matrix/775403a1454acefd.uab",
   "document/matrix/7a6a7aa6f71250ae.uab",
   "document/matrix/7b2b2c38dc09bfbb.uab",
   "document/matrix/7df014590269684b.uab",
   "document/matrix/80597f420662d84b.uab",
+  "document/matrix/840fd9c4914c2a76.uab",
+  "document/matrix/841a228622e0437d.uab",
   "document/matrix/86961e2a1546468a.uab",
   "document/matrix/88afb4e0be170f7e.uab",
   "document/matrix/89d4a65ad084d56b.uab",
+  "document/matrix/8a401e192d2e0377.uab",
+  "document/matrix/8b6f010705311d14.uab",
   "document/matrix/8c4ba8429fd158b6.uab",
+  "document/matrix/8d628978b2fd70cb.uab",
+  "document/matrix/921f7c5b1b1982fd.uab",
+  "document/matrix/92500dbad3a45606.uab",
+  "document/matrix/92536005e0b31ba4.uab",
+  "document/matrix/9592d8155f708caf.uab",
+  "document/matrix/972d9bad27300300.uab",
+  "document/matrix/98d197bab4a99484.uab",
   "document/matrix/99bc6cb03242e526.uab",
   "document/matrix/9a62e524ac2e2861.uab",
   "document/matrix/9a93c0a5521a4f96.uab",
   "document/matrix/9b432ef54b69a485.uab",
+  "document/matrix/9e44723ae5e8b329.uab",
   "document/matrix/9e6acc585133fd79.uab",
+  "document/matrix/9ed1a0b865bd8874.uab",
   "document/matrix/9f853ad9844064f3.uab",
+  "document/matrix/a001cdaea1dacc3e.uab",
+  "document/matrix/a0e940b8877801b2.uab",
   "document/matrix/a11483741113c4cc.uab",
+  "document/matrix/a2063267f64c4219.uab",
+  "document/matrix/a330f5e7bea6def9.uab",
   "document/matrix/a6f915c9f71cf96b.uab",
+  "document/matrix/a7511ce3ef900753.uab",
+  "document/matrix/a9034714c223e976.uab",
+  "document/matrix/ab5ba30d1c45a254.uab",
   "document/matrix/ab9daa88d88eda36.uab",
   "document/matrix/ac5994befe284beb.uab",
   "document/matrix/b157afc35f2715e7.uab",
   "document/matrix/b2b94c277f26c813.uab",
+  "document/matrix/b2f5b393e13d6906.uab",
+  "document/matrix/b804ac71f1873f11.uab",
+  "document/matrix/b84bd9bdde72fed6.uab",
+  "document/matrix/b968b6037b80e2c4.uab",
+  "document/matrix/ba1c5742e20bbf2c.uab",
+  "document/matrix/ba6ee7b562cfb191.uab",
+  "document/matrix/ba8f34b788d2e135.uab",
+  "document/matrix/bb7433f75a315d6e.uab",
+  "document/matrix/bec8f8e02a945936.uab",
   "document/matrix/bed493a908b799b7.uab",
+  "document/matrix/c31a7a2b5a8404dd.uab",
   "document/matrix/c3a0a56fa68c9b53.uab",
   "document/matrix/c401611d87b6c908.uab",
   "document/matrix/c42ab9be1c65b619.uab",
+  "document/matrix/c51bf748159bcc4f.uab",
   "document/matrix/c97a8664bf690f24.uab",
+  "document/matrix/c9c005615709d580.uab",
+  "document/matrix/ca449b86187f17f4.uab",
+  "document/matrix/caa4f85da0a4b682.uab",
   "document/matrix/cac2c6c0784034fe.uab",
   "document/matrix/caf7e93625fef6c3.uab",
   "document/matrix/ce71a86a844a1873.uab",
+  "document/matrix/d00360b7daa336f8.uab",
+  "document/matrix/d02f52cf3b58d07c.uab",
   "document/matrix/d1736f4c448c2921.uab",
   "document/matrix/d1e0944a1db05435.uab",
   "document/matrix/d2b293da4ace538d.uab",
   "document/matrix/d3486deeee2e3ea5.uab",
+  "document/matrix/d3a8cb3021a4f33a.uab",
   "document/matrix/d6868fcd313fb565.uab",
+  "document/matrix/d959e61af6229378.uab",
+  "document/matrix/d99f5c67cfa2c2bf.uab",
+  "document/matrix/db3b5b1525f8ce2a.uab",
   "document/matrix/db66124aaf0300ed.uab",
+  "document/matrix/ddcc59f36cade6a9.uab",
+  "document/matrix/df56ca018a1142b0.uab",
+  "document/matrix/df70e54bb0b1e542.uab",
   "document/matrix/e200b9e88cb4ad37.uab",
+  "document/matrix/e2a8006737dc8aca.uab",
+  "document/matrix/e4acf330430552b9.uab",
   "document/matrix/e5a2fd2a4ad5cc98.uab",
   "document/matrix/e5dd75dce6c26b65.uab",
   "document/matrix/e733cb7bea71375a.uab",
   "document/matrix/e7f84a2dcfbe247f.uab",
+  "document/matrix/e874b96416e5abf9.uab",
+  "document/matrix/e9470290431abb14.uab",
+  "document/matrix/eaa13d2cb18e2838.uab",
+  "document/matrix/eaef19d77d682a25.uab",
+  "document/matrix/ee6e6005a62b7d75.uab",
+  "document/matrix/ee6f53741604c825.uab",
   "document/matrix/eeb97cfc81dc5f93.uab",
+  "document/matrix/ef67118d3cf25399.uab",
   "document/matrix/f1c1e0847d9e7d24.uab",
+  "document/matrix/f4b716031a6b90ed.uab",
+  "document/matrix/f5e80f7e13f8d491.uab",
+  "document/matrix/f806fdb93ceb1ca3.uab",
+  "document/matrix/f8616ab3b5c0b2b1.uab",
+  "document/matrix/f922a24deb7843ef.uab",
+  "document/matrix/f92cc49f84a52aec.uab",
+  "document/matrix/fa028b83a7b7fdd5.uab",
+  "document/matrix/fa197ecdb89d97ad.uab",
+  "document/matrix/fb380654174199e8.uab",
   "document/matrix/fb94c7adc23ffe8a.uab",
+  "document/matrix/fbd4090a0d91ec5a.uab",
+  "document/matrix/fc46ad35fc148fcc.uab",
+  "document/matrix/fd1bf7a107e78c55.uab",
   "document/matrix/ff8a124e17b47d41.uab",
+  "document/matrix/ffe13484dddfc5a9.uab",
   "resource/matrix/00233ecc24349c10.uab",
   "resource/matrix/002dafab91f4a958.uab",
   "resource/matrix/0086e97398d932d7.uab",
   "resource/matrix/008ee3f3badbd3d3.uab",
+  "resource/matrix/00e68d35bd3dc3e0.uab",
   "resource/matrix/00fb44246f868069.uab",
   "resource/matrix/01153edf87c21a4e.uab",
   "resource/matrix/0151744faa7f41d9.uab",
@@ -6675,6 +7900,7 @@
   "resource/matrix/01b1c29686259da5.uab",
   "resource/matrix/023a2f4961208914.uab",
   "resource/matrix/0253c6f61896501e.uab",
+  "resource/matrix/02570b3267a8fc6a.uab",
   "resource/matrix/025bdd2ca81be0dd.uab",
   "resource/matrix/025c08cd02fb3ad0.uab",
   "resource/matrix/0283a7b6df946a22.uab",
@@ -6738,6 +7964,7 @@
   "resource/matrix/0d0685f287adac7b.uab",
   "resource/matrix/0d0853b948cf8a6b.uab",
   "resource/matrix/0de0f02e1aec5d8c.uab",
+  "resource/matrix/0de2e0b61cdcfbbe.uab",
   "resource/matrix/0e38b2e224c8cc39.uab",
   "resource/matrix/0e4b4b9f361414d7.uab",
   "resource/matrix/0e50a1ed6d0f15db.uab",
@@ -6754,6 +7981,7 @@
   "resource/matrix/10b40ebbef1f6cc0.uab",
   "resource/matrix/10f938e9fd5aae85.uab",
   "resource/matrix/1109c413da3ccb48.uab",
+  "resource/matrix/113299f56a163c5b.uab",
   "resource/matrix/11434753cfafc23a.uab",
   "resource/matrix/11624b65ab1bca0b.uab",
   "resource/matrix/11995ed2dbb9e9c0.uab",
@@ -6770,6 +7998,7 @@
   "resource/matrix/1546011461745d0b.uab",
   "resource/matrix/1629262a74d6dc3d.uab",
   "resource/matrix/168c4765ce5c5c9b.uab",
+  "resource/matrix/16ab1d60b025f358.uab",
   "resource/matrix/16b40541a66108e1.uab",
   "resource/matrix/170958e3ab965ddb.uab",
   "resource/matrix/17791b3cc1cd7f37.uab",
@@ -6782,6 +8011,8 @@
   "resource/matrix/189411d9a80ebc05.uab",
   "resource/matrix/18cd69d5a3af4d1c.uab",
   "resource/matrix/195f44cb081fec09.uab",
+  "resource/matrix/1a94f553ea49a59b.uab",
+  "resource/matrix/1acc0027d930c43f.uab",
   "resource/matrix/1bd314f3abd1fa1c.uab",
   "resource/matrix/1bf6f91e34afc898.uab",
   "resource/matrix/1bf71ab8404f6ea4.uab",
@@ -6859,6 +8090,7 @@
   "resource/matrix/2a265d9096391d22.uab",
   "resource/matrix/2a312d660e030d1a.uab",
   "resource/matrix/2a31571064906178.uab",
+  "resource/matrix/2a381d743f9ed078.uab",
   "resource/matrix/2a719f43aac692f4.uab",
   "resource/matrix/2a8e74fa275d869f.uab",
   "resource/matrix/2aba97d1818c8002.uab",
@@ -6883,6 +8115,8 @@
   "resource/matrix/2e993957736c7dda.uab",
   "resource/matrix/2eb1daedb0a19cfd.uab",
   "resource/matrix/2ec61532b9a5ab22.uab",
+  "resource/matrix/2ef97910b569679d.uab",
+  "resource/matrix/2ef97cd4f3cf3363.uab",
   "resource/matrix/2f15fe867cc54a6f.uab",
   "resource/matrix/2f687f7233c96541.uab",
   "resource/matrix/2f865758d124649a.uab",
@@ -6927,6 +8161,7 @@
   "resource/matrix/378ad9f1e15c0305.uab",
   "resource/matrix/379596e88d7c25dd.uab",
   "resource/matrix/37ba4ce200d0558d.uab",
+  "resource/matrix/37d35cc3f21de7b4.uab",
   "resource/matrix/381947ade235a0d7.uab",
   "resource/matrix/382a10ed8f399622.uab",
   "resource/matrix/38360db76fb61684.uab",
@@ -6949,6 +8184,7 @@
   "resource/matrix/3b4854dbcd2ba779.uab",
   "resource/matrix/3b5788fc5f3f4389.uab",
   "resource/matrix/3b81ba50fdb347af.uab",
+  "resource/matrix/3bc521b717d2fdc6.uab",
   "resource/matrix/3c128dadd7c7f7c6.uab",
   "resource/matrix/3c1a53845aa13d7e.uab",
   "resource/matrix/3c329478944c1564.uab",
@@ -6963,6 +8199,7 @@
   "resource/matrix/3d947592be16973f.uab",
   "resource/matrix/3daf74faef7fe0b7.uab",
   "resource/matrix/3de4cc66e0227ec7.uab",
+  "resource/matrix/3df03018b5367f11.uab",
   "resource/matrix/3e62522d1c8e2022.uab",
   "resource/matrix/3e66112e6df11374.uab",
   "resource/matrix/3e677f49ffb407c4.uab",
@@ -6981,6 +8218,7 @@
   "resource/matrix/3f9ae76b1489ecbe.uab",
   "resource/matrix/3fa8f29dcdd0e27f.uab",
   "resource/matrix/3fe5cd74657119b9.uab",
+  "resource/matrix/4066fd829fed58c9.uab",
   "resource/matrix/408b767b16f4cd75.uab",
   "resource/matrix/40c4ae9d7734a732.uab",
   "resource/matrix/40cc1234d614dcf7.uab",
@@ -6994,6 +8232,7 @@
   "resource/matrix/426cf9ce9d3e86fa.uab",
   "resource/matrix/428a56ae2fca9c1c.uab",
   "resource/matrix/42a3fe3921ac268c.uab",
+  "resource/matrix/42ecefad82ac2af6.uab",
   "resource/matrix/4309e9cb2d390ccb.uab",
   "resource/matrix/435b6ce59a255068.uab",
   "resource/matrix/435e45c33ad8ed97.uab",
@@ -7039,12 +8278,14 @@
   "resource/matrix/4ac51011f56dab97.uab",
   "resource/matrix/4b0c21c0ac727489.uab",
   "resource/matrix/4b19af2298591b5f.uab",
+  "resource/matrix/4b45c9dff85125c6.uab",
   "resource/matrix/4b6d4d822b919432.uab",
   "resource/matrix/4bb8989906769db5.uab",
   "resource/matrix/4c5d1507d3e8ad35.uab",
   "resource/matrix/4c61b1e6429e54de.uab",
   "resource/matrix/4cc451580d94c22e.uab",
   "resource/matrix/4ce90b0b6a1a1e45.uab",
+  "resource/matrix/4ce94a35f9f48a6c.uab",
   "resource/matrix/4d2cea8a56f2fdf7.uab",
   "resource/matrix/4d5fe08720437dba.uab",
   "resource/matrix/4d6b825d77a49b46.uab",
@@ -7086,6 +8327,7 @@
   "resource/matrix/54db5263605566c3.uab",
   "resource/matrix/54f1f04b05526cd9.uab",
   "resource/matrix/553973535ccdf0af.uab",
+  "resource/matrix/55504780e6dc5bd9.uab",
   "resource/matrix/55de3241fafe20aa.uab",
   "resource/matrix/55fa1ad73bd72eee.uab",
   "resource/matrix/5645da2206c90ca2.uab",
@@ -7100,7 +8342,9 @@
   "resource/matrix/57f8b6329cf1453b.uab",
   "resource/matrix/581c8bb12e8ad237.uab",
   "resource/matrix/582b7378c884d7a7.uab",
+  "resource/matrix/584faff77f4f742c.uab",
   "resource/matrix/58dcffac2965afca.uab",
+  "resource/matrix/58fe8c4f9effd4a5.uab",
   "resource/matrix/590ea01a0ab53c4d.uab",
   "resource/matrix/595b5baaea36affb.uab",
   "resource/matrix/5a219fb898526526.uab",
@@ -7111,6 +8355,7 @@
   "resource/matrix/5b31a678c560cbb3.uab",
   "resource/matrix/5b3dc657650da621.uab",
   "resource/matrix/5b64c8263798188a.uab",
+  "resource/matrix/5b8c4366640b330a.uab",
   "resource/matrix/5b8d15650358c137.uab",
   "resource/matrix/5b97854b6deffdb2.uab",
   "resource/matrix/5bf9c62bb77e8384.uab",
@@ -7143,6 +8388,7 @@
   "resource/matrix/60cf077e799aa80e.uab",
   "resource/matrix/60e15b0a4cd13170.uab",
   "resource/matrix/6173498b338d02a0.uab",
+  "resource/matrix/6188f7add92cebc1.uab",
   "resource/matrix/61abc89b1a8f0e8d.uab",
   "resource/matrix/623ced9fe998f24d.uab",
   "resource/matrix/6262637e5aac7fa6.uab",
@@ -7167,8 +8413,10 @@
   "resource/matrix/667d47d0140c2013.uab",
   "resource/matrix/6693654b31de94d0.uab",
   "resource/matrix/6696c0db5ebf535e.uab",
+  "resource/matrix/66e30af3ad6fd7be.uab",
   "resource/matrix/66fb3df0fcbc548d.uab",
   "resource/matrix/6778be442802d9eb.uab",
+  "resource/matrix/67cd3aab9243dcd4.uab",
   "resource/matrix/67e5456b864e250e.uab",
   "resource/matrix/684846adb8336f85.uab",
   "resource/matrix/68e4c61bdfd05eba.uab",
@@ -7214,6 +8462,7 @@
   "resource/matrix/7122e625b336ffb9.uab",
   "resource/matrix/71644f64c0b06559.uab",
   "resource/matrix/71645bf9860f4416.uab",
+  "resource/matrix/716c2f32263acb2c.uab",
   "resource/matrix/7189dca244311da0.uab",
   "resource/matrix/719e44c8d915db10.uab",
   "resource/matrix/71f62af64ca9e720.uab",
@@ -7222,6 +8471,7 @@
   "resource/matrix/72a6c0ab07f1aa29.uab",
   "resource/matrix/72a84bdb174e18df.uab",
   "resource/matrix/72bd021276c7caa7.uab",
+  "resource/matrix/72c1c1dde9dc10d1.uab",
   "resource/matrix/72ee7608013eeff2.uab",
   "resource/matrix/7301cffd6a78d9ca.uab",
   "resource/matrix/732d69ed4617728d.uab",
@@ -7284,6 +8534,7 @@
   "resource/matrix/7c1213fdf3a8a071.uab",
   "resource/matrix/7c76ff3469e393f6.uab",
   "resource/matrix/7c937f8b6e76736e.uab",
+  "resource/matrix/7ca0852b12f59c2e.uab",
   "resource/matrix/7d623af5f341acc8.uab",
   "resource/matrix/7d7c8f8ac6933442.uab",
   "resource/matrix/7d7f1284bf060fda.uab",
@@ -7297,8 +8548,10 @@
   "resource/matrix/7e8871d470879714.uab",
   "resource/matrix/7ea394d71c7dca40.uab",
   "resource/matrix/7f021d8526bea6e3.uab",
+  "resource/matrix/7f44a0e44e54217a.uab",
   "resource/matrix/7f611937d86b3e41.uab",
   "resource/matrix/7f651dc171a933c3.uab",
+  "resource/matrix/7fc10be9714ad4f8.uab",
   "resource/matrix/8024c0073394fed9.uab",
   "resource/matrix/8031b18a26e5fe31.uab",
   "resource/matrix/80597f420662d84b.uab",
@@ -7326,6 +8579,7 @@
   "resource/matrix/850f1b81d8845553.uab",
   "resource/matrix/85373404c7d4a1dd.uab",
   "resource/matrix/855076744c177d3e.uab",
+  "resource/matrix/862946b0b06658ad.uab",
   "resource/matrix/864bd9a7d3ecd9be.uab",
   "resource/matrix/865a9ab92df87db5.uab",
   "resource/matrix/865cdfaa4b63f750.uab",
@@ -7338,8 +8592,11 @@
   "resource/matrix/87f7ea0b65c7583d.uab",
   "resource/matrix/87fee41c504aa1d0.uab",
   "resource/matrix/8806fc6df5a61839.uab",
+  "resource/matrix/8824374fb8824da6.uab",
   "resource/matrix/88314d277d702ec5.uab",
+  "resource/matrix/883276c91c69bbe5.uab",
   "resource/matrix/885861459ace36d7.uab",
+  "resource/matrix/887357360a1d2c62.uab",
   "resource/matrix/8883eab8e0378683.uab",
   "resource/matrix/8895ef724110621a.uab",
   "resource/matrix/88afb4e0be170f7e.uab",
@@ -7370,11 +8627,13 @@
   "resource/matrix/8efe21e67340f480.uab",
   "resource/matrix/8f1956947ad88f0c.uab",
   "resource/matrix/8f1d2bdbd04bb300.uab",
+  "resource/matrix/8f777e932679f263.uab",
   "resource/matrix/8fa00b367aec462e.uab",
   "resource/matrix/8fd7512d9b879fd7.uab",
   "resource/matrix/8fdeb581b46ed13e.uab",
   "resource/matrix/8fe16e61038573e6.uab",
   "resource/matrix/90037d7a8aacffc5.uab",
+  "resource/matrix/9036b0f5a9ac5526.uab",
   "resource/matrix/90678a4199268463.uab",
   "resource/matrix/907d1e612589106b.uab",
   "resource/matrix/90d2bd8296ad2022.uab",
@@ -7390,6 +8649,7 @@
   "resource/matrix/92e2eab5ec546e84.uab",
   "resource/matrix/92ea0ed21c186e6b.uab",
   "resource/matrix/933372aac2d42997.uab",
+  "resource/matrix/9346f6a0dd9e4e78.uab",
   "resource/matrix/93c3b2f35493109d.uab",
   "resource/matrix/94000141c80fc5e2.uab",
   "resource/matrix/9461860f911d1139.uab",
@@ -7402,6 +8662,7 @@
   "resource/matrix/9556f5eb3210179e.uab",
   "resource/matrix/956e1b374c9d229c.uab",
   "resource/matrix/957212efbdf2e066.uab",
+  "resource/matrix/95e6e379926fe1fe.uab",
   "resource/matrix/963abb9edda8cf0d.uab",
   "resource/matrix/965a71ab1b0f0bd6.uab",
   "resource/matrix/9695976aafc7d02b.uab",
@@ -7415,6 +8676,7 @@
   "resource/matrix/97d3f59bdbd89a6e.uab",
   "resource/matrix/98814a3dc22e363a.uab",
   "resource/matrix/988db337585b97e7.uab",
+  "resource/matrix/989788352b0b5fbd.uab",
   "resource/matrix/98e3e00ce8a9d7e7.uab",
   "resource/matrix/99168f89815e0752.uab",
   "resource/matrix/994ecb0306edac73.uab",
@@ -7445,6 +8707,7 @@
   "resource/matrix/9d091d791a5f624e.uab",
   "resource/matrix/9d125958d168c344.uab",
   "resource/matrix/9d76e85dad77798a.uab",
+  "resource/matrix/9da676dad080ec75.uab",
   "resource/matrix/9db4bd1d8a412e6a.uab",
   "resource/matrix/9db9a24baa3265e5.uab",
   "resource/matrix/9dd01e29337f7928.uab",
@@ -7460,6 +8723,7 @@
   "resource/matrix/9f43cb07436e70fa.uab",
   "resource/matrix/9f5dd703fa7e9060.uab",
   "resource/matrix/9f853ad9844064f3.uab",
+  "resource/matrix/9fc499fc1de221b4.uab",
   "resource/matrix/9fe63252b6345d90.uab",
   "resource/matrix/a03af252d7841a03.uab",
   "resource/matrix/a06c77e64e5e9cb1.uab",
@@ -7485,6 +8749,7 @@
   "resource/matrix/a40e6177f8188105.uab",
   "resource/matrix/a435180ba2fad165.uab",
   "resource/matrix/a4399bca52ee5993.uab",
+  "resource/matrix/a444072a6377bec3.uab",
   "resource/matrix/a48e953b11aaa6a0.uab",
   "resource/matrix/a4a890c528c8f59b.uab",
   "resource/matrix/a4ae38d6e07064e0.uab",
@@ -7541,12 +8806,14 @@
   "resource/matrix/b009aad2275cd40e.uab",
   "resource/matrix/b0300ced7521181f.uab",
   "resource/matrix/b04053f2934a4b74.uab",
+  "resource/matrix/b0760f17c6e4a000.uab",
   "resource/matrix/b157afc35f2715e7.uab",
   "resource/matrix/b1cf80b7a5e2819e.uab",
   "resource/matrix/b1d6012afa9f53cd.uab",
   "resource/matrix/b2022dad6e7ed5fe.uab",
   "resource/matrix/b20d7ec98edb4e69.uab",
   "resource/matrix/b21963eb6c69a951.uab",
+  "resource/matrix/b249b665b8eebebf.uab",
   "resource/matrix/b250fbba952713e5.uab",
   "resource/matrix/b255b49836a4f35a.uab",
   "resource/matrix/b2d6592c19d445df.uab",
@@ -7557,12 +8824,14 @@
   "resource/matrix/b38080f5488d3dfd.uab",
   "resource/matrix/b38c4815ae34aa06.uab",
   "resource/matrix/b3a4ef86cb4a6eae.uab",
+  "resource/matrix/b3d34e8f6e3f8a1e.uab",
   "resource/matrix/b3e50f305e9de977.uab",
   "resource/matrix/b41ebd1b326bd0f7.uab",
   "resource/matrix/b46da3e91c77cf03.uab",
   "resource/matrix/b51e5a8395fd7896.uab",
   "resource/matrix/b54c241926a6ae4e.uab",
   "resource/matrix/b5bbeee9d760dbde.uab",
+  "resource/matrix/b5ddd876a8b2741b.uab",
   "resource/matrix/b601233314130901.uab",
   "resource/matrix/b61e87b61b16d535.uab",
   "resource/matrix/b6457906e8145ee1.uab",
@@ -7628,6 +8897,7 @@
   "resource/matrix/c13cc9795420dce1.uab",
   "resource/matrix/c14c625c18be6a4d.uab",
   "resource/matrix/c1ca50f420f3139a.uab",
+  "resource/matrix/c213b002695837e1.uab",
   "resource/matrix/c22c06a9540c5896.uab",
   "resource/matrix/c2627f167dd9dda4.uab",
   "resource/matrix/c2a44e7e82f335f1.uab",
@@ -7677,6 +8947,7 @@
   "resource/matrix/cba4a9c2f0ea0e03.uab",
   "resource/matrix/cbaea1e7cc845dbe.uab",
   "resource/matrix/cbed71a87e6e6651.uab",
+  "resource/matrix/cc7ff1054dd61dba.uab",
   "resource/matrix/cceb06c64d021674.uab",
   "resource/matrix/ccf99c5202e49da3.uab",
   "resource/matrix/cd9d07436a551d70.uab",
@@ -7711,6 +8982,7 @@
   "resource/matrix/d4baddbd77a150e8.uab",
   "resource/matrix/d4f7ae4dd3313db9.uab",
   "resource/matrix/d534b64306edeec7.uab",
+  "resource/matrix/d5604ee1a6d2c948.uab",
   "resource/matrix/d5679275422816f7.uab",
   "resource/matrix/d675ef1f76a929d6.uab",
   "resource/matrix/d6868fcd313fb565.uab",
@@ -7726,6 +8998,8 @@
   "resource/matrix/d7b2423024e2daeb.uab",
   "resource/matrix/d85be1d3a7c18879.uab",
   "resource/matrix/d8679474c4c9769d.uab",
+  "resource/matrix/d8758f3fe326718d.uab",
+  "resource/matrix/d893d6f9ee220d9d.uab",
   "resource/matrix/d8c9716b352b67a5.uab",
   "resource/matrix/d8f2b78ac85abb77.uab",
   "resource/matrix/d9546f192787c0a1.uab",
@@ -7736,6 +9010,7 @@
   "resource/matrix/d9f5fe3153b9ebfc.uab",
   "resource/matrix/da298393cafc75a6.uab",
   "resource/matrix/da56a3e61f1a4225.uab",
+  "resource/matrix/dabd853493434cea.uab",
   "resource/matrix/daea1f769836d9b7.uab",
   "resource/matrix/daf16ff84ec326d5.uab",
   "resource/matrix/daf90144e7f58bdd.uab",
@@ -7776,6 +9051,7 @@
   "resource/matrix/e1c5b84b1da1bff4.uab",
   "resource/matrix/e1e530775e88b1ac.uab",
   "resource/matrix/e200b9e88cb4ad37.uab",
+  "resource/matrix/e240194315e36077.uab",
   "resource/matrix/e24fc13c241b85dc.uab",
   "resource/matrix/e26e973036258fdb.uab",
   "resource/matrix/e271846901e6be2d.uab",
@@ -7783,7 +9059,9 @@
   "resource/matrix/e2b63bf520401b98.uab",
   "resource/matrix/e2d10d155148a5e9.uab",
   "resource/matrix/e2e3d994b10218be.uab",
+  "resource/matrix/e2e5a0f4ef068116.uab",
   "resource/matrix/e31d2854a9ac05b7.uab",
+  "resource/matrix/e377f82cefcccb10.uab",
   "resource/matrix/e37f2508bb46d485.uab",
   "resource/matrix/e4403e5bffe60a6d.uab",
   "resource/matrix/e450a38f03548c60.uab",
@@ -7814,6 +9092,7 @@
   "resource/matrix/e86e18ac061f0c0b.uab",
   "resource/matrix/e8c0ea39469a1bd6.uab",
   "resource/matrix/e8d6be87ac9d6991.uab",
+  "resource/matrix/e8d8c092e49b8720.uab",
   "resource/matrix/e95585d44dafbafa.uab",
   "resource/matrix/e99a1d6a53c2271c.uab",
   "resource/matrix/ea190b7fe95f2c59.uab",
@@ -7826,6 +9105,7 @@
   "resource/matrix/ebbe91d934c5a34a.uab",
   "resource/matrix/ebe96f730ab45eea.uab",
   "resource/matrix/ec01ab59bfe452e0.uab",
+  "resource/matrix/ec212e957e8b0fba.uab",
   "resource/matrix/ec84314fd929ffe5.uab",
   "resource/matrix/ed5536c609486156.uab",
   "resource/matrix/edab4113931dca85.uab",
@@ -7865,6 +9145,7 @@
   "resource/matrix/f5743e5e3e918191.uab",
   "resource/matrix/f58f22128f92606b.uab",
   "resource/matrix/f5a2e7baa2a39df9.uab",
+  "resource/matrix/f5e6bcd253f381d5.uab",
   "resource/matrix/f5f4d59880861167.uab",
   "resource/matrix/f609758249bc5507.uab",
   "resource/matrix/f64e7c231673ca01.uab",
@@ -7899,19 +9180,25 @@
   "resource/matrix/fb94c7adc23ffe8a.uab",
   "resource/matrix/fbdcc098fe3d8c9d.uab",
   "resource/matrix/fbfe02d6d5554087.uab",
+  "resource/matrix/fc4e2ce47276660c.uab",
   "resource/matrix/fc51d969e6b5f585.uab",
   "resource/matrix/fc7d24d37d701aa9.uab",
   "resource/matrix/fcb14907fe166584.uab",
   "resource/matrix/fcb845b0af990a11.uab",
   "resource/matrix/fcd05ee290b20b61.uab",
+  "resource/matrix/fcd546568820dceb.uab",
   "resource/matrix/fd15555506acad38.uab",
+  "resource/matrix/fd2f048e98c7acae.uab",
   "resource/matrix/fd426daf34c0af25.uab",
   "resource/matrix/fd6a301e30d531eb.uab",
   "resource/matrix/fd847da22616664e.uab",
+  "resource/matrix/fdc096a16828d729.uab",
   "resource/matrix/fdd19d327d15ad94.uab",
   "resource/matrix/fe2445e16e11ded4.uab",
+  "resource/matrix/fe7233ae761a5dac.uab",
   "resource/matrix/fe99f636fac164e7.uab",
   "resource/matrix/feff370158fb6a4d.uab",
+  "resource/matrix/ff7af22e95f4a946.uab",
   "resource/matrix/ff8a124e17b47d41.uab",
   "resource/matrix/ff97bde453aac5fe.uab",
   "resource/matrix/ffac5773bc9f4e02.uab",

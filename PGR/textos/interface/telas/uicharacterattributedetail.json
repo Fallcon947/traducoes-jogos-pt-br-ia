@@ -1,5 +1,5 @@
 {
-  "prefab:resource/matrix/e5eea9262f56beb7.uab": {
+  "prefab:document/matrix/e5eea9262f56beb7.uab": {
     "_nome": "assets/product/ui/prefab/uicharacterattributedetail.prefab",
     "-8915587069722618497": {"m_Text": ["DMG Boost Description", "Dano Descrição do impulso"]},
     "-8523717240337615846": {"m_Text": ["Mechanism Name", "Nome do Mecanismo"]},

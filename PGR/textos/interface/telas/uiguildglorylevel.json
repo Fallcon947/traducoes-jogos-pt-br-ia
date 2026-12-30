@@ -2,7 +2,7 @@
   "prefab:resource/matrix/7f651dc171a933c3.uab": {
     "_nome": "assets/product/ui/prefab/uiguildglorylevel.prefab",
     "-9089298204420925822": {"m_Text": ["Announcement", "Aviso"]},
-    "-8753675052608940997": {"m_Text": ["Ranking", "Ranking"]},
+    "-8753675052608940997": {"m_Text": ["Ranking", "Classificação"]},
     "-8152649463713472584": {"m_Text": ["View Details", "Ver detalhes"]},
     "-7753305565531119357": {"m_Text": ["View Beacon Amplifier Sequence", "Ver sequência do Amplificador de Farol"]},
     "-7123901834184301721": {"m_Text": ["View Beacon Amplifier Sequence", "Ver sequência do Amplificador de Farol"]},
@@ -26,7 +26,7 @@
     "-2953249300981612607": {"m_Text": ["Main", "Principal"]},
     "-2104503897319528017": {"m_Text": ["Main", "Principal"]},
     "-1713197440982433133": {"m_Text": ["7 Day Contribution", "Contribuição de 7 dias"]},
-    "-1147326681298640683": {"m_Text": ["Ranking", "Ranking"]},
+    "-1147326681298640683": {"m_Text": ["Ranking", "Classificação"]},
     "-830926160833632516": {"m_Text": ["Guild Name", "Nome da guilda"]},
     "-463194489922802647": {"m_Text": ["Main", "Principal"]},
     "-245195176861251018": {"m_Text": ["Main", "Principal"]},
@@ -53,7 +53,7 @@
     "7095772998053839060": {"m_Text": ["Apply", "Solicitar"]},
     "8113871461299598435": {"m_Text": ["Claim", "Resgatar"]},
     "8271363176553922953": {"m_Text": ["Back", "Voltar"]},
-    "8374711217918457759": {"m_Text": ["Ranking", "Ranking"]},
+    "8374711217918457759": {"m_Text": ["Ranking", "Classificação"]},
     "8436246246537357752": {"m_Text": ["Claim", "Resgatar"]},
     "8592619301580295124": {"m_Text": ["Beacon Points <color=#0e70bd><size=47>10</size></color>/18", "Pontos de Farol <color=#0e70bd><size=47>10</size></color>/18"]}
   }

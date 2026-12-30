@@ -81,5 +81,13 @@
     "1004": {"Name": ["Norman Revival Plan", "Plano de Renascimento Normando"]},
     "1005": {"Name": ["Clash Reflection", "Reflexão de conflito"]},
     "1006": {"Name": ["Simulated Siege", "Cerco Simulado"]}
+  },
+  "assets/temp/bytes/client/wheelchairmanual/wheelchairmanualcorereward.tab.bytes": {
+    "1": {"Name": ["Phase Rewards", "Recompensas da Fase"], "Desc": ["Phase Rewards", "Recompensas da Fase"]},
+    "2": {"Name": ["Phase Rewards", "Recompensas da Fase"], "Desc": ["Phase Rewards", "Recompensas da Fase"]},
+    "3": {"Name": ["Basic Protocol", "Protocolo Básico"], "Desc": ["Basic Protocol", "Protocolo Básico"]},
+    "4": {"Name": ["Basic Protocol", "Protocolo Básico"], "Desc": ["Basic Protocol", "Protocolo Básico"]},
+    "5": {"Name": ["Firestorm Research", "Pesquisa da Tempestade de Fogo"], "Desc": ["Firestorm Research", "Pesquisa da Tempestade de Fogo"]},
+    "6": {"Name": ["Thunderbolt Research", "Pesquisa Thunderbolt"], "Desc": ["Thunderbolt Research", "Pesquisa Thunderbolt"]}
   }
 }

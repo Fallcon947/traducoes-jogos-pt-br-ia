@@ -23,27 +23,6 @@
     "7800084025862293391": {"m_Text": ["Login 7 Days & Get Rewards", "Faça login por 7 dias e obtenha recompensas"]},
     "8478357420989659606": {"m_Text": ["Permanent Character", "Personagem permanente"]}
   },
-  "prefab:resource/matrix/2777fdfd5ee8feb8.uab": {
-    "_nome": "assets/product/ui/componentprefab/sign/signcard.prefab",
-    "-9118782581333809920": {"_antes": {"m_Text": ["Claim <color=#ed691a>100</color> BC", "Resgatar <color=#ed691a>100</color> BC"]}, "m_Text": ["领 取 <color=#ed691a>100</color> 黑 卡", "R E S G A T A R   <color=#ed691a>100</color>   C A R T Õ E S   N E G R O S"]},
-    "-8995551804294886601": {"_antes": {"m_Text": ["Purchase <color=#ed691a>30</color> RC", "Comprar <color=#ed691a>30</color> RC"]}, "m_Text": ["<color=#ed691a>30</color>虹卡    前往购买", "<color=#ed691a>30</color> Cartões Arco-Íris    Ir comprar"]},
-    "-8898699088760071941": {"_antes": {"m_Text": ["Missed sign-ins this month:", "Logins perdidos neste mês:"]}, "m_Text": ["本月漏卡次数：", "Dias perdidos neste mês:"]},
-    "-8778503932295559690": {"_antes": {"m_Text": ["Monthly Pass Details", "Detalhes do Passe Mensal"]}, "m_Text": ["月卡说明", "Sobre o Cartão Mensal"]},
-    "-5471914245338617016": {"_antes": {"m_Text": ["Daily log-in gives <color=#FFED71>100</color> BC", "O login diário dá <color=#FFED71>100</color> BC"]}, "m_Text": ["每日签到获得<color=#FFED71>100</color>黑卡", "Ganhe <color=#FFED71>100</color> Cartões Pretos por login diário"]},
-    "-4561528169565720251": {"_antes": {"m_Text": ["Claimed", "Resgatado"]}, "m_Text": ["已 领 取", "R E S G A T A D O"]},
-    "-4313838192007336355": {"_antes": {"m_Text": ["Makeup Card", "Cartão de Reposição"]}, "m_Text": ["补卡", "Recuperar"]},
-    "-2881875714529477654": {"_antes": {"m_Text": ["Renew Pass", "Renovar passe"]}, "m_Text": ["月卡续购", "Renovar Cartão Mensal"]},
-    "872166765029211329": {"_antes": {"m_Text": ["Renew Pass", "Renovar passe"]}, "m_Text": ["月卡续购", "Renovar Cartão Mensal"]},
-    "1062671676415262839": {"_antes": {"m_Text": ["Expires in 3d 12h", "Expira em 3d 12h"]}, "m_Text": ["3D12H过期", "Expira em 3D12H"]},
-    "1705539863230630157": {"_antes": {"m_Text": ["Expires in 3d 12h", "Expira em 3d 12h"]}, "m_Text": ["3D12H过期", "Expira em 3D12H"]},
-    "3934879158351434224": {"_antes": {"m_Text": ["Expires in 3d 12h", "Expira em 3d 12h"]}, "m_Text": ["3D12H过期", "Expira em 3D12H"]},
-    "4045450665047492034": {"_antes": {"m_Text": ["Expires in 30 days", "Expira em 30 dias"]}, "m_Text": ["30天后过期", "Expira em 30 dias"]},
-    "4562738383494513281": {"_antes": {"m_Text": ["Makeup Card", "Cartão de Reposição"]}, "m_Text": ["补卡", "Recuperar"]},
-    "7002854648476098530": {"_antes": {"m_Text": ["Purchase <color=#ed691a>30</color> RC", "Comprar <color=#ed691a>30</color> RC"]}, "m_Text": ["<color=#ed691a>30</color>虹卡    前往购买", "<color=#ed691a>30</color> Cartões Arco-Íris    Ir comprar"]},
-    "7863666833604691702": {"_antes": {"m_Text": ["Claim <color=#ed691a>100</color> BC", "Resgatar <color=#ed691a>100</color> BC"]}, "m_Text": ["领 取 <color=#ed691a>100</color> 黑 卡", "R E S G A T A R   <color=#ed691a>100</color>   C A R T Õ E S   N E G R O S"]},
-    "7989035701781452404": {"_antes": {"m_Text": ["Makeup Card", "Cartão de Reposição"]}, "m_Text": ["补卡", "Recuperar"]},
-    "8752722390231987332": {"_antes": {"m_Text": ["Monthly Pass Days Left: ", "Dias restantes do Passe Mensal: "]}, "m_Text": ["月卡剩余天数：", "Dias restantes do Cartão Mensal:"]}
-  },
   "prefab:resource/matrix/27eee8b604a8034e.uab": {
     "_nome": "assets/product/ui/componentprefab/sign/signweekcard.prefab",
     "-7200044534097688042": {"m_Text": ["Tomorrow's Rewards", "Recompensas de amanhã"]},
@@ -63,17 +42,6 @@
     "5637467409357533237": {"m_Text": ["Log in on the main interface for 7 days in a row to claim rewards", "Faça login na interface principal por 7 dias seguidos para resgatar recompensas"]},
     "5809383814938302094": {"m_Text": ["Login 7 Days & Get Rewards", "Faça login por 7 dias e obtenha recompensas"]},
     "7792949558943548423": {"m_Text": ["Permanent Character", "Personagem permanente"]}
-  },
-  "prefab:resource/matrix/2a719f43aac692f4.uab": {
-    "_nome": "assets/product/ui/componentprefab/sign/signnewhand2.prefab",
-    "-9056743639212463154": {"_antes": {"m_Text": ["Round 1", "Rodada 1"]}, "m_Text": ["第一轮", "Rodada 1"]},
-    "-6620368995593875083": {"_antes": {"m_Text": ["Login 7 Days & Get Rewards", "Faça login por 7 dias e obtenha recompensas"]}, "m_Text": ["7 天 登 录 领 取 奖 励", "R E C O M P E N S A S   D E   L O G I N   D E   7   D I A S"]},
-    "-4478107639795868005": {"_antes": {"m_Text": ["Round 1", "Rodada 1"]}, "m_Text": ["第一轮", "Rodada 1"]},
-    "-3349499887438092412": {"_antes": {"m_Text": ["Permanent Character", "Personagem permanente"]}, "m_Text": ["永久角色卡", "Cartão de Personagem Permanente"]},
-    "-2692363613176739821": {"_antes": {"m_Text": ["Event Details", "Detalhes do Evento"]}, "m_Text": ["活动说明", "Sobre o Evento"]},
-    "-483906337750244747": {"_antes": {"m_Text": ["Round 1", "Rodada 1"]}, "m_Text": ["第一轮", "Rodada 1"]},
-    "239979472370186402": {"_antes": {"m_Text": ["Tomorrow", "Amanhã"]}, "m_Text": ["明日奖励", "Recompensa de Amanhã"]},
-    "754579178507973273": {"_antes": {"m_Text": ["Tomorrow", "Amanhã"]}, "m_Text": ["明日奖励", "Recompensa de Amanhã"]}
   },
   "prefab:resource/matrix/3a4d9838a4d9da01.uab": {
     "_nome": "assets/product/ui/componentprefab/sign/signweeklychallenge.prefab",
@@ -218,31 +186,49 @@
     "9042801003720736190": {"m_Text": ["Round 2", "Rodada 2"]},
     "9062956471855426545": {"m_Text": ["Amount: 999999", "Valor: 999999"]}
   },
-  "prefab:resource/matrix/dc6aaf65e18f21e7.uab": {
-    "_nome": "assets/product/ui/componentprefab/sign/signfirstrecharge.prefab",
-    "-8082335540007720369": {"_antes": {"m_Text": ["Obtained", "Obtido"]}, "m_Text": ["已 获 得", "O B T I D O"]},
-    "-7771315634651932085": {"_antes": {"m_Text": ["Claim", "Resgatar"]}, "m_Text": ["领  取", "R E S G A T A R"]},
-    "-3057937394459239563": {"_antes": {"m_Text": ["Claim", "Resgatar"]}, "m_Text": ["领  取", "R E S G A T A R"]},
-    "1117844043274214152": {"_antes": {"m_Text": ["Advance", "Avançar"]}, "m_Text": ["前  往", "I R"]},
-    "4320595759260147694": {"_antes": {"m_Text": ["Claimed", "Resgatado"]}, "m_Text": ["已  领  取", "R E S G A T A D O"]},
-    "5422149990929388933": {"_antes": {"m_Text": ["Advance", "Avançar"]}, "m_Text": ["前  往", "I R"]},
-    "5846718700675718898": {"_antes": {"m_Text": ["1st Recharge Info", "Info da 1ª recarga"]}, "m_Text": ["首充说明", "Sobre a Primeira Recarga"]},
-    "7097169186972009736": {"_antes": {"m_Text": ["Claimed", "Resgatado"]}, "m_Text": ["已 领 取", "R E S G A T A D O"]},
-    "7899783595811209641": {"_antes": {"m_Text": ["Claimed", "Resgatado"]}, "m_Text": ["已领取", "Resgatado"]}
+  "prefab:document/matrix/2777fdfd5ee8feb8.uab": {
+    "_nome": "assets/product/ui/componentprefab/sign/signcard.prefab",
+    "-9118782581333809920": {"_antes": {"m_Text": ["领 取 <color=#ed691a>100</color> 黑 卡", "R E S G A T A R   <color=#ed691a>100</color>   C A R T Õ E S   N E G R O S"]}, "m_Text": ["Claim <color=#ed691a>100</color> BC", "Resgatar <color=#ed691a>100</color> BC"]},
+    "-8995551804294886601": {"_antes": {"m_Text": ["<color=#ed691a>30</color>虹卡    前往购买", "<color=#ed691a>30</color> Cartões Arco-Íris    Ir comprar"]}, "m_Text": ["Purchase <color=#ed691a>30</color> RC", "Comprar <color=#ed691a>30</color> RC"]},
+    "-8898699088760071941": {"_antes": {"m_Text": ["本月漏卡次数：", "Dias perdidos neste mês:"]}, "m_Text": ["Missed sign-ins this month:", "Check-ins perdidos neste mês:"]},
+    "-8778503932295559690": {"_antes": {"m_Text": ["月卡说明", "Sobre o Cartão Mensal"]}, "m_Text": ["Monthly Pass Details", "Detalhes do Passe Mensal"]},
+    "-5471914245338617016": {"_antes": {"m_Text": ["每日签到获得<color=#FFED71>100</color>黑卡", "Ganhe <color=#FFED71>100</color> Cartões Pretos por login diário"]}, "m_Text": ["Daily log-in gives <color=#FFED71>100</color> BC", "O login diário dá <color=#FFED71>100</color> BC"]},
+    "-4561528169565720251": {"_antes": {"m_Text": ["已 领 取", "R E S G A T A D O"]}, "m_Text": ["Claimed", "Resgatado"]},
+    "-4313838192007336355": {"_antes": {"m_Text": ["补卡", "Recuperar"]}, "m_Text": ["Makeup Card", "Cartão de Reposição"]},
+    "-2881875714529477654": {"_antes": {"m_Text": ["月卡续购", "Renovar Cartão Mensal"]}, "m_Text": ["Renew Pass", "Renovar Passe"]},
+    "872166765029211329": {"_antes": {"m_Text": ["月卡续购", "Renovar Cartão Mensal"]}, "m_Text": ["Renew Pass", "Renovar Passe"]},
+    "1062671676415262839": {"_antes": {"m_Text": ["3D12H过期", "Expira em 3D12H"]}, "m_Text": ["Expires in 3d 12h", "Expira em 3d 12h"]},
+    "1705539863230630157": {"_antes": {"m_Text": ["3D12H过期", "Expira em 3D12H"]}, "m_Text": ["Expires in 3d 12h", "Expira em 3d 12h"]},
+    "3934879158351434224": {"_antes": {"m_Text": ["3D12H过期", "Expira em 3D12H"]}, "m_Text": ["Expires in 3d 12h", "Expira em 3d 12h"]},
+    "4045450665047492034": {"_antes": {"m_Text": ["30天后过期", "Expira em 30 dias"]}, "m_Text": ["Expires in 30 days", "Expira em 30 dias"]},
+    "4562738383494513281": {"_antes": {"m_Text": ["补卡", "Recuperar"]}, "m_Text": ["Makeup Card", "Cartão de Reposição"]},
+    "7002854648476098530": {"_antes": {"m_Text": ["<color=#ed691a>30</color>虹卡    前往购买", "<color=#ed691a>30</color> Cartões Arco-Íris    Ir comprar"]}, "m_Text": ["Purchase <color=#ed691a>30</color> RC", "Comprar <color=#ed691a>30</color> RC"]},
+    "7863666833604691702": {"_antes": {"m_Text": ["领 取 <color=#ed691a>100</color> 黑 卡", "R E S G A T A R   <color=#ed691a>100</color>   C A R T Õ E S   N E G R O S"]}, "m_Text": ["Claim <color=#ed691a>100</color> BC", "Resgatar <color=#ed691a>100</color> BC"]},
+    "7989035701781452404": {"_antes": {"m_Text": ["补卡", "Recuperar"]}, "m_Text": ["Makeup Card", "Cartão de Reposição"]},
+    "8752722390231987332": {"_antes": {"m_Text": ["月卡剩余天数：", "Dias restantes do Cartão Mensal:"]}, "m_Text": ["Monthly Pass Days Left: ", "Dias restantes do Passe Mensal: "]},
+    "7050241834190594959": {"m_Text": ["Instantly obtain 300 Black Cards", "Receba 300 Cartões Negros na hora"]}
   },
-  "prefab:resource/matrix/e7f84a2dcfbe247f.uab": {
-    "_nome": "assets/product/ui/componentprefab/sign/signmainv408.prefab",
-    "-9142302618565440937": {"m_Text": ["Zero", "Zero"]},
-    "-9038091138903506950": {"m_Text": ["Permanent Character", "Personagem permanente"]},
-    "-8392339422596594584": {"m_Text": ["Tomorrow", "Amanhã"]},
-    "-7660403245369901504": {"m_Text": ["Round 1", "Rodada 1"]},
-    "-4281928779977675385": {"m_Text": ["Amount: 999999", "Valor: 999999"]},
-    "-3479617238436383758": {"m_Text": ["Tap the blank area to close", "Toque na área vazia para fechar"]},
-    "-2541592607949500363": {"m_Text": ["Round 1", "Rodada 1"]},
-    "-281215399578458335": {"m_Text": ["Tomorrow", "Amanhã"]},
-    "792036173680073295": {"m_Text": ["Amount: 999999", "Valor: 999999"]},
-    "3666810936084366450": {"m_Text": ["Log-in for 7 days to claim rewards", "Faça login por 7 dias para resgatar recompensas"]},
-    "4087667411170761518": {"m_Text": ["Round 1", "Rodada 1"]},
-    "8772659307487656650": {"m_Text": ["Event Details", "Detalhes do Evento"]}
+  "prefab:document/matrix/2a719f43aac692f4.uab": {
+    "_nome": "assets/product/ui/componentprefab/sign/signnewhand2.prefab",
+    "-9056743639212463154": {"_antes": {"m_Text": ["第一轮", "Rodada 1"]}, "m_Text": ["Round 1", "Rodada 1"]},
+    "-6620368995593875083": {"_antes": {"m_Text": ["7 天 登 录 领 取 奖 励", "R E C O M P E N S A S   D E   L O G I N   D E   7   D I A S"]}, "m_Text": ["Login 7 Days & Get Rewards", "Faça login por 7 dias e obtenha recompensas"]},
+    "-4478107639795868005": {"_antes": {"m_Text": ["第一轮", "Rodada 1"]}, "m_Text": ["Round 1", "Rodada 1"]},
+    "-3349499887438092412": {"_antes": {"m_Text": ["永久角色卡", "Cartão de Personagem Permanente"]}, "m_Text": ["Permanent Character", "Personagem permanente"]},
+    "-2692363613176739821": {"_antes": {"m_Text": ["活动说明", "Sobre o Evento"]}, "m_Text": ["Event Details", "Detalhes do Evento"]},
+    "-483906337750244747": {"_antes": {"m_Text": ["第一轮", "Rodada 1"]}, "m_Text": ["Round 1", "Rodada 1"]},
+    "239979472370186402": {"_antes": {"m_Text": ["明日奖励", "Recompensa de Amanhã"]}, "m_Text": ["Tomorrow", "Amanhã"]},
+    "754579178507973273": {"_antes": {"m_Text": ["明日奖励", "Recompensa de Amanhã"]}, "m_Text": ["Tomorrow", "Amanhã"]}
+  },
+  "prefab:document/matrix/dc6aaf65e18f21e7.uab": {
+    "_nome": "assets/product/ui/componentprefab/sign/signfirstrecharge.prefab",
+    "-8082335540007720369": {"_antes": {"m_Text": ["已 获 得", "O B T I D O"]}, "m_Text": ["Obtained", "Obtido"]},
+    "-7771315634651932085": {"_antes": {"m_Text": ["领  取", "R E S G A T A R"]}, "m_Text": ["Claim", "Resgatar"]},
+    "-3057937394459239563": {"_antes": {"m_Text": ["领  取", "R E S G A T A R"]}, "m_Text": ["Claim", "Resgatar"]},
+    "1117844043274214152": {"_antes": {"m_Text": ["前  往", "I R"]}, "m_Text": ["Advance", "Avançar"]},
+    "4320595759260147694": {"_antes": {"m_Text": ["已  领  取", "R E S G A T A D O"]}, "m_Text": ["Claimed", "Resgatado"]},
+    "5422149990929388933": {"_antes": {"m_Text": ["前  往", "I R"]}, "m_Text": ["Advance", "Avançar"]},
+    "5846718700675718898": {"_antes": {"m_Text": ["首充说明", "Sobre a Primeira Recarga"]}, "m_Text": ["1st Recharge Info", "Info da 1ª Recarga"]},
+    "7097169186972009736": {"_antes": {"m_Text": ["已 领 取", "R E S G A T A D O"]}, "m_Text": ["Claimed", "Resgatado"]},
+    "7899783595811209641": {"_antes": {"m_Text": ["已领取", "Resgatado"]}, "m_Text": ["Claimed", "Resgatado"]}
   }
 }

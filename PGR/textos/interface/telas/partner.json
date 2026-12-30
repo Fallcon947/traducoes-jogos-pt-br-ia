@@ -5,7 +5,7 @@
     "5196568624262136053": {"m_Text": ["Data ID 001", "ID de dados 001"]},
     "6940300129531368294": {"m_Text": ["Unlock when your partner becomes SS rank", "Desbloqueia quando o parceiro chegar ao rank SS"]}
   },
-  "prefab:resource/matrix/9cbed1d8e9d3dd83.uab": {
+  "prefab:document/matrix/9cbed1d8e9d3dd83.uab": {
     "_nome": "assets/product/ui/componentprefab/partner/panelpartnerlevel.prefab",
     "-9125542017489242906": {"m_Text": ["CUB Quality", "Qualidade do CUB"]},
     "-9114690296692782710": {"m_Text": ["Activate", "Ativar"]},

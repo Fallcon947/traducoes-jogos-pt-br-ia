@@ -104,16 +104,6 @@
     "6644066883836492902": {"m_Text": ["Challenge Mode", "Modo desafio"]},
     "6866124035679840444": {"m_Text": ["Sub 01", "Sub 01"]}
   },
-  "prefab:resource/matrix/a63f129de1cdd8f1.uab": {
-    "_nome": "assets/product/ui/uicomponentprefab/uicommonbtn/btnclose.prefab",
-    "-7511725435603908775": {"m_Text": ["Common 01", "Comum 01"]},
-    "-3705381422356090770": {"m_Text": ["Pop-up Window 01", "Janela pop-up 01"]},
-    "-2731289270493123366": {"m_Text": ["Common 01", "Comum 01"]},
-    "-1124721990618037672": {"m_Text": ["Pop-up Window 01", "Janela pop-up 01"]},
-    "2219847588481796877": {"m_Text": ["Pop-up Window 01", "Janela pop-up 01"]},
-    "6745354110796215884": {"m_Text": ["Common 01", "Comum 01"]},
-    "6930691983561146117": {"m_Text": ["Pop-up Window 01", "Janela pop-up 01"]}
-  },
   "prefab:resource/matrix/b3a4ef86cb4a6eae.uab": {
     "_nome": "assets/product/ui/uicomponentprefab/uicommonbtn/btntongblack.prefab",
     "-3671573026820690747": {"m_Text": ["Common 01", "Comum 01"]},
@@ -212,7 +202,7 @@
     "6319456730021680330": {"m_Text": ["Hi", "Oi"]},
     "6323453521579322621": {"m_Text": ["Standard Research", "Pesquisa Padrão"]},
     "6540981296440358777": {"m_Text": ["-WAIT  THROUGH", "-AGUARDE ATÉ O FIM"]},
-    "7102604004125090773": {"m_Text": ["Online", "Online"]},
+    "7102604004125090773": {"m_Text": ["Online", "On-line"]},
     "7133163723576379010": {"m_Text": ["Back", "Voltar"]},
     "7355404351720730551": {"m_Text": ["Level", "Nível"]},
     "7570108358109280439": {"m_Text": ["Invite Friend", "Convidar amigo"]},
@@ -221,5 +211,15 @@
   "prefab:resource/matrix/f827261dd5a46e7a.uab": {
     "_nome": "assets/product/ui/uicomponentprefab/uicommonbtn/btnreceivehave.prefab",
     "-980852646480397510": {"m_Text": ["Claimed", "Resgatado"]}
+  },
+  "prefab:document/matrix/a63f129de1cdd8f1.uab": {
+    "_nome": "assets/product/ui/uicomponentprefab/uicommonbtn/btnclose.prefab",
+    "-7511725435603908775": {"m_Text": ["Common 01", "Comum 01"]},
+    "-3705381422356090770": {"m_Text": ["Pop-up Window 01", "Janela pop-up 01"]},
+    "-2731289270493123366": {"m_Text": ["Common 01", "Comum 01"]},
+    "-1124721990618037672": {"m_Text": ["Pop-up Window 01", "Janela pop-up 01"]},
+    "2219847588481796877": {"m_Text": ["Pop-up Window 01", "Janela pop-up 01"]},
+    "6745354110796215884": {"m_Text": ["Common 01", "Comum 01"]},
+    "6930691983561146117": {"m_Text": ["Pop-up Window 01", "Janela pop-up 01"]}
   }
 }

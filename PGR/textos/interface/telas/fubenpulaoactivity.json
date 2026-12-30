@@ -16,23 +16,6 @@
     "8048859306236117637": {"m_Text": [" Character Tutorial Stage", " Fase de tutorial do personagem"]},
     "8791821748649651537": {"m_Text": ["Basic Description", "Descrição básica"]}
   },
-  "prefab:resource/matrix/6bcc8cc94b6a1abd.uab": {
-    "_nome": "assets/product/ui/componentprefab/fubenpulaoactivity/gridpulaoactivitystage02.prefab",
-    "-8535796684470934963": {"m_Text": ["Cleared", "Concluído"]},
-    "-4226883646259952639": {"m_Text": ["Cleared", "Concluído"]},
-    "-3583156415141377582": {"m_Text": ["Cleared", "Concluído"]},
-    "-2773062606361254023": {"m_Text": ["Character Challenge (I)", "Desafio de Personagem (I)"]},
-    "-316349867031397123": {"m_Text": ["Cleared", "Concluído"]},
-    "956311278153570597": {"m_Text": [" Character Tutorial Stage", " Fase de tutorial do personagem"]},
-    "1127305869759659501": {"m_Text": ["Character Challenge (I)", "Desafio de Personagem (I)"]},
-    "1576316004687491394": {"m_Text": ["Cleared", "Concluído"]},
-    "2051062091128543759": {"m_Text": ["Character Challenge (I)", "Desafio de Personagem (I)"]},
-    "2896450693271896694": {"m_Text": ["Cleared", "Concluído"]},
-    "3794679476989629746": {"m_Text": ["Cleared", "Concluído"]},
-    "6178869502089458809": {"m_Text": ["Cleared", "Concluído"]},
-    "8048859306236117637": {"m_Text": [" Character Tutorial Stage", " Fase de tutorial do personagem"]},
-    "8791821748649651537": {"m_Text": ["Basic Description", "Descrição básica"]}
-  },
   "prefab:resource/matrix/864bd9a7d3ecd9be.uab": {
     "_nome": "assets/product/ui/componentprefab/fubenpulaoactivity/fubenpulaoactivity01.prefab",
     "-6694840900625207227": {"m_Text": ["Claim", "Resgatar"]},

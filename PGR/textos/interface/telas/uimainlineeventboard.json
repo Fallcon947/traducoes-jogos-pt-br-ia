@@ -5,7 +5,7 @@
     "3109350148746060379": {"m_Text": ["Core", "Núcleo"]},
     "4836645089891416856": {"m_Text": ["Simulation Available", "Simulação disponível"]}
   },
-  "prefab:resource/matrix/346971ac65be55a6.uab": {
+  "prefab:document/matrix/346971ac65be55a6.uab": {
     "_nome": "assets/product/ui/prefab/uimainlineeventboard/uimainlineeventboardmain.prefab",
     "-8930510540982727358": {"m_Text": ["Event Calculation", "Cálculo do evento"]},
     "-8655309865788939272": {"m_Text": ["Teddy's Dialogue", "Diálogo de Teddy"]},
@@ -18,6 +18,7 @@
     "8206437476246932": {"m_Text": ["Core", "Núcleo"]},
     "599049360286768705": {"m_Text": ["Simulation Available", "Simulação disponível"]},
     "2712226519023508464": {"m_Text": ["Multiple clues selectable", "Várias pistas selecionáveis"]},
-    "4241295684922466274": {"m_Text": ["Simulation Available", "Simulação disponível"]}
+    "4241295684922466274": {"m_Text": ["Simulation Available", "Simulação disponível"]},
+    "4872675144587910285": {"m_Text": ["Teddy's Dialogue", "Diálogo de Teddy"]}
   }
 }

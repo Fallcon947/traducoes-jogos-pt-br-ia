@@ -1,5 +1,5 @@
 {
-  "prefab:resource/matrix/71645bf9860f4416.uab": {
+  "prefab:document/matrix/71645bf9860f4416.uab": {
     "_nome": "assets/product/ui/componentprefab/fubenstrongsh/fubenstrongsh01.prefab",
     "-7985918527590709774": {"m_Text": ["Team 1", "Equipe 1"]},
     "-7158083192383572413": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
@@ -11,13 +11,12 @@
     "-6063076186573834948": {"m_Text": ["Power Field:", "Campo de Poder:"]},
     "-5869408653774129413": {"m_Text": ["Add to team", "Adicionar à equipe"]},
     "-5831601029701803542": {"m_Text": ["Tutorial", "Tutorial"]},
-    "-5410459712756664028": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
-    "-5021817390228054923": {"m_Text": ["Carefully consider the choice of Constructs.", "Considere cuidadosamente a escolha de Constructos."]},
+    "-5021817390228054923": {"_antes": {"m_Text": ["Carefully consider the choice of Constructs.", "Considere cuidadosamente a escolha de Constructos."]}, "m_Text": ["Pay attention to your team composition.", "Preste atenção à composição da sua equipe."]},
     "-4883005621872271135": {"m_Text": ["Back", "Voltar"]},
     "-4806377554308059462": {"m_Text": ["Main", "Principal"]},
     "-4193281392292561027": {"m_Text": ["Coating", "Revestimento"]},
     "-4093563379163161920": {"m_Text": ["Weapon", "Arma"]},
-    "-4029984190679956579": {"m_Text": ["Objectives", "Objetivos"]},
+    "-4029984190679956579": {"_antes": {"m_Text": ["Objectives", "Objetivos"]}, "m_Text": [" )", " )"]},
     "-3983284260440459867": {"m_Text": ["Regular Zone: <color=#0D70BC>Omniframes</color> recommended", "Zona regular: <color=#0D70BC>Omniframes</color> recomendado"]},
     "-2434024154859837398": {"m_Text": ["Uniframe", "Uniframe"]},
     "-2036481075573191390": {"m_Text": ["Back", "Voltar"]},
@@ -30,7 +29,6 @@
     "-427320802109651191": {"m_Text": ["Cost", "Custo"]},
     "52216612997156334": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
     "265905429408349984": {"m_Text": ["Extra Hard", "Extra Difícil"]},
-    "303069733311445327": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
     "503802473636405969": {"m_Text": ["Main", "Principal"]},
     "709160480627934465": {"m_Text": ["Main", "Principal"]},
     "1078593185470760482": {"m_Text": ["Back-up Team 1", "Equipe reserva 1"]},
@@ -49,7 +47,7 @@
     "6282032517778195802": {"m_Text": ["1-1 Gray Raven", "1-1 Gray Raven"]},
     "6310074601376493592": {"m_Text": ["Extra Hard", "Extra Difícil"]},
     "6466090624337965942": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
-    "6744219363937146905": {"m_Text": ["Drops", "Drops"]},
+    "6744219363937146905": {"m_Text": ["Drops", "Itens obtidos"]},
     "6891444930800369730": {"m_Text": ["Omniframe", "Omniframe"]},
     "6953618720325320656": {"m_Text": ["Filter", "Filtro"]},
     "6984753644455542985": {"m_Text": ["Dismiss", "Destituir"]},
@@ -59,6 +57,9 @@
     "7642011594882626653": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
     "7697350066572872903": {"m_Text": ["Uniframe", "Uniframe"]},
     "8265240655469729958": {"m_Text": ["Back", "Voltar"]},
-    "8692026828320926891": {"m_Text": ["Main", "Principal"]}
+    "8692026828320926891": {"m_Text": ["Main", "Principal"]},
+    "-2307832121832362815": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
+    "999451688902887166": {"m_Text": ["Objectives", "Objetivos"]},
+    "1832879880419295323": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]}
   }
 }

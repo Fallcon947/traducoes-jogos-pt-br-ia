@@ -25,11 +25,6 @@
     "-1678578441411922134": {"m_Text": ["Cleared", "Concluído"]},
     "1383654255941990622": {"m_Text": ["Character Challenge (I)", "Desafio de Personagem (I)"]}
   },
-  "prefab:resource/matrix/8c4ba8429fd158b6.uab": {
-    "_nome": "assets/product/ui/componentprefab/fubenselenaactivity/gridselenaactivitystage01.prefab",
-    "-8907587122395830861": {"m_Text": ["Cleared", "Concluído"]},
-    "3358843289478085913": {"m_Text": ["Character Challenge", "Desafio de personagem"]}
-  },
   "prefab:resource/matrix/e831ba881c727106.uab": {
     "_nome": "assets/product/ui/componentprefab/fubenselenaactivity/fubenselenaactivity01.prefab",
     "-6611275502380783115": {"m_Text": ["Claim", "Resgatar"]},
