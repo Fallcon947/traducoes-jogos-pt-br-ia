@@ -1464,7 +1464,7 @@
     "425": {"_quem": "", "_tipo": "301", "Params[2]": ["Wine-red velvet curtains are tied back with braided cords. The desk is a single slab of ebony, with a golden pen tip suspended eerily in its holder.", "Cortinas de veludo vermelho-vinho estão amarradas com cordas trançadas. A mesa é uma única laje de ébano, com uma ponta de caneta dourada suspensa erimidamente em seu suporte."]},
     "426": {"_quem": "", "_tipo": "301", "Params[2]": ["A hardbound notebook with gilt edges lies fully open on the desk, ink still wet on the page. The final flourish of a cursive letter has bled into a faint blur.", "Um caderno com bordas douradas está totalmente aberto na mesa, tinta ainda molhada na página. O último florescimento de uma carta cursiva sangrou em um leve borrão."]},
     "431": {"_quem": "", "_tipo": "301", "Params[2]": ["From across the room, she can already guess what's inside.", "Do outro lado da sala, ela já pode adivinhar o que está dentro."]},
-    "437": {"_tipo": "109", "Params[1]": ["<color=#000000ff><size=50>REGISTRY</size></color>", "<color=#000000ff><size=50>REGISTO</size></color>"]},
+    "437": {"_tipo": "109", "Params[1]": ["<color=#000000ff><size=50>REGISTRY</size></color>", "<color=#000000ff><size=50>REGISTRO</size></color>"]},
     "438": {"_tipo": "109", "Params[1]": ["<color=#000000ff><size=35>Atiel van Wilmont Strazo</size></color>", "<color=#000000ff><size=35>Atiel van Wilmont Strazo</size></color>"]},
     "439": {"_tipo": "109", "Params[1]": ["<color=#000000ff><size=35>Otto Rotti</size></color>", "<color=#000000ff><size=35>Otto Rotti</size></color>"]},
     "440": {"_tipo": "109", "Params[1]": ["<color=#000000ff><size=35>Walter Benjamin</size></color>", "<color=#000000ff><size=35>Walter Benjamin</size></color>"]},

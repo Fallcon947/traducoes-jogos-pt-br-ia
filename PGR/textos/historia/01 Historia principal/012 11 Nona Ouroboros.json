@@ -175,7 +175,7 @@
     "50": {"_quem": "Stall Keeper", "_tipo": "301", "Params[1]": ["Stall Keeper", "Vendedor da barraca"], "Params[2]": ["Those horns... R-right, outsider Constructs have receptor horns... You're a Construct!", "Esses chifres... C-claro, os Constructos de fora têm chifres receptores... Você é uma Constructo!"]},
     "51": {"_quem": "Stall Keeper", "_tipo": "301", "Params[1]": ["Stall Keeper", "Vendedor da barraca"], "Params[2]": ["The most valuable merchandise!", "A mercadoria mais valiosa!"]},
     "52": {"_quem": "Stall Keeper", "_tipo": "301", "Params[1]": ["Stall Keeper", "Vendedor da barraca"], "Params[2]": ["A Construct that isn't the Kowloong Crew!", "Uma Constructo que não é da Tripulação de Kowloong!"]},
-    "53": {"_quem": "Stall Keeper", "_tipo": "301", "Params[1]": ["Stall Keeper", "Vendedor da barraca"], "Params[2]": ["I found you! You're mine! Pulao crew! Pulao crew! I have—", "Encontrei você! É minha! Equipe Pulao! Equipe Pulao! Eu tenho—"]},
+    "53": {"_quem": "Stall Keeper", "_tipo": "301", "Params[1]": ["Stall Keeper", "Vendedor da barraca"], "Params[2]": ["I found you! You're mine! Pulao crew! Pulao crew! I have—", "Encontrei você! É minha! Tripulação da Pulao! Tripulação da Pulao! Eu tenho—"]},
     "54": {"_tipo": "302", "Params[1]": ["Liv!", "Liv!"], "Params[3]": ["Unhand that fair maiden!", "Solte essa bela donzela!"]},
     "56": {"_quem": "", "_tipo": "301", "Params[2]": ["You step in front of Liv to put some distance between her and the stall keeper.", "Você se coloca à frente de Liv para afastá-la do vendedor."]},
     "59": {"_quem": "Lucia", "_tipo": "301", "Params[2]": ["Liv!", "Liv!"]},

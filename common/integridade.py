@@ -54,7 +54,7 @@ _ORDINAL = re.compile(r'(?<![\w.])\d+(?:st|nd|rd|th)(?!\w)')
 # Grafias que só existem em Portugal (lista fechada: "também", "alguém" e "história" levam agudo nos dois países)
 _EUROPEU = re.compile(r'(?<!\w)(?:ómega|(?:pand|epid|acad|pol)émic[oa]s?|génios?|géneros?|géneses?|genéticamente|fenómenos?|'
                       r'(?:econ|anat|astron|at)ómic[oa]s?|autónom[oa]s?|electrónic[oa]s?|eletrónic[oa]s?|h[eé]terómer[oa]s?|'
-                      r'factos?|óptim[oa]s?|direcç(?:ão|ões)|acç(?:ão|ões)|projectos?|equipas?|ecrãs?|connosco|registos?)(?!\w)', re.I)
+                      r'factos?|óptim[oa]s?|direcç(?:ão|ões)|acç(?:ão|ões)|projectos?|equipas|ecrãs?|connosco|registos?)(?!\w)', re.I)
 _HORA = re.compile(r'(?<!\d)\d{1,2}: \d{2}(?!\d)')
 _HORA_EN = re.compile(r'(?<!\d)\d{1,2}:\d{2}(?!\d)')
 

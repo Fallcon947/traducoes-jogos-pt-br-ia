@@ -174,7 +174,7 @@
     "76": {"_quem": "NANAMI", "_tipo": "301", "Params[2]": ["\"Hello! Are you OAKES? I'm NANAMI!\"", "\"Olá! Você é o OAKES? Eu sou Nanami!\""]},
     "77": {"_quem": "OAKES", "_tipo": "301", "Params[1]": ["OAKES", "OAKES"]},
     "78": {"_quem": "NANAMI", "_tipo": "301", "Params[2]": ["\"How did you connect to the server?\"", "\"Como você se conectou ao servidor?\""]},
-    "79": {"_quem": "OAKES", "_tipo": "301", "Params[1]": ["OAKES", "OAKES"], "Params[2]": ["\"your the NANAMI in the first place\"", "\"Seu Nanami em primeiro lugar\""]},
+    "79": {"_quem": "OAKES", "_tipo": "301", "Params[1]": ["OAKES", "OAKES"], "Params[2]": ["\"your the NANAMI in the first place\"", "\"Você já é a NANAMI, para começo de conversa\""]},
     "80": {"_quem": "NANAMI", "_tipo": "301", "Params[2]": ["\"Indeed I am! I'm NANAMI!\"", "\"De fato, eu sou! Eu sou Nanami!\""]},
     "81": {"_quem": "OAKES", "_tipo": "301", "Params[1]": ["OAKES", "OAKES"], "Params[2]": ["\"your mechanoid 2\"", "\"seu mecanoide 2\""]},
     "82": {"_quem": "NANAMI", "_tipo": "301", "Params[2]": ["\"Busted! How do you know...? Are you a mechanoid too?\"", "\"Arrasado! Como você sabe...? Você é um mecanoide também?\""]},

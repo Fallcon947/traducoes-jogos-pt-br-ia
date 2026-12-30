@@ -113,7 +113,7 @@ Troque o que está entre `< >`:
 
 Corrigir o que o QA aponta (no mesmo branch de um trabalho seu, ou num branch novo `traducao/<jogo>-revisao-<tipo>`):
 
-> No `<jogo>`, rode `python extrator/qa.py` e corrija os textos do tipo `<misto | acento | glossario | tags>` com `python extrator/lotes.py revisar 100 --qa <tipo>` (com `--sugerir`, se for `acento`). No `_pt.json`, grave só os ids que mudam. Siga o fluxo de entrega do modelo acima (passos 6 e 7).
+> No `<jogo>`, rode `python extrator/qa.py` e corrija os textos do tipo `<misto | acento | glossario | concordancia | variante | ordinal | europeu | hora | tags>` com `python extrator/lotes.py revisar 100 --qa <tipo>` (com `--sugerir`, se for `acento`). No `_pt.json`, grave só os ids que mudam. Siga o fluxo de entrega do modelo acima (passos 6 e 7).
 
 Revisão por contexto (só PGR, seção 11 do guia):
 

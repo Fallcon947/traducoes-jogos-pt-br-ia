@@ -664,7 +664,7 @@
     "62": {"_quem": "Greenhouse Manager", "_tipo": "301", "Params[2]": ["I submitted the application... It was approved... And backup has arrived... but...", "Eu apresentei o pedido... Foi aprovado... E o reforço chegou... Mas..."]},
     "64": {"_quem": "", "_tipo": "301", "Params[2]": ["The manager stops mid-sentence as if she's about to say something scary.", "A gerente para no meio da frase como se ela estivesse prestes a dizer algo assustador."]},
     "66": {"_quem": "Greenhouse Manager", "_tipo": "301", "Params[2]": ["They sent us Cerberus, that bloodthirsty beast with murderous tendencies.", "Eles nos enviaram Cerberus, aquela besta sanguinária com tendências assassinas."]},
-    "68": {"_quem": "", "_tipo": "301", "Params[2]": ["The Cerberus has always been known for their extreme ways, but this is definitely an overstatement.", "A Cerberus sempre foi conhecido por suas maneiras extremas, mas isso é definitivamente um exagero."]},
+    "68": {"_quem": "", "_tipo": "301", "Params[2]": ["The Cerberus has always been known for their extreme ways, but this is definitely an overstatement.", "O Cerberus sempre foi conhecido por suas maneiras extremas, mas isso é definitivamente um exagero."]},
     "69": {"_quem": "", "_tipo": "301", "Params[2]": ["Before you could explain anything, the manager goes on in an agitated tone.", "Antes que possa explicar algo, o gerente continua em um tom agitado."]},
     "70": {"_quem": "Greenhouse Manager", "_tipo": "301", "Params[2]": ["I heard they'd put a knife to your throat at the slightest disagreement.", "Ouvi dizer que eles colocariam uma faca na sua garganta no menor desentendimento."]},
     "78": {"_tipo": "302", "Params[1]": ["(Nod)", "(Acenar com a cabeça)"]},

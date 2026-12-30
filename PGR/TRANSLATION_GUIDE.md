@@ -379,7 +379,9 @@ inteiras, nomes de itens ou de cartas avulsos, nem palavras sem sentido especial
 
 ### 2.6. Regras próprias do PGR
 
-Gênero dos esquadrões: "o esquadrão Gray Raven", "a Gray Raven" (forma já usada na tradução; manter), "a Strike Hawk", "o Cerberus".
+Gênero dos esquadrões: "o esquadrão Gray Raven", "a Gray Raven" (forma já usada na tradução; manter), "a Strike Hawk", "o Cerberus" ("membro do Cerberus", "voltar ao Cerberus"; nunca "a Cerberus").
+
+Babylonia vai sem artigo depois de preposição ("em Babylonia", "de Babylonia", "um Constructo de Babylonia") e concorda no feminino ("toda a Babylonia"); nunca "no/do Babylonia".
 
 
 ---
@@ -503,6 +505,9 @@ depois do ponto final para igualar a contagem (o QA acusa `marcas:enchimento`); 
 - Siglas de atributos: ATK = ATQ, DEF = DEF, HP = PV, CRIT = CRIT, DMG = Dano. Ranks como estão (S-Rank = Rank S, SSS-Rank = Rank SSS).
 - Números e variáveis como estão, na mesma ordem do EN (a memória reaproveita traduções que só mudam números).
 - Item que é só nome próprio, código ou onomatopeia: repita o EN (fica marcado como mantido em inglês).
+- Datas em português: "21 de março", "1º de abril", "10 de junho de 2160"; nunca "Março 21st".
+- Ordinais com º/ª, antes do substantivo e concordando com ele: "3º Batalhão", "1ª Companhia de Engenharia", "25º andar". Séculos e ruas usam o número: "século 22", "Rua 38".
+- Horas sem espaço depois dos dois-pontos ("7:30") e com "às" ("às 8:30"). Em contagem regressiva, "em 23:59:59" está certo.
 - Termos de interface já usados no jogo: apêndice A. Os do glossário (seção 2) têm prioridade.
 
 
@@ -520,6 +525,7 @@ Encontrados por amostragem nas traduções existentes:
 6. **Marcação alterada**: espaços inseridos dentro de `<size>`/`<color>`.
 7. **Gênero do Commandant** fixado no masculino ("mais tolo do que…").
 8. **Outros já corrigidos em massa** (atenção ao traduzir): "Corrupted" deixado em inglês (~600) ou como "Corruptos"; "criaturas heterossexuais"/"criaturas hétero-…" por Heterocriaturas; "Sinalizador Mental"/"Beacon Mind" por Farol Mental; "Polifágico" por Polífago; "Tide Vermelho"/"Marinho Vermelho" por Maré Vermelha; "Forsaken" em inglês; M.I.N.D. no masculino (~1.450, agora "a M.I.N.D."); espaços em símbolos ("> > > >", "< NOME >", "( 65% )", "SDC- 39"); texto repetido em loop ("vermelho vermelho vermelho", "bip, bip, bip…").
+   Também já corrigidos em massa: "Paper Crane" em inglês ou como "Garça de Papel" (Tsuru de Papel); "Pulao Crew" e "Kowloong Crew" em inglês ou como "equipe" (Tripulação da Pulao, Tripulação de Kowloong); "Core-Hetero"/"Núcleo Hetero" (Heteronúcleo); "berço de Deep Blue" (Berço do Azul Profundo); "Project Winter" (Projeto Inverno); grafia de Portugal ("Económica", "Ómega"); "Babylonia Constructo" (Constructo de Babylonia).
 9. **Rubricas omitidas**: há falas com as rubricas cortadas entre parênteses ("(Steps forward) Good night." → "Boa noite."). Não é erro grave, mas ao revisar à mão vale recolocá-las.
 10. **Linguagem neutra com "x" ou "e"** ("sozinhx", "amigues", "juntes", "elu"), vista nos tutoriais: nunca use, não existe no português oficial; o `importar` e a verificação do PR recusam. No plural misto, use o masculino ("vamos juntos"). Para o Comandante, reescreva sem marca de gênero ("sem mim", "por conta própria"); para outra personagem, use o gênero dela; no genérico, o masculino ("como se fôssemos amigos").
 
@@ -739,6 +745,8 @@ Decisões de estilo e de termos tomadas pelo usuário. Os termos aprovados ficam
 
 Termos de interface já usados no jogo, com o número de ocorrências quando o levantamento foi feito. Use as mesmas formas; os termos da seção 2 têm prioridade. "(manter)" = fica em inglês.
 
+Nomes que apareciam de várias formas e agora têm uma só: "Full-Realm Support" = Suporte de Domínio Total; "Camp Support" = Suporte do Acampamento; "Return Support" = Apoio ao Retorno; "Support Skill Component" = Componente de Habilidade de Apoio; "Pioneers of Peril" = Pioneiros do Perigo; "Breakers Resurfaced" = Quebradores Ressurgidos; "Twilight Matrix" = Matriz do Crepúsculo; "Mirrorflow Matrix" = Matriz do Fluxo Espelhado.
+
 | EN | PT | ocorrências |
 |---|---|---|
 | Complete | Concluir | 228 |
@@ -843,7 +851,7 @@ Termos de interface já usados no jogo, com o número de ocorrências quando o l
 | Dream of Stagnant Cycle | Sonho com Ciclo Estagnado | 11 |
 | Tidal Wishes | Desejos da Maré | 11 |
 | Pterygota Queen | Rainha Pterigota | 11 |
-| Corrupted Battlefront | Frente de batalha corrompida | 11 |
+| Corrupted Battlefront | Frente de Batalha Corrompida | 11 |
 | Tip | Dica | 11 |
 | Release Basic Attack | Liberar Ataque Básico | 11 |
 | Tap QTE | Toque em QTE | 11 |

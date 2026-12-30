@@ -1,7 +1,7 @@
 {
   "assets/temp/bytes/client/movie/movies/moviehg11301ba.tab.bytes": {
     "_nome": "Vera: Rozen I",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:20 p.m. F6 Military Warehouse, Command Central", "3: 20 P.m. Armazém Militar F6, Comando Central"]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["3:20 p.m. F6 Military Warehouse, Command Central", "3:20 p.m. Armazém Militar F6, Comando Central"]},
     "4": {"_quem": "??", "_tipo": "301", "Params[2]": ["Three packages of serum, injectors, bio-type filters...", "Três pacotes de soro, injetores, filtros de tipo bio..."]},
     "5": {"_quem": "", "_tipo": "301", "Params[2]": ["A worker is reading out a catalogue of supplies while adjusting his glasses.", "Um trabalhador está lendo um catálogo de suprimentos enquanto ajusta seus óculos."]},
     "6": {"_quem": "??", "_tipo": "301", "Params[2]": ["But hey, Gray Raven's commandant, right? Did something happen to the usual girl?", "Mas ei, Gray Raven é o comandante, certo? Aconteceu alguma coisa com a garota de sempre?"]},
@@ -123,7 +123,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg11303ba.tab.bytes": {
     "_nome": "Vera: Rozen III",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["6:34 p.m. Babylonia Central Archives", "6: 34 P.m. Babylonia Arquivos Centrais"]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["6:34 p.m. Babylonia Central Archives", "6:34 p.m. Babylonia Arquivos Centrais"]},
     "4": {"_quem": "", "_tipo": "301", "Params[2]": ["This should be the word...", "Essa deve ser a palavra..."]},
     "5": {"_quem": "", "_tipo": "301", "Params[2]": ["The courses you took at the military academy are finally paying off. You scour through the files for the medicinal sounding terms on that supplier's notebook.", "Os cursos que você fez na academia militar finalmente valeram a pena. Você procura nos arquivos os termos de som medicinal no caderno do fornecedor."]},
     "6": {"_quem": "", "_tipo": "301", "Params[2]": ["\"Haelios solution. A form of vital fluid additive...\"", "\"Solução Haelios. Uma forma de fluido vital aditivo...\""]},
@@ -166,7 +166,7 @@
   },
   "assets/temp/bytes/client/movie/movies/moviehg11304ba.tab.bytes": {
     "_nome": "Vera: Rozen IV",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["11:23 p.m. Outside of Babylonia Command Central", "11: 23 P.m. Fora de Babylonia Comando Central"]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["11:23 p.m. Outside of Babylonia Command Central", "11:23 p.m. Fora de Babylonia Comando Central"]},
     "5": {"_quem": "", "_tipo": "301", "Params[2]": ["You were just leaving the building after being done with work, when a sudden wave of dizziness strikes you—something forceful is clamping on your nape and dragging you toward the glow of a street lamp.", "Você estava saindo do prédio depois de terminar o trabalho, quando uma onda repentina de tontura te atinge, algo forte está apertando sua nuca e arrastando você para o brilho de uma lâmpada de rua."]},
     "7": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["You just never learn, don't you?", "Você nunca aprende, não é?"]},
     "8": {"_tipo": "302", "Params[1]": ["Vera?!", "Vera?!"]},

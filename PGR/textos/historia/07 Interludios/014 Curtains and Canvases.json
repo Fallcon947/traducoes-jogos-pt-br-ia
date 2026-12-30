@@ -1,7 +1,7 @@
 {
   "assets/temp/bytes/client/movie/movies/moviejz10901ba.tab.bytes": {
     "_nome": "Colors",
-    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["Babylonia - Center of Basic Public Education - 9:00 am", "Babylonia - Centro de Educação Pública Básica - 9: 00 am"]},
+    "3": {"_quem": "", "_tipo": "301", "Params[2]": ["Babylonia - Center of Basic Public Education - 9:00 am", "Babylonia - Centro de Educação Pública Básica - 9:00 am"]},
     "5": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Here, and there. And then...", "Aqui, e ali. E então..."]},
     "6": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Hmm, not bad. Just a bit more here...", "Nada mal. Só mais um pouco aqui..."]},
     "10": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Alright! Done!", "Tudo bem! Feito!"]},
@@ -315,7 +315,7 @@
   "assets/temp/bytes/client/movie/movies/moviejz10905ba.tab.bytes": {
     "_nome": "A Gift",
     "3": {"_quem": "", "_tipo": "301", "Params[2]": ["Babylonia, Civilian Area.", "Babylonia, Área Civil."]},
-    "4": {"_quem": "", "_tipo": "301", "Params[2]": ["UT. 19:15. The battle between the space station and Babylonia is about to commence.", "UT. 19: 15. A batalha entre a estação espacial e Babylonia está prestes a começar."]},
+    "4": {"_quem": "", "_tipo": "301", "Params[2]": ["UT. 19:15. The battle between the space station and Babylonia is about to commence.", "UT. 19:15. A batalha entre a estação espacial e Babylonia está prestes a começar."]},
     "5": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["Selena mentioned \"the real world.\"", "Selena menciona \"o mundo real\"."]},
     "6": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["\"Outside the peaceful and harmonious world we lived in, there was another cruel world full of conflict and war.\"", "\"Fora do mundo pacífico e harmonioso em que vivemos, havia outro mundo cruel cheio de conflitos e guerra.\""]},
     "7": {"_quem": "Ayla", "_tipo": "301", "Params[2]": ["What is it like? Will I be able to paint it out?", "Como é? Eu vou ser capaz de pintar para fora?"]},

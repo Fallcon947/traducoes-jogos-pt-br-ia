@@ -124,16 +124,16 @@
     "217": {"_quem": "", "_tipo": "301", "Params[2]": ["Her thoughts are still forming and the silver pen tip pauses. Selena furrows her brow when she notices a shift in the wind's direction.", "Seus pensamentos ainda estão se formando e a ponta da caneta de prata pausa. Selena sulcos sua testa quando ela percebe uma mudança na direção do vento."]},
     "219": {"_quem": "Selena", "_tipo": "301", "Params[2]": ["Time...", "Hora..."]},
     "221": {"_quem": "", "_tipo": "301", "Params[2]": ["She hears the sound of \"time\" and \"information\" blurring together and jarring notes being played...", "Ela ouve o som de \"tempo\" e \"informação\" embaçando e notas sendo tocadas..."]},
-    "224": {"_tipo": "107", "Params[0]": ["Babylonia Gray Raven Lounge", "Salão da Gray Raven, Babylonia"], "Params[1]": ["03:00 PM", "03: 00 PM"]},
+    "224": {"_tipo": "107", "Params[0]": ["Babylonia Gray Raven Lounge", "Salão da Gray Raven, Babylonia"], "Params[1]": ["03:00 PM", "03:00 PM"]},
     "225": {"_quem": "", "_tipo": "301", "Params[2]": ["Babylonia Gray Raven Lounge\\n03:00 PM", "Salão da Gray Raven, Babylonia\\n15h00"]},
     "227": {"_quem": "", "_tipo": "301", "Params[2]": ["Having finished their tasks, the Gray Raven Commandant is sound asleep.", "Tendo terminado suas tarefas, o Comandante da Gray Raven está dormindo profundamente."]},
     "228": {"_quem": "", "_tipo": "301", "Params[2]": ["No one notices as the iris placed on the desk turns transparent before dissolving into specks of light and fading away.", "Ninguém percebe que a íris colocada na mesa fica transparente antes de dissolver em pedaços de luz e desaparecer."]},
     "229": {"_quem": "", "_tipo": "301", "Params[2]": ["And the entire world is also about to be nurtured and reborn in this darkness, reborn anew.", "E o mundo inteiro também está prestes a ser nutrido e renascer nesta escuridão, renascer de novo."]},
-    "234": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>08:30 PM</size></color>", "<color=#ffffffff><size=45>08: 30 PM</size></color>"]},
+    "234": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>08:30 PM</size></color>", "<color=#ffffffff><size=45>08:30 PM</size></color>"]},
     "235": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>Line Spacing: 0</size></color>", "<color=#ffffffff><size=45>Espaçamento entre linhas: 0</size></color>"]},
     "236": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>Days since the completion of \"The New Earth Codex\": ▁▅▃▃▅</size></color>", "<color=#ffffffff><size=45>Dias desde a conclusão do \"Códice da Nova Terra\": ▁▅▃▃▅</size></color>"]},
-    "237": {"_quem": "", "_tipo": "301", "Params[2]": ["08:30 PM\\nLine Spacing: 0\\nDays since the completion of \"The New Earth Codex\": ▁▅▃▃▅", "08: 30 PM \\n Espaçamento entre linhas: 0 \\n Dias desde a conclusão do \"Códice da Nova Terra\": ▁▅▃▃▅"]},
+    "237": {"_quem": "", "_tipo": "301", "Params[2]": ["08:30 PM\\nLine Spacing: 0\\nDays since the completion of \"The New Earth Codex\": ▁▅▃▃▅", "08:30 PM \\n Espaçamento entre linhas: 0 \\n Dias desde a conclusão do \"Códice da Nova Terra\": ▁▅▃▃▅"]},
     "239": {"_tipo": "109", "Params[1]": ["<color=#ffffffff><size=45>Line Spacing: 1</size></color>", "<color=#ffffffff><size=45>Espaçamento entre linhas: 1</size></color>"]},
-    "240": {"_quem": "", "_tipo": "301", "Params[2]": ["08:30 PM\\nLine Spacing: 1\\nDays since the completion of \"The New Earth Codex\": ▁▅▃▃▅", "08: 30 PM \\n Espaçamento entre linhas: 1 \\n Dias desde a conclusão do \"Códice da Nova Terra\": ▁▅▃▃▅"]}
+    "240": {"_quem": "", "_tipo": "301", "Params[2]": ["08:30 PM\\nLine Spacing: 1\\nDays since the completion of \"The New Earth Codex\": ▁▅▃▃▅", "08:30 PM \\n Espaçamento entre linhas: 1 \\n Dias desde a conclusão do \"Códice da Nova Terra\": ▁▅▃▃▅"]}
   }
 }

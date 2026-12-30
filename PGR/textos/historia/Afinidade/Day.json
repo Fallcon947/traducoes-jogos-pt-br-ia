@@ -66,7 +66,7 @@
     "145": {"_tipo": "302", "Params[1]": ["There should be a way to restore it, right?", "Deve haver um jeito de restaurá-lo, certo?"], "Params[3]": ["The WGAA has excellent restoration capabilities nowadays.", "O WGAA tem excelentes capacidades de restauração hoje em dia."]},
     "146": {"_quem": "Helentine", "_tipo": "301", "Params[2]": ["Some of our family's guests are experts in that field as well. We can ask them when they arrive.", "Alguns dos convidados da nossa família são especialistas nessa área também. Podemos perguntar quando eles chegarem."]},
     "148": {"_quem": "", "_tipo": "301", "Params[2]": ["Beep beep beep beep—beep beep beep beep—", "Bip bip bip bip—bip bip bip bip—"]},
-    "151": {"_quem": "Helentine", "_tipo": "301", "Params[2]": ["It's already 6:20 in the evening. I should head to bed now.", "Já são 6: 20 à noite. Eu deveria ir para a cama agora."]},
+    "151": {"_quem": "Helentine", "_tipo": "301", "Params[2]": ["It's already 6:20 in the evening. I should head to bed now.", "Já são 6:20 à noite. Eu deveria ir para a cama agora."]},
     "152": {"_tipo": "302", "Params[1]": ["This early? Why not grab some dinner first?", "Tão cedo? Por que não jantamos primeiro?"]},
     "153": {"_quem": "Helentine", "_tipo": "301", "Params[2]": ["It's for my treatment.", "É para o meu tratamento."]},
     "155": {"_quem": "Helentine", "_tipo": "301", "Params[2]": ["If you don't mind, would you walk me back to my room, Commandant?", "Se não se importa, me acompanharia até o meu quarto, Comandante?"]},
