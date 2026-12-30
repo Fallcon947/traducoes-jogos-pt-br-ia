@@ -44,23 +44,6 @@
     "4271920651403149713": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
     "8891724724446908228": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]}
   },
-  "prefab:document/matrix/e733cb7bea71375a.uab": {
-    "_nome": "assets/product/ui/componentprefab/uiregression/panelregression4boost.prefab",
-    "-8273379687572321092": {"m_Text": ["Completed", "Concluído"]},
-    "-7992952385237526930": {"m_Text": ["Completed", "Concluído"]},
-    "-7547621524641633596": {"m_Text": ["Completed", "Concluído"]},
-    "-3451025251394936810": {"m_Text": ["Recommended Lineup", "Formação recomendada"]},
-    "-1590043241458622288": {"m_Text": ["Guides", "Guias"]},
-    "-1407513570145854184": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
-    "-1402686451667619752": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
-    "47554088482596637": {"m_Text": ["Upgrade Boost", "Impulso de aprimoramento"]},
-    "138557734762876199": {"m_Text": ["Recommended Lineup", "Formação recomendada"]},
-    "1539829798837448156": {"m_Text": ["Surveys & Guides", "Pesquisas e guias"]},
-    "7383918099929873799": {"m_Text": ["Return Survey-1", "Pesquisa de Retorno-1"]},
-    "7889197995839008838": {"m_Text": ["Guides", "Guias"]},
-    "8563200777299056246": {"m_Text": ["Ended", "Encerrado"]},
-    "8591997494141038492": {"m_Text": ["Return Survey-2", "Pesquisa de Retorno-2"]}
-  },
   "prefab:resource/matrix/2aba97d1818c8002.uab": {
     "_nome": "assets/product/ui/componentprefab/uiregression/panelregressionshop.prefab",
     "-7014684146796368508": {"m_Text": ["20% Off", "20% de desconto"]},

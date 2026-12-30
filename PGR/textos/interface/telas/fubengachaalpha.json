@@ -1,9 +1,4 @@
 {
-  "prefab:document/matrix/4d8e308f4da7c0d4.uab": {
-    "_nome": "assets/product/ui/componentprefab/fubengachaalpha/fubengachaalphaline.prefab",
-    "-6932569898488996470": {"m_Text": ["Remaining Time   ", "Tempo restante   "]},
-    "5991206135945750390": {"m_Text": ["12 Days", "12 dias"]}
-  },
   "prefab:resource/matrix/2ce59282b90ebe36.uab": {
     "_nome": "assets/product/ui/componentprefab/fubengachaalpha/gridgachaalphafight.prefab",
     "-8207471339565608801": {"m_Text": ["Remaining Time: ", "Tempo restante: "]},

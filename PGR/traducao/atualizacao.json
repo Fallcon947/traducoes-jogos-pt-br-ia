@@ -1,8 +1,42 @@
 {
- "assets/temp/bytes/share/headportrait/headportrait.tab.bytes": {
-  "textos novos": 1
+ "prefab:resource/matrix/5d3345aa8f56bad7.uab": {
+  "linhas removidas": 3
  },
- "assets/temp/bytes/share/condition/condition.tab.bytes": {
-  "textos novos": 1
- }
+ "prefab:resource/matrix/97d3f59bdbd89a6e.uab": {
+  "linhas removidas": 29
+ },
+ "_prefabs_realocados": [
+  [
+   "document/matrix/031afe2da3c3da6e.uab",
+   "resource/matrix/031afe2da3c3da6e.uab"
+  ],
+  [
+   "document/matrix/26016024de050113.uab",
+   "resource/matrix/26016024de050113.uab"
+  ],
+  [
+   "document/matrix/5d3345aa8f56bad7.uab",
+   "resource/matrix/5d3345aa8f56bad7.uab"
+  ],
+  [
+   "document/matrix/94eab88f7d8a4ee3.uab",
+   "resource/matrix/94eab88f7d8a4ee3.uab"
+  ],
+  [
+   "document/matrix/97d3f59bdbd89a6e.uab",
+   "resource/matrix/97d3f59bdbd89a6e.uab"
+  ],
+  [
+   "document/matrix/9db9a24baa3265e5.uab",
+   "resource/matrix/9db9a24baa3265e5.uab"
+  ],
+  [
+   "document/matrix/ab473a9929bc5d20.uab",
+   "resource/matrix/ab473a9929bc5d20.uab"
+  ],
+  [
+   "document/matrix/e733cb7bea71375a.uab",
+   "resource/matrix/e733cb7bea71375a.uab"
+  ]
+ ]
 }

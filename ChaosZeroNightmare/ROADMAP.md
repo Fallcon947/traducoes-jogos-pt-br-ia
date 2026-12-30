@@ -64,7 +64,7 @@ O jogo atualiza pelo launcher da STOVE e troca o `manifest.ssra`. Quando o launc
    baterem. Se parar, investigar antes de forçar (ver `AGENTS.md`). **[pouco]**
 5. Publicar (etapa 3).
 
-Última vez: build 234 (29/12/2026), já traduzido em `textos/`.
+Última vez: build 234 (30/12/2026, sem textos novos; v1.0).
 
 ## 2. QA contínuo — [mínimo] por lote
 
@@ -84,7 +84,7 @@ O jogo atualiza pelo launcher da STOVE e troca o `manifest.ssra`. Quando o launc
 - `python ../launcher/release.py pacote czn` e `publicar czn`; commitar `catalogo.json` e `catalogo.sig`.
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: v0.10 (18/12/2026, build 210). A próxima será a primeira com 100% dos textos, para o build 234.
+Última vez: v1.0 (30/12/2026, build 234), a primeira com 100% dos textos.
 
 ---
 

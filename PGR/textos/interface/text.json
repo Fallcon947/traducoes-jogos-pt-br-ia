@@ -2422,7 +2422,7 @@
     "FingerGuessingEyeOpenTipsContent": {"Text": ["Enable Insightful Prediction?", "Ativar previsão esclarecedora?"]},
     "FingerGuessingTurnStr": {"Text": ["Round: {0}/{1}", "Rodada: {0}/{1}"]},
     "FingerGuessingOpenEyeTips": {"Text": ["Challenge failed. Consider enabling Insightful Prediction before challenging again.", "Desafio falhou. Considere ativar o Insightful Prediction antes de desafiar novamente."]},
-    "PartnerUnequipped": {"Text": ["No CUB equipped", "Não CUB equipado"]},
+    "PartnerUnequipped": {"Text": ["No CUB equipped", "Nenhum CUB equipado"]},
     "PartnerSeatNotLock": {"Text": ["The skill slot is locked", "O slot de habilidade está bloqueado"]},
     "PartnerSkillUnequipped": {"Text": ["No skill equipped", "Nenhuma habilidade equipada"]},
     "PartnerMainSkill": {"Text": ["Active Skill", "Habilidade Ativa"]},
@@ -6216,7 +6216,8 @@
     "RelinkTrainningNoSkillCooldown": {"Text": ["No Skill Cooldown", "Sem Recarga de Habilidade"]},
     "RelinkTrainningLockHP": {"Text": ["Infinite HP", "PV Infinito"]},
     "RelinkTrainningInvincible": {"Text": ["Invincible", "Invencível"]},
-    "MainLineBackpackGiftTips": {"Text": ["Consumable items are provided due to high difficulty. Only available in current stage.", "Itens consumíveis são fornecidos por causa da dificuldade alta. Disponíveis só na fase atual."]}
+    "MainLineBackpackGiftTips": {"Text": ["Consumable items are provided due to high difficulty. Only available in current stage.", "Itens consumíveis são fornecidos por causa da dificuldade alta. Disponíveis só na fase atual."]},
+    "TeamPrefabDuplicatePartner": {"Text": ["Multiple characters have the same CUB equipped. Adjust your setup before deploying.", "Vários personagens estão com o mesmo CUB equipado. Ajuste sua configuração antes de implantar."]}
   },
   "assets/temp/bytes/share/text/codetext.tab.bytes": {
     "0": {"Text": ["Success", "Sucesso"]},

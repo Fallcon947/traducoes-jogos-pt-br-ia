@@ -18,13 +18,13 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-29 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-30 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**100,0% traduzido**: 905.508 de 905.508 textos (0 pendentes). Arquivos: 1310 de 1310 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
+**100,0% traduzido**: 904.791 de 904.791 textos (0 pendentes). Arquivos: 1310 de 1310 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
-| arquivo | 100,0% | 13.643 / 13.643 | 0 | 1 / 0 / 0 | 0 |
+| arquivo | 100,0% | 13.657 / 13.657 | 0 | 1 / 0 / 0 | 0 |
 | combate | 100,0% | 26.835 / 26.835 | 0 | 1 / 0 / 0 | 0 |
 | historia/01 Historia principal | 100,0% | 155.099 / 155.099 | 0 | 46 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
@@ -46,11 +46,11 @@ Atualizado em 2026-12-29 por `python extrator/lotes.py estado`. O que falta, arq
 | historia/Outras | 100,0% | 4.072 / 4.072 | 0 | 16 / 0 / 0 | 0 |
 | historia/Sem capitulo | 100,0% | 5.594 / 5.594 | 0 | 8 / 0 / 0 | 0 |
 | historia/resumos.json | 100,0% | 6.549 / 6.549 | 0 | 1 / 0 / 0 | 0 |
-| interface | 100,0% | 14.680 / 14.680 | 0 | 7 / 0 / 0 | 0 |
-| interface/telas | 100,0% | 46.584 / 46.584 | 0 | 803 / 0 / 0 | 0 |
+| interface | 100,0% | 14.681 / 14.681 | 0 | 7 / 0 / 0 | 0 |
+| interface/telas | 100,0% | 45.842 / 45.842 | 0 | 803 / 0 / 0 | 0 |
 | itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
-| missoes | 100,0% | 103.120 / 103.120 | 0 | 8 / 0 / 0 | 0 |
-| modos | 100,0% | 88.894 / 88.894 | 0 | 76 / 0 / 0 | 0 |
+| missoes | 100,0% | 103.121 / 103.121 | 0 | 8 / 0 / 0 | 0 |
+| modos | 100,0% | 88.903 / 88.903 | 0 | 76 / 0 / 0 | 0 |
 | personagens | 100,0% | 95.552 / 95.552 | 0 | 10 / 0 / 0 | 0 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
 | videos | 100,0% | 351 / 351 | 0 | 2 / 0 / 0 | 0 |
@@ -83,7 +83,7 @@ O PGR recebe atualizações de recursos sem mudar a versão e, às vezes, versõ
 3. Traduzir o que ficou pendente (`lotes.py resumo`). Costuma ser **[pouco]**; um evento grande novo pode chegar a **[médio]**.
 4. Publicar (etapa 3).
 
-Última vez: patch de recursos de 20/12/2026 (v1.9.2).
+Última vez: patch de recursos de 30/12/2026 (v2.0).
 
 ## 2. QA contínuo — [mínimo] por etapa
 
@@ -106,7 +106,7 @@ O QA dos PT novos ou alterados também roda na verificação automática de cada
 - `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: v1.9.2 (20/12/2026, jogo 7.0.0), com 88,6% dos textos. A próxima será a primeira com 100%.
+Última vez: v2.0 (30/12/2026, jogo 7.0.0), a primeira com 100% dos textos.
 
 ---
 
@@ -178,7 +178,7 @@ Arquivos em `textos/historia/01 Historia principal/` e `textos/historia/02 Histo
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-29; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-30; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
 

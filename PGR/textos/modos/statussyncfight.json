@@ -4530,7 +4530,10 @@
     "10010410": {"Name": ["Liv's Flower", "Flor de Liv"]},
     "10010411": {"Name": ["Lucia's Grass", "Grama de Lucia"]},
     "507": {"Name": ["Corridor", "Corredor"]},
-    "10010417": {"Name": ["Apple", "Maçã"]}
+    "10010417": {"Name": ["Apple", "Maçã"]},
+    "307": {"Name": ["Hide and Seek Item Crate", "Caixa de Itens do Esconde-Esconde"]},
+    "315": {"Name": ["Military Security Area Small Crate", "Caixa Pequena da Área de Segurança Militar"]},
+    "316": {"Name": ["Military Security Area Medium Crate", "Caixa Média da Área de Segurança Militar"]}
   },
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_lxystorylevel01/npctext/npctext_4011.tab.bytes": {
     "1": {"Name": ["Female X Standby Action 02", "Feminino X, Ação de Espera 02"]}
@@ -8399,7 +8402,12 @@
     "1": {"Name": ["Commandant's Lounge", "Lounge de Comandante"]}
   },
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/dlcsystem_hideandseek04/sceneobjecttext/sceneobjecttexts_1.tab.bytes": {
-    "31": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]}
+    "31": {"Name": ["Common Aerial Object", "Objeto aéreo comum"]},
+    "1": {"Name": ["Hide and Seek Item Crate", "Caixa de Itens do Esconde-Esconde"]},
+    "2": {"Name": ["Hide and Seek Item Crate", "Caixa de Itens do Esconde-Esconde"]},
+    "3": {"Name": ["Hide and Seek Item Crate", "Caixa de Itens do Esconde-Esconde"]},
+    "4": {"Name": ["Hide and Seek Item Crate", "Caixa de Itens do Esconde-Esconde"]},
+    "5": {"Name": ["Hide and Seek Item Crate", "Caixa de Itens do Esconde-Esconde"]}
   },
   "assets/temp/bytes/client/statussyncfight/dramasystem/dramaskipdialog.tab.bytes": {
     "Drama_1001_001": {"Content": ["Fragmented visions flash through your mind. A message from Lucia comes through—and that's when it hits you that the two of you have made plans to watch the Froggie movie together today.", "Visões fragmentadas passam pela sua mente. Chega uma mensagem da Lucia, e é aí que você lembra que combinaram de assistir juntos ao filme do Froggie hoje."]},
@@ -11296,7 +11304,8 @@
     "101455": {"Name": ["\"Sea Fairy\" (Basic)", "\"Fada do Mar\" (Básico)"]},
     "101456": {"Name": ["Surge Mimicry (Basic)", "Mimetismo de surto (Básico)"]},
     "101467": {"Name": ["Mr. White", "Sr. White"]},
-    "101477": {"Name": ["Mr. White", "Sr. White"]}
+    "101477": {"Name": ["Mr. White", "Sr. White"]},
+    "101428": {"Name": ["Performing Chaos", "Chaos em Apresentação"]}
   },
   "assets/temp/bytes/share/statussyncfight/level/sceneconfig/skygarden_scene001/sceneobjecttext/sceneobjecttexts_1001.tab.bytes": {
     "1": {"Name": ["Universal Empty Item With Clicks", "Item Vazio Universal com Cliques"], "InteractOptionTexts[0]": ["[Advance to Babylonia]", "[Avançar para Babylonia]"]}
