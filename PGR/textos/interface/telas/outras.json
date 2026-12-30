@@ -1312,7 +1312,7 @@
   },
   "prefab:document/matrix/774783a979c7c4cc.uab": {
     "-8297311498201331999": {"m_Text": ["New", "Novo"]},
-    "-6943161012180499846": {"m_Text": ["Use to restore 100 HP to the current character.", "Use para restaurar 100 de HP do personagem atual."]},
+    "-6943161012180499846": {"m_Text": ["Use to restore 100 HP to the current character.", "Use para restaurar 100 de PV do personagem atual."]},
     "-5652919391813238182": {"m_Text": ["Equipped", "Equipado"]},
     "-5099618023096783324": {"m_Text": ["Swap", "Trocar"]},
     "-3326635298716491634": {"m_Text": ["Swap", "Trocar"]},

@@ -47,12 +47,12 @@
     "70035": {"Name": ["All-Encompassing Realm", "Domínio Absoluto"]}
   },
   "assets/temp/bytes/client/commander/commandermoduledisplay.tab.bytes": {
-    "1": {"Name": ["Blade DMG multiplier", "Multiplicador de DANO da lâmina"]},
+    "1": {"Name": ["Blade DMG multiplier", "Multiplicador de Dano da lâmina"]},
     "2": {"Name": ["Basic Attack Assault Value recovery", "Recuperação de Valor de Assalto por Ataque Básico"]},
     "3": {"Name": ["ATK / Break Power boost", "Aumento de ATQ / Poder de Quebra"]},
-    "4": {"Name": ["Firearm DMG multiplier", "Multiplicador de DANO da arma de fogo"]},
+    "4": {"Name": ["Firearm DMG multiplier", "Multiplicador de Dano da arma de fogo"]},
     "5": {"Name": ["Reload Speed", "Velocidade de Recarga"]},
-    "6": {"Name": ["HP multiplier boost", "Aumento do multiplicador de HP"]},
+    "6": {"Name": ["HP multiplier boost", "Aumento do multiplicador de PV"]},
     "7": {"Name": ["Dodge Gauge Limit increase", "Aumento do limite da Barra de Esquiva"]},
     "8": {"Name": ["Beacon Value multiplied", "Valor do Farol multiplicado"]}
   }
