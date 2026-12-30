@@ -16,6 +16,8 @@ Cenas no formato novo (client/movie/drama) trocam a lista de textos (textos.grav
 Bundles que o jogo confere por CRC (matrixmanifest, desde a 7.0.0) travam o jogo se remontados com o CRC antigo:
 o pacote leva também o matrixmanifest com o CRC deles zerado (0 = não confere; zerar_crcs).
 As legendas gravadas nos vídeos (textos/videos/) viram TSV em PGR-PTBR/Legendas/ (legendas_dos_videos).
+Um bundle de document/ igual ao de resource/ vai nas duas pastas, com o de resource/ como referência: nem toda
+instalação tem a cópia de document/ (copias_de_fabrica).
 Bundles cujo original no disco não tem o SHA-1 do índice do jogo (cópias antigas) ficam de fora.
 Só os bundles cujo original ou textos mudaram são remontados (traducao/montagem.json guarda a impressão).
 Só lê a pasta do jogo; nunca grava nela.
@@ -174,6 +176,30 @@ def sha1_do_indice(jogo):
         for n, e in msgpack.unpackb(b, raw=True, strict_map_key=False)[0].items():
             r[pasta + '/' + n.decode()] = e[1].decode()
     return r
+
+
+def copias_de_fabrica(jogo, bases, nossos):
+    """{rel em document/: rel em resource/} dos bundles de document/ cujo original é igual ao de resource/
+    (bases = {rel: SHA-256 do original}). O jogo só precisa de uma das duas, e outra instalação pode não ter a de
+    document/: o pacote traduz as duas e usa a de resource/, que toda instalação tem, como referência."""
+    r = {}
+    for rel, base in bases.items():
+        res = rel.replace('document/', 'resource/', 1)
+        if res == rel or res in bases or not os.path.exists(os.path.join(jogo, PREF + res)):
+            continue
+        if sha(original(jogo, PREF + res, nossos)) == base:
+            r[rel] = res
+    return r
+
+
+def anotar_anteriores(prev, antigos, files):
+    """Acrescenta a prev (previous_files) as traduções do manifest antigo que mudaram ou saíram do pacote: sem o
+    hash delas, o launcher não reconhece o arquivo numa instalação que venha daquela versão."""
+    vistos = {(p['path'], p['patched_sha256']) for p in prev}; novos = {f['path']: f['patched_sha256'] for f in files}
+    for path, a in antigos.items():
+        par = (path, a['patched_sha256'])
+        if novos.get(path) != par[1] and par not in vistos:
+            prev.append({'path': path, 'patched_sha256': par[1]}); vistos.add(par)
 
 
 def por_bundle():
@@ -420,10 +446,13 @@ def main():
     print('montados:', len(novos) - iguais, '| sem mudança:', iguais, '| contagem:', dict(total))
 
     # manifest novo
-    files = []
+    files = []; fabrica = copias_de_fabrica(jogo, {rel: v[0] for rel, v in novos.items()}, nossos)
     for rel, (ho, imp, (hn, tam)) in sorted(novos.items()):
-        files.append(dict(path=PREF + rel, source=PREF + rel, baseline_sha256=ho, original_sha256=ho,
-                          patched_sha256=hn, blob=f'objects/{hn}.uab', size=tam))
+        for path in [rel] + ([fabrica[rel]] if rel in fabrica else []):
+            files.append(dict(path=PREF + path, source=PREF + fabrica.get(rel, rel), baseline_sha256=ho,
+                              original_sha256=ho, patched_sha256=hn, blob=f'objects/{hn}.uab', size=tam))
+    if fabrica:
+        print('iguais em document/ e resource/ (vão nas duas):', len(fabrica))
     # bundles conferidos por CRC que traduzimos: o matrixmanifest vai com o CRC deles zerado (0 = não confere)
     zerar = {os.path.basename(rel) for rel in novos if os.path.basename(rel) in crcs}
     if zerar:
@@ -453,12 +482,7 @@ def main():
         files.append(dict(path=path, source=path, baseline_sha256=ho, original_sha256=ho, patched_sha256=h,
                           blob=f'objects/{h}' + os.path.splitext(path)[1], size=len(dados)))
         blobs_extra[files[-1]['blob']] = dados
-    prev = man.setdefault('previous_files', [])
-    vistos = {(p['path'], p['patched_sha256']) for p in prev}
-    for f in files:
-        a = antigos.get(f['path'])
-        if a and a['patched_sha256'] != f['patched_sha256'] and (a['path'], a['patched_sha256']) not in vistos:
-            prev.append({'path': a['path'], 'patched_sha256': a['patched_sha256']}); vistos.add((a['path'], a['patched_sha256']))
+    anotar_anteriores(man.setdefault('previous_files', []), antigos, files)
     sumiram = sorted(set(antigos) - {f['path'] for f in files})
     if sumiram:
         print('saem do pacote (sem tradução):', len(sumiram), sumiram[:5])

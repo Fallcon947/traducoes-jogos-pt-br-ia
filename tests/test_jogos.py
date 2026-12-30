@@ -98,6 +98,35 @@ class MemoriaPGR(unittest.TestCase):
         self.assertFalse(M.manter_original('【kuroname】 refuses to leave'))
 
 
+class PacotePGR(unittest.TestCase):
+    def setUp(self):
+        self.A = _modulo('PGR', 'aplicar')
+
+    def test_copias_de_fabrica(self):
+        """Só o bundle de document/ igual ao de resource/ usa a cópia de fábrica; diferente ou sem ela, não."""
+        import tempfile
+        A = self.A
+        with tempfile.TemporaryDirectory() as jogo:
+            def por(rel, dados):
+                p = os.path.join(jogo, A.PREF + rel); os.makedirs(os.path.dirname(p), exist_ok=True)
+                with open(p, 'wb') as f:
+                    f.write(dados)
+                return A.sha(dados)
+            bases = {'document/matrix/' + n: por('document/matrix/' + n, d) for n, d in
+                     (('igual.uab', b'a'), ('outro.uab', b'b'), ('so_doc.uab', b'c'))}
+            por('resource/matrix/igual.uab', b'a'); por('resource/matrix/outro.uab', b'antigo')
+            bases['resource/matrix/fab.uab'] = por('resource/matrix/fab.uab', b'd')
+            self.assertEqual(A.copias_de_fabrica(jogo, bases, set()),
+                             {'document/matrix/igual.uab': 'resource/matrix/igual.uab'})
+
+    def test_anteriores_guarda_o_que_mudou_e_o_que_saiu(self):
+        prev = [{'path': 'x', 'patched_sha256': '0'}]
+        antigos = {p: {'path': p, 'patched_sha256': h} for p, h in (('x', '0'), ('igual', '1'), ('mudou', '2'), ('saiu', '3'))}
+        files = [{'path': 'igual', 'patched_sha256': '1'}, {'path': 'mudou', 'patched_sha256': '9'}]
+        self.A.anotar_anteriores(prev, antigos, files)
+        self.assertEqual([(p['path'], p['patched_sha256']) for p in prev], [('x', '0'), ('mudou', '2'), ('saiu', '3')])
+
+
 class FormatoTextosCZN(unittest.TestCase):
     def test_uma_linha_por_texto(self):
         T = _modulo('ChaosZeroNightmare', 'textos')
