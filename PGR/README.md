@@ -22,7 +22,7 @@ Todos os textos do jogo:
 
 ## Como instalar
 
-Feche o PGR e abra **TraducoesPTBR.exe** (o launcher, baixado da página de [releases](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases), no release com a tag `v<versão>`). Escolha **Punishing: Gray Raven** na lista de jogos, confira a pasta de PGR.exe e clique em **Aplicar tradução**. Na primeira vez, o launcher baixa o pacote (cerca de 600 MB) do GitHub e confere a integridade dele. O launcher guarda um backup dos arquivos originais; preserve-o para poder usar **Restaurar original**. Quem já tem uma versão anterior instalada pode aplicar por cima.
+Feche o PGR e abra **TraducoesPTBR.exe** (o launcher, baixado da página de [releases](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases), no release com a tag `v<versão>`). Escolha **Punishing: Gray Raven** na lista de jogos, confira a pasta de PGR.exe e clique em **Aplicar tradução**. Na primeira vez, o launcher baixa o pacote (cerca de 660 MB) do GitHub e confere a integridade dele. O launcher guarda um backup dos arquivos originais; preserve-o para poder usar **Restaurar original**. Quem já tem uma versão anterior instalada pode aplicar por cima.
 
 Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inicial avisa em amarelo, e aplicar mostra "Índice de recursos diferente". Nesse caso, espere a versão da tradução adaptada à atualização.
 

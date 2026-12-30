@@ -168,9 +168,9 @@ Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/Streami
 - Não crie backups no projeto (nem do manifest, nem do exe): use o git para voltar atrás.
 - Mudar a versão de consulta ao GitHub (`Atualizacoes.VersaoAtual`) só em releases oficiais.
 
-## Estado atual (jogo 7.0.0; publicada a v2.0)
+## Estado atual (jogo 7.0.0; publicada a v2.1)
 
-- `textos/`: todos os 904.791 textos estão traduzidos (v2.0), inclusive as 45 cenas do formato novo e as legendas que o jogo já traz nos vídeos. O progresso por área está no `ROADMAP.md` (`lotes.py estado`).
+- `textos/`: todos os 919.631 textos estão traduzidos (v2.1), inclusive as 45 cenas do formato novo e as legendas que o jogo já traz nos vídeos. O progresso por área está no `ROADMAP.md` (`lotes.py estado`).
 - Revisão por contexto **em andamento** (`ROADMAP.md`, etapa 4): história principal, capítulos 00 a 34, e as histórias ocultas 01 a 16 revisadas e importadas (cada oculta se revisa junto com o capítulo principal de mesmo nome; as ocultas tinham muito mais erros que a varredura apontava: frases traduzidas palavra por palavra, verbos no plural para uma pessoa, rótulos fora do padrão); os resumos dos capítulos ficam em `contexto/resumos/` e devem ser lidos antes de revisar os seguintes. `varredura.py` ainda sinaliza cerca de 3 mil falas nos outros capítulos. Há 3.275 correções feitas por agentes em `contexto/por_linha_parcial/` (a–f), ainda não revisadas; depois de revisar, importe com `lotes.py importar-por-linha`.
 - QA geral de 29/12/2026: horas, datas, ordinais, grafia, concordância e termos corrigidos em 1.005 textos. O que sobrou está no `ROADMAP.md`, etapa 2.
 - **Vídeos sem legenda em PT:** 388 dos 485 da `VideoConfig`. O jogo não traz o texto dessas falas: é preciso transcrever o áudio com os tempos (veja "Vídeos e legendas"). A maioria não deve ter fala; pelos títulos, sem assistir aos vídeos, estes são os candidatos a conferir primeiro:
