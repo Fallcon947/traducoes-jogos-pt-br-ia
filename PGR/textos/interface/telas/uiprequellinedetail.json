@@ -1,7 +1,7 @@
 {
   "prefab:resource/matrix/087b896745f7a2f4.uab": {
     "_nome": "assets/product/ui/prefab/uiprequellinedetail.prefab",
-    "-8714323756024217763": {"m_Text": ["Drops", "Gotas"]},
+    "-8714323756024217763": {"m_Text": ["Drops", "Itens obtidos"]},
     "-7742402209401369001": {"m_Text": ["Unlimited", "Ilimitado"]},
     "-5481223562722257256": {"m_Text": ["Battle Preparations", "Preparativos"]},
     "-5239812301481445852": {"m_Text": ["Battle Preparations", "Preparativos"]},
