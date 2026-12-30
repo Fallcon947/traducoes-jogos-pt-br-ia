@@ -1617,7 +1617,7 @@
     "716": {"CharacterStoryDesc": ["The Age of Eternal Night has begun. Nothing can halt the Demon Lord's advance now.", "A Era da Noite Eterna começou. Nada pode deter o avanço da Lorde Demônio agora."]},
     "718": {"CharacterStoryDesc": ["Eternal darkness has devoured the entire borderland, but... there's still a chance to turn everything around.", "A escuridão eterna devorou toda a fronteira, mas... ainda há uma chance de virar o jogo."]},
     "720": {"CharacterStoryDesc": ["The turning point has come. It's time to follow through on your decision.", "O ponto de virada chegou. É hora de levar sua decisão até o fim."]},
-    "712": {"ChooseLabels[0]": ["I will.", null], "ChooseLabels[1]": ["I won't.", null]}
+    "712": {"ChooseLabels[0]": ["I will.", "Eu irei."], "ChooseLabels[1]": ["I won't.", "Não vou."]}
   },
   "assets/temp/bytes/client/theatre5/theatre5attrshow.tab.bytes": {
     "2": {"AttrName": ["Attack", "Ataque"]},

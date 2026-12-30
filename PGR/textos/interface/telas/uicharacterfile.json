@@ -918,11 +918,11 @@
     "5187536062201031332": {"m_Text": ["Cleared", "Concluído"]},
     "7893290705255745322": {"m_Text": ["Character/Tutorial Stage", "Personagem/Fase de tutorial"]},
     "8666511894927913991": {"m_Text": ["Character Challenge", "Desafio de personagem"]},
-    "-246304310581670134": {"m_Text": ["Cleared", null]},
-    "4670309480428698861": {"m_Text": ["Core Skill", null]},
-    "4687079540883487577": {"m_Text": ["Cleared", null]},
-    "6113168527298871606": {"m_Text": ["Core Skill", null]},
-    "8900492761714776051": {"m_Text": ["Core Skill", null]},
-    "9198132116547026651": {"m_Text": ["Character Challenge", null]}
+    "-246304310581670134": {"m_Text": ["Cleared", "Concluído"]},
+    "4670309480428698861": {"m_Text": ["Core Skill", "Habilidade Básica"]},
+    "4687079540883487577": {"m_Text": ["Cleared", "Concluído"]},
+    "6113168527298871606": {"m_Text": ["Core Skill", "Habilidade Básica"]},
+    "8900492761714776051": {"m_Text": ["Core Skill", "Habilidade Básica"]},
+    "9198132116547026651": {"m_Text": ["Character Challenge", "Desafio de personagem"]}
   }
 }

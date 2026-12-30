@@ -72,9 +72,9 @@
     "3046537848103433055": {"m_Text": ["Select", "Selecionar"]},
     "3955429972210933506": {"m_Text": ["Current", "Atual"]},
     "5561920331648700284": {"m_Text": ["Tap any character cover to replace", "Toque em qualquer capa de personagem para substituir"]},
-    "5668944197945096096": {"_antes": {"m_Text": ["Frame Name Placeholder", "Marcador do nome do frame"]}, "m_Text": ["占位文本角色名称", null]},
+    "5668944197945096096": {"_antes": {"m_Text": ["Frame Name Placeholder", "Marcador do nome do frame"]}, "m_Text": ["占位文本角色名称", "占位文本角色名称"]},
     "5904971584284922717": {"m_Text": ["Faction Name Placeholder", "Nome provisório da facção"]},
     "7824384501726811148": {"m_Text": ["Clear Progress:", "Progresso de conclusão:"]},
-    "5105814180811230800": {"m_Text": ["Character", null]}
+    "5105814180811230800": {"m_Text": ["Character", "Personagem"]}
   }
 }

@@ -102,9 +102,9 @@
     "1297878789309908695": {"m_Text": ["Permanent Pool", "Conjunto Permanente"]},
     "1902961189620890568": {"m_Text": ["Back", "Voltar"]},
     "2380009222448847916": {"m_Text": ["Main", "Início"]},
-    "3441432015535020922": {"_antes": {"m_Text": ["Special Rewards", "Recompensas Especiais"]}, "m_Text": ["Permanent", null]},
+    "3441432015535020922": {"_antes": {"m_Text": ["Special Rewards", "Recompensas Especiais"]}, "m_Text": ["Permanent", "Permanente"]},
     "3577251887160394496": {"m_Text": ["Back", "Voltar"]},
-    "5753332638743215883": {"_antes": {"m_Text": [" Research 01 Research 01", " Pesquisa 01 Pesquisa 01"]}, "m_Text": ["Star of Bethlehem", null]},
+    "5753332638743215883": {"_antes": {"m_Text": [" Research 01 Research 01", " Pesquisa 01 Pesquisa 01"]}, "m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
     "6832489361358009736": {"m_Text": ["Free", "Grátis"]},
     "7821140563565486376": {"m_Text": ["28 Days", "28 dias"]},
     "8536109028941558961": {"m_Text": ["Requirement", "Requisito"]},
@@ -119,12 +119,12 @@
     "-5185233651016041516": {"m_Text": ["Time-limited", "Tempo limitado"]},
     "-3933747779239108685": {"m_Text": ["More Rewards", "Mais recompensas"]},
     "-3775749781185498659": {"m_Text": ["Permanent Pool", "Conjunto Permanente"]},
-    "-3525071528936302780": {"m_Text": ["Special reward guaranteed\nevery <color=#fceab2><size=46>20</size></color> attempts", null]},
+    "-3525071528936302780": {"m_Text": ["Special reward guaranteed\nevery <color=#fceab2><size=46>20</size></color> attempts", "Recompensa especial garantida\na cada <color=#fceab2><size=46>20</size></color> tentativas"]},
     "-2851620701649066252": {"m_Text": ["Available: 10", "Disponível: 10"]},
     "-1573174751784816079": {"m_Text": ["Shop", "Loja"]},
     "-1353780070298619158": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
     "-100350687223507684": {"m_Text": ["Limited Pool 01", "Conjunto Limitado 01"]},
-    "-67975025813401661": {"m_Text": [" Research 01 Research 01", null]},
+    "-67975025813401661": {"m_Text": [" Research 01 Research 01", " Pesquisa 01 Pesquisa 01"]},
     "42604697423277714": {"m_Text": ["Pools Unlocked:", "Piscinas desbloqueadas:"]},
     "134922555725606271": {"m_Text": ["Permanent Pool", "Conjunto Permanente"]},
     "1696648795436825286": {"m_Text": ["Limited Pool 01", "Conjunto Limitado 01"]},
@@ -137,7 +137,7 @@
     "3979060647124130503": {"m_Text": ["28 Days", "28 dias"]},
     "6448924659434583586": {"m_Text": ["28 Days", "28 dias"]},
     "6606971509106017676": {"m_Text": ["Free", "Grátis"]},
-    "6652364367017744900": {"m_Text": ["Special Rewards", null]},
+    "6652364367017744900": {"m_Text": ["Special Rewards", "Recompensas Especiais"]},
     "7083505122764848343": {"m_Text": ["Research Completed", "Pesquisa concluída"]},
     "7126400667104037893": {"m_Text": ["Insufficient stock", "Estoque insuficiente"]},
     "7250833645009763237": {"m_Text": ["Available: 10", "Disponível: 10"]},
@@ -180,6 +180,6 @@
     "5050809697085274536": {"m_Text": ["Limited Pool 01", "Pool limitado 01"]},
     "8517032604183122105": {"m_Text": ["Star of Bethlehem", "Estrela de Belém"]},
     "8907514049294905002": {"m_Text": ["Insatiable Research", "Pesquisa Insaciável"]},
-    "-4255901107513190563": {"m_Text": ["Stock: 1", null]}
+    "-4255901107513190563": {"m_Text": ["Stock: 1", "Estoque: 1"]}
   }
 }

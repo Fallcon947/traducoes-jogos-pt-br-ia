@@ -11,12 +11,12 @@
     "-6063076186573834948": {"m_Text": ["Power Field:", "Campo de Poder:"]},
     "-5869408653774129413": {"m_Text": ["Add to team", "Adicionar à equipe"]},
     "-5831601029701803542": {"m_Text": ["Tutorial", "Tutorial"]},
-    "-5021817390228054923": {"_antes": {"m_Text": ["Carefully consider the choice of Constructs.", "Considere cuidadosamente a escolha de Constructos."]}, "m_Text": ["Pay attention to your team composition.", null]},
+    "-5021817390228054923": {"_antes": {"m_Text": ["Carefully consider the choice of Constructs.", "Considere cuidadosamente a escolha de Constructos."]}, "m_Text": ["Pay attention to your team composition.", "Preste atenção à composição da sua equipe."]},
     "-4883005621872271135": {"m_Text": ["Back", "Voltar"]},
     "-4806377554308059462": {"m_Text": ["Main", "Principal"]},
     "-4193281392292561027": {"m_Text": ["Coating", "Revestimento"]},
     "-4093563379163161920": {"m_Text": ["Weapon", "Arma"]},
-    "-4029984190679956579": {"_antes": {"m_Text": ["Objectives", "Objetivos"]}, "m_Text": [" )", null]},
+    "-4029984190679956579": {"_antes": {"m_Text": ["Objectives", "Objetivos"]}, "m_Text": [" )", " )"]},
     "-3983284260440459867": {"m_Text": ["Regular Zone: <color=#0D70BC>Omniframes</color> recommended", "Zona regular: <color=#0D70BC>Omniframes</color> recomendado"]},
     "-2434024154859837398": {"m_Text": ["Uniframe", "Uniframe"]},
     "-2036481075573191390": {"m_Text": ["Back", "Voltar"]},
@@ -59,7 +59,7 @@
     "8265240655469729958": {"m_Text": ["Back", "Voltar"]},
     "8692026828320926891": {"m_Text": ["Main", "Principal"]},
     "-2307832121832362815": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]},
-    "999451688902887166": {"m_Text": ["Objectives", null]},
+    "999451688902887166": {"m_Text": ["Objectives", "Objetivos"]},
     "1832879880419295323": {"m_Text": ["Battle Preparations", "Preparação para a batalha"]}
   }
 }

@@ -142,8 +142,8 @@
   "prefab:document/matrix/262fb11bf8101636.uab": {
     "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinktargetpanel.prefab",
     "-276773458273618901": {"m_Text": ["Break", "Quebra"]},
-    "478744096828003929": {"_antes": {"m_Text": ["OD阶段", "Fase OD"]}, "m_Text": ["OD Phase", null]},
-    "8591507686193018808": {"_antes": {"m_Text": ["BOSS名字", "Nome do CHEFE"]}, "m_Text": ["Boss Name", null]}
+    "478744096828003929": {"_antes": {"m_Text": ["OD阶段", "Fase OD"]}, "m_Text": ["OD Phase", "Fase OD"]},
+    "8591507686193018808": {"_antes": {"m_Text": ["BOSS名字", "Nome do CHEFE"]}, "m_Text": ["Boss Name", "Nome do Chefe"]}
   },
   "prefab:document/matrix/71644f64c0b06559.uab": {
     "_nome": "assets/product/ui/componentprefab/uifightdlc/uidlcrelink/uidlcrelinkchatroulette.prefab",

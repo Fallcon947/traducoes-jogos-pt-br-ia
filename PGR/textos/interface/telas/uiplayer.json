@@ -29,7 +29,7 @@
     "6677716354354539971": {"_antes": {"m_Text": ["CHARACTER  INFO", "INFO DO PERSONAGEM"]}, "m_Text": ["ROLE INFORMATION", "INFORMAÇÕES DO PERSONAGEM"]},
     "8026011265593604113": {"m_Text": ["Back", "Voltar"]},
     "8261974931474913870": {"m_Text": ["Main", "Início"]},
-    "-8370936389730419627": {"_antes": {"m_Text": ["Wardrobe", "Guarda-roupa"]}, "m_Text": ["Log out", null]},
+    "-8370936389730419627": {"_antes": {"m_Text": ["Wardrobe", "Guarda-roupa"]}, "m_Text": ["Log out", "Sair"]},
     "-8177375597730986277": {"m_Text": ["Edit", "Editar"]},
     "-8147777776918267103": {"m_Text": ["Codex", "Códice"]},
     "-7952753362145998722": {"m_Text": ["Gender:", "Gênero:"]},

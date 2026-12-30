@@ -18,12 +18,12 @@
     "5437474700693859264": {"m_Text": ["A Nightmare placeholder", "Placeholder de Pesadelo"]},
     "-4083806879156411123": {"m_Text": ["Reset", "Redefinir"]},
     "-572985837753082693": {"m_Text": ["Reset", "Redefinir"]},
-    "2198074444609371242": {"_antes": {"m_Text": ["Normal POV", "Ponto de vista normal"]}, "m_Text": ["Starter", null]},
-    "2916611112429258586": {"_antes": {"m_Text": ["Continue", "Continuar"]}, "m_Text": ["Deploy", null]},
-    "8147550856110879082": {"_antes": {"m_Text": ["Continue", "Continuar"]}, "m_Text": ["Deploy", null]},
-    "-3519647259000404200": {"m_Text": ["Continue", null]},
-    "-694224963152311863": {"m_Text": ["Continue", null]},
-    "2958750225336159516": {"m_Text": ["Normal POV", null]},
+    "2198074444609371242": {"_antes": {"m_Text": ["Normal POV", "Ponto de vista normal"]}, "m_Text": ["Starter", "Inicial"]},
+    "2916611112429258586": {"_antes": {"m_Text": ["Continue", "Continuar"]}, "m_Text": ["Deploy", "Mobilizar"]},
+    "8147550856110879082": {"_antes": {"m_Text": ["Continue", "Continuar"]}, "m_Text": ["Deploy", "Mobilizar"]},
+    "-3519647259000404200": {"m_Text": ["Continue", "Continuar"]},
+    "-694224963152311863": {"m_Text": ["Continue", "Continuar"]},
+    "2958750225336159516": {"m_Text": ["Normal POV", "POV Normal"]},
     "3858618783341018723": {"m_Text": ["Achievement", "Conquista"]},
     "7323324776110503214": {"m_Text": ["Unseen POV", "Ponto de vista invisível"]}
   }

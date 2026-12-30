@@ -417,15 +417,15 @@
     "2": {"Name": ["Point Shop", "Loja de pontos"]}
   },
   "assets/temp/bytes/share/guild/boss/guildbosslevel.tab.bytes": {
-    "1": {"Name": ["Difficulty 1", null]},
-    "2": {"Name": ["Difficulty 2", null]},
-    "3": {"Name": ["Difficulty 3", null]},
-    "4": {"Name": ["Difficulty 4", null]},
-    "5": {"Name": ["Difficulty 5", null]},
-    "6": {"Name": ["Difficulty 6", null]},
-    "7": {"Name": ["Difficulty 7", null]},
-    "8": {"Name": ["Difficulty 8", null]},
-    "9": {"Name": ["Difficulty 9", null]},
-    "10": {"Name": ["Difficulty 10", null]}
+    "1": {"Name": ["Difficulty 1", "Dificuldade 1"]},
+    "2": {"Name": ["Difficulty 2", "Dificuldade 2"]},
+    "3": {"Name": ["Difficulty 3", "Dificuldade 3"]},
+    "4": {"Name": ["Difficulty 4", "Dificuldade 4"]},
+    "5": {"Name": ["Difficulty 5", "Dificuldade 5"]},
+    "6": {"Name": ["Difficulty 6", "Dificuldade 6"]},
+    "7": {"Name": ["Difficulty 7", "Dificuldade 7"]},
+    "8": {"Name": ["Difficulty 8", "Dificuldade 8"]},
+    "9": {"Name": ["Difficulty 9", "Dificuldade 9"]},
+    "10": {"Name": ["Difficulty 10", "Dificuldade 10"]}
   }
 }

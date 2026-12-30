@@ -2,7 +2,7 @@
   "prefab:document/matrix/68012e8ea4536517.uab": {
     "_nome": "assets/product/ui/prefab/uiarchivemonsterdetail.prefab",
     "-8415794244988653405": {"m_Text": ["Greatful Dead", "Grande Morto"]},
-    "-8160714035330938464": {"_antes": {"m_Text": ["Kills         <size=38><color=#0E70BDFF>100</color></size>", "Abates <size=38><color=#0E70BDFF>100</color></size>"]}, "m_Text": ["Defeat         <size=38><color=#0E70BDFF>200</color></size>", null]},
+    "-8160714035330938464": {"_antes": {"m_Text": ["Kills         <size=38><color=#0E70BDFF>100</color></size>", "Abates <size=38><color=#0E70BDFF>100</color></size>"]}, "m_Text": ["Defeat         <size=38><color=#0E70BDFF>200</color></size>", "Derrote         <size=38><color=#0E70BDFF>200</color></size>"]},
     "-8144495236601374969": {"m_Text": ["Enemy Details", "Detalhes do inimigo"]},
     "-7080570195751787263": {"m_Text": ["Back", "Voltar"]},
     "-6861877556633652017": {"m_Text": ["Back", "Voltar"]},
@@ -81,7 +81,7 @@
     "2939486213958953255": {"m_Text": ["Settings 01", "Configurações 01"]},
     "3294223204973609572": {"m_Text": ["Full", "Completo"]},
     "3373014302260493634": {"m_Text": ["Settings 01", "Configurações 01"]},
-    "3598785695113514699": {"m_Text": ["Kills         <size=38><color=#0E70BDFF>100</color></size>", null]},
+    "3598785695113514699": {"m_Text": ["Kills         <size=38><color=#0E70BDFF>100</color></size>", "Abates         <size=38><color=#0E70BDFF>100</color></size>"]},
     "3672633842349598847": {"m_Text": ["Settings 01", "Configurações 01"]},
     "3715679871921910026": {"m_Text": ["Settings 01", "Configurações 01"]},
     "3717048824271480626": {"m_Text": ["Settings 01", "Configurações 01"]},
