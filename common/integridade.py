@@ -73,11 +73,11 @@ _ESPACO = [re.compile(r'(?<!\w)[A-Za-z]{1,12}- \d+(?!\w)'),      # Mako- 3
            re.compile(r'\( |(?<=\S) \)')]                       # ( Lucia chamando )
 _MILHAR = re.compile(r'(?<![\d.,])\d{1,3}(?:,\d{3})+(?![\d,])')
 # só minúsculas: "Epifanias e Epifanias Divinas" e "Zero e Zero" são nomes
-_REPETIDA = re.compile(r'(?<![\w-])(?!(?:muit[oa]s?|mais|cada|vezes|tempos?|anos?|dias?|horas?|para|quando|fazer|como|assim|'
+_REPETIDA = re.compile(r'(?<![\w-])(?!(?:muit[oa]s?|mais|cada|vezes|centenas|milhares|tempos?|anos?|dias?|horas?|para|quando|fazer|como|assim|'
                        r'amanhã|nada|tudo|segue|passo|pouco)(?!\w))([a-zà-ÿ]{4,})(?: e)? \1(?![\w-])')
 _REPETIDA_EN = re.compile(r"\b([\w']+)\b(?:\W+|,? and )\1\b", re.I)
 _A_INFINITIVO = re.compile(r'(?<!\w)(?:estou|estás?|estamos|estão|estava[ms]?|estávamos|esteve|estiveram|estar) a '
-                           r'(?!(?:par|mar|mulher|líder)(?!\w))[a-zà-ÿ]+[aeiô]r(?:-\w+)*(?!\w)', re.I)
+                           r'(?!(?:par|mar|mulher|líder|qualquer)(?!\w))[a-zà-ÿ]+[aeiô]r(?:-\w+)*(?!\w)', re.I)
 
 # Linguagem neutra: palavras em "-e" (lista fechada: "cidade" e "grandes" também terminam assim) e em "-x"/"-@"
 _NEUTRA = re.compile(

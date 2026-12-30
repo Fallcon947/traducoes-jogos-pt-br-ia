@@ -44,7 +44,9 @@ class Integridade(unittest.TestCase):
             if errado != en:
                 self.assertIn(tipo, I.verificar(en, errado))
             self.assertEqual(I.verificar(en, certo), [])
-        for en, pt in (('I know', 'Estou a par disso'), ('There lies the woman', 'Lá está a mulher'), ('He continues to sing', 'Ele continua a cantar'),
+        for en, pt in (('I know', 'Estou a par disso'), ('There lies the woman', 'Lá está a mulher'),
+                       ('sense where I am at any time', 'sentir onde estou a qualquer momento'),
+                       ('hundreds upon hundreds', 'centenas e centenas'), ('thousands upon thousands', 'milhares e milhares'), ('He continues to sing', 'Ele continua a cantar'),
                        ('Epiphanies and Divine Epiphanies', 'Epifanias e Epifanias Divinas'),
                        ('very very cold', 'frio frio'), ("Hugo's Solutions here", "a Hugo's Solutions aqui"),
                        ('time and again', 'muitas e muitas vezes'), ('It stops to rest', 'Ele para para descansar')):
