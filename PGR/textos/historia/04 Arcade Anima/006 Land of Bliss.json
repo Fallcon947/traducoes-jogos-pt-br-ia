@@ -74,7 +74,7 @@
     "128": {"_quem": "Hey", "_tipo": "301", "Params[1]": ["Hey", "Ei"]},
     "130": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Oh, is our do-gooder captain playing the good guy again?", "Nosso capitão bom-bom está jogando o mocinho de novo?"]},
     "131": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["I wonder how long it will take you to come up with an actual battle plan.", "Quanto tempo levará para você pensar em um plano de batalha."]},
-    "133": {"_tipo": "107", "Params[0]": ["Vera", "Vera"], "Params[1]": ["BPN-13", "BPN- 13"]},
+    "133": {"_tipo": "107", "Params[0]": ["Vera", "Vera"], "Params[1]": ["BPN-13", "BPN-13"]},
     "134": {"_quem": "", "_tipo": "301", "Params[2]": ["Vera, designation BPN-13, is a support-type Construct from Kurono.", "Vera, designação BPN-13, é um Constructo de Suporte de Kurono."]},
     "139": {"_quem": "", "_tipo": "301", "Params[2]": ["Kurono \"excavated\" this fiery Construct from the ruins of a battlefield.", "Kurono \"excavated\" este fogo Constructo das ruínas de um campo de batalha."]},
     "140": {"_quem": "", "_tipo": "301", "Params[2]": ["She presented Kurono with a mountain of Corrupted corpses she had slain—the most impressive resume.", "Ela apresentou Kurono com uma montanha de cadáveres corrompidos que ela tinha matado - o currículo mais impressionante."]},

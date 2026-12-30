@@ -171,7 +171,7 @@
     "52": {"_quem": "Zavier", "_tipo": "301", "Params[2]": ["Ladder... move the ladder over! I need to check the indexes... Power it up, quickly! Wait, don't touch anything! I'll handle this, you go find someone to help move her down.", "Escada... Mova a escada para lá! Preciso verificar os índices... Ligue, rápido! Espere, não toque em nada! Eu cuido disso, você vai encontrar alguém para ajudá-la a descer."]},
     "53": {"_quem": "Cervantes", "_tipo": "301", "Params[2]": ["Okay.", "Ok."]},
     "56": {"_tipo": "304", "Params[0]": [">>>>> Voice recording ends <<<<<", ">>>>> Gravação de voz termina <<<<<"]},
-    "57": {"_tipo": "304", "Params[0]": [">>>>> Instruction Xin-5-5 to Ren-0-7 missing. Skip? <<<<<", ">>>>> Instrução Xin- 5 - 5 para Ren- 0 - 7 desaparecido. Skip? <<<<<"]},
+    "57": {"_tipo": "304", "Params[0]": [">>>>> Instruction Xin-5-5 to Ren-0-7 missing. Skip? <<<<<", ">>>>> Instrução Xin-5-5 para Ren-0-7 desaparecido. Skip? <<<<<"]},
     "58": {"_tipo": "304", "Params[0]": [">>>>> Skip missing instructions... Loading visual module <<<<<", ">>>>> Skip sunshiing instructions... Carregando módulo visual <<<<<"]},
     "60": {"_quem": "Zavier", "_tipo": "301", "Params[2]": ["Hi? Bonjour? Em... Ni Hao? Can you hear me?", "Olá? Bonjour? Em... Ni Hao? Pode me ouvir?"]},
     "61": {"_quem": "", "_tipo": "301", "Params[2]": ["With his mechanical arm, Zavier gently pats the translucent glass pod, long blanketed in a thick layer of dust.", "Com seu braço mecânico, Zavier gentilmente dá palmadas na cápsula de vidro translúcida, coberta em uma camada espessa de poeira."]},

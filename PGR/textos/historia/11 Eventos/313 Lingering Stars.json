@@ -407,7 +407,7 @@
     "33": {"_quem": "", "_tipo": "301", "Params[2]": ["You happen to see Kamui, holding popcorn, looking over at me.", "Você vê Kamui, segurando pipoca, olhando para mim."]},
     "34": {"_quem": "", "_tipo": "301", "Params[2]": ["\"Even so... I love you!\"", "\"Mesmo assim... Eu te amo!\""]},
     "37": {"_quem": "", "_tipo": "301", "Params[2]": ["He smiles in the dimming light.", "Ele sorri na luz fraca."]},
-    "38": {"_tipo": "302", "Params[3]": ["(Smile back at Kamui)", "(Sorria de volta em Kamui )"]},
+    "38": {"_tipo": "302", "Params[3]": ["(Smile back at Kamui)", "(Sorria de volta em Kamui)"]},
     "43": {"_quem": "", "_tipo": "301", "Params[2]": ["The movie tries its best to make you cry, but the audience just walks out with blank faces.", "O filme tenta o melhor para fazer você chorar, mas o público sai com rostos em branco."]},
     "44": {"_quem": "", "_tipo": "301", "Params[2]": ["Total bomb, that's what it is.", "Uma bomba total, é isso."]},
     "45": {"_tipo": "302", "Params[1]": ["Never thought...", "Nunca pensei..."], "Params[3]": ["This movie...", "Esse filme..."]},

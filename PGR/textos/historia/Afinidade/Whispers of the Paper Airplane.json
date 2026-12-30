@@ -8,7 +8,7 @@
     "24": {"_quem": "", "_tipo": "301", "Params[2]": ["Everything turns hazy: light, shadow, and form blur into a watery dream.", "Tudo fica confuso: luz, sombra, e formar um sonho aquoso."]},
     "25": {"_tipo": "302", "Params[1]": ["(Hold Liv's hand)", "(Segure Liv de mão)"]},
     "50": {"_quem": "", "_tipo": "301", "Params[2]": ["The gale tosses you like a toy in a giant's hand—your vision dims, your steps falter—yet you push forward against the storm.", "O vento te joga como um brinquedo na mão de um gigante, sua visão escurece, seus passos vacilam, mas você empurra para frente contra a tempestade."]},
-    "65": {"_quem": "", "_tipo": "301", "Params[2]": ["And then, you step into a vision: the abandoned town is now aglow with countless lights; silent streets pulse with sudden life.", "E então, você entra em uma visão: a cidade abandonada agora está a brilhar com inúmeras luzes; ruas silenciosas pulsam com vida súbita."]},
+    "65": {"_quem": "", "_tipo": "301", "Params[2]": ["And then, you step into a vision: the abandoned town is now aglow with countless lights; silent streets pulse with sudden life.", "E então você entra em uma visão: a cidade abandonada agora brilha com inúmeras luzes, e as ruas silenciosas pulsam com uma vida repentina."]},
     "69": {"_tipo": "109", "Params[1]": ["<size=65>But Liv is gone.</size>", "<size=65>Mas Liv se foi.</size>"]},
     "70": {"_quem": "", "_tipo": "301", "Params[2]": ["But Liv is gone.", "Mas Liv se foi."]},
     "73": {"_tipo": "302", "Params[1]": ["Liv, Liv!", "Liv, Liv!"]},

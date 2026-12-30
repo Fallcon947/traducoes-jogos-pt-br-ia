@@ -41,7 +41,7 @@
     "59": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["I knew things were going too well... Let's get started.", "Sabia que as coisas estavam indo muito bem... Vamos começar."]},
     "61": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["...I don't have a new mission right now.", "Não tenho uma nova missão agora."]},
     "62": {"_quem": "Bianca", "_tipo": "301", "Params[2]": ["I can offer my help if you need it.", "Posso oferecer minha ajuda se precisar."]},
-    "63": {"_tipo": "302", "Params[1]": ["(Look at Sophia)", "(Olhe para Sophia )"]},
+    "63": {"_tipo": "302", "Params[1]": ["(Look at Sophia)", "(Olhe para Sophia)"]},
     "65": {"_quem": "Sophia", "_tipo": "301", "Params[1]": ["Sophia", "Sophia"], "Params[2]": ["The Eternal Engine runs on the fusion engine. If the fuel rod doesn't have sufficient contact with the stabilizing plates, the fusion reactor will fail.", "O motor Eternal funciona no motor de fusão. Se a haste de combustível não tiver contato suficiente com as placas estabilizadoras, o reator de fusão falhará."]},
     "68": {"_quem": "Lee", "_tipo": "301", "Params[2]": ["Which was why you had so many restrictions on the inspection process.", "Por isso você tinha tantas restrições no processo de inspeção."]},
     "69": {"_quem": "Sophia", "_tipo": "301", "Params[1]": ["Sophia", "Sophia"], "Params[2]": ["The main issue is that the train's parallel stabilizers are not working properly. All lifting operations cannot proceed when it's running.", "O problema principal é que os estabilizadores paralelos do trem não estão funcionando corretamente. Todas as operações de levantamento não podem prosseguir quando estão em funcionamento."]},

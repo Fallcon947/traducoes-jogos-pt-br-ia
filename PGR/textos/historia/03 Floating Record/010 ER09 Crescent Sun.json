@@ -1360,7 +1360,7 @@
     "270": {"_quem": "Yuka Saotome", "_tipo": "301", "Params[2]": ["Forgive me, Dr. Saotome... This is all just so you'll pay me attention again...", "Perdoe-me, Dr. Saotome... Isso tudo é só para você me prestar atenção novamente..."]},
     "271": {"_quem": "Yuka Saotome", "_tipo": "301", "Params[2]": ["Even if I'm to die a miserable death, I wouldn't regret it one bit.", "Mesmo que eu morra de morte miserável, não me arrependeria nem um pouco."]},
     "272": {"_quem": "Yuka Saotome", "_tipo": "301", "Params[2]": ["Besides, I don't think I'm gonna last for much too long with this heart anyway.", "Além disso, não acho que vou durar muito com esse coração."]},
-    "278": {"_tipo": "107", "Params[0]": ["Hydrangea Artificial Island", "Ilha Artificial de Hidrangea"], "Params[1]": ["Morning, April 12 - Pleasant and Dry", "Bom dia, Abril 12 - Agradável e seco"], "Params[3]": ["Brain Science Research Institute", "Instituto de Pesquisa Científica do Cérebro"]},
+    "278": {"_tipo": "107", "Params[0]": ["Hydrangea Artificial Island", "Ilha Artificial de Hidrangea"], "Params[1]": ["Morning, April 12 - Pleasant and Dry", "Manhã de 12 de abril - Agradável e seca"], "Params[3]": ["Brain Science Research Institute", "Instituto de Pesquisa Científica do Cérebro"]},
     "282": {"_quem": "Kouhei", "_tipo": "301", "Params[1]": ["Kouhei", "Kouhei"], "Params[2]": ["Have you spoken with the girl?", "Falou com a garota?"]},
     "283": {"_quem": "Reika Saotome", "_tipo": "301", "Params[2]": ["She agreed without a moment's hesitation.", "Ela concordou sem hesitar."]},
     "284": {"_quem": "Yukihira", "_tipo": "301", "Params[2]": ["Isn't that a good thing? I mean, if she's happy with it.", "Não é uma coisa boa? Se ela estiver feliz com isso."]},

@@ -453,7 +453,7 @@
     "203": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Yeah? Being reasonable got you anywhere?", "Sim? Ser razoável te levou a algum lugar?"]},
     "204": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["And... I can already tell in your eyes...", "E... Já posso dizer em seus olhos..."]},
     "205": {"_tipo": "302", "Params[1]": ["Anyways, don't use this drug anymore!", "De qualquer forma, não use mais essa droga!"]},
-    "207": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["That's YOUR promise with that old man. I have nothing to do with it. I see another piece of near-death trash, I'm juicing 'em up.", "Essa é a sua promessa com aquele velho. Não tenho nada a ver com isso. Vejo outro lixo quase morto, estou a ferver."]},
+    "207": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["That's YOUR promise with that old man. I have nothing to do with it. I see another piece of near-death trash, I'm juicing 'em up.", "Essa promessa com aquele velho é SUA. Não tenho nada a ver com isso. Se eu vir outro lixo quase morto, acabo com ele."]},
     "208": {"_tipo": "302", "Params[1]": ["I know the same cases might pop up, but...", "Sei que os mesmos casos podem aparecer, mas..."]},
     "209": {"_tipo": "302", "Params[1]": ["I promise they'll eventually dwindle.", "Prometo que eles vão acabar diminuindo."]},
     "211": {"_quem": "Vera", "_tipo": "301", "Params[2]": ["Yeah? On what basis?", "Sim? Com que base?"]},
