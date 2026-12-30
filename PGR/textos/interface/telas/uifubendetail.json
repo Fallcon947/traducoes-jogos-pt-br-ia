@@ -21,7 +21,7 @@
   "prefab:resource/matrix/705a68142dea85df.uab": {
     "_nome": "assets/product/ui/uicomponentprefab/uifubendetail/daoju.prefab",
     "-3033241199281466394": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
-    "5165223852056900289": {"m_Text": ["Drops", "Drops"]}
+    "5165223852056900289": {"m_Text": ["Drops", "Itens obtidos"]}
   },
   "prefab:resource/matrix/82a5047d5726372d.uab": {
     "_nome": "assets/product/ui/prefab/uifubenbranchstagedetail.prefab",

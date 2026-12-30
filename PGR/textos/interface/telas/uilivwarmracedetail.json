@@ -2,7 +2,7 @@
   "prefab:resource/matrix/b94e10857d4914df.uab": {
     "_nome": "assets/product/ui/prefab/uilivwarmracedetail.prefab",
     "-8865663271655906988": {"m_Text": ["Construct BP must be higher than ", "Constructo A PA deve ser maior que "]},
-    "-8473268802373047247": {"m_Text": ["Drops", "Drops"]},
+    "-8473268802373047247": {"m_Text": ["Drops", "Itens obtidos"]},
     "-8131007310305036532": {"m_Text": ["1st Clear Reward", "Recompensa da primeira conclusão"]},
     "-7528623367789477653": {"m_Text": ["Die no more than 2 times.", "Morra no máximo 2 vezes."]},
     "-7323017323713988034": {"m_Text": ["Claim", "Resgatar"]},

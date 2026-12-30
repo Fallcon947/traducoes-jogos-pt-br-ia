@@ -20,12 +20,12 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 
 Atualizado em 2026-12-30 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**100,0% traduzido**: 904.791 de 904.791 textos (0 pendentes). Arquivos: 1310 de 1310 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
+**100,0% traduzido**: 919.631 de 919.631 textos (0 pendentes). Arquivos: 1312 de 1312 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | arquivo | 100,0% | 13.657 / 13.657 | 0 | 1 / 0 / 0 | 0 |
-| combate | 100,0% | 26.835 / 26.835 | 0 | 1 / 0 / 0 | 0 |
+| combate | 100,0% | 27.329 / 27.329 | 0 | 1 / 0 / 0 | 0 |
 | historia/01 Historia principal | 100,0% | 155.099 / 155.099 | 0 | 46 / 0 / 0 | 0 |
 | historia/02 Historia oculta | 100,0% | 6.395 / 6.395 | 0 | 17 / 0 / 0 | 0 |
 | historia/03 Floating Record | 100,0% | 68.678 / 68.678 | 0 | 17 / 0 / 0 | 0 |
@@ -46,11 +46,11 @@ Atualizado em 2026-12-30 por `python extrator/lotes.py estado`. O que falta, arq
 | historia/Outras | 100,0% | 4.072 / 4.072 | 0 | 16 / 0 / 0 | 0 |
 | historia/Sem capitulo | 100,0% | 5.594 / 5.594 | 0 | 8 / 0 / 0 | 0 |
 | historia/resumos.json | 100,0% | 6.549 / 6.549 | 0 | 1 / 0 / 0 | 0 |
-| interface | 100,0% | 14.681 / 14.681 | 0 | 7 / 0 / 0 | 0 |
-| interface/telas | 100,0% | 45.842 / 45.842 | 0 | 803 / 0 / 0 | 0 |
-| itens | 100,0% | 30.278 / 30.278 | 0 | 11 / 0 / 0 | 0 |
-| missoes | 100,0% | 103.121 / 103.121 | 0 | 8 / 0 / 0 | 0 |
-| modos | 100,0% | 88.903 / 88.903 | 0 | 76 / 0 / 0 | 0 |
+| interface | 100,0% | 14.756 / 14.756 | 0 | 7 / 0 / 0 | 0 |
+| interface/telas | 100,0% | 48.722 / 48.722 | 0 | 803 / 0 / 0 | 0 |
+| itens | 100,0% | 30.397 / 30.397 | 0 | 11 / 0 / 0 | 0 |
+| missoes | 100,0% | 104.212 / 104.212 | 0 | 8 / 0 / 0 | 0 |
+| modos | 100,0% | 99.084 / 99.084 | 0 | 78 / 0 / 0 | 0 |
 | personagens | 100,0% | 95.552 / 95.552 | 0 | 10 / 0 / 0 | 0 |
 | tutoriais | 100,0% | 44.057 / 44.057 | 0 | 3 / 0 / 0 | 0 |
 | videos | 100,0% | 351 / 351 | 0 | 2 / 0 / 0 | 0 |
@@ -182,5 +182,5 @@ Gerado por `python extrator/lotes.py estado` em 2026-12-30; não edite à mão. 
 
 Pendentes incluem marcadores e nomes que talvez fiquem em inglês; a memória dos lotes marca esses como "manter". Para traduzir um arquivo ou tabela: `python extrator/lotes.py novo <qtd> <arquivo>`.
 
-✅ Todos os 1310 arquivos completos.
+✅ Todos os 1312 arquivos completos.
 <!-- mapa:fim -->

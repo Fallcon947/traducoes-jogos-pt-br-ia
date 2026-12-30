@@ -7,7 +7,7 @@
     "7981065665597951046": {"m_Text": ["Acquainted", "Conhecidos"]},
     "-8991019254732433310": {"m_Text": ["Cancel", "Cancelar"]},
     "-7517761589609294912": {"m_Text": ["Confirm", "Confirmar"]},
-    "-6409066480134543558": {"m_Text": ["Assistant", "Assistant"]},
+    "-6409066480134543558": {"m_Text": ["Assistant", "Assistente"]},
     "-6126264203696728139": {"m_Text": ["No Assistant", "Sem Assistente"]},
     "-1746074662928351733": {"m_Text": ["Confirm", "Confirmar"]},
     "-1433682064257975589": {"m_Text": ["Cancel", "Cancelar"]},
@@ -17,6 +17,6 @@
     "619400131739642357": {"m_Text": ["Confirm", "Confirmar"]},
     "5268846853438337332": {"m_Text": ["Cancel", "Cancelar"]},
     "5852629145073857033": {"m_Text": ["No Assistant", "Sem Assistente"]},
-    "6339289106370822265": {"m_Text": ["Assistant", "Assistant"]}
+    "6339289106370822265": {"m_Text": ["Assistant", "Assistente"]}
   }
 }

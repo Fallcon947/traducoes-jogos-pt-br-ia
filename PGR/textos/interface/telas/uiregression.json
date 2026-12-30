@@ -16,7 +16,7 @@
   "prefab:document/matrix/9a93c0a5521a4f96.uab": {
     "_nome": "assets/product/ui/componentprefab/uiregression/panelregression4task.prefab",
     "-9125228225179925372": {"m_Text": ["残り<color=#0e70bd> 10 </color>時間", "残り<color=#0e70bd> 10 </color>時間"]},
-    "-9079434774415264986": {"m_Text": ["Path of Exile", "Path of Exile"]},
+    "-9079434774415264986": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
     "-8884812064319204911": {"m_Text": ["Claim", "Resgatar"]},
     "-7382645795730608278": {"m_Text": ["Go", "Ir"]},
     "-2667306648471604859": {"m_Text": ["Claim", "Resgatar"]},
@@ -63,7 +63,7 @@
     "-8464808046282491897": {"m_Text": ["Claim", "Resgatar"]},
     "-7996167130645524805": {"m_Text": ["Go", "Ir"]},
     "-7860014866910123985": {"m_Text": ["Event", "Evento"]},
-    "-5845123220746838251": {"m_Text": ["Path of Exile", "Path of Exile"]},
+    "-5845123220746838251": {"m_Text": ["Path of Exile", "Caminho do Exílio"]},
     "-5445085727095511187": {"m_Text": ["Event Mission", "Missão do Evento"]},
     "-5374896167504234568": {"m_Text": ["Daily Weekly", "Diária Semanal"]},
     "-3765392792166267780": {"m_Text": ["Event", "Evento"]},
