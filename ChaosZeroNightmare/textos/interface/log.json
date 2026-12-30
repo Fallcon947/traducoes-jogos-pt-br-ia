@@ -50,7 +50,7 @@
   "log_fix": ["Fixed", "Fixo"],
   "log_deck": ["Deck", "Baralho"],
   "log_discard": ["Discard Pile", "Pilha de Descarte"],
-  "log_exhaust": ["Exhaust Pile", "Pilha para exaurir"],
+  "log_exhaust": ["Exhaust Pile", "Pilha de Exaustão"],
   "log_hand": ["Hand", "Mão"],
   "log_all_card": ["All Cards", "Todas as cartas"],
   "log_increase": ["Increase", "Aumentar"],

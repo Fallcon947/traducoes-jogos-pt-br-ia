@@ -67,7 +67,7 @@
   "ui_ingame_team_info_no_partner": ["No partner deployed.", "Nenhum Parceiro escalado."],
   "ui_ingame_team_info_no_combatant": ["No combatant deployed.", "Nenhum Combatente escalado."],
   "ui_ingame_equip_getguide": ["Tap and hold the icon of the current equipment to compare.", "Toque e segure o ícone do equipamento atual para compará-lo."],
-  "ui_ingame_monster_action_after_count": ["Activate after {0} Action Count(s)", "Ativa após {0} Contagem(ns) de Ação"],
+  "ui_ingame_monster_action_after_count": ["Activate after {0} Action Count(s)", "Ativa após {0} Contagem(ns) de Ações"],
   "ui_ingame_monster_action_on_turn_end": ["Activate at the end of the turn", "Ativa no fim do turno"],
   "ui_ingame_monster_action_completed": ["Action Complete", "Ação concluída"],
   "ui_ingame_assault_reward_desc": ["Consume 1 Reason to exchange for rewards", "Consuma 1 Razão para trocar por recompensas."],

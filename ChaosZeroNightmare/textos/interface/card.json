@@ -59,7 +59,7 @@
   "card_etc": ["Others", "Outros"],
   "card_place_all": ["All Piles", "Todas as Pilhas"],
   "card_place_discard": ["Discard Pile", "Pilha de Descarte"],
-  "card_place_exhaust": ["Exhaust Pile", "Pilha para exaurir"],
+  "card_place_exhaust": ["Exhaust Pile", "Pilha de Exaustão"],
   "card_place_used": ["Activated Pile", "Pilha de Ativadas"],
   "card_place_deck_top": ["Top of Draw Pile", "Topo da Pilha de Compra"],
   "card_collapse_awake": ["Awaken", "Despertar"],

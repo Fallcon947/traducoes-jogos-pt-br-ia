@@ -18,16 +18,16 @@ Etiquetas: ✅ feito · 🔄 em andamento · ⬜ não iniciado. O consumo estima
 <!-- estado:inicio (gerado por lotes.py estado; não edite à mão) -->
 ## Progresso
 
-Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
+Atualizado em 2026-12-29 por `python extrator/lotes.py estado`. O que falta, arquivo por arquivo, no [mapa](#mapa-por-arquivo) no fim deste documento.
 
-**100,0% traduzido**: 182.473 de 182.473 textos (0 pendentes). Arquivos: 272 de 272 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
+**100,0% traduzido**: 182.474 de 182.474 textos (0 pendentes). Arquivos: 272 de 272 completos; faltam 0 (0 🔄 parciais e 0 ⬜ não iniciados).
 
 | Área | % | Textos traduzidos | Pendentes | Arquivos ✅ / 🔄 / ⬜ | Arquivos faltando |
 |---|---:|---:|---:|---:|---:|
 | cenas | 100,0% | 16.792 / 16.792 | 0 | 36 / 0 / 0 | 0 |
 | historia | 100,0% | 79.865 / 79.865 | 0 | 29 / 0 / 0 | 0 |
 | interface | 100,0% | 13.041 / 13.041 | 0 | 96 / 0 / 0 | 0 |
-| tabelas | 100,0% | 72.775 / 72.775 | 0 | 111 / 0 / 0 | 0 |
+| tabelas | 100,0% | 72.776 / 72.776 | 0 | 111 / 0 / 0 | 0 |
 <!-- estado:fim -->
 
 ## Consumo de tokens
@@ -40,7 +40,7 @@ Atualizado em 2026-12-24 por `python extrator/lotes.py estado`. O que falta, arq
 | **[alto]** | Vários arquivos ou milhares de textos curtos | ~200 a 500 itens com contexto, ou alguns milhares de textos |
 | **[muito alto]** | Grupos inteiros ou dezenas de milhares de textos; dividir em vários agentes e sessões | mais de ~500 itens com contexto, ou mais de ~5 mil textos |
 
-Volume total (build 230, sem o legado): **182.473 textos**, cerca de 1,8 milhão de palavras em inglês. A tradução está
+Volume total (build 234, sem o legado): **182.474 textos**, cerca de 1,8 milhão de palavras em inglês. A tradução está
 completa; o consumo daqui para a frente é de revisão e do que cada atualização do jogo trouxer.
 
 ---
@@ -64,7 +64,7 @@ O jogo atualiza pelo launcher da STOVE e troca o `manifest.ssra`. Quando o launc
    baterem. Se parar, investigar antes de forçar (ver `AGENTS.md`). **[pouco]**
 5. Publicar (etapa 3).
 
-Última vez: build 230 (24/12/2026), já traduzido em `textos/`.
+Última vez: build 234 (29/12/2026), já traduzido em `textos/`.
 
 ## 2. QA contínuo — [mínimo] por lote
 
@@ -84,7 +84,7 @@ O jogo atualiza pelo launcher da STOVE e troca o `manifest.ssra`. Quando o launc
 - `python ../launcher/release.py pacote czn` e `publicar czn`; commitar `catalogo.json` e `catalogo.sig`.
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: v0.10 (18/12/2026, build 210). A próxima será a primeira com 100% dos textos, para o build 230.
+Última vez: v0.10 (18/12/2026, build 210). A próxima será a primeira com 100% dos textos, para o build 234.
 
 ---
 
@@ -125,7 +125,7 @@ visitas e mensagens. As secundárias (`story_sub_*`) entram junto com a históri
 <!-- mapa:inicio (gerado por lotes.py estado; não edite à mão) -->
 # Mapa por arquivo
 
-Gerado por `python extrator/lotes.py estado` em 2026-12-24; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
+Gerado por `python extrator/lotes.py estado` em 2026-12-29; não edite à mão. Cada área com pendências lista os arquivos que faltam, os maiores primeiro: ✅ completo · 🔄 parcial (com a % traduzida) · ⬜ não iniciado. "Pendentes" conta textos sem PT. As áreas completas só aparecem na tabela de [Progresso](#progresso).
 
 O legado (`textos/legado/`) fica de fora: o jogo não usa esses textos. Para traduzir um arquivo: `python extrator/lotes.py novo <qtd> <arquivo>`.
 

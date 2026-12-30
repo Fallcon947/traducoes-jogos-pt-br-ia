@@ -3480,7 +3480,8 @@
   "genero": "m",
   "notas": "título dos líderes de família (ex.: Chefe de Família Blazebell); também o chefe do Vazio",
   "variantes": [],
-  "status": "aprovado"
+  "status": "aprovado",
+  "contexto": "título, antes do nome ou sozinho"
  },
  {
   "termo": "Slaughter",
@@ -5342,5 +5343,109 @@
    "Ocaso Dimensional"
   ],
   "status": "aprovado"
+ },
+ {
+  "termo": "Dish Card",
+  "traducao": "Carta de Prato",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "cartas de culinária da temporada Evolução Semeada",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Course Number",
+  "traducao": "Número da Etapa",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "ordem em que os pratos aparecem na batalha",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Full Course",
+  "traducao": "Menu Completo",
+  "categoria": "combate",
+  "genero": "m",
+  "notas": "efeito de equipar as três categorias de Cartas de Prato",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Seeded",
+  "traducao": "Semeado",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "a temporada \"Seeded Evolution\" é \"Evolução Semeada\"",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "categoria de Carta de Prato",
+  "maiusculas": true
+ },
+ {
+  "termo": "Spiritbeast",
+  "traducao": "Fera Espiritual",
+  "categoria": "carta",
+  "genero": "f",
+  "notas": "categoria de Carta de Prato",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Swarm",
+  "traducao": "Enxame",
+  "categoria": "carta",
+  "genero": "m",
+  "notas": "categoria de Carta de Prato; também em nomes de golpes",
+  "variantes": [],
+  "status": "aprovado",
+  "maiusculas": true
+ },
+ {
+  "termo": "Powder Snow",
+  "traducao": "Neve em Pó",
+  "categoria": "combate",
+  "genero": "f",
+  "notas": "efeito do conjunto Floco de Neve do Nosso Primeiro Encontro",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Dispatch Support",
+  "traducao": "Apoio de Envio",
+  "categoria": "modo",
+  "genero": "m",
+  "notas": "modo que rende ingredientes para os pratos",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Dispatch Support Station",
+  "traducao": "Estação de Apoio de Envio",
+  "categoria": "lugar",
+  "genero": "f",
+  "notas": "área de descanso, com Criar Pratos e Apoio de Envio",
+  "variantes": [],
+  "status": "aprovado"
+ },
+ {
+  "termo": "Captain",
+  "traducao": "Chefe",
+  "categoria": "tratamento",
+  "genero": null,
+  "notas": "jeito informal da Magna falar com o protagonista",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "Magna, nas mensagens e na amizade"
+ },
+ {
+  "termo": "Family Head",
+  "traducao": "Chefe da Casa",
+  "categoria": "tratamento",
+  "genero": null,
+  "notas": "\"a Chefe da Casa Freyja\"",
+  "variantes": [],
+  "status": "aprovado",
+  "contexto": "cargo, seguido ou não do nome da Casa"
  }
 ]
