@@ -96,7 +96,7 @@ O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 - Falso positivo conhecido: falas narradas entre `< >` (ex.: cap. 28 Polaris Bond) aparecem como "tags", mas são texto.
 - Outros falsos positivos: `concordancia` em nome que é pessoa e organização ("a Chaofeng", "a Leibowitz") ou membro de esquadrão ("o Strike Hawk mais forte"); `glossario` em palavra de uso comum (Support = apoio) ou em frase que omite o termo de propósito.
 
-Última correção geral: 29/12/2026, 1.005 textos. Os avisos de `hora`, `ordinal`, `europeu` e `variante` foram zerados. Depois dela, o QA passou a aceitar traduções certas pelo sentido ("Support" = apoio) e abreviações ("o vírus"): sobraram 91 avisos de `glossario` e 307 de `glossario?`, quase todos omissões de propósito. A checagem nova `ordem` achou 172 textos a corrigir ("Kurono soldados" em vez de "soldados da Kurono").
+Última correção geral: 29/12/2026, 1.005 textos. Os avisos de `hora`, `ordinal`, `europeu` e `variante` foram zerados. Depois dela, o QA passou a aceitar traduções certas pelo sentido ("Support" = apoio) e abreviações ("o vírus"): sobraram 91 avisos de `glossario` e 307 de `glossario?`, quase todos omissões de propósito. As frases malfeitas que o QA aponta (418 `repetida?`, 171 `ordem` e 145 `possessivo`, como "Kurono soldados" em vez de "soldados da Kurono") ficam para a revisão por contexto (etapa 4): por decisão do usuário, não se corrigem antes nos blocos ainda não revisados. Nos capítulos já revisados, restam só dois alarmes falsos.
 
 O QA dos PT novos ou alterados também roda na verificação automática de cada pull request (`../common/verificar_pr.py`).
 
