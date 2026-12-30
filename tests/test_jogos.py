@@ -132,6 +132,36 @@ class QAJogos(unittest.TestCase):
         self.assertIn('comandante:cansado',
                       Q.verificar('The Commandant looks tired', 'O Comandante parece cansado'))
 
+    def test_pgr_glossario_pelo_sentido(self):
+        Q = _modulo('PGR', 'qa')
+        Q._G = Q.JOGO.carregar_glossario()
+
+        def g(en, pt):
+            return [p for p in Q.verificar(en, pt) if p.startswith('glossario')]
+        self.assertEqual(g('Return Support', 'Apoio ao Retorno'), [])
+        self.assertEqual(g('Heaven Breaker', 'Quebra-Céus'), [])
+        self.assertEqual(g('Construct 8 buildings', 'Construa 8 edifícios'), [])
+        self.assertEqual(g('The Punishing Virus is here', 'O vírus está aqui'), [])
+        # na classe do personagem, só a tradução do glossário
+        self.assertEqual(g('Attacker/Support', 'Atacante/Apoio'), ['glossario:Support'])
+        self.assertEqual(g('Breaker Omniframes', 'Omniframes Quebradores'), ['glossario:Breaker'])
+        # a palavra certa em outro sentido não esconde o erro
+        self.assertEqual(g('A Construct', 'Um Construto'), ['glossario:Construct'])
+        self.assertEqual(g('The Construct smiles', 'Ele sorri'), ['glossario?:Construct'])
+        self.assertIn('variante:Construct', Q.verificar('The Construct smiles', 'O Construct sorri'))
+
+    def test_pgr_ordem_comandante_e_tamanho(self):
+        Q = _modulo('PGR', 'qa')
+        Q._G = []
+        self.assertIn('ordem:Kurono soldados', Q.verificar('Two Kurono soldiers', 'Dois Kurono soldados'))
+        self.assertIn('ordem:Cerberus Comandante', Q.verificar('The Cerberus Commandant', 'O Cerberus Comandante'))
+        self.assertEqual(Q.verificar('Two Kurono soldiers', 'Dois soldados da Kurono'), [])
+        self.assertEqual(Q.verificar("The Commandant's signal is blocked", 'O sinal do Comandante está bloqueado'), [])
+        self.assertEqual(Q.verificar('Commandant Simon was rescued', 'O comandante Simon foi resgatado'), [])
+        self.assertIn('comandante:enviado', Q.verificar('Commandant was sent', 'O Comandante foi enviado'))
+        self.assertEqual(Q.verificar('Which book are you looking for?', 'Que livro?'), [])
+        self.assertIn('tamanho', Q.verificar('Which book are you looking for?', 'Livro?'))
+
     def test_czn_quebra_de_linha(self):
         B = _modulo('ChaosZeroNightmare', 'quebra')
 
