@@ -56,7 +56,7 @@ def _ler_bundle(args):
                 r[k] = d
         tabs[c] = r
     pref = None
-    if prefab:
+    if prefab is not None:           # set() = tela nova, ainda sem textos: ler também
         pref = {}
         for obj in env.objects:
             if obj.type.name == 'MonoBehaviour':
