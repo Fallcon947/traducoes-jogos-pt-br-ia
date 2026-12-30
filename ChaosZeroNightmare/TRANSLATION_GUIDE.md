@@ -832,6 +832,8 @@ O PT leva as mesmas marcas do EN, em volta dos termos equivalentes. Não acresce
 - Botões e títulos curtos: infinitivo ou substantivo ("Confirm" → "Confirmar", "Settings" → "Configurações").
 - Mesma tradução para a mesma palavra em toda a interface (a memória dos lotes repete o PT de textos EN
   idênticos já traduzidos).
+- Números no padrão do Brasil: ponto no milhar ("52,000TB" → "52.000TB") e vírgula no decimal ("16.630%" → "16,630%").
+  O QA aponta o milhar com vírgula (`milhar`).
 - "TAP TO START" é imagem, não texto: não muda pela tradução.
 - Mensagens de erro (`interface/erros.json`) claras e diretas.
 
