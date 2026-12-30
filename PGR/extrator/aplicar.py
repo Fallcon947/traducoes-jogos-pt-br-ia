@@ -18,6 +18,7 @@ o pacote leva também o matrixmanifest com o CRC deles zerado (0 = não confere;
 As legendas gravadas nos vídeos (textos/videos/) viram TSV em PGR-PTBR/Legendas/ (legendas_dos_videos).
 Um bundle de document/ igual ao de resource/ vai nas duas pastas, com o de resource/ como referência: nem toda
 instalação tem a cópia de document/ (copias_de_fabrica).
+Bundles que o índice do jogo não lista (sobras de versões antigas) ficam de fora (no_indice).
 Bundles cujo original no disco não tem o SHA-1 do índice do jogo (cópias antigas) ficam de fora.
 Só os bundles cujo original ou textos mudaram são remontados (traducao/montagem.json guarda a impressão).
 Só lê a pasta do jogo; nunca grava nela.
@@ -176,6 +177,15 @@ def sha1_do_indice(jogo):
         for n, e in msgpack.unpackb(b, raw=True, strict_map_key=False)[0].items():
             r[pasta + '/' + n.decode()] = e[1].decode()
     return r
+
+
+def no_indice(rels, esperado):
+    """Só os bundles que o índice do jogo lista na pasta deles (esperado = sha1_do_indice). Os outros são sobras de
+    versões antigas no disco de quem monta o pacote (o launcher as repõe do backup): o jogo não os usa, e uma
+    instalação sem eles recusaria o pacote inteiro."""
+    if not esperado:
+        raise RuntimeError('índice do jogo não lido: sem ele não dá para saber que bundles toda instalação tem')
+    return [r for r in rels if r in esperado]
 
 
 def copias_de_fabrica(jogo, bases, nossos):
@@ -423,8 +433,9 @@ def main():
     for b in rec['bundles']:
         pb.setdefault(b, {})
     _, crcs = matrix(jogo, nossos); esperado = sha1_do_indice(jogo)
-    tarefas = []
-    for rel in sorted(pb):
+    tarefas = []; usados = no_indice(sorted(pb), esperado)
+    print('sobras fora do índice do jogo (ficam fora do pacote):', len(pb) - len(usados))
+    for rel in usados:
         m = mont.get(PREF + rel, {}); a = antigos.get(PREF + rel)
         saida = m.get('saida') if a and a['patched_sha256'] == m.get('saida') else None
         crc = os.path.basename(rel) in crcs

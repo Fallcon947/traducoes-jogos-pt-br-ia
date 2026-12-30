@@ -1,4 +1,4 @@
-# PGR PT-BR v2.1.1 — tradução de Punishing: Gray Raven
+# PGR PT-BR v2.1.2 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 100,0% dos textos do jogo traduzidos** (919.631 de 919.631). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -22,12 +22,13 @@ Todos os textos do jogo:
 
 ## Como instalar
 
-Feche o PGR e abra **TraducoesPTBR.exe** (o launcher, baixado da página de [releases](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases), no release com a tag `v<versão>`). Escolha **Punishing: Gray Raven** na lista de jogos, confira a pasta de PGR.exe e clique em **Aplicar tradução**. Na primeira vez, o launcher baixa o pacote (cerca de 660 MB) do GitHub e confere a integridade dele. O launcher guarda um backup dos arquivos originais; preserve-o para poder usar **Restaurar original**. Quem já tem uma versão anterior instalada pode aplicar por cima.
+Feche o PGR e abra **TraducoesPTBR.exe** (o launcher, baixado da página de [releases](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia/releases), no release com a tag `v<versão>`). Escolha **Punishing: Gray Raven** na lista de jogos, confira a pasta de PGR.exe e clique em **Aplicar tradução**. Na primeira vez, o launcher baixa o pacote (cerca de 540 MB) do GitHub e confere a integridade dele. O launcher guarda um backup dos arquivos originais; preserve-o para poder usar **Restaurar original**. Quem já tem uma versão anterior instalada pode aplicar por cima.
 
 Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inicial avisa em amarelo, e aplicar mostra "Índice de recursos diferente". Nesse caso, espere a versão da tradução adaptada à atualização.
 
 ## Mudanças
 
+- **Dezembro de 2026 (v2.1.2):** termina a correção da v2.1.1: em algumas instalações, o mesmo erro aparecia com outro arquivo. Saem do pacote 204 telas antigas que o jogo atual não usa mais e que só existem em quem atualizou de versões anteriores. Quem já aplicou a v2.1 ou a v2.1.1 não precisa atualizar.
 - **Dezembro de 2026 (v2.1.1):** corrige o erro "Recurso de referência ausente ou backup sem comprovação", que impedia aplicar a v2.0 e a v2.1 em parte das instalações. O pacote exigia 13 arquivos baixados que nem todo jogo instalado tem. Os textos são os mesmos da v2.1; quem já a aplicou não precisa atualizar.
 - **Dezembro de 2026 (v2.1):** corrige menus que a v2.0 deixava em inglês, embora anunciasse todos os textos traduzidos: menu principal, missões, sorteios, centro de atividades, lojas e outras telas. O jogo guarda duas cópias de alguns arquivos, e a tradução ia para a que ele não usa; além disso, cerca de 200 telas não eram lidas. Entram também o modo Relink (talentos, equipamentos e avisos), as cenas e falas do mundo aberto, as falas em batalha e os textos da corrida. Basta aplicar por cima.
 - **Dezembro de 2026 (v2.0):** todos os textos do jogo em português, e compatível com o patch de recursos de 30/12/2026 (a versão continua 7.0.0). Entram cerca de 105 mil textos que ainda apareciam em inglês, a maior parte em modos de jogo, missões, habilidades e guias dos personagens, além dos textos novos do patch. A história principal foi revisada por contexto até o capítulo 34, com as histórias ocultas 13 a 16: falas trocadas ou sem sentido, gênero de quem fala e nomes que mudavam de uma cena para outra. O glossário foi aplicado em todo o jogo, a linguagem neutra ("todes", "sozinhx") saiu das falas, e datas, horas e números seguem o padrão brasileiro. Telas e tabelas que o jogo passou a ler de outra pasta voltam a aparecer traduzidas. Basta aplicar por cima.

@@ -27,7 +27,7 @@ Esta pasta (`PGR/`) faz parte do projeto multijogo **Traduções PT-BR** (veja `
 - Flags `0x1243` indicam cifra **UnityCN**; a chave fica fora do repositório, na variável `PGR_CHAVE_UNITYCN` (`.env` da raiz). A cifra só atinge os bytes de controle das sequências LZ4 nos blocos com flag `0x100`.
 - TextAssets em `assets/temp/bytes/...*.tab.bytes` são tabelas binárias (colunas tipadas, LEB128, pool de strings). As tabelas não têm assinatura; outros textos não UTF-8 têm uma assinatura RSA de 128 bytes no início e os `.lua` usam XOR.
 - Textos fixos das telas ficam no campo `m_Text` de MonoBehaviours dos bundles de prefabs.
-- Um bundle pode existir em `document/matrix/` (baixado) e em `resource/matrix/` (de fábrica). O jogo usa a de `document/` quando o SHA-1 do original é o do índice; senão, a de `resource/`. Traduzir a outra cópia não muda nada na tela. Quando os dois originais são iguais, basta uma das cópias, e muitas instalações não têm a de `document/`: o `aplicar.py` põe as duas no pacote, com a de `resource/` como `source` (`copias_de_fabrica`), e o launcher cria a que faltar. Bundles de texto principais:
+- Um bundle pode existir em `document/matrix/` (baixado) e em `resource/matrix/` (de fábrica). O jogo usa a de `document/` quando o SHA-1 do original é o do índice; senão, a de `resource/`. Traduzir a outra cópia não muda nada na tela. Quando os dois originais são iguais, basta uma das cópias, e muitas instalações não têm a de `document/`: o `aplicar.py` põe as duas no pacote, com a de `resource/` como `source` (`copias_de_fabrica`), e o launcher cria a que faltar. Um bundle que não está em nenhum dos índices (`document/matrix/index`, `resource/matrix/InPkgIndex`) é sobra de versão antiga no disco, muitas vezes reposta pelo próprio launcher: fica fora do pacote (`no_indice`), porque outra instalação não o tem e recusaria o pacote inteiro. Bundles de texto principais:
 
 | Bundle | Conteúdo |
 |---|---|
@@ -168,7 +168,7 @@ Depois de uma atualização do jogo: `extrair_textos.py "<jogo>/PGR_Data/Streami
 - Não crie backups no projeto (nem do manifest, nem do exe): use o git para voltar atrás.
 - Mudar a versão de consulta ao GitHub (`Atualizacoes.VersaoAtual`) só em releases oficiais.
 
-## Estado atual (jogo 7.0.0; publicada a v2.1.1)
+## Estado atual (jogo 7.0.0; publicada a v2.1.2)
 
 - `textos/`: todos os 919.631 textos estão traduzidos (v2.1), inclusive as 45 cenas do formato novo e as legendas que o jogo já traz nos vídeos. O progresso por área está no `ROADMAP.md` (`lotes.py estado`).
 - Revisão por contexto **em andamento** (`ROADMAP.md`, etapa 4): história principal, capítulos 00 a 34, e as histórias ocultas 01 a 16 revisadas e importadas (cada oculta se revisa junto com o capítulo principal de mesmo nome; as ocultas tinham muito mais erros que a varredura apontava: frases traduzidas palavra por palavra, verbos no plural para uma pessoa, rótulos fora do padrão); os resumos dos capítulos ficam em `contexto/resumos/` e devem ser lidos antes de revisar os seguintes. `varredura.py` ainda sinaliza cerca de 3 mil falas nos outros capítulos. Há 3.275 correções feitas por agentes em `contexto/por_linha_parcial/` (a–f), ainda não revisadas; depois de revisar, importe com `lotes.py importar-por-linha`.
