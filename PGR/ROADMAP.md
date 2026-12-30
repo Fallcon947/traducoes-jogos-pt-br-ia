@@ -94,6 +94,9 @@ O QA não é uma etapa separada: ele acompanha cada etapa que mexe em `textos/`.
 - **Correções em massa:** `qa.py` nos arquivos alterados.
 - **Antes de cada pacote (etapa 3):** `qa.py` em todo `textos/`, corrigindo pelo menos **tags e placeholders**, que podem quebrar a exibição ou travar uma tela. **[pouco]**
 - Falso positivo conhecido: falas narradas entre `< >` (ex.: cap. 28 Polaris Bond) aparecem como "tags", mas são texto.
+- Outros falsos positivos: `concordancia` em nome que é pessoa e organização ("a Chaofeng", "a Leibowitz") ou membro de esquadrão ("o Strike Hawk mais forte"); `glossario` em palavra de uso comum (Support = apoio) ou em frase que omite o termo de propósito.
+
+Última correção geral: 29/12/2026, 1.005 textos. Os avisos de `hora`, `ordinal`, `europeu` e `variante` foram zerados. Os de `glossario` (783) e `glossario?` (414) foram lidos só em parte.
 
 O QA dos PT novos ou alterados também roda na verificação automática de cada pull request (`../common/verificar_pr.py`).
 
