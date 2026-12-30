@@ -83,6 +83,7 @@ ACEITA = {t: re.compile(r, re.I) for t, r in {
     'Conservation Area': r'\báreas?\b',
     'Omega Weapon': r'\barmas?\b',
     'Signature Move': r'\bassinaturas?\b',
+    'Signal Orb': r'\borbes?\b',
 }.items()}
 # ... menos onde o EN fala da classe do personagem ("Attacker/Support", "Breaker Construct"): aí vale só o glossário
 _CLASSES = 'Attacker|Tank|Amplifier|Vanguard|Annihilator|Observer|Breaker|Overlinker|Support'
