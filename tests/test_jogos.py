@@ -119,6 +119,13 @@ class PacotePGR(unittest.TestCase):
             self.assertEqual(A.copias_de_fabrica(jogo, bases, set()),
                              {'document/matrix/igual.uab': 'resource/matrix/igual.uab'})
 
+    def test_no_indice_tira_as_sobras(self):
+        rels = ['document/matrix/a.uab', 'resource/matrix/a.uab', 'resource/matrix/sobra.uab']
+        indice = {'document/matrix/a.uab': '1', 'resource/matrix/a.uab': '2', 'document/matrix/sobra.uab': '3'}
+        self.assertEqual(self.A.no_indice(rels, indice), rels[:2])
+        with self.assertRaises(RuntimeError):
+            self.A.no_indice(rels, {})
+
     def test_anteriores_guarda_o_que_mudou_e_o_que_saiu(self):
         prev = [{'path': 'x', 'patched_sha256': '0'}]
         antigos = {p: {'path': p, 'patched_sha256': h} for p, h in (('x', '0'), ('igual', '1'), ('mudou', '2'), ('saiu', '3'))}

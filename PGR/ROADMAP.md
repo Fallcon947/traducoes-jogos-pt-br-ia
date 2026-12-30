@@ -106,7 +106,7 @@ O QA dos PT novos ou alterados também roda na verificação automática de cada
 - `python ../launcher/release.py preparar pgr --versao <nova>`, `pacote pgr` e `publicar pgr`; commitar `catalogo.json` e `catalogo.sig` (`../AGENTS.md`, seção Release).
 - `Atualizacoes.VersaoAtual` só muda em release oficial.
 
-Última vez: v2.1.1 (30/12/2026, jogo 7.0.0), que se aplica também sem as cópias baixadas de `document/`.
+Última vez: v2.1.2 (30/12/2026, jogo 7.0.0), só com bundles que o índice do jogo lista.
 
 ---
 
