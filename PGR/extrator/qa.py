@@ -3,8 +3,10 @@
 O motor e as checagens comuns ficam em ../common/qa.py (as mesmas no CZN). Verificações:
   tags        – tags, placeholders ({0}, %s, 【kuroname】) e \\n literais diferentes do EN, ou, na ênfase da
                 narração (<figura>, traduzida), "<" e ">" a mais ou a menos ou com espaço novo ("< Zayin >")
-  glossario   – termo do glossário no EN sem a tradução padronizada no PT
+  glossario   – termo do glossário no EN sem a tradução padronizada no PT, ou com parte dela em inglês ("Projeto Winter")
+  glossario?  – suspeita mais fraca: só parte da tradução no PT; pode ser abreviação ("o vírus", por "Vírus Punishing")
   variante    – forma errada do glossário (campo "variantes") no PT
+  concordancia – artigo que não combina com o gênero do termo no glossário ("o Contaminação de Chaos")
   comandante  – "(a)", "o(a)", "/a" ou particípio/adjetivo com gênero referido ao Comandante
   tamanho     – PT muito maior ou menor que o EN (possível corte ou alucinação)
   repeticao   – trecho repetido em loop
@@ -13,6 +15,7 @@ O motor e as checagens comuns ficam em ../common/qa.py (as mesmas no CZN). Verif
   acento?     – suspeita mais fraca do mesmo defeito ("est? ali")
   mojibake    – UTF-8 lido como Latin-1 ("Ã©") ou U+FFFD; controle: caractere de controle que o EN não tem
   misto       – palavras do inglês no meio do PT ("the", "will"... fora de nomes): retraduza a frase inteira
+  ordinal     – ordinal do inglês no PT ("14th"); europeu: grafia de Portugal ("Ómega", "económica"); hora: "10: 00 AM"
   marcas      – a mesma tag de abertura repetida em sequência
   legenda     – TSV de textos/legendas/ fora do formato (cabeçalho e id da VideoConfig, colunas, tempos em ordem e
                 sem sobreposição, CRLF/BOM), com texto corrompido ou variante do glossário, ou fora do indice.json
@@ -52,6 +55,11 @@ RE_CMD = re.compile(r'\bComandante\b(?:,\s+você)?\s+(?:\w+\s+){0,2}?(?:está|es
                     r'(\w+(?:ado|ada|ido|ida|oso|osa|ado|eiro|eira|inho|inha))\b', re.I)
 RE_CMD_VOC = re.compile(r'\b(?:o|a)\s+Comandante\s+(?:é|está|parece)\s+(\w+(?:ado|ada|ido|ida))\b', re.I)
 RE_NEUTRO = re.compile(r'\b\w+\((?:a|as|o|os)\)|\b\w+[oa]/[ao]s?\b')
+# Texto dentro de marcas (<phonetic=Commandant>, <//COMMANDANT>) não é a fala: o glossário não vale nele
+RE_ANOTACAO = re.compile(r'<phonetic=[^<>]*>|<//[^<>]*>|</?(?:size|color|link)[^<>]*>', re.I)
+# valem para homens e mulheres ("uma Constructo", "uma Atacante"): o artigo segue a pessoa
+DOIS_GENEROS = {'Construct', 'Mechanoid', 'Conductor', 'Attacker', 'Tank', 'Amplifier', 'Support', 'Vanguard',
+                'Annihilator', 'Observer', 'Breaker', 'Overlinker'}
 SEM_GLOSSARIO = {'squad', 'EMP', 'Agent', 'Scavenger'}
 _G = None
 
@@ -70,8 +78,10 @@ def verificar(en, pt, x=None):
     p = []
     if _tags(en) != _tags(pt):
         p.append('tags')
-    p += Q.glossario(en, pt, _G, pular=lambda t, en: t['termo'] in SEM_GLOSSARIO, exigir_mantidos=False)
-    p += [f'variante:{v}' for t, v in Q.variantes(pt, _G, minimo=5, pular={'frame'})]
+    visivel = RE_ANOTACAO.sub(' ', en)
+    p += Q.glossario(visivel, pt, _G, pular=lambda t, en: t['termo'] in SEM_GLOSSARIO, exigir_mantidos=False)
+    p += [f'variante:{v}' for t, v in Q.variantes(pt, _G, minimo=5, pular={'frame'}, en=visivel)]
+    p += [f'concordancia:{c}' for c in Q.concordancia(pt, _G, pular=DOIS_GENEROS)]
     if RE_NEUTRO.search(pt):
         p.append('comandante:(a)')
     if re.search(r'\bCommandant\b', en):

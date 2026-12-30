@@ -106,7 +106,7 @@
   "log_title_collapse_penalty": ["{0}", "{0}"],
   "log_talent_orlea_creation": ["Evolves into {0}", "Evolui para {0}"],
   "log_skill_eff_card_change": ["{0} changes into {1}", "{0} se transforma em {1}"],
-  "log_monster_rage": ["Increase Monster Damage amount", "Aumentar Quantidade de Dano dos monstros"],
+  "log_monster_rage": ["Increase Monster Damage amount", "Aumentar Dano dos monstros"],
   "log_card_talent_bind_stack": ["{1} Bind stacks for {0}", "{1} acúmulos de Amarra para {0}"],
   "log_ban_card_creation": ["Cannot Create Card", "Carta não criada"],
   "log_card_talent_bind_stack_from_card_place": ["{2} Bind stacks for {0}{1}", "{2} acúmulos de Amarra para {0}{1}"],

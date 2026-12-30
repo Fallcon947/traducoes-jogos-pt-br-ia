@@ -51,7 +51,7 @@
   "stat_pcs_atk_inc_rate": ["Attack", "Ataque"],
   "stat_pcs_def_inc_rate": ["Defense", "Defesa"],
   "stat_pcs_hp_inc_rate": ["Health", "Vida"],
-  "stat_egb_rate": ["Attribute Ravage Damage Amount", "Quantidade de Dano de Ruína de Atributo"],
+  "stat_egb_rate": ["Attribute Ravage Damage Amount", "Dano de Ruína de Atributo"],
   "stat_dph_res": ["Chaos Contamination Level Resistance", "Resistência ao Nível de Contaminação do Caos"],
   "stat_exp_pct": ["Combatant Growth Rate", "Taxa de crescimento do Combatente"],
   "stat_exp_gain": ["Combatant EXP Gain", "Ganho de EXP do Combatente"],

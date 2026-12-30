@@ -45,8 +45,9 @@ No PGR, os nomes de personagens e de frames ficam em inglês; as regras própria
   Leia a frase antes de escolher a linha. O QA aceita a tradução de qualquer uma delas: o sentido certo é com você.
   Se o sentido não estiver em nenhuma linha, traduza pelo contexto, mesmo que o QA sinalize.
 - O lote mostra, na linha `#glossário`, os termos que aparecem nos textos dele.
-- O QA sinaliza o texto em que o termo do EN não aparece com a tradução padronizada (tipo `glossario`) e o texto
-  que usa uma das formas da coluna "Variantes (corrigir)" (`glossario` no CZN, `variante` no PGR). Para corrigir:
+- O QA sinaliza o texto em que o termo do EN não aparece com a tradução padronizada (tipo `glossario`; `glossario?` se
+  só parte dela aparece), o artigo que não combina com a coluna "Gênero" (`concordancia`) e o texto que usa uma das
+  formas da coluna "Variantes (corrigir)" (`glossario` no CZN, `variante` no PGR). Para corrigir:
   `lotes.py revisar <qtd> --qa <tipo>`.
 - Termos com * são propostas, ainda não aprovadas pelo usuário. Use-as, mas não as trate como definitivas.
 

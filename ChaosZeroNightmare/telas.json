@@ -1,0 +1,17 @@
+[
+ {
+  "grupo": "narrative_snippet@desc@",
+  "tela": "overlay_popup_narrative_snippet",
+  "caixa": "text_info_content",
+  "largura": 900,
+  "fonte": 24,
+  "quebra": "letra",
+  "confirmado": "código (CHARACTER_WRAP) e captura do jogo"
+ },
+ {
+  "grupo": "card@desc@",
+  "tela": "common_card_ui",
+  "quebra": "palavra",
+  "confirmado": "captura do jogo"
+ }
+]

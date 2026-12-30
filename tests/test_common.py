@@ -51,6 +51,19 @@ class Integridade(unittest.TestCase):
         # nome próprio copiado do EN não conta
         self.assertEqual(I.ingles_no_pt('Shadow of the Moon awaits', 'Shadow of the Moon espera'), [])
 
+    def test_codigos_e_gaguejo_nao_sao_ingles(self):
+        self.assertEqual(I.verificar('#result_damage_0# Damage', '#result_damage_0# de Dano'), [])
+        self.assertEqual(I.verificar('Create ^card@card_ds04^', 'Cria ^card@card_ds04^'), [])
+        self.assertEqual(I.verificar('Th-that is it!', 'Is-isso é ela!'), [])
+
+    def test_ordinal_europeu_hora(self):
+        self.assertEqual(I.verificar('the 14th time', 'pela 14th vez'), ['ordinal'])
+        self.assertEqual(I.verificar('the 14th time', 'pela 14ª vez'), [])
+        self.assertEqual(I.verificar('Economic data', 'Comunidade Económica'), ['europeu:económica'])
+        self.assertEqual(I.verificar('Economic data', 'Comunidade Econômica também'), [])
+        self.assertEqual(I.verificar('At 10:00 AM', 'Às 10: 00 AM'), ['hora'])
+        self.assertEqual(I.verificar('2-Set: 10 Resolve', 'Conjunto 2: 10 de Determinação'), [])
+
     def test_marcas_duplas_e_enchimento(self):
         self.assertIn('marcas:dupla', I.verificar('<b>x</b>', '<b><b>x</b>'))
         self.assertIn('marcas:enchimento', I.verificar('Hit.', 'Golpe.<color=#ff0000> </color>'))
@@ -174,6 +187,27 @@ class QAComum(unittest.TestCase):
         self.assertEqual(Q.glossario('Gray Raven squad', 'esquadrão Corvo', self.g, exigir_mantidos=False), [])
         self.assertEqual(Q.glossario('A Construct', 'Um robô', self.g, pular=lambda t, en: True), [])
 
+    def test_glossario_confere_o_termo_inteiro(self):
+        def t(termo, traducao, genero='m', **k):
+            return dict(dict(termo=termo, traducao=traducao, categoria='conceito', genero=genero, notas='', variantes=[],
+                             status='aprovado'), **k)
+        g = G.compilar([t('Project Winter', 'Projeto Inverno'), t('Punishing Virus', 'Vírus Punishing'),
+                        t('Chaos Contamination', 'Contaminação de Chaos', 'f', variantes=['Contaminação do Caos']),
+                        t('Echo', 'Echo', 'f', contexto='personagem', variantes=['Eco'])])
+        self.assertEqual(Q.glossario('Project Winter', 'o Projeto Inverno', g), [])
+        self.assertEqual(Q.glossario('Project Winter', 'o Projeto Winter', g), ['glossario:Project Winter'])
+        self.assertEqual(Q.glossario('the Punishing Virus', 'o vírus', g), ['glossario?:Punishing Virus'])
+        self.assertEqual(Q.glossario('the Punishing Virus', 'a doença', g), ['glossario:Punishing Virus'])
+        # a forma certa em outro ponto não esconde a errada; sem o termo no EN, a variante não conta
+        pt = 'Contaminação de Chaos e Contaminação do Caos'
+        self.assertEqual(len(Q.variantes(pt, g, en='Chaos Contamination')), 1)
+        self.assertEqual(Q.variantes('Um Eco distante', g, en='A distant sound'), [])
+        self.assertEqual(Q.concordancia('o Contaminação de Chaos', g), ['o Contaminação de Chaos'])
+        self.assertEqual(Q.concordancia('pelo <b>Contaminação de Chaos</b>', g), ['pelo Contaminação de Chaos'])
+        self.assertEqual(Q.concordancia('a Contaminação de Chaos, do Projeto Inverno, o Echo', g), [])
+        self.assertEqual(Q.concordancia('da Projeto Inverno', g), ['da Projeto Inverno'])
+        self.assertEqual(Q.concordancia('da Projeto Inverno', g, pular={'Project Winter'}), [])
+
     def test_variantes_neutro_tamanho_repeticao(self):
         self.assertEqual([v for t, v in Q.variantes('Um Constructo', self.g)], ['Constructo'])
         self.assertTrue(Q.neutro('Obrigado(a)'))
@@ -181,6 +215,7 @@ class QAComum(unittest.TestCase):
         self.assertTrue(Q.tamanho('This sentence is long enough to count', 'Curta'))
         self.assertFalse(Q.tamanho('Short', 'Uma frase muito mais longa que o EN'))
         self.assertTrue(Q.repeticao('Run', 'corra corra corra corra corra corra'))
+        self.assertFalse(Q.repeticao('WHY WHY WHY WHY WHY', 'POR QUÊ POR QUÊ POR QUÊ POR QUÊ POR QUÊ'))
         self.assertTrue(Q.ingles('Hello there friend', 'Hello there friend'))
         self.assertFalse(Q.ingles('Lucia', 'Lucia'))
 

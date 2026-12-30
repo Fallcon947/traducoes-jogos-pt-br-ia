@@ -237,7 +237,9 @@ Se faltar uma função, não contorne com um script: proponha a mudança em `com
 - grave o `_pt.json` (e qualquer arquivo com PT) com a ferramenta de escrita de arquivos do agente, em UTF-8;
 - no PowerShell, rode antes `$env:PYTHONUTF8=1; $env:PYTHONIOENCODING='utf-8'` para ler a saída dos scripts.
 
-O `importar` recusa um lote com texto corrompido (`?` no lugar de acento, inclusive "??" e "?-lo", mojibake) ou um `_pt.json` fora de UTF-8. O `qa.py` sinaliza ainda `misto` (inglês no meio do PT), `acento?`, `marcas:dupla` e `marcas:enchimento`. As checagens ficam em `common/integridade.py`.
+O `importar` recusa um lote com texto corrompido (`?` no lugar de acento, inclusive "??" e "?-lo", mojibake) ou um `_pt.json` fora de UTF-8. O `qa.py` sinaliza ainda `misto` (inglês no meio do PT), `acento?`, `ordinal` ("14th"), `europeu` (grafia de Portugal: "Ómega", "económica"), `hora` ("10: 00 AM"), `marcas:dupla` e `marcas:enchimento`. As checagens ficam em `common/integridade.py`.
+
+**Glossário no QA.** O QA confere a tradução inteira do termo, não só a primeira palavra: `glossario` quando ela falta ou tem parte em inglês ("Projeto Winter"), `glossario?` quando só há parte dela (pode ser abreviação, como "o vírus") e `concordancia` quando o artigo não combina com o campo `genero` do termo ("o Contaminação de Chaos"). Termos que valem para homens e mulheres ficam em `DOIS_GENEROS`, no `qa.py` do jogo.
 
 **Marcas.** O PT leva as mesmas marcas do EN, envolvendo os termos equivalentes. Não acrescente marcas vazias (`<color=#ffda58> </color>`) nem soltas depois do ponto final só para igualar a contagem: reestruture a frase.
 
