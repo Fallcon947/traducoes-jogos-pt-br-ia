@@ -1,4 +1,4 @@
-# PGR PT-BR v2.0 — tradução de Punishing: Gray Raven
+# PGR PT-BR v2.1 — tradução de Punishing: Gray Raven
 
 <!-- progresso:inicio (gerado por lotes.py estado) -->
 **Progresso: 100,0% dos textos do jogo traduzidos** (919.631 de 919.631). Etapas no [roadmap](ROADMAP.md); o que falta, arquivo por arquivo, no [mapa do progresso](ROADMAP.md#mapa-por-arquivo).
@@ -18,7 +18,7 @@ Todos os textos do jogo:
 - **Arquivo:** toda a lore do Arquivo: armas, memórias, CUBs, inimigos, e-mails e histórias.
 - **Combate e itens:** dicas, objetivos e mensagens das fases de combate; nomes, descrições e lore de todos os itens.
 - **Fases e modos:** nomes e descrições das fases, habilidades dos chefes e efeitos e regras dos modos de jogo.
-- **Ainda sem tradução:** as falas dos vídeos em que o jogo não traz legenda; elas precisam ser transcritas do áudio.
+- **Ainda sem tradução:** as falas dos vídeos em que o jogo não traz legenda, que precisam ser transcritas do áudio, e os textos que o servidor do jogo envia (provavelmente os nomes das abas da loja do dormitório), que não estão nos arquivos instalados.
 
 ## Como instalar
 
@@ -28,6 +28,7 @@ Quando o jogo atualizar (versão nova ou recursos baixados depois), a tela inici
 
 ## Mudanças
 
+- **Dezembro de 2026 (v2.1):** corrige menus que a v2.0 deixava em inglês, embora anunciasse todos os textos traduzidos: menu principal, missões, sorteios, centro de atividades, lojas e outras telas. O jogo guarda duas cópias de alguns arquivos, e a tradução ia para a que ele não usa; além disso, cerca de 200 telas não eram lidas. Entram também o modo Relink (talentos, equipamentos e avisos), as cenas e falas do mundo aberto, as falas em batalha e os textos da corrida. Basta aplicar por cima.
 - **Dezembro de 2026 (v2.0):** todos os textos do jogo em português, e compatível com o patch de recursos de 30/12/2026 (a versão continua 7.0.0). Entram cerca de 105 mil textos que ainda apareciam em inglês, a maior parte em modos de jogo, missões, habilidades e guias dos personagens, além dos textos novos do patch. A história principal foi revisada por contexto até o capítulo 34, com as histórias ocultas 13 a 16: falas trocadas ou sem sentido, gênero de quem fala e nomes que mudavam de uma cena para outra. O glossário foi aplicado em todo o jogo, a linguagem neutra ("todes", "sozinhx") saiu das falas, e datas, horas e números seguem o padrão brasileiro. Telas e tabelas que o jogo passou a ler de outra pasta voltam a aparecer traduzidas. Basta aplicar por cima.
 - **Dezembro de 2026 (v1.9.2):** compatível com o patch de recursos do jogo de 20/12/2026 (a versão continua 7.0.0). Com a v1.9.1 aplicada, esse patch fazia o jogo parar na tela inicial: ele troca a lista que confere os arquivos de combate, e a tradução deles era recusada. Se o jogo travou, use **Restaurar original**, abra o jogo uma vez para concluir a atualização e depois aplique a v1.9.2. Também entram os 2 textos novos do patch.
 - **Dezembro de 2026 (v1.9.1):** cerca de 2.500 textos a mais traduzidos (contribuição da comunidade): telas e regras de vários modos e eventos menores (corrida, xadrez, Pokémon, tocador de músicas, sinal de rádio, lojas e recompensas, login e calendário de eventos), mais missões e trajes. O nome Phylotree volta a ficar em inglês em todo o jogo (algumas telas e resumos mostravam "Filoárvore"). Basta aplicar por cima.
