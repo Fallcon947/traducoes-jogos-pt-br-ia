@@ -40,6 +40,9 @@ class Integridade(unittest.TestCase):
         self.assertIn('mojibake', I.corrompido('Done', 'ConcluÃ­do'))
         self.assertIn('mojibake', I.corrompido('x', 'a�b'))
         self.assertIn('controle', I.corrompido('ok', 'o\x07k'))
+        for pt in ('Vamos juntes', 'Oi, todes!', 'Elu chegou', 'nós mesmes', 'sozinhx', 'amig@s'):
+            self.assertIn('neutra', I.corrompido('Hi', pt), pt)
+        self.assertEqual(I.corrompido('Hi', 'Segure firme: os grandes líderes da cidade foram juntos. Ele enche o vórtex.'), [])
         self.assertEqual(I.corrompido('a\x07b', 'c\x07d'), [])   # o EN já tem
 
     def test_ingles_misturado(self):
