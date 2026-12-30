@@ -46,6 +46,9 @@ MARCAS = re.compile(r'<[^>]*>|\{[^}]*\}|#[a-z_]+#|\[/?[a-z]{0,3}\]|\$[^$<>\n]+\$
 # palavra-chave de carta: "$Bind$", "$Morale#1$" (o número escolhe a variação do efeito); efeitos de texto
 # (<$shake>) e ruído ($%!@#$) não casam
 RE_CHAVE = re.compile(r"(?<!<)(?<!</)\$([A-Za-z][\w'’ :+!().-]*?)(#\d+)?\$")
+# códigos do jogo: não são palavras do texto ("#result_damage_0#" não é "Damage", "<color_chaos>" não é "Chaos")
+RE_CODIGO = re.compile(r'<(?!br>)[^<>]*>')
+RE_VARIAVEL = re.compile(r'#[a-z][a-z0-9_]*#|\^[^^\s]+\^|\{[^{}]*\}|\b\w*[A-Za-z0-9][_@]\w[\w@]*')
 FOLGA_LEGADO = 917222   # bytes liberados ao esvaziar os textos enact@ (build 196, teste D)
 # valem para homens e mulheres ("a Chefe de Família"): o artigo segue a pessoa. Rei é a agente e também "o rei"
 DOIS_GENEROS = {'Family Head', 'Boss', 'Captain', 'Chevalier', 'Controller', 'Hunter', 'Psionic', 'Ranger', 'Vanguard',
@@ -57,6 +60,11 @@ _MANTIDAS = None
 def marcas(s):
     """Marcações do texto. O conteúdo de $...$ se traduz: dessas marcas conta só a quantidade."""
     return collections.Counter('$...$' if m[0] == '$' else m for m in MARCAS.findall(s or ''))
+
+
+def visivel(en):
+    """EN como o jogador o vê, sem cores nem variáveis (o conteúdo de $...$ fica)."""
+    return RE_VARIAVEL.sub(' ', RE_CODIGO.sub('', en))
 
 
 def chaves_em_ingles(en, pt):
@@ -85,10 +93,11 @@ def verificar(en, pt, x=None):
     p = []
     if marcas(en) != marcas(pt):
         p.append('marcas')
-    p += Q.glossario(en, pt, _G, pular=_pular)
-    p += [f"glossario:{t['termo']}" for t, v in Q.variantes(pt, _G, en=en)]
+    limpo = visivel(en)
+    p += Q.glossario(limpo, pt, _G, pular=_pular)
+    p += [f"glossario:{t['termo']}" for t, v in Q.variantes(pt, _G, en=limpo)]
     p += [f'concordancia:{c}' for c in Q.concordancia(pt, _G, pular=DOIS_GENEROS)]
-    if Q.neutro(pt):
+    if Q.neutro(pt, en):
         p.append('genero')
     if Q.tamanho(MARCAS.sub('', en), MARCAS.sub('', pt)):
         p.append('tamanho')
@@ -97,7 +106,7 @@ def verificar(en, pt, x=None):
     if Q.repeticao(en, pt):
         p.append('repeticao')
     # os valores de interface/cv.json são nomes de dubladores e ficam romanizados
-    if arq != 'interface/cv.json' and pt == en and Q.RE_FRASE_EN.search(MARCAS.sub('', en)):
+    if arq != 'interface/cv.json' and pt == en and Q.ingles(*[re.sub(r'\b(?:Sir|Lady)\b', ' ', MARCAS.sub('', en))] * 2, _G):
         p.append('ingles')
     if chaves_em_ingles(en, pt):
         p.append('cifrao')

@@ -6,10 +6,10 @@ checagens próprias (marcações, regras de gênero, espaço) e usa as daqui, qu
   glossario(en, pt, g, ...)   termo do glossário no EN sem a tradução padronizada no PT (todas as palavras dela)
   variantes(pt, g, en=...)    forma errada já vista (campo "variantes" do glossário) no PT
   concordancia(pt, g)         artigo que não combina com o gênero do termo ("o Contaminação de Chaos")
-  neutro(pt)                  "(a)", "o(a)", "/a": o protagonista não leva marca de gênero
+  neutro(pt, en)              "(a)", "o(a)", "/a": o protagonista não leva marca de gênero
   tamanho(en, pt)             PT muito maior ou menor que o EN (possível corte ou alucinação)
   repeticao(en, pt)           trecho repetido em loop
-  ingles(en, pt)              PT igual ao EN, com frase em inglês
+  ingles(en, pt, g)           PT igual ao EN, com frase em inglês (menos nomes que o glossário mantém)
   + common/integridade.verificar: acento corrompido, mojibake, controle, inglês misturado, marcas duplicadas
 
 `main(jogo, verificar, depois)` roda a linha de comando:
@@ -26,6 +26,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 from common import glossario as G
 from common import integridade as I
@@ -43,10 +44,35 @@ LIGACOES = frozenset('de da do das dos e a o as os em no na nos nas ao aos à à
 
 @functools.lru_cache(maxsize=None)
 def raizes(traducao):
-    """Começo de cada palavra da tradução, menos as de ligação: aceita flexões ("Construto" casa "Construtos") e
-    confere o termo inteiro ("Projeto Winter" não casa "Projeto Inverno")."""
+    """Padrão com o começo de cada palavra da tradução, menos as de ligação: aceita flexões ("Construto" casa
+    "Construtos") e confere o termo inteiro ("Projeto Winter" não casa "Projeto Inverno"). Use em `sem_acento(pt)`."""
     palavras = [p for p in re.findall(r'\w+', traducao.lower()) if p not in LIGACOES] or [traducao.lower()]
-    return tuple(p[:max(4, len(p) - 2)] for p in palavras)
+    return tuple(re.compile(_raiz(p)) for p in palavras)
+
+
+_FIM_VERBO = r'[aeio](?:m|s|u|r(?:em|am|ao)?|d[oa]s?|ndo|mos)?(?![a-z])|en(?:h[ao]|cao|coes)'
+
+
+def _raiz(p):
+    """Regex do começo da palavra, sem acento, comum às flexões: Fiel/fiéis, Reter/retém/retida, Congelamento/congelem."""
+    p = sem_acento(p)
+    if len(p) > 10 and p.endswith('mento'):
+        return re.escape(p[:-6])
+    if len(p) >= 5 and p[-2:] in ('ar', 'er', 'ir'):
+        # raiz curta: exige uma terminação de verbo ("Reter" casa "retém", não "retorno")
+        return re.escape(p[:-2]) if len(p) > 6 else rf'(?<![a-z])(?:re|des)?{re.escape(p[:-2])}(?:{_FIM_VERBO})'
+    if len(p) >= 4 and p.endswith('il'):
+        return re.escape(p[:-2]) + '(?:il|is|eis)'
+    if len(p) >= 4 and p.endswith('l'):
+        return re.escape(p[:-1]) + '(?:l|is)'
+    return re.escape(p[:max(4, len(p) - 2)])
+
+
+def sem_acento(s):
+    """Texto em minúsculas e sem acentos."""
+    if s.isascii():
+        return s.lower()
+    return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c))
 
 
 def glossario(en, pt, g, pular=None, exigir_mantidos=True):
@@ -57,7 +83,7 @@ def glossario(en, pt, g, pular=None, exigir_mantidos=True):
     uma entrada (uma por sentido) passa se o PT tiver a tradução de qualquer uma.
     Se o PT só tem parte da tradução, sai 'glossario?:<termo>', suspeita mais fraca: pode ser abreviação ("o vírus",
     por "o Vírus Punishing"). Com palavra do termo ainda em inglês ("Projeto Winter"), é 'glossario'."""
-    ptl = pt.lower()
+    ptl, liso = pt.lower(), None
     faltam, certos = {}, set()
     for t in G.termos_em(en, g):
         if pular and pular(t, en):
@@ -66,7 +92,8 @@ def glossario(en, pt, g, pular=None, exigir_mantidos=True):
         if t.get('traduzir') is False or t['traducao'] == t['termo']:
             ok = not exigir_mantidos or t['termo'].lower() in ptl
         else:
-            achadas = [r in ptl for r in raizes(t['traducao'])]
+            liso = sem_acento(pt) if liso is None else liso
+            achadas = [bool(r.search(liso)) for r in raizes(t['traducao'])]
             ok = all(achadas)
             if any(achadas) and not sobra_ingles(t['termo'], t['traducao'], ptl):
                 tipo = 'glossario?'
@@ -139,15 +166,16 @@ def concordancia(pt, g, pular=()):
         for genero, artigos in (('f', _ART_M), ('m', _ART_F)):
             termos = sorted((t for t, s in generos.items() if s == {genero}), key=len, reverse=True)
             if termos:
-                r[genero] = re.compile(r'(?<![\w-])(?<!em )((?i:' + '|'.join(artigos.split()) + r'))\s+["“\'‘]?('
-                                       + '|'.join(map(re.escape, termos)) + r')(?![\w-])')
+                r[genero] = re.compile(r'(?<![\w-])(?<!em )((?i:' + '|'.join(artigos.split()) + r'))\s+["“\'‘$\[]?('
+                                       + '|'.join(map(re.escape, termos)) + r')(?![\w-]|[\'’]s\b)')   # "da Hugo\'s Solutions": o nome é parte de outro
         return r
     limpo = RE_MARCA.sub('', pt)
     return [f'{m.group(1)} {m.group(2)}' for p in _indice(g, ('concordancia', *sorted(pular)), montar).values() for m in p.finditer(limpo)]
 
 
-def neutro(pt):
-    return bool(RE_NEUTRO.search(pt))
+def neutro(pt, en=''):
+    """Marca de gênero no PT; não conta se o EN já tem a mesma ("Open the box (o)")."""
+    return any(not m.group().endswith(')') or m.group()[m.group().index('('):] not in en for m in RE_NEUTRO.finditer(pt))
 
 
 def tamanho(en, pt, minimo=25):
@@ -163,8 +191,18 @@ def repeticao(en, pt):
     return any(vezes[t] > 3 and RE_LOOP.match(pt, i) for i, t in enumerate(trechos)) and not RE_LOOP_EN.search(en)
 
 
-def ingles(en, pt):
-    return pt == en and bool(RE_FRASE_EN.search(en))
+def ingles(en, pt, g=()):
+    """PT igual ao EN, com frase em inglês. Com o glossário, não conta o que é só nome mantido ("Sir Judas...")."""
+    if pt != en or not RE_FRASE_EN.search(en):
+        return False
+    inteiro = en
+    for t in sorted(G.termos_em(en, g), key=lambda t: len(t['termo']), reverse=True):
+        if t.get('traduzir') is False or t['traducao'] == t['termo']:
+            en = t['padrao'].sub(' . ', en)
+    if en != inteiro and re.search(r'(?<![\w\'’])[a-z]{3,}', en):   # nome mantido no meio de uma frase
+        return True
+    # "*bang bang*", "Heh heh...": a mesma palavra repetida é som, não frase
+    return any(len(set(m.group().lower().split())) > 1 for m in RE_FRASE_EN.finditer(en))
 
 
 def rodar(jogo, itens, verificar, saida):

@@ -188,5 +188,14 @@ class LegendasPGR(unittest.TestCase):
             self.assertIn(t, tipos)
 
 
+
+class QACzn(unittest.TestCase):
+    def test_codigos_nao_sao_texto(self):
+        Q = _modulo('ChaosZeroNightmare', 'qa')
+        self.assertEqual(Q.verificar('$Heal$ #result_damage_0#', '$Cura$ #result_damage_0#'), [])
+        self.assertEqual(Q.verificar('<color_chaos>Seal</> Effect', 'Efeito de <color_chaos>Selo</>'), [])
+        self.assertIn('glossario:Damage', Q.verificar('#result_ev_0# Damage', '#result_ev_0# de pancada'))
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -49,7 +49,8 @@ _PALAVRA = re.compile(rf"[{LETRA}']+")
 _NOME = re.compile(r"[A-Z][\w'’-]*(?:[ :]+(?:(?:of|the|and|in|on|upon|to|a|an|for|with|from|at|de|till|under|beyond|against|without|into|over|by|as)\s+)*[A-Z0-9][\w'’-]*)+")
 _GAGUEJO = re.compile(rf'(?<![{LETRA}])([{LETRA}]{{1,3}})-(?=\1)', re.I)   # "Is-isso"
 _PLURAL = re.compile(r'\(\w{1,3}\)')   # adicional(is), carta(s)
-_SEM_TEXTO = re.compile(r'<[^>]*>|\[[^\]]*\]|\{[^}]*\}|\$[^$\s]+\$|【[^】]*】|%[0-9.]*[sdf]|#[a-z][a-z0-9_]*#|\^[^^\s]+\^')
+_SEM_TEXTO = re.compile(r'<[^>]*>|\[[^\]]*\]|\{[^}]*\}|\$[^$\s]+\$|【[^】]*】|%[0-9.]*[sdf]|#[a-z][a-z0-9_]*#|\^[^^\s]+\^'
+                        r'|\b[a-z0-9]+(?:[_@][a-z0-9]+)+\b|\brock and roll\b')   # códigos do jogo (card_filter)
 _ORDINAL = re.compile(r'(?<![\w.])\d+(?:st|nd|rd|th)(?!\w)')
 # Grafias que só existem em Portugal (lista fechada: "também", "alguém" e "história" levam agudo nos dois países)
 _EUROPEU = re.compile(r'(?<!\w)(?:ómega|(?:pand|epid|acad|pol)émic[oa]s?|génios?|géneros?|géneses?|genéticamente|fenómenos?|'

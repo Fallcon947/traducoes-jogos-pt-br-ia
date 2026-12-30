@@ -213,6 +213,34 @@ class QAComum(unittest.TestCase):
         self.assertEqual([v for t, v in Q.variantes('Um Constructo', self.g)], ['Constructo'])
         self.assertTrue(Q.neutro('Obrigado(a)'))
         self.assertFalse(Q.neutro('Agradeço'))
+        self.assertFalse(Q.neutro('Abrir caixa (o)', 'Open box (o)'))
+        self.assertTrue(Q.neutro('Obrigado(a)', 'Thanks (o)'))
+
+    def _g(self, *termos):
+        base = dict(categoria='combate', genero=None, notas='', variantes=[], status='aprovado')
+        return G.compilar([dict(base, termo=a, traducao=b) for a, b in termos])
+
+    def test_glossario_aceita_flexoes(self):
+        g = self._g(('Believer', 'Fiel'), ('Retain', 'Reter'), ('Freeze', 'Congelamento'), ('Beacon', 'Farol'))
+        for en, pt in (('Believers pray', 'Os Fiéis rezam'), ('Retain 1 card', 'retém 1 carta'),
+                       ('$Retain$ed', '$retida$'), ('Retain', 'Retenção'), ('Retain', 'Retenha'), ("Won't Freeze", 'que Não Congela'), ('Beacons', 'Faróis')):
+            self.assertEqual(Q.glossario(en, pt, g), [], pt)
+        for en, pt in (('Retain 1 card', 'retorno de 1 carta'), ('Believers', 'Os crentes'), ('Beacons', 'faroeste')):
+            self.assertTrue(Q.glossario(en, pt, g), pt)
+
+    def test_ingles_ignora_nomes_mantidos_e_sons(self):
+        g = self._g(('White Altair', 'White Altair'))
+        self.assertFalse(Q.ingles('White Altair...!', 'White Altair...!', g))
+        self.assertTrue(Q.ingles('White Altair...!', 'White Altair...!'))
+        self.assertTrue(Q.ingles('White Altair attacks', 'White Altair attacks', g))
+        self.assertFalse(Q.ingles('*bang bang*', '*bang bang*'))
+
+    def test_concordancia_antes_de_marca_e_nome_composto(self):
+        g = self._g(('Hugo', 'Hugo'), ('Shield', 'Escudo'))
+        for t in g:
+            t['genero'] = 'm'
+        self.assertEqual(Q.concordancia("da Hugo's Solutions", g), [])
+        self.assertEqual(Q.concordancia('a perda da $Escudo$', g), ['da Escudo'])
         self.assertTrue(Q.tamanho('This sentence is long enough to count', 'Curta'))
         self.assertFalse(Q.tamanho('Short', 'Uma frase muito mais longa que o EN'))
         self.assertTrue(Q.repeticao('Run', 'corra corra corra corra corra corra'))

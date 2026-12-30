@@ -241,6 +241,8 @@ O `importar` recusa um lote com texto corrompido (`?` no lugar de acento, inclus
 
 **Glossário no QA.** O QA confere a tradução inteira do termo, não só a primeira palavra: `glossario` quando ela falta ou tem parte em inglês ("Projeto Winter"), `glossario?` quando só há parte dela (pode ser abreviação, como "o vírus") e `concordancia` quando o artigo não combina com o campo `genero` do termo ("o Contaminação de Chaos"). Termos que valem para homens e mulheres ficam em `DOIS_GENEROS`, no `qa.py` do jogo.
 
+O termo do glossário vale em qualquer flexão ("Fiéis", "retém", "congelem"). Códigos do jogo não contam como texto: os do CZN (`#result_damage_0#`, `<color_chaos>`) ficam no `qa.py` dele. Regra que serve aos dois jogos entra em `common/`; a que é de um jogo só, no `extrator/qa.py` dele, sempre com teste.
+
 **Marcas.** O PT leva as mesmas marcas do EN, envolvendo os termos equivalentes. Não acrescente marcas vazias (`<color=#ffda58> </color>`) nem soltas depois do ponto final só para igualar a contagem: reestruture a frase.
 
 ## Verificação dos pull requests
@@ -250,6 +252,8 @@ Todo PR para a `main` passa pelo GitHub Actions (`.github/workflows/verificar-pr
 - não for JSON em UTF-8 ou estiver fora do formato do projeto;
 - ganhar ou perder textos, ou tiver o EN ou quem fala alterados (só o extrator do mantenedor muda isso);
 - tiver PT novo com acento trocado por `?`, mojibake, caractere de controle ou linguagem neutra ("juntes", "todes", "elu", "sozinhx"; no plural misto, use o masculino).
+
+Quando o PR traz uma versão nova do jogo, o extrator muda o EN de verdade: o check fica vermelho por isso. Para ver se há algum outro erro, quem mantém o projeto roda a verificação na máquina com `ATUALIZACAO_DO_JOGO=1`: textos acrescentados, removidos ou com EN alterado saem como avisos listados, e os demais erros continuam bloqueando.
 
 Também fica vermelho com lotes ou `qa.json` no commit e com o progresso do `ROADMAP.md` desatualizado. O QA do jogo roda só nos PT novos ou alterados e aparece no resumo da verificação como aviso, sem bloquear: quem revisa decide. Rode o mesmo antes de enviar, da pasta do jogo: `python ../common/verificar_pr.py` (ele regrava o `ROADMAP.md`; commite o que mudar).
 

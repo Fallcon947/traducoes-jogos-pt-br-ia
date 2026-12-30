@@ -8,6 +8,9 @@ Compara cada arquivo de textos/ alterado no branch com a versão da base e falha
   - um PT novo ou alterado vem corrompido (acento trocado por "?", mojibake, caractere de controle);
   - há lotes (traducao/lotes/) ou o qa.json no commit;
   - o progresso do ROADMAP.md não foi regravado depois da mudança (rode "lotes.py estado" e commite o que ele mudar).
+Quando é o próprio jogo que muda (o extrator trouxe uma versão nova), textos acrescentados, removidos ou com EN ou quem
+fala alterados são esperados: com ATUALIZACAO_DO_JOGO=1, viram avisos listados, e o resto continua a bloquear.
+O GitHub Actions não define essa variável: lá, o check de um PR desses fica vermelho.
 Também roda o QA do jogo só nos PT novos ou alterados e lista o que ele sinalizar, sem falhar: o QA tem falsos
 positivos, e quem revisa o PR decide.
 """
@@ -41,6 +44,9 @@ def main():
     pasta_git = git('rev-parse', '--show-prefix').decode().strip()      # ex.: "PGR/"
     mudados = [p for p in git('diff', '--name-only', f'{base}...HEAD', '--', '.').decode().splitlines()]
     erros, avisos = [], collections.Counter()
+    do_jogo = []   # o que só o extrator muda
+    if os.environ.get('ATUALIZACAO_DO_JOGO') != '1':
+        do_jogo = erros
     sinalizados = []
 
     for p in mudados:
@@ -55,7 +61,7 @@ def main():
         arq = rel[len('textos/'):]
         caminho = os.path.join(PASTA, rel)
         if not os.path.exists(caminho):
-            erros.append(f'{rel}: arquivo removido (só o extrator do mantenedor remove arquivos de textos/)')
+            do_jogo.append(f'{rel}: arquivo removido (só o extrator do mantenedor remove arquivos de textos/)')
             continue
         with open(caminho, 'rb') as f:
             bruto = f.read()
@@ -68,21 +74,21 @@ def main():
             erros.append(f'{rel}: fora do formato do projeto (rode "python extrator/lotes.py formatar")')
         antigo = git('show', f'{base}:{pasta_git}{rel}', ok=True)
         if antigo is None:
-            erros.append(f'{rel}: arquivo novo (só o extrator do mantenedor cria arquivos de textos/)')
+            do_jogo.append(f'{rel}: arquivo novo (só o extrator do mantenedor cria arquivos de textos/)')
             continue
         velhos = {JOGO.id(x): x for x in JOGO.celulas(arq, json.loads(antigo.decode('utf-8')))}
         novos = {JOGO.id(x): x for x in JOGO.celulas(arq, dados)}
         for i in velhos.keys() - novos.keys():
-            erros.append(f'{rel}: texto removido {"/".join(i[1:])}')
+            do_jogo.append(f'{rel}: texto removido {"/".join(i[1:])}')
         for i in novos.keys() - velhos.keys():
-            erros.append(f'{rel}: texto acrescentado {"/".join(i[1:])}')
+            do_jogo.append(f'{rel}: texto acrescentado {"/".join(i[1:])}')
         for i in velhos.keys() & novos.keys():
             v, n = velhos[i], novos[i]
             ident = '/'.join(i[1:])
             if v['en'] != n['en']:
-                erros.append(f'{rel}: o EN de {ident} mudou (o EN nunca se edita)')
+                do_jogo.append(f'{rel}: o EN de {ident} mudou (o EN nunca se edita)')
             if (v.get('quem') or '') != (n.get('quem') or ''):
-                erros.append(f'{rel}: quem fala em {ident} mudou')
+                do_jogo.append(f'{rel}: quem fala em {ident} mudou')
             if n['pt'] is None or n['pt'] == v['pt']:
                 continue
             total_novos += 1
@@ -105,6 +111,10 @@ def main():
             erros.append('Progresso do ROADMAP.md desatualizado: rode "python extrator/lotes.py estado" e commite o que ele mudar')
 
     print(f'{JOGO.NOME}: {len(textos)} arquivo(s) de textos/ alterado(s), {total_novos} PT novo(s) ou alterado(s)')
+    if do_jogo is not erros and do_jogo:
+        print(f'Atualização do jogo: {len(do_jogo)} mudança(s) do extrator (confira, não bloqueiam):')
+        for e in do_jogo[:300]:
+            print('  ' + e)
     if sinalizados:
         print(f'QA nos PT alterados (avisos, não bloqueiam): {dict(avisos)}')
         for s in sinalizados[:200]:
@@ -117,6 +127,9 @@ def main():
             f.write(f'### {JOGO.NOME}\n\n{len(textos)} arquivo(s) de textos/, {total_novos} PT novo(s) ou alterado(s).\n\n')
             if erros:
                 f.write('**Erros (bloqueiam o merge):**\n\n' + ''.join(f'- {e}\n' for e in erros[:100]) + '\n')
+            if do_jogo is not erros and do_jogo:
+                f.write(f'**Atualização do jogo: {len(do_jogo)} mudança(s) do extrator (confira):**\n\n'
+                        + ''.join(f'- {e}\n' for e in do_jogo[:100]) + '\n')
             if sinalizados:
                 f.write(f'**QA (avisos):** {dict(avisos)}\n\n```\n' + '\n'.join(sinalizados[:100]) + '\n```\n')
     if erros:
